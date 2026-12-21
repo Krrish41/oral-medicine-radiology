@@ -41,12 +41,13 @@ from content.rad_radiation_physics import CHAPTERS as c_rad02
 from content.rad_properties_of_xrays import CHAPTERS as c_rad03
 from content.rad_production_of_xrays import CHAPTERS as c_rad04
 from content.rad_radiation_biology import CHAPTERS as c_rad05
+from content.rad_radiation_protection import CHAPTERS as c_rad06
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_rad01 + c_rad02 + c_rad03 + c_rad04 + c_rad05 + c_cheat
+ALL_CHAPTERS = c1 + c_rad01 + c_rad02 + c_rad03 + c_rad04 + c_rad05 + c_rad06 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

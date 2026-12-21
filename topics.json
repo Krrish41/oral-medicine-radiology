@@ -285,18 +285,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 6,
-    "readingTime": "6 min read",
+    "id": "alara-sources-of-exposure-dosimetry-radiation-quantities-and-units-and-dose-limits",
+    "title": "ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits",
+    "category": "Radiology: Physics and Biology",
+    "readMinutes": 13,
+    "readingTime": "13 min read",
     "portal": "omr",
     "portalName": "Oral Medicine and Radiology Pro",
     "paper": "Year IV \u00b7 OMR",
     "chapter": 16,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/alara-sources-of-exposure-dosimetry-radiation-quantities-and-units-and-dose-limits",
+    "order": 16,
+    "tags": [
+      "Radiology: Physics and Biology",
+      "omr",
+      "alara-sources-of-exposure-dosimetry-radiation-quantities-and-units-and-dose-limits"
+    ]
+  },
+  {
+    "id": "protection-of-the-operator-and-the-patient",
+    "title": "Protection of the Operator and the Patient",
+    "category": "Radiology: Physics and Biology",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 17,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/protection-of-the-operator-and-the-patient",
+    "order": 17,
+    "tags": [
+      "Radiology: Physics and Biology",
+      "omr",
+      "protection-of-the-operator-and-the-patient"
+    ]
+  },
+  {
+    "id": "protection-of-the-environment-and-x-ray-room-layout",
+    "title": "Protection of the Environment and X-ray Room Layout",
+    "category": "Radiology: Physics and Biology",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 18,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/protection-of-the-environment-and-x-ray-room-layout",
+    "order": 18,
+    "tags": [
+      "Radiology: Physics and Biology",
+      "omr",
+      "protection-of-the-environment-and-x-ray-room-layout"
+    ]
+  },
+  {
+    "id": "radiation-monitoring-survey-instruments-and-personal-dosimeters-film-badge-and-tld",
+    "title": "Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)",
+    "category": "Radiology: Physics and Biology",
+    "readMinutes": 11,
+    "readingTime": "11 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 19,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/radiation-monitoring-survey-instruments-and-personal-dosimeters-film-badge-and-tld",
+    "order": 19,
+    "tags": [
+      "Radiology: Physics and Biology",
+      "omr",
+      "radiation-monitoring-survey-instruments-and-personal-dosimeters-film-badge-and-tld"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
+    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 20,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "order": 16,
+    "order": 20,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omr",

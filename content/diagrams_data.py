@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, intuitive analogies, and active-recall flashcards
 for Oral Medicine and Radiology Pro. Zero textbook images, radiographs or Unicode emojis.
-Coverage: Part B Radiology, DMR Reference Chapter 1.
+Coverage: Part B Radiology, DMR Reference Chapters 1 to 6.
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -508,7 +508,136 @@ def _svg_r05_fractionation():
     return "".join(parts)
 
 
+# ---------------------------------------------------------------- Chapter 6
+
+def _svg_r06_units():
+    steps = [("EXPOSURE", "Roentgen (R)", "Air kerma (Gy)", "#64748b"), ("ABSORBED DOSE", "Rad", "Gray: 1 Gy = 100 rad = 1 J/kg", "#3b82f6"),
+             ("EQUIVALENT DOSE", "Rem", "Sievert: HT = sum WR x DT", "#8b5cf6"), ("EFFECTIVE DOSE", "-", "Sievert: E = sum HT x WT", "#10b981"),
+             ("RADIOACTIVITY", "Curie", "Becquerel: 1 Ci = 3.7 x 10^10 Bq", "#f59e0b")]
+    parts = [_SVG_OPEN.format(w=900, h=440), _title(900, "RADIATION QUANTITIES, UNITS AND SOURCES (DMR p76-80)")]
+    for i, (q, old, si, c) in enumerate(steps):
+        y = 56 + i * 72
+        parts.append(f'<rect x="24" y="{y}" width="520" height="60" fill="{_PANEL}" stroke="{c}" stroke-width="2" rx="8"/>')
+        parts.append(f'<text x="40" y="{y + 26}" fill="{c}" font-size="12.5" font-weight="700">{q}</text><text x="40" y="{y + 46}" fill="#94a3b8" font-size="10.5">old: {old}</text>')
+        parts.append(f'<text x="530" y="{y + 36}" fill="#e2e8f0" font-size="11" text-anchor="end">{si}</text>')
+    parts.append(f'''<rect x="560" y="56" width="316" height="204" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="718" y="80" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">WEIGHTING AND RULES</text>
+            <text x="576" y="108" fill="#e2e8f0" font-size="10.5">WR: photon 1; 5 keV neutron, proton 5;</text>
+            <text x="576" y="126" fill="#e2e8f0" font-size="10.5">alpha 20</text>
+            <text x="576" y="152" fill="#e2e8f0" font-size="10.5">Dental: 1 R = 1 rad = 1 rem</text>
+            <text x="576" y="170" fill="#e2e8f0" font-size="10.5">(head bone: 1 R = 3 rad)</text>
+            <text x="576" y="196" fill="#e2e8f0" font-size="10.5">MPD 0.05 Sv/yr; weekly 0.001 Sv</text>
+            <text x="576" y="214" fill="#e2e8f0" font-size="10.5">Public 0.005 Sv/yr (MPD section)</text>
+            <text x="576" y="240" fill="#fbbf24" font-size="11" font-weight="700">OAD = 5(N - 18)</text>
+            <rect x="560" y="272" width="316" height="148" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/>
+            <text x="718" y="296" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">SOURCES (Fig. 6.1)</text>
+            <text x="576" y="322" fill="#e2e8f0" font-size="10.5">Natural: cosmic, terrestrial (K-40, U, Th)</text>
+            <text x="576" y="342" fill="#e2e8f0" font-size="10.5">Internal: radon; about 67 percent</text>
+            <text x="576" y="362" fill="#e2e8f0" font-size="10.5">Food and water: 11 percent</text>
+            <text x="576" y="388" fill="#e2e8f0" font-size="10.5">Artificial: medical (largest), consumer</text>
+            <text x="576" y="408" fill="#94a3b8" font-size="10">ALARA: 50 mSv worker, 1 mSv public</text>
+        </svg>''')
+    return "".join(parts)
+
+
+def _svg_r06_position_distance():
+    return (_SVG_OPEN.format(w=880, h=440) + _title(880, "POSITION-DISTANCE RULE AND SOURCES OF RADIATION (DMR p81-82)") + f'''
+            <rect x="24" y="50" width="520" height="372" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <circle cx="284" cy="236" r="150" fill="none" stroke="#475569" stroke-dasharray="6,5"/>
+            <text x="284" y="80" fill="#94a3b8" font-size="10" text-anchor="middle">6 feet radius</text>
+            <path d="M284 236 L390.1 342.1 A150 150 0 0 0 434 236 Z" fill="#10b981" fill-opacity="0.25" stroke="#10b981"/>
+            <path d="M284 236 L177.9 342.1 A150 150 0 0 1 134 236 Z" fill="#10b981" fill-opacity="0.25" stroke="#10b981"/>
+            <text x="440" y="320" fill="#34d399" font-size="10.5">safe zone</text><text x="440" y="334" fill="#34d399" font-size="10.5">90-135 deg</text>
+            <text x="84" y="320" fill="#34d399" font-size="10.5">safe zone</text>
+            <circle cx="284" cy="236" r="26" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/><text x="284" y="240" fill="#e2e8f0" font-size="9.5" text-anchor="middle">patient</text>
+            <rect x="270" y="110" width="28" height="44" fill="#334155" stroke="#94a3b8"/><text x="320" y="128" fill="#cbd5e1" font-size="9.5">tube head</text>
+            <line x1="284" y1="154" x2="284" y2="212" stroke="#f472b6" stroke-width="3"/><text x="296" y="186" fill="#f9a8d4" font-size="9.5">primary (P)</text>
+            <line x1="284" y1="262" x2="284" y2="330" stroke="#f472b6" stroke-width="2" stroke-dasharray="4,3"/><text x="290" y="320" fill="#f9a8d4" font-size="9">central ray</text>
+            <path d="M260 226 L200 190 M308 226 L360 196 M264 252 L220 280" stroke="#fbbf24" stroke-width="2"/><text x="190" y="182" fill="#fde68a" font-size="9.5">scatter (S)</text>
+            <path d="M270 118 L230 96 M298 118 L338 96" stroke="#ef4444" stroke-width="2"/><text x="214" y="90" fill="#f87171" font-size="9.5">leakage (L)</text>
+            <rect x="560" y="50" width="296" height="372" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/>
+            <text x="708" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">OPERATOR RULES</text>
+            <text x="574" y="102" fill="#e2e8f0" font-size="10.5">Leave room or stand behind barrier</text>
+            <text x="574" y="124" fill="#e2e8f0" font-size="10.5">Else 6 ft and 90-135 degrees</text>
+            <text x="574" y="146" fill="#e2e8f0" font-size="10.5">No barrier: wear a lead apron</text>
+            <text x="574" y="168" fill="#e2e8f0" font-size="10.5">Never hold film or tube head</text>
+            <text x="574" y="190" fill="#e2e8f0" font-size="10.5">No fluorescent mirrors in mouth</text>
+            <line x1="574" y1="206" x2="842" y2="206" stroke="#334155"/>
+            <text x="708" y="230" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">PATIENT KEY NUMBERS</text>
+            <text x="574" y="256" fill="#e2e8f0" font-size="10.5">E-speed film; long FSFD (-32% volume)</text>
+            <text x="574" y="278" fill="#e2e8f0" font-size="10.5">PID end: 10 cm below 50 kVp, 18 cm above</text>
+            <text x="574" y="300" fill="#e2e8f0" font-size="10.5">Beam at face: not over 2 3/4 inch</text>
+            <text x="574" y="322" fill="#e2e8f0" font-size="10.5">60 kVp or more; rare earth -20%</text>
+            <text x="574" y="344" fill="#e2e8f0" font-size="10.5">Timers 1/20 to 1/30 s (dead man)</text>
+            <text x="574" y="366" fill="#e2e8f0" font-size="10.5">Apron 1/4 mm Pb; thyroid collar 0.2 mm</text>
+            <text x="574" y="396" fill="#fbbf24" font-size="10">Apron is secondary to fast film,</text>
+            <text x="574" y="412" fill="#fbbf24" font-size="10">collimation and filtration</text>
+        </svg>''')
+
+
+def _svg_r06_room():
+    return (_SVG_OPEN.format(w=880, h=440) + _title(880, "DENTAL X-RAY ROOM LAYOUT AND BARRIERS (DMR p87, p96-97)") + f'''
+            <rect x="60" y="70" width="480" height="320" fill="#0b1329" stroke="#94a3b8" stroke-width="14"/>
+            <rect x="60" y="70" width="14" height="320" fill="#b45309"/><text x="48" y="230" fill="#fbbf24" font-size="10" text-anchor="middle" transform="rotate(-90 48 230)">PRIMARY WALL 35 cm brick</text>
+            <text x="300" y="62" fill="#94a3b8" font-size="10" text-anchor="middle">secondary wall 23 cm brick (half primary)</text>
+            <rect x="200" y="200" width="70" height="44" fill="#13223e" stroke="#e2e8f0"/><text x="235" y="226" fill="#e2e8f0" font-size="9.5" text-anchor="middle">chair</text>
+            <rect x="290" y="206" width="30" height="30" fill="#334155" stroke="#94a3b8"/><text x="305" y="256" fill="#cbd5e1" font-size="9" text-anchor="middle">tube</text>
+            <line x1="290" y1="221" x2="82" y2="221" stroke="#f472b6" stroke-width="3"/><text x="140" y="214" fill="#f9a8d4" font-size="9.5">beam aimed at wall</text>
+            <rect x="420" y="383" width="80" height="14" fill="#38bdf8"/><text x="460" y="414" fill="#7dd3fc" font-size="9.5" text-anchor="middle">lead glass window</text>
+            <rect x="533" y="150" width="14" height="70" fill="#a78bfa"/><text x="600" y="176" fill="#c4b5fd" font-size="9.5">interlocked door</text><text x="600" y="190" fill="#c4b5fd" font-size="9.5">(1 mm Pb)</text>
+            <circle cx="600" cy="110" r="10" fill="#ef4444"/><text x="618" y="114" fill="#f87171" font-size="9.5">red warning light</text>
+            <circle cx="470" cy="320" r="12" fill="#10b981"/><text x="470" y="346" fill="#34d399" font-size="9" text-anchor="middle">operator</text>
+            <rect x="640" y="210" width="220" height="200" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="750" y="232" fill="{_ACCENT_TEXT}" font-size="11.5" font-weight="700" text-anchor="middle">NUMBERS</text>
+            <text x="652" y="256" fill="#e2e8f0" font-size="10">Doors/windows: 23 cm or 1.7 mm Pb</text>
+            <text x="652" y="276" fill="#e2e8f0" font-size="10">Walls: 1 mm Pb or 3 in concrete</text>
+            <text x="652" y="296" fill="#e2e8f0" font-size="10">Lead plywood: 0.25 mm Pb</text>
+            <text x="652" y="316" fill="#e2e8f0" font-size="10">Room: 150 sq ft; CT 25 m2</text>
+            <text x="652" y="336" fill="#e2e8f0" font-size="10">Openings above 6 ft (2 m)</text>
+            <text x="652" y="356" fill="#e2e8f0" font-size="10">Safe light 1.2 m, 15 W</text>
+            <text x="652" y="376" fill="#e2e8f0" font-size="10">Panel cable 2 m; above 125 kV</text>
+            <text x="664" y="394" fill="#e2e8f0" font-size="10">separate control room</text>
+        </svg>''')
+
+
+def _svg_r06_tld_film_badge():
+    quads = [("OPEN", "#e2e8f0"), ("Al", "#cbd5e1"), ("Cd", "#a78bfa"), ("CUPROUS", "#f59e0b"), ("CUPRIC", "#fb923c"), ("LEAD", "#64748b")]
+    parts = [_SVG_OPEN.format(w=900, h=420), _title(900, "FILM BADGE AND THERMOLUMINESCENT DOSIMETER (DMR p93-96)")]
+    parts.append(f'<rect x="24" y="50" width="340" height="350" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/><text x="194" y="74" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">FILM BADGE - 6 WINDOWS</text>')
+    for i, (q, c) in enumerate(quads):
+        x = 60 + (i % 3) * 92
+        y = 100 + (i // 3) * 92
+        parts.append(f'<rect x="{x}" y="{y}" width="80" height="80" fill="#13223e" stroke="{c}" stroke-width="2" rx="6"/><text x="{x + 40}" y="{y + 45}" fill="{c}" font-size="10.5" font-weight="700" text-anchor="middle">{q}</text>')
+    parts.append('<text x="194" y="310" fill="#cbd5e1" font-size="10.5" text-anchor="middle">Dental film; densitometer reads blackening</text><text x="194" y="330" fill="#cbd5e1" font-size="10.5" text-anchor="middle">Open 4 x darker than tin = low energy</text><text x="194" y="350" fill="#fbbf24" font-size="10.5" text-anchor="middle">Accuracy 10-50%; permanent record</text><text x="194" y="370" fill="#cbd5e1" font-size="10.5" text-anchor="middle">Changed every 2 (or 4) weeks</text>')
+    parts.append(f'''<rect x="380" y="50" width="496" height="350" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/>
+            <text x="628" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">TLD PRINCIPLE (CaSO4 Teflon disks)</text>
+            <defs><marker id="a7" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#fbbf24"/></marker></defs>
+            <rect x="410" y="96" width="250" height="40" fill="#1e3a8a" stroke="#60a5fa"/><text x="535" y="121" fill="#e2e8f0" font-size="10.5" text-anchor="middle">conduction band</text>
+            <line x1="450" y1="190" x2="520" y2="190" stroke="#f59e0b" stroke-width="3"/><text x="485" y="182" fill="#fbbf24" font-size="9.5" text-anchor="middle">trap (metastable)</text>
+            <rect x="410" y="240" width="250" height="40" fill="#14532d" stroke="#34d399"/><text x="535" y="265" fill="#e2e8f0" font-size="10.5" text-anchor="middle">filled zone (holes)</text>
+            <path d="M430 240 L430 140" stroke="#60a5fa" stroke-width="2" marker-end="url(#a7)"/><text x="424" y="226" fill="#93c5fd" font-size="9" text-anchor="end">1 X-ray</text>
+            <path d="M440 140 L470 186" stroke="#60a5fa" stroke-width="2" marker-end="url(#a7)"/><text x="436" y="170" fill="#93c5fd" font-size="9" text-anchor="end">2 trapped</text>
+            <path d="M510 186 L560 140" stroke="#ef4444" stroke-width="2" marker-end="url(#a7)"/><text x="580" y="166" fill="#f87171" font-size="9">3 heat 200-300 C</text>
+            <path d="M600 140 L620 238" stroke="#fbbf24" stroke-width="2" marker-end="url(#a7)"/><text x="640" y="200" fill="#fde68a" font-size="9">4 light</text>
+            <text x="410" y="310" fill="#cbd5e1" font-size="10.5">Filters: open, copper, aluminium</text>
+            <text x="410" y="330" fill="#cbd5e1" font-size="10.5">Reader: heater + photomultiplier + electronics</text>
+            <text x="410" y="350" fill="#cbd5e1" font-size="10.5">Fading mostly in first 24 h (glow curve A to B)</text>
+            <text x="410" y="370" fill="#fbbf24" font-size="10.5">Tissue equivalent, reusable; readout destructive</text>
+            <text x="410" y="390" fill="#cbd5e1" font-size="10.5">Worn outside clothes, below apron; every 2 months</text>
+            <rect x="690" y="96" width="170" height="184" fill="#13223e" stroke="#94a3b8" rx="8"/>
+            <text x="775" y="118" fill="#e2e8f0" font-size="10" text-anchor="middle">TLD card (India)</text>
+            <circle cx="730" cy="190" r="18" fill="#f8fafc" stroke="#94a3b8"/><circle cx="775" cy="190" r="18" fill="#f8fafc" stroke="#94a3b8"/><circle cx="820" cy="190" r="18" fill="#f8fafc" stroke="#94a3b8"/>
+            <text x="730" y="230" fill="#cbd5e1" font-size="9" text-anchor="middle">open</text><text x="775" y="230" fill="#cbd5e1" font-size="9" text-anchor="middle">Cu</text><text x="820" y="230" fill="#cbd5e1" font-size="9" text-anchor="middle">Al</text>
+            <text x="775" y="256" fill="#94a3b8" font-size="9" text-anchor="middle">13.2 mm, 0.8 mm, 280 mg</text>
+        </svg>''')
+    return "".join(parts)
+
+
 _REGISTRY = {
+    "rad_r06_alara_dosimetry_units_limits": _svg_r06_units,
+    "rad_r06_operator_patient_protection": _svg_r06_position_distance,
+    "rad_r06_environment_room_layout": _svg_r06_room,
+    "rad_r06_monitoring_dosimeters": _svg_r06_tld_film_badge,
     "rad_r05_mechanisms_direct_indirect": _svg_r05_direct_indirect,
     "rad_r05_somatic_genetic_radiosensitivity": _svg_r05_casarett,
     "rad_r05_tissue_effects_ars_embryo": _svg_r05_oral_sequelae,
@@ -551,6 +680,22 @@ LAYMAN_ANALOGIES = {
     "rad_r02_electromagnetic_radiation_spectrum": {
         "title": "Ripples and Pebbles, and a Spreading Torch",
         "analogy": "Electromagnetic radiation behaves like ripples when you ask about bending and reflection, and like a stream of pebbles (photons) when you ask about energy. A torch beam spreads out as it travels: at twice the distance the same light covers four times the area, so each patch gets a quarter - the inverse square law."
+    },
+    "rad_r06_alara_dosimetry_units_limits": {
+        "title": "Rainfall, Soaking and Damage",
+        "analogy": "Exposure is how much rain falls in the air (roentgen, air kerma); absorbed dose is how much water a particular sponge soaks up (gray); equivalent dose adjusts for how damaging that kind of rain is - hail counts more than drizzle (sievert with WR); effective dose adds up the damage across the whole house, room by room (sievert with WT)."
+    },
+    "rad_r06_operator_patient_protection": {
+        "title": "Standing Out of the Splash Zone",
+        "analogy": "Think of the beam as a hose spraying the patient: the operator stays out of the line of the jet (never in the primary beam), steps well back (6 feet) and stands where the patient's head blocks the splash (90 to 135 degrees). For the patient, a narrower nozzle (collimator), a cleaner jet (filtration) and a faster film mean less water is needed at all."
+    },
+    "rad_r06_environment_room_layout": {
+        "title": "A Firing Range With a Backstop",
+        "analogy": "An X-ray room is planned like a firing range: the thick backstop (primary wall, 35 cm brick) is wherever the gun can point, the side walls only need to stop ricochets (secondary walls, half as thick), the viewing window is placed out of the line of fire, and a red light outside warns that shooting is in progress."
+    },
+    "rad_r06_monitoring_dosimeters": {
+        "title": "A Photograph Versus a Rechargeable Battery",
+        "analogy": "The film badge is a photograph: it darkens with exposure and you can keep it forever, though it is not very precise. The TLD is like a battery that stores the energy it received and gives it all back as light when warmed - accurate and reusable, but once read, the record is gone."
     },
     "rad_r05_mechanisms_direct_indirect": {
         "title": "A Sniper and a Poisoned Well",
@@ -702,5 +847,33 @@ FLASHCARDS = {
         {"q": "Tolerance doses for shielding?", "a": "Cord 45 Gy, temporal lobe 60 Gy, mandible and TMJ 70 Gy (p74)."},
         {"q": "Radiotherapy contraindicated in?", "a": "Osteogenic sarcoma, fibrosarcoma, resistant sarcomas, melanoma (p71-72)."},
         {"q": "Uses of 131I and 32P?", "a": "Thyroid cancer; polycythaemia vera (p72)."}
+    ],
+    "rad_r06_alara_dosimetry_units_limits": [
+        {"q": "ALARA occupational and public limits?", "a": "50 mSv (5 rem) workers; 10 mSv reproductive age and pregnancy; public 1 mSv annual, not over 5 mSv in one year (p76)."},
+        {"q": "1 Gy equals?", "a": "1 joule/kg = 100 rad (p79)."},
+        {"q": "Radiation weighting factors?", "a": "Photons 1; 5 keV neutrons and high energy protons 5; alpha 20 (p79)."},
+        {"q": "MPD and OAD?", "a": "0.05 Sv/year; OAD = 5(N - 18) (p80)."},
+        {"q": "FMX effective dose round D-speed versus rectangular E-speed?", "a": "150 versus 33 microsievert (p78)."}
+    ],
+    "rad_r06_operator_patient_protection": [
+        {"q": "Position-distance rule?", "a": "At least 6 feet, or 90 to 135 degrees to the central ray (p82)."},
+        {"q": "Why lead?", "a": "Higher atomic number, density and linear attenuation coefficient (p81)."},
+        {"q": "Beam diameter at the face?", "a": "Not more than 2 3/4 inch (p84)."},
+        {"q": "Apron and thyroid collar lead?", "a": "1/4 mm and 0.2 mm (p86)."},
+        {"q": "Effect of longer FSFD?", "a": "32 percent reduction in exposed tissue volume (p83)."}
+    ],
+    "rad_r06_environment_room_layout": [
+        {"q": "Primary and scatter wall thickness (room layout)?", "a": "35 cm and 23 cm brick (p96)."},
+        {"q": "Alternative to lead in walls?", "a": "Barium plaster or barium concrete (p87)."},
+        {"q": "Secondary barrier thickness?", "a": "Half the primary wall (p87)."},
+        {"q": "Minimum dental X-ray room?", "a": "150 sq feet (p96)."},
+        {"q": "Control panel in a separate room when?", "a": "Above 125 kV (p97)."}
+    ],
+    "rad_r06_monitoring_dosimeters": [
+        {"q": "Five classes of monitors?", "a": "Electrical, chemical, light, thermoluminescence, heat (p88)."},
+        {"q": "Film badge filters?", "a": "Open, aluminium, cadmium, cuprous, cupric, lead (p94)."},
+        {"q": "Film badge accuracy?", "a": "Only 10 to 50 percent (p94)."},
+        {"q": "TLD reader parts?", "a": "Heater, photomultiplier tube, electronic system (p95)."},
+        {"q": "TLD heating temperature?", "a": "200-300 degrees C (p95)."}
     ],
 }

@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapter 1.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 6.
 """
 
 CHAPTERS = [
@@ -112,6 +112,23 @@ CHAPTERS = [
 | **Organogenesis** | 18-45 days most sensitive | (p71) |
 | **Fractionation** | 180-200 cGy, 5/week, 40-70 Gy | Four R's (p74) |
 | **Tolerance** | Cord 45, temporal lobe 60, mandible/TMJ 70 Gy | (p74) |"""
+            },
+            {
+                "title": "6. Radiology Chapter 6: Protection from Radiation",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **ALARA limits** | Worker 50 mSv; reproductive age/pregnancy 10 mSv; public 1 mSv (5 mSv in one year) | (DMR p76) |
+| **Sources** | Internal 67 percent; food and water 11 percent; medical = largest artificial | (p77) |
+| **Units** | 1 Gy = 100 rad = 1 J/kg; 1 Sv = 100 rem; 1 Ci = 3.7 x 10^10 Bq | Table 6.2 (p78) |
+| **WR** | Photon 1; neutron and proton 5; alpha 20 | (p79) |
+| **Dental rule** | 1 R = 1 rad = 1 rem; head bone 1 R = 3 rad | (p79-80) |
+| **MPD / OAD** | 0.05 Sv/yr; weekly 0.001 Sv; OAD = 5(N - 18) | (p80) |
+| **FMX dose** | 150 microSv (round, D) versus 33 (rectangular, E); panoramic 26 | Table 6.1 (p78) |
+| **Operator** | 6 feet; 90-135 degrees; never hold film | (p82) |
+| **Patient** | E-speed; long FSFD -32 percent; 2 3/4 inch beam; 60 kVp or more; apron 1/4 mm Pb; collar 0.2 mm Pb | (p83-86) |
+| **Room** | Primary wall 35 cm brick; scatter 23 cm; doors and windows 1.7 mm Pb; 150 sq ft | (p96) |
+| **Film badge** | 6 windows; 10-50 percent accuracy; 2 or 4 weeks | (p94) |
+| **TLD** | CaSO4 Teflon disks; 200-300 degrees C; heater, PMT, electronics; 2 months | (p95-96) |"""
             }
         ]
     }

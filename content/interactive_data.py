@@ -70,6 +70,26 @@ CLASSIFICATION_PRESETS = {
             {"name": "Usually Contraindicated", "badge": "Group 4", "hemodynamics": "Resistant | Not of Value", "summary": "Osteogenic sarcoma, fibrosarcoma, other resistant sarcomas, melanoma; gut, prostate, hypernephroma, liver or lung secondaries."}
         ]
     },
+    "rad_r06_alara_dosimetry_units_limits": {
+        "title": "Radiation Quantities and Units (DMR p77-80)",
+        "types": [
+            {"name": "Exposure", "badge": "Air Kerma / Roentgen", "hemodynamics": "Capacity to Ionize Air", "summary": "Kerma (Gy, 1 J/kg) replaced the roentgen, which is measured in air and unsuitable for tissues."},
+            {"name": "Absorbed Dose", "badge": "Gray / Rad", "hemodynamics": "1 Gy = 100 rad", "summary": "Energy absorbed per unit mass; rad = 100 ergs per gram; gray introduced in 1975."},
+            {"name": "Equivalent Dose", "badge": "Sievert / Rem", "hemodynamics": "HT = sum WR x DT", "summary": "Weights absorbed dose by radiation type: photons 1, 5 keV neutrons and high energy protons 5, alpha 20."},
+            {"name": "Effective Dose", "badge": "Sievert", "hemodynamics": "E = sum HT x WT", "summary": "Estimates risk in humans by weighting each organ."},
+            {"name": "Radioactivity", "badge": "Becquerel / Curie", "hemodynamics": "1 Ci = 3.7 x 10^10 Bq", "summary": "Decay rate; one becquerel is one disintegration per second."}
+        ]
+    },
+    "rad_r06_monitoring_dosimeters": {
+        "title": "Radiation Monitoring Devices (DMR p88-96)",
+        "types": [
+            {"name": "Electrical", "badge": "Ionization", "hemodynamics": "Ion Chamber | Thimble | Proportional | Geiger", "summary": "Ionization chambers are the most accurate with direct readout but no permanent record."},
+            {"name": "Chemical", "badge": "Film | Chemical Dosimeter", "hemodynamics": "Film Badge: 6 Windows", "summary": "Film badge gives a permanent record; accuracy only 10 to 50 percent."},
+            {"name": "Light", "badge": "Scintillation | Gerenkov", "hemodynamics": "Photomultiplier", "summary": "Phosphor light proportional to X-rays, amplified to impulses."},
+            {"name": "Thermoluminescence", "badge": "TLD", "hemodynamics": "CaSO4 / LiF | 200-300 degrees C", "summary": "Trapped electrons released by heating emit light proportional to dose; tissue equivalent, reusable, readout destructive."},
+            {"name": "Heat", "badge": "Calorimeter", "hemodynamics": "-", "summary": "Listed as the fifth class of monitoring device."}
+        ]
+    },
     "rad_r03_luminescence_chemical_biological_uses": {
         "title": "Luminescent Materials (DMR p48-49)",
         "types": [
@@ -122,6 +142,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Exposed necrotic bone after an extraction in a mandible irradiated for oral cancer; radiograph shows no periosteal reaction.",
         "diagnosis": "Osteoradionecrosis.",
         "viva_pearl": "Mandible more than maxilla because of its single blood supply (DMR p69)."
+    },
+    {
+        "id": "spot_r06_film_badge",
+        "title": "Clip-on Holder With Six Filter Windows Over a Dental Film",
+        "clue": "Open, aluminium, cadmium, cuprous, cupric and lead windows over a film packet, read by a densitometer.",
+        "diagnosis": "Film badge (personal monitoring device).",
+        "viva_pearl": "Permanent record but only 10 to 50 percent accurate; changed every 2 or 4 weeks (DMR p94)."
+    },
+    {
+        "id": "spot_r06_thyroid_collar",
+        "title": "Lead Collar Around the Neck for a Child's Cephalogram",
+        "clue": "Leaded shield of 0.2 mm lead placed round the neck before a cephalometric exposure in a child.",
+        "diagnosis": "Thyroid collar (leaded thyroid shield).",
+        "viva_pearl": "Recommended because the young thyroid is more sensitive and lies in the primary beam in cephalometry (DMR p67, p86)."
     },
 ]
 
@@ -204,6 +238,22 @@ COMPARISON_PAIRS = [
         "table": [
             ["Osteoradionecrosis", "Hypovascular, hypocellular, hypomineralized bone", "No periosteal reaction"],
             ["Osteomyelitis", "Compared in this chapter only by its radiograph", "Periosteal reaction seen"]
+        ]
+    },
+    {
+        "id": "comp_r06_film_badge_tld",
+        "title": "Film Badge versus TLD (DMR p93-96)",
+        "table": [
+            ["Film badge", "Dental film under 6 filter windows; 10-50 percent accuracy", "Permanent record; changed every 2 or 4 weeks"],
+            ["TLD", "CaSO4 Teflon disks under open, Cu, Al; heated 200-300 degrees C", "Tissue equivalent, reusable; readout destroys record; every 2 months"]
+        ]
+    },
+    {
+        "id": "comp_r06_primary_secondary_barrier",
+        "title": "Primary versus Secondary Barrier (DMR p87, p96)",
+        "table": [
+            ["Primary barrier", "Wherever the beam is fired (wall, floor, ceiling)", "35 cm brick"],
+            ["Secondary barrier", "Against scatter and leakage", "Half the primary; 23 cm brick"]
         ]
     },
 ]
