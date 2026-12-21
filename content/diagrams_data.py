@@ -197,7 +197,102 @@ def _svg_r02_laser():
         </svg>''')
 
 
+# ---------------------------------------------------------------- Chapter 3
+
+def _atom_at(cx, cy, label):
+    return (f'<circle cx="{cx}" cy="{cy}" r="16" fill="#7c2d12" stroke="#f59e0b" stroke-width="1.5"/>'
+            f'<text x="{cx}" y="{cy + 4}" fill="#fde68a" font-size="9" text-anchor="middle">{label}</text>'
+            f'<circle cx="{cx}" cy="{cy}" r="42" fill="none" stroke="#475569" stroke-width="1.4"/>'
+            f'<circle cx="{cx}" cy="{cy}" r="70" fill="none" stroke="#475569" stroke-width="1.4"/>'
+            f'<text x="{cx + 30}" y="{cy - 30}" fill="#93c5fd" font-size="9.5">K</text>'
+            f'<text x="{cx + 50}" y="{cy - 52}" fill="#93c5fd" font-size="9.5">L</text>')
+
+
+def _svg_r03_spectra():
+    parts = [_SVG_OPEN.format(w=900, h=440), _title(900, "BREMSSTRAHLUNG AND CHARACTERISTIC RADIATION AT THE TUNGSTEN TARGET (DMR p43-44)")]
+    parts.append('<defs><marker id="a3" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#e2e8f0"/></marker></defs>')
+    parts.append(f'<rect x="24" y="50" width="280" height="370" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/><text x="164" y="74" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">A. BREMSSTRAHLUNG (braking)</text>')
+    parts.append(_atom_at(170, 220, "W"))
+    parts.append('<path d="M40 150 Q150 190 158 222 Q170 250 120 330" fill="none" stroke="#60a5fa" stroke-width="2.2" marker-end="url(#a3)"/><text x="54" y="140" fill="#93c5fd" font-size="10">incoming e-</text>')
+    parts.append('<path d="M160 236 l80 90" stroke="#f472b6" stroke-width="2.5"/><text x="250" y="344" fill="#f9a8d4" font-size="10" text-anchor="middle">X-ray photon</text>')
+    parts.append('<text x="164" y="378" fill="#cbd5e1" font-size="10" text-anchor="middle">slowed and deflected near nucleus</text><text x="164" y="396" fill="#cbd5e1" font-size="10" text-anchor="middle">wide range of energies = continuous</text>')
+    parts.append(f'<rect x="316" y="50" width="280" height="370" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/><text x="456" y="74" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">B. CHARACTERISTIC (line)</text>')
+    parts.append(_atom_at(456, 220, "W"))
+    parts.append('<path d="M330 160 L410 212" stroke="#60a5fa" stroke-width="2.2" marker-end="url(#a3)"/><text x="350" y="150" fill="#93c5fd" font-size="10">incoming e-</text>')
+    parts.append('<circle cx="414" cy="220" r="5" fill="#ef4444"/><path d="M418 224 L360 320" stroke="#ef4444" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#a3)"/><text x="350" y="336" fill="#f87171" font-size="10">K electron ejected</text>')
+    parts.append('<circle cx="386" cy="220" r="5" fill="#60a5fa"/><path d="M392 220 L408 220" stroke="#34d399" stroke-width="2" marker-end="url(#a3)"/>')
+    parts.append('<path d="M500 190 l70 -60" stroke="#fbbf24" stroke-width="2.5"/><text x="540" y="120" fill="#fde68a" font-size="10" text-anchor="middle">photon = L-K difference</text>')
+    parts.append('<text x="456" y="378" fill="#cbd5e1" font-size="10" text-anchor="middle">electron jumps refill the vacancy</text><text x="456" y="396" fill="#cbd5e1" font-size="10" text-anchor="middle">specific energies of the target</text>')
+    parts.append(f'<rect x="608" y="50" width="268" height="370" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/><text x="742" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">SPECTRUM AT 100 kVp (Fig. 3.1)</text>')
+    parts.append('<line x1="640" y1="360" x2="860" y2="360" stroke="#94a3b8"/><line x1="640" y1="360" x2="640" y2="110" stroke="#94a3b8"/>')
+    parts.append('<path d="M645 358 Q690 170 740 230 Q800 300 850 358" fill="#1d4ed8" fill-opacity="0.35" stroke="#60a5fa" stroke-width="2"/>')
+    parts.append('<line x1="772" y1="358" x2="772" y2="140" stroke="#fbbf24" stroke-width="3"/><line x1="790" y1="358" x2="790" y2="170" stroke="#fbbf24" stroke-width="3"/>')
+    parts.append('<text x="700" y="250" fill="#93c5fd" font-size="10" text-anchor="middle">Bremsstrahlung</text><text x="800" y="130" fill="#fde68a" font-size="10" text-anchor="middle">characteristic</text>')
+    parts.append('<text x="750" y="380" fill="#94a3b8" font-size="10" text-anchor="middle">photon energy (keV)</text><text x="742" y="404" fill="#cbd5e1" font-size="10" text-anchor="middle">vast preponderance of Bremsstrahlung</text>')
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_r03_interactions():
+    parts = [_SVG_OPEN.format(w=900, h=420), _title(900, "INTERACTION OF X-RAYS WITH MATTER (DMR p46-48)")]
+    parts.append('<defs><marker id="a4" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#e2e8f0"/></marker></defs>')
+    panels = [
+        (24, "1. COHERENT (elastic)", "no energy lost; low energy photons", "crystallography; negligible fog"),
+        (318, "2. PHOTOELECTRIC", "all energy to inner electron", "~30% of dental absorption; no scatter"),
+        (612, "3. COMPTON (inelastic)", "outer electron; photon scattered", "longer wavelength; clinical scatter"),
+    ]
+    for x, t, l1, l2 in panels:
+        parts.append(f'<rect x="{x}" y="50" width="282" height="350" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>')
+        parts.append(f'<text x="{x + 141}" y="74" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">{t}</text>')
+        parts.append(_atom_at(x + 160, 210, "atom"))
+        parts.append(f'<text x="{x + 141}" y="356" fill="#cbd5e1" font-size="10" text-anchor="middle">{l1}</text><text x="{x + 141}" y="374" fill="#cbd5e1" font-size="10" text-anchor="middle">{l2}</text>')
+    wave = "q6 -8 12 0 q6 8 12 0 q6 -8 12 0 q6 8 12 0"
+    parts.append(f'<path d="M40 150 {wave}" fill="none" stroke="#f472b6" stroke-width="2"/><path d="M190 180 l80 -70" stroke="#f472b6" stroke-width="2" marker-end="url(#a4)"/><text x="250" y="104" fill="#f9a8d4" font-size="9.5" text-anchor="middle">same energy</text>')
+    parts.append(f'<path d="M334 150 {wave}" fill="none" stroke="#f472b6" stroke-width="2"/><path d="M390 158 L462 206" stroke="#f472b6" stroke-width="2" marker-end="url(#a4)"/>')
+    parts.append('<circle cx="478" cy="210" r="5" fill="#ef4444"/><path d="M482 214 L560 300" stroke="#ef4444" stroke-width="1.8" marker-end="url(#a4)"/><text x="540" y="318" fill="#f87171" font-size="9.5" text-anchor="middle">photoelectron</text>')
+    parts.append('<path d="M470 196 l-50 -70" stroke="#fbbf24" stroke-width="2"/><text x="410" y="118" fill="#fde68a" font-size="9.5" text-anchor="middle">characteristic</text>')
+    parts.append(f'<path d="M628 150 {wave}" fill="none" stroke="#f472b6" stroke-width="2"/><path d="M684 158 L750 144" stroke="#f472b6" stroke-width="2"/>')
+    parts.append('<circle cx="760" cy="142" r="5" fill="#60a5fa"/><path d="M764 146 L840 300" stroke="#60a5fa" stroke-width="1.8" marker-end="url(#a4)"/><text x="830" y="318" fill="#93c5fd" font-size="9.5" text-anchor="middle">recoil electron</text>')
+    parts.append('<path d="M760 136 q10 -10 20 0 q10 10 20 0 q10 -10 20 0 q10 10 20 0" fill="none" stroke="#fb923c" stroke-width="2"/><text x="820" y="114" fill="#fdba74" font-size="9.5" text-anchor="middle">scattered photon</text>')
+    parts.append('<text x="450" y="412" fill="#94a3b8" font-size="10" text-anchor="middle">Pair production (not in the diagnostic range): photon of 1.02 MeV or more near a nucleus gives a positive and a negative electron -&gt; annihilation radiation</text>')
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_r03_bands():
+    return (_SVG_OPEN.format(w=860, h=420) + _title(860, "BAND THEORY OF FLUORESCENCE (DMR p48-49)") + f'''
+            <defs><marker id="a5" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#fbbf24"/></marker></defs>
+            <rect x="24" y="50" width="520" height="350" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <rect x="80" y="80" width="300" height="50" fill="#1e3a8a" stroke="#60a5fa"/><text x="230" y="110" fill="#e2e8f0" font-size="11" text-anchor="middle">CONDUCTION BAND (O to E1) - empty</text>
+            <rect x="80" y="130" width="300" height="110" fill="#0b1329" stroke="#475569" stroke-dasharray="4,3"/><text x="230" y="190" fill="#94a3b8" font-size="11" text-anchor="middle">FORBIDDEN ZONE (E1 to E2)</text>
+            <line x1="150" y1="160" x2="200" y2="160" stroke="#f59e0b" stroke-width="3"/><circle cx="175" cy="160" r="4" fill="#60a5fa"/><text x="175" y="152" fill="#fbbf24" font-size="9.5" text-anchor="middle">electron trap</text>
+            <rect x="80" y="240" width="300" height="60" fill="#14532d" stroke="#34d399"/><text x="230" y="276" fill="#e2e8f0" font-size="11" text-anchor="middle">FILLED BAND (E2 to E3)</text>
+            <circle cx="300" cy="256" r="5" fill="none" stroke="#fff" stroke-width="1.5"/><text x="330" y="260" fill="#e2e8f0" font-size="9.5">hole</text>
+            <rect x="80" y="300" width="300" height="40" fill="#1f2937" stroke="#475569"/><text x="230" y="325" fill="#94a3b8" font-size="10.5" text-anchor="middle">INNER LEVELS (below E3)</text>
+            <path d="M120 262 L120 108" stroke="#60a5fa" stroke-width="2" marker-end="url(#a5)"/><text x="104" y="226" fill="#93c5fd" font-size="9" text-anchor="end">lifted</text>
+            <path d="M190 164 L296 252" stroke="#fbbf24" stroke-width="2" marker-end="url(#a5)"/>
+            <path d="M420 200 q8 -8 16 0 q8 8 16 0 q8 -8 16 0 q8 8 16 0" fill="none" stroke="#34d399" stroke-width="2.5"/><text x="452" y="226" fill="#34d399" font-size="10" text-anchor="middle">visible light</text>
+            <text x="284" y="372" fill="#cbd5e1" font-size="10.5" text-anchor="middle">Trapped electron + hole in filled band = one photon of visible light</text>
+            <rect x="560" y="50" width="276" height="350" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/>
+            <text x="698" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">SIX STEPS</text>
+            <text x="578" y="104" fill="#e2e8f0" font-size="10.5">1 X-ray absorbed, secondary e-</text>
+            <text x="578" y="130" fill="#e2e8f0" font-size="10.5">2 holes in FB, e- lifted to CB</text>
+            <text x="578" y="156" fill="#e2e8f0" font-size="10.5">3 trapped e- fill holes: light</text>
+            <text x="578" y="182" fill="#e2e8f0" font-size="10.5">4 or CB e- fall directly: light</text>
+            <text x="578" y="208" fill="#e2e8f0" font-size="10.5">5 traps refilled from CB</text>
+            <text x="578" y="234" fill="#e2e8f0" font-size="10.5">6 many photons: continuous</text>
+            <line x1="578" y1="256" x2="818" y2="256" stroke="#334155"/>
+            <text x="698" y="282" fill="#93c5fd" font-size="11" font-weight="700" text-anchor="middle">LUMINESCENCE TYPES</text>
+            <text x="578" y="308" fill="#cbd5e1" font-size="10">Phosphorescent: after glow</text>
+            <text x="578" y="330" fill="#cbd5e1" font-size="10">Fluorescent: instant (screens)</text>
+            <text x="578" y="352" fill="#cbd5e1" font-size="10">Thermoluminescent: heated (TLD)</text>
+        </svg>''')
+
+
 _REGISTRY = {
+    "rad_r03_physical_properties_spectra": _svg_r03_spectra,
+    "rad_r03_interactions_with_matter": _svg_r03_interactions,
+    "rad_r03_luminescence_chemical_biological_uses": _svg_r03_bands,
     "rad_r01_discovery_and_pioneers": _svg_r01_timeline,
     "rad_r01_equipment_evolution": _svg_r01_tubes,
     "rad_r02_atomic_structure_ionization": _svg_r02_atom,
@@ -230,6 +325,18 @@ LAYMAN_ANALOGIES = {
     "rad_r02_electromagnetic_radiation_spectrum": {
         "title": "Ripples and Pebbles, and a Spreading Torch",
         "analogy": "Electromagnetic radiation behaves like ripples when you ask about bending and reflection, and like a stream of pebbles (photons) when you ask about energy. A torch beam spreads out as it travels: at twice the distance the same light covers four times the area, so each patch gets a quarter - the inverse square law."
+    },
+    "rad_r03_physical_properties_spectra": {
+        "title": "Cars Braking and Seats Being Refilled",
+        "analogy": "Bremsstrahlung is a car braking hard as it swerves round the nucleus: the harder and sharper the swerve, the more energy flies off, so every value is possible - a continuous spectrum. Characteristic radiation is a passenger thrown from a front-row seat: the seat is refilled from the row behind, and the energy released always equals the fixed gap between those rows."
+    },
+    "rad_r03_interactions_with_matter": {
+        "title": "A Ball Hitting a Room Full of Players",
+        "analogy": "A coherent photon is a ball that bounces off a wall without slowing. A photoelectric photon is a ball caught completely by a goalkeeper (the inner electron), who is knocked off the line. A Compton photon is a ball that clips a loosely standing outfielder, knocks him away and carries on slower in a new direction - and it is those deflected balls that fly into the crowd as scatter."
+    },
+    "rad_r03_luminescence_chemical_biological_uses": {
+        "title": "Glow Stars, Torches and Heat-Activated Ink",
+        "analogy": "A phosphorescent sticker glows on after the lights go out, a fluorescent screen lights up only while the beam is on, and a thermoluminescent badge is like invisible ink that shows its record only when you warm it - which is how a TLD reads the dose it has stored."
     },
     "rad_r02_lasers_in_dentistry": {
         "title": "A Marching Band Instead of a Crowd",
@@ -271,5 +378,26 @@ FLASHCARDS = {
         {"q": "Soft versus hard tissue laser wavelengths?", "a": "800-990 nm versus 2500-3000 nm (p41)."},
         {"q": "Four characteristics of laser light?", "a": "Directional, coherent, single colour, very bright (p41)."},
         {"q": "What is LAUP?", "a": "Laser Assisted Uvula Palatoplasty for sleep apnoea (p41)."}
+    ],
+    "rad_r03_physical_properties_spectra": [
+        {"q": "Define X-rays (DMR).", "a": "Weightless packages of pure energy (photons) without electrical charge travelling in waves along a straight line with a specific frequency and speed (p43)."},
+        {"q": "Four categories of properties?", "a": "Physical, chemical, biological, physiochemical (p43)."},
+        {"q": "Synonyms of continuous spectrum?", "a": "General, Bremsstrahlung or braking radiation (p43)."},
+        {"q": "Factors in attenuation?", "a": "Thickness and atomic number increase it; photon energy decreases it (p45)."},
+        {"q": "Highest and lowest X-ray absorbers in Table 3.1?", "a": "Enamel highest, air lowest (p45)."}
+    ],
+    "rad_r03_interactions_with_matter": [
+        {"q": "Three diagnostic interactions?", "a": "Coherent, photoelectric, Compton (p46)."},
+        {"q": "Photoelectron kinetic energy?", "a": "Photon energy minus binding energy (p46)."},
+        {"q": "Share of photoelectric absorption in dental beam?", "a": "About 30 percent (p46-47)."},
+        {"q": "Compton electron involved?", "a": "Free or loosely bound outer shell electron (p47)."},
+        {"q": "Pair production threshold?", "a": "1.02 MeV or more (p48)."}
+    ],
+    "rad_r03_luminescence_chemical_biological_uses": [
+        {"q": "Three types of luminescent material?", "a": "Phosphorescent, fluorescent, thermoluminescent (p48-49)."},
+        {"q": "Define electron trap.", "a": "Extra energy level in the forbidden zone from impurities and faults (p49)."},
+        {"q": "Five ionization devices?", "a": "Ionization, thimble and condenser chambers, Geiger Muller and scintillation counters (p49)."},
+        {"q": "Somatic versus genetic effect?", "a": "Somatic in the individual, cumulative; genetic - mutations seen in offspring (p50)."},
+        {"q": "Define film contrast.", "a": "The difference between the degrees of density (p50)."}
     ],
 }

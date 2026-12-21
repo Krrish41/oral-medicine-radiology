@@ -32,6 +32,23 @@ CLASSIFICATION_PRESETS = {
             {"name": "Electromagnetic Radiation", "badge": "No Mass", "hemodynamics": "Photons | 3 x 10^8 m/s", "summary": "Wave-like energy with oscillating electric and magnetic fields at right angles; arranged by energy in the electromagnetic spectrum."}
         ]
     },
+    "rad_r03_interactions_with_matter": {
+        "title": "Interactions of X-rays With Matter (DMR p46-48)",
+        "types": [
+            {"name": "Coherent (Elastic) Scattering", "badge": "No Energy Loss", "hemodynamics": "Low Energy Photons | Negligible Fog", "summary": "Bound electrons vibrate and re-emit a photon of the same energy at an angle; used in X-ray crystallography."},
+            {"name": "Photoelectric Effect", "badge": "Total Absorption", "hemodynamics": "Inner Electron | ~30% of Dental Absorption", "summary": "Photon ceases; photoelectron ejected (KE = photon energy - binding energy); characteristic radiation; no scatter but higher patient dose."},
+            {"name": "Compton (Inelastic) Scattering", "badge": "Partial Loss", "hemodynamics": "Outer Electron | Longer Wavelength", "summary": "Photon loses part of its energy to a recoil electron and scatters; escaping photons are the clinical scatter."},
+            {"name": "Pair Production", "badge": "1.02 MeV or More", "hemodynamics": "Positron + Electron | Annihilation", "summary": "Photon near a nucleus becomes a positive and a negative electron; the positron annihilates producing annihilation radiation."}
+        ]
+    },
+    "rad_r03_luminescence_chemical_biological_uses": {
+        "title": "Luminescent Materials (DMR p48-49)",
+        "types": [
+            {"name": "Phosphorescent", "badge": "After Glow", "hemodynamics": "Light Continues After Exposure", "summary": "Used in advertisement hoardings and lighting."},
+            {"name": "Fluorescent", "badge": "Instantaneous", "hemodynamics": "Intensifying Screens | Photofluorography", "summary": "Light emission quickly completed after irradiation; band theory: trapped electrons fill holes in the filled band."},
+            {"name": "Thermoluminescent", "badge": "Heated", "hemodynamics": "TLD Badges | Dosimetry", "summary": "Emit visible light only if heated to a few 100 degrees centigrade."}
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -82,6 +99,22 @@ COMPARISON_PAIRS = [
         "table": [
             ["Wave theory", "Velocity, wavelength, frequency, amplitude; nu = c / lambda", "Explains refraction, reflection, diffraction, interference, polarization"],
             ["Quantum theory", "Photons or quanta; E = h nu = hc / lambda", "Energy inversely proportional to wavelength"]
+        ]
+    },
+    {
+        "id": "comp_r03_brems_characteristic",
+        "title": "Bremsstrahlung versus Characteristic Radiation (DMR p43-44)",
+        "table": [
+            ["Bremsstrahlung", "Electron slowed and deflected near the nucleus", "Continuous spectrum; vast preponderance at 100 kVp"],
+            ["Characteristic", "Inner shell electron displaced; electron jumps", "Line spectrum of specific energies"]
+        ]
+    },
+    {
+        "id": "comp_r03_photoelectric_compton",
+        "title": "Photoelectric versus Compton (DMR p46-48)",
+        "table": [
+            ["Photoelectric", "Bound inner electron; photon ceases", "No scatter; more patient absorption; about 30 percent"],
+            ["Compton", "Outer electron; photon scattered with longer wavelength", "Clinical scatter; recoil electrons damage tissue"]
         ]
     },
 ]

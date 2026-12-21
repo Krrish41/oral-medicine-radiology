@@ -95,6 +95,63 @@
     ]
   },
   {
+    "id": "properties-of-x-rays-definition-classification-physical-properties-spectra-penetration-and-attenuation",
+    "title": "Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation",
+    "category": "Radiology: Physics and Biology",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 6,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/properties-of-x-rays-definition-classification-physical-properties-spectra-penetration-and-attenuation",
+    "order": 6,
+    "tags": [
+      "Radiology: Physics and Biology",
+      "omr",
+      "properties-of-x-rays-definition-classification-physical-properties-spectra-penetration-and-attenuation"
+    ]
+  },
+  {
+    "id": "interaction-of-x-rays-with-matter-coherent-scattering-photoelectric-effect-compton-scattering-and-pair-production",
+    "title": "Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production",
+    "category": "Radiology: Physics and Biology",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 7,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/interaction-of-x-rays-with-matter-coherent-scattering-photoelectric-effect-compton-scattering-and-pair-production",
+    "order": 7,
+    "tags": [
+      "Radiology: Physics and Biology",
+      "omr",
+      "interaction-of-x-rays-with-matter-coherent-scattering-photoelectric-effect-compton-scattering-and-pair-production"
+    ]
+  },
+  {
+    "id": "luminescence-ionization-chemical-biological-and-physiochemical-properties-and-uses-of-x-rays",
+    "title": "Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays",
+    "category": "Radiology: Physics and Biology",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 8,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/luminescence-ionization-chemical-biological-and-physiochemical-properties-and-uses-of-x-rays",
+    "order": 8,
+    "tags": [
+      "Radiology: Physics and Biology",
+      "omr",
+      "luminescence-ionization-chemical-biological-and-physiochemical-properties-and-uses-of-x-rays"
+    ]
+  },
+  {
     "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
     "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
     "category": "Rapid Revision & Cheat Sheet",
@@ -103,10 +160,10 @@
     "portal": "omr",
     "portalName": "Oral Medicine and Radiology Pro",
     "paper": "Year IV \u00b7 OMR",
-    "chapter": 6,
+    "chapter": 9,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "order": 6,
+    "order": 9,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omr",

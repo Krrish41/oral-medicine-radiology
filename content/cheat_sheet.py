@@ -58,6 +58,22 @@ CHAPTERS = [
 | **X-ray types** | Grenz 1-2, soft 1-0.5, medium 0.5-0.1, hard 0.1 A | Gamma 0.001 A; cosmic 0.0001 A (p40) |
 | **UV groups** | UVC 200-290, UVB 290-320, UVA 320-380 nm | UVC germicidal (p40) |
 | **Lasers** | Soft tissue 800-990 nm; hard tissue 2500-3000 nm | Er:YAG hard; CO2, argon soft (p41) |"""
+            },
+            {
+                "title": "3. Radiology Chapter 3: Properties of X-rays",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Property categories** | Physical, chemical, biological, physiochemical | (DMR p43) |
+| **Wavelength (Ch 3)** | 10 A to 0.01 A | Ch 2 gives 1-2 A to 0.001 A (p40, p43) |
+| **Cannot** | Be focused, reflected, refracted, deflected | No charge (p43) |
+| **Spectra** | Continuous (Bremsstrahlung) + characteristic (line) | Bremsstrahlung predominates at 100 kVp (p43-44) |
+| **Energy** | E = hc / lambda = 12.4 / lambda | (p45) |
+| **Quality factors** | kV, mA, distance, time, filtration, target | (p45) |
+| **Absorption order** | Air < fat < soft tissue < medullary < cancellous < cortical < dentin/cementum < enamel | Table 3.1 (p45) |
+| **Interactions** | Coherent, photoelectric (~30 percent), Compton; pair production 1.02 MeV | (p46-48) |
+| **Luminescence** | Phosphorescent, fluorescent (screens), thermoluminescent (TLD) | (p48-49) |
+| **Ionization devices** | Ionization, thimble, condenser chambers; GM and scintillation counters | (p49) |
+| **Chemical** | Methylene blue bleached; sodium platinocyanide green to brown; Frickle dosimeter | (p49-50) |"""
             }
         ]
     }
