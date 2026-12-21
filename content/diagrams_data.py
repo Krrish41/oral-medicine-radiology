@@ -647,7 +647,7 @@ def _svg_r11_paralleling():
             <line x1="310" y1="210" x2="420" y2="210" stroke="#f472b6" stroke-width="2" marker-end="url(#a11p)"/>
             <line x1="310" y1="225" x2="420" y2="225" stroke="#f472b6" stroke-width="2.5" marker-end="url(#a11p)"/>
             <line x1="310" y1="240" x2="420" y2="240" stroke="#f472b6" stroke-width="2" marker-end="url(#a11p)"/>
-            <text x="365" y="198" fill="#f9a8d4" font-size="9.5" text-anchor="middle">central ray 90 deg</text>
+            <text x="250" y="192" fill="#f9a8d4" font-size="9.5" text-anchor="middle">central ray 90 deg</text>
             <path d="M372 130 L392 130 L396 260 L384 330 L378 330 L368 260 Z" fill="#e2e8f0" stroke="#94a3b8"/>
             <text x="350" y="120" fill="#e2e8f0" font-size="10">tooth long axis</text>
             <line x1="382" y1="120" x2="382" y2="340" stroke="#fbbf24" stroke-dasharray="5,4"/>
@@ -722,7 +722,7 @@ def _svg_r11_modifications():
             <text x="234" y="376" fill="#e2e8f0" font-size="11" text-anchor="middle">(a x c) / b</text>
             <rect x="460" y="50" width="416" height="350" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/>
             <text x="668" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">LE MASTER (MALAR SHADOW)</text>
-            <path d="M520 110 Q640 90 760 130" fill="none" stroke="#94a3b8" stroke-width="10"/><text x="640" y="104" fill="#cbd5e1" font-size="10" text-anchor="middle">malar (zygomatic) bone</text>
+            <path d="M520 110 Q640 90 760 130" fill="none" stroke="#94a3b8" stroke-width="10"/><text x="640" y="142" fill="#cbd5e1" font-size="10" text-anchor="middle">malar (zygomatic) bone</text>
             <path d="M610 200 L650 200 L646 300 L614 300 Z" fill="#e2e8f0" stroke="#94a3b8"/><text x="630" y="320" fill="#e2e8f0" font-size="9.5" text-anchor="middle">upper molar</text>
             <circle cx="700" cy="250" r="14" fill="#fde68a"/><text x="700" y="282" fill="#fde68a" font-size="9.5" text-anchor="middle">cotton roll</text>
             <line x1="716" y1="180" x2="730" y2="320" stroke="#38bdf8" stroke-width="5"/><text x="742" y="200" fill="#7dd3fc" font-size="9.5">film more parallel</text>
@@ -739,10 +739,10 @@ def _svg_r11_bitewing():
             <path d="M250 100 L310 100 L306 160 L254 160 Z" fill="#e2e8f0" stroke="#94a3b8"/><text x="330" y="124" fill="#e2e8f0" font-size="10">maxillary crown</text>
             <path d="M254 200 L306 200 L310 260 L250 260 Z" fill="#e2e8f0" stroke="#94a3b8"/><text x="330" y="236" fill="#e2e8f0" font-size="10">mandibular crown</text>
             <rect x="236" y="90" width="8" height="180" fill="#38bdf8"/><text x="200" y="290" fill="#7dd3fc" font-size="10" text-anchor="middle">film (lingual)</text>
-            <rect x="244" y="174" width="70" height="12" fill="#fbbf24"/><text x="330" y="184" fill="#fde68a" font-size="10">bite tab (white side)</text>
+            <rect x="244" y="174" width="70" height="12" fill="#fbbf24"/><text x="330" y="204" fill="#fde68a" font-size="10">bite tab (white side)</text>
             <line x1="420" y1="110" x2="320" y2="176" stroke="#f472b6" stroke-width="3" marker-end="url(#a11w)"/>
             <text x="380" y="96" fill="#f9a8d4" font-size="10.5">+10 deg</text>
-            <line x1="330" y1="180" x2="440" y2="180" stroke="#64748b" stroke-dasharray="4,4"/><text x="400" y="200" fill="#94a3b8" font-size="9.5">occlusal plane</text>
+            <line x1="330" y1="180" x2="396" y2="180" stroke="#64748b" stroke-dasharray="4,4"/><text x="400" y="184" fill="#94a3b8" font-size="9.5">occlusal plane</text>
             <text x="44" y="330" fill="#cbd5e1" font-size="10">+10 compensates for the bend of the upper</text>
             <text x="44" y="348" fill="#cbd5e1" font-size="10">film and the tilt of the maxillary teeth</text>
             <text x="44" y="376" fill="#fbbf24" font-size="10">Ray through the contacts, perpendicular to arch</text>
@@ -864,7 +864,7 @@ def _svg_r12_sinus():
             <text x="234" y="74" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">0 AND 30 DEGREE OM</text>
             <rect x="360" y="90" width="10" height="260" fill="#38bdf8"/><text x="365" y="370" fill="#7dd3fc" font-size="10" text-anchor="middle">cassette</text>
             <ellipse cx="250" cy="220" rx="100" ry="80" fill="#13223e" stroke="#94a3b8" transform="rotate(-45 250 220)"/>
-            <text x="250" y="224" fill="#cbd5e1" font-size="10" text-anchor="middle">head tipped back</text>
+            <text x="250" y="266" fill="#cbd5e1" font-size="10" text-anchor="middle">head tipped back</text>
             <line x1="180" y1="290" x2="340" y2="130" stroke="#fbbf24" stroke-dasharray="6,4"/><text x="150" y="306" fill="#fde68a" font-size="9.5">baseline 45 deg to film</text>
             <line x1="60" y1="200" x2="350" y2="200" stroke="#f472b6" stroke-width="2.5" marker-end="url(#a12s)"/><text x="60" y="190" fill="#f9a8d4" font-size="10">0 deg: horizontal through occiput</text>
             <line x1="60" y1="110" x2="350" y2="250" stroke="#a78bfa" stroke-width="2" marker-end="url(#a12s)"/><text x="60" y="100" fill="#c4b5fd" font-size="10">30 deg OM: down through lower orbit</text>
@@ -892,7 +892,8 @@ def _svg_r12_lateral_oblique():
             <rect x="372" y="150" width="10" height="170" fill="#38bdf8"/><text x="408" y="140" fill="#7dd3fc" font-size="10">cassette on cheek</text>
             <rect x="80" y="320" width="56" height="34" fill="#334155" stroke="#94a3b8"/><text x="108" y="372" fill="#e2e8f0" font-size="9.5" text-anchor="middle">tube</text>
             <line x1="136" y1="330" x2="370" y2="236" stroke="#f472b6" stroke-width="2.5" marker-end="url(#a12l)"/>
-            <text x="150" y="268" fill="#f9a8d4" font-size="9.5">key hole between spine and ramus</text>
+            <text x="44" y="150" fill="#f9a8d4" font-size="9.5">Via the key hole</text>
+            <text x="44" y="164" fill="#f9a8d4" font-size="9.5">(spine-ramus gap)</text>
             <text x="44" y="110" fill="#cbd5e1" font-size="10">Ray from 2 cm below the</text>
             <text x="44" y="126" fill="#cbd5e1" font-size="10">opposite angle, -10 to -15 up</text>
             <rect x="510" y="50" width="346" height="350" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/>
@@ -976,17 +977,18 @@ def _svg_r12_ceph():
 def _svg_r13_principle():
     return (_SVG_OPEN.format(w=900, h=440) + _title(900, "PANORAMIC PRINCIPLE, FOCAL TROUGH AND ROTATION CENTERS (DMR p252-255)") + _arrow_def("a13p", "#f472b6") + f'''
             <rect x="24" y="50" width="520" height="370" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
-            <path d="M150 330 Q150 130 284 120 Q418 130 418 330" fill="none" stroke="#3b82f6" stroke-width="44" stroke-opacity="0.25"/>
-            <path d="M150 330 Q150 130 284 120 Q418 130 418 330" fill="none" stroke="#3b82f6" stroke-width="18" stroke-opacity="0.35"/>
-            <path d="M160 330 Q160 142 284 134 Q408 142 408 330" fill="none" stroke="#e2e8f0" stroke-width="3"/>
-            <text x="284" y="104" fill="{_ACCENT_TEXT}" font-size="10" text-anchor="middle">focal trough: narrow anteriorly</text>
-            <text x="110" y="360" fill="{_ACCENT_TEXT}" font-size="10">wide posteriorly</text>
-            <circle cx="230" cy="290" r="6" fill="#fbbf24"/><circle cx="338" cy="290" r="6" fill="#fbbf24"/><circle cx="284" cy="200" r="6" fill="#fbbf24"/>
+            <path d="M110 350 Q110 112 284 108 Q458 112 458 350 L398 350 Q398 136 284 132 Q170 136 170 350 Z" fill="#3b82f6" fill-opacity="0.28" stroke="#3b82f6" stroke-opacity="0.6"/>
+            <path d="M140 350 Q140 124 284 120 Q428 124 428 350" fill="none" stroke="#e2e8f0" stroke-width="3"/>
+            <text x="40" y="104" fill="{_ACCENT_TEXT}" font-size="10">focal trough:</text>
+            <text x="40" y="118" fill="{_ACCENT_TEXT}" font-size="10">narrow anteriorly</text>
+            <text x="40" y="372" fill="{_ACCENT_TEXT}" font-size="10">wide posteriorly</text>
+            <text x="470" y="200" fill="#e2e8f0" font-size="9.5">arch</text>
+            <circle cx="232" cy="292" r="6" fill="#fbbf24"/><circle cx="336" cy="292" r="6" fill="#fbbf24"/><circle cx="284" cy="206" r="6" fill="#fbbf24"/>
             <text x="284" y="262" fill="#fde68a" font-size="9.5" text-anchor="middle">3 rotation centers</text>
-            <rect x="254" y="384" width="60" height="26" fill="#334155" stroke="#94a3b8"/><text x="284" y="401" fill="#e2e8f0" font-size="9" text-anchor="middle">tube (behind)</text>
-            <rect x="214" y="64" width="140" height="10" fill="#38bdf8"/><text x="284" y="90" fill="#7dd3fc" font-size="9.5" text-anchor="middle">film (in front), moves opposite</text>
-            <line x1="284" y1="384" x2="284" y2="80" stroke="#f472b6" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#a13p)"/>
-            <text x="300" y="370" fill="#f9a8d4" font-size="9.5">slit beam, slightly upward</text>
+            <rect x="254" y="386" width="60" height="26" fill="#334155" stroke="#94a3b8"/><text x="284" y="403" fill="#e2e8f0" font-size="9" text-anchor="middle">tube (behind)</text>
+            <rect x="214" y="58" width="140" height="10" fill="#38bdf8"/><text x="364" y="68" fill="#7dd3fc" font-size="9.5">film (in front),</text><text x="364" y="82" fill="#7dd3fc" font-size="9.5">moves opposite</text>
+            <line x1="284" y1="386" x2="284" y2="74" stroke="#f472b6" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#a13p)"/>
+            <text x="296" y="374" fill="#f9a8d4" font-size="9.5">slit beam, slightly upward</text>
             <rect x="560" y="50" width="316" height="370" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/>
             <text x="718" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">ROTATION CENTERS</text>
             <text x="574" y="100" fill="#e2e8f0" font-size="10.5">Stationary: split image</text>
