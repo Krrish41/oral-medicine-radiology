@@ -1,7 +1,89 @@
 # -*- coding: utf-8 -*-
-"""Interactive classification presets, spotters, and rubrics for Oral Medicine and Radiology Pro."""
+"""Interactive classification presets, spotters, comparison pairs and exam rubric for Oral Medicine and Radiology Pro."""
 
-CLASSIFICATION_PRESETS = {}
-SPOTTER_HOTSPOTS = {}
-COMPARISON_PAIRS = []
-EXAM_RUBRIC_CRITERIA = []
+CLASSIFICATION_PRESETS = {
+    "rad_r01_discovery_and_pioneers": {
+        "title": "Pioneers of Dental Radiology Explorer (DMR p18-28)",
+        "types": [
+            {"name": "W.C. Roentgen (1895)", "badge": "Discovery", "hemodynamics": "Crooke's Tube | Barium Platinocyanide", "summary": "Discovered X-rays; first radiograph of his wife's hand exposed 15 minutes; first Nobel Prize in Physics 1901."},
+            {"name": "Otto Walkhoff (1896)", "badge": "First Dental Radiograph", "hemodynamics": "25 Minutes | Glass Plate in Rubber Dam", "summary": "Took the first dental radiograph within 14 days of the announcement; it was the first bite-wing image."},
+            {"name": "C. Edmund Kells (1896)", "badge": "Father of Dental Radiology", "hemodynamics": "Live Patient | Right-Angle Technique", "summary": "First intraoral radiograph on a live person in the US; first advocate of paralleling; first to use radiographs in root canal therapy (1899)."},
+            {"name": "W.H. Rollins (1896-1903)", "badge": "Father of Radiation Protection", "hemodynamics": "Collimator | Filtration | Three Precautions", "summary": "Guinea pig experiments (1901) proved X-rays themselves cause harm; leaded glasses, leaded housing, irradiate only area of interest."},
+            {"name": "Price, Raper, McCormack, Fitzgerald", "badge": "Techniques", "hemodynamics": "Bisecting | Bite-wing | Paralleling | Long Cone", "summary": "Price 1904 bisecting angle; Raper first textbook and bite-wing; McCormack long distance paralleling 1920; Fitzgerald long cone 16-20 inch, 80-100 kVp."}
+        ]
+    },
+    "rad_r01_equipment_evolution": {
+        "title": "Evolution of the X-ray Tube (DMR p22-25)",
+        "types": [
+            {"name": "Gas Tube", "badge": "Incomplete Vacuum", "hemodynamics": "Residual Gas | 'Cranky' When Vacuum High", "summary": "Gas molecules supplied electrons; as vacuum rose no X-rays were produced; heated with an alcohol lamp."},
+            {"name": "Regulator Tubes", "badge": "1896-1914", "hemodynamics": "Caustic Potash | Potassium Carbonate | Palladium", "summary": "Queen and Company accessory bulb (1896), Sayew (1897), asbestos (1914), osmosis regulator with palladium."},
+            {"name": "Lilienfeld Tube (1911)", "badge": "Cold Cathode", "hemodynamics": "Field Current | Pointed Cathode", "summary": "Electrons extracted by high potential; Lilienfeld effect on a curved cathode; tube current limited."},
+            {"name": "Coolidge Tube (1913)", "badge": "Hot Cathode", "hemodynamics": "Tungsten Filament | Copper-Backed Target", "summary": "Flexible quality and quantity, stability, smaller size, longer life, direct transformer operation."},
+            {"name": "Victor CDX (1918-1919)", "badge": "Shockproof", "hemodynamics": "Oil Filled Grounded Housing", "summary": "Insulator, coolant and radiation shield in one; eliminated electrical and fire hazard."}
+        ]
+    },
+}
+
+SPOTTER_HOTSPOTS = [
+    {
+        "id": "spot_r01_benoist",
+        "title": "Silver Disk Ringed by an Aluminium Step Wedge",
+        "clue": "A device with a central silver disk and a circular aluminium wedge 1 to 12 mm thick, radiographed to judge a tube.",
+        "diagnosis": "Benoist radiochromatometer (penetrometer).",
+        "viva_pearl": "First penetrometer; measured only the maximum penetrating power of the beam (DMR p23)."
+    },
+    {
+        "id": "spot_r01_coolidge",
+        "title": "Tube With a Heated Tungsten Coil",
+        "clue": "High vacuum tube whose electrons come from a heated tungsten coil and whose target is tungsten backed by copper.",
+        "diagnosis": "Coolidge hot cathode tube (1913).",
+        "viva_pearl": "Ushered in the golden age of radiology (DMR p24)."
+    },
+]
+
+COMPARISON_PAIRS = [
+    {
+        "id": "comp_r01_make_break",
+        "title": "Make Current versus Break Current (DMR p22-23)",
+        "table": [
+            ["Make current", "Induced while current builds in the primary coil", "Low voltage, wrong direction (inverse); not useful"],
+            ["Break current", "Induced when the interrupter opens the primary circuit and the field collapses", "Very high voltage; used to excite the tube"]
+        ]
+    },
+    {
+        "id": "comp_r01_gas_coolidge",
+        "title": "Gas Tube versus Coolidge Tube (DMR p24)",
+        "table": [
+            ["Gas tube", "Residual gas as electron source", "Unstable, 'cranky', tested before each use"],
+            ["Coolidge tube", "Heated tungsten filament", "Stable, controllable, smaller, longer life"]
+        ]
+    },
+]
+
+EXAM_RUBRIC_CRITERIA = [
+    {
+        "section": "1. Definitions & Physics Principles",
+        "weight": "2 Marks",
+        "criteria": "Exact DMR Reference wording with page citation for definitions, units and laws."
+    },
+    {
+        "section": "2. Classification & Equipment",
+        "weight": "3 Marks",
+        "criteria": "Every type named and described; tube, film and exposure parameters stated exactly (kVp, mA, time, distance)."
+    },
+    {
+        "section": "3. Mechanism, Interactions & Biological Effects",
+        "weight": "4 Marks",
+        "criteria": "Stepwise mechanism with numbers; radiation biology and protection limits quoted with the page."
+    },
+    {
+        "section": "4. Comparison Tables",
+        "weight": "3 Marks",
+        "criteria": "Differentiate-between tables such as gas versus Coolidge tube, direct versus indirect effect, stochastic versus deterministic."
+    },
+    {
+        "section": "5. Diagrams & Viva Numbers",
+        "weight": "3 Marks",
+        "criteria": "Labelled must-draw diagrams (tube, spectrum, interactions, survival curve, barrier geometry) and exact numbers."
+    },
+]

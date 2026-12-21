@@ -1,1 +1,59 @@
-[]
+[
+  {
+    "id": "discovery-of-x-rays-and-the-pioneers-of-dental-radiology",
+    "title": "Discovery of X-rays and the Pioneers of Dental Radiology",
+    "category": "Radiology: Physics and Biology",
+    "readMinutes": 18,
+    "readingTime": "18 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 1,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/discovery-of-x-rays-and-the-pioneers-of-dental-radiology",
+    "order": 1,
+    "tags": [
+      "Radiology: Physics and Biology",
+      "omr",
+      "discovery-of-x-rays-and-the-pioneers-of-dental-radiology"
+    ]
+  },
+  {
+    "id": "evolution-of-x-ray-equipment-films-darkroom-panoramic-radiography-ct-and-mri",
+    "title": "Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI",
+    "category": "Radiology: Physics and Biology",
+    "readMinutes": 15,
+    "readingTime": "15 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 2,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/evolution-of-x-ray-equipment-films-darkroom-panoramic-radiography-ct-and-mri",
+    "order": 2,
+    "tags": [
+      "Radiology: Physics and Biology",
+      "omr",
+      "evolution-of-x-ray-equipment-films-darkroom-panoramic-radiography-ct-and-mri"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
+    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 3,
+    "type": "cheat-sheet",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
+    "order": 3,
+    "tags": [
+      "Rapid Revision & Cheat Sheet",
+      "omr",
+      "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology"
+    ]
+  }
+]
