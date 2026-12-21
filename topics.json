@@ -475,18 +475,113 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 9,
-    "readingTime": "9 min read",
+    "id": "extraoral-radiography-indications-drawbacks-landmarks-parameters-equipment-and-classification-of-views",
+    "title": "Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views",
+    "category": "Radiology: Techniques",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "omr",
     "portalName": "Oral Medicine and Radiology Pro",
     "paper": "Year IV \u00b7 OMR",
     "chapter": 26,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/extraoral-radiography-indications-drawbacks-landmarks-parameters-equipment-and-classification-of-views",
+    "order": 26,
+    "tags": [
+      "Radiology: Techniques",
+      "omr",
+      "extraoral-radiography-indications-drawbacks-landmarks-parameters-equipment-and-classification-of-views"
+    ]
+  },
+  {
+    "id": "projections-for-the-paranasal-and-maxillary-sinuses-granger-caldwell-occipitomental-bregma-menton-water-s",
+    "title": "Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)",
+    "category": "Radiology: Techniques",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 27,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/projections-for-the-paranasal-and-maxillary-sinuses-granger-caldwell-occipitomental-bregma-menton-water-s",
+    "order": 27,
+    "tags": [
+      "Radiology: Techniques",
+      "omr",
+      "projections-for-the-paranasal-and-maxillary-sinuses-granger-caldwell-occipitomental-bregma-menton-water-s"
+    ]
+  },
+  {
+    "id": "projections-for-the-mandible-pa-rotated-pa-lateral-oblique",
+    "title": "Projections for the Mandible (PA, Rotated PA, Lateral Oblique)",
+    "category": "Radiology: Techniques",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 28,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/projections-for-the-mandible-pa-rotated-pa-lateral-oblique",
+    "order": 28,
+    "tags": [
+      "Radiology: Techniques",
+      "omr",
+      "projections-for-the-mandible-pa-rotated-pa-lateral-oblique"
+    ]
+  },
+  {
+    "id": "base-of-skull-zygomatic-arch-and-tmj-projections-submentovertex-jug-handle-transcranial-transpharyngeal-transorbital-reverse-towne-s",
+    "title": "Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)",
+    "category": "Radiology: Techniques",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 29,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/base-of-skull-zygomatic-arch-and-tmj-projections-submentovertex-jug-handle-transcranial-transpharyngeal-transorbital-reverse-towne-s",
+    "order": 29,
+    "tags": [
+      "Radiology: Techniques",
+      "omr",
+      "base-of-skull-zygomatic-arch-and-tmj-projections-submentovertex-jug-handle-transcranial-transpharyngeal-transorbital-reverse-towne-s"
+    ]
+  },
+  {
+    "id": "skull-projections-lateral-cephalogram-true-lateral-pa-cephalogram-pa-skull-and-towne-s",
+    "title": "Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's",
+    "category": "Radiology: Techniques",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 30,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/skull-projections-lateral-cephalogram-true-lateral-pa-cephalogram-pa-skull-and-towne-s",
+    "order": 30,
+    "tags": [
+      "Radiology: Techniques",
+      "omr",
+      "skull-projections-lateral-cephalogram-true-lateral-pa-cephalogram-pa-skull-and-towne-s"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
+    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 11,
+    "readingTime": "11 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 31,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "order": 26,
+    "order": 31,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omr",

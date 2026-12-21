@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 6 and 11.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 6, 11 and 12.
 """
 
 CHAPTERS = [
@@ -147,6 +147,25 @@ CHAPTERS = [
 | **Occlusal (max)** | Cross-sectional +65 bridge of nose; anterior +45 tip of nose; lateral +60 | Vertex 90 degrees, about 1 s (p210-213) |
 | **Occlusal (mand)** | Cross-sectional 90, 3 cm below chin; anterior -55 tip of chin | Wharton's duct -20 aimed at tip of nose (p214-218) |
 | **Localization** | Clark's rule (SLOB); right angle; stereoscopy | Stereo tube shift 10 percent of focal-film distance (p219-222) |"""
+            },
+            {
+                "title": "8. Radiology Chapter 12: Extraoral Radiographic Techniques",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Drawbacks** | Magnification, poor detail (screens), low contrast (scatter) | Immobilize: bands, clamps, craniostat (DMR p224) |
+| **Base lines** | Orbitomeatal = canthomeatal = radiological base line; Frankfort differs | (p224-225) |
+| **FFD** | Skull about 3 feet (90 cm); ceph 5-6 feet (150-180 cm) | No effect on contrast (p225) |
+| **Apron** | Double sided, low at the back; no thyroid collar | (p226) |
+| **Caldwell** | 23 degrees to canthomeatal line; 3 cm above EOP to glabella | Petrous ridge in lower third of orbit (p228) |
+| **OM views** | Nose and chin touch, baseline 45; 0 degree horizontal; 30 degree OM down through lower orbit | Middle third fractures (p229-230) |
+| **Water's** | Chin only; canthomeatal 37; vertex to acanthion | Mouth open = sphenoid; Water's 1915, Mahoney 1930 (p232) |
+| **Sinus exposure** | 70-80 kVp, 60-50 mA, 1.6 s, Bucky | (p227-232) |
+| **PA / rotated PA mandible** | Ray through spine at angles; rotated 10 degrees to the side | Parotid stones, submasseteric infection (p234-235) |
+| **Lateral oblique** | 2 cm below opposite angle, -10 to -15; rotations 30 / 10-15 / 5 | Intraoral machine 65-70 kVp, 7-10 mA, 0.8 s (p236-238) |
+| **SMV / jug handle** | Vertex touches, baseline parallel; 50 kVp, 0.4 s; jug handle one-third time | (p239-240) |
+| **TMJ** | Transcranial lateral (+20 to +25); transpharyngeal medial; transorbital anterior; reverse Towne's posterior (-30) | Lindblom, Grewcock, Gill; McQueen Dell; Zimmer; Parma (p241-244) |
+| **Ceph** | Porion, 60 inches, ear rods; 84 kVp, 13 mAs, 1.6 s | PA ceph: nose only, 10 degrees (p245-247) |
+| **Towne's** | 30 degrees to the canthomeatal line; AP | Occiput, condylar necks (p249) |"""
             }
         ]
     }

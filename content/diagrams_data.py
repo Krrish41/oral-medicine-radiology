@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, intuitive analogies, and active-recall flashcards
 for Oral Medicine and Radiology Pro. Zero textbook images, radiographs or Unicode emojis.
-Coverage: Part B Radiology, DMR Reference Chapters 1 to 6 and 11.
+Coverage: Part B Radiology, DMR Reference Chapters 1 to 6, 11 and 12.
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -812,7 +812,171 @@ def _svg_r11_slob():
         </svg>''')
 
 
+# ---------------------------------------------------------------- Chapter 12
+
+def _head_profile(x, y):
+    """Simple right-facing head profile outline at offset (x, y)."""
+    return (f'<path d="M{x + 40} {y + 200} Q{x - 10} {y + 100} {x + 60} {y + 30} Q{x + 150} {y - 20} {x + 230} {y + 40} '
+            f'L{x + 236} {y + 90} L{x + 262} {y + 128} L{x + 240} {y + 136} L{x + 244} {y + 170} L{x + 232} {y + 180} '
+            f'L{x + 236} {y + 214} Q{x + 200} {y + 236} {x + 150} {y + 224} L{x + 110} {y + 270}" fill="#13223e" stroke="#94a3b8" stroke-width="1.5"/>'
+            f'<ellipse cx="{x + 200}" cy="{y + 92}" rx="9" ry="5" fill="#e2e8f0"/>'
+            f'<ellipse cx="{x + 92}" cy="{y + 112}" rx="12" ry="18" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>')
+
+
+def _svg_r12_baselines():
+    hx, hy = 70, 80
+    return (_SVG_OPEN.format(w=880, h=420) + _title(880, "EXTRAORAL POSITIONING LINES (DMR p224-225, Fig. 12.1)") + f'''
+            <rect x="24" y="50" width="500" height="350" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            {_head_profile(hx, hy)}
+            <line x1="{hx + 92}" y1="{hy + 104}" x2="{hx + 250}" y2="{hy + 50}" stroke="#a78bfa" stroke-width="2"/>
+            <line x1="{hx + 92}" y1="{hy + 108}" x2="{hx + 212}" y2="{hy + 92}" stroke="#f472b6" stroke-width="2.5"/>
+            <line x1="{hx + 92}" y1="{hy + 118}" x2="{hx + 212}" y2="{hy + 104}" stroke="#fbbf24" stroke-width="2" stroke-dasharray="6,4"/>
+            <line x1="{hx + 92}" y1="{hy + 128}" x2="{hx + 230}" y2="{hy + 128}" stroke="#34d399" stroke-width="2"/>
+            <line x1="{hx + 92}" y1="{hy + 130}" x2="{hx + 250}" y2="{hy + 156}" stroke="#38bdf8" stroke-width="2"/>
+            <text x="{hx + 92}" y="{hy + 152}" fill="#cbd5e1" font-size="9.5" text-anchor="middle">ear (meatus)</text>
+            <text x="350" y="110" fill="#c4b5fd" font-size="10">1 glabellomeatal</text>
+            <text x="350" y="176" fill="#f9a8d4" font-size="10">2 orbitomeatal (base line)</text>
+            <text x="350" y="194" fill="#fde68a" font-size="10">Frankfort horizontal</text>
+            <text x="350" y="212" fill="#34d399" font-size="10">3 inframeatal</text>
+            <text x="350" y="240" fill="#7dd3fc" font-size="10">4 acanthomeatal</text>
+            <rect x="540" y="50" width="316" height="350" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/>
+            <text x="698" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">DEFINITIONS</text>
+            <text x="554" y="100" fill="#e2e8f0" font-size="10">Orbitomeatal: outer canthus to tragus;</text>
+            <text x="554" y="116" fill="#e2e8f0" font-size="10">the radiological base line</text>
+            <text x="554" y="140" fill="#e2e8f0" font-size="10">Frankfort: lowest infraorbital margin to</text>
+            <text x="554" y="156" fill="#e2e8f0" font-size="10">top of external auditory meatus</text>
+            <text x="554" y="180" fill="#e2e8f0" font-size="10">Midsagittal: parallel to cassette in</text>
+            <text x="554" y="196" fill="#e2e8f0" font-size="10">laterals, 90 deg in PA and AP</text>
+            <line x1="554" y1="212" x2="842" y2="212" stroke="#334155"/>
+            <text x="698" y="236" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">PARAMETERS</text>
+            <text x="554" y="260" fill="#e2e8f0" font-size="10">FFD skull about 3 ft (90 cm)</text>
+            <text x="554" y="280" fill="#e2e8f0" font-size="10">FFD ceph 5-6 ft (150-180 cm)</text>
+            <text x="554" y="300" fill="#e2e8f0" font-size="10">FFD does not change contrast</text>
+            <text x="554" y="320" fill="#e2e8f0" font-size="10">Film between two intensifying screens</text>
+            <text x="554" y="348" fill="#fbbf24" font-size="10">Double sided apron; NO thyroid collar</text>
+            <text x="554" y="372" fill="#cbd5e1" font-size="10">Immobilize: bands, clamps, craniostat</text>
+        </svg>''')
+
+
+def _svg_r12_sinus():
+    return (_SVG_OPEN.format(w=900, h=420) + _title(900, "OCCIPITOMENTAL AND PA WATER'S POSITIONING (DMR p229-232)") + _arrow_def("a12s", "#f472b6") + f'''
+            <rect x="24" y="50" width="420" height="350" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="234" y="74" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">0 AND 30 DEGREE OM</text>
+            <rect x="360" y="90" width="10" height="260" fill="#38bdf8"/><text x="365" y="370" fill="#7dd3fc" font-size="10" text-anchor="middle">cassette</text>
+            <ellipse cx="250" cy="220" rx="100" ry="80" fill="#13223e" stroke="#94a3b8" transform="rotate(-45 250 220)"/>
+            <text x="250" y="224" fill="#cbd5e1" font-size="10" text-anchor="middle">head tipped back</text>
+            <line x1="180" y1="290" x2="340" y2="130" stroke="#fbbf24" stroke-dasharray="6,4"/><text x="150" y="306" fill="#fde68a" font-size="9.5">baseline 45 deg to film</text>
+            <line x1="60" y1="200" x2="350" y2="200" stroke="#f472b6" stroke-width="2.5" marker-end="url(#a12s)"/><text x="60" y="190" fill="#f9a8d4" font-size="10">0 deg: horizontal through occiput</text>
+            <line x1="60" y1="110" x2="350" y2="250" stroke="#a78bfa" stroke-width="2" marker-end="url(#a12s)"/><text x="60" y="100" fill="#c4b5fd" font-size="10">30 deg OM: down through lower orbit</text>
+            <text x="44" y="384" fill="#cbd5e1" font-size="10">Nose and chin touch; middle third fractures</text>
+            <rect x="460" y="50" width="416" height="350" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/>
+            <text x="668" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">PA WATER'S</text>
+            <rect x="800" y="90" width="10" height="260" fill="#38bdf8"/>
+            <ellipse cx="700" cy="220" rx="96" ry="80" fill="#13223e" stroke="#94a3b8" transform="rotate(-37 700 220)"/>
+            <text x="700" y="224" fill="#cbd5e1" font-size="10" text-anchor="middle">only chin touches</text>
+            <line x1="620" y1="300" x2="790" y2="172" stroke="#fbbf24" stroke-dasharray="6,4"/><text x="560" y="318" fill="#fde68a" font-size="9.5">canthomeatal 37 deg to film</text>
+            <line x1="500" y1="200" x2="790" y2="200" stroke="#f472b6" stroke-width="2.5" marker-end="url(#a12s)"/><text x="500" y="190" fill="#f9a8d4" font-size="10">vertex to acanthion, 90 to film</text>
+            <text x="476" y="350" fill="#cbd5e1" font-size="10">Mouth open: sphenoid sinus on palate</text>
+            <text x="476" y="368" fill="#cbd5e1" font-size="10">Under extended: petrous over lower antrum</text>
+            <text x="476" y="386" fill="#fbbf24" font-size="10">70-80 kVp, 60-50 mA, 1.6 s, Bucky grid</text>
+        </svg>''')
+
+
+def _svg_r12_lateral_oblique():
+    return (_SVG_OPEN.format(w=880, h=420) + _title(880, "LATERAL OBLIQUE OF THE MANDIBLE (DMR p236-238)") + _arrow_def("a12l", "#f472b6") + f'''
+            <rect x="24" y="50" width="470" height="350" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="259" y="74" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">VIEW FROM ABOVE</text>
+            <path d="M160 300 Q150 150 260 120 Q370 150 360 300" fill="none" stroke="#e2e8f0" stroke-width="6"/>
+            <text x="260" y="150" fill="#cbd5e1" font-size="10" text-anchor="middle">mandible (protruded)</text>
+            <rect x="236" y="300" width="48" height="40" fill="#334155" stroke="#94a3b8" rx="4"/><text x="260" y="356" fill="#cbd5e1" font-size="9.5" text-anchor="middle">cervical spine</text>
+            <rect x="372" y="150" width="10" height="170" fill="#38bdf8"/><text x="408" y="140" fill="#7dd3fc" font-size="10">cassette on cheek</text>
+            <rect x="80" y="320" width="56" height="34" fill="#334155" stroke="#94a3b8"/><text x="108" y="372" fill="#e2e8f0" font-size="9.5" text-anchor="middle">tube</text>
+            <line x1="136" y1="330" x2="370" y2="236" stroke="#f472b6" stroke-width="2.5" marker-end="url(#a12l)"/>
+            <text x="150" y="268" fill="#f9a8d4" font-size="9.5">key hole between spine and ramus</text>
+            <text x="44" y="110" fill="#cbd5e1" font-size="10">Ray from 2 cm below the</text>
+            <text x="44" y="126" fill="#cbd5e1" font-size="10">opposite angle, -10 to -15 up</text>
+            <rect x="510" y="50" width="346" height="350" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/>
+            <text x="683" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">TILT / ROTATION</text>
+            <text x="524" y="104" fill="#e2e8f0" font-size="10.5">Anterior body: 5 deg / 30 deg</text>
+            <text x="540" y="122" fill="#cbd5e1" font-size="9.5">head turned slightly away from tube</text>
+            <text x="524" y="150" fill="#e2e8f0" font-size="10.5">Posterior body: 5 deg / 10-15 deg</text>
+            <text x="540" y="168" fill="#cbd5e1" font-size="9.5">never turn away (ramus behind spine)</text>
+            <text x="524" y="196" fill="#e2e8f0" font-size="10.5">Ramus: 10 deg / 5 deg</text>
+            <line x1="524" y1="214" x2="842" y2="214" stroke="#334155"/>
+            <text x="524" y="240" fill="{_ACCENT_TEXT}" font-size="10.5">Intraoral machine: 65-70 kVp, 7-10 mA, 0.8 s</text>
+            <text x="524" y="262" fill="{_ACCENT_TEXT}" font-size="10.5">Extraoral machine: 40 kVp, 40 mA, 1 s</text>
+            <text x="524" y="292" fill="#e2e8f0" font-size="10.5">PA mandible: ray through spine at angles</text>
+            <text x="524" y="314" fill="#e2e8f0" font-size="10.5">Rotated PA: head 10 deg to the side</text>
+            <text x="540" y="332" fill="#cbd5e1" font-size="9.5">parotid stones, submasseteric infection</text>
+            <text x="524" y="362" fill="#fbbf24" font-size="10">PA: 65-80 kVp, 60-80 mA, 1.6 s, Bucky</text>
+        </svg>''')
+
+
+def _svg_r12_tmj():
+    def box(x, y, title, lines, color):
+        out = f'<rect x="{x}" y="{y}" width="205" height="160" fill="{_PANEL}" stroke="{color}" stroke-width="1.5" rx="8"/><text x="{x + 102}" y="{y + 22}" fill="{color}" font-size="11.5" font-weight="700" text-anchor="middle">{title}</text>'
+        for i, t in enumerate(lines):
+            out += f'<text x="{x + 12}" y="{y + 48 + i * 20}" fill="#e2e8f0" font-size="10">{t}</text>'
+        return out
+    return (_SVG_OPEN.format(w=900, h=440) + _title(900, "TMJ AND SKULL BASE PROJECTIONS (DMR p239-244, Table 12.7)")
+            + box(24, 50, "TRANSCRANIAL", ["Shows LATERAL aspect", "Lindblom: 1/2 in behind, 2 in up", "Grewcock: 2 in above meatus", "Gill: 1/2 in front, 2 in up", "Ray +20 to +25 caudally", "70 kVp, 07 mA, 1.5 s"], "#60a5fa")
+            + box(243, 50, "TRANSPHARYNGEAL", ["Shows MEDIAL aspect", "McQueen Dell / infracranial", "Mouth open, inhale via nose", "Opposite sigmoid notch", "-5 to -10 cranially", "Parma: tube to skin"], "#34d399")
+            + box(462, 50, "TRANSORBITAL", ["Shows ANTERIOR aspect", "Zimmer; true en face", "Film 45 deg behind head", "Canthomeatal 10 deg down", "Mouth wide open; ray +20", "Entry: pupil / medial canthus"], "#fbbf24")
+            + box(681, 50, "REVERSE TOWNE'S", ["Shows POSTERIOR aspect", "As PA mandible, forehead", "Mouth wide open", "Baseline -30 deg", "High neck, intracapsular #", "70-80 kVp, 1.6 s, Bucky"], "#f472b6")
+            + box(24, 230, "SUBMENTOVERTEX", ["Axial skull base", "Vertex touches cassette", "Baseline parallel to film", "Ray about 1 in from chin", "50 kVp, 20-30 mA, 0.4 s"], "#a78bfa")
+            + box(243, 230, "JUG HANDLE", ["Zygomatic arches, axial", "SMV position", "Cone as close as possible", "Time one-third of SMV", "kVp less than 50"], "#c4b5fd")
+            + f'''<rect x="462" y="230" width="424" height="160" fill="{_PANEL}" stroke="#94a3b8" stroke-width="1.5" rx="8"/>
+            <text x="674" y="252" fill="#e2e8f0" font-size="11.5" font-weight="700" text-anchor="middle">CONDYLE SEEN FROM FOUR SIDES</text>
+            <ellipse cx="674" cy="320" rx="46" ry="30" fill="#13223e" stroke="#e2e8f0" stroke-width="2"/>
+            <text x="674" y="324" fill="#e2e8f0" font-size="10" text-anchor="middle">condyle</text>
+            <text x="580" y="324" fill="#60a5fa" font-size="10" text-anchor="middle">lateral</text>
+            <text x="770" y="324" fill="#34d399" font-size="10" text-anchor="middle">medial</text>
+            <text x="674" y="280" fill="#fbbf24" font-size="10" text-anchor="middle">anterior</text>
+            <text x="674" y="370" fill="#f472b6" font-size="10" text-anchor="middle">posterior</text>
+            <text x="674" y="386" fill="#94a3b8" font-size="9.5" text-anchor="middle">Tomography shows all aspects; OPG lateral of both</text>
+        </svg>''')
+
+
+def _svg_r12_ceph():
+    return (_SVG_OPEN.format(w=880, h=420) + _title(880, "CEPHALOSTAT: LATERAL CEPHALOGRAM SET-UP (DMR p245-249)") + _arrow_def("a12c", "#f472b6") + f'''
+            <rect x="24" y="50" width="520" height="350" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <rect x="50" y="190" width="60" height="44" fill="#334155" stroke="#94a3b8" rx="4"/><text x="80" y="252" fill="#e2e8f0" font-size="9.5" text-anchor="middle">source</text>
+            <rect x="122" y="196" width="10" height="32" fill="#fbbf24"/><text x="127" y="186" fill="#fde68a" font-size="9" text-anchor="middle">soft tissue filter</text>
+            <line x1="110" y1="212" x2="460" y2="212" stroke="#f472b6" stroke-width="2.5" marker-end="url(#a12c)"/>
+            <text x="250" y="204" fill="#f9a8d4" font-size="10" text-anchor="middle">central ray through the porion</text>
+            <line x1="110" y1="300" x2="390" y2="300" stroke="#34d399"/><text x="250" y="318" fill="#34d399" font-size="10" text-anchor="middle">60 inches to the midsagittal plane</text>
+            <circle cx="390" cy="212" r="58" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/>
+            <text x="390" y="180" fill="#cbd5e1" font-size="9.5" text-anchor="middle">head (teeth in occlusion)</text>
+            <line x1="330" y1="212" x2="350" y2="212" stroke="#a78bfa" stroke-width="5"/><line x1="430" y1="212" x2="450" y2="212" stroke="#a78bfa" stroke-width="5"/>
+            <text x="390" y="290" fill="#c4b5fd" font-size="9.5" text-anchor="middle">ear rods in both meati</text>
+            <line x1="390" y1="140" x2="390" y2="154" stroke="#a78bfa" stroke-width="4"/><text x="390" y="134" fill="#c4b5fd" font-size="9.5" text-anchor="middle">nasion positioner</text>
+            <rect x="470" y="120" width="10" height="190" fill="#38bdf8"/><text x="475" y="330" fill="#7dd3fc" font-size="10" text-anchor="middle">cassette</text>
+            <text x="44" y="370" fill="#cbd5e1" font-size="10">Right side to cassette; midsagittal parallel to film</text>
+            <text x="44" y="388" fill="#fbbf24" font-size="10">84 kVp, 13 mAs, 1.6 s (cephalometric machine)</text>
+            <rect x="560" y="50" width="296" height="350" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/>
+            <text x="708" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">OTHER SKULL VIEWS</text>
+            <text x="574" y="102" fill="#e2e8f0" font-size="10.5">True lateral: ray to EAM;</text>
+            <text x="588" y="120" fill="#cbd5e1" font-size="10">36-40 in to midcoronal plane</text>
+            <text x="574" y="148" fill="#e2e8f0" font-size="10.5">PA ceph: nose only, baseline 10;</text>
+            <text x="588" y="166" fill="#cbd5e1" font-size="10">ray at bridge of nose; 84 kVp, 1.5 s</text>
+            <text x="574" y="194" fill="#e2e8f0" font-size="10.5">PA skull: forehead and nose;</text>
+            <text x="588" y="212" fill="#cbd5e1" font-size="10">ray through occiput</text>
+            <text x="574" y="240" fill="#e2e8f0" font-size="10.5">Towne's: AP, back of head;</text>
+            <text x="588" y="258" fill="#cbd5e1" font-size="10">30 deg to canthomeatal line</text>
+            <line x1="574" y1="276" x2="842" y2="276" stroke="#334155"/>
+            <text x="574" y="300" fill="{_ACCENT_TEXT}" font-size="10.5">Skull vault #: PA, lateral, AP,</text>
+            <text x="588" y="318" fill="{_ACCENT_TEXT}" font-size="10">tangential views</text>
+            <text x="574" y="342" fill="{_ACCENT_TEXT}" font-size="10.5">Intracranial injuries: CT</text>
+            <text x="574" y="372" fill="#fbbf24" font-size="10">PA skull: Paget's, myeloma, HPT</text>
+        </svg>''')
+
+
 _REGISTRY = {
+    "rad_r12_extraoral_principles": _svg_r12_baselines,
+    "rad_r12_sinus_projections": _svg_r12_sinus,
+    "rad_r12_mandible_projections": _svg_r12_lateral_oblique,
+    "rad_r12_skull_base_tmj_projections": _svg_r12_tmj,
+    "rad_r12_skull_cephalometric_projections": _svg_r12_ceph,
     "rad_r11_paralleling_technique": _svg_r11_paralleling,
     "rad_r11_bisecting_angle_technique": _svg_r11_bisecting,
     "rad_r11_periapical_modifications": _svg_r11_modifications,
@@ -949,6 +1113,26 @@ LAYMAN_ANALOGIES = {
     "rad_r11_localization_techniques": {
         "title": "Moving Your Head to See Which Post Is Closer",
         "analogy": "Look at two fence posts, one behind the other, then step to the side: the far post seems to move with you and the near post seems to slide the other way. For the tube the far (lingual) object follows the tube and the near (buccal) object goes opposite - SLOB."
+    },
+    "rad_r12_extraoral_principles": {
+        "title": "Photographing a Building From Across the Street",
+        "analogy": "Intraoral films are close-up snapshots pressed against the wall; extraoral films photograph the whole building from across the street. You see more, but everything is a little larger and fuzzier, so you stand further back (a longer film focus distance) and agree on fixed reference lines - the base line - so every photo is taken from the same angle."
+    },
+    "rad_r12_sinus_projections": {
+        "title": "Tilting a Lampshade Until the Shadow Clears the Window",
+        "analogy": "The dense petrous bone is a lampshade whose shadow falls across the window you want to look through (the antrum). Tipping the head back by just the right amount - 37 degrees in Water's - slides that shadow below the window sill; too little and it covers the bottom of the window, too much and the window itself looks squashed."
+    },
+    "rad_r12_mandible_projections": {
+        "title": "Shooting Through a Gap in the Fence",
+        "analogy": "The lateral oblique aims from below the far side of the jaw, up through the gap between the spine and the opposite mandible - like photographing one side of a garden through a gap in the fence. Rotate the head the wrong way and the fence post (the cervical spine) blocks the view of the ramus."
+    },
+    "rad_r12_skull_base_tmj_projections": {
+        "title": "Looking at a Doorknob From Four Sides",
+        "analogy": "The condyle is a doorknob buried in a wall: from the side (transcranial) you see its outer face, from the inside of the room (transpharyngeal) its inner face, from the front through a window (transorbital) its front, and from behind with the door open (reverse Towne's) its back. Only a CT-like slice series (tomography) walks all the way round it."
+    },
+    "rad_r12_skull_cephalometric_projections": {
+        "title": "A Passport Photo Booth for the Skull",
+        "analogy": "The cephalostat is a passport photo booth: ear rods and a nose rest put every head in exactly the same place, and the camera stands far away (60 inches) so the picture is nearly life size. Because every photo is taken the same way, this year's picture can be laid over last year's to measure growth."
     },
 }
 
@@ -1126,5 +1310,40 @@ FLASHCARDS = {
         {"q": "Angle changed for root canals?", "a": "Horizontal; vertical for the mandibular canal (p219)."},
         {"q": "Right angle technique films?", "a": "Periapical and occlusal (p221)."},
         {"q": "Stereoscopy tube shift?", "a": "10 percent of the focal-film distance; twice the dose (p221-222)."}
+    ],
+    "rad_r12_extraoral_principles": [
+        {"q": "Radiological base line?", "a": "Orbitomeatal (canthomeatal) line, outer canthus to tragus (p224)."},
+        {"q": "Frankfort horizontal?", "a": "Lowest point of infraorbital margin to highest point of external auditory meatus (p225)."},
+        {"q": "FFD for skull and ceph?", "a": "About 3 feet (90 cm); 5-6 feet (150-180 cm) (p225)."},
+        {"q": "Three drawbacks of extraoral films?", "a": "Magnification, poor detail from screens, reduced contrast from scatter (p224)."},
+        {"q": "Thyroid collar for extraoral films?", "a": "Not recommended - it blocks the beam and obscures information (p226)."}
+    ],
+    "rad_r12_sinus_projections": [
+        {"q": "Caldwell central ray?", "a": "23 degrees to the canthomeatal line, 3 cm above the EOP to the glabella (p228)."},
+        {"q": "OM baseline angle?", "a": "45 degrees to the film; nose and chin touch (p229)."},
+        {"q": "30 degree OM ray?", "a": "30 degrees to the horizontal through the lower border of the orbit (p230)."},
+        {"q": "Water's canthomeatal angle?", "a": "37 degrees to the film; chin only touches (p232)."},
+        {"q": "Sphenoid sinus on Water's?", "a": "Open the mouth - projected on the palate (p232)."}
+    ],
+    "rad_r12_mandible_projections": [
+        {"q": "Symphysis on PA mandible?", "a": "Poorly seen - spine superimposed (p234)."},
+        {"q": "Rotated PA rotation?", "a": "10 degrees to the side of interest (p235)."},
+        {"q": "Lateral oblique central ray?", "a": "From 2 cm below the opposite angle, -10 to -15 upward (p236)."},
+        {"q": "Rotation for anterior body lateral oblique?", "a": "30 degrees; sagittal plane 5 degrees to vertical (p236)."},
+        {"q": "Views for condylar neck fracture?", "a": "OPG, lateral oblique, reverse Towne's, transorbital (p250)."}
+    ],
+    "rad_r12_skull_base_tmj_projections": [
+        {"q": "SMV exposure?", "a": "50 kVp, 20-30 mA, 0.4 s (p239)."},
+        {"q": "Jug handle exposure time?", "a": "About one-third of the SMV (p240)."},
+        {"q": "Gill's approach entry?", "a": "1/2 inch anterior and 2 inch above the external auditory meatus (p242)."},
+        {"q": "Transpharyngeal also called?", "a": "Infracranial or McQueen Dell technique (p242)."},
+        {"q": "Transorbital film position?", "a": "Behind the head at 45 degrees to the sagittal plane (Zimmer) (p243)."}
+    ],
+    "rad_r12_skull_cephalometric_projections": [
+        {"q": "Lateral ceph centre?", "a": "Porion; source 60 inches from the midsagittal plane (p245)."},
+        {"q": "Lateral ceph exposure?", "a": "84 kVp, 13 mAs, 1.6 s (p245)."},
+        {"q": "True lateral distance?", "a": "36 to 40 inches to the midcoronal plane (p246)."},
+        {"q": "PA ceph baseline?", "a": "10 degrees; only the nose touches (p247)."},
+        {"q": "Towne's angle?", "a": "30 degrees to the canthomeatal line (p249)."}
     ],
 }

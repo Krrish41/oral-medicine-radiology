@@ -116,6 +116,25 @@ CLASSIFICATION_PRESETS = {
             {"name": "Stereoscopy", "badge": "Two Films", "hemodynamics": "Tube Shift 10% of FFD", "summary": "Twice the dose; viewed in a stereoscope; bony pockets, TMJ, third molar and canal, implants."}
         ]
     },
+    "rad_r12_extraoral_principles": {
+        "title": "Most Commonly Used Extraoral Views (DMR p226)",
+        "types": [
+            {"name": "Paranasal Sinuses", "badge": "Granger | Caldwell", "hemodynamics": "Posteroanterior", "summary": "Occipitofrontal projections; taken erect to show fluid."},
+            {"name": "Maxillary Sinuses", "badge": "0 and 30 Degree OM | Bregma Menton | Water's", "hemodynamics": "Baseline 45 or 37 Degrees", "summary": "Middle third fractures, antral walls, orbits, zygomatic arches."},
+            {"name": "Mandible", "badge": "PA | Rotated PA | Lateral Oblique", "hemodynamics": "Ramus, Body, Parotid", "summary": "Fractures, expansion of lesions, impacted teeth, parotid stones."},
+            {"name": "Base of Skull and Zygomatic Arch", "badge": "SMV | Jug Handle", "hemodynamics": "Vertex Touches", "summary": "Axial view of the cranial base; symmetrical axial view of the arches."},
+            {"name": "TMJ", "badge": "Transcranial | Transpharyngeal | Transorbital | Reverse Towne's", "hemodynamics": "Lateral | Medial | Anterior | Posterior", "summary": "Each view shows one aspect of the condyle; tomography shows all."},
+            {"name": "Skull", "badge": "Lateral Ceph | True Lateral | PA Ceph | PA Skull | Towne's", "hemodynamics": "Ceph 60 Inches", "summary": "Growth and records, vault fractures, sella, occiput."}
+        ]
+    },
+    "rad_r12_skull_base_tmj_projections": {
+        "title": "Transcranial Points of Entry (DMR p241-242)",
+        "types": [
+            {"name": "Lindblom (Post Auricular)", "badge": "1/2 inch Behind, 2 inch Above", "hemodynamics": "+20 to +25 Caudally", "summary": "Ray from posteriorly along the long axis of the condyle."},
+            {"name": "Grewcock", "badge": "2 inch Above", "hemodynamics": "+20 to +25 Caudally", "summary": "Entry 2 inch above the external auditory meatus."},
+            {"name": "Gill", "badge": "1/2 inch Anterior, 2 inch Above", "hemodynamics": "+20 to +25 Caudally", "summary": "Entry in front of and above the meatus; exit through the TMJ of interest."}
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -195,6 +214,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "A heavy paper board loop with adhesive attached to the white (tube) side of a film, bitten by the patient.",
         "diagnosis": "Bite wing tab (bite loop).",
         "viva_pearl": "Cheap, disposable, good in children, but angulations are operator dependent and not reproducible (DMR p204, p208)."
+    },
+    {
+        "id": "spot_r12_waters",
+        "title": "Chin on the Cassette, Nose Just Off It",
+        "clue": "PA projection with the head extended so only the chin touches, canthomeatal line about 37 degrees and the petrous shadows just below the antral floors.",
+        "diagnosis": "PA Water's (occipitomental) view of the maxillary sinuses.",
+        "viva_pearl": "Open the mouth to project the sphenoid sinus onto the palate (DMR p232)."
+    },
+    {
+        "id": "spot_r12_cephalostat",
+        "title": "Ear Rods, Nasion Rest and a Five Foot Distance",
+        "clue": "Head held by rods in both ears and a nasion positioner, cassette parallel to the midsagittal plane, source 60 inches away.",
+        "diagnosis": "Cephalostat for a lateral cephalogram.",
+        "viva_pearl": "Central ray through the porion; 84 kVp, 13 mAs, 1.6 s (DMR p245)."
     },
 ]
 
@@ -317,6 +350,30 @@ COMPARISON_PAIRS = [
         "table": [
             ["Lingual object", "Moves in the same direction as the PID shift", "Same side Lingual"],
             ["Buccal object", "Moves opposite to the PID shift", "Opposite side Buccal"]
+        ]
+    },
+    {
+        "id": "comp_r12_om_waters",
+        "title": "Occipitomental versus PA Water's (DMR p229-232)",
+        "table": [
+            ["0 / 30 degree OM", "Nose and chin touch; baseline 45 degrees", "Ray horizontal (0) or 30 degrees down; middle third fractures"],
+            ["PA Water's", "Only chin touches; canthomeatal 37 degrees", "Ray vertex to acanthion; sinuses, sphenoid with mouth open"]
+        ]
+    },
+    {
+        "id": "comp_r12_transcranial_transpharyngeal",
+        "title": "Transcranial versus Transpharyngeal (DMR p241-243)",
+        "table": [
+            ["Transcranial", "Ray +20 to +25 caudally from above the ear", "Lateral aspect; arthritic change; three mouth positions"],
+            ["Transpharyngeal", "Ray -5 to -10 cranially through opposite sigmoid notch", "Medial aspect; mouth open; inhale through nose"]
+        ]
+    },
+    {
+        "id": "comp_r12_lateral_ceph_true_lateral",
+        "title": "Lateral Cephalogram versus True Lateral Skull (DMR p245-246)",
+        "table": [
+            ["Lateral cephalogram", "Ear rods, nasion positioner; ray through porion; 60 inches", "Standardized; growth and records; soft tissue filter"],
+            ["True lateral", "Film against cheek; ray to external auditory meatus; 36-40 inches", "Survey; sella, sinuses, nasopharynx"]
         ]
     },
 ]
