@@ -209,18 +209,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 5,
-    "readingTime": "5 min read",
+    "id": "radiation-biology-deterministic-and-stochastic-effects-direct-and-indirect-action-molecular-and-cellular-effects",
+    "title": "Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects",
+    "category": "Radiology: Physics and Biology",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
     "portal": "omr",
     "portalName": "Oral Medicine and Radiology Pro",
     "paper": "Year IV \u00b7 OMR",
     "chapter": 12,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/radiation-biology-deterministic-and-stochastic-effects-direct-and-indirect-action-molecular-and-cellular-effects",
+    "order": 12,
+    "tags": [
+      "Radiology: Physics and Biology",
+      "omr",
+      "radiation-biology-deterministic-and-stochastic-effects-direct-and-indirect-action-molecular-and-cellular-effects"
+    ]
+  },
+  {
+    "id": "somatic-and-genetic-effects-radiosensitivity-casarett-factors-affecting-tissue-response-and-critical-organs",
+    "title": "Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs",
+    "category": "Radiology: Physics and Biology",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 13,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/somatic-and-genetic-effects-radiosensitivity-casarett-factors-affecting-tissue-response-and-critical-organs",
+    "order": 13,
+    "tags": [
+      "Radiology: Physics and Biology",
+      "omr",
+      "somatic-and-genetic-effects-radiosensitivity-casarett-factors-affecting-tissue-response-and-critical-organs"
+    ]
+  },
+  {
+    "id": "effects-of-radiation-on-tissues-and-organs-oral-complications-acute-radiation-syndrome-and-effects-on-the-embryo",
+    "title": "Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo",
+    "category": "Radiology: Physics and Biology",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 14,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/effects-of-radiation-on-tissues-and-organs-oral-complications-acute-radiation-syndrome-and-effects-on-the-embryo",
+    "order": 14,
+    "tags": [
+      "Radiology: Physics and Biology",
+      "omr",
+      "effects-of-radiation-on-tissues-and-organs-oral-complications-acute-radiation-syndrome-and-effects-on-the-embryo"
+    ]
+  },
+  {
+    "id": "radiotherapy-classification-of-tumours-modalities-preparation-fractionation-advantages-and-recent-developments",
+    "title": "Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments",
+    "category": "Radiology: Physics and Biology",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 15,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/radiotherapy-classification-of-tumours-modalities-preparation-fractionation-advantages-and-recent-developments",
+    "order": 15,
+    "tags": [
+      "Radiology: Physics and Biology",
+      "omr",
+      "radiotherapy-classification-of-tumours-modalities-preparation-fractionation-advantages-and-recent-developments"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
+    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 16,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "order": 12,
+    "order": 16,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omr",

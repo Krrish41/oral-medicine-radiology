@@ -394,7 +394,125 @@ def _svg_r04_circuit():
     return "".join(parts)
 
 
+# ---------------------------------------------------------------- Chapter 5
+
+def _svg_r05_direct_indirect():
+    parts = [_SVG_OPEN.format(w=900, h=440), _title(900, "DIRECT AND INDIRECT ACTION; DOSE-RESPONSE CURVES (DMR p62-64)")]
+    parts.append(f'<rect x="24" y="50" width="520" height="370" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>')
+    parts.append(f'<text x="284" y="74" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">DNA TARGET</text>')
+    pts1 = " ".join(f"{240 + 40 * __import__('math').sin(i / 6):.0f},{90 + i * 5}" for i in range(60))
+    pts2 = " ".join(f"{240 - 40 * __import__('math').sin(i / 6):.0f},{90 + i * 5}" for i in range(60))
+    parts.append(f'<polyline points="{pts1}" fill="none" stroke="#60a5fa" stroke-width="2.5"/><polyline points="{pts2}" fill="none" stroke="#a78bfa" stroke-width="2.5"/>')
+    for i in range(4, 60, 6):
+        parts.append(f'<line x1="200" y1="{90 + i * 5}" x2="280" y2="{90 + i * 5}" stroke="#334155" stroke-width="1.2"/>')
+    parts.append('<path d="M60 150 q8 -8 16 0 q8 8 16 0 q8 -8 16 0 q8 8 16 0 L196 168" fill="none" stroke="#f472b6" stroke-width="2.2"/><text x="96" y="132" fill="#f9a8d4" font-size="10.5" text-anchor="middle">photon / electron</text>')
+    parts.append('<text x="96" y="190" fill="#f87171" font-size="11" font-weight="700" text-anchor="middle">DIRECT HIT</text><circle cx="214" cy="170" r="8" fill="none" stroke="#ef4444" stroke-width="2.5"/>')
+    parts.append('<circle cx="420" cy="300" r="20" fill="#0e7490" stroke="#67e8f9"/><text x="420" y="304" fill="#ecfeff" font-size="10" text-anchor="middle">H2O</text>')
+    parts.append('<path d="M500 250 q-8 8 -16 0 q-8 -8 -16 0 L442 290" fill="none" stroke="#f472b6" stroke-width="2"/>')
+    parts.append('<circle cx="360" cy="330" r="7" fill="#fbbf24"/><circle cx="380" cy="360" r="7" fill="#fbbf24"/><text x="344" y="392" fill="#fde68a" font-size="10">free radicals</text>')
+    parts.append('<path d="M354 326 L282 300" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4,3"/><circle cx="276" cy="298" r="8" fill="none" stroke="#fbbf24" stroke-width="2.5"/>')
+    parts.append('<text x="440" y="250" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">INDIRECT</text><text x="460" y="372" fill="#fde68a" font-size="9.5" text-anchor="middle">-&gt; H2O2 (toxin)</text>')
+    parts.append(f'<rect x="560" y="50" width="316" height="370" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/><text x="718" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">DOSE-RESPONSE CURVES</text>')
+    parts.append('<line x1="600" y1="360" x2="860" y2="360" stroke="#94a3b8"/><line x1="600" y1="360" x2="600" y2="100" stroke="#94a3b8"/><text x="730" y="384" fill="#94a3b8" font-size="10" text-anchor="middle">dose</text><text x="590" y="230" fill="#94a3b8" font-size="10" text-anchor="end" transform="rotate(-90 590 230)">response</text>')
+    parts.append('<path d="M600 360 L700 360 L850 150" fill="none" stroke="#f59e0b" stroke-width="2.5"/><text x="760" y="290" fill="#fbbf24" font-size="10">A threshold</text>')
+    parts.append('<path d="M640 360 L850 120" fill="none" stroke="#60a5fa" stroke-width="2.5"/><text x="790" y="166" fill="#93c5fd" font-size="10">B linear</text>')
+    parts.append('<path d="M600 340 L850 110" fill="none" stroke="#f472b6" stroke-width="2.5" stroke-dasharray="6,4"/><text x="660" y="270" fill="#f9a8d4" font-size="10">C linear non-threshold</text>')
+    parts.append('<text x="718" y="408" fill="#cbd5e1" font-size="10" text-anchor="middle">Deterministic: threshold; stochastic: none</text>')
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_r05_casarett():
+    rungs = [
+        ("1 Vegetative intermitotic", "MOST SENSITIVE", "basal cells of oral mucosa", "#ef4444"),
+        ("2 Differentiating intermitotic", "less sensitive", "inner enamel epithelium", "#f97316"),
+        ("3 Multipotential connective tissue", "intermediate", "fibroblasts, endothelium", "#eab308"),
+        ("4 Reverting postmitotic", "radioresistant", "salivary acinar, ductal cells", "#22c55e"),
+        ("5 Fixed postmitotic", "MOST RESISTANT", "neurons, striated muscle", "#3b82f6"),
+    ]
+    parts = [_SVG_OPEN.format(w=900, h=440), _title(900, "CASARETT'S RADIOSENSITIVITY LADDER AND CRITICAL ORGANS (DMR p66-67)")]
+    for i, (name, sens, ex, col) in enumerate(rungs):
+        y = 60 + i * 70
+        parts.append(f'<rect x="30" y="{y}" width="500" height="58" fill="{_PANEL}" stroke="{col}" stroke-width="2" rx="8"/>')
+        parts.append(f'<rect x="30" y="{y}" width="10" height="58" fill="{col}" rx="3"/>')
+        parts.append(f'<text x="54" y="{y + 24}" fill="#e2e8f0" font-size="12" font-weight="700">{name}</text>')
+        parts.append(f'<text x="54" y="{y + 44}" fill="#cbd5e1" font-size="10.5">e.g. {ex}</text>')
+        parts.append(f'<text x="516" y="{y + 34}" fill="{col}" font-size="10.5" font-weight="700" text-anchor="end">{sens}</text>')
+    parts.append(f'''<rect x="550" y="60" width="326" height="338" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="713" y="84" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">CRITICAL ORGANS (full mouth IOPA)</text>
+            <text x="566" y="116" fill="#e2e8f0" font-size="11" font-weight="700">Bone marrow: 13 mR</text>
+            <text x="582" y="134" fill="#cbd5e1" font-size="10">200 R for damage; leukaemia risk in young</text>
+            <text x="566" y="168" fill="#e2e8f0" font-size="11" font-weight="700">Thyroid: 40 mR</text>
+            <text x="582" y="186" fill="#cbd5e1" font-size="10">10 R cancer; primary beam in ceph, CST</text>
+            <text x="566" y="220" fill="#e2e8f0" font-size="11" font-weight="700">Gonads: male 0.3 mR</text>
+            <text x="582" y="238" fill="#cbd5e1" font-size="10">female 0.03 to 0.001 mR; scatter only</text>
+            <text x="566" y="272" fill="#e2e8f0" font-size="11" font-weight="700">Eye: a few mR</text>
+            <text x="582" y="290" fill="#cbd5e1" font-size="10">cataract after 500 R</text>
+            <line x1="566" y1="310" x2="860" y2="310" stroke="#334155"/>
+            <text x="566" y="336" fill="#fbbf24" font-size="10.5">Hypoxia: radioresistance x 2 or 3</text>
+            <text x="566" y="358" fill="#fbbf24" font-size="10.5">Doubling dose about 2 Sv</text>
+            <text x="566" y="380" fill="#fbbf24" font-size="10.5">4% retardation per 100 mSv, 8-15 wk</text>
+            <text x="280" y="422" fill="#94a3b8" font-size="10" text-anchor="middle">Arrow of increasing radioresistance runs down the ladder</text>
+        </svg>''')
+    return "".join(parts)
+
+
+def _svg_r05_oral_sequelae():
+    boxes = [
+        (40, "Radiotherapy to head and neck", "#3b82f6"),
+        (110, "Salivary fibrosis: flow down, pH down, viscosity up", "#a78bfa"),
+        (180, "Radiation caries: cervical, superficial, pigmented", "#f59e0b"),
+        (250, "Extraction or chronic denture sore", "#f97316"),
+        (320, "Osteoradionecrosis: hypovascular, hypocellular", "#ef4444"),
+    ]
+    parts = [_SVG_OPEN.format(w=900, h=440), _title(900, "ORAL SEQUELAE OF RADIOTHERAPY AND ACUTE RADIATION SYNDROME (DMR p68-70)")]
+    parts.append('<defs><marker id="a6" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#94a3b8"/></marker></defs>')
+    for i, (y, t, c) in enumerate(boxes):
+        parts.append(f'<rect x="30" y="{y + 20}" width="420" height="44" fill="{_PANEL}" stroke="{c}" stroke-width="2" rx="8"/><text x="240" y="{y + 47}" fill="#e2e8f0" font-size="11.5" text-anchor="middle">{t}</text>')
+        if i < len(boxes) - 1:
+            parts.append(f'<line x1="240" y1="{y + 64}" x2="240" y2="{y + 88}" stroke="#94a3b8" stroke-width="2" marker-end="url(#a6)"/>')
+    parts.append('<text x="240" y="412" fill="#cbd5e1" font-size="10" text-anchor="middle">ORN: mandible more than maxilla; no periosteal reaction</text>')
+    bands = [("0.25 Sv", "nil", "#334155"), ("0.25-1 Sv", "prodromal", "#475569"), ("1-2 Sv", "mild haematopoietic", "#eab308"),
+             ("2-6 Sv", "severe haematopoietic", "#f97316"), ("6-10 Sv", "gastrointestinal", "#ef4444"), ("above 10 Sv", "CVS and CNS", "#7f1d1d")]
+    parts.append(f'<rect x="470" y="60" width="406" height="360" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/><text x="673" y="84" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">TABLE 5.1 ACUTE RADIATION SYNDROME</text>')
+    for i, (d, e, c) in enumerate(bands):
+        y = 100 + i * 50
+        parts.append(f'<rect x="490" y="{y}" width="{90 + i * 32}" height="36" fill="{c}" rx="4"/><text x="500" y="{y + 23}" fill="#fff" font-size="11" font-weight="700">{d}</text><text x="{590 + i * 32}" y="{y + 23}" fill="#e2e8f0" font-size="10.5">{e}</text>')
+    parts.append('<text x="673" y="410" fill="#cbd5e1" font-size="10" text-anchor="middle">Text: marrow 2-7 Gy, GI 7-15 Gy, CVS/CNS above 50 Gy</text>')
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_r05_fractionation():
+    parts = [_SVG_OPEN.format(w=900, h=420), _title(900, "FRACTIONATION SCHEMES AND THE FOUR R'S (DMR p74-75)")]
+    rows = [("Conventional", "180-200 cGy, 5/week, 40-70 Gy", 1, 1), ("Hyperfractionation", "2+ per day at 115-120 cGy", 2, 2), ("Concomitant boost", "daily 3.5 wk, then twice daily 2.5 wk", 1, 2)]
+    parts.append(f'<rect x="24" y="50" width="852" height="250" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>')
+    for r, (name, note, first, second) in enumerate(rows):
+        y = 80 + r * 72
+        parts.append(f'<text x="40" y="{y + 18}" fill="#e2e8f0" font-size="11.5" font-weight="700">{name}</text><text x="40" y="{y + 36}" fill="#94a3b8" font-size="9.5">{note}</text>')
+        for day in range(30):
+            week, wd = divmod(day, 5)
+            x = 260 + week * 100 + wd * 16
+            n = first if week < 3 or (week == 3 and wd < 3) else second
+            if n == 1:
+                parts.append(f'<rect x="{x}" y="{y}" width="10" height="34" fill="#3b82f6" rx="2"/>')
+            else:
+                parts.append(f'<rect x="{x}" y="{y + 2}" width="4" height="30" fill="#f59e0b"/><rect x="{x + 6}" y="{y + 2}" width="4" height="30" fill="#f59e0b"/>')
+    for w in range(6):
+        parts.append(f'<text x="{300 + w * 100}" y="290" fill="#94a3b8" font-size="9.5" text-anchor="middle">week {w + 1}</text>')
+    rs = [("REPAIR", "sublethal damage"), ("REOXYGENATION", "of the tumour"), ("REPOPULATION", "between fractions"), ("REDISTRIBUTION", "into sensitive phase")]
+    for i, (a, b) in enumerate(rs):
+        x = 24 + i * 214
+        parts.append(f'<rect x="{x}" y="314" width="202" height="80" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/><text x="{x + 101}" y="346" fill="#34d399" font-size="12.5" font-weight="700" text-anchor="middle">{a}</text><text x="{x + 101}" y="368" fill="#cbd5e1" font-size="10.5" text-anchor="middle">{b}</text>')
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 _REGISTRY = {
+    "rad_r05_mechanisms_direct_indirect": _svg_r05_direct_indirect,
+    "rad_r05_somatic_genetic_radiosensitivity": _svg_r05_casarett,
+    "rad_r05_tissue_effects_ars_embryo": _svg_r05_oral_sequelae,
+    "rad_r05_radiotherapy": _svg_r05_fractionation,
     "rad_r04_machine_tubehead_filtration": _svg_r04_tubehead,
     "rad_r04_xray_tube_cathode_anode": _svg_r04_line_focus,
     "rad_r04_circuits_transformers_production": _svg_r04_circuit,
@@ -433,6 +551,22 @@ LAYMAN_ANALOGIES = {
     "rad_r02_electromagnetic_radiation_spectrum": {
         "title": "Ripples and Pebbles, and a Spreading Torch",
         "analogy": "Electromagnetic radiation behaves like ripples when you ask about bending and reflection, and like a stream of pebbles (photons) when you ask about energy. A torch beam spreads out as it travels: at twice the distance the same light covers four times the area, so each patch gets a quarter - the inverse square law."
+    },
+    "rad_r05_mechanisms_direct_indirect": {
+        "title": "A Sniper and a Poisoned Well",
+        "analogy": "Direct action is a sniper's bullet hitting the DNA itself. Indirect action is poisoning the well: radiation splits the water that surrounds everything in the cell, and the free radicals released drift off and damage the DNA second-hand - which, because cells are mostly water, is how most of the chemical damage happens."
+    },
+    "rad_r05_somatic_genetic_radiosensitivity": {
+        "title": "Busy Factories Break First",
+        "analogy": "Radiation hurts cells the way a power cut hurts factories: the busiest, always-producing lines (dividing basal cells, marrow) stop first, while old workshops that never take new orders (neurons, muscle) barely notice. Casarett simply ranked the workshops from busiest to quietest."
+    },
+    "rad_r05_tissue_effects_ars_embryo": {
+        "title": "Dominoes After the Saliva Stops",
+        "analogy": "After radiotherapy the first domino is the salivary gland: saliva dries, thickens and turns acidic. The teeth then decay rapidly, an extraction follows, and the poorly supplied irradiated bone cannot heal - the last domino is osteoradionecrosis."
+    },
+    "rad_r05_radiotherapy": {
+        "title": "Weeding a Lawn a Little Every Day",
+        "analogy": "Both grass and weeds wilt under the same weedkiller, but the grass recovers overnight and the weeds do not. Spraying a little every weekday (fractionation) lets the lawn (normal tissue) bounce back between doses while the weeds (tumour) are steadily cleared."
     },
     "rad_r04_machine_tubehead_filtration": {
         "title": "A Garden Hose With a Filter and a Nozzle",
@@ -540,5 +674,33 @@ FLASHCARDS = {
         {"q": "Three transformers?", "a": "Step down, step up, autotransformer (p59)."},
         {"q": "Heat unit formula?", "a": "Hu = kVp x mA x sec (p59)."},
         {"q": "Energy conversion at the target?", "a": "Less than 1 percent X-rays, 99 percent heat (p60)."}
+    ],
+    "rad_r05_mechanisms_direct_indirect": [
+        {"q": "Deterministic versus stochastic?", "a": "Deterministic: severity with dose, threshold. Stochastic: probability with dose, no threshold (p63)."},
+        {"q": "Three dose-response curves?", "a": "Threshold, linear, linear non-threshold (p63)."},
+        {"q": "Target in direct action?", "a": "DNA or RNA in the nucleus (p63)."},
+        {"q": "Indirect action product toxin?", "a": "Hydrogen peroxide from free radicals (p64)."},
+        {"q": "Three effects on cell kinetics?", "a": "Mitotic delay, cell death, recovery (p64)."}
+    ],
+    "rad_r05_somatic_genetic_radiosensitivity": [
+        {"q": "Define doubling dose.", "a": "Radiation needed to produce in the next generation as many additional mutations as arise spontaneously; about 2 Sv (p65)."},
+        {"q": "Casarett most sensitive and most resistant?", "a": "Vegetative intermitotic; fixed postmitotic (p66)."},
+        {"q": "Radioresponsiveness?", "a": "The time or rate at which radiation changes appear clinically (p66)."},
+        {"q": "Hypoxia and radioresistance?", "a": "Radioresistance rises by a factor of 2 or 3 (p67)."},
+        {"q": "Thyroid dose per FMX?", "a": "40 mR; 10 R produces thyroid cancer (p67)."}
+    ],
+    "rad_r05_tissue_effects_ars_embryo": [
+        {"q": "Three types of radiation caries?", "a": "Cervical (crown amputation), generalized superficial, dark pigmentation (p69)."},
+        {"q": "Why ORN in mandible?", "a": "Single blood supply (p69)."},
+        {"q": "Taste loss pattern?", "a": "Week 2-3; posterior two-thirds bitter and acid, anterior third sweet and salty (p68)."},
+        {"q": "GI syndrome dose (Table 5.1)?", "a": "6-10 Sv; death in two weeks for 80-100 percent (p69)."},
+        {"q": "Most sensitive period of gestation?", "a": "Organogenesis, 18 to 45 days (p71)."}
+    ],
+    "rad_r05_radiotherapy": [
+        {"q": "Conventional fractionation?", "a": "180-200 cGy daily, 5 per week, total 40-70 Gy (p74)."},
+        {"q": "Four R's?", "a": "Repair, reoxygenation, repopulation, redistribution (p74)."},
+        {"q": "Tolerance doses for shielding?", "a": "Cord 45 Gy, temporal lobe 60 Gy, mandible and TMJ 70 Gy (p74)."},
+        {"q": "Radiotherapy contraindicated in?", "a": "Osteogenic sarcoma, fibrosarcoma, resistant sarcomas, melanoma (p71-72)."},
+        {"q": "Uses of 131I and 32P?", "a": "Thyroid cancer; polycythaemia vera (p72)."}
     ],
 }

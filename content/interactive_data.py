@@ -51,6 +51,25 @@ CLASSIFICATION_PRESETS = {
             {"name": "Position Indicating Device", "badge": "Aim and Shape", "hemodynamics": "Conical | Round | Rectangular; 8 or 16 inch", "summary": "Lead lined long rectangular PID is most effective; conical plastic cone produces scatter."}
         ]
     },
+    "rad_r05_somatic_genetic_radiosensitivity": {
+        "title": "Casarett's Classification of Radiosensitivity (DMR p66)",
+        "types": [
+            {"name": "Vegetative Intermitotic", "badge": "Most Radiosensitive", "hemodynamics": "Divide Regularly | No Differentiation", "summary": "Early precursor stem cells of spermatogenic and erythroblastic series; basal cells of the oral mucous membrane."},
+            {"name": "Differentiating Intermitotic", "badge": "Less Sensitive", "hemodynamics": "Divide Less Often | Some Differentiation", "summary": "Inner enamel epithelium of developing teeth; intermediate haematopoietic cells; spermatocytes and oocytes."},
+            {"name": "Multipotential Connective Tissue", "badge": "Intermediate", "hemodynamics": "Divide Regularly | Limited Differentiation", "summary": "Vascular endothelial cells, fibroblasts, mesenchymal cells."},
+            {"name": "Reverting Postmitotic", "badge": "Radioresistant", "hemodynamics": "Divide Infrequently | Long Life Span", "summary": "Acinar and ductal cells of salivary glands and pancreas; parenchyma of liver, kidney, thyroid."},
+            {"name": "Fixed Postmitotic", "badge": "Most Radioresistant", "hemodynamics": "Never Divide", "summary": "Neurons, striated muscle, differentiated surface squamous cells of oral mucosa."}
+        ]
+    },
+    "rad_r05_radiotherapy": {
+        "title": "Tumours in Relation to Radiotherapy (DMR p71-72)",
+        "types": [
+            {"name": "Radiotherapy the Treatment of Choice", "badge": "Group 1", "hemodynamics": "Accessible Sites | Sensitive | Reticuloses", "summary": "Carcinoma of mouth, tongue, lip, skin, antrum, ethmoid, middle ear, intrinsic larynx; lymphosarcoma, reticulosarcoma, medulloblastoma; Hodgkin's disease and chronic leukaemias."},
+            {"name": "Radiotherapy and Surgery Both of Value", "badge": "Group 2", "hemodynamics": "Predominantly Surgical | Alternatives", "summary": "Nodal secondaries, mixed tumour of parotid, brain tumours; uterus, vulva, penis, trunk skin."},
+            {"name": "Indicated but of Limited Value", "badge": "Group 3", "hemodynamics": "Limited Cure", "summary": "Extrinsic larynx, pharynx, thyroid tumours, malignant salivary gland tumours."},
+            {"name": "Usually Contraindicated", "badge": "Group 4", "hemodynamics": "Resistant | Not of Value", "summary": "Osteogenic sarcoma, fibrosarcoma, other resistant sarcomas, melanoma; gut, prostate, hypernephroma, liver or lung secondaries."}
+        ]
+    },
     "rad_r03_luminescence_chemical_biological_uses": {
         "title": "Luminescent Materials (DMR p48-49)",
         "types": [
@@ -89,6 +108,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "An old style position indicating device through whose plastic tip the beam passes.",
         "diagnosis": "Conical PID - produces scattered radiation.",
         "viva_pearl": "Replaced by lead lined round or rectangular PIDs; long rectangular is best (DMR p55)."
+    },
+    {
+        "id": "spot_r05_cervical_radiation_caries",
+        "title": "Ring of Cervical Decay After Head and Neck Radiotherapy",
+        "clue": "Rampant lesions in cementum and dentin at the cervical areas spreading round the tooth in a patient with xerostomia after radiotherapy.",
+        "diagnosis": "Radiation caries, cervical type.",
+        "viva_pearl": "Progresses round the circumference and may amputate the crown (DMR p69)."
+    },
+    {
+        "id": "spot_r05_orn",
+        "title": "Non-healing Irradiated Mandible Without Periosteal Reaction",
+        "clue": "Exposed necrotic bone after an extraction in a mandible irradiated for oral cancer; radiograph shows no periosteal reaction.",
+        "diagnosis": "Osteoradionecrosis.",
+        "viva_pearl": "Mandible more than maxilla because of its single blood supply (DMR p69)."
     },
 ]
 
@@ -155,6 +188,22 @@ COMPARISON_PAIRS = [
         "table": [
             ["Filament circuit", "3-5 V via step down transformer", "mA - number of electrons"],
             ["High voltage circuit", "65,000-1,00,000 V via step up transformer", "kVp - accelerates electrons"]
+        ]
+    },
+    {
+        "id": "comp_r05_deterministic_stochastic",
+        "title": "Deterministic versus Stochastic Effects (DMR p63)",
+        "table": [
+            ["Deterministic", "Severity proportional to dose; threshold present", "Oral changes after radiotherapy"],
+            ["Stochastic", "Probability dose dependent; no threshold", "Radiation induced cancer"]
+        ]
+    },
+    {
+        "id": "comp_r05_orn_osteomyelitis",
+        "title": "Osteoradionecrosis versus Osteomyelitis (DMR p69)",
+        "table": [
+            ["Osteoradionecrosis", "Hypovascular, hypocellular, hypomineralized bone", "No periosteal reaction"],
+            ["Osteomyelitis", "Compared in this chapter only by its radiograph", "Periosteal reaction seen"]
         ]
     },
 ]

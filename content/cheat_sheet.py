@@ -92,6 +92,26 @@ CHAPTERS = [
 | **Transformers** | Step down, step up, autotransformer | (p59) |
 | **Heat units** | Hu = kVp x mA x sec | (p59) |
 | **Efficiency** | Under 1 percent X-rays, 99 percent heat | General 70 percent (p60) |"""
+            },
+            {
+                "title": "5. Radiology Chapter 5: Radiation Biology",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Deterministic / stochastic** | Threshold, severity / no threshold, probability | Cancer is stochastic (DMR p63) |
+| **Direct / indirect** | DNA hit / water radiolysis, free radicals, H2O2 | (p63-64) |
+| **Chromosome aberration** | After DNA synthesis single-arm; before, double-arm | (p64) |
+| **Doubling dose** | About 2 Sv | (p65) |
+| **Mental retardation** | 4 percent per 100 mSv at 8-15 weeks | (p65) |
+| **Casarett** | Vegetative intermitotic most sensitive; fixed postmitotic most resistant | (p66) |
+| **Hypoxia** | Radioresistance x 2 or 3 | (p67) |
+| **Critical organs (FMX)** | Marrow 13 mR; thyroid 40 mR; male gonads 0.3 mR | Cataract 500 R (p67) |
+| **Skin erythema** | About 450 rads | (p68) |
+| **Radiation caries** | Cervical, generalized superficial, pigmented | (p69) |
+| **ORN** | Mandible; no periosteal reaction | (p69) |
+| **ARS (Table 5.1)** | 1-2 Sv mild, 2-6 Sv severe haematopoietic, 6-10 Sv GI, above 10 Sv CNS | (p69) |
+| **Organogenesis** | 18-45 days most sensitive | (p71) |
+| **Fractionation** | 180-200 cGy, 5/week, 40-70 Gy | Four R's (p74) |
+| **Tolerance** | Cord 45, temporal lobe 60, mandible/TMJ 70 Gy | (p74) |"""
             }
         ]
     }
