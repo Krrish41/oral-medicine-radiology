@@ -1,0 +1,18 @@
+{
+  "name": "Oral Medicine and Radiology Pro \u2014 University Exam Monograph | BDS Clinical Vault",
+  "short_name": "Oral Medicine and Radiology Pro",
+  "description": "Year IV \u00b7 OMR: Oral Medicine and Radiology University Exam Preparation Suite & Clinical Monograph",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090a12",
+  "theme_color": "#090a12",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

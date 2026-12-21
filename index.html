@@ -1,0 +1,3319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+    <link rel="alternate icon" href="favicon.ico?v=2">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+    <link rel="manifest" href="manifest.json?v=2">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Oral Medicine and Radiology Pro">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#090a12" id="metaThemeColor">
+    <title>Oral Medicine and Radiology Pro — University Exam Monograph | BDS Clinical Vault</title>
+    <script>
+    (function() {
+        try {
+            var t = localStorage.getItem('bds.theme') || localStorage.getItem('bds.omr.theme') || localStorage.getItem('omr_theme');
+            if (t === 'light') {
+                document.documentElement.setAttribute('data-theme', 'light');
+                document.documentElement.classList.remove('dark');
+                document.documentElement.classList.add('light');
+                document.documentElement.style.colorScheme = 'light';
+            } else {
+                document.documentElement.setAttribute('data-theme', 'dark');
+                document.documentElement.classList.remove('light');
+                document.documentElement.classList.add('dark');
+                document.documentElement.style.colorScheme = 'dark';
+            }
+        } catch(e) {}
+    })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="portal-core/core-shell.css">
+    <script src="portal-core/core-engine.js"></script>
+    <style>
+        :root {
+            color-scheme: dark;
+
+            /* Per-portal Accent: loaded from shared portal-core/design-tokens.json */
+            --accent-primary: #3b82f6;
+            --accent-primary-dark: #1d4ed8;
+            --accent-btn-bg: #1d4ed8;
+            --accent-btn-hover: #1e40af;
+            --accent-btn-border: rgba(59, 130, 246, 0.55);
+            --accent-light: rgba(59, 130, 246, 0.12);
+            --accent-glow: rgba(59, 130, 246, 0.18);
+            --border-accent: rgba(56, 189, 248, 0.28);
+            --accent-text: #bfdbfe;
+            --accent-contrast: #172554;
+            --primary: #3b82f6;
+            --primary-dark: #1e40af;
+            --sidebar-w: 304px;
+
+            /* Shared Neutral Tokens (Obsidian Dark Default) */
+            --bg-base: #090a12;
+            --bg-surface: #101322;
+            --bg-card: #101322;
+            --bg-card-hover: #171b30;
+            --border-color: rgba(255, 255, 255, 0.09);
+            --border-strong: rgba(255, 255, 255, 0.18);
+            --border-active: #3b82f6;
+            --text-primary: #f8fafc;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+            --text-dim: #64748b;
+            --header-bg: rgba(9, 10, 18, 0.94);
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+            --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.5);
+            --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.7);
+        }
+
+        html[data-theme="light"], body.light {
+            color-scheme: light;
+            --bg-base: #f8fafc;
+            --bg-surface: #ffffff;
+            --bg-card: #ffffff;
+            --bg-card-hover: #f1f5f9;
+            --border-color: #e2e8f0;
+            --border-strong: #cbd5e1;
+            --border-active: #3b82f6;
+            --text-primary: #0f172a;
+            --text-secondary: #334155;
+            --text-muted: #64748b;
+            --header-bg: rgba(255, 255, 255, 0.94);
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+            --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        html[data-theme="dark"], body.dark {
+            color-scheme: dark;
+            --bg-base: #090a12;
+            --bg-surface: #101322;
+            --bg-card: #101322;
+            --bg-card-hover: #171b30;
+            --border-color: rgba(255, 255, 255, 0.09);
+            --border-strong: rgba(255, 255, 255, 0.18);
+            --border-active: #3b82f6;
+            --text-primary: #f8fafc;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+            --accent-primary: #3b82f6;
+            --accent-primary-dark: #1e40af;
+            --accent-light: rgba(56, 189, 248, 0.12);
+            --accent-glow: rgba(56, 189, 248, 0.18);
+            --header-bg: rgba(9, 10, 18, 0.94);
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.4);
+            --shadow-md: 0 4px 14px rgba(0,0,0,0.5);
+            --shadow-lg: 0 10px 30px rgba(0,0,0,0.7);
+        }
+
+        /* Ultra-thin surgical scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(148, 163, 184, 0.35);
+            border-radius: 999px;
+            border: 1px solid transparent;
+            background-clip: content-box;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(100, 116, 139, 0.6);
+        }
+        body.dark ::-webkit-scrollbar-thumb {
+            background: rgba(148, 163, 184, 0.25);
+        }
+        body.dark ::-webkit-scrollbar-thumb:hover {
+            background: rgba(148, 163, 184, 0.45);
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            scrollbar-width: thin;
+            scrollbar-color: rgba(148, 163, 184, 0.35) transparent;
+        }
+
+        /* Tactile button feedback */
+        .btn:active, .nav-btn:active, .speed-pill:active, .filter-chip:active {
+            transform: scale(0.96) translateY(1px);
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-base);
+            color: var(--text-primary);
+            line-height: 1.6;
+            height: 100vh;
+            display: flex;
+            flex-direction: row;
+            overflow: hidden;
+            font-size: 14px;
+        }
+
+        #sidebar-backdrop {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(4px);
+            z-index: 95;
+        }
+        #sidebar-backdrop.active {
+            display: block;
+        }
+
+        /* Sidebar - Docked 304px (Spec 2.6) */
+        .sidebar {
+            width: 304px;
+            min-width: 304px;
+            max-width: 304px;
+            flex-shrink: 0;
+            border-right: 1px solid var(--border-color);
+            background: var(--bg-surface);
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            position: sticky;
+            top: 0;
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 100;
+        }
+
+        /* Main View / Main Column */
+        .main-column {
+            flex: 1;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            overflow-y: auto;
+            position: relative;
+            background: var(--bg-base);
+        }
+
+        /* 64px Topbar */
+        .top-bar {
+            height: 64px;
+            min-height: 64px;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid var(--border-color);
+            background: var(--bg-surface);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            position: sticky;
+            top: 0;
+            z-index: 90;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+
+        .top-bar-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-width: 0;
+        }
+
+        .top-right-tools {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-shrink: 0;
+        }
+
+        @media (max-width: 1150px) {
+            .top-right-tools .btn-label {
+                display: none;
+            }
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--text-primary);
+            padding: 6px;
+            border-radius: var(--radius-sm);
+        }
+
+        @media (max-width: 1024px) {
+            .mobile-menu-btn {
+                display: inline-flex;
+            }
+            .sidebar {
+                position: fixed;
+                left: -320px;
+                top: 0;
+                bottom: 0;
+                width: 290px;
+                min-width: 290px;
+            }
+            .sidebar.open, .sidebar.active {
+                transform: translateX(320px);
+            }
+        }
+
+        .nav-btn {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            padding: 7px 14px;
+            border-radius: 8px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .nav-btn:hover {
+            background: var(--accent-light);
+            border-color: var(--accent-primary);
+            color: var(--accent-primary);
+        }
+
+        .nav-btn-primary {
+            background: var(--accent-btn-bg);
+            color: #ffffff !important;
+            border: 1px solid var(--accent-btn-border);
+            font-weight: 700;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+        }
+        .nav-btn-primary:hover {
+            background: var(--accent-btn-hover);
+            border-color: var(--accent-primary);
+            color: #ffffff !important;
+            box-shadow: 0 0 14px var(--accent-glow);
+        }
+
+        .sidebar-header {
+            padding: 14px 16px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .search-box {
+            position: relative;
+            margin-bottom: 10px;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 9px 36px 9px 12px;
+            background: var(--bg-base);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            color: var(--text-primary);
+            font-size: 0.85rem;
+            font-family: inherit;
+            outline: none;
+            transition: border-color 0.2s ease;
+        }
+        .search-input:focus {
+            border-color: var(--accent-primary);
+            box-shadow: 0 0 0 3px var(--accent-glow);
+        }
+
+        .search-kbd {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            font-size: 0.7rem;
+            padding: 1px 5px;
+            color: var(--text-muted);
+            pointer-events: none;
+        }
+
+        .category-scroll {
+            display: flex;
+            gap: 6px;
+            overflow-x: auto;
+            padding-bottom: 4px;
+        }
+
+        .filter-chip {
+            white-space: nowrap;
+            background: var(--bg-base);
+            border: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            font-size: 0.72rem;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .filter-chip:hover:not(.active) {
+            background: var(--accent-light);
+            color: var(--text-primary);
+            border-color: var(--border-accent);
+        }
+        .filter-chip.active {
+            background: var(--accent-btn-bg);
+            color: #ffffff !important;
+            border-color: var(--accent-btn-border);
+            box-shadow: 0 0 10px var(--accent-glow);
+            font-weight: 700;
+        }
+        .filter-chip.active:hover {
+            background: var(--accent-btn-hover);
+            border-color: var(--accent-primary);
+            color: #ffffff !important;
+        }
+
+        .topic-list {
+            flex: 1;
+            overflow-y: auto;
+            padding: 8px;
+        }
+
+        .topic-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 10px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            margin-bottom: 4px;
+            border: 1px solid transparent;
+        }
+        .topic-item:hover {
+            background: var(--bg-card-hover);
+        }
+        .topic-item.active {
+            background: var(--accent-light);
+            border-color: var(--accent-primary);
+        }
+        .topic-check {
+            margin-top: 2px;
+            color: var(--text-muted);
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+        .topic-check.completed {
+            color: var(--accent-primary);
+        }
+        .topic-info {
+            flex: 1;
+            min-width: 0;
+        }
+        .topic-title {
+            font-size: 0.86rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            line-height: 1.35;
+        }
+        .topic-meta {
+            font-size: 0.72rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+            margin-top: 2px;
+        }
+
+        /* Content Area */
+        .content-area {
+            flex: 1;
+            min-width: 0;
+            padding: 24px 32px 120px 32px;
+            overflow-y: auto;
+        }
+
+        /* Dashboard Hero */
+        .dash-hero {
+            background: linear-gradient(135deg, rgba(5, 150, 105, 0.08), rgba(4, 120, 87, 0.03));
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .dash-badge {
+            display: inline-block;
+            background: var(--accent-light);
+            color: var(--accent-primary);
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 3px 10px;
+            border-radius: 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+        .dash-title {
+            font-family: 'Newsreader', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+        .dash-subtitle {
+            font-size: 0.88rem;
+            color: var(--text-secondary);
+            margin-top: 4px;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 12px;
+            margin-bottom: 28px;
+        }
+        .stat-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 14px 18px;
+            box-shadow: var(--shadow-sm);
+        }
+        .stat-val {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--accent-primary);
+            line-height: 1.1;
+        }
+        .stat-lbl {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            font-weight: 600;
+            margin-top: 4px;
+        }
+
+        /* Chapter View Header & Tabs */
+        .chapter-header {
+            margin-bottom: 20px;
+        }
+        .chapter-top-badge {
+            display: inline-block;
+            background: var(--accent-light);
+            color: var(--accent-primary);
+            font-size: 0.75rem;
+            font-weight: 800;
+            padding: 3px 10px;
+            border-radius: 6px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            border: 1px solid var(--accent-primary);
+        }
+        html[data-theme="light"] .chapter-top-badge,
+        body.light .chapter-top-badge {
+            background: rgba(56, 189, 248, 0.12);
+            color: #1d4ed8;
+            border-color: rgba(56, 189, 248, 0.4);
+        }
+        html[data-theme="dark"] .chapter-top-badge,
+        body.dark .chapter-top-badge {
+            background: rgba(56, 189, 248, 0.18);
+            color: #bfdbfe;
+            border-color: rgba(56, 189, 248, 0.6);
+        }
+        .chapter-title-display {
+            font-family: 'Newsreader', serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            line-height: 1.2;
+            letter-spacing: -0.5px;
+        }
+
+        .tab-bar-container {
+            position: relative;
+            background: var(--bg-base);
+            z-index: 30;
+            padding: 10px 0;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .tab-bar {
+            display: flex;
+            gap: 6px;
+            overflow-x: auto;
+            padding-bottom: 4px;
+        }
+        .tab-btn {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            font-size: 0.82rem;
+            font-weight: 600;
+            padding: 8px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            white-space: nowrap;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: var(--shadow-sm);
+        }
+        .tab-btn:hover {
+            background: var(--bg-card-hover);
+            color: var(--text-primary);
+        }
+        .tab-btn.active {
+            background: var(--accent-btn-bg);
+            color: #ffffff !important;
+            border-color: var(--accent-btn-border);
+            box-shadow: 0 4px 12px var(--accent-glow);
+            font-weight: 700;
+        }
+
+        /* 15-Mark Master Essay Reading Ergonomics */
+        .master-essay-content {
+            max-width: 76ch;
+            margin: 0 auto;
+        }
+        .pearl-card {
+            background: var(--accent-light);
+            border-left: 4px solid var(--accent-primary);
+            border-radius: 0 8px 8px 0;
+            padding: 14px 18px;
+            margin-bottom: 24px;
+            font-size: 0.92rem;
+            color: var(--text-primary);
+        }
+        .essay-section-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 24px 28px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow-sm);
+        }
+        .essay-section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 14px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 10px;
+        }
+        .essay-section-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+        .essay-body {
+            font-size: 0.96rem;
+            line-height: 1.72;
+            color: var(--text-secondary);
+        }
+        .essay-body h4 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin: 18px 0 8px 0;
+        }
+        .essay-body p {
+            margin-bottom: 14px;
+        }
+        .essay-body ul, .essay-body ol {
+            padding-left: 22px;
+            margin-bottom: 14px;
+        }
+        .essay-body li {
+            margin-bottom: 6px;
+        }
+        .essay-body table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 18px 0;
+            font-size: 0.88rem;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .essay-body th, .essay-body td {
+            padding: 10px 14px;
+            border: 1px solid var(--border-color);
+            text-align: left;
+        }
+        .essay-body th {
+            background: var(--bg-base);
+            color: var(--text-primary);
+            font-weight: 700;
+        }
+        .essay-body tr:nth-child(even) {
+            background: var(--bg-card-hover);
+        }
+        .essay-body pre {
+            background: #0f172a;
+            color: #a7f3d0;
+            border-radius: 8px;
+            padding: 14px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.85rem;
+            overflow-x: auto;
+            margin: 16px 0;
+        }
+
+        /* Layman Intuition Card */
+        .layman-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 28px;
+            box-shadow: var(--shadow-sm);
+        }
+        .layman-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .layman-badge {
+            background: #e0f2fe;
+            color: #1d4ed8;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 3px 10px;
+            border-radius: 6px;
+        }
+        .layman-title {
+            font-family: 'Newsreader', serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+        .layman-body {
+            font-size: 1.02rem;
+            line-height: 1.8;
+            color: var(--text-secondary);
+        }
+
+        /* Classification / Types Explorer */
+        .types-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 18px;
+        }
+        .type-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.2s ease;
+        }
+        .type-card:hover {
+            border-color: var(--accent-primary);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+        .type-card-badge {
+            display: inline-block;
+            background: var(--accent-light);
+            color: var(--accent-primary);
+            font-size: 0.72rem;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-bottom: 8px;
+        }
+        .type-card-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+        .type-card-stat {
+            background: var(--bg-base);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 6px 10px;
+            font-size: 0.78rem;
+            font-family: 'JetBrains Mono', monospace;
+            color: var(--accent-primary);
+            margin-bottom: 10px;
+        }
+        .type-card-summary {
+            font-size: 0.88rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        /* Diagrams Gallery */
+        .diagram-container {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: var(--shadow-sm);
+        }
+        .diagram-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 14px;
+        }
+        .diagram-viewer-box {
+            cursor: zoom-in;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            background: #0f172a;
+        }
+
+        /* Examiner Viva Voce */
+        .viva-item {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 18px 22px;
+            margin-bottom: 14px;
+            box-shadow: var(--shadow-sm);
+        }
+        .viva-q {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+        .viva-speaker-btn {
+            background: var(--bg-base);
+            border: 1px solid var(--border-color);
+            color: var(--accent-primary);
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            flex-shrink: 0;
+            transition: all 0.2s ease;
+        }
+        .viva-speaker-btn:hover {
+            background: var(--accent-light);
+            border-color: var(--accent-primary);
+        }
+        .viva-reveal-btn {
+            background: var(--bg-base);
+            border: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 5px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 6px;
+        }
+        .viva-ans {
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px dashed var(--border-color);
+            font-size: 0.92rem;
+            color: var(--text-secondary);
+            display: none;
+        }
+        .viva-ans.revealed {
+            display: block;
+        }
+
+        /* Active Recall Flashcards */
+        .flashcard-wrap {
+            max-width: 620px;
+            margin: 20px auto;
+            perspective: 1000px;
+        }
+        .flashcard {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            min-height: 280px;
+            padding: 36px 32px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            cursor: pointer;
+            box-shadow: var(--shadow-md);
+            position: relative;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+        .flashcard:hover {
+            border-color: var(--accent-primary);
+        }
+        .flashcard-tag {
+            position: absolute;
+            top: 18px;
+            left: 20px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--accent-primary);
+        }
+        .flashcard-instruction {
+            position: absolute;
+            bottom: 16px;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+        .flashcard-text {
+            font-size: 1.18rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+        .flashcard-controls {
+            display: flex;
+            justify-content: center;
+            gap: 14px;
+            margin-top: 20px;
+        }
+
+        /* Exam Simulator & Rubric */
+        .exam-sim-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 24px;
+            box-shadow: var(--shadow-sm);
+        }
+        .rubric-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .rubric-info h4 {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+        .rubric-info p {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+        }
+        .rubric-slider {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Clinical Notes */
+        .notes-textarea {
+            width: 100%;
+            height: 380px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 16px;
+            font-family: inherit;
+            font-size: 0.95rem;
+            color: var(--text-primary);
+            line-height: 1.6;
+            outline: none;
+            resize: vertical;
+        }
+        .notes-textarea:focus {
+            border-color: var(--accent-primary);
+            box-shadow: 0 0 0 3px var(--accent-glow);
+        }
+
+        /* Modern Floating Island Audio Player Dock */
+        .audio-dock {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: calc(100% - 48px);
+            max-width: 1040px;
+            z-index: 1050;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(28px) saturate(180%);
+            -webkit-backdrop-filter: blur(28px) saturate(180%);
+            border: 1px solid rgba(5, 150, 105, 0.25);
+            border-radius: 22px;
+            box-shadow: 0 16px 42px -6px rgba(15, 23, 42, 0.25), 0 4px 16px rgba(0, 0, 0, 0.05);
+            padding: 12px 22px;
+            display: block;
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease;
+        }
+        body.dark .audio-dock {
+            background: rgba(15, 23, 42, 0.94);
+            border: 1px solid rgba(16, 185, 129, 0.25);
+            box-shadow: 0 20px 50px -8px rgba(0, 0, 0, 0.75), 0 0 24px rgba(5, 150, 105, 0.18);
+        }
+        .audio-dock.hidden {
+            transform: translate(-50%, 150%);
+            opacity: 0;
+            pointer-events: none;
+        }
+        .audio-dock-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+        .audio-dock-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-width: 200px;
+            max-width: 300px;
+            flex-shrink: 0;
+        }
+        .audio-dock-track-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #059669 0%, #047857 100%);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 4px 12px rgba(5, 150, 105, 0.3);
+        }
+        .audio-dock.is-playing .audio-dock-track-icon {
+            animation: pulseTrackIcon 2.4s ease-in-out infinite;
+        }
+        @keyframes pulseTrackIcon {
+            0%, 100% { transform: scale(1); box-shadow: 0 4px 12px rgba(5, 150, 105, 0.3); }
+            50% { transform: scale(1.05); box-shadow: 0 6px 18px rgba(5, 150, 105, 0.45); }
+        }
+        .audio-dock-track-title {
+            font-size: 9pt;
+            font-weight: 700;
+            color: var(--text-primary);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .audio-dock-chapter-title {
+            font-size: 7.5pt;
+            color: var(--text-muted);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            margin-top: 2px;
+        }
+        .audio-dock-controls-wrap {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            flex: 1;
+            min-width: 240px;
+        }
+        .audio-dock-buttons {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .audio-control-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-primary);
+            cursor: pointer;
+            padding: 6px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+        }
+        .audio-control-btn:hover {
+            background: var(--bg-card-hover);
+            color: var(--accent-primary);
+        }
+        .audio-btn-playpause {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--accent-btn-bg);
+            border: 1px solid var(--accent-btn-border);
+            color: #ffffff !important;
+            box-shadow: 0 4px 14px var(--accent-glow);
+        }
+        .audio-btn-playpause:hover {
+            background: var(--accent-btn-hover);
+            transform: scale(1.04);
+        }
+        .audio-dock-progress-wrap {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            width: 100%;
+            max-width: 440px;
+        }
+        .audio-time-label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 7.5pt;
+            color: var(--text-muted);
+            min-width: 36px;
+        }
+        .audio-scrubber {
+            flex: 1;
+            -webkit-appearance: none;
+            appearance: none;
+            height: 4px;
+            border-radius: 999px;
+            background: #cbd5e1;
+            outline: none;
+            cursor: pointer;
+        }
+        body.dark .audio-scrubber {
+            background: #334155;
+        }
+        .audio-scrubber::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--accent-primary);
+            cursor: pointer;
+        }
+        .audio-dock-options {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+        .audio-voice-select {
+            background: var(--bg-base);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            font-size: 7.5pt;
+            font-weight: 600;
+            padding: 4px 8px;
+            border-radius: 8px;
+            outline: none;
+            cursor: pointer;
+            max-width: 160px;
+        }
+        .audio-speed-selector {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            background: var(--bg-base);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 3px 6px;
+        }
+        .speed-label {
+            font-size: 7.5pt;
+            color: var(--text-primary);
+            font-weight: 700;
+            margin-right: 2px;
+        }
+        .speed-pill {
+            background: transparent;
+            border: none;
+            color: var(--text-secondary);
+            font-size: 7.5pt;
+            font-weight: 700;
+            padding: 3px 6px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .speed-pill:hover {
+            color: var(--accent-primary);
+        }
+        .speed-pill.active {
+            background: var(--accent-btn-bg);
+            color: #ffffff !important;
+            border: 1px solid var(--accent-btn-border);
+            font-weight: 700;
+        }
+        .audio-dock-close {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            cursor: pointer;
+            padding: 6px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .audio-dock-close:hover {
+            background: var(--bg-card-hover);
+            color: #ef4444;
+        }
+
+        body.is-dashboard .content-area {
+            padding-bottom: 36px !important;
+        }
+
+        /* Modals */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(15, 23, 42, 0.82);
+            backdrop-filter: blur(8px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            padding: 20px;
+        }
+        .modal-box {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            max-width: 960px;
+            width: 100%;
+            max-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+        .modal-header {
+            padding: 14px 20px;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .modal-body {
+            padding: 20px;
+            overflow-y: auto;
+            flex: 1;
+        }
+
+        @media (max-width: 1024px) {
+            .audio-dock {
+                bottom: calc(12px + env(safe-area-inset-bottom, 0px)) !important;
+                padding: 10px 16px;
+            }
+            .sidebar {
+                position: fixed;
+                left: 0;
+                top: 61px;
+                bottom: 0;
+                transform: translateX(-100%);
+            }
+            .sidebar.open {
+                transform: translateX(0);
+            }
+            .content-area {
+                padding: 16px 16px calc(40px + env(safe-area-inset-bottom, 20px)) 16px;
+            }
+            .dash-hero-card {
+                flex-direction: column !important;
+                padding: 20px 18px !important;
+                align-items: flex-start !important;
+                gap: 16px !important;
+            }
+            .dash-hero-image-box {
+                display: none !important;
+            }
+            .dash-hero-title {
+                font-size: 1.45rem !important;
+                line-height: 1.25 !important;
+            }
+            .dash-hero-sub {
+                font-size: 0.85rem !important;
+                line-height: 1.45 !important;
+                margin-bottom: 12px !important;
+            }
+            .dash-hero-badge {
+                font-size: 0.68rem !important;
+                letter-spacing: 0.08em !important;
+                line-height: 1.3 !important;
+                border-radius: 9999px !important;
+                max-width: 100% !important;
+            }
+            .dash-hero-meta {
+                gap: 8px !important;
+            }
+            .dash-hero-stat {
+                font-size: 0.76rem !important;
+                padding: 4px 10px !important;
+            }
+            .dash-cheat-sheet-card {
+                padding: 16px !important;
+                flex-direction: column !important;
+                align-items: stretch !important;
+                gap: 14px !important;
+            }
+            .dash-cheat-sheet-card .nav-btn-primary {
+                width: 100% !important;
+                justify-content: center !important;
+                text-align: center !important;
+            }
+            .stats-grid-dashboard {
+                grid-template-columns: repeat(2, 1fr) !important;
+                gap: 10px !important;
+            }
+            .stat-card-box {
+                padding: 12px 14px !important;
+            }
+            .stat-card-val {
+                font-size: 1.5rem !important;
+            }
+            .stat-card-label {
+                font-size: 0.68rem !important;
+            }
+            .dashboard-topic-cards-grid {
+                grid-template-columns: 1fr !important;
+                gap: 12px !important;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .stats-grid-dashboard {
+                grid-template-columns: repeat(2, 1fr) !important;
+                gap: 8px !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                padding: 0.6rem 1rem;
+            }
+            .chapter-title-display {
+                font-size: 1.6rem;
+            }
+            .audio-dock {
+                bottom: 0 !important;
+                left: 0 !important;
+                right: 0 !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                transform: translateX(0) translateY(0) !important;
+                border-radius: 18px 18px 0 0 !important;
+                border-left: none !important;
+                border-right: none !important;
+                border-bottom: none !important;
+                padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 16px)) 14px !important;
+                box-shadow: 0 -8px 32px rgba(0, 0, 0, 0.7) !important;
+            }
+            .audio-dock.hidden {
+                transform: translateX(0) translateY(120%) !important;
+                opacity: 0 !important;
+                pointer-events: none !important;
+            }
+            .audio-dock-inner {
+                gap: 8px !important;
+            }
+            .audio-dock-meta {
+                min-width: 0 !important;
+                flex: 1 !important;
+                gap: 8px !important;
+            }
+            .audio-dock-track-icon {
+                width: 32px !important;
+                height: 32px !important;
+                border-radius: 8px !important;
+            }
+            .audio-dock-controls-wrap {
+                min-width: 0 !important;
+                width: 100% !important;
+                order: 3 !important;
+                gap: 4px !important;
+            }
+            .audio-dock-buttons {
+                gap: 14px !important;
+            }
+            .audio-btn-playpause {
+                width: 34px !important;
+                height: 34px !important;
+            }
+            .audio-dock-options {
+                gap: 8px !important;
+            }
+            .audio-voice-wrap {
+                display: none;
+            }
+        }
+
+        /* Responsive Data Tables */
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+            margin: 18px 0 24px 0;
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-surface);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.88rem;
+            line-height: 1.5;
+            text-align: left;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .data-table th, .data-table td {
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .data-table th {
+            background: var(--bg-surface);
+            color: var(--accent-primary);
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.74rem;
+            letter-spacing: 0.06em;
+            border-bottom: 2px solid var(--accent-primary);
+        }
+
+        .data-table tbody tr:nth-child(even) {
+            background: rgba(99, 102, 241, 0.03);
+        }
+
+        body.dark .data-table tbody tr:nth-child(even) {
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .data-table tbody tr:hover {
+            background: rgba(99, 102, 241, 0.08);
+        }
+
+        /* Clinical Formula Callout Box */
+        .formula-card {
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.08) 0%, rgba(139, 92, 246, 0.04) 100%);
+            border: 1px solid rgba(99, 102, 241, 0.3);
+            border-left: 4px solid var(--accent-primary);
+            border-radius: 10px;
+            padding: 14px 18px;
+            margin: 16px 0;
+        }
+
+        .formula-header {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--accent-primary);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 6px;
+        }
+
+        .formula-equation {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            padding: 4px 0;
+        }
+
+        /* Callout Alerts */
+        .callout-alert {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 14px 18px;
+            border-radius: 10px;
+            margin: 16px 0;
+            font-size: 0.92rem;
+            line-height: 1.55;
+        }
+
+        .callout-alert.alert-tip {
+            background: rgba(16, 185, 129, 0.08);
+            border: 1px solid rgba(16, 185, 129, 0.25);
+            border-left: 4px solid #10b981;
+            color: var(--text-primary);
+        }
+
+        .callout-alert.alert-note {
+            background: rgba(99, 102, 241, 0.08);
+            border: 1px solid rgba(99, 102, 241, 0.25);
+            border-left: 4px solid #3b82f6;
+            color: var(--text-primary);
+        }
+
+        .callout-alert.alert-important {
+            background: rgba(245, 158, 11, 0.08);
+            border: 1px solid rgba(245, 158, 11, 0.25);
+            border-left: 4px solid #f59e0b;
+            color: var(--text-primary);
+        }
+
+        .content-list, .content-list-ordered {
+            padding-left: 24px;
+            margin: 10px 0 16px 0;
+        }
+
+        .content-list li, .content-list-ordered li {
+            margin-bottom: 6px;
+            line-height: 1.55;
+            color: var(--text-secondary);
+        }
+
+        .content-para {
+            margin-bottom: 12px;
+            line-height: 1.65;
+            color: var(--text-secondary);
+        }
+
+        .algorithm-block {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 14px 16px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.85rem;
+            overflow-x: auto;
+            margin: 16px 0;
+            color: var(--text-primary);
+        }
+
+        .inline-code {
+            background: rgba(99, 102, 241, 0.1);
+            color: var(--accent-primary);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.85em;
+        }
+
+        /* Dashboard Specific Styles matching Calm Obsidian Theme */
+        .dash-hero-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--accent-primary);
+            border-radius: 14px;
+            padding: 26px 30px;
+            margin-bottom: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            color: var(--text-primary);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .dash-hero-badge {
+            display: inline-block;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            background: var(--accent-light);
+            color: var(--accent-primary);
+            padding: 4px 12px;
+            border-radius: 9999px;
+            margin-bottom: 12px;
+        }
+
+        .dash-hero-title {
+            font-size: 1.9rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin: 0 0 8px 0;
+            letter-spacing: -0.02em;
+            line-height: 1.25;
+        }
+
+        .dash-hero-sub {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            margin: 0 0 16px 0;
+            line-height: 1.5;
+        }
+
+        .dash-hero-meta {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .dash-hero-stat {
+            font-size: 0.84rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-color);
+            padding: 5px 14px;
+            border-radius: 9999px;
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .dash-hero-image-box {
+            flex-shrink: 0;
+            width: 260px;
+            height: 140px;
+            border-radius: 10px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.2);
+            border: 1px solid var(--border-color);
+        }
+
+        .dash-cheat-sheet-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--accent-primary);
+            border-radius: 14px;
+            padding: 20px 24px;
+            margin-bottom: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            color: var(--text-primary);
+            box-shadow: var(--shadow-sm);
+            flex-wrap: wrap;
+        }
+
+        .cheat-sheet-badge-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background: var(--accent-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            color: var(--accent-primary);
+        }
+
+        .stats-grid-dashboard {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .stat-card-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 18px 20px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .stat-card-label {
+            font-size: 0.76rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-muted);
+            margin-bottom: 6px;
+            font-weight: 600;
+        }
+
+        .stat-card-val {
+            font-size: 1.85rem;
+            font-weight: 800;
+            color: var(--accent-primary);
+            line-height: 1.2;
+        }
+
+        .progress-banner-dash {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 18px 22px;
+            margin-bottom: 24px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .progress-bar-bg-dash {
+            width: 100%;
+            height: 9px;
+            background-color: var(--border-color);
+            border-radius: 999px;
+            overflow: hidden;
+            margin-top: 10px;
+        }
+
+        .progress-bar-fill-dash {
+            height: 100%;
+            background: linear-gradient(90deg, #3b82f6 0%, #3b82f6 50%, #10b981 100%);
+            border-radius: 999px;
+            width: 0%;
+            transition: width 0.4s ease;
+        }
+
+        .dashboard-topic-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+            gap: 16px;
+        }
+
+        .dash-topic-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: all 0.25s ease;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .dash-topic-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--accent-primary);
+            box-shadow: var(--shadow-md);
+        }
+
+        .dash-topic-card.completed {
+            border-color: rgba(16, 185, 129, 0.4);
+            background: rgba(16, 185, 129, 0.02);
+        }
+
+        .dash-card-header-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+
+        .dash-card-chapter-tag {
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--accent-primary);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        .dash-card-title-text {
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            line-height: 1.35;
+            margin-bottom: 6px;
+        }
+
+        .dash-card-source-text {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-bottom: 16px;
+        }
+
+        .dash-card-footer-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-top: 12px;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .toggle-complete-btn {
+            background: transparent;
+            border: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            font-size: 0.78rem;
+            padding: 6px 12px;
+            border-radius: 7px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .toggle-complete-btn:hover {
+            border-color: var(--accent-primary);
+            color: var(--accent-primary);
+        }
+
+        .toggle-complete-btn.is-completed {
+            background: rgba(16, 185, 129, 0.1);
+            border-color: #10b981;
+            color: #10b981;
+        }
+
+        /* Focus Timer Pill */
+        .focus-timer-pill {
+            display: inline-flex;
+            align-items: center;
+        }
+        .btn-focus-timer {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        .btn-focus-timer.running {
+            border-color: var(--accent-primary) !important;
+            color: var(--accent-primary) !important;
+            box-shadow: 0 0 10px var(--accent-glow) !important;
+        }
+
+        .search-kbd-btn {
+            position: absolute;
+            right: 8px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            cursor: pointer;
+            font-size: 0.72rem;
+            display: flex;
+            align-items: center;
+            padding: 0;
+            z-index: 2;
+        }
+        .kbd-label {
+            background: var(--bg-surface, rgba(255, 255, 255, 0.08));
+            border: 1px solid var(--border-color, rgba(255, 255, 255, 0.12));
+            border-radius: 4px;
+            padding: 2px 5px;
+            font-size: 0.68rem;
+            font-family: 'JetBrains Mono', monospace;
+            color: var(--text-muted);
+            font-weight: 600;
+            line-height: 1;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="dark is-dashboard">
+
+    <aside class="portal-sidebar" id="sidebar"></aside>
+
+    <!-- Main View Column -->
+    <div class="main-column" id="mainView">
+        <header class="portal-topbar" id="portalTopBar" data-testid="topbar"></header>
+
+        <!-- Main Content Viewer -->
+        <main class="content-area" id="mainContent">
+            <!-- Dynamically rendered (Dashboard or Chapter View) -->
+        </main>
+    </div>
+
+    <!-- Floating Island Audio Dock -->
+    <div id="masterAudioDock" class="audio-dock hidden">
+        <div class="audio-dock-inner">
+            <div class="audio-dock-meta">
+                <div class="audio-dock-track-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></div>
+                <div class="audio-dock-text">
+                    <div style="display: flex; align-items: center; gap: 8px;">
+                        <div class="audio-dock-track-title" id="audioDockTrackTitle">15-Mark Answer</div>
+                        <button class="audio-switch-pill" onclick="openAudioSectionModal()" title="Switch Audio Section">Switch ▾</button>
+                    </div>
+                    <div class="audio-dock-chapter-title" id="audioDockChapterTitle">Oral Medicine and Radiology Monograph</div>
+                </div>
+            </div>
+
+            <div class="audio-dock-controls-wrap">
+                <div class="audio-dock-buttons">
+                    <button class="audio-control-btn" onclick="prevAudioTrack()" title="Previous Section"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="19 20 9 12 19 4 19 20" fill="currentColor"/><line x1="5" y1="19" x2="5" y2="5"/></svg></button>
+                    <button class="audio-control-btn audio-btn-playpause" onclick="togglePlayPauseAudio()" id="audioDockPlayPauseBtn" title="Play / Pause"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg></button>
+                    <button class="audio-control-btn" onclick="nextAudioTrack()" title="Next Section"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 4 15 12 5 20 5 4" fill="currentColor"/><line x1="19" y1="5" x2="19" y2="19"/></svg></button>
+                </div>
+                <div class="audio-dock-progress-wrap">
+                    <span class="audio-time-label" id="audioCurrentTime">0:00</span>
+                    <input type="range" class="audio-scrubber" id="audioProgressScrubber" min="0" max="100" value="0" oninput="onAudioScrub(this.value)" aria-label="Audio playback progress scrubber">
+                    <span class="audio-time-label" id="audioDuration">0:00</span>
+                </div>
+            </div>
+
+            <div class="audio-dock-options">
+                <div class="audio-voice-wrap" title="Narration Voice Engine">
+                    <span class="speed-label">Voice:</span>
+                    <select id="audioVoiceSelect" class="audio-voice-select" onchange="onVoiceSelected(this.value)" aria-label="Select Narration Voice">
+                        <option value="auto">Natural / System Default</option>
+                    </select>
+                </div>
+                <div class="audio-speed-selector">
+                    <span class="speed-label">Speed:</span>
+                    <button class="speed-pill active" onclick="setAudioPlaybackRate(1.0)" data-speed="1.0">1x</button>
+                    <button class="speed-pill" onclick="setAudioPlaybackRate(1.25)" data-speed="1.25">1.25x</button>
+                    <button class="speed-pill" onclick="setAudioPlaybackRate(1.5)" data-speed="1.5">1.5x</button>
+                    <button class="speed-pill" onclick="setAudioPlaybackRate(2.0)" data-speed="2.0">2x</button>
+                </div>
+                <button class="audio-dock-close" onclick="closeAudioDock()" title="Stop and Close Player"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio Section Selection Modal -->
+    <div class="modal-overlay" id="audioSectionModal" onclick="closeAudioSectionModal(event)">
+        <div class="audio-section-modal-box" onclick="event.stopPropagation()">
+            <div class="modal-header">
+                <div>
+                    <div style="font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent-primary);">Audio Walk • Narration Mode</div>
+                    <h3 id="audioModalTopicTitle" style="font-size: 1.05rem; font-weight: 700; color: var(--text-primary); margin-top: 2px;">Select Narration Section</h3>
+                </div>
+                <button class="audio-dock-close" onclick="closeAudioSectionModal()"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+            </div>
+            <div class="audio-section-modal-body">
+                <p style="font-size: 0.82rem; color: var(--text-secondary); margin: 0 0 4px 0;">Choose which clinical section to listen to in this topic:</p>
+                <div class="audio-section-options-grid">
+                    <div class="audio-section-card" onclick="selectAndPlaySection('master')">
+                        <div class="audio-section-card-header">
+                            <span class="audio-section-badge">Standard Essay</span>
+                            <span style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono);">~12-15 min</span>
+                        </div>
+                        <div class="audio-section-card-title">15-Mark Master Answer</div>
+                        <div class="audio-section-card-desc">Comprehensive medical essay covering definition, pathophysiology, clinical criteria, differential diagnosis, investigations, and definitive pharmacotherapy.</div>
+                        <button class="audio-card-btn" onclick="event.stopPropagation(); selectAndPlaySection('master');">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg> Play 15-Mark Answer
+                        </button>
+                    </div>
+
+                    <div class="audio-section-card" onclick="selectAndPlaySection('viva')">
+                        <div class="audio-section-card-header">
+                            <span class="audio-section-badge viva">High-Yield Viva</span>
+                            <span style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono);">~4-6 min</span>
+                        </div>
+                        <div class="audio-section-card-title">Examiner Viva Pearls</div>
+                        <div class="audio-section-card-desc">High-frequency viva questions, chairside medical management, dental precautions, drug doses, and examiner traps.</div>
+                        <button class="audio-card-btn" style="background: #d946ef; color: #fff;" onclick="event.stopPropagation(); selectAndPlaySection('viva');">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg> Play Viva Pearls
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Master PDF Modal -->
+    <div class="modal-overlay" id="pdfModal" onclick="closePdfModal(event)">
+        <div class="modal-box" style="height: 85vh;" onclick="event.stopPropagation()">
+            <div class="modal-header">
+                <h3 style="font-size: 1.1rem; font-weight: 700;">Oral Medicine and Radiology Master Compendium (PDF)</h3>
+                <div style="display: flex; gap: 8px;">
+                    <a href="Oral_Medicine_and_Radiology_Master_Notes.pdf" download class="nav-btn nav-btn-primary" style="padding: 4px 10px; font-size: 0.78rem;">Download</a>
+                    <button class="audio-dock-close" onclick="closePdfModal()"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+                </div>
+            </div>
+            <div class="modal-body" style="padding: 0;">
+                <iframe src="Oral_Medicine_and_Radiology_Master_Notes.pdf" style="width: 100%; height: 100%; border: none;"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Spotter / Diagram Zoom Modal -->
+    <div class="modal-overlay" id="modal" onclick="closeDiagramModal(event)">
+        <div class="modal-box" onclick="event.stopPropagation()">
+            <div class="modal-header">
+                <h3 id="modalDiagramTitle" style="font-size: 1.1rem; font-weight: 700;">Clinical Schematic</h3>
+                <button class="audio-dock-close" onclick="closeDiagramModal()"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+            </div>
+            <div class="modal-body" id="modalDiagramBody" style="display:flex; justify-content:center; align-items:center; background:#0f172a;">
+                <!-- Injected SVG / Image -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Platform detection for keyboard shortcut hints (Ctrl K vs ⌘K)
+        (function() {
+            try {
+                const isMac = typeof navigator !== 'undefined' && /Mac|iPod|iPhone|iPad/.test(navigator.platform);
+                const kbdString = isMac ? '⌘K' : 'Ctrl K';
+                window.addEventListener('DOMContentLoaded', () => {
+                    document.querySelectorAll('.kbd-label').forEach(el => el.textContent = kbdString);
+                });
+            } catch(e) {}
+        })();
+
+        const CHAPTERS = [];
+        const COMPARISONS = [];
+        const RUBRIC = [];
+
+        let currentChapterIdx = -1;
+        let currentDashFilter = 'all';
+        let activeTab = 'master';
+        let currentCategory = 'All';
+        let completedTopics = JSON.parse(localStorage.getItem('bds.omr.progress') || localStorage.getItem('omr_completed_topics') || '{}');
+        let currentFlashcardIdx = 0;
+        let isFlashcardFlipped = false;
+
+        // --- Sentence-Chunked Smooth Audio & Narration Engine ---
+        let availableVoices = [];
+        let selectedVoice = null;
+        let isAudioPlaying = false;
+        let audioPlaybackSpeed = 1.0;
+        let activeAudioSectionType = 'master'; // 'master' or 'viva'
+        let currentSentences = [];
+        let currentSentenceIdx = 0;
+        let estTotalDurationSec = 0;
+        let speechTickerTimer = null;
+        let audioElapsedSec = 0;
+
+        function initVoiceList() {
+            if (!('speechSynthesis' in window)) return;
+            const updateVoices = () => {
+                const all = window.speechSynthesis.getVoices();
+                if (!all || all.length === 0) return;
+
+                const pickVoice = (langPrefix) => {
+                    const regional = all.filter(v => v.lang && v.lang.toLowerCase().replace('_', '-').startsWith(langPrefix.toLowerCase()));
+                    if (regional.length === 0) return null;
+                    return regional.find(v => /natural|neural|online|google|samantha|karen|daniel|rishi|veena/i.test(v.name)) || regional[0];
+                };
+
+                const curated = [
+                    { key: 'auto', label: 'Natural / System Default', voice: null },
+                    { key: 'us', label: 'English (United States)', voice: pickVoice('en-US') },
+                    { key: 'gb', label: 'English (United Kingdom)', voice: pickVoice('en-GB') },
+                    { key: 'in', label: 'English (India)', voice: pickVoice('en-IN') },
+                    { key: 'au', label: 'English (Australia)', voice: pickVoice('en-AU') }
+                ].filter(item => item.key === 'auto' || item.voice !== null);
+
+                availableVoices = curated;
+                const select = document.getElementById('audioVoiceSelect');
+                if (!select) return;
+
+                const savedKey = localStorage.getItem('bds_curated_voice_key') || 'auto';
+                select.innerHTML = '';
+
+                curated.forEach(item => {
+                    const opt = document.createElement('option');
+                    opt.value = item.key;
+                    opt.textContent = item.label;
+                    if (item.key === savedKey) {
+                        opt.selected = true;
+                        selectedVoice = item.voice;
+                    }
+                    select.appendChild(opt);
+                });
+            };
+
+            updateVoices();
+            if (window.speechSynthesis.onvoiceschanged !== undefined) {
+                window.speechSynthesis.onvoiceschanged = updateVoices;
+            }
+        }
+
+        function onVoiceSelected(key) {
+            localStorage.setItem('bds_curated_voice_key', key);
+            const found = availableVoices.find(v => v.key === key);
+            selectedVoice = (found && found.voice) ? found.voice : null;
+            if (isAudioPlaying) {
+                window.speechSynthesis.cancel();
+                speakCurrentSentence();
+            }
+        }
+
+        function cleanTextForSpeech(text) {
+            if (!text) return '';
+            let s = text.replace(/<[^>]+>/g, ' ');
+            s = s.replace(/\|/g, ' ');
+            s = s.replace(/\*\*/g, '');
+            s = s.replace(/```[\s\S]*?```/g, ' ');
+            s = s.replace(/`([^`]+)`/g, '$1');
+
+            const expansions = [
+                // Add subject-specific acronym expansions here as modules are authored
+            ];
+
+            expansions.forEach(([rx, replacement]) => {
+                s = s.replace(rx, replacement);
+            });
+            return s.trim();
+        }
+
+        function openAudioSectionModal() {
+            if (currentChapterIdx < 0) selectChapter(0);
+            const ch = CHAPTERS[currentChapterIdx];
+            const titleEl = document.getElementById('audioModalTopicTitle');
+            if (titleEl && ch) {
+                titleEl.textContent = `${currentChapterIdx + 1}. ${ch.title}`;
+            }
+            const modal = document.getElementById('audioSectionModal');
+            if (modal) {
+                modal.classList.add('open');
+                modal.style.display = 'flex';
+            }
+        }
+
+        function closeAudioSectionModal(e) {
+            if (e && e.target && e.target !== e.currentTarget && !e.target.closest('.audio-dock-close')) return;
+            const modal = document.getElementById('audioSectionModal');
+            if (modal) {
+                modal.classList.remove('open');
+                modal.style.display = 'none';
+            }
+        }
+
+        function selectAndPlaySection(sectionType) {
+            activeAudioSectionType = sectionType;
+            closeAudioSectionModal();
+            playAudioSection(sectionType);
+        }
+
+        function splitIntoSentences(text) {
+            if (!text) return [];
+            const raw = text.match(/[^.!?\n]+[.!?\n]+(?:\s+|$)|[^.!?\n]+$/g) || [text];
+            return raw.map(s => s.trim()).filter(s => s.length > 0);
+        }
+
+        function buildSectionText(ch, sectionType) {
+            if (sectionType === 'viva') {
+                const parts = [];
+                if (ch.clinical_pearl) {
+                    parts.push(`Clinical Viva Pearl. ${ch.clinical_pearl}`);
+                }
+                if (Array.isArray(ch.flashcards)) {
+                    ch.flashcards.forEach((fc, idx) => {
+                        parts.push(`Viva Question ${idx + 1}. ${fc.q}. Answer: ${fc.a}`);
+                    });
+                }
+                if (parts.length === 0 && Array.isArray(ch.key_points)) {
+                    parts.push(ch.key_points.join('. '));
+                }
+                return parts.join(' ');
+            } else {
+                const parts = [`${ch.title}. Category: ${ch.category}.`];
+                if (ch.clinical_pearl) {
+                    parts.push(`Clinical Pearl: ${ch.clinical_pearl}`);
+                }
+                if (Array.isArray(ch.sections)) {
+                    ch.sections.forEach(sec => {
+                        parts.push(`${sec.title}. ${sec.content}`);
+                    });
+                }
+                return parts.join(' ');
+            }
+        }
+
+        function playAudioSection(sectionType) {
+            if (!('speechSynthesis' in window)) {
+                if (window.CoreEngine && CoreEngine.showToast) {
+                    CoreEngine.showToast('Speech synthesis is not supported in this browser.', 'error');
+                }
+                return;
+            }
+
+            if (currentChapterIdx < 0) selectChapter(0);
+            const ch = CHAPTERS[currentChapterIdx];
+            if (!ch) return;
+
+            activeAudioSectionType = sectionType || activeAudioSectionType || 'master';
+
+            const dock = document.getElementById('masterAudioDock');
+            if (dock) dock.classList.remove('hidden');
+
+            const sectionName = activeAudioSectionType === 'viva' ? 'Viva Pearls' : '15-Mark Answer';
+            const titleEl = document.getElementById('audioDockTrackTitle');
+            const chTitleEl = document.getElementById('audioDockChapterTitle');
+            if (titleEl) titleEl.innerText = sectionName;
+            if (chTitleEl) chTitleEl.innerText = `${currentChapterIdx + 1}. ${ch.title}`;
+
+            window.speechSynthesis.cancel();
+            clearInterval(speechTickerTimer);
+
+            const rawText = buildSectionText(ch, activeAudioSectionType);
+            const cleaned = cleanTextForSpeech(rawText);
+            currentSentences = splitIntoSentences(cleaned);
+            currentSentenceIdx = 0;
+            audioElapsedSec = 0;
+
+            const totalWords = cleaned.split(/\s+/).length;
+            estTotalDurationSec = Math.max(10, (totalWords / (145 * (audioPlaybackSpeed || 1.0))) * 60);
+
+            const durEl = document.getElementById('audioDuration');
+            if (durEl) durEl.innerText = formatTime(estTotalDurationSec);
+
+            isAudioPlaying = true;
+            updateAudioUI();
+            speakCurrentSentence();
+
+            speechTickerTimer = setInterval(() => {
+                if (isAudioPlaying) {
+                    audioElapsedSec += 0.5;
+                    const curTimeEl = document.getElementById('audioCurrentTime');
+                    if (curTimeEl) curTimeEl.innerText = formatTime(audioElapsedSec);
+                    const scrubber = document.getElementById('audioProgressScrubber');
+                    if (scrubber && estTotalDurationSec > 0) {
+                        scrubber.value = Math.min(100, (audioElapsedSec / estTotalDurationSec) * 100);
+                    }
+                }
+            }, 500);
+        }
+
+        function speakCurrentSentence() {
+            if (!isAudioPlaying || currentSentenceIdx >= currentSentences.length) {
+                if (currentSentenceIdx >= currentSentences.length && currentSentences.length > 0) {
+                    isAudioPlaying = false;
+                    clearInterval(speechTickerTimer);
+                    updateAudioUI();
+                    if (window.CoreEngine && CoreEngine.showToast) {
+                        CoreEngine.showToast('Section narration completed.', 'info');
+                    }
+                }
+                return;
+            }
+
+            const sentenceText = currentSentences[currentSentenceIdx];
+            const utterance = new SpeechSynthesisUtterance(sentenceText);
+            utterance.rate = audioPlaybackSpeed || 1.0;
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+            }
+
+            utterance.onend = () => {
+                if (isAudioPlaying) {
+                    currentSentenceIdx++;
+                    speakCurrentSentence();
+                }
+            };
+
+            utterance.onerror = (e) => {
+                console.warn('Speech error on sentence:', e);
+                if (isAudioPlaying) {
+                    currentSentenceIdx++;
+                    speakCurrentSentence();
+                }
+            };
+
+            window.speechSynthesis.speak(utterance);
+        }
+
+        function togglePlayPauseAudio() {
+            if (!('speechSynthesis' in window)) return;
+
+            if (currentSentences.length === 0) {
+                openAudioSectionModal();
+                return;
+            }
+
+            if (isAudioPlaying) {
+                // Instant 0ms pause with cancel()
+                isAudioPlaying = false;
+                window.speechSynthesis.cancel();
+                updateAudioUI();
+            } else {
+                // Instant 0ms resume from currentSentenceIdx
+                isAudioPlaying = true;
+                updateAudioUI();
+                speakCurrentSentence();
+            }
+        }
+
+        function setAudioPlaybackRate(rate) {
+            audioPlaybackSpeed = rate;
+            document.querySelectorAll('.speed-pill').forEach(pill => {
+                const pSpeed = parseFloat(pill.getAttribute('data-speed'));
+                if (Math.abs(pSpeed - rate) < 0.01) {
+                    pill.classList.add('active');
+                } else {
+                    pill.classList.remove('active');
+                }
+            });
+            if (isAudioPlaying) {
+                window.speechSynthesis.cancel();
+                speakCurrentSentence();
+            }
+        }
+
+        function onAudioScrub(val) {
+            if (!currentSentences || currentSentences.length === 0) return;
+            const pct = parseFloat(val) / 100;
+            currentSentenceIdx = Math.min(currentSentences.length - 1, Math.floor(pct * currentSentences.length));
+            audioElapsedSec = pct * estTotalDurationSec;
+            const curTimeEl = document.getElementById('audioCurrentTime');
+            if (curTimeEl) curTimeEl.innerText = formatTime(audioElapsedSec);
+            if (isAudioPlaying) {
+                window.speechSynthesis.cancel();
+                speakCurrentSentence();
+            }
+        }
+
+        function prevAudioTrack() {
+            if (currentChapterIdx > 0) {
+                currentChapterIdx--;
+                selectChapter(currentChapterIdx);
+                if (isAudioPlaying) {
+                    playAudioSection(activeAudioSectionType);
+                }
+            }
+        }
+
+        function nextAudioTrack() {
+            if (currentChapterIdx + 1 < CHAPTERS.length) {
+                currentChapterIdx++;
+                selectChapter(currentChapterIdx);
+                if (isAudioPlaying) {
+                    playAudioSection(activeAudioSectionType);
+                }
+            }
+        }
+
+        function closeAudioDock() {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+            }
+            clearInterval(speechTickerTimer);
+            isAudioPlaying = false;
+            currentSentences = [];
+            currentSentenceIdx = 0;
+            const dock = document.getElementById('masterAudioDock');
+            if (dock) dock.classList.add('hidden');
+            updateAudioUI();
+        }
+
+        function updateAudioUI() {
+            const btn = document.getElementById('audioDockPlayPauseBtn');
+            const dock = document.getElementById('masterAudioDock');
+            if (btn) {
+                btn.innerHTML = isAudioPlaying ? '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1.5"/><rect x="14" y="4" width="4" height="16" rx="1.5"/></svg>' : '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>';
+            }
+            if (dock) {
+                if (isAudioPlaying) dock.classList.add('is-playing');
+                else dock.classList.remove('is-playing');
+            }
+            if (window.CoreEngine && CoreEngine.setAudioPlayingState) {
+                CoreEngine.setAudioPlayingState(isAudioPlaying);
+            }
+        }
+
+        function speakVivaPearl(btn, text) {
+            if (!('speechSynthesis' in window)) return;
+            window.speechSynthesis.cancel();
+            const cleanText = cleanTextForSpeech(text);
+            const utterance = new SpeechSynthesisUtterance(cleanText);
+            utterance.rate = audioPlaybackSpeed || 1.0;
+            if (selectedVoice) utterance.voice = selectedVoice;
+
+            btn.style.color = 'var(--accent-primary, #3b82f6)';
+            utterance.onend = () => { btn.style.color = ''; };
+            utterance.onerror = () => { btn.style.color = ''; };
+            window.speechSynthesis.speak(utterance);
+        }
+
+        function formatTime(sec) {
+            const m = Math.floor(sec / 60);
+            const s = Math.floor(sec % 60);
+            return `${m}:${s < 10 ? '0' : ''}${s}`;
+        }
+
+        // --- View & Navigation Logic ---
+        function renderSidebar(filterText = '') {
+            if (window.CoreEngine && CoreEngine.onSidebarSearch) {
+                CoreEngine.onSidebarSearch(filterText);
+            }
+        }
+
+        function getSlugForChapter(idx) {
+            if (idx < 0 || idx >= CHAPTERS.length) return '';
+            const ch = CHAPTERS[idx];
+            const cleanTitle = (ch.title || '').replace(/^(chapter\s*\d+[:.]*|\d+[\.:\s]+)/i, '').trim();
+            return cleanTitle.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+        }
+
+        function handleHashRoute() {
+            const hash = window.location.hash || '';
+            if (!hash || hash === '#' || hash === '#/') {
+                if (currentChapterIdx !== -1) showDashboard(false);
+                return;
+            }
+            if (hash.startsWith('#/topic/')) {
+                const targetSlug = hash.replace('#/topic/', '').toLowerCase();
+                const foundIdx = CHAPTERS.findIndex((ch, i) => {
+                    const s = getSlugForChapter(i);
+                    return s === targetSlug || (ch.id && ch.id.toLowerCase() === targetSlug) || ('chap' + (i + 1) === targetSlug) || (String(i + 1) === targetSlug);
+                });
+                if (foundIdx !== -1) {
+                    if (currentChapterIdx !== foundIdx) {
+                        selectChapter(foundIdx, false);
+                    }
+                } else {
+                    console.warn('Unknown topic slug:', targetSlug);
+                    showDashboard(false);
+                }
+            } else if (hash === '#/simulator') {
+                launchExamSimFromDashboard();
+            } else if (hash === '#/spotters') {
+                openDiagramSpotterFromDashboard();
+            }
+        }
+
+        function selectChapter(idx, updateHash = true) {
+            document.body.classList.remove('is-dashboard');
+            currentChapterIdx = idx;
+            if (updateHash) {
+                const slug = getSlugForChapter(idx);
+                if (slug && window.location.hash !== `#/topic/${slug}`) {
+                    history.pushState(null, '', `#/topic/${slug}`);
+                }
+            }
+            if (window.CoreEngine) {
+                CoreEngine.currentTopicIndex = idx;
+                CoreEngine.updateViewHeading(CHAPTERS[idx].title, CHAPTERS[idx].category, idx + 1);
+                const activeRow = document.querySelector(`.topic-row[data-topic-id="${CHAPTERS[idx].id}"]`);
+                if (activeRow) {
+                    document.querySelectorAll('.topic-row').forEach(r => r.classList.remove('active'));
+                    activeRow.classList.add('active');
+                }
+            }
+            renderChapterView();
+            toggleMobileSidebar(false);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function showDashboard(updateHash = true) {
+            document.body.classList.add('is-dashboard');
+            currentChapterIdx = -1;
+            if (updateHash && window.location.hash && window.location.hash !== '#/' && window.location.hash !== '#') {
+                history.pushState(null, '', '#/');
+            }
+            if (window.CoreEngine) {
+                CoreEngine.currentTopicIndex = -1;
+                CoreEngine.updateViewHeading('Dashboard');
+                CoreEngine.toggleSidebar(false);
+            }
+            renderDashboard();
+            toggleMobileSidebar(false);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function setDashFilter(filter) {
+            currentDashFilter = filter;
+            renderDashboard();
+        }
+
+        function renderDashboard() {
+            document.body.classList.add('is-dashboard');
+            currentChapterIdx = -1;
+            const main = document.getElementById('mainContent');
+            const total = CHAPTERS.length;
+            const completed = Object.keys(completedTopics).length;
+            const remaining = total - completed;
+            const pct = Math.round((completed / total) * 100);
+
+            let notesCount = 0;
+            CHAPTERS.forEach(ch => {
+                if ((localStorage.getItem('omr_notes_' + ch.id) || '').trim().length > 0) notesCount++;
+            });
+
+            const dashBtn = document.getElementById('sidebarDashBtn');
+            if (dashBtn) dashBtn.classList.add('nav-btn-primary');
+            document.querySelectorAll('.topic-item').forEach(el => el.classList.remove('active'));
+
+            let html = `
+                <div class="dash-hero-card">
+                    <div style="flex: 1;">
+                        <span class="dash-hero-badge">YEAR IV · OMR CLINICAL PORTAL</span>
+                        <h1 class="dash-hero-title">Oral Medicine and Radiology Pro Master Exam Hub</h1>
+                        <p class="dash-hero-sub">15-Mark University Essay Blueprints • Verbatim Definitions • Clinical Procedures &amp; Landmarks</p>
+                        <div class="dash-hero-meta">
+                            <span class="dash-hero-stat"><strong>${total}</strong> University Topics</span>
+                            <span class="dash-hero-stat"><strong style="color: #4ade80;">${completed}</strong> Completed</span>
+                            <span class="dash-hero-stat"><strong style="color: #bfdbfe;">${pct}%</strong> Syllabus Ready</span>
+                        </div>
+                    </div>
+                    <div class="dash-hero-image-box"><svg viewBox="0 0 260 140" width="260" height="140" xmlns="http://www.w3.org/2000/svg"><rect width="260" height="140" fill="#172554" rx="8"/><path d="M130 22 L176 40 V76 C176 102 156 120 130 128 C104 120 84 102 84 76 V40 Z" fill="none" stroke="#3b82f6" stroke-width="3" stroke-linejoin="round"/><path d="M114 74 H146 M130 58 V90" stroke="#bfdbfe" stroke-width="3" stroke-linecap="round"/></svg></div>
+                </div>
+
+                <div class="dash-cheat-sheet-card">
+                    <div style="display: flex; align-items: center; gap: 16px; flex: 1;">
+                        <div class="cheat-sheet-badge-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <div style="font-size: 0.72rem; font-weight: 700; color: var(--accent-primary); text-transform: uppercase; letter-spacing: 0.08em;">High-Yield Exam &amp; Viva Matrix</div>
+                            <div style="font-size: 1.15rem; font-weight: 800; color: var(--text-primary);">Rapid Revision Master Cheat Sheet</div>
+                            <div style="font-size: 0.84rem; color: var(--text-secondary); margin-top: 2px;">
+                                Verbatim textbook definitions, named classifications, anatomical landmark significance &amp; numerical cutoffs.
+                            </div>
+                        </div>
+                    </div>
+                    <button class="nav-btn nav-btn-primary" onclick="selectCheatSheet()" style="padding: 10px 20px; font-size: 0.88rem;">
+                        Launch Master Cheat Sheet →
+                    </button>
+                </div>
+
+                <div class="stats-grid-dashboard">
+                    <div class="stat-card-box">
+                        <div class="stat-card-label">Total University Topics</div>
+                        <div class="stat-card-val">${total}</div>
+                    </div>
+                    <div class="stat-card-box">
+                        <div class="stat-card-label">Topics Completed</div>
+                        <div class="stat-card-val" style="color: #10b981;">${completed}</div>
+                    </div>
+                    <div class="stat-card-box">
+                        <div class="stat-card-label">Topics Remaining</div>
+                        <div class="stat-card-val" style="color: #f59e0b;">${remaining}</div>
+                    </div>
+                    <div class="stat-card-box">
+                        <div class="stat-card-label">Topics with Notes</div>
+                        <div class="stat-card-val" style="color: var(--accent-primary);">${notesCount}</div>
+                    </div>
+                </div>
+
+                <div class="progress-banner-dash">
+                    <div style="display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 0.92rem;">
+                        <span>University Syllabus Completion</span>
+                        <span style="color: var(--accent-primary);">${pct}%</span>
+                    </div>
+                    <div class="progress-bar-bg-dash" data-testid="progress">
+                        <div class="progress-bar-fill-dash" style="width: ${pct}%;"></div>
+                    </div>
+                </div>
+
+                <div style="margin-bottom: 14px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+                    <h2 style="font-size: 1.1rem; font-weight: 800; color: var(--text-primary);">Study Plan Topics</h2>
+                    <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+                        <div class="category-scroll">
+                            <button class="filter-chip ${currentDashFilter === 'all' ? 'active' : ''}" onclick="setDashFilter('all')">All Topics (${total})</button>
+                            <button class="filter-chip ${currentDashFilter === 'pending' ? 'active' : ''}" onclick="setDashFilter('pending')">Pending (${remaining})</button>
+                            <button class="filter-chip ${currentDashFilter === 'completed' ? 'active' : ''}" onclick="setDashFilter('completed')">Completed (${completed})</button>
+                            <button class="filter-chip ${currentDashFilter === 'notes' ? 'active' : ''}" onclick="setDashFilter('notes')">Has Notes (${notesCount})</button>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;" data-testid="modules">
+                            <button class="filter-chip" data-testid="voice-walk" onclick="togglePlayPauseAudio()" style="cursor: pointer;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>Voice Walk</button>
+                            <button class="filter-chip" data-testid="exam-simulator" onclick="launchExamSimFromDashboard()" style="cursor: pointer;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Exam Simulator</button>
+                            <button class="filter-chip" data-testid="spotters" onclick="openDiagramSpotterFromDashboard()" style="cursor: pointer;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></svg>Spotters</button>
+                            <button class="filter-chip" data-testid="flashcards" onclick="openFlashcardsFromDashboard()" style="cursor: pointer;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true"><rect width="18" height="14" x="3" y="5" rx="2"/><line x1="7" y1="15" x2="7.01" y2="15"/></svg>Flashcards</button>
+                            <button class="filter-chip" data-testid="schematics" onclick="openDiagramSpotterFromDashboard()" style="cursor: pointer;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>Schematics</button>
+                            <button class="filter-chip" data-testid="cheat-sheet" onclick="selectCheatSheet()" style="cursor: pointer;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>Cheat Sheet</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-topic-cards-grid">
+            `;
+
+            CHAPTERS.forEach((ch, idx) => {
+                const isDone = !!completedTopics[ch.id];
+                const hasNote = ((localStorage.getItem('omr_notes_' + ch.id) || '').trim().length > 0);
+
+                if (currentDashFilter === 'completed' && !isDone) return;
+                if (currentDashFilter === 'pending' && isDone) return;
+                if (currentDashFilter === 'notes' && !hasNote) return;
+
+                html += `
+                    <div class="dash-topic-card ${isDone ? 'completed' : ''}">
+                        <div>
+                            <div class="dash-card-header-row">
+                                <span class="dash-card-chapter-tag">Chapter ${idx + 1}</span>
+                                ${hasNote ? '<span style="font-size: 0.72rem; background: rgba(56, 189, 248, 0.12); color: #bfdbfe; padding: 2px 7px; border-radius: 4px; font-weight: 600;">Note Saved</span>' : ''}
+                            </div>
+                            <div class="dash-card-title-text">${ch.title}</div>
+                            <div class="dash-card-source-text">${ch.category} • ${ch.reading_time}</div>
+                        </div>
+                        <div class="dash-card-footer-row">
+                            <button class="toggle-complete-btn ${isDone ? 'is-completed' : ''}" onclick="toggleTopicComplete('${ch.id}')">
+                                ${isDone ? 'Completed' : 'Mark Done'}
+                            </button>
+                            <button class="nav-btn nav-btn-primary" onclick="selectChapter(${idx})" style="padding: 6px 14px; font-size: 0.8rem;">
+                                Study →
+                            </button>
+                        </div>
+                    </div>
+                `;
+            });
+
+            html += `</div>`;
+            main.innerHTML = html;
+        }
+
+        function renderChapterView() {
+            if (currentChapterIdx < 0 || currentChapterIdx >= CHAPTERS.length) {
+                renderDashboard();
+                return;
+            }
+            document.body.classList.remove('is-dashboard');
+
+            const ch = CHAPTERS[currentChapterIdx];
+            const main = document.getElementById('mainContent');
+
+            main.innerHTML = `
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
+                    <button class="nav-btn" onclick="showDashboard()">
+                        ← Back to Dashboard
+                    </button>
+                    <div style="font-size: 0.82rem; color: var(--text-muted); font-weight: 600;">
+                        Chapter ${currentChapterIdx + 1} of ${CHAPTERS.length}
+                    </div>
+                </div>
+
+                <div class="chapter-header">
+                    <span class="chapter-top-badge">${ch.category} • ${ch.badge}</span>
+                    <h2 class="chapter-title-display">${ch.title}</h2>
+                </div>
+
+                <div class="tab-bar-container">
+                    <div class="tab-bar" role="tablist" aria-label="Curriculum Topic Sections">
+                        <button class="tab-btn ${activeTab === 'master' ? 'active' : ''}" data-tab="master" role="tab" aria-selected="${activeTab === 'master' ? 'true' : 'false'}" tabindex="${activeTab === 'master' ? '0' : '-1'}" onclick="switchTab('master')">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg> 15-Mark Master Answer
+                        </button>
+                        <button class="tab-btn ${activeTab === 'layman' ? 'active' : ''}" data-tab="layman" role="tab" aria-selected="${activeTab === 'layman' ? 'true' : 'false'}" tabindex="${activeTab === 'layman' ? '0' : '-1'}" onclick="switchTab('layman')">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg> Layman's Intuition
+                        </button>
+                        <button class="tab-btn ${activeTab === 'types' ? 'active' : ''}" data-tab="types" role="tab" aria-selected="${activeTab === 'types' ? 'true' : 'false'}" tabindex="${activeTab === 'types' ? '0' : '-1'}" onclick="switchTab('types')">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg> Types &amp; Classifications
+                        </button>
+                        <button class="tab-btn ${activeTab === 'diagrams' ? 'active' : ''}" data-tab="diagrams" role="tab" aria-selected="${activeTab === 'diagrams' ? 'true' : 'false'}" tabindex="${activeTab === 'diagrams' ? '0' : '-1'}" data-testid="schematics" onclick="switchTab('diagrams')">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg> Diagrams &amp; Spotters
+                        </button>
+                        <button class="tab-btn ${activeTab === 'viva' ? 'active' : ''}" data-tab="viva" role="tab" aria-selected="${activeTab === 'viva' ? 'true' : 'false'}" tabindex="${activeTab === 'viva' ? '0' : '-1'}" onclick="switchTab('viva')">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg> Examiner Viva Pearls
+                        </button>
+                        <button class="tab-btn ${activeTab === 'quiz' ? 'active' : ''}" data-tab="quiz" role="tab" aria-selected="${activeTab === 'quiz' ? 'true' : 'false'}" tabindex="${activeTab === 'quiz' ? '0' : '-1'}" data-testid="flashcards" onclick="switchTab('quiz')">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 6 4 14"/><path d="M12 6v14"/><path d="M8 8v12"/><path d="M4 4v16"/></svg> Active Recall Flashcards
+                        </button>
+                        <button class="tab-btn ${activeTab === 'exam' ? 'active' : ''}" data-tab="exam" role="tab" aria-selected="${activeTab === 'exam' ? 'true' : 'false'}" tabindex="${activeTab === 'exam' ? '0' : '-1'}" data-testid="exam-simulator" onclick="switchTab('exam')">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg> Exam Rubric Simulator
+                        </button>
+                        <button class="tab-btn ${activeTab === 'notes' ? 'active' : ''}" data-tab="notes" role="tab" aria-selected="${activeTab === 'notes' ? 'true' : 'false'}" tabindex="${activeTab === 'notes' ? '0' : '-1'}" onclick="switchTab('notes')">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> My Clinical Notes
+                        </button>
+                    </div>
+                </div>
+
+                <div id="tabContentContainer">
+                    ${getTabHTML(ch, activeTab)}
+                </div>
+            `;
+        }
+
+        function switchTab(tab) {
+            activeTab = tab;
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                const bTab = btn.getAttribute('data-tab');
+                const isMatch = bTab === tab;
+                btn.classList.toggle('active', isMatch);
+                btn.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+                btn.setAttribute('tabindex', isMatch ? '0' : '-1');
+                if (isMatch) {
+                    btn.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+                }
+            });
+
+            // Sync URL query (?tab=...)
+            try {
+                const url = new URL(window.location.href);
+                if (url.hash.includes('?')) {
+                    const parts = url.hash.split('?');
+                    const params = new URLSearchParams(parts[1]);
+                    params.set('tab', tab);
+                    url.hash = parts[0] + '?' + params.toString();
+                } else {
+                    url.hash = url.hash + '?tab=' + tab;
+                }
+                history.replaceState(null, '', url.toString());
+            } catch(e) {}
+
+            const ch = CHAPTERS[currentChapterIdx];
+            const container = document.getElementById('tabContentContainer');
+            if (container && ch) {
+                container.innerHTML = getTabHTML(ch, tab);
+                container.scrollTop = 0;
+            }
+
+            if (tab === 'exam' && ch && window.BdsSimulator) {
+                setTimeout(() => window.BdsSimulator.renderHistoryList('omr', ch.id), 20);
+            }
+        }
+
+        function getTabHTML(ch, tab) {
+            if (tab === 'master') {
+                return `
+                    <div class="master-essay-content">
+                        <div class="pearl-card">
+                            <strong style="color: var(--accent-primary);">Clinical Pearl:</strong> ${ch.clinical_pearl}
+                        </div>
+                        ${ch.sections.map(sec => `
+                            <div class="essay-section-card">
+                                <div class="essay-section-header">
+                                    <h3 class="essay-section-title">${sec.title}</h3>
+                                </div>
+                                <div class="essay-body">${parseMarkdown(sec.content)}</div>
+                            </div>
+                        `).join('')}
+
+                        ${ch.comparisons && ch.comparisons.length > 0 ? `
+                            <div class="essay-section-card">
+                                <h3 class="essay-section-title">Differential Diagnosis &amp; Comparative Matrices</h3>
+                                ${ch.comparisons.map(comp => `
+                                    <h4 style="margin: 16px 0 8px 0; color: var(--accent-primary); font-size: 1.05rem;">${comp.title}</h4>
+                                    <table>
+                                        <thead><tr>${comp.headers.map(h => `<th>${h}</th>`).join('')}</tr></thead>
+                                        <tbody>
+                                            ${comp.rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}
+                                        </tbody>
+                                    </table>
+                                `).join('')}
+                            </div>
+                        ` : ''}
+                    </div>
+                `;
+            } else if (tab === 'layman') {
+                const layman = ch.analogy || { title: 'Clinical Intuition', analogy: ch.clinical_pearl };
+                return `
+                    <div class="master-essay-content">
+                        <div class="layman-card">
+                            <div class="layman-header">
+                                <span class="layman-badge">INTUITIVE CLINICAL ANALOGY</span>
+                                <h3 class="layman-title">${layman.title}</h3>
+                            </div>
+                            <div class="layman-body">${layman.analogy}</div>
+                        </div>
+                    </div>
+                `;
+            } else if (tab === 'types') {
+                const cls = ch.classification;
+                return `
+                    <div>
+                        <h3 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 14px;">${cls.title}</h3>
+                        <div class="types-grid">
+                            ${cls.types.map(t => `
+                                <div class="type-card">
+                                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+                                        <span class="type-card-badge">${t.badge || 'Diagnostic Criteria'}</span>
+                                        ${t.hemodynamics && t.hemodynamics !== 'Pathognomonic Microscopic Sign' ? `<span class="type-card-stat">${t.hemodynamics}</span>` : ''}
+                                    </div>
+                                    <div class="type-card-title">${t.name}</div>
+                                    <div class="type-card-summary">${parseMarkdown(t.summary)}</div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            } else if (tab === 'diagrams') {
+                return `
+                    <div>
+                        <div class="diagram-container">
+                            <div class="diagram-title">${ch.title}: Vector Clinical Algorithm &amp; Schematic</div>
+                            <div class="diagram-viewer-box" onclick="openDiagramModal('${ch.id}')">
+                                ${ch.schematic_svg}
+                            </div>
+                            <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 10px; text-align: right;">Click diagram to expand to full-screen inspection mode</div>
+                        </div>
+                    </div>
+                `;
+            } else if (tab === 'viva') {
+                return `
+                    <div class="master-essay-content">
+                        <h3 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 16px;">Examiner Viva Voce High-Yield Pearls</h3>
+                        ${ch.viva_questions.map((q, idx) => {
+                            const ansMatch = q.match(/^(.*?)\s*\(Answer:\s*([\s\S]*)\)\s*$/i);
+                            const qText = ansMatch ? ansMatch[1].trim() : q;
+                            const aText = ansMatch ? ansMatch[2].trim() : 'Quote the verbatim definition, named classification, landmark significance, or exact clinical figure.';
+                            return `
+                            <div class="viva-item">
+                                <div class="viva-q">
+                                    <span>Q${idx + 1}: ${qText}</span>
+                                    <button class="viva-speaker-btn" onclick="speakVivaPearl(this, '${q.replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/"/g, '&quot;')}')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                                    </button>
+                                </div>
+                                <button class="viva-reveal-btn" onclick="toggleVivaAnswer(this)">Tap to Reveal Answer</button>
+                                <div class="viva-ans">
+                                    <strong>Examiner Answer:</strong> ${aText}
+                                </div>
+                            </div>
+                        `; }).join('')}
+                    </div>
+                `;
+            } else if (tab === 'quiz') {
+                currentFlashcardIdx = 0;
+                isFlashcardFlipped = false;
+                const card = ch.flashcards[0] || { q: 'No flashcard available.', a: '' };
+                return `
+                    <div class="flashcard-wrap">
+                        <div class="flashcard" id="activeFlashcard" onclick="flipFlashcard()">
+                            <span class="flashcard-tag" id="flashcardTag">QUESTION (CARD 1 OF ${ch.flashcards.length})</span>
+                            <div class="flashcard-text" id="flashcardText">${card.q}</div>
+                            <span class="flashcard-instruction">Click anywhere to flip</span>
+                        </div>
+                        <div class="flashcard-controls">
+                            <button class="nav-btn" onclick="prevFlashcard()">← Previous</button>
+                            <button class="nav-btn nav-btn-primary" onclick="nextFlashcard()">Next Card →</button>
+                        </div>
+                    </div>
+                `;
+            } else if (tab === 'exam') {
+                return `
+                    <div class="master-essay-content">
+                        <div class="exam-sim-card">
+                            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
+                                <div>
+                                    <h3 style="font-size: 1.25rem; font-weight: 700; margin: 0 0 4px 0;">25-Minute Timed University Exam Simulator</h3>
+                                    <p style="font-size: 0.88rem; color: var(--text-muted); margin: 0;">Evaluate your structured 15-mark essay against the Oral Medicine and Radiology 10-tier university scoring matrix.</p>
+                                </div>
+                                <div id="simSaveStatus" style="font-size: 0.78rem; font-family: 'JetBrains Mono', monospace; color: var(--text-muted);"></div>
+                            </div>
+                            ${RUBRIC.map((r, i) => `
+                                <div class="rubric-row">
+                                    <div class="rubric-info">
+                                        <h4>${r.section} (${r.weight})</h4>
+                                        <p>${r.criteria}</p>
+                                    </div>
+                                    <div class="rubric-slider">
+                                        <input type="range" id="rubric_range_${i + 1}" min="0" max="10" value="8" oninput="updateRubricScore()">
+                                    </div>
+                                </div>
+                            `).join('')}
+                            <div style="margin-top: 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding-top: 16px; border-top: 1px solid var(--border-color);">
+                                <div style="font-size: 1.1rem; font-weight: 700;">Simulated Exam Score: <span id="examScoreTotal" style="color: var(--accent-primary);">12.5 / 15 Marks (Honors)</span></div>
+                                <button class="nav-btn nav-btn-primary btn-save-evaluation" id="btnSaveEvaluation" onclick="saveOralMedicineandRadiologyEvaluation('${ch.id}')" style="min-height: 44px; padding: 0 18px; font-weight: 700;">Save Evaluation</button>
+                            </div>
+                            <div class="sim-history-pane" style="margin-top: 20px; padding: 14px; background: rgba(0,0,0,0.18); border: 1px solid var(--border-color); border-radius: var(--radius-sm);">
+                                <details>
+                                    <summary style="font-size: 0.82rem; font-weight: 700; color: var(--text-secondary); cursor: pointer;">
+                                        Past Evaluation Attempts &amp; Score Logs
+                                    </summary>
+                                    <div id="simHistoryList" style="margin-top: 10px;"></div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            } else if (tab === 'notes') {
+                const savedNotes = localStorage.getItem('omr_notes_' + ch.id) || '';
+                return `
+                    <div class="master-essay-content">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                            <h3 style="font-size: 1.2rem; font-weight: 700;">My Clinical Notes</h3>
+                            <span id="notesStatus" style="font-size: 0.78rem; color: var(--accent-primary);">Auto-saved locally</span>
+                        </div>
+                        <textarea class="notes-textarea" id="notesTextarea" placeholder="Type oral medicine and radiologyic clinical notes, landmark mnemonics, or viva reminders for this topic..." oninput="saveTopicNotes('${ch.id}', this.value)">${savedNotes}</textarea>
+                    </div>
+                `;
+            }
+            return '';
+        }
+
+        function parseMarkdown(md) {
+            if (!md) return '';
+
+            // Clean LaTeX and medical notations
+            let text = md
+                .replace(/\\times(?![a-zA-Z])/g, '×')
+                .replace(/\\pm(?![a-zA-Z])/g, '±')
+                .replace(/\\ge(?![a-zA-Z])/g, '≥')
+                .replace(/\\le(?![a-zA-Z])/g, '≤')
+                .replace(/\\to(?![a-zA-Z])/g, '→')
+                .replace(/\\rightarrow(?![a-zA-Z])/g, '→')
+                .replace(/\\leftarrow(?![a-zA-Z])/g, '←')
+                .replace(/\\uparrow(?![a-zA-Z])/g, '↑')
+                .replace(/\\downarrow(?![a-zA-Z])/g, '↓')
+                .replace(/\\Delta(?![a-zA-Z])/g, 'Δ')
+                .replace(/\\circ(?![a-zA-Z])/g, '°')
+                .replace(/\\mu(?![a-zA-Z])/g, 'µ')
+                .replace(/\\alpha(?![a-zA-Z])/g, 'α')
+                .replace(/\\beta(?![a-zA-Z])/g, 'β')
+                .replace(/\\gamma(?![a-zA-Z])/g, 'γ')
+                .replace(/\\text\{([^\}]+)\}/g, ' $1')
+                .replace(/\bCO_?2\b/g, 'CO<sub>2</sub>')
+                .replace(/\bO_?2\b/g, 'O<sub>2</sub>')
+                .replace(/\bH_?2O\b/g, 'H<sub>2</sub>O')
+                .replace(/\bNa\^\+/g, 'Na⁺')
+                .replace(/\bK\^\+/g, 'K⁺')
+                .replace(/\bCa\^2\+/g, 'Ca²⁺');
+
+            // Format formula blocks ($$...$$)
+            text = text.replace(/\$\$([\s\S]*?)\$\$/g, (m, formula) => {
+                return `<div class="formula-card"><div class="formula-header"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/></svg> CLINICAL FORMULA</div><div class="formula-equation">${formula.trim()}</div></div>`;
+            });
+
+            // Preserve code blocks
+            const codeBlocks = [];
+            text = text.replace(/```([\s\S]*?)```/g, (m, code) => {
+                const id = `__CODE_BLOCK_${codeBlocks.length}__`;
+                codeBlocks.push(`<pre class="algorithm-block"><code>${code.trim()}</code></pre>`);
+                return id;
+            });
+
+            const lines = text.split('\n');
+            const result = [];
+            let inTable = false;
+            let tableLines = [];
+            let inUl = false;
+            let inOl = false;
+
+            function closeLists() {
+                if (inUl) { result.push('</ul>'); inUl = false; }
+                if (inOl) { result.push('</ol>'); inOl = false; }
+            }
+
+            function formatInline(str) {
+                let s = str;
+                const count = (s.match(/\*\*/g) || []).length;
+                if (count % 2 !== 0) {
+                    const lastIdx = s.lastIndexOf('**');
+                    s = s.substring(0, lastIdx) + s.substring(lastIdx + 2);
+                }
+                return s
+                    .replace(/\*\*(.*?)\*\*/g, '<strong style="color:var(--text-primary); font-weight:700;">$1</strong>')
+                    .replace(/(?<!\*)\*([^*]+?)\*(?!\*)/g, '<em>$1</em>')
+                    .replace(/`([^`]+)`/g, '<code class="inline-code">$1</code>')
+                    .replace(/\$([^$]+)\$/g, '<span class="inline-math">$1</span>');
+            }
+
+            function flushTable() {
+                if (tableLines.length < 2) {
+                    tableLines = [];
+                    return;
+                }
+                const headers = tableLines[0].split('|').slice(1, -1).map(h => h.trim());
+                let startRow = 1;
+                if (tableLines.length > 1 && tableLines[1].includes('---')) {
+                    startRow = 2;
+                }
+
+                let html = '<div class="table-responsive"><table class="data-table"><thead><tr>';
+                headers.forEach(h => {
+                    html += `<th>${formatInline(h)}</th>`;
+                });
+                html += '</tr></thead><tbody>';
+
+                for (let i = startRow; i < tableLines.length; i++) {
+                    const line = tableLines[i].trim();
+                    if (!line || !line.includes('|')) continue;
+                    const cols = line.split('|').slice(1, -1).map(c => c.trim());
+                    html += '<tr>';
+                    cols.forEach(c => {
+                        html += `<td>${formatInline(c)}</td>`;
+                    });
+                    html += '</tr>';
+                }
+                html += '</tbody></table></div>';
+                result.push(html);
+                tableLines = [];
+            }
+
+            for (let i = 0; i < lines.length; i++) {
+                const line = lines[i];
+                const trimmed = line.trim();
+
+                if (trimmed.startsWith('|') && trimmed.endsWith('|')) {
+                    closeLists();
+                    inTable = true;
+                    tableLines.push(trimmed);
+                    continue;
+                } else if (inTable) {
+                    inTable = false;
+                    flushTable();
+                }
+
+                if (!trimmed) {
+                    closeLists();
+                    continue;
+                }
+
+                if (trimmed.startsWith('#### ')) {
+                    closeLists();
+                    result.push(`<h5 class="essay-subheading" style="font-size:1.02rem; font-weight:700; margin:14px 0 6px 0; color:var(--text-primary);">${formatInline(trimmed.substring(5))}</h5>`);
+                    continue;
+                }
+                if (trimmed.startsWith('### ')) {
+                    closeLists();
+                    result.push(`<h4 class="essay-section-title" style="font-size:1.1rem; font-weight:700; margin:18px 0 8px 0; color:var(--accent-primary);">${formatInline(trimmed.substring(4))}</h4>`);
+                    continue;
+                }
+                if (trimmed.startsWith('## ')) {
+                    closeLists();
+                    result.push(`<h3 class="essay-major-title" style="font-size:1.22rem; font-weight:800; margin:22px 0 10px 0; color:var(--text-primary);">${formatInline(trimmed.substring(3))}</h3>`);
+                    continue;
+                }
+
+                if (trimmed.startsWith('> ') && !trimmed.startsWith('> [!')) {
+                    closeLists();
+                    const qText = formatInline(trimmed.substring(2).trim());
+                    result.push(`<div class="callout-alert alert-note" style="border-left:4px solid var(--accent-primary); background:var(--accent-light);"><div class="alert-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div><div>${qText}</div></div>`);
+                    continue;
+                }
+                if (trimmed.startsWith('> [!TIP]')) {
+                    closeLists();
+                    const tipText = formatInline(trimmed.replace('> [!TIP]', '').replace('**Clinical Pearl:**', '').trim());
+                    result.push(`<div class="callout-alert alert-tip"><div class="alert-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><div><strong>Clinical Pearl:</strong> ${tipText}</div></div>`);
+                    continue;
+                }
+                if (trimmed.startsWith('> [!NOTE]')) {
+                    closeLists();
+                    const noteText = formatInline(trimmed.replace('> [!NOTE]', '').trim());
+                    result.push(`<div class="callout-alert alert-note"><div class="alert-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg></div><div>${noteText}</div></div>`);
+                    continue;
+                }
+                if (trimmed.startsWith('> [!IMPORTANT]')) {
+                    closeLists();
+                    const impText = formatInline(trimmed.replace('> [!IMPORTANT]', '').trim());
+                    result.push(`<div class="callout-alert alert-important"><div class="alert-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div><div>${impText}</div></div>`);
+                    continue;
+                }
+                if (trimmed.startsWith('> ')) {
+                    closeLists();
+                    result.push(`<blockquote class="clinical-quote" style="border-left: 3px solid var(--accent-primary); padding-left: 14px; margin: 12px 0; color: var(--text-secondary); font-style: italic;">${formatInline(trimmed.substring(2))}</blockquote>`);
+                    continue;
+                }
+
+                const olMatch = trimmed.match(/^(\d+)\.\s+(.*)$/);
+                if (olMatch) {
+                    if (inUl) { result.push('</ul>'); inUl = false; }
+                    if (!inOl) {
+                        result.push(`<ol class="content-list-ordered" start="${olMatch[1]}">`);
+                        inOl = true;
+                    }
+                    result.push(`<li>${formatInline(olMatch[2])}</li>`);
+                    continue;
+                }
+
+                if (trimmed.startsWith('- ') || trimmed.startsWith('* ')) {
+                    if (inOl) { result.push('</ol>'); inOl = false; }
+                    if (!inUl) {
+                        result.push('<ul class="content-list">');
+                        inUl = true;
+                    }
+                    result.push(`<li>${formatInline(trimmed.substring(2))}</li>`);
+                    continue;
+                }
+
+                closeLists();
+                result.push(`<p class="content-para">${formatInline(trimmed)}</p>`);
+            }
+
+            if (inTable) flushTable();
+            closeLists();
+
+            let finalHtml = result.join('\n');
+            codeBlocks.forEach((code, idx) => {
+                finalHtml = finalHtml.replace(`__CODE_BLOCK_${idx}__`, code);
+            });
+
+            return finalHtml;
+        }
+
+        function toggleTopicComplete(chId, state) {
+            const willBeDone = (state !== undefined) ? !!state : !completedTopics[chId];
+            if (willBeDone) completedTopics[chId] = true;
+            else delete completedTopics[chId];
+            try {
+                localStorage.setItem('bds.omr.progress', JSON.stringify(completedTopics));
+                localStorage.setItem('omr_completed_topics', JSON.stringify(completedTopics));
+            } catch(e) {}
+            if (window.CoreEngine && CoreEngine.updateProgressDisplays) {
+                CoreEngine.updateProgressDisplays();
+            }
+            if (currentChapterIdx === -1) {
+                renderDashboard();
+            } else {
+                renderChapterView();
+            }
+        }
+
+        function onSearchInput() {
+            renderSidebar();
+        }
+
+        function setCategoryFilter(cat) {
+            currentCategory = cat;
+            document.querySelectorAll('#categoryPillBar .filter-chip').forEach(btn => {
+                if (btn.innerText.toLowerCase().includes(cat.toLowerCase()) || (cat === 'All' && btn.innerText.includes('All'))) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+            renderSidebar();
+        }
+
+        function toggleSidebar(force) {
+            const sb = document.getElementById('sidebar');
+            const bd = document.getElementById('sidebar-backdrop');
+            if (!sb) return;
+            if (force !== undefined) {
+                if (force) {
+                    sb.classList.add('open');
+                    sb.classList.add('active');
+                    if (bd) bd.classList.add('active');
+                } else {
+                    sb.classList.remove('open');
+                    sb.classList.remove('active');
+                    if (bd) bd.classList.remove('active');
+                }
+            } else {
+                const isOpen = sb.classList.toggle('open');
+                sb.classList.toggle('active', isOpen);
+                if (bd) bd.classList.toggle('active', isOpen);
+            }
+        }
+        window.toggleSidebar = toggleSidebar;
+        window.toggleMobileSidebar = toggleSidebar;
+
+        function toggleVivaAnswer(btn) {
+            const ans = btn.nextElementSibling;
+            if (ans) {
+                ans.classList.toggle('revealed');
+                btn.innerText = ans.classList.contains('revealed') ? 'Hide Answer' : 'Tap to Reveal Answer';
+            }
+        }
+
+        function flipFlashcard() {
+            const ch = CHAPTERS[currentChapterIdx];
+            if (!ch || !ch.flashcards || ch.flashcards.length === 0) return;
+            const card = ch.flashcards[currentFlashcardIdx];
+            isFlashcardFlipped = !isFlashcardFlipped;
+
+            const textEl = document.getElementById('flashcardText');
+            const tagEl = document.getElementById('flashcardTag');
+            if (isFlashcardFlipped) {
+                textEl.innerText = card.a;
+                tagEl.innerText = `ANSWER (CARD ${currentFlashcardIdx + 1} OF ${ch.flashcards.length})`;
+                tagEl.style.color = 'var(--accent-primary, #3b82f6)';
+            } else {
+                textEl.innerText = card.q;
+                tagEl.innerText = `QUESTION (CARD ${currentFlashcardIdx + 1} OF ${ch.flashcards.length})`;
+                tagEl.style.color = '';
+            }
+        }
+
+        function prevFlashcard() {
+            const ch = CHAPTERS[currentChapterIdx];
+            if (!ch || !ch.flashcards) return;
+            if (currentFlashcardIdx > 0) {
+                currentFlashcardIdx--;
+                isFlashcardFlipped = false;
+                const card = ch.flashcards[currentFlashcardIdx];
+                document.getElementById('flashcardText').innerText = card.q;
+                document.getElementById('flashcardTag').innerText = `QUESTION (CARD ${currentFlashcardIdx + 1} OF ${ch.flashcards.length})`;
+                document.getElementById('flashcardTag').style.color = '';
+            }
+        }
+
+        function nextFlashcard() {
+            const ch = CHAPTERS[currentChapterIdx];
+            if (!ch || !ch.flashcards) return;
+            if (currentFlashcardIdx + 1 < ch.flashcards.length) {
+                currentFlashcardIdx++;
+                isFlashcardFlipped = false;
+                const card = ch.flashcards[currentFlashcardIdx];
+                document.getElementById('flashcardText').innerText = card.q;
+                document.getElementById('flashcardTag').innerText = `QUESTION (CARD ${currentFlashcardIdx + 1} OF ${ch.flashcards.length})`;
+                document.getElementById('flashcardTag').style.color = '';
+            }
+        }
+
+        function saveTopicNotes(chId, val) {
+            localStorage.setItem('omr_notes_' + chId, val);
+            const status = document.getElementById('notesStatus');
+            if (status) status.innerText = 'Saved ' + new Date().toLocaleTimeString();
+        }
+
+        function updateRubricScore() {
+            const sliders = document.querySelectorAll('.rubric-slider input');
+            let total = 0;
+            sliders.forEach(s => total += parseInt(s.value));
+            const scaled = ((total / (sliders.length * 10)) * 15).toFixed(1);
+            document.getElementById('examScoreTotal').innerText = `${scaled} / 15 Marks (${scaled >= 11 ? 'Honors' : 'Pass'})`;
+        }
+
+        function saveOralMedicineandRadiologyEvaluation(topicId) {
+            const totalEl = document.getElementById('examScoreTotal');
+            const totalText = totalEl ? totalEl.textContent : '12.5';
+            const match = totalText.match(/([0-9.]+)\s*\/\s*15/);
+            const scoreVal = match ? parseFloat(match[1]) : 12.5;
+
+            let gradeLabel = 'Pass';
+            if (scoreVal >= 12.0) gradeLabel = 'Honors / Distinction';
+            else if (scoreVal >= 10.0) gradeLabel = 'First Class';
+            else if (scoreVal < 7.5) gradeLabel = 'Needs Revision';
+
+            const scores = {};
+            const sliders = document.querySelectorAll('.rubric-slider input');
+            sliders.forEach((slider, idx) => {
+                scores['criteria_' + (idx + 1)] = parseFloat(slider.value) || 0;
+            });
+
+            if (window.BdsSimulator) {
+                window.BdsSimulator.saveEvaluation('omr', topicId, {
+                    total: scoreVal,
+                    outOf: 15,
+                    gradeLabel: gradeLabel,
+                    scores: scores
+                });
+            }
+        }
+
+        window.applyLoadedEvaluationScores = function(scores) {
+            if (!scores) return;
+            const sliders = document.querySelectorAll('.rubric-slider input');
+            sliders.forEach((slider, idx) => {
+                if (scores['criteria_' + (idx + 1)] !== undefined) {
+                    slider.value = scores['criteria_' + (idx + 1)];
+                }
+            });
+            updateRubricScore();
+        };
+
+        function openPdfModal() {
+            document.getElementById('pdfModal').style.display = 'flex';
+        }
+        function closePdfModal() {
+            document.getElementById('pdfModal').style.display = 'none';
+        }
+
+        function openDiagramModal(chId) {
+            const ch = CHAPTERS.find(c => c.id === chId) || CHAPTERS[currentChapterIdx];
+            document.getElementById('modalDiagramTitle').innerText = ch.title + ': Full Schematic';
+            document.getElementById('modalDiagramBody').innerHTML = ch.schematic_svg;
+            document.getElementById('modal').style.display = 'flex';
+        }
+        function closeDiagramModal() {
+            document.getElementById('modal').style.display = 'none';
+        }
+
+        function toggleStudyFocusTimer() {
+            if (window.BdsTimer) {
+                window.BdsTimer.toggle();
+            }
+        }
+
+        function launchExamSimFromDashboard() {
+            selectChapter(0);
+            setTimeout(() => {
+                switchTab('exam');
+            }, 120);
+        }
+
+        function openDiagramSpotterFromDashboard() {
+            selectChapter(0);
+            setTimeout(() => {
+                switchTab('diagrams');
+            }, 120);
+        }
+
+        function openFlashcardsFromDashboard() {
+            selectChapter(0);
+            setTimeout(() => {
+                switchTab('quiz');
+            }, 120);
+        }
+
+        function toggleTheme() {
+            if (window.CoreEngine && typeof window.CoreEngine.toggleTheme === 'function') {
+                window.CoreEngine.toggleTheme();
+            } else {
+                const isLight = document.documentElement.getAttribute('data-theme') === 'light' || document.body.classList.contains('light');
+                const next = isLight ? 'dark' : 'light';
+                document.documentElement.setAttribute('data-theme', next);
+                document.documentElement.classList.remove('dark', 'light');
+                document.documentElement.classList.add(next);
+                document.documentElement.style.colorScheme = next;
+                if (document.body) {
+                    document.body.classList.remove('dark', 'light');
+                    document.body.classList.add(next);
+                }
+                const metaTheme = document.getElementById('metaThemeColor') || document.querySelector('meta[name="theme-color"]');
+                if (metaTheme) metaTheme.setAttribute('content', next === 'light' ? '#f8fafc' : '#090a12');
+                try {
+                    localStorage.setItem('omr_theme', next);
+                    localStorage.setItem('bds.omr.theme', next);
+                    localStorage.setItem('bds.theme', next);
+                } catch(e) {}
+            }
+            const isDark = document.documentElement.getAttribute('data-theme') !== 'light' && !document.body.classList.contains('light');
+            const btn = document.getElementById('themeToggleBtn');
+            if (btn) btn.innerHTML = isDark ? '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>' : '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>';
+        }
+
+        // Dental Arch & Occlusal Plane Logo SVG for Oral Medicine and Radiology Pro
+        const OMR_LOGO_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="portalBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1d4ed8"/><stop offset="100%" stop-color="#172554"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="url(#portalBg)" stroke="rgba(255,255,255,0.22)" stroke-width="16"/><path d="M256 96 L392 152 V264 C392 346 336 404 256 432 C176 404 120 346 120 264 V152 Z" fill="none" stroke="#3b82f6" stroke-width="24" stroke-linejoin="round"/><path d="M208 260 H304 M256 212 V308" stroke="#bfdbfe" stroke-width="22" stroke-linecap="round"/></svg>`;
+
+        function selectCheatSheet() {
+            const idx = CHAPTERS.findIndex(c => c.id && c.id.includes('cheat_sheet'));
+            selectChapter(idx >= 0 ? idx : Math.max(0, CHAPTERS.length - 1));
+        }
+
+        // Keyboard Shortcuts (Esc to close modals)
+        window.addEventListener('keydown', e => {
+            if (e.key === 'Escape') {
+                closePdfModal();
+                closeDiagramModal();
+                toggleMobileSidebar(false);
+            }
+        });
+
+        // Initialize Shared Core Engine
+        if (window.CoreEngine) {
+            CoreEngine.init({
+                portalKey: 'omr',
+                name: 'ORAL MEDICINE AND RADIOLOGY PRO',
+                subtitle: 'Year IV · Clinical monograph',
+                logoSvg: OMR_LOGO_SVG,
+                hubUrl: 'https://krrish41.github.io/bds-vault/#omr',
+                pdfUrl: 'Oral_Medicine_and_Radiology_Master_Notes.pdf',
+                searchPlaceholder: 'Search landmarks, classifications, procedures...',
+                topics: CHAPTERS,
+                currentTopicIndex: currentChapterIdx,
+                onToggleAudioWalk: () => {
+                    togglePlayPauseAudio();
+                },
+                onOpenDashboard: () => {
+                    showDashboard(true);
+                },
+                onSelectTopic: (idx) => {
+                    selectChapter(idx, true);
+                },
+                onOpenSimulator: () => {
+                    selectChapter(currentChapterIdx >= 0 ? currentChapterIdx : 0);
+                    setTimeout(() => switchTab('exam'), 120);
+                },
+                onOpenSpotters: () => {
+                    selectChapter(currentChapterIdx >= 0 ? currentChapterIdx : 0);
+                    setTimeout(() => switchTab('diagrams'), 120);
+                },
+                onOpenFlashcards: () => {
+                    selectChapter(currentChapterIdx >= 0 ? currentChapterIdx : 0);
+                    setTimeout(() => switchTab('quiz'), 120);
+                },
+                onOpenCheatSheet: () => {
+                    selectCheatSheet();
+                },
+                onToggleComplete: (id, isDone) => {
+                    toggleTopicComplete(id, isDone);
+                },
+                onResetStatusFilter: () => {
+                    setCategoryFilter('All');
+                }
+            });
+        }
+
+        initVoiceList();
+        window.addEventListener('hashchange', handleHashRoute);
+        if (window.location.hash && window.location.hash.startsWith('#/topic/')) {
+            handleHashRoute();
+        } else {
+            renderDashboard();
+        }
+    </script>
+</body>
+</html>

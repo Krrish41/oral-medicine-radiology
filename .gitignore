@@ -1,0 +1,76 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.class
+
+# Caches & temporary files
+.pytest_cache/
+*.tmp
+*.log
+.user_uploaded/
+.system_generated/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Agent / Workspace rules (keep local, do not upload to GitHub)
+GEMINI.md
+guidelines.md
+
+# Scratch helper scripts
+generate_*.py
+test_*.py
+
+# Raw extracted page images, scans & OCR text dumps
+extracted_diagrams/
+extracted_preview/
+*.txt
+
+# Raw source lecture PDFs (Preserve only compiled master monograph)
+*.pdf
+!Oral_Medicine_and_Radiology_Master_Notes.pdf
+
+# Browser test screenshots & scratch artifacts
+test_screen_*.png
+*.png
+test_*.mjs
+scratch/
+
+# UI Consistency audit and tests
+_ui_audit/
+tests_ui_consistency/
+CHANGELOG_CONSISTENCY.md
+
+DESIGN.md
+TEST_PLAN.md
+CODEBASE_MAP.md
+
+site_manifest*.json
+PORTAL_SPEC.md
+sync_portal_core*
+
+# Agent / instruction files (keep local, never upload to GitHub)
+AGENTS.md
+CLAUDE.md
+.claude/
+.cursor/
+.gemini/
+.antigravity/
+prompts/
+
+# Local tooling, audits and specs
+.playwright-cli/
+
+# Scratch, caches and test artifacts
+node_modules/
+package.json
+package-lock.json
+*.cjs
+
+# Secrets and editor/OS files
+.env
+.env.*
+.vscode/
+.idea/
