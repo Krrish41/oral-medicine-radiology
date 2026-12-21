@@ -570,18 +570,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
-    "category": "Rapid Revision & Cheat Sheet",
+    "id": "panoramic-radiography-principle-focal-trough-rotation-centers-equipment-procedure-indications-advantages-and-limitations",
+    "title": "Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations",
+    "category": "Radiology: Techniques",
     "readMinutes": 11,
     "readingTime": "11 min read",
     "portal": "omr",
     "portalName": "Oral Medicine and Radiology Pro",
     "paper": "Year IV \u00b7 OMR",
     "chapter": 31,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/panoramic-radiography-principle-focal-trough-rotation-centers-equipment-procedure-indications-advantages-and-limitations",
+    "order": 31,
+    "tags": [
+      "Radiology: Techniques",
+      "omr",
+      "panoramic-radiography-principle-focal-trough-rotation-centers-equipment-procedure-indications-advantages-and-limitations"
+    ]
+  },
+  {
+    "id": "errors-in-panoramic-radiography-ghost-images-positioning-and-cassette-errors",
+    "title": "Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors",
+    "category": "Radiology: Techniques",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 32,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/errors-in-panoramic-radiography-ghost-images-positioning-and-cassette-errors",
+    "order": 32,
+    "tags": [
+      "Radiology: Techniques",
+      "omr",
+      "errors-in-panoramic-radiography-ghost-images-positioning-and-cassette-errors"
+    ]
+  },
+  {
+    "id": "interpreting-the-panoramic-image-normal-landmarks-air-spaces-and-soft-tissue-shadows",
+    "title": "Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows",
+    "category": "Radiology: Techniques",
+    "readMinutes": 11,
+    "readingTime": "11 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 33,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/interpreting-the-panoramic-image-normal-landmarks-air-spaces-and-soft-tissue-shadows",
+    "order": 33,
+    "tags": [
+      "Radiology: Techniques",
+      "omr",
+      "interpreting-the-panoramic-image-normal-landmarks-air-spaces-and-soft-tissue-shadows"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
+    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 12,
+    "readingTime": "12 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 34,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "order": 31,
+    "order": 34,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omr",

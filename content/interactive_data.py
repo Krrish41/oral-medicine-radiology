@@ -135,6 +135,25 @@ CLASSIFICATION_PRESETS = {
             {"name": "Gill", "badge": "1/2 inch Anterior, 2 inch Above", "hemodynamics": "+20 to +25 Caudally", "summary": "Entry in front of and above the meatus; exit through the TMJ of interest."}
         ]
     },
+    "rad_r13_panoramic_principles": {
+        "title": "Rotation Centers in Panoramic Machines (DMR p253-254)",
+        "types": [
+            {"name": "Stationary", "badge": "Split Image", "hemodynamics": "Patient Moved", "summary": "Center at one side projecting the other side, shifted symmetrically by moving the patient."},
+            {"name": "Single Center", "badge": "Rotagraph", "hemodynamics": "Paatero", "summary": "Curved surface tomography related to circular tomography."},
+            {"name": "Two Centers", "badge": "Panorex", "hemodynamics": "Double Rotation", "summary": "Center somewhat anterior to the third molar of the opposite side."},
+            {"name": "Three Centers", "badge": "Orthopantomograph | Panoram | Panora", "hemodynamics": "Condyle to Condyle", "summary": "Two centers postero-medial to third molars, one behind the incisors; uninterrupted image."},
+            {"name": "Moving Center", "badge": "Ellipso-pantomography", "hemodynamics": "Elliptical Path", "summary": "Continuously moving center so the image layer conforms to the arch."}
+        ]
+    },
+    "rad_r13_panoramic_landmarks": {
+        "title": "Panoramic Shadows (DMR p264-265)",
+        "types": [
+            {"name": "Real - Hard Tissue", "badge": "Teeth | Jaws | Palate", "hemodynamics": "In or Near the Trough", "summary": "Teeth, mandible, maxilla and antra, hard palate, zygomatic arches, styloid, hyoid, nasal septum, orbital rim, skull base."},
+            {"name": "Real - Soft Tissue", "badge": "Ear Lobe | Soft Palate | Tongue", "hemodynamics": "Radiopaque", "summary": "Ear lobes, nasal cartilages, soft palate, dorsum of tongue, lips and cheeks, nasolabial folds."},
+            {"name": "Real - Air", "badge": "Oral Opening | Oropharynx", "hemodynamics": "Radiolucent", "summary": "Palatoglossal, nasopharyngeal and glossopharyngeal air spaces."},
+            {"name": "Ghost", "badge": "Artifactual", "hemodynamics": "Higher (8 Degree Beam)", "summary": "Cervical vertebrae, contralateral body, angle and ramus, palate."}
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -228,6 +247,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Head held by rods in both ears and a nasion positioner, cassette parallel to the midsagittal plane, source 60 inches away.",
         "diagnosis": "Cephalostat for a lateral cephalogram.",
         "viva_pearl": "Central ray through the porion; 84 kVp, 13 mAs, 1.6 s (DMR p245)."
+    },
+    {
+        "id": "spot_r13_ghost_earring",
+        "title": "Large Blurred Ring High on the Opposite Side of an OPG",
+        "clue": "A patient wore hoop earrings; a second, larger, horizontally smeared ring appears higher on the other side of the film.",
+        "diagnosis": "Ghost image of the earring.",
+        "viva_pearl": "Ghosts are on the opposite side, larger, higher and reversed; the 8 degree upward beam places them higher (DMR p256, p265)."
+    },
+    {
+        "id": "spot_r13_reverse_smile",
+        "title": "Flat Occlusal Plane With Palate Over the Upper Roots",
+        "clue": "OPG with a flattened 'reverse smile line', blurred magnified maxillary incisors and an hour glass loss of density in the middle.",
+        "diagnosis": "Chin tipped up (Frankfort plane positioned upward).",
+        "viva_pearl": "Chin down gives the opposite - an exaggerated smile line with the hyoid over the mandible (DMR p258-259)."
     },
 ]
 
@@ -374,6 +407,22 @@ COMPARISON_PAIRS = [
         "table": [
             ["Lateral cephalogram", "Ear rods, nasion positioner; ray through porion; 60 inches", "Standardized; growth and records; soft tissue filter"],
             ["True lateral", "Film against cheek; ray to external auditory meatus; 36-40 inches", "Survey; sella, sinuses, nasopharynx"]
+        ]
+    },
+    {
+        "id": "comp_r13_real_ghost",
+        "title": "Real Image versus Ghost Image (DMR p256)",
+        "table": [
+            ["Real image", "Image of the object on its own side", "The counterpart whose morphology the ghost copies"],
+            ["Ghost image", "Opposite side, higher, reversed", "Larger; horizontal component more blurred and magnified"]
+        ]
+    },
+    {
+        "id": "comp_r13_forward_back",
+        "title": "Patient Too Far Forward versus Too Far Back (DMR p260-261)",
+        "table": [
+            ["Too far forward", "Anterior teeth skinny (narrow, blurred)", "Spine over rami; premolars overlapped"],
+            ["Too far back", "Anterior teeth fat (wide, blurred)", "Excessive ghosting of mandible and spine"]
         ]
     },
 ]

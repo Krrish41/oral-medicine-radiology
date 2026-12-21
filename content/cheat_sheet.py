@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 6, 11 and 12.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 6 and 11 to 13.
 """
 
 CHAPTERS = [
@@ -166,6 +166,23 @@ CHAPTERS = [
 | **TMJ** | Transcranial lateral (+20 to +25); transpharyngeal medial; transorbital anterior; reverse Towne's posterior (-30) | Lindblom, Grewcock, Gill; McQueen Dell; Zimmer; Parma (p241-244) |
 | **Ceph** | Porion, 60 inches, ear rods; 84 kVp, 13 mAs, 1.6 s | PA ceph: nose only, 10 degrees (p245-247) |
 | **Towne's** | 30 degrees to the canthomeatal line; AP | Occiput, condylar necks (p249) |"""
+            },
+            {
+                "title": "9. Radiology Chapter 13: Panoramic Radiography",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Synonyms** | Pantomography, rotational radiography | Status-X intraoral source; OPG extraoral (DMR p252) |
+| **Focal trough** | 3-D curved zone of optimum resolution | Narrow anteriorly, wide posteriorly; closer center = narrower (p252-253) |
+| **Rotation centers** | Single (Paatero, Rotagraph); two (Panorex); three (orthopantomograph); moving (ellipso-pantomography) | Stationary = split image (p253-254) |
+| **Tube head** | Slit collimator; fixed slightly upward (8 degrees); rotates behind head | Exposure time fixed (p255, p265) |
+| **Exposure / dose** | 76 kVp, 15 mA, 15 s = 0.103 mR; 80 kVp = 0.116 mR | 14 intraoral films 0.712 mR; OPG 0.08 mSv = 1/3 FMX (p255, p264) |
+| **Positioning** | Incisors end-to-end in groove; Frankfort parallel; tragus ala 5 degrees down; tongue on palate | No thyroid collar (p256) |
+| **Ghost image** | Opposite side, larger, higher, horizontally blurred, reversed | Hyoid, spine, earrings, chains (p256-258) |
+| **Chin up / down** | Reverse smile line / exaggerated smile line | (p258-259) |
+| **Forward / back** | Skinny / fat anterior teeth | (p260) |
+| **Other errors** | Slumped: pyramid in centre; tongue down: dark band over maxillary apices | Up-down movement mimics fracture (p262-263) |
+| **Landmarks** | Zygomatic process J or U; ANS V; hyoid bilateral U; genial tubercles ring | Starred landmarks not on periapicals (p265-269) |
+| **Air spaces** | Palatoglossal horizontal; nasopharyngeal diagonal; glossopharyngeal vertical | (p269) |"""
             }
         ]
     }

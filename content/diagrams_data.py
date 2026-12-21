@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, intuitive analogies, and active-recall flashcards
 for Oral Medicine and Radiology Pro. Zero textbook images, radiographs or Unicode emojis.
-Coverage: Part B Radiology, DMR Reference Chapters 1 to 6, 11 and 12.
+Coverage: Part B Radiology, DMR Reference Chapters 1 to 6 and 11 to 13.
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -971,7 +971,91 @@ def _svg_r12_ceph():
         </svg>''')
 
 
+# ---------------------------------------------------------------- Chapter 13
+
+def _svg_r13_principle():
+    return (_SVG_OPEN.format(w=900, h=440) + _title(900, "PANORAMIC PRINCIPLE, FOCAL TROUGH AND ROTATION CENTERS (DMR p252-255)") + _arrow_def("a13p", "#f472b6") + f'''
+            <rect x="24" y="50" width="520" height="370" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <path d="M150 330 Q150 130 284 120 Q418 130 418 330" fill="none" stroke="#3b82f6" stroke-width="44" stroke-opacity="0.25"/>
+            <path d="M150 330 Q150 130 284 120 Q418 130 418 330" fill="none" stroke="#3b82f6" stroke-width="18" stroke-opacity="0.35"/>
+            <path d="M160 330 Q160 142 284 134 Q408 142 408 330" fill="none" stroke="#e2e8f0" stroke-width="3"/>
+            <text x="284" y="104" fill="{_ACCENT_TEXT}" font-size="10" text-anchor="middle">focal trough: narrow anteriorly</text>
+            <text x="110" y="360" fill="{_ACCENT_TEXT}" font-size="10">wide posteriorly</text>
+            <circle cx="230" cy="290" r="6" fill="#fbbf24"/><circle cx="338" cy="290" r="6" fill="#fbbf24"/><circle cx="284" cy="200" r="6" fill="#fbbf24"/>
+            <text x="284" y="262" fill="#fde68a" font-size="9.5" text-anchor="middle">3 rotation centers</text>
+            <rect x="254" y="384" width="60" height="26" fill="#334155" stroke="#94a3b8"/><text x="284" y="401" fill="#e2e8f0" font-size="9" text-anchor="middle">tube (behind)</text>
+            <rect x="214" y="64" width="140" height="10" fill="#38bdf8"/><text x="284" y="90" fill="#7dd3fc" font-size="9.5" text-anchor="middle">film (in front), moves opposite</text>
+            <line x1="284" y1="384" x2="284" y2="80" stroke="#f472b6" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#a13p)"/>
+            <text x="300" y="370" fill="#f9a8d4" font-size="9.5">slit beam, slightly upward</text>
+            <rect x="560" y="50" width="316" height="370" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/>
+            <text x="718" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">ROTATION CENTERS</text>
+            <text x="574" y="100" fill="#e2e8f0" font-size="10.5">Stationary: split image</text>
+            <text x="574" y="122" fill="#e2e8f0" font-size="10.5">Single (Paatero): Rotagraph</text>
+            <text x="574" y="144" fill="#e2e8f0" font-size="10.5">Two: Panorex</text>
+            <text x="574" y="166" fill="#e2e8f0" font-size="10.5">Three: orthopantomograph</text>
+            <text x="574" y="188" fill="#e2e8f0" font-size="10.5">Moving: ellipso-pantomography</text>
+            <line x1="574" y1="204" x2="862" y2="204" stroke="#334155"/>
+            <text x="718" y="228" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">EXPOSURE AND DOSE</text>
+            <text x="574" y="252" fill="#e2e8f0" font-size="10.5">76 kVp, 15 mA, 15 s: 0.103 mR</text>
+            <text x="574" y="274" fill="#e2e8f0" font-size="10.5">80 kVp, 15 mA, 15 s: 0.116 mR</text>
+            <text x="574" y="296" fill="#e2e8f0" font-size="10.5">14 intraoral films: 0.712 mR</text>
+            <text x="574" y="318" fill="#e2e8f0" font-size="10.5">OPG about 0.08 mSv = 1/3 FMX</text>
+            <text x="574" y="348" fill="#fbbf24" font-size="10">Time fixed; mA and kV adjustable</text>
+            <text x="574" y="370" fill="#cbd5e1" font-size="10">Closer center to teeth = narrower trough</text>
+            <text x="574" y="392" fill="#cbd5e1" font-size="10">No thyroid collar; tongue on palate</text>
+        </svg>''')
+
+
+def _svg_r13_errors():
+    def opg(x, title, smile_d, color, note1, note2):
+        return (f'<rect x="{x}" y="50" width="280" height="300" fill="{_PANEL}" stroke="{color}" stroke-width="1.5" rx="8"/>'
+                f'<text x="{x + 140}" y="74" fill="{color}" font-size="11.5" font-weight="700" text-anchor="middle">{title}</text>'
+                f'<path d="M{x + 30} 130 Q{x + 140} 100 {x + 250} 130 L{x + 250} 290 Q{x + 140} 330 {x + 30} 290 Z" fill="#13223e" stroke="#94a3b8"/>'
+                f'<path d="{smile_d}" fill="none" stroke="#fbbf24" stroke-width="3"/>'
+                f'<text x="{x + 140}" y="372" fill="#e2e8f0" font-size="10" text-anchor="middle">{note1}</text>'
+                f'<text x="{x + 140}" y="390" fill="#cbd5e1" font-size="9.5" text-anchor="middle">{note2}</text>')
+    return (_SVG_OPEN.format(w=900, h=420) + _title(900, "PANORAMIC ERRORS: SMILE LINES AND GHOST IMAGES (DMR p256-263)")
+            + opg(24, "CHIN UP", "M54 214 Q164 206 274 214", "#60a5fa", "Reverse (flat) smile line", "Palate over upper roots; condyles lost")
+            + opg(310, "CHIN DOWN", "M340 190 Q450 280 560 190", "#f472b6", "Exaggerated smile line", "Hyoid over mandible; condyles cut off")
+            + f'''<rect x="596" y="50" width="280" height="300" fill="{_PANEL}" stroke="#a78bfa" stroke-width="1.5" rx="8"/>
+            <text x="736" y="74" fill="#c4b5fd" font-size="11.5" font-weight="700" text-anchor="middle">GHOST IMAGE</text>
+            <path d="M626 130 Q736 100 846 130 L846 290 Q736 330 626 290 Z" fill="#13223e" stroke="#94a3b8"/>
+            <circle cx="660" cy="250" r="12" fill="none" stroke="#e2e8f0" stroke-width="3"/><text x="660" y="280" fill="#e2e8f0" font-size="9" text-anchor="middle">real</text>
+            <ellipse cx="800" cy="190" rx="34" ry="16" fill="none" stroke="#e2e8f0" stroke-width="3" stroke-opacity="0.45"/><text x="800" y="222" fill="#cbd5e1" font-size="9" text-anchor="middle">ghost</text>
+            <text x="736" y="372" fill="#e2e8f0" font-size="10" text-anchor="middle">Opposite side, larger, higher</text>
+            <text x="736" y="390" fill="#cbd5e1" font-size="9.5" text-anchor="middle">Horizontally blurred, reversed</text>
+            <text x="450" y="412" fill="#fbbf24" font-size="10" text-anchor="middle">Forward = skinny incisors | Back = fat incisors | Slumped = central pyramid | Tongue down = dark band over upper apices</text>
+        </svg>''')
+
+
+def _svg_r13_landmarks():
+    return (_SVG_OPEN.format(w=900, h=440) + _title(900, "NORMAL PANORAMIC LANDMARKS AND AIR SPACES (DMR p264-271)") + f'''
+            <rect x="24" y="50" width="852" height="370" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <path d="M120 120 Q450 60 780 120 L780 200 L120 200 Z" fill="#13223e" stroke="#94a3b8"/>
+            <path d="M120 210 L780 210 L760 330 Q450 400 140 330 Z" fill="#13223e" stroke="#94a3b8"/>
+            <line x1="200" y1="168" x2="700" y2="168" stroke="#e2e8f0" stroke-width="5"/><text x="450" y="160" fill="#e2e8f0" font-size="10" text-anchor="middle">hard palate (radiopaque band)</text>
+            <line x1="220" y1="186" x2="680" y2="186" stroke="#0b1329" stroke-width="6"/><text x="450" y="198" fill="#93c5fd" font-size="9.5" text-anchor="middle">palatoglossal air space (horizontal, above apices)</text>
+            <ellipse cx="300" cy="140" rx="50" ry="18" fill="#0b1329" stroke="#60a5fa"/><text x="300" y="144" fill="#93c5fd" font-size="9" text-anchor="middle">maxillary sinus</text>
+            <ellipse cx="600" cy="140" rx="50" ry="18" fill="#0b1329" stroke="#60a5fa"/>
+            <path d="M232 150 Q240 176 252 150" fill="none" stroke="#fbbf24" stroke-width="3"/><text x="214" y="112" fill="#fde68a" font-size="9">zygomatic process "J/U"</text>
+            <circle cx="140" cy="214" r="12" fill="#e2e8f0"/><text x="78" y="214" fill="#e2e8f0" font-size="9.5">condyle</text>
+            <path d="M190 210 L200 240 L212 210" fill="none" stroke="#e2e8f0" stroke-width="2"/><text x="200" y="256" fill="#cbd5e1" font-size="9" text-anchor="middle">coronoid</text>
+            <line x1="170" y1="230" x2="170" y2="330" stroke="#0b1329" stroke-width="14" stroke-opacity="0.9"/><text x="96" y="300" fill="#93c5fd" font-size="9">glossopharyngeal</text><text x="100" y="312" fill="#93c5fd" font-size="9">(vertical)</text>
+            <path d="M200 290 Q450 320 700 290" fill="none" stroke="#0b1329" stroke-width="8"/><path d="M200 290 Q450 320 700 290" fill="none" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+            <text x="450" y="290" fill="#cbd5e1" font-size="9.5" text-anchor="middle">mandibular canal</text>
+            <circle cx="330" cy="306" r="6" fill="#0b1329" stroke="#e2e8f0"/><text x="330" y="326" fill="#cbd5e1" font-size="9" text-anchor="middle">mental foramen</text>
+            <path d="M300 364 Q450 384 600 364" fill="none" stroke="#fbbf24" stroke-width="3"/><text x="450" y="404" fill="#fde68a" font-size="9.5" text-anchor="middle">hyoid (bilateral U) at inferior border</text>
+            <text x="36" y="362" fill="#e2e8f0" font-size="9">Radiolucent: sinus, canal,</text>
+            <text x="36" y="376" fill="#e2e8f0" font-size="9">foramina, air spaces</text>
+            <text x="36" y="394" fill="#e2e8f0" font-size="9">Radiopaque: palate, ridges,</text>
+            <text x="36" y="408" fill="#e2e8f0" font-size="9">hyoid, soft palate, tongue</text>
+        </svg>''')
+
+
 _REGISTRY = {
+    "rad_r13_panoramic_principles": _svg_r13_principle,
+    "rad_r13_panoramic_errors": _svg_r13_errors,
+    "rad_r13_panoramic_landmarks": _svg_r13_landmarks,
     "rad_r12_extraoral_principles": _svg_r12_baselines,
     "rad_r12_sinus_projections": _svg_r12_sinus,
     "rad_r12_mandible_projections": _svg_r12_lateral_oblique,
@@ -1133,6 +1217,18 @@ LAYMAN_ANALOGIES = {
     "rad_r12_skull_cephalometric_projections": {
         "title": "A Passport Photo Booth for the Skull",
         "analogy": "The cephalostat is a passport photo booth: ear rods and a nose rest put every head in exactly the same place, and the camera stands far away (60 inches) so the picture is nearly life size. Because every photo is taken the same way, this year's picture can be laid over last year's to measure growth."
+    },
+    "rad_r13_panoramic_principles": {
+        "title": "Panning a Camera Round a Horseshoe",
+        "analogy": "Imagine photographing a horseshoe-shaped stage with a camera that swings round behind the audience while the film slides the other way in step: only the actors standing in a curved strip on the stage (the focal trough) stay sharp, everyone in front or behind blurs - which is why the patient's teeth must sit exactly in that strip."
+    },
+    "rad_r13_panoramic_errors": {
+        "title": "A Smile That Tells You How the Head Was Held",
+        "analogy": "The occlusal plane on an OPG is a face's smile: tip the chin down and the smile grins wider (exaggerated), tip it up and the smile goes flat or frowns (reverse). The width of the front teeth is a second clue - too far forward and they look thin, too far back and they look fat."
+    },
+    "rad_r13_panoramic_landmarks": {
+        "title": "Reading a Map With Lakes and Roads",
+        "analogy": "Read the OPG like a map: dark lakes are spaces filled with air or soft content (sinuses, canal, foramina, air spaces), bright roads and ridges are dense bone (palate, oblique ridges, inferior border, hyoid). Knowing where each lake and road normally lies is what lets you spot a new one."
     },
 }
 
@@ -1345,5 +1441,26 @@ FLASHCARDS = {
         {"q": "True lateral distance?", "a": "36 to 40 inches to the midcoronal plane (p246)."},
         {"q": "PA ceph baseline?", "a": "10 degrees; only the nose touches (p247)."},
         {"q": "Towne's angle?", "a": "30 degrees to the canthomeatal line (p249)."}
+    ],
+    "rad_r13_panoramic_principles": [
+        {"q": "Define the focal trough.", "a": "A three dimensional curved zone in which structures are clearly demonstrated on a panoramic film (p252)."},
+        {"q": "Where is the trough narrowest?", "a": "Anteriorly; it is wide posteriorly (p253)."},
+        {"q": "Two-center machine?", "a": "Panorex (p254)."},
+        {"q": "OPG exposure and dose at 76 kVp?", "a": "15 mA, 15 s; 0.103 mR (p255)."},
+        {"q": "Effective dose of OPG?", "a": "About 0.08 mSv - one-third of a full mouth survey (p264)."}
+    ],
+    "rad_r13_panoramic_errors": [
+        {"q": "Define ghost image.", "a": "Radiopaque artifact when a radiodense object is penetrated twice by the beam (p256)."},
+        {"q": "Ghost position?", "a": "Opposite side, higher, larger, reversed (p256)."},
+        {"q": "Chin tipped up sign?", "a": "Reverse smile line; palate over maxillary roots (p258-259)."},
+        {"q": "Skinny anterior teeth?", "a": "Patient too far forward (p260)."},
+        {"q": "Cassette too high?", "a": "Lower border of the mandible cut off (p263)."}
+    ],
+    "rad_r13_panoramic_landmarks": [
+        {"q": "Zygomatic process of maxilla on OPG?", "a": "J or U shaped radiopacity above the first molar (p267)."},
+        {"q": "Hyoid on OPG?", "a": "Bilateral U shaped radiopacity at or below the inferior border (p269)."},
+        {"q": "Palatoglossal air space?", "a": "Horizontal radiolucent band above the maxillary apices (p269)."},
+        {"q": "Glossopharyngeal air space?", "a": "Vertical radiolucent band over the ramus (p269)."},
+        {"q": "Genial tubercles?", "a": "Ring shaped radiopacity around the lingual foramen (p269)."}
     ],
 }
