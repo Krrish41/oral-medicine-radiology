@@ -43,6 +43,21 @@ CHAPTERS = [
 | **Panoramic** | Numata 1933; Paatero 1946-1949 | Panorex 1960s (p28-29) |
 | **CT** | Hounsfield 1969-1972; Nobel with Cormack 1979 | Denta Scan 1987 (p28-29) |
 | **MRI** | Bloch and Purcell 1946; first human scan July 3, 1977 | Lauterbur and Mansfield Nobel 2003 (p31-32) |"""
+            },
+            {
+                "title": "2. Radiology Chapter 2: Radiation Physics",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Electron mass** | about 1/1800 of a proton | (DMR p33) |
+| **Shells** | K to Q, n = 1 to 7, capacity 2n squared | K has the strongest binding (p34) |
+| **Tungsten binding** | K 70, L 12, M 3 keV | 1 keV = 1000 eV (p34) |
+| **Ion pair** | Atom positive, electron negative | Ionization -> X-radiation; excitation -> visible/UV (p34-35) |
+| **Particulate radiation** | Electrons (beta, cathode rays), alpha, protons, neutrons | Beta and cathode rays differ in origin only (p35) |
+| **Velocity of EM radiation** | 3 x 10^8 m/s (186,000 miles/s) | E = h nu = hc / lambda (p36) |
+| **Inverse square law** | I = k/d squared | Double distance = 1/4 intensity (p37) |
+| **X-ray types** | Grenz 1-2, soft 1-0.5, medium 0.5-0.1, hard 0.1 A | Gamma 0.001 A; cosmic 0.0001 A (p40) |
+| **UV groups** | UVC 200-290, UVB 290-320, UVA 320-380 nm | UVC germicidal (p40) |
+| **Lasers** | Soft tissue 800-990 nm; hard tissue 2500-3000 nm | Er:YAG hard; CO2, argon soft (p41) |"""
             }
         ]
     }

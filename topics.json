@@ -38,6 +38,63 @@
     ]
   },
   {
+    "id": "atomic-structure-binding-energy-ionization-and-excitation",
+    "title": "Atomic Structure, Binding Energy, Ionization and Excitation",
+    "category": "Radiology: Physics and Biology",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 3,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/atomic-structure-binding-energy-ionization-and-excitation",
+    "order": 3,
+    "tags": [
+      "Radiology: Physics and Biology",
+      "omr",
+      "atomic-structure-binding-energy-ionization-and-excitation"
+    ]
+  },
+  {
+    "id": "ionizing-and-electromagnetic-radiation-wave-and-quantum-theory-properties-and-the-electromagnetic-spectrum",
+    "title": "Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum",
+    "category": "Radiology: Physics and Biology",
+    "readMinutes": 12,
+    "readingTime": "12 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 4,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/ionizing-and-electromagnetic-radiation-wave-and-quantum-theory-properties-and-the-electromagnetic-spectrum",
+    "order": 4,
+    "tags": [
+      "Radiology: Physics and Biology",
+      "omr",
+      "ionizing-and-electromagnetic-radiation-wave-and-quantum-theory-properties-and-the-electromagnetic-spectrum"
+    ]
+  },
+  {
+    "id": "lasers-in-dentistry",
+    "title": "Lasers in Dentistry",
+    "category": "Radiology: Physics and Biology",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 5,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/lasers-in-dentistry",
+    "order": 5,
+    "tags": [
+      "Radiology: Physics and Biology",
+      "omr",
+      "lasers-in-dentistry"
+    ]
+  },
+  {
     "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
     "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
     "category": "Rapid Revision & Cheat Sheet",
@@ -46,10 +103,10 @@
     "portal": "omr",
     "portalName": "Oral Medicine and Radiology Pro",
     "paper": "Year IV \u00b7 OMR",
-    "chapter": 3,
+    "chapter": 6,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "order": 3,
+    "order": 6,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omr",

@@ -22,6 +22,16 @@ CLASSIFICATION_PRESETS = {
             {"name": "Victor CDX (1918-1919)", "badge": "Shockproof", "hemodynamics": "Oil Filled Grounded Housing", "summary": "Insulator, coolant and radiation shield in one; eliminated electrical and fire hazard."}
         ]
     },
+    "rad_r02_electromagnetic_radiation_spectrum": {
+        "title": "Classification of Ionizing Radiation (DMR p35)",
+        "types": [
+            {"name": "Electrons: Beta Particles", "badge": "Particulate", "hemodynamics": "From Nucleus of Radioactive Atoms", "summary": "Fast moving electrons emitted from the nucleus of radioactive atoms; differ from cathode rays in origin only."},
+            {"name": "Electrons: Cathode Rays", "badge": "Particulate", "hemodynamics": "From the X-ray Tube", "summary": "Streams of high speed electrons that originate in an X-ray tube."},
+            {"name": "Alpha Particles", "badge": "Particulate", "hemodynamics": "Two Protons + Neutrons", "summary": "Emitted from nuclei of heavy metals; no electrons."},
+            {"name": "Protons and Neutrons", "badge": "Particulate", "hemodynamics": "Mass 1 | Charge +1 or 0", "summary": "Protons: accelerated hydrogen nuclei, mass 1, charge +1. Neutrons: mass 1, no charge."},
+            {"name": "Electromagnetic Radiation", "badge": "No Mass", "hemodynamics": "Photons | 3 x 10^8 m/s", "summary": "Wave-like energy with oscillating electric and magnetic fields at right angles; arranged by energy in the electromagnetic spectrum."}
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -56,6 +66,22 @@ COMPARISON_PAIRS = [
         "table": [
             ["Gas tube", "Residual gas as electron source", "Unstable, 'cranky', tested before each use"],
             ["Coolidge tube", "Heated tungsten filament", "Stable, controllable, smaller, longer life"]
+        ]
+    },
+    {
+        "id": "comp_r02_ionization_excitation",
+        "title": "Ionization versus Excitation (DMR p34-35)",
+        "table": [
+            ["Ionization", "Electron removed; ion pair formed", "Usually followed by X-radiation"],
+            ["Excitation", "Electron raised to a higher level, not lost", "Followed by visible or UV radiation; cause of biological damage"]
+        ]
+    },
+    {
+        "id": "comp_r02_wave_quantum",
+        "title": "Wave Theory versus Quantum Theory (DMR p36)",
+        "table": [
+            ["Wave theory", "Velocity, wavelength, frequency, amplitude; nu = c / lambda", "Explains refraction, reflection, diffraction, interference, polarization"],
+            ["Quantum theory", "Photons or quanta; E = h nu = hc / lambda", "Energy inversely proportional to wavelength"]
         ]
     },
 ]
