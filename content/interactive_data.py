@@ -41,6 +41,16 @@ CLASSIFICATION_PRESETS = {
             {"name": "Pair Production", "badge": "1.02 MeV or More", "hemodynamics": "Positron + Electron | Annihilation", "summary": "Photon near a nucleus becomes a positive and a negative electron; the positron annihilates producing annihilation radiation."}
         ]
     },
+    "rad_r04_machine_tubehead_filtration": {
+        "title": "Tube Head Components (DMR p52-55)",
+        "types": [
+            {"name": "Metal Housing and Insulating Oil", "badge": "Protect and Cool", "hemodynamics": "Grounds High Voltage | Absorbs Heat", "summary": "Oil insulates and cools; metal bellows allow expansion and trip a micro switch when the oil is too hot."},
+            {"name": "Tube Head Seal", "badge": "Exit and Filter", "hemodynamics": "Aluminium or Leaded Glass", "summary": "Permits exit of X-rays, seals in the oil and filters the beam."},
+            {"name": "Aluminium Disks", "badge": "Filtration", "hemodynamics": "0.5 mm Sheets | 1.5 or 2.5 mm Total", "summary": "Remove long wavelength X-rays; inherent 0.5-1 mm Al plus added filtration."},
+            {"name": "Lead Collimator", "badge": "Collimation", "hemodynamics": "Fixed or Adjustable | Round or Rectangular", "summary": "Rectangular restricts the beam to slightly larger than a size 2 film; circular gives a 2.75 inch beam."},
+            {"name": "Position Indicating Device", "badge": "Aim and Shape", "hemodynamics": "Conical | Round | Rectangular; 8 or 16 inch", "summary": "Lead lined long rectangular PID is most effective; conical plastic cone produces scatter."}
+        ]
+    },
     "rad_r03_luminescence_chemical_biological_uses": {
         "title": "Luminescent Materials (DMR p48-49)",
         "types": [
@@ -65,6 +75,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "High vacuum tube whose electrons come from a heated tungsten coil and whose target is tungsten backed by copper.",
         "diagnosis": "Coolidge hot cathode tube (1913).",
         "viva_pearl": "Ushered in the golden age of radiology (DMR p24)."
+    },
+    {
+        "id": "spot_r04_line_focus",
+        "title": "Target Tilted at 20 Degrees",
+        "clue": "A tungsten target angled so that a 1 x 3 mm focal area appears as 1 x 1 mm when seen from the film.",
+        "diagnosis": "Line focus principle (angle of truncation 20 degrees).",
+        "viva_pearl": "Reducing the angle further is limited by the heel effect (DMR p57-58)."
+    },
+    {
+        "id": "spot_r04_conical_pid",
+        "title": "Closed Pointed Plastic Cone on the Tube Head",
+        "clue": "An old style position indicating device through whose plastic tip the beam passes.",
+        "diagnosis": "Conical PID - produces scattered radiation.",
+        "viva_pearl": "Replaced by lead lined round or rectangular PIDs; long rectangular is best (DMR p55)."
     },
 ]
 
@@ -115,6 +139,22 @@ COMPARISON_PAIRS = [
         "table": [
             ["Photoelectric", "Bound inner electron; photon ceases", "No scatter; more patient absorption; about 30 percent"],
             ["Compton", "Outer electron; photon scattered with longer wavelength", "Clinical scatter; recoil electrons damage tissue"]
+        ]
+    },
+    {
+        "id": "comp_r04_inherent_added",
+        "title": "Inherent versus Added Filtration (DMR p54)",
+        "table": [
+            ["Inherent", "Glass window, insulating oil, tube head seal", "About 0.5 to 1 mm Al"],
+            ["Added", "Aluminium disks between collimator and seal", "0.5 mm increments to legal total (1.5 or 2.5 mm Al)"]
+        ]
+    },
+    {
+        "id": "comp_r04_filament_hv",
+        "title": "Filament Circuit versus High Voltage Circuit (DMR p58-59)",
+        "table": [
+            ["Filament circuit", "3-5 V via step down transformer", "mA - number of electrons"],
+            ["High voltage circuit", "65,000-1,00,000 V via step up transformer", "kVp - accelerates electrons"]
         ]
     },
 ]

@@ -74,6 +74,24 @@ CHAPTERS = [
 | **Luminescence** | Phosphorescent, fluorescent (screens), thermoluminescent (TLD) | (p48-49) |
 | **Ionization devices** | Ionization, thimble, condenser chambers; GM and scintillation counters | (p49) |
 | **Chemical** | Methylene blue bleached; sodium platinocyanide green to brown; Frickle dosimeter | (p49-50) |"""
+            },
+            {
+                "title": "4. Radiology Chapter 4: Production of X-rays",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Machine parts** | Control panel, extension arm, tube head | (DMR p52) |
+| **Filtration** | Inherent 0.5-1 mm Al; total 1.5 mm (up to 70 kVp), 2.5 mm (above 70 kVp) | Al disks 0.5 mm (p54) |
+| **Collimation** | Rectangular: just over size 2 film; circular: 2.75 inch | (p55) |
+| **PID** | Conical, round, rectangular; 8 or 16 inch | Long rectangular best (p55) |
+| **Filament** | Tungsten, Z 74, mp 3380 degrees C; thorium added | Thermionic emission (p56) |
+| **Focusing cup** | Molybdenum or nickel | (p56) |
+| **Target** | Tungsten in copper; red dot marks anode | (p56-57) |
+| **Line focus** | 20 degrees; 1 x 3 mm actual, 1 x 1 mm effective | Heel effect limits (p57-58) |
+| **Rotating anode** | 3000 rpm; 100-500 mA | Not in conventional dental units (p57) |
+| **Circuits** | Filament 3-5 V (mA); high voltage 65,000-1,00,000 V (kVp) | (p58-59) |
+| **Transformers** | Step down, step up, autotransformer | (p59) |
+| **Heat units** | Hu = kVp x mA x sec | (p59) |
+| **Efficiency** | Under 1 percent X-rays, 99 percent heat | General 70 percent (p60) |"""
             }
         ]
     }

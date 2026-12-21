@@ -289,7 +289,115 @@ def _svg_r03_bands():
         </svg>''')
 
 
+# ---------------------------------------------------------------- Chapter 4
+
+def _svg_r04_tubehead():
+    return (_SVG_OPEN.format(w=900, h=440) + _title(900, "DENTAL X-RAY TUBE HEAD IN SECTION (DMR p52-55)") + f'''
+            <rect x="40" y="60" width="560" height="300" rx="40" fill="#1f2937" stroke="#94a3b8" stroke-width="3"/>
+            <rect x="56" y="76" width="528" height="268" rx="30" fill="#78350f" fill-opacity="0.35"/>
+            <text x="110" y="100" fill="#fbbf24" font-size="10.5">insulating oil</text>
+            <text x="320" y="84" fill="#e2e8f0" font-size="10.5" text-anchor="middle">metal housing (grounded)</text>
+            <rect x="80" y="230" width="90" height="70" fill="#334155" stroke="#94a3b8"/><text x="125" y="262" fill="#e2e8f0" font-size="9.5" text-anchor="middle">step-down</text><text x="125" y="276" fill="#e2e8f0" font-size="9.5" text-anchor="middle">transformer</text>
+            <rect x="460" y="230" width="100" height="70" fill="#334155" stroke="#94a3b8"/><text x="510" y="262" fill="#e2e8f0" font-size="9.5" text-anchor="middle">step-up</text><text x="510" y="276" fill="#e2e8f0" font-size="9.5" text-anchor="middle">transformer</text>
+            <path d="M540 110 l10 -8 l10 8 l10 -8 l10 8" fill="none" stroke="#a78bfa" stroke-width="2"/><text x="560" y="130" fill="#c4b5fd" font-size="9.5" text-anchor="middle">bellows</text>
+            <ellipse cx="320" cy="170" rx="150" ry="44" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>
+            <text x="320" y="122" fill="#cbd5e1" font-size="9.5" text-anchor="middle">leaded glass X-ray tube (vacuum)</text>
+            <path d="M190 156 L206 156 L206 184 L190 184" fill="none" stroke="#94a3b8" stroke-width="3"/><path d="M193 165 q3 -5 6 0 q3 5 6 0" fill="none" stroke="#f59e0b" stroke-width="2"/>
+            <text x="198" y="206" fill="#fbbf24" font-size="9" text-anchor="middle">cathode</text>
+            <line x1="210" y1="170" x2="400" y2="170" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5,4"/>
+            <rect x="404" y="154" width="12" height="32" fill="#cbd5e1"/><rect x="416" y="150" width="50" height="40" fill="#b45309"/><text x="440" y="144" fill="#fbbf24" font-size="9" text-anchor="middle">anode (W in Cu)</text>
+            <rect x="380" y="212" width="40" height="8" fill="#38bdf8"/><text x="358" y="236" fill="#7dd3fc" font-size="9" text-anchor="end">unleaded window</text>
+            <path d="M410 186 L370 360 M410 186 L450 360" stroke="#f472b6" stroke-width="1.5" fill="none" opacity="0.8"/>
+            <rect x="360" y="340" width="100" height="10" fill="#94a3b8"/><text x="474" y="348" fill="#cbd5e1" font-size="9">tube head seal</text>
+            <rect x="370" y="352" width="80" height="6" fill="#e5e7eb"/><text x="474" y="362" fill="#cbd5e1" font-size="9">aluminium disk 0.5 mm</text>
+            <rect x="350" y="360" width="38" height="8" fill="#475569"/><rect x="432" y="360" width="38" height="8" fill="#475569"/><text x="474" y="376" fill="#cbd5e1" font-size="9">lead collimator</text>
+            <rect x="380" y="368" width="60" height="64" fill="none" stroke="#3b82f6" stroke-width="3"/><text x="474" y="410" fill="#93c5fd" font-size="9">lead lined PID</text>
+            <rect x="620" y="60" width="256" height="360" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="748" y="84" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">KEY NUMBERS</text>
+            <text x="636" y="112" fill="#e2e8f0" font-size="10.5">Inherent filtration: 0.5-1 mm Al</text>
+            <text x="636" y="134" fill="#e2e8f0" font-size="10.5">Added: 0.5 mm increments</text>
+            <text x="636" y="156" fill="#e2e8f0" font-size="10.5">Total, up to 70 kVp: 1.5 mm Al</text>
+            <text x="636" y="178" fill="#e2e8f0" font-size="10.5">Total, above 70 kVp: 2.5 mm Al</text>
+            <text x="636" y="206" fill="#e2e8f0" font-size="10.5">Circular beam: 2.75 inch</text>
+            <text x="636" y="228" fill="#e2e8f0" font-size="10.5">Rectangular: just over size 2 film</text>
+            <text x="636" y="256" fill="#e2e8f0" font-size="10.5">PID: short 8 inch, long 16 inch</text>
+            <text x="636" y="278" fill="#e2e8f0" font-size="10.5">Long rectangular PID = best</text>
+            <text x="636" y="306" fill="#e2e8f0" font-size="10.5">Conical plastic PID: scatter</text>
+            <text x="636" y="334" fill="#e2e8f0" font-size="10.5">Bellows + micro switch:</text>
+            <text x="652" y="352" fill="#cbd5e1" font-size="10">stops tube until oil cools</text>
+            <text x="636" y="380" fill="#e2e8f0" font-size="10.5">Machine: control panel,</text>
+            <text x="652" y="398" fill="#cbd5e1" font-size="10">extension arm, tube head</text>
+        </svg>''')
+
+
+def _svg_r04_line_focus():
+    return (_SVG_OPEN.format(w=900, h=420) + _title(900, "X-RAY TUBE, LINE FOCUS PRINCIPLE AND HEEL EFFECT (DMR p55-58)") + f'''
+            <rect x="24" y="50" width="440" height="350" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="244" y="74" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">THE X-RAY TUBE</text>
+            <ellipse cx="244" cy="190" rx="190" ry="70" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>
+            <path d="M80 165 L104 165 L104 215 L80 215" fill="none" stroke="#94a3b8" stroke-width="4"/>
+            <path d="M84 182 q4 -6 8 0 q4 6 8 0 q4 -6 8 0" fill="none" stroke="#f59e0b" stroke-width="2"/>
+            <text x="92" y="240" fill="#fbbf24" font-size="9.5" text-anchor="middle">W filament</text><text x="92" y="254" fill="#94a3b8" font-size="9" text-anchor="middle">Mo/Ni focusing cup</text>
+            <line x1="108" y1="190" x2="330" y2="190" stroke="#60a5fa" stroke-width="2" stroke-dasharray="6,4"/>
+            <text x="220" y="182" fill="#93c5fd" font-size="9.5" text-anchor="middle">electron stream (thermionic emission)</text>
+            <polygon points="334,170 352,212 352,170" fill="#cbd5e1"/><rect x="352" y="166" width="60" height="48" fill="#b45309"/>
+            <text x="382" y="236" fill="#fbbf24" font-size="9.5" text-anchor="middle">W target, Cu stem</text>
+            <rect x="238" y="254" width="60" height="8" fill="#38bdf8"/><text x="268" y="278" fill="#7dd3fc" font-size="9.5" text-anchor="middle">window</text>
+            <path d="M344 196 L268 258" stroke="#f472b6" stroke-width="2"/>
+            <text x="244" y="310" fill="#cbd5e1" font-size="10" text-anchor="middle">Leaded glass stops leakage; red dot marks anode</text>
+            <text x="244" y="328" fill="#cbd5e1" font-size="10" text-anchor="middle">Heat: conduction (Cu), convection (oil), radiation, rotating anode</text>
+            <text x="244" y="346" fill="#cbd5e1" font-size="10" text-anchor="middle">Thorium in filament prolongs life; sun-tanning causes arcing</text>
+            <rect x="480" y="50" width="396" height="350" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/>
+            <text x="678" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">LINE FOCUS PRINCIPLE</text>
+            <line x1="520" y1="140" x2="660" y2="140" stroke="#60a5fa" stroke-width="2"/><text x="560" y="130" fill="#93c5fd" font-size="9.5">electrons</text>
+            <line x1="640" y1="100" x2="700" y2="180" stroke="#f59e0b" stroke-width="6"/>
+            <text x="730" y="110" fill="#fbbf24" font-size="10">actual focal spot</text><text x="730" y="124" fill="#fbbf24" font-size="10">1 mm x 3 mm</text>
+            <path d="M660 140 m-26 0 a26 26 0 0 1 16 -20" fill="none" stroke="#e2e8f0"/><text x="612" y="116" fill="#e2e8f0" font-size="10">20 deg</text>
+            <line x1="640" y1="100" x2="640" y2="300" stroke="#475569" stroke-dasharray="3,3"/><line x1="700" y1="180" x2="700" y2="300" stroke="#475569" stroke-dasharray="3,3"/>
+            <line x1="660" y1="300" x2="680" y2="300" stroke="#34d399" stroke-width="6"/>
+            <text x="670" y="322" fill="#34d399" font-size="10.5" text-anchor="middle">effective focal spot 1 mm x 1 mm</text>
+            <text x="560" y="300" fill="#94a3b8" font-size="9.5" text-anchor="middle">towards film</text>
+            <rect x="760" y="210" width="100" height="70" fill="#13223e" stroke="#ef4444" rx="6"/>
+            <text x="810" y="232" fill="#f87171" font-size="10.5" font-weight="700" text-anchor="middle">HEEL EFFECT</text>
+            <text x="810" y="250" fill="#cbd5e1" font-size="9" text-anchor="middle">weaker beam on</text><text x="810" y="264" fill="#cbd5e1" font-size="9" text-anchor="middle">anode side</text>
+            <text x="678" y="352" fill="#cbd5e1" font-size="10" text-anchor="middle">Angle of truncation = 20 degrees</text>
+            <text x="678" y="370" fill="#cbd5e1" font-size="10" text-anchor="middle">Heel effect not seen with small dental films</text>
+        </svg>''')
+
+
+def _svg_r04_circuit():
+    steps = ["1 Mains to control panel and arm", "2 Step-down: 3-5 V to filament", "3 Thermionic emission, e- cloud",
+             "4 Exposure: high voltage on", "5 e- hit W: under 1% X-rays, 99% heat", "6 Heat to Cu stem and oil",
+             "7 Window, seal, Al disk filter", "8 Collimator and PID shape beam"]
+    parts = [_SVG_OPEN.format(w=900, h=440), _title(900, "DENTAL X-RAY CIRCUIT AND THE STEPS OF PRODUCTION (DMR p58-60)")]
+    parts.append(f'''<rect x="24" y="50" width="540" height="370" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <rect x="44" y="190" width="70" height="50" fill="#334155" stroke="#94a3b8"/><text x="79" y="212" fill="#e2e8f0" font-size="9.5" text-anchor="middle">mains</text><text x="79" y="226" fill="#94a3b8" font-size="9" text-anchor="middle">110-220 V</text>
+            <rect x="140" y="190" width="80" height="50" fill="#334155" stroke="#a78bfa"/><text x="180" y="212" fill="#c4b5fd" font-size="9.5" text-anchor="middle">auto-</text><text x="180" y="226" fill="#c4b5fd" font-size="9.5" text-anchor="middle">transformer</text>
+            <line x1="114" y1="215" x2="140" y2="215" stroke="#e2e8f0" stroke-width="2"/>
+            <line x1="220" y1="205" x2="250" y2="130" stroke="#e2e8f0" stroke-width="2"/><line x1="220" y1="225" x2="250" y2="300" stroke="#e2e8f0" stroke-width="2"/>
+            <rect x="250" y="100" width="90" height="60" fill="#334155" stroke="#f59e0b"/><text x="295" y="124" fill="#fbbf24" font-size="9.5" text-anchor="middle">step-down</text><text x="295" y="140" fill="#fbbf24" font-size="9" text-anchor="middle">3-5 V</text>
+            <circle cx="295" cy="182" r="12" fill="none" stroke="#fbbf24"/><text x="295" y="186" fill="#fbbf24" font-size="8" text-anchor="middle">mA</text>
+            <rect x="250" y="270" width="90" height="60" fill="#334155" stroke="#ef4444"/><text x="295" y="294" fill="#f87171" font-size="9.5" text-anchor="middle">step-up</text><text x="295" y="310" fill="#f87171" font-size="9" text-anchor="middle">65-100 kV</text>
+            <circle cx="220" cy="300" r="12" fill="none" stroke="#f87171"/><text x="220" y="304" fill="#f87171" font-size="8" text-anchor="middle">kVp</text>
+            <rect x="190" y="340" width="60" height="26" fill="#13223e" stroke="#34d399"/><text x="220" y="357" fill="#34d399" font-size="9" text-anchor="middle">timer</text>
+            <ellipse cx="460" cy="215" rx="80" ry="40" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>
+            <text x="410" y="219" fill="#fbbf24" font-size="9">cathode</text><text x="494" y="219" fill="#fbbf24" font-size="9">anode</text>
+            <line x1="340" y1="130" x2="400" y2="205" stroke="#fbbf24" stroke-width="2"/><line x1="340" y1="300" x2="400" y2="225" stroke="#f87171" stroke-width="2"/><line x1="340" y1="300" x2="520" y2="230" stroke="#f87171" stroke-width="2"/>
+            <circle cx="460" cy="300" r="14" fill="none" stroke="#93c5fd"/><text x="460" y="304" fill="#93c5fd" font-size="9" text-anchor="middle">A</text><text x="460" y="330" fill="#94a3b8" font-size="9" text-anchor="middle">ammeter</text>
+            <circle cx="520" cy="300" r="14" fill="none" stroke="#93c5fd"/><text x="520" y="304" fill="#93c5fd" font-size="9" text-anchor="middle">V</text><text x="520" y="330" fill="#94a3b8" font-size="9" text-anchor="middle">voltmeter</text>
+            <text x="294" y="400" fill="#cbd5e1" font-size="10" text-anchor="middle">Filament circuit (mA) controls quantity; high voltage circuit (kVp) controls quality</text>''')
+    parts.append(f'<rect x="580" y="50" width="296" height="370" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/><text x="728" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">8 STEPS (Fig. 4.15)</text>')
+    for i, s in enumerate(steps):
+        parts.append(f'<text x="596" y="{104 + i * 30}" fill="#e2e8f0" font-size="10.5">{s}</text>')
+    parts.append('<text x="728" y="352" fill="#fbbf24" font-size="10" text-anchor="middle">General radiation 70 percent;</text><text x="728" y="368" fill="#fbbf24" font-size="10" text-anchor="middle">characteristic only at 70 kVp and above</text><text x="728" y="394" fill="#93c5fd" font-size="10" text-anchor="middle">Hu = kVp x mA x sec</text>')
+    parts.append('</svg>')
+    return "".join(parts)
+
+
 _REGISTRY = {
+    "rad_r04_machine_tubehead_filtration": _svg_r04_tubehead,
+    "rad_r04_xray_tube_cathode_anode": _svg_r04_line_focus,
+    "rad_r04_circuits_transformers_production": _svg_r04_circuit,
     "rad_r03_physical_properties_spectra": _svg_r03_spectra,
     "rad_r03_interactions_with_matter": _svg_r03_interactions,
     "rad_r03_luminescence_chemical_biological_uses": _svg_r03_bands,
@@ -325,6 +433,18 @@ LAYMAN_ANALOGIES = {
     "rad_r02_electromagnetic_radiation_spectrum": {
         "title": "Ripples and Pebbles, and a Spreading Torch",
         "analogy": "Electromagnetic radiation behaves like ripples when you ask about bending and reflection, and like a stream of pebbles (photons) when you ask about energy. A torch beam spreads out as it travels: at twice the distance the same light covers four times the area, so each patch gets a quarter - the inverse square law."
+    },
+    "rad_r04_machine_tubehead_filtration": {
+        "title": "A Garden Hose With a Filter and a Nozzle",
+        "analogy": "The tube head is a sealed tap housing: the oil keeps it cool and insulated, the aluminium disk is a strainer that catches the weak, useless droplets that would only wet the skin, the collimator is a nozzle that narrows the spray, and a long rectangular PID is a straight pipe that keeps the spray from fanning out."
+    },
+    "rad_r04_xray_tube_cathode_anode": {
+        "title": "A Tilted Ruler Seen End-On",
+        "analogy": "Hold a ruler flat and it looks long; tilt it steeply away from you and it shrinks to a short stub. The focal spot is that ruler: long enough to spread the heat, tilted at 20 degrees so the film sees only a small square source, which keeps the image sharp."
+    },
+    "rad_r04_circuits_transformers_production": {
+        "title": "Warming the Runners, Then Firing the Starting Gun",
+        "analogy": "The low voltage filament circuit warms up the runners (electrons) so a crowd gathers at the start line; the high voltage circuit is the starting gun and the steep track that sends them sprinting to the target. More runners (mA) means more hits; a steeper track (kVp) means harder hits."
     },
     "rad_r03_physical_properties_spectra": {
         "title": "Cars Braking and Seats Being Refilled",
@@ -399,5 +519,26 @@ FLASHCARDS = {
         {"q": "Five ionization devices?", "a": "Ionization, thimble and condenser chambers, Geiger Muller and scintillation counters (p49)."},
         {"q": "Somatic versus genetic effect?", "a": "Somatic in the individual, cumulative; genetic - mutations seen in offspring (p50)."},
         {"q": "Define film contrast.", "a": "The difference between the degrees of density (p50)."}
+    ],
+    "rad_r04_machine_tubehead_filtration": [
+        {"q": "Three parts of the dental X-ray machine?", "a": "Control panel, extension arm, tube head (p52)."},
+        {"q": "Inherent filtration value?", "a": "About 0.5 to 1 mm aluminium (p54)."},
+        {"q": "Minimum total filtration?", "a": "1.5 mm Al at or below 70 kVp; 2.5 mm Al above 70 kVp (p54)."},
+        {"q": "Circular collimated beam diameter?", "a": "2.75 inches (p55)."},
+        {"q": "PID lengths?", "a": "Short 8 inches, long 16 inches (p55)."}
+    ],
+    "rad_r04_xray_tube_cathode_anode": [
+        {"q": "Two parts of the cathode?", "a": "Tungsten filament and molybdenum or nickel focusing cup (p56)."},
+        {"q": "What prolongs filament life?", "a": "Thorium added to the filament (p56)."},
+        {"q": "Line focus principle numbers?", "a": "20 degrees; actual 1 x 3 mm, effective 1 x 1 mm (p57)."},
+        {"q": "Methods of heat dissipation?", "a": "Conduction, convection, radiation, rotating anode (p57)."},
+        {"q": "Heel effect?", "a": "Lower intensity on the anode side from self absorption in the target (p58)."}
+    ],
+    "rad_r04_circuits_transformers_production": [
+        {"q": "Filament circuit voltage and control?", "a": "3-5 V, mA setting (p58)."},
+        {"q": "High voltage circuit?", "a": "65,000 to 1,00,000 V, kVp setting (p59)."},
+        {"q": "Three transformers?", "a": "Step down, step up, autotransformer (p59)."},
+        {"q": "Heat unit formula?", "a": "Hu = kVp x mA x sec (p59)."},
+        {"q": "Energy conversion at the target?", "a": "Less than 1 percent X-rays, 99 percent heat (p60)."}
     ],
 }

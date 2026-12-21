@@ -152,6 +152,63 @@
     ]
   },
   {
+    "id": "the-dental-x-ray-machine-and-tube-head-components-filtration-collimation-and-pid",
+    "title": "The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID",
+    "category": "Radiology: Physics and Biology",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 9,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/the-dental-x-ray-machine-and-tube-head-components-filtration-collimation-and-pid",
+    "order": 9,
+    "tags": [
+      "Radiology: Physics and Biology",
+      "omr",
+      "the-dental-x-ray-machine-and-tube-head-components-filtration-collimation-and-pid"
+    ]
+  },
+  {
+    "id": "the-x-ray-tube-cathode-anode-target-heat-dissipation-line-focus-principle-and-heel-effect",
+    "title": "The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect",
+    "category": "Radiology: Physics and Biology",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 10,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/the-x-ray-tube-cathode-anode-target-heat-dissipation-line-focus-principle-and-heel-effect",
+    "order": 10,
+    "tags": [
+      "Radiology: Physics and Biology",
+      "omr",
+      "the-x-ray-tube-cathode-anode-target-heat-dissipation-line-focus-principle-and-heel-effect"
+    ]
+  },
+  {
+    "id": "electricity-circuits-transformers-timer-tube-rating-and-the-steps-of-x-ray-production",
+    "title": "Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production",
+    "category": "Radiology: Physics and Biology",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 11,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/electricity-circuits-transformers-timer-tube-rating-and-the-steps-of-x-ray-production",
+    "order": 11,
+    "tags": [
+      "Radiology: Physics and Biology",
+      "omr",
+      "electricity-circuits-transformers-timer-tube-rating-and-the-steps-of-x-ray-production"
+    ]
+  },
+  {
     "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
     "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
     "category": "Rapid Revision & Cheat Sheet",
@@ -160,10 +217,10 @@
     "portal": "omr",
     "portalName": "Oral Medicine and Radiology Pro",
     "paper": "Year IV \u00b7 OMR",
-    "chapter": 9,
+    "chapter": 12,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "order": 9,
+    "order": 12,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omr",
