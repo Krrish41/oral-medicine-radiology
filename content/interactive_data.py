@@ -98,6 +98,24 @@ CLASSIFICATION_PRESETS = {
             {"name": "Thermoluminescent", "badge": "Heated", "hemodynamics": "TLD Badges | Dosimetry", "summary": "Emit visible light only if heated to a few 100 degrees centigrade."}
         ]
     },
+    "rad_r11_occlusal_radiography": {
+        "title": "Classification of Occlusal Views (DMR p209)",
+        "types": [
+            {"name": "Maxillary Cross-sectional", "badge": "+65 Degrees", "hemodynamics": "Bridge of the Nose", "summary": "Palate, nasolacrimal canals, antra, teeth second molar to second molar."},
+            {"name": "Maxillary Topographic", "badge": "Anterior +45 | Lateral +60", "hemodynamics": "Tip of Nose | 2 cm Below Lateral Canthus", "summary": "Anterior: canine to canine and nasal floor. Lateral: lateral incisor to third molar, tuberosity."},
+            {"name": "Mandibular Cross-sectional", "badge": "90 Degrees to Film", "hemodynamics": "3 cm Below the Chin", "summary": "Floor of the mouth, buccal and lingual plates, second molar to second molar."},
+            {"name": "Mandibular Topographic", "badge": "Anterior -55 | Lateral Perpendicular", "hemodynamics": "Tip of Chin | 3 cm Posterior and Lateral", "summary": "Anterior: canine to canine and inferior border. Lateral: half the floor of the mouth and mandible."},
+            {"name": "Pediatric", "badge": "Maxillary and Mandibular", "hemodynamics": "-", "summary": "Listed as the third class in both jaws."}
+        ]
+    },
+    "rad_r11_localization_techniques": {
+        "title": "Intraoral Localization Methods (DMR p219-222)",
+        "types": [
+            {"name": "Buccal Object Rule", "badge": "Clark's Rule | Tube Shift", "hemodynamics": "SLOB", "summary": "Same side lingual, opposite side buccal; horizontal shift for root canals, vertical shift for the mandibular canal."},
+            {"name": "Right Angle Technique", "badge": "Periapical + Occlusal", "hemodynamics": "Three Dimensions", "summary": "Periapical gives superior-inferior and anteroposterior; occlusal gives buccolingual and anteroposterior."},
+            {"name": "Stereoscopy", "badge": "Two Films", "hemodynamics": "Tube Shift 10% of FFD", "summary": "Twice the dose; viewed in a stereoscope; bony pockets, TMJ, third molar and canal, implants."}
+        ]
+    },
 }
 
 SPOTTER_HOTSPOTS = [
@@ -156,6 +174,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Leaded shield of 0.2 mm lead placed round the neck before a cephalometric exposure in a child.",
         "diagnosis": "Thyroid collar (leaded thyroid shield).",
         "viva_pearl": "Recommended because the young thyroid is more sensitive and lies in the primary beam in cephalometry (DMR p67, p86)."
+    },
+    {
+        "id": "spot_r11_xcp",
+        "title": "Bite Block, Indicator Rod and Aiming Ring",
+        "clue": "A plastic bite block holding a film, a metal indicator rod and a ring that the long cone is lined up with.",
+        "diagnosis": "Rinn XCP film holder (extension, cone, paralleling) for the paralleling technique.",
+        "viva_pearl": "Aligning the cone with the locator ring automatically sets vertical and horizontal angles (DMR p163, p165)."
+    },
+    {
+        "id": "spot_r11_short_film",
+        "title": "Periapical Image Shorter Than the Tooth",
+        "clue": "Bisecting angle film in which the teeth appear stubby and the apices are crowded towards the crowns.",
+        "diagnosis": "Foreshortening from excessive vertical angulation.",
+        "viva_pearl": "Too steep foreshortens, too flat elongates; aim perpendicular to the imaginary bisector (DMR p181)."
+    },
+    {
+        "id": "spot_r11_bite_tab",
+        "title": "Paper Loop Stuck to a Periapical Film",
+        "clue": "A heavy paper board loop with adhesive attached to the white (tube) side of a film, bitten by the patient.",
+        "diagnosis": "Bite wing tab (bite loop).",
+        "viva_pearl": "Cheap, disposable, good in children, but angulations are operator dependent and not reproducible (DMR p204, p208)."
     },
 ]
 
@@ -254,6 +293,30 @@ COMPARISON_PAIRS = [
         "table": [
             ["Primary barrier", "Wherever the beam is fired (wall, floor, ceiling)", "35 cm brick"],
             ["Secondary barrier", "Against scatter and leakage", "Half the primary; 23 cm brick"]
+        ]
+    },
+    {
+        "id": "comp_r11_paralleling_bisecting",
+        "title": "Paralleling versus Bisecting Angle Technique (DMR p163, p177, p202)",
+        "table": [
+            ["Paralleling (long cone)", "Film parallel to long axis; ray 90 degrees to tooth and film; 16 inch", "Accurate, reproducible; zygoma above molar apices; holder needed"],
+            ["Bisecting (short cone)", "Film on lingual surface; ray 90 degrees to imaginary bisector; 8 inch", "Quick, no holder; distortion, zygoma over molar roots, not reproducible"]
+        ]
+    },
+    {
+        "id": "comp_r11_foreshortening_elongation",
+        "title": "Foreshortening versus Elongation (DMR p181)",
+        "table": [
+            ["Foreshortening", "Excessive vertical angulation", "Ray perpendicular to the film"],
+            ["Elongation", "Insufficient (flat) vertical angulation", "Ray perpendicular to the long axis"]
+        ]
+    },
+    {
+        "id": "comp_r11_buccal_lingual",
+        "title": "Buccal versus Lingual Object on Tube Shift (DMR p219-221)",
+        "table": [
+            ["Lingual object", "Moves in the same direction as the PID shift", "Same side Lingual"],
+            ["Buccal object", "Moves opposite to the PID shift", "Opposite side Buccal"]
         ]
     },
 ]

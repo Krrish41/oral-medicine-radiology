@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, intuitive analogies, and active-recall flashcards
 for Oral Medicine and Radiology Pro. Zero textbook images, radiographs or Unicode emojis.
-Coverage: Part B Radiology, DMR Reference Chapters 1 to 6.
+Coverage: Part B Radiology, DMR Reference Chapters 1 to 6 and 11.
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -633,7 +633,192 @@ def _svg_r06_tld_film_badge():
     return "".join(parts)
 
 
+# ---------------------------------------------------------------- Chapter 11
+
+def _arrow_def(mid, color):
+    return f'<defs><marker id="{mid}" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="{color}"/></marker></defs>'
+
+
+def _svg_r11_paralleling():
+    return (_SVG_OPEN.format(w=900, h=440) + _title(900, "PARALLELING (LONG CONE) TECHNIQUE AND SHADOW CASTING (DMR p161-165)") + _arrow_def("a11p", "#f472b6") + f'''
+            <rect x="24" y="50" width="520" height="370" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <rect x="40" y="190" width="120" height="70" fill="#334155" stroke="#94a3b8" rx="6"/><text x="100" y="230" fill="#e2e8f0" font-size="10.5" text-anchor="middle">tube head</text>
+            <rect x="160" y="200" width="150" height="50" fill="#1e293b" stroke="#94a3b8"/><text x="235" y="230" fill="#cbd5e1" font-size="10" text-anchor="middle">long PID 16 inch</text>
+            <line x1="310" y1="210" x2="420" y2="210" stroke="#f472b6" stroke-width="2" marker-end="url(#a11p)"/>
+            <line x1="310" y1="225" x2="420" y2="225" stroke="#f472b6" stroke-width="2.5" marker-end="url(#a11p)"/>
+            <line x1="310" y1="240" x2="420" y2="240" stroke="#f472b6" stroke-width="2" marker-end="url(#a11p)"/>
+            <text x="365" y="198" fill="#f9a8d4" font-size="9.5" text-anchor="middle">central ray 90 deg</text>
+            <path d="M372 130 L392 130 L396 260 L384 330 L378 330 L368 260 Z" fill="#e2e8f0" stroke="#94a3b8"/>
+            <text x="350" y="120" fill="#e2e8f0" font-size="10">tooth long axis</text>
+            <line x1="382" y1="120" x2="382" y2="340" stroke="#fbbf24" stroke-dasharray="5,4"/>
+            <rect x="470" y="140" width="10" height="190" fill="#38bdf8"/><text x="475" y="350" fill="#7dd3fc" font-size="10" text-anchor="middle">film parallel</text>
+            <line x1="398" y1="372" x2="466" y2="372" stroke="#34d399" stroke-width="1.5"/><text x="432" y="392" fill="#34d399" font-size="9.5" text-anchor="middle">object-film distance increased</text>
+            <text x="40" y="300" fill="#cbd5e1" font-size="10">Film away from tooth (palate vault)</text>
+            <text x="40" y="318" fill="#cbd5e1" font-size="10">-> magnification, compensated by</text>
+            <text x="40" y="336" fill="#cbd5e1" font-size="10">long target film distance</text>
+            <rect x="560" y="50" width="316" height="370" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/>
+            <text x="718" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">6 PRINCIPLES (Mason and Lincoln)</text>
+            <text x="574" y="104" fill="#e2e8f0" font-size="10.5">1 Focal spot small  [P, B]</text>
+            <text x="574" y="128" fill="#e2e8f0" font-size="10.5">2 Focal spot-object distance long  [P]</text>
+            <text x="574" y="152" fill="#e2e8f0" font-size="10.5">3 Object-film distance short  [B]</text>
+            <text x="574" y="176" fill="#e2e8f0" font-size="10.5">4 Object and film parallel  [P]</text>
+            <text x="574" y="200" fill="#e2e8f0" font-size="10.5">5 Beam at right angles  [P]</text>
+            <text x="574" y="224" fill="#e2e8f0" font-size="10.5">6 No movement  [P, B]</text>
+            <line x1="574" y1="240" x2="862" y2="240" stroke="#334155"/>
+            <text x="574" y="262" fill="{_ACCENT_TEXT}" font-size="10.5">P = paralleling: 1, 2, 4, 5, 6</text>
+            <text x="574" y="284" fill="{_ACCENT_TEXT}" font-size="10.5">B = bisecting: 1, 3, 6</text>
+            <text x="574" y="314" fill="#e2e8f0" font-size="10.5">XCP: extension, cone, paralleling</text>
+            <text x="574" y="336" fill="#e2e8f0" font-size="10.5">Size 1 anterior vertical</text>
+            <text x="574" y="358" fill="#e2e8f0" font-size="10.5">Size 2 posterior horizontal</text>
+            <text x="574" y="388" fill="#fbbf24" font-size="10.5">Only 20 deg error from parallel allowed</text>
+        </svg>''')
+
+
+def _svg_r11_bisecting():
+    return (_SVG_OPEN.format(w=900, h=440) + _title(900, "BISECTING ANGLE TECHNIQUE: RULE OF ISOMETRY (DMR p177-181)") + _arrow_def("a11b", "#f472b6") + f'''
+            <rect x="24" y="50" width="470" height="370" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <line x1="330" y1="370" x2="330" y2="90" stroke="#38bdf8" stroke-width="5"/><text x="342" y="100" fill="#7dd3fc" font-size="10.5">B (film)</text>
+            <line x1="330" y1="370" x2="190" y2="110" stroke="#e2e8f0" stroke-width="4"/><text x="150" y="104" fill="#e2e8f0" font-size="10.5">D (tooth long axis)</text>
+            <line x1="330" y1="370" x2="262" y2="96" stroke="#fbbf24" stroke-width="2" stroke-dasharray="6,4"/><text x="236" y="86" fill="#fbbf24" font-size="10.5">C imaginary bisector</text>
+            <text x="338" y="388" fill="#e2e8f0" font-size="11" font-weight="700">A (contact point)</text>
+            <line x1="120" y1="240" x2="400" y2="170" stroke="#f472b6" stroke-width="2.5" marker-end="url(#a11b)"/>
+            <text x="70" y="262" fill="#f9a8d4" font-size="10.5">central ray BD</text>
+            <text x="70" y="278" fill="#f9a8d4" font-size="10.5">perpendicular to AC</text>
+            <text x="44" y="330" fill="#cbd5e1" font-size="10">Angle BAC = angle DAC</text>
+            <text x="44" y="348" fill="#cbd5e1" font-size="10">Common side AC -> two congruent</text>
+            <text x="44" y="366" fill="#cbd5e1" font-size="10">right triangles: image = tooth</text>
+            <text x="44" y="392" fill="{_ACCENT_TEXT}" font-size="10">Ciesenzky's rule of isometry</text>
+            <rect x="510" y="50" width="366" height="175" fill="{_PANEL}" stroke="#ef4444" stroke-width="1.5" rx="8"/>
+            <text x="693" y="74" fill="#f87171" font-size="12" font-weight="700" text-anchor="middle">ERRORS OF VERTICAL ANGULATION</text>
+            <rect x="540" y="96" width="30" height="60" fill="#e2e8f0"/><rect x="590" y="116" width="30" height="40" fill="#94a3b8"/>
+            <text x="580" y="176" fill="#e2e8f0" font-size="10" text-anchor="middle">FORESHORTENED</text>
+            <text x="580" y="192" fill="#cbd5e1" font-size="9.5" text-anchor="middle">too steep / ray 90 to film</text>
+            <rect x="720" y="106" width="30" height="50" fill="#e2e8f0"/><rect x="770" y="86" width="30" height="70" fill="#94a3b8"/>
+            <text x="770" y="176" fill="#e2e8f0" font-size="10" text-anchor="middle">ELONGATED</text>
+            <text x="770" y="192" fill="#cbd5e1" font-size="9.5" text-anchor="middle">too flat / ray 90 to tooth</text>
+            <text x="693" y="214" fill="#94a3b8" font-size="9.5" text-anchor="middle">white = tooth, grey = image</text>
+            <rect x="510" y="240" width="366" height="180" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/>
+            <text x="693" y="262" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">TABLE p180 (UNIVERSAL)</text>
+            <text x="526" y="288" fill="#e2e8f0" font-size="10.5">Max canine +45 to +55 | Mand -20 to -30</text>
+            <text x="526" y="310" fill="#e2e8f0" font-size="10.5">Max incisor +40 to +50 | Mand -15 to -25</text>
+            <text x="526" y="332" fill="#e2e8f0" font-size="10.5">Max premolar +30 to +40 | Mand -10 to -15</text>
+            <text x="526" y="354" fill="#e2e8f0" font-size="10.5">Max molar +20 to +30 | Mand -5 to 0</text>
+            <text x="526" y="382" fill="#fbbf24" font-size="10">Bite wing +10; paralleling: 90 to film</text>
+            <text x="526" y="402" fill="#cbd5e1" font-size="10">Short PID 8 inch; film 1/8 inch past edge</text>
+        </svg>''')
+
+
+def _svg_r11_modifications():
+    return (_SVG_OPEN.format(w=900, h=420) + _title(900, "ENDODONTIC LENGTH CALCULATION AND LE MASTER TECHNIQUE (DMR p200-201)") + f'''
+            <rect x="24" y="50" width="420" height="350" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="234" y="74" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">ROOT LENGTH FROM A DISTORTED FILM</text>
+            <path d="M90 110 L150 110 L146 180 L132 320 L108 320 L94 180 Z" fill="#e2e8f0" stroke="#94a3b8"/>
+            <line x1="120" y1="96" x2="120" y2="312" stroke="#f59e0b" stroke-width="3"/>
+            <line x1="70" y1="110" x2="70" y2="320" stroke="#34d399"/><text x="62" y="220" fill="#34d399" font-size="9.5" text-anchor="end" transform="rotate(-90 62 220)">a radiographic tooth</text>
+            <line x1="170" y1="96" x2="170" y2="312" stroke="#fbbf24"/><text x="182" y="210" fill="#fbbf24" font-size="9.5">b radiographic instrument</text>
+            <text x="182" y="228" fill="#fbbf24" font-size="9.5">c actual instrument (known)</text>
+            <rect x="44" y="336" width="380" height="50" fill="#13223e" stroke="#94a3b8" rx="6"/>
+            <text x="234" y="356" fill="#e2e8f0" font-size="11" text-anchor="middle">Actual tooth length =</text>
+            <text x="234" y="376" fill="#e2e8f0" font-size="11" text-anchor="middle">(a x c) / b</text>
+            <rect x="460" y="50" width="416" height="350" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/>
+            <text x="668" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">LE MASTER (MALAR SHADOW)</text>
+            <path d="M520 110 Q640 90 760 130" fill="none" stroke="#94a3b8" stroke-width="10"/><text x="640" y="104" fill="#cbd5e1" font-size="10" text-anchor="middle">malar (zygomatic) bone</text>
+            <path d="M610 200 L650 200 L646 300 L614 300 Z" fill="#e2e8f0" stroke="#94a3b8"/><text x="630" y="320" fill="#e2e8f0" font-size="9.5" text-anchor="middle">upper molar</text>
+            <circle cx="700" cy="250" r="14" fill="#fde68a"/><text x="700" y="282" fill="#fde68a" font-size="9.5" text-anchor="middle">cotton roll</text>
+            <line x1="716" y1="180" x2="730" y2="320" stroke="#38bdf8" stroke-width="5"/><text x="742" y="200" fill="#7dd3fc" font-size="9.5">film more parallel</text>
+            <line x1="490" y1="210" x2="610" y2="240" stroke="#f472b6" stroke-width="2.5"/><text x="480" y="196" fill="#f9a8d4" font-size="9.5">decreased vertical angle</text>
+            <text x="476" y="350" fill="#cbd5e1" font-size="10">Shallow palate: under 20 deg tilt accepted;</text>
+            <text x="476" y="368" fill="#cbd5e1" font-size="10">else cotton rolls or +5 to 15 deg vertical</text>
+            <text x="476" y="386" fill="#cbd5e1" font-size="10">Mandibular torus: film between torus and tongue</text>
+        </svg>''')
+
+
+def _svg_r11_bitewing():
+    return (_SVG_OPEN.format(w=880, h=420) + _title(880, "BITE WING (INTERPROXIMAL) TECHNIQUE (DMR p204-207)") + _arrow_def("a11w", "#f472b6") + f'''
+            <rect x="24" y="50" width="460" height="350" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <path d="M250 100 L310 100 L306 160 L254 160 Z" fill="#e2e8f0" stroke="#94a3b8"/><text x="330" y="124" fill="#e2e8f0" font-size="10">maxillary crown</text>
+            <path d="M254 200 L306 200 L310 260 L250 260 Z" fill="#e2e8f0" stroke="#94a3b8"/><text x="330" y="236" fill="#e2e8f0" font-size="10">mandibular crown</text>
+            <rect x="236" y="90" width="8" height="180" fill="#38bdf8"/><text x="200" y="290" fill="#7dd3fc" font-size="10" text-anchor="middle">film (lingual)</text>
+            <rect x="244" y="174" width="70" height="12" fill="#fbbf24"/><text x="330" y="184" fill="#fde68a" font-size="10">bite tab (white side)</text>
+            <line x1="420" y1="110" x2="320" y2="176" stroke="#f472b6" stroke-width="3" marker-end="url(#a11w)"/>
+            <text x="380" y="96" fill="#f9a8d4" font-size="10.5">+10 deg</text>
+            <line x1="330" y1="180" x2="440" y2="180" stroke="#64748b" stroke-dasharray="4,4"/><text x="400" y="200" fill="#94a3b8" font-size="9.5">occlusal plane</text>
+            <text x="44" y="330" fill="#cbd5e1" font-size="10">+10 compensates for the bend of the upper</text>
+            <text x="44" y="348" fill="#cbd5e1" font-size="10">film and the tilt of the maxillary teeth</text>
+            <text x="44" y="376" fill="#fbbf24" font-size="10">Ray through the contacts, perpendicular to arch</text>
+            <rect x="500" y="50" width="356" height="350" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/>
+            <text x="678" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">FILM SIZES</text>
+            <text x="516" y="104" fill="#e2e8f0" font-size="10.5">Size 0: child posterior, horizontal</text>
+            <text x="516" y="128" fill="#e2e8f0" font-size="10.5">Size 1: mixed dentition (horiz.)</text>
+            <text x="530" y="146" fill="#e2e8f0" font-size="10.5">or adult anterior (vertical)</text>
+            <text x="516" y="170" fill="#e2e8f0" font-size="10.5">Size 2: adult posterior, horizontal</text>
+            <text x="516" y="194" fill="#f87171" font-size="10.5">Size 3: long narrow - not recommended</text>
+            <line x1="516" y1="210" x2="842" y2="210" stroke="#334155"/>
+            <text x="678" y="234" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">PROJECTIONS</text>
+            <text x="516" y="260" fill="#e2e8f0" font-size="10.5">Premolar: contact of PM2 and M1</text>
+            <text x="516" y="284" fill="#e2e8f0" font-size="10.5">Molar: below lateral canthus, M1-M2</text>
+            <text x="516" y="308" fill="#e2e8f0" font-size="10.5">Molar film 1-2 mm past last molar</text>
+            <text x="516" y="338" fill="#fbbf24" font-size="10.5">Calculus: reduce exposure</text>
+            <text x="516" y="362" fill="#fbbf24" font-size="10.5">Benn holder: 2 scales, reproducible</text>
+        </svg>''')
+
+
+def _svg_r11_occlusal():
+    return (_SVG_OPEN.format(w=900, h=440) + _title(900, "OCCLUSAL PROJECTIONS: CENTRAL RAY ANGLES (DMR p209-218)") + _arrow_def("a11o", "#f472b6") + f'''
+            <rect x="24" y="50" width="500" height="370" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <path d="M150 120 Q230 90 320 140 L330 200 L150 200 Z" fill="#13223e" stroke="#94a3b8"/><text x="230" y="170" fill="#cbd5e1" font-size="10" text-anchor="middle">maxilla</text>
+            <path d="M150 214 L330 214 L320 290 Q240 330 160 300 Z" fill="#13223e" stroke="#94a3b8"/><text x="240" y="264" fill="#cbd5e1" font-size="10" text-anchor="middle">mandible</text>
+            <rect x="140" y="203" width="200" height="8" fill="#38bdf8"/><text x="360" y="211" fill="#7dd3fc" font-size="10">occlusal film</text>
+            <line x1="340" y1="70" x2="255" y2="198" stroke="#f472b6" stroke-width="2.5" marker-end="url(#a11o)"/><text x="350" y="78" fill="#f9a8d4" font-size="10">+65 bridge of nose</text>
+            <line x1="420" y1="110" x2="300" y2="198" stroke="#fbbf24" stroke-width="2.5" marker-end="url(#a11o)"/><text x="400" y="104" fill="#fde68a" font-size="10">+45 tip of nose</text>
+            <line x1="240" y1="400" x2="240" y2="218" stroke="#34d399" stroke-width="2.5" marker-end="url(#a11o)"/><text x="250" y="392" fill="#34d399" font-size="10">90 to film, 3 cm below chin</text>
+            <line x1="430" y1="330" x2="320" y2="222" stroke="#a78bfa" stroke-width="2.5" marker-end="url(#a11o)"/><text x="400" y="350" fill="#c4b5fd" font-size="10">-55 tip of chin</text>
+            <text x="44" y="380" fill="#cbd5e1" font-size="10">Maxillary: upper arch parallel to floor</text>
+            <text x="44" y="398" fill="#cbd5e1" font-size="10">Mandibular: occlusal plane perpendicular</text>
+            <rect x="540" y="50" width="336" height="370" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/>
+            <text x="708" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">ANGLES TO REMEMBER</text>
+            <text x="556" y="102" fill="#e2e8f0" font-size="10.5">Max cross-sectional  +65</text>
+            <text x="556" y="124" fill="#e2e8f0" font-size="10.5">Max topographic ant.  +45</text>
+            <text x="556" y="146" fill="#e2e8f0" font-size="10.5">Max topographic lat.  +60</text>
+            <text x="556" y="168" fill="#e2e8f0" font-size="10.5">Vertex occlusal  90 vertical</text>
+            <text x="556" y="190" fill="#e2e8f0" font-size="10.5">Mand cross-sectional  90 to film</text>
+            <text x="556" y="212" fill="#e2e8f0" font-size="10.5">Mand topographic ant.  -55</text>
+            <text x="556" y="234" fill="#e2e8f0" font-size="10.5">Mand topographic lat.  perpendicular</text>
+            <line x1="556" y1="250" x2="862" y2="250" stroke="#334155"/>
+            <text x="708" y="274" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">MODIFIED VIEWS</text>
+            <text x="556" y="298" fill="#e2e8f0" font-size="10.5">Sinus floor +75 to +85 (+35 receding)</text>
+            <text x="556" y="320" fill="#e2e8f0" font-size="10.5">Tuberosity 45 down, 45 forward, 2x time</text>
+            <text x="556" y="342" fill="#e2e8f0" font-size="10.5">Wharton's duct -20, aim tip of nose</text>
+            <text x="556" y="364" fill="#e2e8f0" font-size="10.5">Third molar/gland 110 to 115 to film</text>
+            <text x="556" y="396" fill="#fbbf24" font-size="10">Vertex: screens, about 1 s, eye lens dose</text>
+        </svg>''')
+
+
+def _svg_r11_slob():
+    def panel(x, title, bx, lx, tube_x, note):
+        return (f'<rect x="{x}" y="50" width="420" height="290" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>'
+                f'<text x="{x + 210}" y="74" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">{title}</text>'
+                f'<rect x="{tube_x}" y="92" width="60" height="30" fill="#334155" stroke="#94a3b8"/><text x="{tube_x + 30}" y="112" fill="#e2e8f0" font-size="9.5" text-anchor="middle">tube</text>'
+                f'<rect x="{x + 60}" y="260" width="300" height="12" fill="#38bdf8"/><text x="{x + 210}" y="292" fill="#7dd3fc" font-size="10" text-anchor="middle">film image</text>'
+                f'<circle cx="{bx}" cy="240" r="12" fill="none" stroke="#fbbf24" stroke-width="3"/><text x="{bx}" y="226" fill="#fde68a" font-size="9.5" text-anchor="middle">B</text>'
+                f'<circle cx="{lx}" cy="240" r="9" fill="#e2e8f0"/><text x="{lx}" y="214" fill="#e2e8f0" font-size="9.5" text-anchor="middle">L</text>'
+                f'<text x="{x + 210}" y="322" fill="#cbd5e1" font-size="10.5" text-anchor="middle">{note}</text>')
+    return (_SVG_OPEN.format(w=900, h=420) + _title(900, "BUCCAL OBJECT RULE (CLARK'S RULE) - SLOB (DMR p219-221)")
+            + panel(24, "1. ORIGINAL FILM", 234, 234, 204, "Buccal (B) and lingual (L) superimposed")
+            + panel(456, "2. TUBE SHIFTED MESIALLY (to the right)", 606, 726, 760, "L moves with the tube; B moves opposite")
+            + f'''<rect x="24" y="352" width="852" height="52" fill="#13223e" stroke="#10b981" rx="8"/>
+            <text x="450" y="374" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">SAME side = LINGUAL | OPPOSITE side = BUCCAL</text>
+            <text x="450" y="394" fill="#cbd5e1" font-size="10" text-anchor="middle">Horizontal shift for root canals; vertical shift for the mandibular canal; right angle = periapical + occlusal</text>
+        </svg>''')
+
+
 _REGISTRY = {
+    "rad_r11_paralleling_technique": _svg_r11_paralleling,
+    "rad_r11_bisecting_angle_technique": _svg_r11_bisecting,
+    "rad_r11_periapical_modifications": _svg_r11_modifications,
+    "rad_r11_bitewing_radiography": _svg_r11_bitewing,
+    "rad_r11_occlusal_radiography": _svg_r11_occlusal,
+    "rad_r11_localization_techniques": _svg_r11_slob,
     "rad_r06_alara_dosimetry_units_limits": _svg_r06_units,
     "rad_r06_operator_patient_protection": _svg_r06_position_distance,
     "rad_r06_environment_room_layout": _svg_r06_room,
@@ -740,6 +925,30 @@ LAYMAN_ANALOGIES = {
     "rad_r02_lasers_in_dentistry": {
         "title": "A Marching Band Instead of a Crowd",
         "analogy": "An ordinary bulb is a crowd walking in every direction at different paces. A laser is a marching band: every photon in step (coherent), one uniform (single colour), all heading the same way (directional) - so all the energy arrives together in one bright spot."
+    },
+    "rad_r11_paralleling_technique": {
+        "title": "A Shadow on a Wall Held Square to the Lamp",
+        "analogy": "Hold your hand parallel to a wall and shine a torch straight at both: the shadow keeps the true shape. If the wall has to stand a little away from the hand, step the torch far back so its rays arrive almost parallel, and the shadow stops swelling - that is the paralleling technique and its 16 inch cone."
+    },
+    "rad_r11_bisecting_angle_technique": {
+        "title": "Splitting the Difference Between Hand and Wall",
+        "analogy": "When the wall (film) cannot be held parallel to the hand (tooth), aim the torch square to an imaginary line halfway between them. Aim square to the wall and the shadow shrinks; aim square to the hand and it stretches - only the halfway line gives a shadow of the right length."
+    },
+    "rad_r11_periapical_modifications": {
+        "title": "A Ruler That Shrinks With the Photo",
+        "analogy": "If a photo is printed slightly stretched, measure a ruler of known length that lies beside the object in the same photo: whatever stretch the photo gave the object it gave the ruler too. The endodontic file in the canal is that ruler, and the ratio corrects the tooth length."
+    },
+    "rad_r11_bitewing_radiography": {
+        "title": "A Bookmark Between Two Pages",
+        "analogy": "The bite wing film is a bookmark held between the upper and lower teeth by a little tab: one picture catches the edges of both pages at once - the crowns and crests of upper and lower teeth - which is exactly where interproximal decay hides."
+    },
+    "rad_r11_occlusal_radiography": {
+        "title": "Photographing a Horseshoe From Above",
+        "analogy": "A periapical film looks at a few teeth from the side; the occlusal film lies flat like a sandwich filling and photographs the whole horseshoe of the arch from above or below, so it shows width - how far a cyst bulges, where a stone sits in the floor of the mouth."
+    },
+    "rad_r11_localization_techniques": {
+        "title": "Moving Your Head to See Which Post Is Closer",
+        "analogy": "Look at two fence posts, one behind the other, then step to the side: the far post seems to move with you and the near post seems to slide the other way. For the tube the far (lingual) object follows the tube and the near (buccal) object goes opposite - SLOB."
     },
 }
 
@@ -875,5 +1084,47 @@ FLASHCARDS = {
         {"q": "Film badge accuracy?", "a": "Only 10 to 50 percent (p94)."},
         {"q": "TLD reader parts?", "a": "Heater, photomultiplier tube, electronic system (p95)."},
         {"q": "TLD heating temperature?", "a": "200-300 degrees C (p95)."}
+    ],
+    "rad_r11_paralleling_technique": [
+        {"q": "Principles satisfied by paralleling?", "a": "1, 2, 4, 5 and 6 of the six principles of shadow casting (p163)."},
+        {"q": "Target film distance in paralleling?", "a": "Long, 16 inch - hence long cone technique (p163)."},
+        {"q": "Expand XCP.", "a": "Extension, cone, paralleling (p163)."},
+        {"q": "Permissible error from parallelism?", "a": "20 degrees (p177)."},
+        {"q": "Who gave the shadow casting principles?", "a": "Mason and Lincoln (p161)."}
+    ],
+    "rad_r11_bisecting_angle_technique": [
+        {"q": "Rule of isometry?", "a": "Two triangles are equal if they have two equal angles and share a common side (Ciesenzky) (p177)."},
+        {"q": "Central ray in bisecting?", "a": "Perpendicular to the imaginary bisector (p180-181)."},
+        {"q": "Too steep vertical angulation gives?", "a": "Foreshortening; too flat gives elongation (p181)."},
+        {"q": "Universal maxillary canine angulation?", "a": "+45 to +55 degrees (p180)."},
+        {"q": "Maxillary line of concentration?", "a": "1/4th inch above the ala tragus line (p183)."}
+    ],
+    "rad_r11_periapical_modifications": [
+        {"q": "Endodontic actual tooth length?", "a": "Radiographic tooth length x actual instrument length / radiographic instrument length (p200)."},
+        {"q": "Film placement with mandibular torus?", "a": "Between the torus and the tongue (p196)."},
+        {"q": "Le Master technique?", "a": "Cotton roll on the film against palatal molar surfaces, decreased vertical angulation to avoid the malar shadow (p201)."},
+        {"q": "Edentulous patient technique?", "a": "Modified bisected angle technique (p200)."},
+        {"q": "Endoray?", "a": "Endodontic holder with a basket for instrument handles (p199)."}
+    ],
+    "rad_r11_bitewing_radiography": [
+        {"q": "Bite wing vertical angulation?", "a": "+10 degrees (p204)."},
+        {"q": "Bite wing film not recommended?", "a": "Size 3 - contacts overlap (p204)."},
+        {"q": "Child bite wing film?", "a": "Size 0, horizontal (p204)."},
+        {"q": "Why reduce exposure for calculus?", "a": "Relatively low density (p204)."},
+        {"q": "Reproducible bite wing holder?", "a": "Benn holder with two localization scales (p208)."}
+    ],
+    "rad_r11_occlusal_radiography": [
+        {"q": "Maxillary cross-sectional angulation?", "a": "+65 degrees through the bridge of the nose (p210)."},
+        {"q": "Maxillary topographic anterior?", "a": "+45 degrees through the tip of the nose (p211)."},
+        {"q": "Mandibular cross-sectional entry?", "a": "3 cm below the chin, right angles to the film (p214)."},
+        {"q": "Mandibular topographic anterior?", "a": "-55 degrees through the tip of the chin (p215)."},
+        {"q": "Tuberosity view exposure?", "a": "Twice that of other maxillary occlusals (p217)."}
+    ],
+    "rad_r11_localization_techniques": [
+        {"q": "SLOB?", "a": "Same side Lingual, Opposite side Buccal (p221)."},
+        {"q": "Synonyms of buccal object rule?", "a": "Tube shift technique, Clark's rule (p219)."},
+        {"q": "Angle changed for root canals?", "a": "Horizontal; vertical for the mandibular canal (p219)."},
+        {"q": "Right angle technique films?", "a": "Periapical and occlusal (p221)."},
+        {"q": "Stereoscopy tube shift?", "a": "10 percent of the focal-film distance; twice the dose (p221-222)."}
     ],
 }

@@ -361,18 +361,132 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
-    "category": "Rapid Revision & Cheat Sheet",
+    "id": "principles-of-shadow-casting-and-the-paralleling-long-cone-technique",
+    "title": "Principles of Shadow Casting and the Paralleling (Long Cone) Technique",
+    "category": "Radiology: Techniques",
+    "readMinutes": 16,
+    "readingTime": "16 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 20,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/principles-of-shadow-casting-and-the-paralleling-long-cone-technique",
+    "order": 20,
+    "tags": [
+      "Radiology: Techniques",
+      "omr",
+      "principles-of-shadow-casting-and-the-paralleling-long-cone-technique"
+    ]
+  },
+  {
+    "id": "bisecting-angle-short-cone-technique-and-comparison-with-the-paralleling-technique",
+    "title": "Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique",
+    "category": "Radiology: Techniques",
+    "readMinutes": 17,
+    "readingTime": "17 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 21,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/bisecting-angle-short-cone-technique-and-comparison-with-the-paralleling-technique",
+    "order": 21,
+    "tags": [
+      "Radiology: Techniques",
+      "omr",
+      "bisecting-angle-short-cone-technique-and-comparison-with-the-paralleling-technique"
+    ]
+  },
+  {
+    "id": "modifications-of-the-periapical-technique-for-special-situations",
+    "title": "Modifications of the Periapical Technique for Special Situations",
+    "category": "Radiology: Techniques",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 22,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/modifications-of-the-periapical-technique-for-special-situations",
+    "order": 22,
+    "tags": [
+      "Radiology: Techniques",
+      "omr",
+      "modifications-of-the-periapical-technique-for-special-situations"
+    ]
+  },
+  {
+    "id": "bite-wing-interproximal-radiography",
+    "title": "Bite Wing (Interproximal) Radiography",
+    "category": "Radiology: Techniques",
     "readMinutes": 7,
     "readingTime": "7 min read",
     "portal": "omr",
     "portalName": "Oral Medicine and Radiology Pro",
     "paper": "Year IV \u00b7 OMR",
-    "chapter": 20,
+    "chapter": 23,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/bite-wing-interproximal-radiography",
+    "order": 23,
+    "tags": [
+      "Radiology: Techniques",
+      "omr",
+      "bite-wing-interproximal-radiography"
+    ]
+  },
+  {
+    "id": "occlusal-sandwich-radiography",
+    "title": "Occlusal (Sandwich) Radiography",
+    "category": "Radiology: Techniques",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 24,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/occlusal-sandwich-radiography",
+    "order": 24,
+    "tags": [
+      "Radiology: Techniques",
+      "omr",
+      "occlusal-sandwich-radiography"
+    ]
+  },
+  {
+    "id": "intraoral-localization-techniques-buccal-object-rule-right-angle-technique-and-stereoscopy",
+    "title": "Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy",
+    "category": "Radiology: Techniques",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 25,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/intraoral-localization-techniques-buccal-object-rule-right-angle-technique-and-stereoscopy",
+    "order": 25,
+    "tags": [
+      "Radiology: Techniques",
+      "omr",
+      "intraoral-localization-techniques-buccal-object-rule-right-angle-technique-and-stereoscopy"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
+    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 26,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "order": 20,
+    "order": 26,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omr",

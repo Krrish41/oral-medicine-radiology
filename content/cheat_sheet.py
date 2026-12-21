@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 6.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 6 and 11.
 """
 
 CHAPTERS = [
@@ -129,6 +129,24 @@ CHAPTERS = [
 | **Room** | Primary wall 35 cm brick; scatter 23 cm; doors and windows 1.7 mm Pb; 150 sq ft | (p96) |
 | **Film badge** | 6 windows; 10-50 percent accuracy; 2 or 4 weeks | (p94) |
 | **TLD** | CaSO4 Teflon disks; 200-300 degrees C; heater, PMT, electronics; 2 months | (p95-96) |"""
+            },
+            {
+                "title": "7. Radiology Chapter 11: Intraoral Radiographic Techniques",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Shadow casting** | 6 principles (Mason and Lincoln) | Paralleling 1,2,4,5,6; bisecting 1,3,6 (DMR p161-163) |
+| **Paralleling** | Film parallel, ray at 90 degrees; 16 inch TFD | XCP = extension, cone, paralleling; 20 degree error allowed (p163, p177) |
+| **Bisecting** | Ciesenzky's rule of isometry; 8 inch PID | Ray perpendicular to the imaginary bisector (p177, p195) |
+| **Vertical angulation (max, universal)** | Canine +45 to +55; incisor +40 to +50; PM +30 to +40; molar +20 to +30 | Indian: +45, +45, +30, +30 (p180) |
+| **Vertical angulation (mand, universal)** | Canine -20 to -30; incisor -15 to -25; PM -10 to -15; molar -5 to 0 | Indian: -25, -20, -15, -10 to 0 (p180) |
+| **Errors** | Too steep = foreshortened; too flat = elongated | (p181) |
+| **Lines of concentration** | Max 1/4 inch above ala tragus; mand 1/4 inch above lower border | (p183) |
+| **Endo length** | Actual = radiographic tooth x actual instrument / radiographic instrument | (p200) |
+| **Le Master** | Cotton roll on film; decreased vertical angulation | Avoids malar shadow (p201) |
+| **Bite wing** | +10 degrees; sizes 0-3, size 3 not recommended | Benn holder reproducible (p204, p208) |
+| **Occlusal (max)** | Cross-sectional +65 bridge of nose; anterior +45 tip of nose; lateral +60 | Vertex 90 degrees, about 1 s (p210-213) |
+| **Occlusal (mand)** | Cross-sectional 90, 3 cm below chin; anterior -55 tip of chin | Wharton's duct -20 aimed at tip of nose (p214-218) |
+| **Localization** | Clark's rule (SLOB); right angle; stereoscopy | Stereo tube shift 10 percent of focal-film distance (p219-222) |"""
             }
         ]
     }
