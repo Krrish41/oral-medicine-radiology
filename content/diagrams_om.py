@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, analogies and flashcards for Part A (Oral Medicine, TOM Reference).
 Merged into the registries of diagrams_data.py. Zero textbook images, radiographs or Unicode emojis.
-Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27), 14 and 15.
+Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27), 14, 15 and 16 (with DMR Reference Chapter 24).
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -4318,4 +4318,604 @@ FLASHCARDS.update({
     "om_m15_eagle_symptomatic": [{"q": "Three types?", "a": "Classic, carotid, traumatic (TOM p425)."}, {"q": "Characteristic sign?", "a": "Slow head rotation (TOM p426)."}, {"q": "Trotter's cause?", "a": "Nasopharyngeal tumor (TOM p426)."}, {"q": "Raeder's other name?", "a": "Paratrigeminal syndrome (TOM p426)."}, {"q": "Sclerosis first symptom?", "a": "Optic neuritis is the commonest (TOM p427)."}],
     "om_m15_burning_mouth": [{"q": "Mucosa?", "a": "No apparent alteration (TOM p427)."}, {"q": "Prevalence?", "a": "5.1 percent (TOM p427)."}, {"q": "Worst time?", "a": "Evening (TOM p427)."}, {"q": "Commonest site?", "a": "Tongue (TOM p427)."}, {"q": "First step?", "a": "Remove the cause (TOM p428)."}],
     "om_m15_therapeutic_modalities": [{"q": "Aspirin for mild pain?", "a": "650 mg every 4 hours (TOM p429)."}, {"q": "Carbamazepine success?", "a": "70 percent (TOM p429)."}, {"q": "TENS frequency?", "a": "50 to 100 Hz (TOM p430-431)."}, {"q": "Vapocoolant distance?", "a": "15 to 18 inches (TOM p430)."}, {"q": "Neurolytic agent?", "a": "95 percent ethyl alcohol (TOM p429)."}],
+})
+
+
+# ---------------------------------------------------------------- TOM Chapter 16 with DMR Chapter 24 (infections)
+
+_PUS, _INK = "#facc15", "#0b1329"
+
+
+def _tip(cx, cy, under="", over="", tooth="#e2e8f0", dy=0, s=1.5):
+    """Tooth in bone with the root tip near the centre of the panel. 'under' is drawn behind the tooth."""
+    return _bone(cx - 78, cy - 20, 156, 84) + under + _tooth(cx, cy - 20 + dy, 40, col=tooth, s=s) + over
+
+
+def _pdl(cx, cy, w=3, col="#0b1329", dash=""):
+    """Outline of the periodontal ligament space round the root of _tip."""
+    return _path(f"M{cx - 19} {cy - 18} L{cx - 9} {cy + 20} Q{cx} {cy + 30} {cx + 9} {cy + 20} L{cx + 19} {cy - 18}", col, w, "none", dash)
+
+
+def _arr(x1, y1, x2, y2, col="#fbbf24", w=2.5):
+    """Straight arrow with a head at the second point."""
+    dx, dy = x2 - x1, y2 - y1
+    n = (dx * dx + dy * dy) ** 0.5 or 1
+    ux, uy = dx / n, dy / n
+    a, b = (x2 - 9 * ux - 5 * uy, y2 - 9 * uy + 5 * ux), (x2 - 9 * ux + 5 * uy, y2 - 9 * uy - 5 * ux)
+    return _path(f"M{x1} {y1} L{x2} {y2} M{a[0]:.0f} {a[1]:.0f} L{x2} {y2} L{b[0]:.0f} {b[1]:.0f}", col, w)
+
+
+def _jaw16(cx, cy, k=1.0, fill="#475569"):
+    """Side view of half a mandible, body to the left, ramus to the right."""
+    q = lambda x, y: f"{cx + x * k:.0f} {cy + y * k:.0f}"
+    return _path(f"M{q(-84, -4)} L{q(34, -4)} Q{q(46, -20)} {q(48, -52)} L{q(60, -40)} L{q(74, -56)} L{q(80, -46)} L{q(74, 30)} Q{q(66, 46)} {q(40, 46)} L{q(-66, 46)} Q{q(-90, 40)} {q(-84, -4)} Z", "#cbd5e1", 1.5, fill)
+
+
+def _teeth16(cx, y, xs, s=0.75):
+    return "".join(_tooth(cx + x, y, 20, s=s) for x in xs)
+
+
+def _svg_m16_defense():
+    p = _open14(470, "HOST DEFENSE AGAINST MICROBES (TOM p434-435)")
+    p.append(_path("M450 90 V300 M400 304 H500", "#cbd5e1", 5) + _path("M200 128 L700 104", "#cbd5e1", 5) + _oval(450, 116, 8, 8, "#fbbf24"))
+    p.append(_path("M200 128 L120 206 M200 128 L280 206 M700 104 L630 182 M700 104 L770 182", "#94a3b8", 1.5))
+    p.append(_path("M100 206 H300 Q290 240 200 240 Q110 240 100 206 Z", "#10b981", 2, "#0f3d33") + _path("M610 182 H790 Q780 216 700 216 Q620 216 610 182 Z", "#ef4444", 2, "#4c1d1d"))
+    p.append(_t(200, 196, "HOST RESISTANCE", _GRN, 12, weight="700") + _t(700, 172, "MICROBES", _RED, 12, weight="700") + _t(200, 226, "local, humoral, cellular", "#e2e8f0", 11) + _t(700, 203, "virulence, number", "#e2e8f0", 11))
+    p.append(_t(450, 74, "HOST + ENVIRONMENT + MICROBE", _YEL, 12, weight="700"))
+    for i, (h, ls, c) in enumerate([("LOCAL", ["Epithelium, saliva and drainage", "Normal flora; mucosal IgA"], "#10b981"), ("HUMORAL", ["Immunoglobulins A, M, D, G, E", "Complement"], "#38bdf8"), ("CELLULAR", ["PMN: first, about one week", "B: extracellular; T: intracellular"], "#a78bfa"), ("MICROBE", ["Enter, multiply, resist, damage", "Exotoxin labile; endotoxin stable"], "#ef4444")]):
+        x = 24 + i * 215
+        p.append(f'<rect x="{x}" y="326" width="206" height="96" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(x + 103, 350, h, c, 12, weight="700") + _wrap(x + 103, 374, ls, 36, 10.5, 15, 7))
+    p.append(_t(450, 450, "Diabetes, steroids, malnutrition, irradiation and burns lighten the host pan", _YEL, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m16_spread():
+    p = _open14(520, "WHERE PUS GOES: CORTEX AND MUSCLE DECIDE (TOM p435-436)")
+    p.append(_panel(24, 50, 270, 330, "UPPER MOLAR"))
+    p.append(_path("M110 110 Q160 80 214 110 L206 224 H118 Z", "#94a3b8", 1.5, "#475569") + _tooth(162, 232, 72, up=True, s=1.7) + _oval(162, 150, 13, 11, _PUS, "#fde68a"))
+    p.append(_path("M236 128 Q252 210 236 300", "#ef4444", 9) + _path("M236 160 L208 152", "#ef4444", 6) + _t(262, 318, "buccinator", _RED, 10))
+    p.append(_arr(176, 150, 222, 196, _GRN) + _arr(172, 142, 258, 122, _YEL) + _t(150, 344, "Below muscle: vestibule", _GRN, 10.5) + _t(150, 362, "Above muscle: buccal space", _YEL, 10.5))
+    p.append(_panel(304, 50, 330, 330, "LOWER SECOND MOLAR: FOUR EXITS"))
+    p.append(_path("M432 150 H506 Q520 230 500 300 Q470 322 440 300 Q420 230 432 150 Z", "#94a3b8", 1.5, "#475569") + _tooth(469, 150, 78, s=1.7) + _oval(469, 240, 13, 11, _PUS, "#fde68a"))
+    p.append(_path("M428 232 Q380 250 330 244", "#ef4444", 8) + _path("M560 120 Q572 210 558 282 M512 232 L560 226", "#ef4444", 8) + _t(352, 268, "mylohyoid", _RED, 10) + _t(598, 334, "buccinator", _RED, 10))
+    p.append(_arr(456, 234, 372, 200, _GRN) + _arr(456, 248, 376, 304, _YEL) + _arr(482, 234, 538, 186, _GRN) + _arr(482, 248, 580, 282, _YEL))
+    p.append(_t(362, 188, "1 sublingual", _GRN, 10.5) + _t(366, 322, "2 submandibular", _YEL, 10.5) + _t(596, 176, "3 vestibule", _GRN, 10.5) + _t(598, 306, "4 buccal space", _YEL, 10.5, weight="700") + _t(469, 366, "lingual side on the left, cheek on the right", "#94a3b8", 9.5))
+    p.append(_panel(644, 50, 232, 330, "OTHER TEETH"))
+    p.append(_wrap(760, 98, [("Upper incisors: base of nose", _WHT), ("Upper canine, above levator anguli oris: canine space", _YEL), ("Upper premolars: vestibule; long root, canine space", _WHT), ("Lower incisors, below mentalis: submental", _YEL), ("Lower canine, premolars, first molar: vestibule", _WHT), ("Vertical lower third molar: submandibular", _YEL), ("Horizontal third molar: pterygomandibular", _YEL)], 34, 10.5, 15, 9))
+    _strip(p, 396, [("1 Inoculation: soft, doughy", "#10b981"), ("2 Cellulitis: toxins", "#f59e0b"), ("3 Abscess: PMN, necrosis", "#ef4444"), ("4 Resolution: round cells", "#38bdf8")])
+    p.append(_t(450, 462, "Bone: least resistance along the medullary spaces. Maxilla opens buccally, lower molars lingually", _WHT, 11) + _t(450, 486, "Other routes: lymph nodes; blood to heart valves, prostheses and the cavernous sinus", _YEL, 11) + '</svg>')
+    return "".join(p)
+
+
+def _flow16(title, steps, foot, col="#3b82f6", per=3, h=None):
+    """Snake of numbered boxes: (heading, text)."""
+    rows = (len(steps) + per - 1) // per
+    hh = h or 50 + rows * 112 + 24 * len(foot) + 16
+    p = _open14(hh, title)
+    w = (852 - 26 * (per - 1)) / per
+    for i, (a, b, c) in enumerate(steps):
+        r, k = divmod(i, per)
+        x, y = 24 + k * (w + 26), 50 + r * 112
+        p.append(f'<rect x="{x:.0f}" y="{y}" width="{w:.0f}" height="92" rx="8" fill="{_PANEL}" stroke="{c or col}" stroke-width="1.5"/>' + _t(round(x + w / 2), y + 24, f"{i + 1}. {a}", c or col, 12, weight="700") + _wrap(round(x + w / 2), y + 46, [b], int(w / 6), 10.5, 15))
+        if k < per - 1 and i < len(steps) - 1:
+            p.append(_arr(round(x + w + 3), y + 46, round(x + w + 23), y + 46))
+    for i, (t, c) in enumerate(foot):
+        p.append(_t(450, 50 + rows * 112 + 14 + 24 * i, t, c, 11))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m16_principles():
+    return _flow16("PRINCIPLES OF MANAGEMENT OF ODONTOGENIC INFECTION (TOM p437-438)",
+                   [("AIRWAY", "Mouth opening, tongue, floor of mouth, pharynx, uvula. Intubate awake or tracheostomy", "#ef4444"), ("VITAL SIGNS", "Pulse, temperature, respiration. Over 103 F: blood and urine culture, chest radiograph", "#f59e0b"), ("HYDRATION", "IV fluids by vital signs and urine output; nutrition", "#38bdf8"),
+                    ("EXAMINATION", "History, diabetes, tuberculosis; inspect, palpate, percuss", "#a78bfa"), ("EMPIRIC ANTIBIOTIC", "Penicillin; erythromycin in penicillin allergy", "#10b981"), ("INCISION AND DRAINAGE", "At the earliest ripening; hidden, functional site", "#fbbf24")],
+                   [("Cardinal signs: rubor, calor, dolor (most universal), swelling, loss of function; and fever", _WHT), ("Bone cannot swell: an infection confined to bone gives pain without swelling", _YEL)])
+
+
+def _svg_m16_imaging():
+    scl = lambda cx, cy: _oval(cx, cy + 22, 34, 26, "#cbd5e1", "none", 0)
+    data = [("NORMAL", lambda x, y: _tip(x, y, _pdl(x, y, 2) + _pdl(x, y + 2, 1.2, "#f8fafc")), ["Lamina dura and thin ligament space"]),
+            ("EARLY ACUTE", lambda x, y: _tip(x, y, _pdl(x, y, 8)), ["Widened ligament space"]),
+            ("EARLY ABSCESS", lambda x, y: _tip(x, y, _pdl(x, y, 5) + _oval(x, y + 24, 13, 10, _INK, "none", 0)), ["Apical lamina dura lost"])]
+    two = [("ACUTE SPREAD", lambda x, y: _tip(x, y, _oval(x, y + 24, 34, 28, "#1e293b", "#334155", 5)), ["Diffuse, ill-defined bone loss"]),
+           ("LOW GRADE CHRONIC", lambda x, y: _tip(x, y, scl(x, y) + _pdl(x, y, 3)), ["Sclerosing osteitis: dense bone"]),
+           ("LONG STANDING", lambda x, y: _tip(x, y, _oval(x, y + 26, 28, 24, _INK, "#f8fafc", 4)), ["Granuloma or radicular cyst"])]
+    p = _open14(560, "PERIAPICAL INFLAMMATION ON THE RADIOGRAPH (DMR p483-484, Table 24.1)")
+    _cases(p, 50, 206, data, False)
+    _cases(p, 266, 206, two, False)
+    p.append(_t(450, 500, "30 to 60 percent of bone must be lost before a change is visible (TOM p438)", _YEL, 11.5))
+    p.append(_t(450, 526, "CT: contrast, helical, axial, 4-6 mm. Abscess: low density with an enhancing rim; pus does not enhance", _WHT, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m16_periodontitis():
+    return _m12("ACUTE APICAL PERIODONTITIS, PHOENIX ABSCESS, CHRONIC FORM (TOM p442-444; DMR p489)",
+                [("ACUTE", lambda x, y: _tip(x, y, _pdl(x, y - 2, 10), _arr(x + 40, y - 30, x + 40, y - 58) + _t(x + 74, y - 42, "tooth raised", _YEL, 9.5), dy=-7), ["Edema in the ligament, no frank abscess", ("Very tender to percussion", _YEL)]),
+                 ("PHOENIX ABSCESS", lambda x, y: _tip(x, y, _oval(x, y + 28, 36, 28, _INK, "#f8fafc", 2.5) + _oval(x, y + 32, 22, 16, _PUS, "none", 0) + _glow(x, y + 30, 50, 34, "#ef4444", 0.35), "", "#94a3b8"), ["Acute attack in an old lesion; dark tooth", ("Film chronic, chair acute; not vital", _YEL)]),
+                 ("CHRONIC", lambda x, y: _tip(x, y, _pdl(x, y + 3, 17, "#e2e8f0") + _pdl(x, y, 8)), ["Widened space with a sclerotic band", ("Dull pain or none", _YEL)])],
+                [("Causes: pulp, high filling, wedged object", "#3b82f6"), ("Acute: relieve cause, NSAID", "#10b981"), ("Phoenix: drain, antibiotic", "#ef4444")],
+                [("Sclerotic trabeculae are the mark of chronicity", _WHT)])
+
+
+def _svg_m16_abscess():
+    p = _open14(480, "PERIAPICAL ABSCESS, SINUS AND PARULIS (TOM p439-442)")
+    p.append(_panel(24, 50, 430, 330, "LOWER MOLAR, CROSS-SECTION"))
+    p.append(_path("M176 150 H292 Q316 240 286 340 Q236 366 190 340 Q152 240 176 150 Z", "#e2e8f0", 4, "#475569") + _tooth(234, 152, 100, s=2.6) + _path("M234 118 V240", "#1c1917", 6) + _oval(252, 104, 15, 9, "#1c1917"))
+    p.append(_oval(234, 278, 34, 28, _PUS, "#fde68a", 2) + _path("M262 282 Q312 268 330 236", _PUS, 9) + _path("M336 120 Q356 180 332 236 Q344 300 340 350", "#f9a8d4", 8) + _oval(336, 232, 12, 11, "#ef4444", "#fecaca"))
+    p.append(_t(392, 236, "parulis", _RED, 11) + _t(388, 280, "sinus track", _YEL, 11) + _t(234, 283, "PUS", _INK, 12, weight="700") + _t(84, 112, "dead pulp", _WHT, 11) + _line(116, 108, 228, 130) + _t(92, 282, "lamina dura lost", _WHT, 11) + _line(140, 279, 200, 279))
+    for i, (h, ls, c) in enumerate([("ACUTE", ["Severe throbbing pain; ice relieves, heat worsens", "Tooth elongated, mobile; 99 to 100 F", "Film: ligament space widened only"], "#ef4444"), ("CHRONIC", ["Dull ache; pain drops when the sinus opens", "Not vital; tender to percussion", "Film: lamina dura lost, diffuse rarefaction"], "#f59e0b"), ("TREATMENT", ["Drain through the canal or trephine", "H2O2 3 percent with saline 1:1", "Amoxicillin 250-500 mg 8 hourly; RCT or extract"], "#10b981")]):
+        y = 50 + i * 112
+        p.append(f'<rect x="466" y="{y}" width="410" height="106" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(671, y + 22, h, c, 12, weight="700") + _wrap(671, y + 44, ls, 66, 10.5, 15, 6))
+    _strip(p, 396, [("Palatal sinus: upper lateral incisor, molar", "#a78bfa"), ("Foramen or canal: lamina dura intact", "#38bdf8"), ("Vital tooth, pocket: periodontal abscess", "#94a3b8")])
+    p.append(_t(450, 458, "Path of pus: marrow, cortex, under the periosteum, soft tissue, surface", _WHT, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m16_granuloma():
+    def hist(x, y):
+        s = f'<rect x="{x - 110}" y="{y - 60}" width="220" height="122" rx="8" fill="#3b1f35"/>'
+        s += "".join(_oval(x + a, y + b, 11, 7, "#7f1d1d", "#fca5a5") for a, b in ((-84, -38), (-30, 34), (62, -42)))
+        s += "".join(_path(f"M{x + a - 12} {y + b} Q{x + a} {y + b - 6} {x + a + 12} {y + b}", "#c4b5fd", 2.5) for a, b in ((-60, 6), (-20, -20), (14, 44), (84, 12), (-88, 44)))
+        s += "".join(_oval(x + a, y + b, 8, 8, "#fef3c7", "#fbbf24", 1) for a, b in ((20, -8), (38, 4), (24, 14)))
+        return s + _path(f"M{x + 60} {y + 30} l26 -8 M{x + 64} {y + 42} l28 -6 M{x - 66} {y - 12} l24 -10", "#f8fafc", 3) + _dots([(x - 6 + i * 9, y - 48) for i in range(4)], 4, "#38bdf8")
+    return _m12("PERIAPICAL GRANULOMA (TOM p451-452; DMR p491-492)",
+                [("RADIOGRAPH", lambda x, y: _tip(x, y, _oval(x, y + 24, 22, 19, _INK, "#94a3b8", 2), _line(x - 22, y + 54, x + 22, y + 54, _YEL) + _t(x + 34, y + 47, "1.5 cm", _YEL, 9, "start"), "#94a3b8"), ["Lamina dura lost; dark, non-vital tooth", ("Periapical rarefying osteitis", _YEL)]),
+                 ("HISTOLOGY", hist, ["Capillaries, fibroblasts, foam cells (cream)", ("Cholesterol clefts, epithelial nests (blue)", _YEL)]),
+                 ("SEAL THE CANAL", lambda x, y: _tip(x, y, _pdl(x, y, 2.5), _path(f"M{x} {y - 40} V{y + 16}", "#fb923c", 5)), ["Root canal therapy: bone returns", ("Fails: poor filling, cyst, periodontal disease", _YEL)])],
+                [("Commonest periapical radiolucency", "#3b82f6"), ("IgG raised", "#a78bfa"), ("Vital tooth rules it out", "#ef4444")],
+                [("A defense: granulation tissue confines the toxin escaping from the canal", _WHT)])
+
+
+def _svg_m16_scar():
+    fil = lambda x, y: _path(f"M{x} {y - 40} V{y + 16}", "#fb923c", 5)
+    return _m12("SCAR, GRANULOMA AND PERIAPICAL CYST COMPARED (TOM p452; DMR p492-494)",
+                [("PERIAPICAL SCAR", lambda x, y: _tip(x, y, _oval(x, y + 23, 12, 10, _INK, "#94a3b8", 1.5), fil(x, y)), ["Root-filled tooth, anterior maxilla", ("Small, constant size: leave alone", _YEL)]),
+                 ("GRANULOMA", lambda x, y: _tip(x, y, _oval(x, y + 25, 21, 18, _INK, "#94a3b8", 1.5)), ["Under 1.5 cm, border variable", ("Root canal therapy", _YEL)]),
+                 ("PERIAPICAL CYST", lambda x, y: _bone(x - 78, y - 20, 156, 84) + _path(f"M{x - 14} {y - 18} L{x - 10} {y - 4} Q{x - 42} {y + 8} {x - 38} {y + 36} Q{x} {y + 78} {x + 38} {y + 36} Q{x + 42} {y + 8} {x + 10} {y - 4} L{x + 14} {y - 18}", "#f8fafc", 3, _INK) + _tooth(x, y - 20, 40, s=1.5) + _tooth(x - 58, y - 20, 30, s=0.9) + _tooth(x + 58, y - 20, 30, s=0.9), ["1.5 to 3 cm, corticated, runs into lamina dura", ("Straw colored fluid; third decade", _YEL)])],
+                [("Vital tooth: cementoma, bone cyst", "#38bdf8"), ("Septum: benign tumor", "#ef4444"), ("Darker than scar: surgical defect", "#f59e0b")],
+                [("Scar: dense collagen with spindle-shaped fibroblasts, a possible end point of healing", _WHT)])
+
+
+def _svg_m16_pericoronitis():
+    p = _open14(470, "PERICORONITIS AND FOLLICULITIS (TOM p444-445; DMR p508-510)")
+    p.append(_panel(24, 50, 500, 320, "") + _t(150, 76, "PARTIALLY ERUPTED THIRD MOLAR", _ACCENT_TEXT, 12, weight="700"))
+    p.append(_path("M50 226 H350 Q372 220 384 180 L402 96 H480 V350 H50 Z", "#94a3b8", 1.5, "#475569"))
+    p.append(_tooth(120, 224, 84, s=2.4) + _tooth(206, 224, 84, s=2.4) + _path("M340 200 Q384 214 372 284 Q352 262 338 252 Z", "#0b1329", 2, "#0b1329") + _tooth(306, 232, 76, s=2.3))
+    p.append(_path("M274 178 Q306 160 344 178 Q378 170 396 128 L382 212 Q360 214 344 196 Q310 180 274 190 Z", "#fecaca", 1.5, "#dc2626") + _oval(330, 188, 16, 5, _PUS, "none", 0) + _tooth(312, 104, 40, up=True, s=2.0) + _arr(352, 118, 336, 158))
+    p.append(_t(210, 112, "upper molar bites", _YEL, 11) + _t(210, 128, "on the operculum", _YEL, 11) + _t(432, 166, "operculum", _RED, 11) + _t(434, 262, "semilunar", "#7dd3fc", 11) + _t(434, 278, "bone loss", "#7dd3fc", 11))
+    p.append(_panel(536, 50, 340, 180, "FOLLICULITIS") + _bone(560, 120, 292, 96) + _path("M690 104 Q688 84 706 88 Q724 84 722 104 L728 142 L718 132 H694 L684 142 Z", "#64748b", 1, "#e2e8f0") + _oval(686, 150, 10, 9, _PUS, "none", 0))
+    p.append(_path("M668 176 Q672 150 700 152", "#0b1329", 4, "none", "4,4") + _path("M668 180 Q672 212 706 212 Q740 212 742 180 Q740 154 716 152", "#f8fafc", 3) + _oval(706, 186, 22, 16, "#e2e8f0") + _t(612, 170, "cortex lost", _RED, 10.5) + _t(796, 172, "premolar germ", _WHT, 10) + _t(796, 188, "Turner's defect", _YEL, 10))
+    p.append(_panel(536, 240, 340, 130, "TREATMENT") + _wrap(706, 284, ["Phenoxymethylpenicillin 250 mg four times daily", "Metronidazole 200 mg three times daily, 7 days", "Drain; extract when subacute; operculectomy", ("Remove the offending upper third molar", _YEL)], 56, 10.5, 15, 6))
+    _strip(p, 386, [("Pain to throat, ear, floor of mouth", "#3b82f6"), ("Trismus, nodes, cellulitis", "#f59e0b"), ("Peritonsillar abscess, Ludwig's angina", "#ef4444")])
+    p.append(_t(450, 446, "Mesial tilt: mesial crescent. Distal tilt: distal crescent. Thick crypt wall: low-grade infection", _WHT, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m16_cellulitis():
+    def up(x, y):
+        return _face(x, y, 1.0) + _glow(x + 26, y + 2, 26, 24) + _glow(x + 20, y - 14, 12, 7, "#f97316", 0.8)
+
+    def low(x, y):
+        return _face(x, y, 1.0) + _glow(x + 26, y + 38, 28, 26)
+
+    def drain(x, y):
+        s = _path(f"M{x - 92} {y - 6} H{x - 56} Q{x} {y - 74} {x + 56} {y - 6} H{x + 92} V{y + 56} H{x - 92} Z", "#fca5a5", 2, "#7f1d1d") + _oval(x, y - 4, 44, 26, _PUS, "#fde68a", 1.5)
+        return s + _path(f"M{x + 66} {y - 44} L{x + 36} {y + 6} M{x + 78} {y - 38} L{x + 40} {y + 10}", "#e2e8f0", 4) + _t(x - 6, y + 1, "PUS", _INK, 12, weight="700") + _oval(x - 4, y - 38, 12, 6, "#ef4444", "none", 0) + _t(x - 62, y - 48, "red spot", _RED, 10)
+    return _m12("CELLULITIS (PHLEGMON) AND ITS DRAINAGE (TOM p445-446)",
+                [("MAXILLARY SOURCE", up, ["Above buccinator: upper half of the face", ("Eye may be red", _YEL)]), ("MANDIBULAR SOURCE", low, ["Below buccinator: lower half of the face", ("Spreads up and to the neck", _YEL)]),
+                 ("DRAINAGE", drain, ["Ring block, knife at the lowest point, sinus forceps, rubber drain", ("Red spot: pus near the surface", _YEL)])],
+                [("Streptokinase + hyaluronidase", "#ef4444"), ("Firm to hard, no localization", "#f59e0b"), ("ESR and white cells raised", "#38bdf8")],
+                [("Penicillin VK or cephalexin 500 mg 6 hourly; clindamycin 300 mg four times daily in allergy", _WHT)], cap=76)
+
+
+def _svg_m16_ludwig():
+    p = _open14(490, "LUDWIG'S ANGINA (TOM p446-448; DMR p486-489)")
+    p.append(_panel(24, 50, 440, 350, "SAGITTAL VIEW"))
+    p.append(_path("M90 150 Q200 112 330 140 Q352 240 344 390", "#cbd5e1", 5) + _path("M102 170 Q210 136 316 162 Q340 206 322 268 Q250 246 170 262 Q118 214 102 170 Z", "#fda4af", 2, "#be5a6e"))
+    p.append(_path("M130 262 Q200 236 316 268 L306 306 Q210 296 146 304 Z", "#fca5a5", 1.5, "#dc2626") + _path("M146 308 Q220 300 306 310", "#fbbf24", 5) + _path("M150 314 Q230 306 306 316 Q300 372 220 376 Q160 366 150 314 Z", "#fca5a5", 1.5, "#991b1b"))
+    p.append(_path("M96 230 Q126 226 134 262 L142 326 Q112 330 100 296 Z", "#94a3b8", 1.5, "#475569") + _oval(292, 352, 12, 9, "#e2e8f0"))
+    p.append(_t(216, 208, "TONGUE raised", "#fff1f2", 12, weight="700") + _t(222, 284, "sublingual", "#fff1f2", 10.5) + _t(222, 340, "submandibular", "#fff1f2", 10.5) + _t(92, 350, "mylohyoid", _YEL, 10.5) + _line(118, 344, 156, 314, _YEL) + _t(400, 200, "airway", _RED, 12, weight="700") + _t(400, 216, "closing", _RED, 12, weight="700") + _arr(372, 206, 340, 206, "#ef4444") + _t(284, 380, "hyoid", _WHT, 10) + _path("M182 390 H252", "#38bdf8", 4) + _t(126, 390, "incision", "#7dd3fc", 10.5))
+    for i, (h, ls, c) in enumerate([("THREE APPEARANCES", ["Brawny, board-like, no pitting or fluctuation", "Submandibular, sublingual, submental: both sides", "Open mouth, tongue against the palate"], "#ef4444"), ("NAMED SIGNS", ["Woody tongue: sublingual space", "Bull neck: submandibular space", "Source: lower second and third molars"], "#f59e0b"), ("ORDER OF TREATMENT", ["1 Airway: fiberoptic, tracheostomy, cricothyroidotomy", "2 Horizontal incision between chin and hyoid", "3 Penicillin G + metronidazole; 4 extract the tooth"], "#10b981")]):
+        y = 50 + i * 119
+        p.append(f'<rect x="476" y="{y}" width="400" height="112" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(676, y + 24, h, c, 12, weight="700") + _wrap(676, y + 48, ls, 64, 10.5, 15, 7))
+    _strip(p, 412, [("Respiratory obstruction", "#ef4444"), ("Septicemia", "#ef4444"), ("Carotid erosion", "#ef4444"), ("Cavernous sinus thrombosis", "#ef4444")])
+    p.append(_t(450, 472, "Not bilateral: not a typical Ludwig's angina", _YEL, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m16_impetigo():
+    def imp(x, y):
+        return _face(x, y, 1.0) + "".join(_oval(x + a, y + b, r, r * 0.8, "#f59e0b", "#fde68a", 1.5) for a, b, r in ((18, 36, 7), (27, 28, 5), (10, 18, 5), (30, 44, 6), (-6, 22, 4), (22, 50, 4)))
+
+    def ery(x, y):
+        return _face(x, y, 1.0) + _path(f"M{x + 8} {y - 4} Q{x + 22} {y - 14} {x + 42} {y - 6} Q{x + 48} {y + 14} {x + 34} {y + 30} Q{x + 18} {y + 34} {x + 12} {y + 18} Q{x + 2} {y + 8} {x + 8} {y - 4} Z", "#fecaca", 3, "#dc2626")
+
+    def lay(x, y):
+        s = "".join(f'<rect x="{x - 100}" y="{y + a}" width="200" height="{h}" fill="{c}"/>' for a, h, c in ((-30, 16, "#f9a8d4"), (-14, 40, "#be5a6e"), (26, 28, "#fde68a")))
+        s += _path(f"M{x - 84} {y - 30} Q{x - 60} {y - 50} {x - 36} {y - 30} Z", "#fde68a", 1.5, "#f59e0b") + _path(f"M{x + 10} {y - 12} H{x + 88} V{y + 22} H{x + 10} Z", "#fecaca", 2, "#dc2626")
+        return s + _t(x - 60, y - 54, "crust", _YEL, 10) + _t(x + 48, y + 9, "erysipelas", "#fff1f2", 10) + _t(x - 60, y + 9, "dermis", "#fff1f2", 10)
+    return _m12("IMPETIGO AND ERYSIPELAS (TOM p448-449)",
+                [("IMPETIGO", imp, ["Stuck on, golden yellow crusts; pre-school child", ("Streptococcus pyogenes", _YEL)]), ("ERYSIPELAS", ery, ["Raised, sharp, bright red edge; high fever", ("Beta hemolytic streptococci", _YEL)]), ("DEPTH", lay, ["Impetigo: surface. Erysipelas: dermis", ("Saint Anthony's fire", _YEL)])],
+                [("Mupirocin 2 percent, 3 times daily, 3-5 days", "#f59e0b"), ("Penicillin G 2-4 million units IV 6 hourly", "#ef4444")],
+                [("Oral erysipelas: edema of tongue, uvula and epiglottis is the danger", _WHT)])
+
+
+def _svg_m16_pyo():
+    def cob(x, y):
+        s = f'<rect x="{x - 110}" y="{y - 60}" width="220" height="122" rx="10" fill="#b91c1c"/>'
+        s += "".join(_oval(x - 88 + i * 35 + (j % 2) * 16, y - 42 + j * 28, 15, 11, "#f87171", "#7f1d1d") for j in range(4) for i in range(6 - j % 2))
+        return s + _dots([(x - 70, y - 30), (x - 20, y - 14), (x + 30, y - 40), (x + 62, y + 12), (x - 48, y + 30), (x + 6, y + 38), (x + 80, y - 26)], 4, _PUS)
+
+    def snail(x, y):
+        return f'<rect x="{x - 110}" y="{y - 60}" width="220" height="122" rx="10" fill="#b91c1c"/>' + _path(f"M{x - 90} {y + 24} Q{x - 60} {y - 30} {x - 26} {y} Q{x + 6} {y + 34} {x + 34} {y - 6} Q{x + 60} {y - 36} {x + 88} {y + 6}", "#fde68a", 13) + _path(f"M{x - 90} {y + 24} Q{x - 60} {y - 30} {x - 26} {y} Q{x + 6} {y + 34} {x + 34} {y - 6} Q{x + 60} {y - 36} {x + 88} {y + 6}", "#fef9c3", 5)
+
+    def bowel(x, y):
+        return _path(f"M{x - 70} {y + 46} V{y - 34} Q{x - 70} {y - 50} {x - 50} {y - 50} H{x + 50} Q{x + 70} {y - 50} {x + 70} {y - 34} V{y + 30} Q{x + 66} {y + 52} {x + 30} {y + 50}", "#f87171", 20) + _wrap(x, y - 4, [("inflammatory", _WHT), ("bowel disease", _WHT)], 20, 11, 14, 2)
+    return _m12("PYOSTOMATITIS VEGETANS (TOM p449-450)",
+                [("COBBLESTONE MUCOSA", cob, ["Red papillary folds with tiny pustules", ("Any site except the tongue", _YEL)]), ("SNAIL TRACK ULCERS", snail, ["Ruptured pustules join up", ("Usually painless", _YEL)]), ("THE SOURCE", bowel, ["Oral expression of inflammatory bowel disease", ("Treat the bowel first", _YEL)])],
+                [("Sulfasalazine", "#10b981"), ("Prednisone, tapering", "#38bdf8"), ("Chlorhexidine, topical steroid", "#a78bfa"), ("Dapsone for relapse", "#f59e0b")],
+                [("Biopsy: papillary projections with micro abscesses in or below the epithelium", _WHT)])
+
+
+def _svg_m16_polyp():
+    crown = lambda x, y, c="#e2e8f0": _path(f"M{x - 44} {y + 4} L{x - 40} {y - 34} L{x - 24} {y - 34} Q{x - 20} {y - 2} {x} {y - 2} Q{x + 20} {y - 2} {x + 24} {y - 34} L{x + 40} {y - 34} L{x + 44} {y + 4} L{x + 30} {y + 58} L{x + 18} {y + 58} L{x + 6} {y + 18} L{x - 6} {y + 18} L{x - 18} {y + 58} L{x - 30} {y + 58} Z", "#64748b", 1.5, c)
+
+    def polyp(x, y):
+        return crown(x, y) + _path(f"M{x - 12} {y + 8} Q{x - 32} {y - 34} {x - 18} {y - 46} Q{x} {y - 60} {x + 18} {y - 46} Q{x + 32} {y - 34} {x + 12} {y + 8} Z", "#fecaca", 1.5, "#dc2626") + _arr(x + 80, y - 6, x + 14, y + 4) + _t(x + 88, y - 14, "stalk from pulp", _YEL, 9.5)
+
+    def ging(x, y):
+        return crown(x, y) + _path(f"M{x + 62} {y + 56} V{y - 10} Q{x + 58} {y - 54} {x + 10} {y - 44} Q{x - 14} {y - 34} {x - 4} {y - 16} Q{x + 18} {y - 12} {x + 38} {y - 26} L{x + 48} {y + 8} V{y + 56} Z", "#f9a8d4", 1.5, "#be5a6e") + _t(x - 76, y - 48, "stalk from gum", _YEL, 9.5)
+
+    def dead(x, y):
+        return _tip(x, y, _pdl(x, y, 3), _path(f"M{x} {y - 40} V{y + 14}", "#1c1917", 6), "#8b7355")
+    return _m12("PULP POLYP AND NECROSIS OF PULP (TOM p450-451, p474)",
+                [("PULP POLYP", polyp, ["Open cavity, young molar, bleeds easily", ("Extirpate the pulp or extract", _YEL)]), ("GINGIVAL TISSUE", ging, ["Raise it and trace the stalk"]), ("NECROSIS", dead, ["Discolored, silent tooth", ("Severe pain that suddenly stopped", _YEL)])],
+                [("Coagulation: solid, cheesy in caseation", "#a78bfa"), ("Liquefaction: enzymes, soft mass", "#38bdf8"), ("Necrosis: root canal treatment", "#10b981")],
+                [("Polyp teeth: deciduous molars and first permanent molars, with a large root opening", _WHT)])
+
+
+def _svg_m16_stones():
+    p = _open14(470, "PULP CALCIFICATIONS (TOM p474-475)")
+    p.append(_panel(24, 50, 420, 330, "TOOTH SECTION"))
+    p.append(_path("M120 190 Q104 100 160 104 Q234 122 308 104 Q364 100 348 190 L318 362 H282 L258 250 H210 L186 362 H150 Z", "#64748b", 2, "#e2e8f0") + _path("M156 190 Q152 150 190 158 Q234 168 278 158 Q316 150 312 190 L304 354 H296 L272 226 H196 L172 354 H164 Z", "#fca5a5", 1.5, "#be3a4a"))
+    p.append(_oval(204, 190, 14, 12, "#fef3c7", "#a16207", 2) + _path("M196 190 h16 M198 184 h12 M198 196 h12", "#a16207", 1) + _oval(162, 180, 12, 11, "#fef3c7", "#a16207", 2))
+    p.append("".join(_oval(258, 190, r, r * 0.9, "none" if r < 26 else "#fef3c7", "#a16207", 1.6) for r in (26, 19, 12)) + _oval(258, 190, 4, 4, "#a16207") + _oval(303, 194, 9, 15, "#fcd34d", "#a16207", 2))
+    p.append(_path("M168 250 V340 M174 262 V346 M298 250 V344", "#fef3c7", 2.5, "none", "9,4"))
+    for x, y, n in ((204, 172, "1"), (146, 166, "2"), (258, 158, "3"), (326, 178, "4"), (140, 318, "5")):
+        p.append(_oval(x, y, 9, 9, _INK, _YEL, 1.5) + _t(x, y + 4, n, _YEL, 10.5, weight="700"))
+    for i, (a, b) in enumerate([("1 True, free", "Tubules, few and irregular; inside the pulp"), ("2 Attached", "Continuous with the dentinal wall"), ("3 False", "Concentric lamellae round a nidus; larger, no tubules"), ("4 Interstitial", "Against the wall, secondary dentin around"), ("5 Diffuse", "Linear strands along vessels and nerves")]):
+        y = 50 + i * 67
+        p.append(f'<rect x="456" y="{y}" width="420" height="60" rx="8" fill="{_PANEL}" stroke="#3b82f6" stroke-width="1.5"/>' + _t(666, y + 24, a, _ACCENT_TEXT, 12, weight="700") + _t(666, y + 45, b, "#e2e8f0", 10.5))
+    p.append(_t(450, 406, "Sundell: metabolic fault, trauma, hyalinized cell, vessel damage, thrombosis, fibrosis, nidus, stone", _WHT, 11) + _t(450, 432, "Radiograph: round or oval radiopacity in the chamber or canal", _WHT, 11) + _t(450, 456, "No treatment; hinders pulp extirpation; rarely pain like tic douloureux", _YEL, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m16_om_path():
+    p = _open14(520, "PATHOGENESIS OF OSTEOMYELITIS (TOM p453)")
+    p.append(_panel(24, 50, 500, 300, "SECTION OF THE MANDIBLE"))
+    p.append(_path("M60 150 H490 V300 Q490 316 470 316 H80 Q60 316 60 300 Z", "#cbd5e1", 9, "#64748b") + _path("M90 178 Q200 162 330 176 Q440 190 452 240 Q400 292 250 290 Q110 290 92 236 Z", "#e2e8f0", 3, "#a16207"))
+    p.append(_path("M150 206 L236 196 L268 226 L228 256 L160 246 Z", "#0f172a", 2, "#f8fafc") + _path("M330 210 L388 214 L380 246 L336 242 Z", "#0f172a", 2, "#f8fafc") + _t(206, 232, "sequestrum", _INK, 11, weight="700") + _t(358, 233, "dead", _INK, 10, weight="700"))
+    p.append(_path("M300 288 V340", _PUS, 11) + _path("M420 180 V134", _PUS, 11) + _path("M330 142 Q420 96 490 142", "#f9a8d4", 5) + _tooth(120, 148, 46, s=1.4) + _tooth(200, 148, 46, s=1.4) + _oval(120, 196, 9, 8, _PUS))
+    p.append(_t(420, 98, "periosteum lifted", "#f9a8d4", 10.5) + _t(110, 306, "involucrum", _WHT, 10.5) + _t(336, 336, "cloaca", _YEL, 10.5) + _t(290, 270, "PUS", "#fef9c3", 11, weight="700"))
+    p.append(_panel(536, 50, 340, 300, "ORDER OF EVENTS") + _wrap(706, 92, ["1 Organisms enter the marrow", "2 Pyogenic membrane breaks", "3 Pus: intramedullary pressure rises", ("4 Vessels collapse: ischemia", _RED), "5 Pus through Haversian and Volkmann's canals", ("6 Periosteum stripped: second supply lost", _RED), "7 Bone dies: sequestrum", "8 Fistula to mucosa or skin", ("9 Granulation tissue, involucrum, remodeling", _GRN)], 54, 11, 16, 9))
+    _strip(p, 364, [("Initial: local pain", "#38bdf8"), ("Acute: loose teeth, numb lip", "#ef4444"), ("Osteonecrotic: less pain, pus", "#f59e0b"), ("Sequestrum: no symptoms", "#94a3b8")])
+    p.append(_t(450, 428, "Mandible: dense cortex, fewer vessels, traumatic extraction. Infant: maxilla, by blood", _WHT, 11) + _t(450, 452, "Staphylococcus aureus and albus, hemolytic streptococci, gram-negative rods, anaerobes", _WHT, 11) + _t(450, 478, "Anaerobes: foul smell, gas or slough, mixed Gram stain, sequestra", _YEL, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m16_om_clin():
+    t = (-66, -44, -22, 0, 22)
+
+    def early(x, y):
+        return _jaw16(x, y) + _teeth16(x, y - 2, t) + _glow(x - 20, y + 20, 34, 14, "#ef4444", 0.45) + _t(x - 40, y - 46, "film normal", _GRN, 10.5)
+
+    def acute(x, y):
+        s = _jaw16(x, y) + "".join(_oval(x + a, y + b, 9, 6, "#1e293b", "none", 0) for a, b in ((-46, 26), (-26, 18), (-8, 30), (10, 22), (28, 30)))
+        return s + _teeth16(x, y - 6, t) + _path(f"M{x - 62} {y + 52} Q{x - 10} {y + 60} {x + 40} {y + 52}", "#f8fafc", 2) + _t(x - 40, y - 46, "blurred, 10 days", _YEL, 10.5)
+
+    def chron(x, y):
+        s = _jaw16(x, y) + "".join(_oval(x + a, y + b, r, r * 0.8, _INK, "none", 0) for a, b, r in ((-56, 24, 11), (-34, 14, 10), (-32, 34, 9), (18, 14, 12), (36, 30, 11), (52, 8, 9), (0, 34, 8)))
+        s += _oval(x - 8, y + 20, 18, 11, _INK, "none", 0) + _path(f"M{x - 18} {y + 18} L{x - 4} {y + 13} L{x + 4} {y + 21} L{x - 10} {y + 26} Z", "#f8fafc", 1, "#f8fafc") + _path(f"M{x + 28} {y + 34} L{x + 34} {y + 58}", _INK, 6)
+        return s + _teeth16(x, y - 2, (-66, -44, 22)) + "".join(_path(f"M{x - 60} {y + 51 + k * 5} Q{x - 20} {y + 56 + k * 5} {x + 20} {y + 51 + k * 5}", "#f8fafc", 1.5) for k in (0, 1))
+    return _m12("OSTEOMYELITIS: CLINICAL AND RADIOGRAPHIC STAGES (TOM p454-456; DMR p497-501)",
+                [("EARLY ACUTE", early, ["Severe pain, numb lip; no swelling or fistula", ("Do not wait for the film", _YEL)]), ("ESTABLISHED ACUTE", acute, ["Loose teeth in 10-14 days, fever, pus", ("Fuzzy trabeculae, thin periosteal line", _YEL)]), ("CHRONIC", chron, ["Moth eaten; dense white sequestrum; fistulous tract", ("Onion peel periosteal bone", _YEL)])],
+                [("Tc99: bone activity", "#38bdf8"), ("Gallium: inflammation", "#ef4444"), ("CT: sequestra", "#10b981"), ("Loss needed: 30-60 percent", "#f59e0b")],
+                [("Carcinoma: older, continuous destruction, no sequestrum, strong scan uptake", _WHT), ("Fibrous dysplasia: new bone inside a thin cortex. Osteomyelitis: new bone outside", _WHT)], cap=80)
+
+
+def _svg_m16_om_mgmt():
+    def seq(x, y):
+        return _bone(x - 88, y - 24, 176, 76) + _oval(x, y + 14, 44, 24, _INK) + _path(f"M{x - 20} {y - 34} L{x + 6} {y - 46} L{x + 22} {y - 32} L{x - 4} {y - 22} Z", "#0f172a", 1, "#f8fafc") + _arr(x, y + 12, x, y - 18)
+
+    def sau(x, y):
+        return _path(f"M{x - 88} {y - 24} H{x - 58} Q{x - 30} {y + 34} {x} {y + 34} Q{x + 30} {y + 34} {x + 58} {y - 24} H{x + 88} V{y + 52} H{x - 88} Z", "#94a3b8", 1.5, "#475569") + _path(f"M{x - 58} {y - 24} Q{x - 30} {y + 34} {x} {y + 34} Q{x + 30} {y + 34} {x + 58} {y - 24}", "#fbbf24", 3, "none", "6,4")
+
+    def dec(x, y):
+        return _bone(x - 88, y - 34, 176, 88) + f'<rect x="{x - 60}" y="{y - 22}" width="120" height="66" rx="6" fill="#b45309" stroke="#fbbf24" stroke-width="2" stroke-dasharray="6,4"/>' + _path(f"M{x - 86} {y - 50} L{x - 30} {y} H{x + 6} M{x + 86} {y - 50} L{x + 40} {y + 20} H{x - 6}", "#38bdf8", 5) + _t(x - 62, y - 48, "in", "#7dd3fc", 10) + _t(x + 60, y - 48, "suction", "#7dd3fc", 10)
+
+    def res(x, y):
+        return _bone(x - 90, y - 20, 52, 66) + _bone(x + 38, y - 20, 52, 66) + _path(f"M{x - 76} {y + 14} H{x + 76}", "#e2e8f0", 8) + _dots([(x - 66, y + 14), (x - 50, y + 14), (x + 50, y + 14), (x + 66, y + 14)], 2.5, _INK)
+    p = _open14(500, "SURGICAL LADDER AND HYPERBARIC OXYGEN (TOM p457-458; DMR p507-508)")
+    _cases(p, 50, 236, [("SEQUESTRECTOMY", seq, ["Dead bone removed,", "about 2 weeks onward"]), ("SAUCERIZATION", sau, ["Margins of necrotic bone excised"]), ("DECORTICATION", dec, ["Cortex off 1-2 cm beyond; two tubes"]), ("RESECTION", res, ["No involucrum, all else failed"])], False)
+    p.append(_panel(24, 298, 420, 144, "ANTIBIOTICS") + _wrap(234, 342, ["I: penicillin 2 million units + oxacillin 1 g IV, 4 hourly", "II: penicillin V 500 mg 6 hourly + dicloxacillin 250 mg", "4 hourly, for 2 to 4 weeks", ("Allergy: clindamycin 600 mg 6 hourly", _YEL)], 64, 10.5, 15, 7))
+    p.append(_panel(456, 298, 420, 144, "HYPERBARIC OXYGEN") + _wrap(666, 342, ["100 percent oxygen, 1.5 to 2 hours, 5-6 days a week", "60 treatments; vitamin E against seizures", "Tension: normal 40-45, osteomyelitis 10-20 mm Hg", ("Not in pneumothorax, asthma, COPD, pregnancy", _YEL)], 64, 10.5, 15, 7))
+    p.append(_t(450, 470, "Always: drain, debride, extract the cause, fluids, diet and vitamins", _WHT, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m16_sclerosing():
+    t = (-66, -44, -22, 0, 22)
+    return _m12("THREE KINDS OF DENSE BONE (TOM p459-460; DMR p494-496, p503)",
+                [("CONDENSING OSTEITIS", lambda x, y: _jaw16(x, y) + _oval(x, y + 24, 21, 15, "#f1f5f9", "none", 0) + _teeth16(x, y - 2, t) + _oval(x + 5, y - 14, 5, 5, "#1c1917"), ["Carious, non-vital first molar, under 20", ("Endodontic treatment", _YEL)]),
+                 ("DIFFUSE SCLEROSING", lambda x, y: _jaw16(x, y) + "".join(_oval(x + a, y + b, 13, 8, c, "none", 0) for a, b, c in ((-62, 14, "#f1f5f9"), (-40, 26, _INK), (-24, 12, "#f1f5f9"), (-10, 32, "#f1f5f9"), (6, 14, _INK), (24, 28, "#f1f5f9"), (44, 14, "#f1f5f9"), (54, 32, _INK))), ["Older woman, edentulous mandible", ("Remove foci; biopsy mosaic", _YEL)]),
+                 ("OSTEOSCLEROSIS", lambda x, y: _jaw16(x, y) + _oval(x - 11, y + 28, 12, 9, "#f1f5f9", "none", 0) + _teeth16(x, y - 2, t), ["Healthy vital premolar, 2 mm to 2 cm", ("No symptoms", _YEL)])],
+                [("Hypercementosis: inside the ligament space", "#38bdf8"), ("Cemental dysplasia: lucent halo", "#a78bfa"), ("Projected opacity: SLOB", "#f59e0b")],
+                [("Bone scar: condensing osteitis left after the infection has gone", _WHT)])
+
+
+def _svg_m16_garre():
+    arch = lambda x, y, k=0: f"M{x - 74 - k} {y - 50} Q{x - 72 - k} {y + 40 + k} {x} {y + 46 + k} Q{x + 72 + k} {y + 40 + k} {x + 74 + k} {y - 50}"
+
+    def onion(x, y):
+        s = _path(arch(x, y), "#64748b", 24) + "".join(_path(f"M{x + 34 + k * 6} {y + 38 + k * 5} Q{x + 82 + k * 7} {y + 22} {x + 86 + k * 5} {y - 36}", "#f8fafc", 2.5) for k in range(4))
+        return s + "".join(_oval(x + a, y + b, 9, 8, "#e2e8f0", "#475569") for a, b in ((74, -40), (71, -18), (60, 10), (-74, -40), (-71, -18), (-60, 10), (-34, 34), (34, 34), (0, 42))) + _oval(60, 0, 0, 0, "none") + _oval(x + 60, y + 10, 5, 5, "#1c1917") + _t(x, y - 20, "carious molar", _YEL, 10) + _line(x + 34, y - 16, x + 56, y + 4, _YEL)
+
+    def sun(x, y):
+        return _bone(x - 90, y + 8, 180, 34) + _path(f"M{x - 60} {y + 8} Q{x} {y - 8} {x + 60} {y + 8}", "#94a3b8", 1.5, "#475569") + "".join(_line(x + a, y + 4 - (6 - abs(a) / 10), x + a * 1.5, y - 44 + abs(a) * 0.35, "#f8fafc") for a in range(-50, 51, 10))
+
+    def infant(x, y):
+        return _face(x, y, 1.0) + _glow(x + 20, y + 10, 24, 16) + _glow(x + 18, y - 16, 14, 8, "#f97316", 0.75)
+    return _m12("GARRE'S OSTEOMYELITIS AND INFANTILE OSTEOMYELITIS (TOM p459-461; DMR p498, p504)",
+                [("GARRE: ONION SKIN", onion, ["Hard, painless, lower border at the first molar", ("Under 30 years, male", _YEL)]), ("EWING: SUN RAY", sun, ["Rapid growth, lip paresthesia", ("Also osteosarcoma", _YEL)]), ("INFANTILE", infant, ["Maxilla, few weeks old; swollen eyelid, fever", ("Blood, finger, mucous bulb, nipple", _YEL)])],
+                [("Active periosteum", "#10b981"), ("Mild infection", "#f59e0b"), ("Balance of host and germ", "#38bdf8")],
+                [("The three boxes are the conditions for Garre's; endodontics or extraction cures it", _WHT)])
+
+
+def _svg_m16_specific():
+    def act(x, y):
+        return _face(x, y, 0.95) + "".join(_oval(x + a, y + b, 10, 8, "#7e22ce", "#fca5a5") for a, b in ((34, 34), (22, 48), (42, 20))) + _dots([(x + 30, y + 64), (x + 38, y + 60), (x + 22, y + 66)], 3, _PUS)
+
+    def orn(x, y):
+        s = _jaw16(x, y, 0.95) + _path(f"M{x - 60} {y - 62} L{x - 16} {y + 6} M{x - 36} {y - 62} L{x - 4} {y + 6} M{x - 12} {y - 62} L{x + 8} {y + 6}", _YEL, 2, "none", "6,4")
+        return s + _oval(x - 6, y + 20, 30, 14, _INK, "none", 0) + _path(f"M{x - 18} {y + 18} L{x} {y + 14} L{x + 8} {y + 24} L{x - 10} {y + 27} Z", "#f8fafc", 1, "#f8fafc")
+
+    def ten(x, y):
+        return _jaw16(x, y, 0.95) + _path(f"M{x + 40} {y - 62} L{x + 72} {y - 62} L{x + 66} {y + 34} L{x + 26} {y + 34} Z", "#fca5a5", 1.5, "#991b1b") + _oval(x + 14, y + 26, 18, 12, "#f1f5f9", "none", 0) + _oval(x + 14, y + 26, 7, 5, _INK, "none", 0) + _t(x - 36, y - 40, "masseter overuse", _RED, 10)
+
+    def sap(x, y):
+        return _oval(x, y - 46, 12, 14, "#5b6b86") + _path(f"M{x - 40} {y - 24} H{x + 40} L{x + 30} {y + 56} H{x - 30} Z", "#cbd5e1", 1.5, "#5b6b86") + _path(f"M{x - 34} {y - 18} L{x - 4} {y - 12} M{x + 34} {y - 18} L{x + 4} {y - 12}", "#ef4444", 5) + _path(f"M{x} {y - 10} V{y + 26}", "#ef4444", 6) + "".join(_path(f"M{x - 26} {y + 2 + k * 12} Q{x} {y + 10 + k * 12} {x + 26} {y + 2 + k * 12}", "#e2e8f0", 1.5) for k in range(3))
+    return _m12("SPECIFIC AND RELATED BONE LESIONS (TOM p461-463; DMR p505-506)",
+                [("ACTINOMYCOSIS", act, ["Lumpy jaw, sulphur granules", ("Penicillin 10-20 million units, 3-4 months", _YEL)]), ("RADIATION", orn, ["40 to 80 Gy; obliterative arteritis", ("Radiation, trauma, infection", _YEL)]), ("TENDOPERIOSTITIS", ten, ["Pain, cheek swelling, trismus", ("Splint, relaxation", _YEL)]), ("SAPHO", sap, ["Chest wall, clavicle, ribs; pustules, acne", ("Anti-inflammatory drugs", _YEL)])],
+                [("Tuberculosis: always blood borne, rare in jaws", "#38bdf8"), ("No film sign names the germ", "#f59e0b")],
+                [("SAPHO: synovitis, acne, pustulosis, hyperostosis, osteitis", _WHT)], cap=92)
+
+
+def _svg_m16_sp_max():
+    p = _open14(470, "SPACES OF THE UPPER FACE (TOM p463-465)")
+    p.append(_panel(24, 50, 400, 330, "PROFILE") + _prof(230, 220, 2.1))
+    for x, y, a, b, c, n in [(138, 226, 15, 20, "#facc15", "1"), (192, 256, 32, 30, "#38bdf8", "2"), (278, 262, 22, 34, "#10b981", "3"), (226, 196, 22, 15, "#ef4444", "4")]:
+        p.append(_glow(x, y, a, b, c, 0.75) + _t(x, y + 5, n, _INK, 14, weight="700"))
+    for i, (a, b, d, c) in enumerate([("1 CANINE", "Canine fossa, under the lip elevators", "Nasolabial fold lost; may reach the orbit", "#facc15"), ("2 BUCCAL", "Buccinator to cheek skin; fat pad, Stensen's duct", "Dome from lower border to zygomatic arch; little trismus", "#38bdf8"), ("3 PAROTID", "Split investing fascia; gland, nodes, external carotid", "Ear lobule everted, no trismus, pus on milking", "#10b981"), ("4 INFRATEMPORAL", "Behind the maxilla; pterygoid plexus, maxillary artery", "Trismus; swelling at sigmoid notch and tuberosity", "#ef4444")]):
+        y = 50 + i * 84
+        p.append(f'<rect x="436" y="{y}" width="440" height="78" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(656, y + 22, a, c, 12, weight="700") + _t(656, y + 43, b, "#e2e8f0", 10.5) + _t(656, y + 63, d, _YEL, 10.5))
+    p.append(_t(450, 410, "Infratemporal to brain: pterygoid plexus, inferior orbital fissure, inferior ophthalmic vein,", _WHT, 11) + _t(450, 428, "superior orbital fissure, cavernous sinus", _WHT, 11) + _t(450, 454, "Parotid breaks into the lateral pharyngeal space, where its deep fascia is thin", _YEL, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m16_sp_man():
+    p = _open14(490, "SPACES OF THE FLOOR OF THE MOUTH (TOM p465-467)")
+    p.append(_panel(24, 50, 520, 340, "CORONAL SECTION AT THE MOLARS"))
+    p.append(_path("M110 210 Q284 96 458 210 L440 238 Q284 220 128 238 Z", "#fda4af", 2, "#be5a6e") + _t(284, 190, "TONGUE", "#fff1f2", 13, weight="700"))
+    for k in (-1, 1):
+        x = 284 + k * 186
+        p.append(_path(f"M{x - 20} 210 H{x + 20} Q{x + 24} 290 {x} 322 Q{x - 24} 290 {x - 20} 210 Z", "#e2e8f0", 3, "#475569") + _tooth(x, 212, 50, s=1.4))
+        p.append(_path(f"M{x - k * 24} 238 Q{284 + k * 90} 232 {284 + k * 20} 246 L{284 + k * 22} 294 Q{284 + k * 100} 288 {x - k * 22} 264 Z", "#7dd3fc", 1.5, "#0369a1") + _path(f"M{x - k * 20} 278 Q{284 + k * 110} 304 {284 + k * 22} 310 L{284 + k * 34} 340 Q{284 + k * 120} 360 {x - k * 4} 326 Z", "#fde68a", 1.5, "#a16207"))
+        p.append(_t(284 + k * 98, 268, "sublingual", "#e0f2fe", 11) + _t(284 + k * 108, 334, "submandibular", "#fef3c7", 11))
+    p.append(_path("M120 270 Q220 304 284 304 Q348 304 448 270", "#ef4444", 7) + _t(284, 330, "mylohyoid", _RED, 10.5) + _t(284, 376, "above: sublingual, below: submandibular", _YEL, 11))
+    p.append(_panel(556, 50, 320, 190, "SUBMENTAL, FROM BELOW") + _path("M600 220 Q600 90 716 88 Q832 90 832 220", "#94a3b8", 15) + _path("M700 104 L650 214 H782 L732 104 Z", "#fde68a", 1.5, "#a16207") + _path("M700 104 L648 216 M732 104 L784 216", "#ef4444", 8) + _t(716, 166, "nodes", "#fef3c7", 11) + _dots([(698, 184), (716, 188), (734, 184)], 5, "#a7f3d0") + _t(716, 230, "hyoid; digastric on each side", _WHT, 10))
+    p.append(_panel(556, 250, 320, 140, "SOURCE AND SIGN") + _wrap(716, 294, ["Submental: firm swollen chin", "Submandibular: lower 2nd, 3rd molars; near the angle", "Sublingual: floor of mouth; tongue raised late", ("All three on both sides: Ludwig's angina", _YEL)], 56, 10.5, 15, 7))
+    _strip(p, 404, [("Body of mandible: outer plate, labial sulcus", "#38bdf8"), ("Inner plate: floor of mouth", "#38bdf8"), ("Below mylohyoid line: skin", "#38bdf8")])
+    p.append(_t(450, 466, "Periosteum fixed at the lower border keeps infection of the body out of the neck", _WHT, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m16_sp_phar():
+    p = _open14(520, "MASTICATOR AND PHARYNGEAL SPACES, HORIZONTAL SECTION (TOM p467-469)")
+    p.append(_panel(24, 50, 470, 390, "RIGHT SIDE, SEEN FROM BELOW"))
+    p.append(_oval(420, 196, 46, 62, "#1e293b", "#f9a8d4", 5) + _t(420, 200, "PHARYNX", "#f9a8d4", 11, weight="700") + _path("M364 304 H478 V400 H364 Z", "#94a3b8", 1.5, "#475569") + _t(421, 356, "VERTEBRA", _WHT, 10.5) + _path("M360 290 H480", "#cbd5e1", 4))
+    p.append(f'<rect x="366" y="266" width="112" height="18" rx="5" fill="#ef4444"/>' + _path("M128 110 L152 104 L178 290 L148 296 Z", "#e2e8f0", 3, "#64748b") + _path("M60 126 Q42 210 82 290 L120 284 L100 116 Z", "#fca5a5", 1.5, "#991b1b") + _path("M206 122 L262 118 L254 288 L216 280 Z", "#fca5a5", 1.5, "#991b1b"))
+    p.append(_path("M106 114 L122 111 L142 296 L126 290 Z", "#fde047", 1, "#ca8a04") + _path("M160 108 L200 122 L210 280 L184 290 Z", "#7dd3fc", 1, "#0284c7") + _path("M270 122 Q330 124 360 150 Q350 210 362 262 L300 330 L262 292 Z", "#86efac", 1, "#15803d"))
+    p.append(_oval(300, 296, 11, 11, "#dc2626", "#fecaca") + _oval(322, 278, 11, 11, "#2563eb", "#bfdbfe") + _path("M196 318 Q240 306 262 330 Q250 384 200 380 Q170 352 196 318 Z", "#fde68a", 1.5, "#92704a") + _t(222, 350, "parotid", "#fff7ed", 10))
+    p.append(_t(78, 210, "masseter", "#fff1f2", 9.5) + _t(152, 312, "ramus", _WHT, 10) + _t(234, 196, "medial", "#fff1f2", 9.5) + _t(234, 209, "pterygoid", "#fff1f2", 9.5))
+    for x, y, n in ((123, 160, "1"), (186, 170, "2"), (312, 190, "3"), (421, 275, "4")):
+        p.append(_oval(x, y, 10, 10, _INK, _YEL, 1.5) + _t(x, y + 4, n, _YEL, 11, weight="700"))
+    p.append(_t(258, 424, "red: carotid; blue: jugular", "#94a3b8", 10))
+    for i, (a, b, c) in enumerate([("1 SUBMASSETERIC", ["Trismus, opening half a centimeter", "Wall behind the tonsil not swollen"], "#facc15"), ("2 PTERYGOMANDIBULAR", ["No external swelling; half of soft palate bulges", "Inferior alveolar nerve inside"], "#38bdf8"), ("3 LATERAL PHARYNGEAL", ["Inverted cone, skull to hyoid; IX, X, XII", "Tonsil to midline; jugular clot, carotid erosion"], "#22c55e"), ("4 RETROPHARYNGEAL", ["Danger space: skull base to mediastinum", "Children under 5; stiff neck"], "#ef4444"), ("TEMPORAL", ["Superficial and deep to temporalis", "With buccal space: dumb-bell shape"], "#a78bfa")]):
+        y = 50 + i * 79
+        p.append(f'<rect x="506" y="{y}" width="370" height="73" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(691, y + 21, a, c, 11.5, weight="700") + _wrap(691, y + 41, b, 60, 10.5, 15, 3))
+    p.append(_t(450, 470, "Medial extension: 3 to 4, then down to the mediastinum", _YEL, 11.5) + _t(450, 496, "Posterior compartment of space 3 presents as septicemia", _WHT, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m16_sp_mgmt():
+    def lump(x, y):
+        return _path(f"M{x - 100} {y - 52} H{x + 100} V{y - 10} Q{x + 80} {y + 6} {x + 56} {y + 6} Q{x + 40} {y + 58} {x - 6} {y + 58} Q{x - 50} {y + 54} {x - 60} {y + 6} Q{x - 86} {y + 2} {x - 100} {y - 10} Z", "#fca5a5", 2, "#7f1d1d") + _oval(x - 4, y + 16, 40, 28, _PUS, "#fde68a", 1.5)
+
+    def site(x, y):
+        return lump(x, y) + _path(f"M{x + 22} {y + 28} L{x + 50} {y + 46} M{x + 50} {y + 26} L{x + 24} {y + 48}", "#ef4444", 3) + _path(f"M{x - 28} {y + 58} H{x + 14}", "#22c55e", 5) + _t(x + 82, y + 40, "points here", _RED, 9.5) + _t(x - 66, y + 60, "cut", _GRN, 10.5)
+
+    def forc(x, y):
+        return lump(x, y) + _path(f"M{x - 10} {y + 62} L{x - 24} {y + 14} M{x + 2} {y + 62} L{x + 16} {y + 14}", "#e2e8f0", 4) + _path(f"M{x + 46} {y - 46} L{x + 40} {y + 44}", "#fde047", 4) + _t(x + 74, y - 34, "nerve", "#fde047", 10)
+
+    def root(x, y):
+        return _bone(x - 80, y - 56, 160, 64) + _tooth(x, y - 44, 38, s=1.3) + _oval(x, y + 2, 12, 9, _PUS) + _path(f"M{x} {y + 10} V{y + 56}", _PUS, 8) + _t(x + 58, y + 36, "drain", _WHT, 10) + _arr(x + 30, y + 56, x + 30, y + 12)
+    return _m12("INCISION AND DRAINAGE OF A SPACE INFECTION (TOM p469)",
+                [("1. WHERE TO CUT", site, ["Most dependent part, healthy skin", ("Not at the pointing, necrotic center", _YEL)]), ("2. BLUNT DISSECTION", forc, ["Sinus forceps: enter closed, open, withdraw open", ("Spread parallel to vital structures", _YEL)]), ("3. REACH THE SOURCE", root, ["Up to the alveolar process over the root", ("Extract the offending tooth", _YEL)])],
+                [("Antibiotic, usually combined", "#38bdf8"), ("Fluids, nutrition", "#10b981"), ("Ring block, sterile drape", "#a78bfa")],
+                [("Drain to stop burrowing and to prevent airway loss or erosion of a great vessel", _WHT)], cap=80)
+
+
+def _svg_m16_cst():
+    p = _open14(520, "CAVERNOUS SINUS AND INTRACRANIAL SPREAD (TOM p469-471)")
+    p.append(_panel(24, 50, 440, 260, "CORONAL SECTION OF THE CAVERNOUS SINUS"))
+    p.append(_oval(244, 156, 36, 24, "#a78bfa", "#ddd6fe") + _t(244, 160, "pituitary", _INK, 10.5, weight="700") + _path("M196 190 H292 V286 H196 Z", "#94a3b8", 1.5, "#475569") + _t(244, 244, "sphenoid", _WHT, 10.5))
+    for k in (-1, 1):
+        p.append(_path(f"M{244 + k * 52} 118 L{244 + k * 134} 134 L{244 + k * 138} 276 L{244 + k * 54} 282 Z", "#93c5fd", 2, "#1d4ed8") + _oval(244 + k * 82, 196, 19, 19, "#dc2626", "#fecaca", 2) + _oval(244 + k * 104, 226, 8, 8, "#fde047"))
+        p.append("".join(_oval(244 + k * 127, yy, 8, 8, "#fde047") for yy in (148, 178, 222, 256)))
+    p.append(_path("M192 122 Q244 100 296 122", "#1d4ed8", 9) + _t(244, 98, "intercavernous: to the other eye", "#93c5fd", 10) + _t(326, 200, "ICA", "#fff1f2", 9.5) + _t(348, 246, "VI", _YEL, 10.5, weight="700"))
+    p.append("".join(_t(402, yy + 4, n, _YEL, 10.5, weight="700") for yy, n in ((148, "III"), (178, "IV"), (222, "V1"), (256, "V2"))))
+    p.append(_panel(476, 50, 400, 260, "TWO WAYS UP"))
+    for i, (a, b) in enumerate([("Anterior teeth", ["canine space", "facial, angular veins", "ophthalmic veins"]), ("Premolars, molars", ["buccal plate, antrum", "pterygopalatine space", "inferior orbital fissure"])]):
+        x = 486 + i * 192
+        p.append(_box(x, 84, 186, 30, a, "#f59e0b", 11.5) + "".join(_arr(x + 93, 114 + j * 48, x + 93, 132 + j * 48) + _box(x, 132 + j * 48, 186, 28, t, "#38bdf8", 10.5) for j, t in enumerate(b)))
+    p.append(_box(526, 272, 300, 30, "CAVERNOUS SINUS THROMBOSIS", "#ef4444", 11.5) + _line(579, 256, 620, 272, "#ef4444") + _line(771, 256, 730, 272, "#ef4444"))
+    for i, (h, ls, c) in enumerate([("CAVERNOUS SINUS", ["Spiking fever, proptosis, chemosis", "III, IV, VI palsy; other eye follows", "Chloramphenicol 1 g IV 6 hourly"], "#ef4444"), ("MENINGITIS", ["Kernig (knee), Brudzinski (neck, leg, cheek)", "Lumbar puncture", "Cefotaxime 2 g IV 4 hourly"], "#38bdf8"), ("BRAIN ABSCESS", ["Headache, papilledema, convulsions", "CT, radionuclide scan", "Catheter through a bur hole"], "#a78bfa"), ("ORBIT", ["Swelling, loss of acuity, diplopia", "May end in blindness", "Early antibiotics and surgery"], "#10b981")]):
+        x = 24 + i * 215
+        p.append(f'<rect x="{x}" y="324" width="206" height="136" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(x + 103, 346, h, c, 12, weight="700") + _wrap(x + 103, 370, ls, 34, 10.5, 15, 6))
+    p.append(_t(450, 490, "Commonest organism in cavernous sinus thrombosis: Staphylococcus aureus. CSF: neutrophils, low glucose, high protein", _WHT, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m16_media():
+    def path(x, y):
+        return _path(f"M{x - 60} {y - 62} H{x + 50} L{x + 36} {y - 10} H{x + 80} V{y + 62} H{x - 80} V{y - 10} H{x - 34} Z", "#cbd5e1", 1.5, "#5b6b86") + _oval(x + 6, y + 34, 30, 22, "#7f1d1d", "#fca5a5") + _path(f"M{x - 30} {y - 46} Q{x + 26} {y - 40} {x + 12} {y + 26}", _PUS, 6) + _arr(x + 13, y + 14, x + 11, y + 30) + _t(x - 72, y - 46, "molar", _WHT, 9.5) + _t(x - 52, y + 38, "mediastinum", "#fecaca", 9)
+
+    def shock(x, y):
+        s = ""
+        for k, c, h, a, b in ((-1, "#ef4444", "WARM", "dry warm skin", "output normal"), (1, "#38bdf8", "COLD", "clammy, drowsy", "output low")):
+            s += f'<rect x="{x + k * 60 - 54}" y="{y - 56}" width="108" height="112" rx="8" fill="{_INK}" stroke="{c}" stroke-width="2"/>' + _t(x + k * 60, y - 34, h, c, 13, weight="700") + _wrap(x + k * 60, y - 10, [a, b, "resistance " + ("low" if k < 0 else "high")], 20, 10.5, 15, 8)
+        return s
+
+    def nf(x, y):
+        s = "".join(f'<rect x="{x - 110}" y="{y + a}" width="220" height="{h}" fill="{c}"/>' for a, h, c in ((-52, 16, "#f9a8d4"), (-36, 34, "#fde68a"), (-2, 14, "#1c1917"), (12, 44, "#991b1b")))
+        s += _path(f"M{x - 60} {y - 36} H{x + 60} V{y - 2} H{x - 60} Z", "none", 0, "#44403c") + f'<rect x="{x - 40}" y="{y - 52}" width="80" height="16" fill="#64748b"/>'
+        return s + _t(x, y - 40, "grey skin", "#f8fafc", 9.5) + _t(x, y - 15, "dead fat", "#f8fafc", 10) + _t(x, y + 9, "dead fascia", "#fca5a5", 10) + _t(x, y + 38, "muscle spared", "#fff1f2", 10.5)
+    return _m12("MEDIASTINITIS, SEPTIC SHOCK, NECROTIZING FASCIITIS (TOM p472-473)",
+                [("DESCENDING INFECTION", path, ["Lateral pharyngeal, then visceral space", ("Chest pain, severe dyspnea", _YEL)]), ("SEPTIC SHOCK", shock, ["Hyperdynamic versus gram-negative", ("Mortality above 50 percent", _YEL)]), ("NECROTIZING FASCIITIS", nf, ["Meleney 1924; red-blue to grey in 36 hours", ("Pain first, then numb skin", _YEL)])],
+                [("Airway, drain fully, CT", "#38bdf8"), ("Antibiotics and fluids", "#10b981"), ("Extensive debridement", "#ef4444")],
+                [("Bacteremia: bacteria in blood. Septicemia: overwhelming proliferation with toxins", _WHT), ("Commonest cause of death in deep space infection: erosion of the internal carotid artery", _WHT)])
+
+
+def _svg_m16_focal():
+    p = _open14(470, "ORAL FOCI AND FOCAL INFECTION (TOM p475-476)")
+    p.append(_panel(300, 50, 300, 330, "ORAL FOCUS") + _bone(330, 200, 240, 150) + _oval(450, 316, 22, 17, _PUS, "#fde68a") + _tooth(450, 202, 100, s=2.6) + _path("M450 170 V290", "#1c1917", 5) + _path("M416 200 L430 262", "#ef4444", 6))
+    for x, y, n in ((492, 316, "1"), (468, 176, "2"), (406, 232, "3")):
+        p.append(_oval(x, y, 10, 10, _INK, _YEL, 1.5) + _t(x, y + 4, n, _YEL, 11, weight="700"))
+    p.append(_t(450, 104, "1 periapical lesion  2 infected canal", _WHT, 10.5) + _t(450, 120, "3 periodontal disease", _WHT, 10.5) + _t(450, 372, "organisms or toxins, by blood or lymph", _YEL, 10.5))
+    for i, (h, d, c) in enumerate([("HEART VALVE", "Endocarditis: without doubt related", "#ef4444"), ("JOINT", "Points for and against", "#f59e0b"), ("EYE", "Many observations, also disputed", "#f59e0b"), ("SKIN", "Eczema, urticaria: sensitization", "#f59e0b"), ("STOMACH", "Swallowed organisms: some workers", "#94a3b8"), ("KIDNEY", "Little relationship", "#94a3b8")]):
+        left = i < 3
+        x, y = (24 if left else 636), 60 + (i % 3) * 108
+        p.append(f'<rect x="{x}" y="{y}" width="240" height="88" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(x + 120, y + 32, h, c, 12.5, weight="700") + _t(x + 120, y + 58, d, "#e2e8f0", 10.5) + (_arr(298, y + 44, 268, y + 44, c) if left else _arr(602, y + 44, 632, y + 44, c)))
+    _strip(p, 392, [("Streptococcus viridans", "#3b82f6"), ("Extraction pumps organisms into capillaries", "#3b82f6"), ("Antibiotic cover in valve disease", "#10b981")])
+    p.append(_t(450, 454, "Most granulomas are sterile, so they are unlikely foci", _WHT, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m16_pits():
+    p = _open14(470, "PITS, FISTULAE AND SINUSES (TOM p476)")
+    p.append(_panel(24, 50, 420, 330, "PALATE"))
+    p.append(_path("M104 350 Q92 96 234 92 Q376 96 364 350 Z", "#fecdd3", 2, "#be5a6e") + "".join(_oval(x, y, 15, 12, "#e2e8f0", "#64748b") for x, y in ((104, 316), (102, 280), (105, 244), (112, 208), (126, 174), (148, 144), (176, 120), (208, 106), (260, 106), (292, 120), (320, 144), (342, 174), (356, 208), (363, 244), (366, 280), (364, 316))))
+    p.append(_oval(234, 134, 8, 12, "#fda4af", "#fff1f2") + _dots([(220, 140), (248, 140)], 4, _INK) + _path("M130 292 Q234 270 338 292", "#fff1f2", 1.5, "none", "5,4") + _dots([(226, 306), (242, 306)], 4.5, _INK) + _oval(284, 216, 17, 13, _INK, "#ef4444", 3))
+    p.append(_t(234, 168, "patent ducts", "#fff1f2", 10.5) + _t(284, 246, "oronasal fistula", "#fff1f2", 10.5) + _t(234, 328, "foveae palatini", "#fff1f2", 10.5) + _t(234, 266, "junction of hard and soft palate", "#fff1f2", 9))
+    p.append(_panel(456, 50, 420, 330, "NECK") + _prof(640, 180, 1.7) + _path("M664 188 L596 366", "#fca5a5", 20) + _path("M560 364 H780", "#e2e8f0", 9) + _dots([(604, 312)], 6, _INK) + _oval(604, 312, 8, 8, "none", _YEL, 2))
+    p.append(_line(596, 312, 548, 312, _YEL) + _t(508, 304, "second branchial", _YEL, 10.5) + _t(508, 319, "arch sinus", _YEL, 10.5) + _t(738, 304, "sternocleido-", _RED, 10.5) + _t(738, 319, "mastoid", _RED, 10.5) + _t(824, 369, "clavicle", _WHT, 10))
+    _strip(p, 392, [("Foveae: clear mucus on blowing", "#10b981"), ("Fistula: food in nose, nasal speech", "#ef4444"), ("Branchial sinus: familial, first year", "#f59e0b")])
+    p.append(_t(450, 454, "Draining cyst: pain stops when it perforates. Post-surgical pit: dead space left at closure", _WHT, 11) + '</svg>')
+    return "".join(p)
+
+
+REGISTRY.update({
+    "om_m16_host_defense": _svg_m16_defense,
+    "om_m16_spread_anatomy": _svg_m16_spread,
+    "om_m16_diagnosis_principles": _svg_m16_principles,
+    "om_m16_sequelae_imaging": _svg_m16_imaging,
+    "om_m16_apical_periodontitis": _svg_m16_periodontitis,
+    "om_m16_periapical_abscess": _svg_m16_abscess,
+    "om_m16_granuloma": _svg_m16_granuloma,
+    "om_m16_scar_periapical_cyst": _svg_m16_scar,
+    "om_m16_pericoronitis": _svg_m16_pericoronitis,
+    "om_m16_cellulitis": _svg_m16_cellulitis,
+    "om_m16_ludwigs_angina": _svg_m16_ludwig,
+    "om_m16_impetigo_erysipelas": _svg_m16_impetigo,
+    "om_m16_pyostomatitis": _svg_m16_pyo,
+    "om_m16_pulp_polyp_necrosis": _svg_m16_polyp,
+    "om_m16_pulp_calcifications": _svg_m16_stones,
+    "om_m16_osteomyelitis_pathogenesis": _svg_m16_om_path,
+    "om_m16_osteomyelitis_clinical": _svg_m16_om_clin,
+    "om_m16_osteomyelitis_management": _svg_m16_om_mgmt,
+    "om_m16_sclerosing_osteomyelitis": _svg_m16_sclerosing,
+    "om_m16_garre_infantile": _svg_m16_garre,
+    "om_m16_specific_osteomyelitis": _svg_m16_specific,
+    "om_m16_spaces_maxillary": _svg_m16_sp_max,
+    "om_m16_spaces_mandibular": _svg_m16_sp_man,
+    "om_m16_spaces_masticator_pharyngeal": _svg_m16_sp_phar,
+    "om_m16_space_management": _svg_m16_sp_mgmt,
+    "om_m16_intracranial_orbit": _svg_m16_cst,
+    "om_m16_mediastinitis_septicemia_nf": _svg_m16_media,
+    "om_m16_focal_infection": _svg_m16_focal,
+    "om_m16_pits_fistulae": _svg_m16_pits,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m16_host_defense": {"title": "A Weighing Balance", "analogy": "Number and virulence of microbes sit on one pan, host resistance on the other. Take weight off the host pan (diabetes, steroids, malnutrition) and even a few microbes tip it."},
+    "om_m16_spread_anatomy": {"title": "Water Behind a Wall", "analogy": "Pus is water behind a wall. It leaks at the thinnest brick (thin cortical plate), and the muscle outside is a shelf: water above the shelf runs one way, water below it runs the other."},
+    "om_m16_diagnosis_principles": {"title": "Fire Brigade Order", "analogy": "First keep the exit open (airway), check how big the fire is (vital signs), bring water (fluids), spray early without waiting for the inquiry report (empiric antibiotic), then break the wall to let the smoke out (drainage)."},
+    "om_m16_sequelae_imaging": {"title": "Damp in a Wall", "analogy": "A leaking pipe shows no stain on day one. First the paint line lifts (ligament space), then the plaster edge goes (lamina dura), then a hole appears (bone loss). A slow old leak is walled around with cement (sclerosis)."},
+    "om_m16_apical_periodontitis": {"title": "Phoenix from the Ashes", "analogy": "The old lesion lay like cold ash at the root tip. A gust of new bacteria sets it alight, and the phoenix rises: old bone loss on the film, fresh fire in the patient."},
+    "om_m16_periapical_abscess": {"title": "Pressure Cooker", "analogy": "Pus under pressure in unyielding bone is a sealed cooker, so pain is worst before swelling. When the valve opens (the sinus), the whistle stops and the pain drops."},
+    "om_m16_granuloma": {"title": "A Security Cordon", "analogy": "The apex keeps leaking toxins, so the body posts guards around it. The cordon of granulation tissue does not stop the leak; it only holds the crowd. Seal the leak (root canal) and the guards go home."},
+    "om_m16_scar_periapical_cyst": {"title": "A Healed Cut", "analogy": "Bone usually heals like new skin. Sometimes the cut heals as a scar: strong and harmless, but it still looks different. On the film the scar is dark because fibrous tissue has no calcium."},
+    "om_m16_pericoronitis": {"title": "Food Under a Carpet", "analogy": "The operculum is a loose carpet edge. Crumbs and germs collect beneath, and the upper molar stamps on it at each bite. Lift the carpet, clean below, and stop the stamping."},
+    "om_m16_cellulitis": {"title": "Ink on Wet Tissue Paper", "analogy": "An abscess is ink in a bottle: one place, a wall round it. Cellulitis is ink on wet tissue paper: enzymes dissolve the fibers and the stain runs in all directions with no edge."},
+    "om_m16_ludwigs_angina": {"title": "A Swelling Floor in a Small Room", "analogy": "The tongue lives in a small room. When the floor swells up, the tongue is pushed against the ceiling and the back door, and the back door is the airway."},
+    "om_m16_impetigo_erysipelas": {"title": "Honey and Fire", "analogy": "Impetigo is honey spilt on the skin: golden, sticky, on children. Erysipelas is a grass fire: a sharp raised burning edge that marches outward with fever."},
+    "om_m16_pyostomatitis": {"title": "The Mouth as a Window", "analogy": "The bowel is a closed room; the mouth is its window. Smoke at the window (pustules and folds) is put out by treating the fire in the room."},
+    "om_m16_pulp_polyp_necrosis": {"title": "A Plant Through a Crack", "analogy": "Give a young, well-watered root an open skylight and it grows out through it: that is the pulp polyp. Cut off the water and it dies and goes brown: that is necrosis."},
+    "om_m16_pulp_calcifications": {"title": "Pearls and Sand", "analogy": "A false denticle is a pearl, laid down in layers around a speck. Diffuse calcification is sand settled in streaks along the pipes."},
+    "om_m16_osteomyelitis_pathogenesis": {"title": "A Siege", "analogy": "Pus is the besieging army. It cuts the supply roads (vessels inside), then the outer road (periosteum). The starved district dies (sequestrum), a new wall is built around it (involucrum), and rubbish is thrown out through the gates (cloacae)."},
+    "om_m16_osteomyelitis_clinical": {"title": "Moths in a Blanket", "analogy": "At first the blanket looks whole though moths are inside. After ten days thin patches show, then ragged holes with islands of good cloth between them, and here and there a loose stiff scrap: the sequestrum."},
+    "om_m16_osteomyelitis_management": {"title": "Clearing a Collapsed House", "analogy": "Drain the flood, carry out broken furniture (sequestrectomy), trim the jagged walls so you can see in (saucerization), take the dead front wall off (decortication), and only if nothing stands, pull it down and rebuild (resection)."},
+    "om_m16_sclerosing_osteomyelitis": {"title": "Building a Wall Against a Drip", "analogy": "A slow, weak drip makes the owner thicken the wall just there: condensing osteitis. A drip along the whole corridor thickens the whole wall: diffuse sclerosing. A wall built thick for no leak at all: osteosclerosis."},
+    "om_m16_garre_infantile": {"title": "Layers of an Onion", "analogy": "A mild irritant tickles the periosteum. Each time it lays down one more thin shell of bone, and the shells stack up like an onion."},
+    "om_m16_specific_osteomyelitis": {"title": "A Desert Field", "analogy": "Irradiated bone is a field whose canals have dried up. It looks intact, but one wound (an extraction) and one weed (infection) and nothing grows back."},
+    "om_m16_spaces_maxillary": {"title": "Rooms of a House", "analogy": "The fascia are curtains hung flat against each other. No room exists until something pushes them apart. Pus is the uninvited guest that opens one room after another through the doors between them."},
+    "om_m16_spaces_mandibular": {"title": "Upstairs and Downstairs", "analogy": "The mylohyoid is the floor between two storeys. Sublingual is upstairs, submandibular downstairs, and submental is the porch in front."},
+    "om_m16_spaces_masticator_pharyngeal": {"title": "The Lift Shaft", "analogy": "The lateral pharyngeal space is a lift lobby and the retropharyngeal space the lift shaft: from there infection rides from the skull base down to the chest. That is why it is called the danger space."},
+    "om_m16_space_management": {"title": "Draining a Tank", "analogy": "You open the tap at the bottom of the tank, not at the top where it bulges. And you part the pipes with a blunt rod; you never saw through them."},
+    "om_m16_intracranial_orbit": {"title": "The Back Stairs to the Brain", "analogy": "The face veins and pterygoid plexus are back stairs leading up to a small room beside the pituitary. Five nerves and an artery pass through that room; when it clots, the eye tells you first."},
+    "om_m16_mediastinitis_septicemia_nf": {"title": "Fire Under the Carpet", "analogy": "Necrotizing fasciitis burns along the underlay (fascia) while the carpet (skin) still looks fair. By the time the carpet turns grey, the underlay is gone."},
+    "om_m16_focal_infection": {"title": "Seeds from One Weed", "analogy": "The focus is the weed in the corner. Focal infection is its seeds, or its poison, blown to distant beds: joints, heart valves, eyes, skin."},
+    "om_m16_pits_fistulae": {"title": "Holes in a Wall", "analogy": "Some are planned windows (fovea palatini), some were never bricked up (patent duct, branchial sinus), and some were broken through by a leak (abscess, cyst, fistula)."},
+})
+
+FLASHCARDS.update({
+    "om_m16_host_defense": [{"q": "Which three factors interact in infection?", "a": "Host, environment and microbes (TOM p434)."}, {"q": "What are the three major host defenses?", "a": "Local, cellular and humoral defense (TOM p434)."}, {"q": "Which two weapons do microbes use?", "a": "Virulence and number (TOM p434)."}, {"q": "Which cells fight viruses?", "a": "T lymphocytes (TOM p434)."}, {"q": "What is exaltation?", "a": "Enhancement of virulence (TOM p435)."}],
+    "om_m16_spread_anatomy": [{"q": "Which muscle decides spread from an upper canine?", "a": "Levator anguli oris (TOM p435)."}, {"q": "Which muscle decides spread from lower incisors?", "a": "Mentalis (TOM p436)."}, {"q": "How many sites are possible for the lower second molar?", "a": "Four (TOM p436)."}, {"q": "Vertical lower third molar infects which space?", "a": "Submandibular space (TOM p436)."}, {"q": "What is the path of least resistance in bone?", "a": "Along the medullary spaces (TOM p436)."}],
+    "om_m16_diagnosis_principles": [{"q": "Which sign of infection is most universal?", "a": "Pain (TOM p437)."}, {"q": "What is the first step in management?", "a": "Proper assessment of the airway (TOM p437)."}, {"q": "Which temperature causes concern?", "a": "More than 103 degrees Fahrenheit (TOM p437)."}, {"q": "Which empirical antibiotic is given?", "a": "Penicillin (TOM p438)."}, {"q": "What is given in penicillin allergy?", "a": "Erythromycin (TOM p438)."}],
+    "om_m16_sequelae_imaging": [{"q": "How much bone loss is needed for a radiographic change?", "a": "30 to 60 percent (TOM p438)."}, {"q": "What is the earliest radiographic sign of periapical inflammation?", "a": "Widening of the periodontal ligament space, or no change at all (DMR p483)."}, {"q": "Which rests form the radicular cyst?", "a": "Epithelial rests of Malassez (TOM p438)."}, {"q": "Which imaging is chief in head and neck infection?", "a": "Contrast enhanced helical CT (DMR p483)."}, {"q": "Does pus enhance with contrast?", "a": "No, only the abscess wall enhances (DMR p484)."}],
+    "om_m16_apical_periodontitis": [{"q": "Why does the tooth feel high?", "a": "Apical edema elevates it in the socket (TOM p443)."}, {"q": "What is the only radiographic sign?", "a": "Widening of the periodontal ligament space (TOM p443)."}, {"q": "What is a phoenix abscess?", "a": "Acute exacerbation of a chronic periapical lesion (TOM p443)."}, {"q": "How does phoenix abscess look on the radiograph?", "a": "Same as chronic periapical infection (TOM p443)."}, {"q": "What is the radiographic mark of chronicity?", "a": "A band of sclerotic trabeculae (DMR p489)."}],
+    "om_m16_periapical_abscess": [{"q": "What does coagulase do?", "a": "It causes fibrin deposition and inhibits phagocytosis (TOM p439)."}, {"q": "What do ice and heat do to the pain?", "a": "Ice relieves it and heat intensifies it (TOM p439)."}, {"q": "What does a sudden fall in pain mean?", "a": "Formation of a sinus (TOM p440)."}, {"q": "What is a parulis?", "a": "A mass of inflamed granulation tissue at the opening of a sinus (TOM p440)."}, {"q": "What is used to irrigate the drain?", "a": "A 1:1 mix of 3 percent hydrogen peroxide and normal saline (TOM p442)."}],
+    "om_m16_granuloma": [{"q": "What is the commonest pathologic radiolucency in dentistry?", "a": "Periapical granuloma (TOM p451)."}, {"q": "Which immunoglobulin is raised?", "a": "IgG (TOM p451)."}, {"q": "What is the usual size?", "a": "Less than 1.5 cm (TOM p451; DMR p491)."}, {"q": "How does early cementoma differ?", "a": "The tooth is vital (TOM p452)."}, {"q": "What is the treatment of choice?", "a": "Root canal therapy (TOM p452)."}],
+    "om_m16_scar_periapical_cyst": [{"q": "What is a periapical scar?", "a": "Dense fibrous tissue at the apex of a pulpless tooth, a possible end point of healing (TOM p452)."}, {"q": "Where is it commonest?", "a": "Anterior maxilla (TOM p452)."}, {"q": "What is the treatment of a scar?", "a": "None (TOM p452; DMR p493)."}, {"q": "What is the size range of periapical cyst?", "a": "More than 1.5 cm and less than 3 cm (DMR p493)."}, {"q": "Its border is continuous with what?", "a": "The lamina dura of the associated teeth (DMR p493)."}],
+    "om_m16_pericoronitis": [{"q": "Which tooth is most often affected?", "a": "Mandibular third molar (TOM p444)."}, {"q": "What is the shape of bone loss?", "a": "Semilunar (TOM p444)."}, {"q": "Which drug and dose is commonly used?", "a": "Phenoxymethylpenicillin 250 mg four times daily (TOM p445)."}, {"q": "When is the third molar extracted?", "a": "When symptoms become subacute (TOM p445)."}, {"q": "What is folliculitis?", "a": "Infection of a successor's follicle from a chronic periapical abscess of its primary predecessor (DMR p509)."}],
+    "om_m16_cellulitis": [{"q": "What is another name for cellulitis?", "a": "Phlegmon (TOM p445)."}, {"q": "Which enzymes help it spread?", "a": "Streptokinase and hyaluronidase (TOM p445)."}, {"q": "Which muscle decides upper or lower face swelling?", "a": "Buccinator (TOM p445)."}, {"q": "What is pathognomonic of superficial pus?", "a": "A superficial erythematous spot (TOM p446)."}, {"q": "Give the dose of cephalexin.", "a": "500 mg orally every 6 hours (TOM p446)."}],
+    "om_m16_ludwigs_angina": [{"q": "Which spaces are involved?", "a": "Submandibular, sublingual and submental, bilaterally (TOM p447)."}, {"q": "Which teeth are commonly responsible?", "a": "Mandibular second and third molars (TOM p447)."}, {"q": "What is woody tongue?", "a": "Elevated, posteriorly enlarged, protruding tongue from sublingual involvement (TOM p447)."}, {"q": "What is bull neck?", "a": "Enlarged tender neck above the hyoid from submandibular involvement (TOM p447)."}, {"q": "What is the first step of treatment?", "a": "Maintenance of the airway (TOM p448)."}],
+    "om_m16_impetigo_erysipelas": [{"q": "Which organism causes impetigo?", "a": "Streptococcus pyogenes (TOM p448)."}, {"q": "What is the characteristic appearance of impetigo?", "a": "Stuck on pustular vesicles that form golden yellow crusts (TOM p448)."}, {"q": "What is the topical treatment of choice?", "a": "Mupirocin 2 percent ointment, 3 times daily for 3-5 days (TOM p448)."}, {"q": "What is Saint Anthony's fire?", "a": "Erysipelas (TOM p449)."}, {"q": "Describe the margin of erysipelas.", "a": "Elevated, edematous, sharp border with irregular outline (TOM p449)."}],
+    "om_m16_pyostomatitis": [{"q": "Pyostomatitis vegetans is the oral sign of which disease?", "a": "Inflammatory bowel disease (TOM p449)."}, {"q": "Which oral site is spared?", "a": "The tongue (TOM p449)."}, {"q": "What are snail track ulcers?", "a": "Ulcers left by ruptured pustules, which may join into larger areas of necrosis (TOM p449)."}, {"q": "What must be treated first?", "a": "The underlying gastrointestinal disease (TOM p450)."}, {"q": "Which drug controls relapse?", "a": "Dapsone (TOM p450)."}],
+    "om_m16_pulp_polyp_necrosis": [{"q": "What is another name for pulp polyp?", "a": "Pulpitis aperta or chronic hyperplastic pulpitis (TOM p450)."}, {"q": "Which teeth are commonly affected?", "a": "Deciduous molars and first permanent molars (TOM p450)."}, {"q": "How is it distinguished from gingival tissue?", "a": "By tracing the stalk to the pulp chamber (TOM p450)."}, {"q": "What is the first sign of a dead pulp?", "a": "Discoloration of the tooth (TOM p474)."}, {"q": "Which pain history suggests necrosis?", "a": "Severe pain for minutes to hours, then complete sudden cessation (TOM p474)."}],
+    "om_m16_pulp_calcifications": [{"q": "What are the two groups of pulp calcification?", "a": "Discrete pulp stones and diffuse calcification (TOM p474)."}, {"q": "How does a true denticle differ from a false one?", "a": "It has dentinal tubules (TOM p474)."}, {"q": "What is an interstitial denticle?", "a": "One in apposition with the wall and surrounded by secondary dentin (TOM p474)."}, {"q": "Why is caries not the accepted cause?", "a": "Calcifications are found in unerupted teeth (TOM p474)."}, {"q": "What treatment is needed?", "a": "None (TOM p475)."}],
+    "om_m16_osteomyelitis_pathogenesis": [{"q": "What is the critical factor in its pathogenesis?", "a": "Compromised blood supply (TOM p453)."}, {"q": "What is a sequestrum?", "a": "A small avascular piece of necrotic bone that harbors microorganisms (TOM p453)."}, {"q": "What is an involucrum?", "a": "The shell of new bone around necrotic bone (TOM p453, p458)."}, {"q": "What are cloacae?", "a": "Holes in the involucrum through which pus escapes (TOM p453)."}, {"q": "Why is the mandible affected more?", "a": "Dense cortical plate, less vascularity and more damaging extractions (TOM p454)."}],
+    "om_m16_osteomyelitis_clinical": [{"q": "What is absent in early acute osteomyelitis?", "a": "Swelling, tooth mobility and fistula (TOM p454)."}, {"q": "When do the teeth become loose?", "a": "Within 10 to 14 days (TOM p454)."}, {"q": "When do radiographic changes appear?", "a": "About 10 days after onset (TOM p455)."}, {"q": "What causes the moth eaten appearance?", "a": "Enlarged medullary spaces and widened Volkmann's canals separated by islands of normal bone (TOM p456)."}, {"q": "Why is a sequestrum radiodense?", "a": "Earlier sclerosis, calcium absorption by dead bone, and demineralization of the bone around it (TOM p456)."}],
+    "om_m16_osteomyelitis_management": [{"q": "What is Regimen I?", "a": "Aqueous penicillin 2 million units IV 4 hourly plus oxacillin 1 g IV 4 hourly (TOM p457)."}, {"q": "What is the first alternative in penicillin allergy?", "a": "Clindamycin 600 mg every 6 hours, then 450 mg orally every 4 hours (TOM p457)."}, {"q": "What is saucerization?", "a": "Excision of the margins of necrotic bone (TOM p458)."}, {"q": "What is decortication?", "a": "Removal of infected cortical plates 1-2 cm beyond the area of involvement (TOM p458)."}, {"q": "What is the oxygen tension in osteomyelitis?", "a": "10-20 mm Hg against 40-45 in normal bone (TOM p458)."}],
+    "om_m16_sclerosing_osteomyelitis": [{"q": "What is condensing osteitis?", "a": "Circumscribed proliferation of periapical bone from mild, long standing irritation (TOM p459)."}, {"q": "Which tooth is commonly affected?", "a": "Mandibular first molar (TOM p459)."}, {"q": "How is hypercementosis distinguished?", "a": "It lies within the lamina dura and ligament space as part of the root (TOM p460)."}, {"q": "Who gets diffuse sclerosing osteomyelitis?", "a": "Older females with an edentulous mandible (TOM p459; DMR p503)."}, {"q": "What is osteosclerosis?", "a": "Dense bone near healthy vital teeth without symptoms, a response to stress (DMR p495)."}],
+    "om_m16_garre_infantile": [{"q": "Who described Garre's osteomyelitis?", "a": "Carl Garre in 1893 (TOM p460)."}, {"q": "What is the commonest jaw site?", "a": "Inferior border of the mandible in the first molar region (TOM p461)."}, {"q": "What is the classic radiographic sign?", "a": "Onion skin appearance (TOM p461)."}, {"q": "How does Ewing's sarcoma differ?", "a": "Rapid growth, sun ray appearance and lip paresthesia (TOM p461)."}, {"q": "Which jaw is affected in infantile osteomyelitis?", "a": "The maxilla (TOM p459)."}],
+    "om_m16_specific_osteomyelitis": [{"q": "What is lumpy jaw?", "a": "Actinomycosis with dense bone and scarred soft tissue (TOM p461)."}, {"q": "What are sulphur granules?", "a": "Colonies of bacteria in the discharge of actinomycosis (DMR p505)."}, {"q": "What radiation dose leads to osteoradionecrosis?", "a": "40 to 80 Gy (TOM p462; DMR p505)."}, {"q": "What is the triad of osteoradionecrosis?", "a": "Radiation, trauma and infection (DMR p506)."}, {"q": "Expand SAPHO.", "a": "Synovitis, acne, pustulosis, hyperostosis and osteitis (TOM p463)."}],
+    "om_m16_spaces_maxillary": [{"q": "Name the primary maxillary spaces.", "a": "Canine, buccal, infratemporal and parotid (TOM p463)."}, {"q": "What is the sign of canine space infection?", "a": "Obliteration of the nasolabial fold (TOM p463)."}, {"q": "What are the contents of the buccal space?", "a": "Buccal fat pad, Stensen's duct, anterior facial artery, transverse facial artery and vein (TOM p464)."}, {"q": "Which sign points to the parotid space?", "a": "Eversion of the ear lobule without trismus (TOM p464)."}, {"q": "How does infratemporal infection reach the cavernous sinus?", "a": "By the pterygoid plexus, inferior orbital fissure, inferior ophthalmic vein and superior orbital fissure (TOM p465)."}],
+    "om_m16_spaces_mandibular": [{"q": "Which muscle separates the sublingual and submandibular spaces?", "a": "Mylohyoid (TOM p466-467)."}, {"q": "Where is the submental space?", "a": "Midline, between the symphysis menti and hyoid bone (TOM p466)."}, {"q": "Which teeth infect the submandibular space?", "a": "Mandibular second and third molars (TOM p466)."}, {"q": "What forms the roof of the sublingual space?", "a": "Mucous membrane of the floor of the mouth (TOM p467)."}, {"q": "What is the late sign of sublingual infection?", "a": "Elevation of the tongue (TOM p467)."}],
+    "om_m16_spaces_masticator_pharyngeal": [{"q": "How far can the mouth open in submasseteric infection?", "a": "Only about half a centimeter (TOM p467)."}, {"q": "How is it told from lateral pharyngeal infection?", "a": "The lateral pharyngeal wall behind the tonsil is not swollen (TOM p467)."}, {"q": "What gives a dumb-bell swelling?", "a": "Temporal with buccal space infection, with no swelling over the zygomatic arch (TOM p468)."}, {"q": "What is the external sign of pterygomandibular infection?", "a": "None; half of the soft palate bulges intraorally (TOM p468)."}, {"q": "What is the shape of the lateral pharyngeal space?", "a": "An inverted cone with the base at the skull and apex at the hyoid (TOM p468)."}],
+    "om_m16_space_management": [{"q": "Why must pus be evacuated?", "a": "To stop burrowing and avoid airway embarrassment or erosion of major vessels (TOM p469)."}, {"q": "Where should the incision be placed?", "a": "In the most dependent part, on healthy skin or mucosa (TOM p469)."}, {"q": "Which instrument is used for blunt dissection?", "a": "Sinus forceps (TOM p469)."}, {"q": "Why should the beaks not be closed inside?", "a": "They may crush a vital structure (TOM p469)."}, {"q": "What supportive care is given?", "a": "Hydration, nutrition and treatment of pre-existing disease (TOM p469)."}],
+    "om_m16_intracranial_orbit": [{"q": "What is the commonest neurologic complication of oral infection?", "a": "Bacterial meningitis (TOM p469)."}, {"q": "Describe Kernig's sign.", "a": "Restricted knee movement when the hips are flexed (TOM p470)."}, {"q": "What is the treatment of choice for brain abscess?", "a": "Catheter drainage through a bur hole (TOM p470)."}, {"q": "Which nerves lie in the lateral wall of the cavernous sinus?", "a": "Oculomotor, trochlear, ophthalmic and maxillary (TOM p470)."}, {"q": "Which nerves are paralyzed in cavernous sinus thrombosis?", "a": "III, IV and VI (TOM p471)."}],
+    "om_m16_mediastinitis_septicemia_nf": [{"q": "What is DNM?", "a": "Descending necrotizing mediastinitis, a complication of odontogenic infection (TOM p472)."}, {"q": "Which path leads infection to the mediastinum?", "a": "Lateral pharyngeal space, then the visceral space (TOM p472)."}, {"q": "How does bacteremia differ from septicemia?", "a": "Septicemia has overwhelming proliferation and toxins; bacteremia is only circulating bacteria (TOM p472)."}, {"q": "What is warm shock?", "a": "Hyperdynamic shock with dry warm skin and normal cardiac output (TOM p472)."}, {"q": "Who first recognized necrotizing fasciitis?", "a": "Meleney in 1924 (TOM p472)."}],
+    "om_m16_focal_infection": [{"q": "Define focus of infection.", "a": "A circumscribed area infected with exogenous pathogens, usually near a mucous or cutaneous surface (TOM p475)."}, {"q": "Define focal infection.", "a": "Metastasis from a focus of organisms or their products capable of injuring tissue (TOM p475)."}, {"q": "Name the three oral foci.", "a": "Infected periapical lesions, infected root canals and periodontal disease (TOM p475)."}, {"q": "Which heart disease is related to oral foci?", "a": "Subacute bacterial endocarditis (TOM p476)."}, {"q": "Which organ disease has little relation to oral foci?", "a": "Renal disease (TOM p476)."}],
+    "om_m16_pits_fistulae": [{"q": "What are the foveae palatini?", "a": "Two indentations formed by coalescence of mucous gland ducts near the midline of the palate (TOM p476)."}, {"q": "What are the complaints in oronasal fistula?", "a": "Food passing into the nose and nasal speech (TOM p476)."}, {"q": "Where does a patent nasopalatine duct open?", "a": "On each side of the palatine papilla (TOM p476)."}, {"q": "Where does the second branchial sinus open?", "a": "Near the anterior border of sternocleidomastoid in the lower neck (TOM p476)."}, {"q": "What is a pustule?", "a": "A small superficial elevation filled with pus (TOM p476)."}],
 })

@@ -827,3 +827,49 @@ PAIRS.extend([
         ["Superficial", "Bright, exact, proportional", "Site and origin identical"],
         ["Deep", "Dull, diffuse, not proportional", "Referred pain and secondary hyperalgesia"]]},
 ])
+
+# ---- TOM Chapter 16 with DMR Chapter 24 (infections of oral cavity)
+PRESETS.update({
+    "om_m16_spread_anatomy": {"title": "Which Space Will the Tooth Infect?", "types": [
+        {"name": "Upper molar", "badge": "Buccinator", "hemodynamics": "Apex above the attachment", "summary": "Buccal space; below the attachment the pus points in the vestibule (TOM p435-436)."},
+        {"name": "Upper canine", "badge": "Levator anguli oris", "hemodynamics": "Apex above the attachment", "summary": "Canine space infection (TOM p435)."},
+        {"name": "Lower second molar", "badge": "Mylohyoid and buccinator", "hemodynamics": "Four possible exits", "summary": "Sublingual, submandibular, vestibular or buccal (TOM p436)."},
+        {"name": "Lower third molar", "badge": "Position decides", "hemodynamics": "Vertical or horizontal", "summary": "Vertical: submandibular space. Horizontal: pterygomandibular space (TOM p436)."},
+    ]},
+    "om_m16_periapical_abscess": {"title": "Abscess at the Root Tip", "types": [
+        {"name": "Acute", "badge": "Severe throbbing pain", "hemodynamics": "Pus confined in bone", "summary": "Ice relieves, heat intensifies; ligament space widened only (TOM p439-440)."},
+        {"name": "Sinus formed", "badge": "Pain falls suddenly", "hemodynamics": "Pus has an exit", "summary": "Parulis at the opening of the sinus (TOM p440)."},
+        {"name": "Phoenix", "badge": "Acute on chronic", "hemodynamics": "Old lesion flares", "summary": "No response to vitality tests; radiograph looks chronic (TOM p443)."},
+    ]},
+    "om_m16_osteomyelitis_pathogenesis": {"title": "Stages of Osteomyelitis", "types": [
+        {"name": "Acute, late", "badge": "Lip paresthesia", "hemodynamics": "Pressure rises, vessels collapse", "summary": "Compromised blood supply is the critical factor (TOM p453-454)."},
+        {"name": "Osteonecrotic", "badge": "Pain diminished", "hemodynamics": "Bone has died", "summary": "Pus escapes and sequestra form (TOM p454)."},
+        {"name": "Repair", "badge": "Involucrum", "hemodynamics": "New bone round dead bone", "summary": "Pus leaves by cloacae in the involucrum (TOM p453)."},
+    ]},
+    "om_m16_sclerosing_osteomyelitis": {"title": "Dense Bone Near a Root", "types": [
+        {"name": "Condensing osteitis", "badge": "Non-vital first molar", "hemodynamics": "Low toxicity, long standing", "summary": "Before 20 years; endodontic treatment or extraction (TOM p459-460)."},
+        {"name": "Diffuse sclerosing", "badge": "Edentulous older woman", "hemodynamics": "Reaction to low grade infection", "summary": "Mosaic pattern of bone on biopsy (TOM p459)."},
+        {"name": "Osteosclerosis", "badge": "Healthy vital teeth", "hemodynamics": "No infection", "summary": "2 mm to 2 cm, no symptoms (DMR p495)."},
+    ]},
+    "om_m16_spaces_masticator_pharyngeal": {"title": "Trismus: Which Space?", "types": [
+        {"name": "Submasseteric", "badge": "Half a centimeter opening", "hemodynamics": "Masseter irritated", "summary": "Lateral pharyngeal wall behind the tonsil is not swollen (TOM p467)."},
+        {"name": "Pterygomandibular", "badge": "No external swelling", "hemodynamics": "Between ramus and medial pterygoid", "summary": "Half of the soft palate bulges (TOM p468)."},
+        {"name": "Lateral pharyngeal", "badge": "Septicemia, bleeding", "hemodynamics": "Cone from skull to hyoid", "summary": "Jugular thrombosis and internal carotid erosion (TOM p468)."},
+        {"name": "Retropharyngeal", "badge": "Child under 5", "hemodynamics": "Danger space", "summary": "Unilateral bulge, widened space on the radiograph (TOM p469)."},
+    ]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m16_ludwig", "title": "Tongue Against the Palate", "clue": "Adult with a carious lower third molar, board-like swelling under both sides of the jaw, open mouth and difficult breathing.", "diagnosis": "Ludwig's angina.", "viva_pearl": "Secure the airway first (TOM p448)."},
+    {"id": "spot_m16_garre", "title": "Onion Skin at the Lower Border", "clue": "Child with a painless bony hard swelling below a carious lower first molar; layers of new bone on the occlusal film.", "diagnosis": "Garre's osteomyelitis.", "viva_pearl": "Endodontic therapy or extraction of the tooth (TOM p460-461)."},
+    {"id": "spot_m16_sequestrum", "title": "White Island in a Moth Eaten Jaw", "clue": "Long standing discharging fistula; a dense opaque fragment lies in a radiolucent area.", "diagnosis": "Chronic suppurative osteomyelitis with sequestrum.", "viva_pearl": "CT is best for sequestra (TOM p456)."},
+    {"id": "spot_m16_cst", "title": "Proptosis After an Upper Tooth Infection", "clue": "Spiking fever, chemosis and paralysis of eye movements; the second eye is now swelling.", "diagnosis": "Cavernous sinus thrombosis.", "viva_pearl": "The other eye is reached through the intercavernous sinus (TOM p471)."},
+    {"id": "spot_m16_actino", "title": "Lumpy Jaw With Yellow Grains", "clue": "Purplish indurated swelling near the angle with several sinuses discharging granules.", "diagnosis": "Actinomycosis.", "viva_pearl": "Penicillin 10 to 20 million units for 3 to 4 months (DMR p505)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m16_gran_cyst", "title": "Periapical Granuloma versus Periapical Cyst (TOM p451-452; DMR p491-494)", "table": [["Periapical granuloma", "Less than 1.5 cm", "Root canal therapy"], ["Periapical cyst", "1.5 to 3 cm, border joins lamina dura", "Root canal, or extraction with enucleation"]]},
+    {"id": "comp_m16_cell_absc", "title": "Cellulitis versus Abscess (TOM p436-446)", "table": [["Cellulitis", "Firm to hard, diffuse, no pus localized", "Antibiotics"], ["Abscess", "Localized pus, fluctuant", "Incision and drainage"]]},
+    {"id": "comp_m16_seq_inv", "title": "Sequestrum versus Involucrum (TOM p453, p458)", "table": [["Sequestrum", "Dead avascular bone, harbors organisms", "Remove it"], ["Involucrum", "New bone around dead bone", "If inadequate, resection is considered"]]},
+    {"id": "comp_m16_garre_ewing", "title": "Garre's Osteomyelitis versus Ewing's Sarcoma (TOM p460-461)", "table": [["Garre's osteomyelitis", "Carious molar, onion skin", "Endodontics or extraction"], ["Ewing's sarcoma", "Rapid growth, sun ray, lip paresthesia", "Refer for biopsy (extra, not in the source)"]]},
+])

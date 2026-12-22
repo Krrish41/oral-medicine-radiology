@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14 and 15.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15 and 16 (with DMR Chapter 24).
 """
 
 CHAPTERS = [
@@ -452,6 +452,38 @@ CHAPTERS = [
 | **Burning mouth syndrome** | 5.1 percent; over 50 | Normal mucosa; worst in the evening (TOM p427) |
 | **Analgesics** | Aspirin 650 mg; ibuprofen 200 or 400-600 mg | Codeine 60-90 mg for moderate pain (TOM p429) |
 | **TENS; electro-acupuncture** | 50-100 Hz; 2 Hz | Without opioids; with opioids (TOM p430-431) |"""
+            },
+            {
+                "title": "22. Oral Medicine Chapter 16: Infections of Oral Cavity",
+                "content": """| Item | Value | Highest-Yield Note |
+|---|---|---|
+| **Host defenses** | Local, humoral, cellular | PMN responds first, about one week; T cells for viruses (TOM p434) |
+| **Bone loss before a radiographic change** | 30-60 percent | Earliest sign: widened ligament space or nothing (TOM p438; DMR p483) |
+| **Upper molar, canine** | Buccinator; levator anguli oris | Apex above the attachment: buccal, canine space (TOM p435-436) |
+| **Lower second molar** | Four possible sites | Mylohyoid and buccinator decide (TOM p436) |
+| **Airway first; fever** | Over 103 F: culture and chest film | Penicillin, or erythromycin in allergy (TOM p437-438) |
+| **Phoenix abscess** | Acute attack in a chronic lesion | Non-vital; the film looks chronic (TOM p443) |
+| **Acute periapical abscess** | Ice relieves, heat worsens; 99-100 F | Amoxicillin 250-500 mg 8 hourly (TOM p439-442) |
+| **Parulis** | Granulation tissue at a sinus opening | Pain drops when the sinus forms (TOM p440) |
+| **Periapical granuloma** | Under 1.5 cm; IgG raised | Commonest pathologic radiolucency (TOM p451) |
+| **Periapical cyst** | Over 1.5, under 3 cm | Border runs into the lamina dura (DMR p493) |
+| **Pericoronitis** | Phenoxymethylpenicillin 250 mg four times daily | Semilunar bone loss; take out the upper third molar (TOM p444-445) |
+| **Cellulitis** | Streptokinase, hyaluronidase | Firm to hard, non-suppurative (TOM p445) |
+| **Ludwig's angina** | Submandibular, sublingual, submental; bilateral | Airway, incision, penicillin G with metronidazole (TOM p446-448) |
+| **Impetigo; erysipelas** | Mupirocin 2 percent; penicillin G 2-4 million units | Golden yellow crust; sharp raised edge (TOM p448-449) |
+| **Pyostomatitis vegetans** | Inflammatory bowel disease | Snail track ulcers; tongue spared (TOM p449-450) |
+| **Pulp stones** | True, false; free, attached, interstitial | False is larger and has no tubules (TOM p474) |
+| **Osteomyelitis: critical factor** | Compromised blood supply | Sequestrum dead, involucrum new, cloaca hole (TOM p453) |
+| **Osteomyelitis: timing** | Film 10 days; loose teeth 10-14 days; sequestra 2 weeks | Paresthesia of the lip is early (TOM p454-458) |
+| **Regimen I** | Penicillin 2 million units + oxacillin 1 g IV, 4 hourly | Clindamycin 600 mg 6 hourly in allergy (TOM p457) |
+| **Hyperbaric oxygen** | 100 percent, 1.5-2 hours, 5-6 days a week, 60 treatments | Tension 10-20 against 40-45 mm Hg (TOM p458) |
+| **Condensing osteitis** | Mandibular first molar, before 20 | Endodontics or extraction (TOM p459-460) |
+| **Garre's osteomyelitis** | 1893; onion skin; cortex 2-3 cm | Lower border at the first molar (TOM p460-461) |
+| **Osteoradionecrosis** | 40-80 Gy | Radiation, trauma, infection (TOM p462; DMR p505-506) |
+| **Submasseteric space** | Opening about half a centimeter | Wall behind the tonsil not swollen (TOM p467) |
+| **Danger space** | Retropharyngeal | Children under 5; leads to the mediastinum (TOM p469) |
+| **Cavernous sinus thrombosis** | III, IV, VI; Staphylococcus aureus | Chloramphenicol 1 g IV 6 hourly (TOM p470-471) |
+| **Necrotizing fasciitis** | Meleney 1924; color change in 36 hours | Muscle spared; debridement (TOM p472-473) |"""
             }
         ]
     }
