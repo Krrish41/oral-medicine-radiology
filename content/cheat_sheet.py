@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24) and 17.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17 and 18 (with DMR Chapter 21).
 """
 
 CHAPTERS = [
@@ -511,6 +511,32 @@ CHAPTERS = [
 | **Mercurialism** | Under 2 years; raw beef skin | Sound teeth exfoliate; bruxism (TOM p498) |
 | **Other metals** | Silver slate blue, copper bluish green, zinc bluish gray, chromium orange | Clapton line is copper (TOM p499-500) |
 | **Albinism; vitiligo** | Eye examination; PUVA | Inherited; progressive (TOM p500-501) |"""
+            },
+            {
+                "title": "24. Oral Medicine Chapter 18: Dental Caries (with DMR Chapter 21)",
+                "content": """| Item | Value | Highest-Yield Note |
+|---|---|---|
+| **Critical pH** | 5.5 | Remineralization after 30 minutes (TOM p505) |
+| **Plaque** | 2 x 10^8 bacteria per mg | S. mutans, sticky polysaccharide (TOM p505) |
+| **Theories** | Miller 1889; Gottlieb 1944; Schatz | Acid; proteolysis; proteolysis-chelation (TOM p506) |
+| **Late theories** | Eggers-Lura 1967; Burch and Jackson 1966; Pincus | Sucrose-chelation; autoimmune; sulfatase (TOM p506-507) |
+| **Mount, 1997** | Sites 1-3, sizes 1-4 | Pits; contacts; gingival third (TOM p508) |
+| **Refractive index** | Air 1.0, water 1.33, enamel 1.62 | Dry the tooth to see the white spot (TOM p508) |
+| **FOTI** | 70-90 percent of dentinal lesions | Caries looks dark; no depth (TOM p509) |
+| **Caries meter** | Green, yellow, orange, red | None, enamel, dentin, pulp (TOM p509; DMR p423) |
+| **Ultrasound** | 13.5 MHz | Echo means caries (TOM p510) |
+| **Mineral loss to show** | 20-30 percent (TOM); about 40 percent (DMR) | Lesion is larger clinically (TOM p510; DMR p422, p430) |
+| **Xeroradiography** | Twice D speed; 15 minutes | Selenium plate, edge enhancement (TOM p510) |
+| **Moderate proximal lesion** | 67, 16, 17 percent | Triangle, diffuse, both (TOM p512; DMR p423) |
+| **White spot** | 3 to 4 years | Between contact and free gingival margin (TOM p511-512) |
+| **Occlusal caries** | Gray shadow under the DEJ | Mach band mimics it (TOM p515; DMR p424) |
+| **Root caries** | Buccal, lingual, proximal | Saucer-like crater (TOM p516; DMR p425) |
+| **Recurrent caries** | 16 percent of restored teeth | Tin and zinc: S-shaped opaque zone (TOM p516-517; DMR p429) |
+| **Nursing bottle caries** | Stop at 12-15 months | Upper anteriors, first molars, lower canines (TOM p519) |
+| **Rampant caries** | 10 or more new lesions a year | Lower anteriors (TOM p519-520) |
+| **Arrested caries** | Eburnation of dentin | Occlusal surfaces; sclerotic line (TOM p520) |
+| **Cervical burnout** | Triangular, all teeth | Neck has only dentin (TOM p521; DMR p428) |
+| **Fluoride** | Rinse: caution under 4 years | Water fluoridation most effective (TOM p523) |"""
             }
         ]
     }

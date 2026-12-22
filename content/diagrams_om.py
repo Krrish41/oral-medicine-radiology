@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, analogies and flashcards for Part A (Oral Medicine, TOM Reference).
 Merged into the registries of diagrams_data.py. Zero textbook images, radiographs or Unicode emojis.
-Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27), 14, 15, 16 (with DMR Reference Chapter 24) and 17.
+Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27), 14, 15, 16 (with DMR Reference Chapter 24), 17 and 18 (with DMR Reference Chapter 21).
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -5351,4 +5351,333 @@ FLASHCARDS.update({
     "om_m17_mercurialism": [{"q": "Give synonyms of mercurialism.", "a": "Pink disease, Swift's disease, dermatopolyneuritis and acrodynia (TOM p498)."}, {"q": "Name medicinal sources of mercury.", "a": "Teething powder, cathartics and anthelmintics (TOM p498)."}, {"q": "Why do sound teeth exfoliate?", "a": "Marked periostitis loosens them (TOM p498)."}, {"q": "What happens to nails and hair?", "a": "Nails are shed and there is alopecia (TOM p498)."}, {"q": "What reduces salivary flow?", "a": "Atropine or belladonna (TOM p499)."}],
     "om_m17_silver_arsenic_gold": [{"q": "What is argyria?", "a": "Pigmentation from chronic exposure to silver compounds (TOM p499)."}, {"q": "Which nails sign occurs in argyria?", "a": "Deeply pigmented nail-beds (TOM p499)."}, {"q": "Tongue change after arsenic for syphilis?", "a": "Dorsal hyperkeratosis (TOM p499)."}, {"q": "Commonest complaint in gold poisoning?", "a": "Dermatitis on the skin and stomatitis in the mouth (TOM p499-500)."}, {"q": "What does chromic acid do to the nose?", "a": "Ulcerates and perforates the septum (TOM p500)."}],
     "om_m17_hypopigmentation_evaluation": [{"q": "What is albinism?", "a": "A group of inherited conditions with little or no pigment in eyes, skin or hair (TOM p500)."}, {"q": "Main test for albinism?", "a": "An eye examination (TOM p500)."}, {"q": "Define vitiligo.", "a": "Progressive symmetric areas of complete pigment loss (TOM p501)."}, {"q": "Treatment of vitiligo?", "a": "Topical glucocorticoids and PUVA therapy (TOM p501)."}, {"q": "Which three tests help in a pigmented lesion?", "a": "Diascopy, radiography and blood tests (TOM p500)."}],
+})
+
+
+# ---------------------------------------------------------------- TOM Chapter 18 (dental caries, with DMR Chapter 21)
+
+_ENA, _DEN, _PUL, _CAR = "#f8fafc", "#d9c08c", "#ef4444", "#451a03"
+
+
+def _crown18(cx, cy, over="", ena=_ENA, den=_DEN):
+    """Crown and neck in section: enamel cap, dentin, pulp. 'over' is drawn on top."""
+    s = _path(f"M{cx - 34} {cy + 28} Q{cx - 52} {cy} {cx - 41} {cy - 34} Q{cx - 31} {cy - 50} {cx - 18} {cy - 43} L{cx} {cy - 30} L{cx + 18} {cy - 43} Q{cx + 31} {cy - 50} {cx + 41} {cy - 34} Q{cx + 52} {cy} {cx + 34} {cy + 28} Z", "#64748b", 1.2, ena)
+    s += _path(f"M{cx - 26} {cy + 62} L{cx - 33} {cy + 28} Q{cx - 38} {cy + 2} {cx - 28} {cy - 20} Q{cx - 21} {cy - 32} {cx - 12} {cy - 26} L{cx} {cy - 15} L{cx + 12} {cy - 26} Q{cx + 21} {cy - 32} {cx + 28} {cy - 20} Q{cx + 38} {cy + 2} {cx + 33} {cy + 28} L{cx + 26} {cy + 62} Z", "#a16207", 1, den)
+    s += _path(f"M{cx - 7} {cy + 62} L{cx - 10} {cy + 20} Q{cx - 16} {cy + 2} {cx - 9} {cy + 2} L{cx} {cy + 9} L{cx + 9} {cy + 2} Q{cx + 16} {cy + 2} {cx + 10} {cy + 20} L{cx + 7} {cy + 62} Z", "#991b1b", 1, _PUL)
+    return s + over
+
+
+def _tri18(cx, cy, x, y, w, h, col=_CAR):
+    """Triangle with its base at x (height h) and its tip w away, relative to the tooth centre."""
+    return _path(f"M{cx + x} {cy + y - h} L{cx + x + w} {cy + y} L{cx + x} {cy + y + h} Z", col, 1, col)
+
+
+def _svg_m18_path():
+    def ph(cx, cy):
+        s = _line(cx - 80, cy - 56, cx - 80, cy + 48) + _line(cx - 80, cy + 48, cx + 84, cy + 48)
+        s += _path(f"M{cx - 80} {cy + 4} H{cx + 84}", "#ef4444", 1.5, dash="5,4") + _t(cx + 62, cy - 2, "pH 5.5", _RED, 10)
+        s += _path(f"M{cx - 78} {cy - 36} H{cx - 58} Q{cx - 46} {cy + 38} {cx - 26} {cy + 34} Q{cx + 6} {cy + 26} {cx + 24} {cy - 14} Q{cx + 40} {cy - 36} {cx + 82} {cy - 38}", "#38bdf8", 3)
+        return s + _t(cx - 58, cy - 44, "sugar", _YEL, 10) + _t(cx - 14, cy + 20, "loss", _RED, 10) + _t(cx + 44, cy - 46, "repair", _GRN, 10) + _t(cx + 2, cy + 62, "time: recovery begins at 30 minutes", "#cbd5e1", 9)
+
+    def spot(cx, cy):
+        s = f'<rect x="{cx - 84}" y="{cy - 30}" width="168" height="62" fill="{_ENA}"/><rect x="{cx - 84}" y="{cy + 32}" width="168" height="28" fill="{_DEN}"/>'
+        s += _path(f"M{cx - 60} {cy - 30} Q{cx} {cy - 60} {cx + 60} {cy - 30} Z", "#a16207", 1, "#fde68a") + _t(cx, cy - 36, "plaque", "#451a03", 10)
+        s += _path(f"M{cx - 44} {cy - 21} H{cx + 44} L{cx} {cy + 26} Z", "#94a3b8", 1, "#94a3b8")
+        return s + _t(cx, cy - 6, "subsurface loss", "#0f172a", 10) + _t(cx, cy + 50, "dentin", "#451a03", 10) + _t(cx + 60, cy + 24, "enamel", "#334155", 9.5)
+
+    def ions(cx, cy):
+        s = _box(cx - 88, cy - 14, 70, 32, "Tooth", "#f8fafc", 11) + _box(cx + 18, cy - 14, 70, 32, "Saliva", "#38bdf8", 11)
+        s += _path(f"M{cx - 52} {cy - 18} Q{cx} {cy - 58} {cx + 48} {cy - 20}", "#ef4444", 2.5) + _arr(cx + 40, cy - 28, cx + 52, cy - 17, "#ef4444") + _path(f"M{cx + 52} {cy + 22} Q{cx} {cy + 62} {cx - 48} {cy + 24}", "#10b981", 2.5) + _arr(cx - 40, cy + 32, cx - 52, cy + 21, "#10b981")
+        return s + _t(cx, cy - 46, "acid: Ca, PO4 leave", _RED, 10) + _t(cx, cy + 58, "buffer, fluoride: return", _GRN, 10)
+    return _m12("PATHOGENESIS OF DENTAL CARIES (TOM p505)",
+                [("PLAQUE pH", ph, ["Fermentation to lactic, acetic and formic acid"]), ("WHITE SPOT LESION", spot, ["The surface layer stays intact"]), ("BALANCE", ions, ["Net loss after repeated attacks is caries"])],
+                [("2 x 10^8 bacteria per mg of plaque", "#a78bfa"), ("S. mutans: sticky polysaccharide", "#f59e0b"), ("Bicarbonate and ammonia raise pH", "#10b981")],
+                [("Mineral loss before the film shows it: 20-30 percent (TOM p510), about 40 percent (DMR p422)", _YEL)])
+
+
+def _svg_m18_theories():
+    def lane(top, mid, col, extra):
+        def f(cx, cy):
+            s = _box(cx - 88, cy - 62, 176, 28, top, col, 10.5) + _arr(cx, cy - 32, cx, cy - 14, col) + _box(cx - 88, cy - 12, 176, 28, mid, col, 10.5) + _arr(cx, cy + 18, cx, cy + 32, col)
+            return s + f'<rect x="{cx - 88}" y="{cy + 34}" width="176" height="28" fill="{_ENA}"/>' + extra(cx, cy + 34)
+        return f
+
+    def acid(cx, y):
+        return "".join(_path(f"M{cx - 60 + i * 40 - 13} {y} Q{cx - 60 + i * 40} {y + 26} {cx - 60 + i * 40 + 13} {y} Z", "#64748b", 1, "#0b1329") for i in range(4))
+
+    def lam(cx, y):
+        return "".join(_path(f"M{cx - 66 + i * 33} {y} l4 9 l-5 8 l3 11", "#ca8a04", 3.5) for i in range(5))
+
+    def claw(cx, y):
+        return "".join(_oval(cx - 54 + i * 54, y + 15, 6, 6, "#38bdf8", "#0369a1", 1) + _path(f"M{cx - 66 + i * 54} {y + 4} q-4 20 12 21 q16 -1 12 -21", "#16a34a", 3) for i in range(3))
+    return _m12("THREE ROUTES INTO ENAMEL (TOM p506)",
+                [("CHEMOPARASITIC: MILLER", lane("Bacteria + carbohydrate", "Acid", "#ef4444", acid), ["Mineral goes first, then the softened residue"]), ("PROTEOLYTIC: GOTTLIEB", lane("Proteolytic bacteria", "Hydrolytic enzymes", "#eab308", lam), ["Organic pathways go first; yellow pigment"]), ("PROTEOLYSIS-CHELATION: SCHATZ", lane("Keratin breakdown", "Chelates grip calcium", "#10b981", claw), ["Both lost together at neutral or alkaline pH"])],
+                [("Worms: 5000 BC", "#64748b"), ("Humors: Greeks", "#64748b"), ("Vital: 18th century", "#64748b"), ("Chemical: Parmly 1819", "#64748b"), ("Parasitic: Erdl 1843", "#64748b")],
+                [("Sucrose-chelation: Eggers-Lura 1967. Autoimmune: Burch and Jackson 1966. Sulfatase: Pincus", _WHT), ("Generally agreed: the acidogenic theory", _GRN)])
+
+
+def _svg_m18_class():
+    def tooth(cx, cy):
+        o = _oval(cx, cy - 32, 7, 5, _CAR, "none", 0) + _tri18(cx, cy, -45, -10, 12, 7) + _path(f"M{cx + 36} {cy + 22} q-9 5 -3 12 q4 -4 3 -12 Z", _CAR, 1, _CAR) + _path(f"M{cx - 31} {cy + 38} q14 6 3 16 Z", _CAR, 1, _CAR)
+        o += _path(f"M{cx + 18} {cy - 43} L{cx + 13} {cy - 24} H{cx + 27} L{cx + 32} {cy - 46} Z", "#64748b", 1, "#94a3b8") + _path(f"M{cx + 31} {cy - 44} L{cx + 27} {cy - 23}", _CAR, 4)
+        s = _crown18(cx, cy, o)
+        for a, b, c, d, txt, an in [(-3, -38, -70, -58, "Pit and fissure", "end"), (-46, -10, -72, -10, "Proximal", "end"), (-32, 46, -72, 46, "Root", "end"), (30, -42, 70, -52, "Recurrent", "start"), (38, 28, 70, 28, "Cervical", "start")]:
+            s += _line(cx + a, cy + b, cx + c, cy + d) + _t(cx + c + (-4 if an == "end" else 4), cy + d + 4, txt, _YEL, 11, an)
+        return s
+
+    def grid(cx, cy):
+        s = ""
+        for i, (a, b) in enumerate([("Site 1", "Pits, fissures, grooves"), ("Site 2", "Contact areas"), ("Site 3", "Gingival third")]):
+            s += _box(cx - 195, cy - 62 + i * 27, 60, 23, a, "#38bdf8", 11) + _t(cx - 124, cy - 46 + i * 27, b, _WHT, 11, "start")
+        for i, (a, b, r) in enumerate([("1 mild", "just past repair", 4), ("2 moderate", "supports filling", 8), ("3 enlarged", "may fracture", 12), ("4 severe", "mostly destroyed", 16)]):
+            x = cx - 150 + i * 100
+            s += _oval(x, cy + 34, r, r * 0.8, _CAR, "#fbbf24", 1) + _t(x, cy + 60, a, _YEL, 10.5) + _t(x, cy + 74, b, _WHT, 9.5)
+        return s
+    return _m12("CLASSIFICATION OF DENTAL CARIES (TOM p507-508; DMR p423)",
+                [("BY LOCATION", tooth, ["Smooth surface: proximal, buccal, lingual"]), ("MOUNT, 1997: SITE AND SIZE", grid, [""])],
+                [("Tissue: enamel, dentin, cementum", "#a78bfa"), ("Virginity: primary, secondary", "#f59e0b"), ("Progress: rapid, slow, arrested", "#10b981")],
+                [("On the film (DMR p423): incipient, moderate, advanced, severe", _WHT), ("Teeth are most susceptible in the first 2 years after eruption", _YEL)], cap=48)
+
+
+def _svg_m18_clinical():
+    def dry(cx, cy):
+        s = ""
+        for x, lab, op, n, c in [(cx - 46, "wet", 0.25, "1.33 to 1.62", "#38bdf8"), (cx + 46, "dry", 1, "1.0 to 1.62", "#e2e8f0")]:
+            s += _tooth(x, cy - 2, 40, col="#e7dcc0", s=1.7) + f'<ellipse cx="{x - 5}" cy="{cy - 18}" rx="9" ry="6" fill="#ffffff" stroke="#94a3b8" opacity="{op}"/>' + _t(x, cy - 50, lab, c, 11) + _t(x, cy + 60, n, c, 10)
+        return s
+
+    def foti(cam):
+        def f(cx, cy):
+            s = _crown18(cx - 6, cy + 6, _tri18(cx - 6, cy + 6, 46, -8, -26, 11, "#1c1917"))
+            s += f'<rect x="{cx - 92}" y="{cy - 6}" width="36" height="10" rx="4" fill="#64748b"/>' + "".join(_path(f"M{cx - 54} {cy - 1} L{cx - 14} {cy - 20 + i * 18}", "#fde047", 2) for i in range(3)) + _arr(cx + 4, cy - 40, cx + 32, cy - 58)
+            if cam:
+                return s + _box(cx + 38, cy - 66, 50, 24, "CCD", "#38bdf8", 10) + _arr(cx + 70, cy - 40, cx + 70, cy - 14, "#38bdf8") + _box(cx + 50, cy - 12, 40, 26, "PC", "#38bdf8", 10)
+            return s + _path(f"M{cx + 38} {cy - 58} Q{cx + 56} {cy - 74} {cx + 74} {cy - 58} Q{cx + 56} {cy - 44} {cx + 38} {cy - 58} Z", "#0f172a", 1, "#f8fafc") + _oval(cx + 56, cy - 58, 6, 6, "#1d4ed8", "none", 0)
+        return f
+    return _m12("CLINICAL METHODS, FOTI AND DIFOTI (TOM p508-509)",
+                [("DRY THE WHITE SPOT", dry, ["Air is further from enamel in refractive index than water is"]), ("FOTI", foti(False), ["Cold light from the side, viewed from the occlusal; caries is dark"]), ("DIFOTI", foti(True), ["CCD camera and computer; no measure of depth"])],
+                [("Visual: low sensitivity, high specificity", "#3b82f6"), ("Explorer: lightly or not at all", "#ef4444"), ("FOTI: 70-90 % of dentinal lesions", "#10b981")],
+                [("Separators for a few days open the contact for a blunt probe", _WHT), ("DIFOTI can mistake a white spot for a cavity", _YEL)])
+
+
+def _svg_m18_aids():
+    def meter(cx, cy):
+        s = ""
+        for i, (c, a) in enumerate([("#22c55e", "no caries"), ("#facc15", "enamel"), ("#f97316", "dentin"), ("#ef4444", "pulp")]):
+            y = cy - 48 + i * 32
+            s += _oval(cx - 44, y, 12, 12, c) + _t(cx - 20, y + 4, a, _WHT, 12, "start")
+        return s
+
+    def echo(cx, cy):
+        s = _t(cx - 46, cy - 50, "sound", _GRN, 11) + _t(cx + 46, cy - 50, "carious", _RED, 11)
+        s += _path(f"M{cx - 84} {cy + 6} H{cx - 10}", "#22c55e", 2.5) + _path(f"M{cx + 10} {cy + 6} H{cx + 26} L{cx + 34} {cy - 36} L{cx + 44} {cy + 40} L{cx + 54} {cy - 24} L{cx + 62} {cy + 6} H{cx + 86}", "#ef4444", 2.5)
+        return s + _t(cx - 46, cy + 56, "no echo", "#cbd5e1", 10) + _t(cx + 46, cy + 56, "high echo", "#cbd5e1", 10)
+
+    def blue(cx, cy):
+        s = _tooth(cx - 50, cy + 2, 46, s=2.0) + _oval(cx - 50, cy - 18, 8, 8, "#38bdf8", "#0369a1", 1.5)
+        s += "".join(_path(f"M{cx - 34 + i * 12} {cy - 28 - i * 4} q8 10 0 {20 + i * 8}", "#38bdf8", 2) for i in range(3))
+        return s + f'<rect x="{cx + 24}" y="{cy - 48}" width="54" height="92" rx="8" fill="#1e293b" stroke="#e2e8f0"/>' + _t(cx + 51, cy - 12, "pH &lt; 5.5", _RED, 10) + _t(cx + 51, cy + 8, "at risk", _YEL, 10)
+    return _m12("OTHER AIDS TO DETECT CARIES (TOM p509-511; DMR p422-423)",
+                [("CARIES METER", meter, ["Conductance rises with demineralization"]), ("ULTRASOUND, 13.5 MHz", echo, ["Sound enamel absorbs the beam"]), ("BLUETOOTH pH NODE", blue, ["pH meter, power supply, wireless device"])],
+                [("Smooth: QLF", "#38bdf8"), ("Occlusal: Diagnodent, conductance", "#a78bfa"), ("Proximal: FOTI", "#fbbf24"), ("D-Carie mini: green to red", "#10b981")],
+                [("Enamel dyes: procion, calcein, brilliant blue. Dentin dyes: basic fuchsin 0.5 percent, acid red 52, methylene blue", _WHT), ("Dermatoglyphics: ridges and teeth form together at 6 to 9 weeks", _YEL)])
+
+
+def _svg_m18_radiographic():
+    def plan(shift):
+        def f(cx, cy):
+            s = "".join(f'<rect x="{x}" y="{cy - 34}" width="62" height="52" rx="18" fill="{_ENA}" stroke="#64748b"/><rect x="{x + 11}" y="{cy - 25}" width="40" height="34" rx="11" fill="{_DEN}"/>' for x in (cx - 64, cx + 2))
+            s += _oval(cx - 6, cy - 8, 4, 9, _CAR, "none", 0) + f'<rect x="{cx - 80}" y="{cy + 42}" width="160" height="10" rx="3" fill="#1e293b" stroke="#e2e8f0"/>'
+            d = 26 if shift else 0
+            s += _arr(cx - 6 + d, cy - 62, cx - 6 - d * 0.65, cy + 40, "#fde047", 2)
+            return s + f'<rect x="{cx - 11 - round(d * 0.65)}" y="{cy + 43}" width="10" height="8" fill="#ef4444"/>' + _t(cx - 44, cy + 32, "shadow", _RED, 9.5)
+        return f
+
+    def deep(cx, cy):
+        s = ""
+        for x, w, lab in [(cx - 46, 10, "shallow"), (cx + 46, 30, "deep")]:
+            s += f'<rect x="{x - 28}" y="{cy - 34}" width="56" height="52" rx="16" fill="{_ENA}" stroke="#64748b"/><rect x="{x - 19}" y="{cy - 25}" width="38" height="34" rx="10" fill="{_DEN}"/><rect x="{x - 7}" y="{cy - 34}" width="14" height="{w}" fill="{_CAR}"/>'
+            s += _arr(x, cy - 62, x, cy - 38, "#fde047", 2) + f'<rect x="{x - 28}" y="{cy + 42}" width="56" height="10" rx="3" fill="#1e293b" stroke="#e2e8f0"/><rect x="{x - 7}" y="{cy + 43}" width="14" height="8" fill="#ef4444"/>' + _t(x, cy + 34, lab, _YEL, 10)
+        return s
+    return _m12("WHY THE FILM CAN MISLEAD (TOM p510; DMR p430-433)",
+                [("CORRECT ANGULATION", plan(False), ["The lesion lies within the enamel"]), ("ALTERED ANGULATION", plan(True), ["The same lesion appears to enter dentin"]), ("BUCCAL LESIONS", deep, ["Shallow and deep give the same shadow"])],
+                [("Bitewing: interproximal", "#3b82f6"), ("Periapical: gross and root caries", "#a78bfa"), ("OPG: rampant caries", "#f59e0b")],
+                [("Lesions are larger in the mouth than on the film; pulp exposure cannot be read from it", _YEL), ("Xeroradiography: selenium on aluminium, edge enhancement, process within 15 minutes", _WHT)])
+
+
+def _svg_m18_interproximal():
+    def st(o):
+        return lambda cx, cy: _crown18(cx, cy, o(cx, cy))
+    inc = st(lambda x, y: _tri18(x, y, 46, -6, -6, 5))
+    mod = st(lambda x, y: _tri18(x, y, 46, -6, -11, 9))
+    adv = st(lambda x, y: _tri18(x, y, 46, -6, -12, 9) + _tri18(x, y, 34, -5, -14, 13))
+    sev = st(lambda x, y: _path(f"M{x + 46} {y - 10} L{x + 34} {y - 8} Q{x + 31} {y - 24} {x + 24} {y - 20} Q{x + 10} {y - 10} {x + 12} {y + 4} Q{x + 14} {y + 18} {x + 33} {y + 18} L{x + 35} {y - 3} L{x + 46} {y - 1} Z", _CAR, 1, _CAR))
+    return _m12("FOUR STAGES OF INTERPROXIMAL CARIES (TOM p512-513; DMR p423)",
+                [("INCIPIENT", inc, ["Notch; not over half of the enamel"]), ("MODERATE", mod, ["Over half of the enamel, not into the DEJ"]), ("ADVANCED", adv, ["Second triangle in dentin, base at the DEJ"]), ("SEVERE", sev, ["Over half of the dentin, near the pulp"])],
+                [("Triangle 67 %", "#3b82f6"), ("Diffuse 16 %", "#a78bfa"), ("Both 17 %", "#f59e0b"), ("Susceptible zone 1.0-1.5 mm", "#10b981")],
+                [("Starts between the contact point and the free gingival margin, never below the margin", _YEL), ("The white spot takes 3 to 4 years to appear", _WHT)])
+
+
+def _svg_m18_occlusal():
+    def st(o):
+        return lambda cx, cy: _crown18(cx, cy, o(cx, cy))
+    inc = st(lambda x, y: _path(f"M{x - 3} {y - 29} L{x - 4} {y - 19}", _CAR, 2.5) + _path(f"M{x - 15} {y - 22} L{x} {y - 11} L{x + 15} {y - 22}", "#64748b", 3.5))
+    mod = st(lambda x, y: _path(f"M{x} {y - 30} V{y - 14}", _CAR, 2.5) + _path(f"M{x - 20} {y - 24} L{x} {y - 13} L{x + 20} {y - 24} Q{x + 14} {y - 8} {x} {y - 7} Q{x - 14} {y - 8} {x - 20} {y - 24} Z", _CAR, 1, _CAR) + _path(f"M{x - 17} {y - 8} Q{x} {y + 6} {x + 17} {y - 8}", "#ffffff", 4))
+    sev = st(lambda x, y: _path(f"M{x - 26} {y - 50} L{x - 22} {y - 14} Q{x} {y + 12} {x + 22} {y - 14} L{x + 26} {y - 50} Z", "#fbbf24", 1.2, "#0b1329") + _path(f"M{x - 22} {y - 14} Q{x} {y + 12} {x + 22} {y - 14}", _CAR, 5))
+
+    def buc(cx, cy):
+        s = _path(f"M{cx - 34} {cy + 28} Q{cx - 52} {cy} {cx - 41} {cy - 34} Q{cx - 31} {cy - 50} {cx - 18} {cy - 43} L{cx} {cy - 34} L{cx + 18} {cy - 43} Q{cx + 31} {cy - 50} {cx + 41} {cy - 34} Q{cx + 52} {cy} {cx + 34} {cy + 28} L{cx + 26} {cy + 62} H{cx - 26} Z", "#64748b", 1.2, "#e2e8f0")
+        return s + _oval(cx, cy - 12, 9, 9, _CAR, "#ffffff", 4) + _path(f"M{cx - 25} {cy + 16} Q{cx} {cy + 34} {cx + 25} {cy + 16} Q{cx} {cy + 24} {cx - 25} {cy + 16} Z", _CAR, 1, _CAR)
+    return _m12("OCCLUSAL, BUCCAL AND CERVICAL CARIES (TOM p514-516; DMR p424-425)",
+                [("INCIPIENT", inc, ["Fine gray shadow just under the DEJ"]), ("MODERATE", mod, ["Broad thin zone; opaque band before the pulp"]), ("SEVERE", sev, ["Large cavity; the enamel has collapsed"]), ("BUCCAL PIT, CERVICAL", buc, ["Round with an enamel ring; crescent at the neck"])],
+                [("Fissure side wall is attacked first", "#3b82f6"), ("Tiny opening, wide base", "#ef4444"), ("Mach band: optical illusion", "#a78bfa")],
+                [("Errors: cuspal enamel hides it; the thin line is missed; it is confused with buccal caries", _WHT), ("A Mach band is present in unaffected teeth too, and is usually less broad", _YEL)])
+
+
+def _svg_m18_root():
+    am = lambda x, y: _path(f"M{x - 20} {y - 45} L{x - 17} {y - 18} H{x + 17} L{x + 20} {y - 45} L{x} {y - 34} Z", "#475569", 1.2, "#94a3b8")
+
+    def root(cx, cy):
+        return _crown18(cx, cy - 8, _path(f"M{cx + 32} {cy + 22} Q{cx + 8} {cy + 34} {cx + 27} {cy + 48} L{cx + 34} {cy + 36} Z", _CAR, 1, _CAR)) + _path(f"M{cx - 78} {cy + 62} V{cy + 50} Q{cx - 40} {cy + 44} {cx - 28} {cy + 58} M{cx + 28} {cy + 58} Q{cx + 40} {cy + 44} {cx + 78} {cy + 50} V{cy + 62}", _GUM, 5) + _t(cx + 62, cy + 26, "crater", _YEL, 10)
+
+    def rec(cx, cy):
+        o = _path(f"M{cx + 12} {cy - 38} V{cy + 2} H{cx + 47} L{cx + 44} {cy - 28} L{cx + 32} {cy - 48} Z", "#475569", 1.2, "#94a3b8") + _path(f"M{cx + 18} {cy + 4} H{cx + 45} L{cx + 38} {cy + 16} Q{cx + 24} {cy + 18} {cx + 18} {cy + 4} Z", _CAR, 1, _CAR)
+        return _crown18(cx, cy, o) + _line(cx + 42, cy + 12, cx + 60, cy + 30) + _t(cx + 66, cy + 44, "gingival margin", _YEL, 9.5)
+
+    def zone(cx, cy):
+        o = am(cx, cy) + "".join(_path(f"M{cx + k * 15} {cy - 16} q{k * 9} 8 {k * 2} 15 q{-k * 7} 8 {k * 1} 16", "#ffffff", 5) for k in (-1, 1)) + _path(f"M{cx - 10} {cy + 3} L{cx} {cy + 10} L{cx + 10} {cy + 3}", "#fde68a", 4)
+        return _crown18(cx, cy, o) + _t(cx + 66, cy - 2, "Sn, Zn", _YEL, 11) + _line(cx + 46, cy - 4, cx + 22, cy)
+    return _m12("ROOT CARIES, RECURRENT CARIES AND THE ZONE UNDER AMALGAM (TOM p516-517; DMR p425-430)",
+                [("ROOT CARIES", root, ["Ill-defined saucer or notch after recession"]), ("RECURRENT CARIES", rec, ["Mesiogingival and distogingival margins show best"]), ("OPAQUE S-SHAPED ZONE", zone, ["Beside it, normal dentin looks falsely dark"])],
+                [("Root: buccal, lingual, then proximal", "#f59e0b"), ("Recurrent: 16 % of restored teeth", "#ef4444"), ("Amalgam: mercury with other metals", "#94a3b8")],
+                [("Exposed root is vulnerable: higher porosity and smaller crystals", _WHT), ("Reparative secondary dentin makes the pulp chamber smaller", _YEL)])
+
+
+def _svg_m18_rampant():
+    def arches(up, lo):
+        def f(cx, cy):
+            s = ""
+            for y, bad, u in [(cy - 24, up, True), (cy + 24, lo, False)]:
+                s += f'<rect x="{cx - 88}" y="{y - 26 if u else y - 6}" width="176" height="32" rx="8" fill="{_GUM}"/>'
+                for i in range(10):
+                    x, d = cx - 77 + i * 17.1, 1 if u else -1
+                    w = 15 if i in (0, 1, 8, 9) else 12
+                    s += f'<rect x="{x - w / 2:.1f}" y="{y if u else y - 20}" width="{w}" height="20" rx="4" fill="{_ENA}" stroke="#64748b"/>'
+                    if i in bad:
+                        s += f'<rect x="{x - w / 2 + 1:.1f}" y="{y + 3 if u else y - 19}" width="{w - 2}" height="16" rx="3" fill="{_CAR}"/>'
+            return s + _t(cx, cy - 56, "upper", "#cbd5e1", 9.5) + _t(cx, cy + 63, "lower", "#cbd5e1", 9.5)
+        return f
+
+    def rad(cx, cy):
+        s = ""
+        for x in (cx - 58, cx, cx + 58):
+            s += _tooth(x, cy + 4, 50, s=1.9) + _path(f"M{x - 21} {cy - 6} Q{x} {cy + 8} {x + 21} {cy - 6} L{x + 19} {cy + 10} Q{x} {cy + 20} {x - 19} {cy + 10} Z", _CAR, 1, _CAR)
+        return s
+    return _m12("NURSING BOTTLE, RADIATION AND RAMPANT CARIES (TOM p518-520; DMR p426-427)",
+                [("NURSING BOTTLE", arches({0, 3, 4, 5, 6, 9}, {0, 2, 7, 9}), ["Upper anteriors, first molars, lower canines"]), ("RADIATION", rad, ["Encircles the necks; xerostomia is the cause"]), ("RAMPANT", arches({0, 1, 3, 4, 6, 8}, {1, 3, 4, 5, 6, 8}), ["Even the immune lower anteriors"])],
+                [("Stop the bottle at 12-15 months", "#10b981"), ("Radiation: three clinical types", "#f59e0b"), ("Rampant: 10 or more new a year", "#ef4444")],
+                [("Radiation types: widespread superficial, circumferential, pigmentation of the crown", _WHT), ("Tranquilizers and sedatives reduce saliva and impair remineralization", _YEL)])
+
+
+def _svg_m18_arrested():
+    def ac(cx, cy):
+        return _crown18(cx, cy, _path(f"M{cx} {cy - 30} V{cy - 16}", _CAR, 3) + _path(f"M{cx - 4} {cy - 18} Q{cx - 28} {cy - 24} {cx - 24} {cy - 4} Q{cx - 14} {cy + 10} {cx} {cy + 10} Q{cx + 14} {cy + 10} {cx + 24} {cy - 4} Q{cx + 28} {cy - 24} {cx + 4} {cy - 18} Z", _CAR, 1, "#a8673a"))
+
+    def ch(cx, cy):
+        return _crown18(cx, cy, _path(f"M{cx - 26} {cy - 50} L{cx - 19} {cy - 18} Q{cx} {cy - 6} {cx + 19} {cy - 18} L{cx + 26} {cy - 50} Z", "#64748b", 1, "#0b1329") + _path(f"M{cx - 19} {cy - 17} Q{cx} {cy - 5} {cx + 19} {cy - 17}", "#78350f", 6))
+
+    def ar(cx, cy):
+        o = f'<rect x="{cx - 56}" y="{cy - 56}" width="112" height="44" fill="{_PANEL}"/>' + _path(f"M{cx - 42} {cy - 14} Q{cx} {cy + 6} {cx + 42} {cy - 14}", "#78350f", 6) + _path(f"M{cx - 36} {cy - 6} Q{cx} {cy + 12} {cx + 36} {cy - 6}", "#ffffff", 3)
+        return _crown18(cx, cy, o) + _t(cx, cy - 34, "crown lost", "#cbd5e1", 10) + _t(cx + 68, cy + 14, "sclerotic", _YEL, 9.5) + _t(cx + 68, cy + 27, "line", _YEL, 9.5)
+    return _m12("ACUTE, CHRONIC AND ARRESTED CARIES (TOM p520)",
+                [("ACUTE", ac, ["Small opening: little saliva, no buffering; constant pain"]), ("CHRONIC", ch, ["Large opening, brown dentin, late pulp involvement"]), ("ARRESTED", ar, ["Eburnation: brown, polished, hard dentin"])],
+                [("Pre-eruptive: developing permanent crown", "#38bdf8"), ("Linear enamel: neonatal line", "#a78bfa"), ("Acute: young adults", "#f59e0b")],
+                [("Pre-eruptive caries: uncover the tooth as soon as the lesion is accessible", _WHT), ("Linear enamel caries: deciduous upper front teeth, metabolic disturbance or trauma", _YEL)])
+
+
+def _svg_m18_burnout():
+    def base(cx, cy, o):
+        return _bone(cx - 84, cy + 36, 168, 30) + _crown18(cx, cy, o)
+
+    def burn(cx, cy):
+        o = "".join(_path(f"M{cx + k * 35} {cy + 26} L{cx + k * 14} {cy + 32} L{cx + k * 31} {cy + 40} Z", "#334155", 1, "#334155") for k in (-1, 1)) + _path(f"M{cx - 34} {cy + 27} L{cx - 30} {cy + 42} M{cx + 34} {cy + 27} L{cx + 30} {cy + 42}", "#f8fafc", 1.5)
+        return base(cx, cy, o)
+
+    def car(cx, cy):
+        return base(cx, cy, _path(f"M{cx + 40} {cy + 16} L{cx + 27} {cy + 14} L{cx + 19} {cy + 22} L{cx + 17} {cy + 31} L{cx + 22} {cy + 41} L{cx + 34} {cy + 44} Z", _PANEL, 1, _PANEL) + _path(f"M{cx + 38} {cy + 16} L{cx + 27} {cy + 14} L{cx + 19} {cy + 22} L{cx + 17} {cy + 31} L{cx + 22} {cy + 41} L{cx + 30} {cy + 44}", _CAR, 4))
+
+    def beam(cx, cy):
+        s = ""
+        for i, (a, segs, sh) in enumerate([("Crown", [(16, _ENA), (52, _DEN), (16, _ENA)], "#f8fafc"), ("Neck", [(52, _DEN)], "#1e293b"), ("Root", [(16, "#94a3b8"), (46, _DEN), (16, "#94a3b8")], "#cbd5e1")]):
+            y, x = cy - 50 + i * 42, cx - 12 - sum(w for w, _ in segs) / 2
+            s += _t(cx - 90, y + 4, a, _YEL, 10, "start") + _path(f"M{cx - 62} {y} H{cx + 46}", "#fde047", 1.5)
+            for w, c in segs:
+                s += f'<rect x="{x}" y="{y - 13}" width="{w}" height="26" fill="{c}" stroke="#475569"/>'
+                x += w
+            s += _arr(cx + 32, y, cx + 50, y, "#fde047", 1.5) + f'<rect x="{cx + 54}" y="{y - 13}" width="28" height="26" fill="{sh}" stroke="#e2e8f0"/>'
+        return s
+    return _m12("CERVICAL BURNOUT VERSUS CERVICAL CARIES (TOM p521; DMR p427-429)",
+                [("BURNOUT", burn, ["Triangle between enamel cap and bone; edge intact"]), ("CARIES", car, ["Saucer, ragged, cavitated; localized"]), ("WHAT THE BEAM CROSSES", beam, ["Neck: dentin only, so no opaque shadow"])],
+                [("Burnout: all teeth, mostly premolars", "#3b82f6"), ("More with higher exposure", "#f59e0b"), ("More beside metal", "#94a3b8")],
+                [("Other mimics: erosion, non-opaque filling, internal and external resorption, enamel hypoplasia", _WHT), ("Internal resorption effaces the pulp outline and may show a pink tinge", _YEL)])
+
+
+def _svg_m18_control():
+    p = _open14(470, "CONTROL OF DENTAL CARIES (TOM p522-523)")
+    p.append(_panel(310, 50, 280, 300, "THREE SITES OF FLUORIDE ACTION"))
+    p.append(f'<rect x="324" y="226" width="252" height="110" rx="10" fill="{_GUM}"/>' + _tooth(385, 226, 80, s=2.4) + _path("M352 206 Q385 238 418 206", "#fde68a", 5) + _path("M478 330 Q470 276 492 262 L506 272 L520 262 Q542 276 534 330 Z", "#64748b", 1.2, _ENA) + _path("M488 330 Q484 288 506 284 Q528 288 524 330 Z", "#a16207", 1, _DEN))
+    p.append(_t(385, 100, "2. Newly erupted enamel", _YEL, 10.5) + _t(385, 115, "calcification improves", _WHT, 10) + _arr(385, 122, 385, 172, "#38bdf8") + _t(512, 150, "3. Plaque", _YEL, 10.5) + _t(512, 165, "less acid, more repair", _WHT, 10) + _arr(480, 176, 424, 208, "#38bdf8") + _t(510, 206, "1. Unerupted tooth", _YEL, 10.5) + _arr(506, 212, 506, 256, "#38bdf8"))
+    p.append(_panel(24, 50, 276, 300, "MECHANICAL AND DIETARY") + _wrap(162, 96, [("First: excavate and restore active lesions", _YEL), "Low carbohydrate, sugar free, phosphate", "Toothbrush after each meal", "Floss: gingival to the contact", "Mouth rinse, irrigator, chewing gum", "Fibrous food acts as a detergent", "Fissure sealant after acid pretreatment"], 42, 10.8, 16, 14))
+    p.append(_panel(600, 50, 276, 300, "OTHER CHEMICAL AGENTS") + _wrap(738, 96, [("Chlorhexidine, alexidine: antiplaque", _YEL), "Silver nitrate plugs enamel lamellae", "Zinc chloride: little value", "Vitamin K: less acid", "Sarcosinate: pH stays above 5.5", "Urea: ammonia neutralizes acid", "Chlorophyllin, nitrofurans", "Penicillin: inhibits lactobacilli"], 42, 10.8, 16, 10))
+    _strip(p, 364, [("Water fluoridation: most effective", "#10b981"), ("Rinse: care under 4 years", "#f59e0b"), ("Supplement: birth to second molars", "#38bdf8")])
+    p.append(_t(450, 430, "Chlorhexidine: bitter taste, brown discoloration, painful desquamation of the mucosa", _RED, 11))
+    return "".join(p) + '</svg>'
+
+
+REGISTRY.update({
+    "om_m18_definition_pathogenesis": _svg_m18_path,
+    "om_m18_theories": _svg_m18_theories,
+    "om_m18_classification": _svg_m18_class,
+    "om_m18_clinical_diagnosis": _svg_m18_clinical,
+    "om_m18_other_aids": _svg_m18_aids,
+    "om_m18_radiographic_methods": _svg_m18_radiographic,
+    "om_m18_interproximal": _svg_m18_interproximal,
+    "om_m18_occlusal_cervical": _svg_m18_occlusal,
+    "om_m18_root_recurrent": _svg_m18_root,
+    "om_m18_nursing_radiation_rampant": _svg_m18_rampant,
+    "om_m18_arrested_other": _svg_m18_arrested,
+    "om_m18_radiographic_dd_burnout": _svg_m18_burnout,
+    "om_m18_control": _svg_m18_control,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m18_definition_pathogenesis": {"title": "A Bank Account", "analogy": "Acid withdraws calcium, saliva deposits it. One withdrawal does no harm. Snack all day and the account goes into debt: that debt is the cavity."},
+    "om_m18_theories": {"title": "Breaking Into a Brick Wall", "analogy": "Miller's burglar dissolves the bricks, Gottlieb's digs out the mortar, and Schatz's burglar turns the mortar into hooks that pull the bricks out."},
+    "om_m18_classification": {"title": "Address and Damage Report", "analogy": "Mount's site is the address of the fire, his size is the damage report. The repair crew needs both."},
+    "om_m18_clinical_diagnosis": {"title": "Frosted Glass", "analogy": "Wet frosted glass looks clear; dry it and the frost shows. A dried white spot is the same trick with porous enamel."},
+    "om_m18_other_aids": {"title": "Traffic Light", "analogy": "The caries meter is a traffic light with an extra lamp: green go, yellow enamel, orange dentin, red pulp."},
+    "om_m18_radiographic_methods": {"title": "Shadow on a Wall", "analogy": "Move the lamp sideways and your shadow shifts though you stood still. Move the tube head and an enamel lesion jumps into dentin."},
+    "om_m18_interproximal": {"title": "Woodpecker Hole", "analogy": "The hole in the bark is small, but under the bark the wood is eaten sideways. The bark is enamel, the wood is dentin."},
+    "om_m18_occlusal_cervical": {"title": "A Cave With a Tiny Mouth", "analogy": "You can step over the mouth of a cave without noticing the hall below. Occlusal caries is that hall under a stained fissure."},
+    "om_m18_root_recurrent": {"title": "A Patch on a Tire", "analogy": "Recurrent caries is the leak at the edge of the patch. Root caries is wear on the side wall that was never built to touch the road."},
+    "om_m18_nursing_radiation_rampant": {"title": "Three Ways to Dry a River", "analogy": "Saliva is the river that washes the teeth. Sleep slows it, radiation stops it, sedatives thin it out. In all three the banks rot."},
+    "om_m18_arrested_other": {"title": "Closed and Open Rooms", "analogy": "Acute caries burns in a closed room where no firefighter (saliva) can enter. Open the door wide and the fire slows, and may go out."},
+    "om_m18_radiographic_dd_burnout": {"title": "A Thin Part of the Curtain", "analogy": "Light shines through the thin part of every curtain in the row: that is burnout. Light through one curtain only means that one has a hole."},
+    "om_m18_control": {"title": "Guard, Broom and Armor", "analogy": "Diet keeps the enemy hungry, brush and floss are the broom, fluoride is the armor and sealant is the lid on the trench."},
+})
+
+FLASHCARDS.update({
+    "om_m18_definition_pathogenesis": [{"q": "Define dental caries.", "a": "A microbial disease of the calcified tissues with demineralization of the inorganic portion and destruction of the organic substance (TOM p505)."}, {"q": "What is the critical pH?", "a": "5.5 (TOM p505)."}, {"q": "Which organism is of primary concern?", "a": "Streptococcus mutans (TOM p505)."}, {"q": "When does remineralization begin?", "a": "After about 30 minutes (TOM p505)."}, {"q": "Which form of food is most cariogenic?", "a": "Sticky food (TOM p505)."}],
+    "om_m18_theories": [{"q": "Who proposed the chemoparasitic theory?", "a": "W.D. Miller, from 1889 (TOM p506)."}, {"q": "At what temperature did Miller incubate food with saliva?", "a": "37 degrees C (TOM p506)."}, {"q": "Who proposed the proteolytic theory?", "a": "Gottlieb, 1944 (TOM p506)."}, {"q": "At what pH does chelation act?", "a": "Neutral or even alkaline (TOM p506)."}, {"q": "Why is the sulfatase theory unlikely?", "a": "Sulfated polysaccharides in enamel are few and not accessible (TOM p507)."}],
+    "om_m18_classification": [{"q": "Why are newly erupted teeth susceptible?", "a": "Calcification needs a further 2 years to be completed (TOM p507)."}, {"q": "Which pits are vulnerable?", "a": "Lingual of maxillary first molars, buccal of mandibular first molars, lingual of maxillary incisors (TOM p507)."}, {"q": "What is virginity of the lesion?", "a": "Whether it is primary or secondary (TOM p507)."}, {"q": "Who gave the site and size classification?", "a": "Mount, 1997 (TOM p508)."}, {"q": "What is size 1?", "a": "A lesion just beyond remineralization (TOM p508)."}],
+    "om_m18_clinical_diagnosis": [{"q": "What are the qualities of an ideal caries test?", "a": "Accurate, sensitive, specific, reproducible, reliable and not transferring bacteria (TOM p508)."}, {"q": "Why is a white spot clearer when dried?", "a": "Air replaces water, and its refractive index is further from enamel (TOM p508)."}, {"q": "Why avoid a sharp explorer?", "a": "It may cavitate a superficial lesion or inoculate a sterile fissure (TOM p508)."}, {"q": "Expand FOTI.", "a": "Fiberoptic transilluminator (TOM p509)."}, {"q": "What does DIFOTI add?", "a": "A digital CCD camera and computer analysis (TOM p509)."}],
+    "om_m18_other_aids": [{"q": "Give the four lights of the caries meter.", "a": "Green no caries, yellow enamel, orange dentin, red pulp (TOM p509)."}, {"q": "What happens to fluorescence in caries?", "a": "It decreases locally (TOM p509)."}, {"q": "Ultrasound frequency used?", "a": "13.5 MHz (TOM p510)."}, {"q": "What is a videoscope?", "a": "A camera integrated with an endoscope that records a magnified image (TOM p510)."}, {"q": "Who coined dermatoglyphics?", "a": "Harold Cummins and Midlo in 1926 (TOM p511)."}],
+    "om_m18_radiographic_methods": [{"q": "Which film is best for proximal caries?", "a": "Bitewing (TOM p510; DMR p422)."}, {"q": "How much mineral loss is needed to see caries?", "a": "20 to 30 percent in TOM, about 40 percent in DMR (TOM p510; DMR p422)."}, {"q": "Why may an OPG show occlusal caries well?", "a": "The lesion is in the focused slice and the buccal and lingual surfaces are blurred (DMR p422)."}, {"q": "How fast must it be processed?", "a": "Within 15 minutes (TOM p510)."}, {"q": "Disadvantage of a digital sensor?", "a": "Smaller, stiffer and thicker, so fewer surfaces and more retakes (DMR p422)."}],
+    "om_m18_interproximal": [{"q": "Where does interproximal caries start?", "a": "Between the contact point and the free gingival margin (TOM p512; DMR p423)."}, {"q": "How long does a white spot take to appear?", "a": "3 to 4 years (TOM p511)."}, {"q": "Vertical size of the susceptible zone?", "a": "1.0 to 1.5 mm (TOM p512)."}, {"q": "Percentages of its three appearances?", "a": "Triangle 67, diffuse 16, combined 17 (TOM p512; DMR p423)."}, {"q": "Define a severe lesion.", "a": "Penetrates more than half of the dentin (TOM p513; DMR p423)."}],
+    "om_m18_occlusal_cervical": [{"q": "Another name for pit and fissure caries?", "a": "Occlusal caries (TOM p514)."}, {"q": "First radiographic sign of occlusal caries?", "a": "Fine gray shadow just under the DEJ (TOM p515; DMR p424)."}, {"q": "What is the Mach band effect?", "a": "An optical illusion at boundaries of sharp contrast (DMR p424)."}, {"q": "Name the three errors in reading occlusal caries.", "a": "Cuspal superimposition, missed thin line, confusion with buccal caries (TOM p514-515; DMR p425)."}, {"q": "Can the film separate buccal from lingual caries?", "a": "It is difficult; clinical examination decides (TOM p514; DMR p425)."}],
+    "om_m18_root_recurrent": [{"q": "Which tissues are involved in root caries?", "a": "Cementum and dentin (TOM p516; DMR p425)."}, {"q": "Why is exposed root vulnerable?", "a": "Higher porosity and smaller crystals (TOM p516)."}, {"q": "Radiographic appearance?", "a": "Ill-defined saucer-like crater (TOM p516; DMR p425)."}, {"q": "What percentage of restored teeth have it?", "a": "16 percent (TOM p516)."}, {"q": "What shape has the zone?", "a": "S-shaped, following the tubules (TOM p517; DMR p429-430)."}],
+    "om_m18_nursing_radiation_rampant": [{"q": "Which teeth are affected in nursing bottle caries?", "a": "Maxillary anteriors, first permanent molars and mandibular canines (TOM p519; DMR p427)."}, {"q": "Can human milk be cariogenic?", "a": "Yes, its lactose can be, if it stagnates (TOM p518)."}, {"q": "Causative factor in radiation caries?", "a": "Xerostomia from loss of salivary gland function (DMR p427)."}, {"q": "Name its three clinical types.", "a": "Widespread superficial, circumferential and pigmentation of the crown (TOM p519)."}, {"q": "Which drugs contribute?", "a": "Tranquilizers and sedatives (TOM p519)."}],
+    "om_m18_arrested_other": [{"q": "Define arrested caries.", "a": "Caries that becomes static or stationary with no tendency for further progression (TOM p520)."}, {"q": "On which surfaces does arrested caries occur?", "a": "Exclusively occlusal surfaces (TOM p520)."}, {"q": "What is pre-eruptive caries?", "a": "A defect on the crown of a developing permanent tooth without infection of the primary tooth (TOM p520; DMR p427)."}, {"q": "Its cause?", "a": "Metabolic disturbances or trauma (TOM p520)."}, {"q": "Who gets acute caries?", "a": "Young adults most commonly (TOM p520)."}],
+    "om_m18_radiographic_dd_burnout": [{"q": "Define cervical burnout.", "a": "An artefactual radiolucency created by tooth anatomy and variable penetration of the beam (DMR p428)."}, {"q": "What bounds burnout above and below?", "a": "Enamel cap or restoration above, alveolar bone level below (TOM p521; DMR p428)."}, {"q": "What makes burnout more obvious?", "a": "Increased exposure and metallic restorations (DMR p429)."}, {"q": "How is a non-opaque filling recognized?", "a": "By its sharp, prepared margins (TOM p520; DMR p427)."}, {"q": "How does hypoplasia appear?", "a": "Several small dark spots across the tooth (TOM p521; DMR p428)."}],
+    "om_m18_control": [{"q": "What is the first step in caries control?", "a": "Treat all active lesions by excavation and restoration (TOM p522)."}, {"q": "What does floss reach that a brush cannot?", "a": "Plaque gingival to the contact areas on proximal surfaces (TOM p522)."}, {"q": "Most effective public measure?", "a": "Communal water fluoridation (TOM p523)."}, {"q": "How long are fluoride supplements given?", "a": "From shortly after birth to eruption of the second permanent molars (TOM p523)."}, {"q": "How does urea act?", "a": "Urease releases ammonia, which neutralizes acid (TOM p523)."}],
 })

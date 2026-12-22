@@ -929,3 +929,58 @@ PAIRS.extend([
     {"id": "comp_m17_acanth_melanoma", "title": "Melanoacanthoma versus Melanoma (TOM p486-489)", "table": [["Melanoacanthoma", "Young black female, buccal mucosa, reactive", "Incisional biopsy; may resolve"], ["Melanoma", "Men 40 to 70 years, palate, ABCD signs", "Surgical excision"]]},
     {"id": "comp_m17_addison_pj", "title": "Addison's Disease versus Peutz-Jegher's Syndrome (TOM p492-493)", "table": [["Addison's disease", "Diffuse tan, cheek, systemic weakness", "Cortisone 25 to 40 mg daily"], ["Peutz-Jegher's syndrome", "Small macules, lower lip, polyps", "Refer to a gastroenterologist"]]},
 ])
+
+# ---- TOM Chapter 18 with DMR Chapter 21 (dental caries)
+PRESETS.update({
+    "om_m18_classification": {"title": "Mount's Size Classes of Caries, 1997 (TOM p508)", "types": [
+        {"name": "Size 1", "badge": "Mild", "hemodynamics": "Just beyond remineralization", "summary": "The smallest lesion that no longer repairs itself."},
+        {"name": "Size 2", "badge": "Moderate", "hemodynamics": "Adequate tooth left", "summary": "Larger lesion; the tooth can still support the restoration."},
+        {"name": "Size 3", "badge": "Enlarged", "hemodynamics": "Fracture risk", "summary": "Tooth structure and restoration are susceptible to fracture."},
+        {"name": "Size 4", "badge": "Severe", "hemodynamics": "Major loss", "summary": "A major portion of the tooth structure has been destroyed."},
+    ]},
+    "om_m18_other_aids": {"title": "Caries Meter Lights (TOM p509; DMR p423)", "types": [
+        {"name": "Green", "badge": "No caries", "hemodynamics": "Limited or no conductivity", "summary": "Sound surface."},
+        {"name": "Yellow", "badge": "Enamel", "hemodynamics": "Conductivity rising", "summary": "Enamel caries."},
+        {"name": "Orange", "badge": "Dentin", "hemodynamics": "Conductivity higher", "summary": "Dentin caries."},
+        {"name": "Red", "badge": "Pulp", "hemodynamics": "Highest reading", "summary": "Pulpal involvement."},
+    ]},
+    "om_m18_interproximal": {"title": "Stages of Interproximal Caries (TOM p512-513; DMR p423)", "types": [
+        {"name": "Incipient", "badge": "Enamel", "hemodynamics": "Up to half of the enamel", "summary": "Notch, dot, band, thin line or triangle; use a magnifying glass."},
+        {"name": "Moderate", "badge": "Enamel", "hemodynamics": "Over half, not into the DEJ", "summary": "Triangle 67 percent, diffuse 16, both 17."},
+        {"name": "Advanced", "badge": "Dentin", "hemodynamics": "DEJ invaded", "summary": "Second triangle with its base at the DEJ."},
+        {"name": "Severe", "badge": "Near the pulp", "hemodynamics": "Over half of the dentin", "summary": "Narrow path in enamel, wide lesion in dentin; enamel may collapse."},
+    ]},
+    "om_m18_occlusal_cervical": {"title": "Stages of Occlusal Caries (TOM p515-516; DMR p424)", "types": [
+        {"name": "Incipient", "badge": "Hard to see", "hemodynamics": "Gray shadow under the DEJ", "summary": "Not detected until dentin is reached."},
+        {"name": "Moderate", "badge": "Classic", "hemodynamics": "Broad based thin zone", "summary": "Opaque band of calcification between the lesion and the pulp."},
+        {"name": "Severe", "badge": "Cavity", "hemodynamics": "Large hole in the crown", "summary": "Exposure of the pulp is decided clinically."},
+    ]},
+    "om_m18_nursing_radiation_rampant": {"title": "Fast Forms of Caries (TOM p518-520; DMR p426-427)", "types": [
+        {"name": "Nursing bottle", "badge": "Infant", "hemodynamics": "Upper anteriors | First molars | Lower canines", "summary": "Sweet liquid pools during sleep; stop the bottle at 12 to 15 months."},
+        {"name": "Radiation", "badge": "Xerostomia", "hemodynamics": "Cervical region", "summary": "Superficial, circumferential and pigmented types."},
+        {"name": "Rampant", "badge": "10 or more a year", "hemodynamics": "Even lower anteriors", "summary": "Sudden, widespread, early involvement of the pulp."},
+    ]},
+    "om_m18_radiographic_dd_burnout": {"title": "Shadows That Mimic Caries (TOM p520-521; DMR p427-428)", "types": [
+        {"name": "Cervical burnout", "badge": "All teeth", "hemodynamics": "Triangular | Edge intact", "summary": "Between the enamel cap and the bone level."},
+        {"name": "Erosion", "badge": "Clinical check", "hemodynamics": "Saucer | Sloping margins", "summary": "Ruled out by clinical examination."},
+        {"name": "Non-opaque filling", "badge": "Prepared cavity", "hemodynamics": "Sharp uniform margin", "summary": "Surgically prepared outline."},
+        {"name": "Internal resorption", "badge": "Pink tinge", "hemodynamics": "Pulp outline effaced", "summary": "Sharply defined margins."},
+        {"name": "External resorption", "badge": "Cervical", "hemodynamics": "Sharp demarcation", "summary": "No decalcification beyond the site."},
+        {"name": "Hypoplasia", "badge": "Multiple", "hemodynamics": "Several small dark spots", "summary": "Visual inspection settles it."},
+    ]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m18_burnout", "title": "Dark Necks on Every Premolar", "clue": "Bitewing with triangular radiolucencies at the necks of nearly all teeth; the root edges are intact.", "diagnosis": "Cervical burnout.", "viva_pearl": "At the neck the beam crosses only dentin (DMR p428)."},
+    {"id": "spot_m18_nursing", "title": "Root Stumps in a Toddler", "clue": "Child who sleeps with a milk bottle; upper anterior teeth are reduced to stumps while the lower incisors look sound.", "diagnosis": "Nursing bottle caries.", "viva_pearl": "First permanent molars and mandibular canines are the other listed sites (TOM p519)."},
+    {"id": "spot_m18_radiation", "title": "Crowns Lost at the Neck", "clue": "Dry mouth after radiotherapy; brown lesions encircle the cervical region of many teeth.", "diagnosis": "Radiation caries, circumferential type.", "viva_pearl": "Xerostomia is the causative factor (DMR p427)."},
+    {"id": "spot_m18_mach", "title": "Thin Line Under Sound Enamel", "clue": "A narrow dark line at the enamel and dentin junction of a molar, also seen on its unaffected neighbors.", "diagnosis": "Mach band effect.", "viva_pearl": "An optical illusion at boundaries of sharp contrast (DMR p424)."},
+    {"id": "spot_m18_zone", "title": "White S Under a Filling", "clue": "Old amalgam with an S-shaped opaque zone in the dentin beneath it and darker dentin on either side.", "diagnosis": "Radiopaque zone from tin and zinc ions, simulating recurrent caries.", "viva_pearl": "The dark dentin beside it is normal, by contrast (TOM p517; DMR p430)."},
+    {"id": "spot_m18_arrested", "title": "Hard Brown Saucer", "clue": "Large open occlusal cavity with a hard, brown, polished floor that holds no food and gives no pain.", "diagnosis": "Arrested caries with eburnation of dentin.", "viva_pearl": "A sclerotic line may lie under the radiolucency (TOM p520). Absence of pain is an added clue, not in the source."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m18_burn_caries", "title": "Cervical Burnout versus Cervical Caries (TOM p521)", "table": [["Cervical burnout", "Triangular, all teeth, intact outline", "No treatment (extra)"], ["Cervical caries", "Saucer-shaped, localized, cavitated", "Confirm clinically and restore"]]},
+    {"id": "comp_m18_acute_chronic", "title": "Acute versus Chronic Caries (TOM p520)", "table": [["Acute caries", "Small opening, constant pain, young adults", "Early pulp involvement"], ["Chronic caries", "Large opening, brown dentin, little pain", "Late pulp involvement"]]},
+    {"id": "comp_m18_occ_buccal", "title": "Occlusal versus Buccal Caries on the Film (DMR p425)", "table": [["Occlusal caries", "Extensive, poorly defined", "Under the DEJ"], ["Buccal caries", "Small, round, sharp border", "Ring of sound enamel"]]},
+])
