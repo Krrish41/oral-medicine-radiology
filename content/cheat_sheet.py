@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27) and 14.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14 and 15.
 """
 
 CHAPTERS = [
@@ -426,6 +426,32 @@ CHAPTERS = [
 | **Fractionation** | 5-6 hours between fractions | Oxygen enhancement ratio 2.5 to 3.5 (TOM p374) |
 | **Radiation mucositis** | Second week | Topical anesthetic (TOM p375) |
 | **Photodynamic therapy** | 2 mg/kg, 48 hours, 628-635 nm | Depth 0.5-1 cm only (TOM p376) |"""
+            },
+            {
+                "title": "21. Oral Medicine Chapter 15: Orofacial Pain",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Pain (IASP)** | Unpleasant sensory and emotional experience | Poine means penalty (TOM p409) |
+| **Theories** | Descartes 1644; Muller 1842; gate control | Large fibers close, small fibers open the gate (TOM p412) |
+| **Measurement** | VAS 10 cm; McGill 20 groups, 78 types; multiaxial 61 items | Graded chronic pain scale has four grades (TOM p413) |
+| **Chronic pain** | 6 months; nowadays 3 months | Hyperalgesia, allodynia, COMT gene (TOM p415) |
+| **Acute pulpitis** | Worse at night | Heat worsens, cold water relieves (TOM p416) |
+| **Cracked tooth** | Initiation or release of the bite | Dye, transillumination, wooden stick (TOM p417) |
+| **Muscle reference** | Masseter: mandibular teeth, ear | Temporalis: maxillary teeth, orbit (TOM p418) |
+| **Migraine** | Women 4:1; 1 to 4 a month | Propranolol; sumatriptan 50-100 mg (TOM p419) |
+| **Cluster headache** | 15 minutes to 3 hours, males | Alarm clock; oxygen 9 L/min (TOM p419) |
+| **Temporal arteritis** | Over 50 years | Blindness; corticosteroids (TOM p420) |
+| **Paroxysmal hemicrania** | Females | Indomethacin 25-150 mg daily (TOM p421) |
+| **Atypical facial pain** | Sixth decade, women | Exclusion; hot spot; tricyclics (TOM p421) |
+| **Trigeminal neuralgia** | After 35 years, right side, women | Trigger zones; carbamazepine 100 mg twice daily, limit 1200 mg (TOM p422-423) |
+| **Radiofrequency, rhizotomy** | 60-90 C; recurrence 20 percent | Foramen ovale approach (TOM p424) |
+| **Glossopharyngeal neuralgia** | 30-60 seconds | Swallowing; syncope; topical anesthetic (TOM p424-425) |
+| **Geniculate neuralgia** | Nerve of Wrisberg (VII) | Ramsay Hunt syndrome (TOM p425) |
+| **Eagle's syndrome** | Classic, carotid, traumatic | Slow head rotation; infiltration relieves (TOM p425-426) |
+| **Trotter's syndrome** | Nasopharyngeal tumor | Deafness, palatal immobility, trismus (TOM p426) |
+| **Burning mouth syndrome** | 5.1 percent; over 50 | Normal mucosa; worst in the evening (TOM p427) |
+| **Analgesics** | Aspirin 650 mg; ibuprofen 200 or 400-600 mg | Codeine 60-90 mg for moderate pain (TOM p429) |
+| **TENS; electro-acupuncture** | 50-100 Hz; 2 Hz | Without opioids; with opioids (TOM p430-431) |"""
             }
         ]
     }

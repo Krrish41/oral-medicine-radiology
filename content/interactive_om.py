@@ -750,3 +750,80 @@ PAIRS.extend([
         ["Osteolytic", "Moth eaten radiolucency", "Most carcinomas"],
         ["Osteoblastic", "Salt and pepper, patchy sclerosis", "Prostate, breast; also thyroid"]]},
 ])
+
+
+# ---------------------------------------------------------------- TOM Chapter 15 (orofacial pain)
+PRESETS.update({
+    "om_m15_definitions_types": {
+        "title": "Types of Pain by Temporal Relationship (TOM p409)",
+        "types": [
+            {"name": "Intermittent", "badge": "Short", "hemodynamics": "Pain-Free Gaps", "summary": "Short pain separated by wholly pain-free periods."},
+            {"name": "Protracted", "badge": "Days", "hemodynamics": "One Long Episode", "summary": "A painful episode that lasts for several days."},
+            {"name": "Periodic", "badge": "Regular", "hemodynamics": "Recurring", "summary": "Regularly recurring episodes."},
+            {"name": "Intractable", "badge": "Resistant", "hemodynamics": "No Response", "summary": "Does not respond to therapy."}
+        ]
+    },
+    "om_m15_classification_acute_chronic": {
+        "title": "Classification of Orofacial Pain (TOM p414-415)",
+        "types": [
+            {"name": "Neuropathic, paroxysmal", "badge": "V | VII | IX", "hemodynamics": "Trigger Zones", "summary": "Trigeminal, geniculate and glossopharyngeal neuralgia."},
+            {"name": "Neuropathic, non-paroxysmal", "badge": "Lesion", "hemodynamics": "Trauma | Virus | Tumor", "summary": "Pain after nerve trauma, viral infection or neoplasm."},
+            {"name": "Central origin", "badge": "CNS", "hemodynamics": "Phantom | Thalamic", "summary": "Neuronal damage, phantom limb, brain tumor, multiple sclerosis."},
+            {"name": "Extraneural origin", "badge": "Commonest", "hemodynamics": "Dental | Muscle | Vessel", "summary": "Dental, alveolar, musculoskeletal, vascular and referred pain."},
+            {"name": "Unknown nature", "badge": "Secondary", "hemodynamics": "Outside the Nerve", "summary": "Nerves and receptors affected only secondarily."}
+        ]
+    },
+    "om_m15_musculoskeletal_tmj": {
+        "title": "Types of Muscle Pain (TOM p417-418)",
+        "types": [
+            {"name": "Local soreness", "badge": "Local Cause", "hemodynamics": "Primary Hyperalgesia", "summary": "Strain, injury, infection; trismus if elevators are involved."},
+            {"name": "Splinting", "badge": "Protective", "hemodynamics": "Active Movement Hurts", "summary": "Rigidity to avoid pain; little pain on passive movement."},
+            {"name": "Myofascial", "badge": "Trigger Areas", "hemodynamics": "Referred", "summary": "No spasm; pain felt at a distance from the trigger."},
+            {"name": "Spasm", "badge": "Sustained", "hemodynamics": "Even At Rest", "summary": "Contraction continues when the muscle is at rest."}
+        ]
+    },
+    "om_m15_arteritis_tension_cph": {
+        "title": "Headaches with Facial Pain (TOM p418-421)",
+        "types": [
+            {"name": "Migraine", "badge": "Female 4:1", "hemodynamics": "Throbbing", "summary": "Unilateral with nausea; propranolol prophylaxis."},
+            {"name": "Cluster", "badge": "Male", "hemodynamics": "Periorbital", "summary": "15 minutes to 3 hours; oxygen 9 L/min."},
+            {"name": "Tension", "badge": "Commonest", "hemodynamics": "Bilateral Pressing", "summary": "No nausea; activity does not worsen it."},
+            {"name": "Temporal arteritis", "badge": "Over 50", "hemodynamics": "Tender Artery", "summary": "Risk of blindness; corticosteroids."},
+            {"name": "Paroxysmal hemicrania", "badge": "Female", "hemodynamics": "Short and Frequent", "summary": "Indomethacin is absolutely effective."}
+        ]
+    },
+    "om_m15_eagle_symptomatic": {
+        "title": "Types of Eagle's Syndrome (TOM p425)",
+        "types": [
+            {"name": "Classic", "badge": "Tonsillectomy", "hemodynamics": "Scar on Nerve", "summary": "Pain while swallowing after tonsillectomy."},
+            {"name": "Carotid artery", "badge": "Calcified Ligament", "hemodynamics": "Vascular Pain", "summary": "Elongated process encroaches on the carotid vessels."},
+            {"name": "Traumatic", "badge": "Fracture", "hemodynamics": "Mineralized Ligament", "summary": "Follows fracture of a mineralized stylohyoid ligament."}
+        ]
+    },
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m15_tn", "title": "The Unshaven Half of the Face", "clue": "Woman of 55 with electric shocks of a few seconds in the right lower face on touching the lip; three sound molars already removed.",
+     "diagnosis": "Trigeminal neuralgia.", "viva_pearl": "Carbamazepine 100 mg twice daily, never above 1200 mg a day (TOM p423)."},
+    {"id": "spot_m15_eagle", "title": "Long Radiopaque Spur Behind the Ramus", "clue": "Adult with throat pain on swallowing and on turning the head, some months after tonsillectomy.",
+     "diagnosis": "Eagle's syndrome.", "viva_pearl": "Topical anesthetic fails; infiltration around the styloid relieves (TOM p426)."},
+    {"id": "spot_m15_temporal", "title": "Tender Cord on the Temple", "clue": "Woman of 68 with throbbing temple pain, pain on chewing, stiff shoulders and blurred sight.",
+     "diagnosis": "Temporal arteritis.", "viva_pearl": "Corticosteroids at once, or blindness may follow (TOM p420)."},
+    {"id": "spot_m15_crack", "title": "Sharp Pain on Letting Go of the Bite", "clue": "Tooth with no caries; pain when a wooden stick is released from one cusp.",
+     "diagnosis": "Cracked tooth syndrome.", "viva_pearl": "Fluid moves in the dentinal tubules (TOM p417)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m15_tn_afp", "title": "Trigeminal Neuralgia versus Atypical Facial Pain (TOM p421-423)", "table": [
+        ["Trigeminal neuralgia", "Paroxysms of seconds, trigger zone, one division", "Carbamazepine"],
+        ["Atypical facial pain", "Constant, vague, not anatomical", "Amitriptyline or nortriptyline"]]},
+    {"id": "comp_m15_mig_cluster", "title": "Migraine versus Cluster Headache (TOM p418-419)", "table": [
+        ["Migraine", "Women 4:1, throbbing, nausea, aura", "Propranolol, sumatriptan"],
+        ["Cluster headache", "Men, periorbital, lacrimation, same hour", "Oxygen 9 L/min, sumatriptan"]]},
+    {"id": "comp_m15_eagle_ix", "title": "Eagle's Syndrome versus Glossopharyngeal Neuralgia (TOM p424-426)", "table": [
+        ["Eagle's syndrome", "Topical anesthetic does not relieve", "Resection of the styloid"],
+        ["Glossopharyngeal neuralgia", "Topical anesthetic relieves", "Carbamazepine"]]},
+    {"id": "comp_m15_sup_deep", "title": "Superficial versus Deep Pain (TOM p415-416)", "table": [
+        ["Superficial", "Bright, exact, proportional", "Site and origin identical"],
+        ["Deep", "Dull, diffuse, not proportional", "Referred pain and secondary hyperalgesia"]]},
+])

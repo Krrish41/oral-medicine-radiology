@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, analogies and flashcards for Part A (Oral Medicine, TOM Reference).
 Merged into the registries of diagrams_data.py. Zero textbook images, radiographs or Unicode emojis.
-Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27) and 14.
+Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27), 14 and 15.
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -3934,4 +3934,388 @@ FLASHCARDS.update({
     "om_m13_radiotherapy_equipment": [{"q": "Cobalt half life?", "a": "5.27 years (TOM p371)."}, {"q": "Bragg's peak?", "a": "Protons, end of range (TOM p371)."}, {"q": "Megavoltage effect?", "a": "Compton (TOM p371)."}, {"q": "Electron energy?", "a": "4-20 MeV (TOM p372)."}, {"q": "Iodine-131 half life?", "a": "8 days (TOM p373)."}],
     "om_m13_radiotherapy_planning": [{"q": "Immobilization?", "a": "Transparent plastic shell (TOM p372)."}, {"q": "Isodose variation?", "a": "Less than 5 percent (TOM p373)."}, {"q": "Oxygen enhancement ratio?", "a": "2.5 to 3.5 (TOM p374)."}, {"q": "Gap between fractions?", "a": "5-6 hours (TOM p374)."}, {"q": "Mucositis starts?", "a": "Second week (TOM p375)."}],
     "om_m13_surgery_new_therapies": [{"q": "Commando?", "a": "Primary, bone and radical neck dissection (TOM p375)."}, {"q": "Porphyrin dose?", "a": "2 mg/kg (TOM p376)."}, {"q": "Laser?", "a": "628-635 nm (TOM p376)."}, {"q": "IMRT also called?", "a": "Tomotherapy (TOM p376)."}, {"q": "Suicide gene?", "a": "HSV thymidine kinase (TOM p376)."}],
+})
+
+
+# ---------------------------------------------------------------- TOM Chapter 15 (orofacial pain)
+
+def _face(cx, cy, s=1.0, fill="#5b6b86"):
+    """Front view of a face, about 130 units tall at s=1."""
+    r = _oval(cx, cy, 46 * s, 62 * s, fill, "#cbd5e1", 1.5)
+    r += _oval(cx - 47 * s, cy, 6 * s, 12 * s, fill, "#cbd5e1", 1.2) + _oval(cx + 47 * s, cy, 6 * s, 12 * s, fill, "#cbd5e1", 1.2)
+    for k in (-1, 1):
+        r += _oval(cx + k * 18 * s, cy - 14 * s, 8 * s, 4.5 * s, "#f8fafc", "#1e293b", 1) + _oval(cx + k * 18 * s, cy - 14 * s, 2.5 * s, 2.5 * s, "#1e293b", "none", 0)
+    r += _path(f"M{cx - 2 * s} {cy - 10 * s} L{cx - 8 * s} {cy + 12 * s} Q{cx} {cy + 17 * s} {cx + 8 * s} {cy + 12 * s}", "#1e293b", 1.4)
+    return r + _path(f"M{cx - 17 * s} {cy + 32 * s} Q{cx} {cy + 26 * s} {cx + 17 * s} {cy + 32 * s} Q{cx} {cy + 42 * s} {cx - 17 * s} {cy + 32 * s} Z", "#1e293b", 1, "#c08497")
+
+
+def _prof(cx, cy, s=1.0, fill="#5b6b86"):
+    """Left-facing profile, about 126 units tall at s=1, with the ear."""
+    pts = [("M", 38, 64), ("L", 36, 40), ("Q", 60, 10, 52, -24), ("Q", 42, -62, 0, -62), ("Q", -38, -60, -42, -24), ("L", -44, -12), ("L", -57, 8), ("L", -45, 12),
+           ("L", -49, 20), ("L", -43, 25), ("L", -47, 32), ("Q", -44, 50, -26, 48), ("L", -8, 46), ("L", -4, 64)]
+    d = " ".join(q[0] + " ".join(f"{(cx if i % 2 == 0 else cy) + v * s:.0f}" for i, v in enumerate(q[1:])) for q in pts)
+    r = _path(d + " Z", "#cbd5e1", 1.5, fill) + _oval(cx + 14 * s, cy + 2 * s, 7 * s, 12 * s, "#7487a5", "#cbd5e1", 1.2)
+    return r + _oval(cx - 32 * s, cy - 12 * s, 6 * s, 3.5 * s, "#f8fafc", "#1e293b", 1)
+
+
+def _glow(cx, cy, rx, ry, col="#ef4444", op=0.6):
+    return f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" fill="{col}" opacity="{op}"/>'
+
+
+def _svg_m15_types():
+    p = _open14(452, "PAIN: THREE FACTORS OF DIAGNOSIS AND FIVE WAYS TO DESCRIBE IT (TOM p409)")
+    p.append(_path("M450 62 L290 150 H610 Z", "#3b82f6", 2, "#101a33") + _t(450, 128, "DIAGNOSIS OF PAIN", "#bfdbfe", 12, weight="700"))
+    p.append(_box(370, 46, 160, 28, "HISTORY", "#10b981", 11) + _box(200, 142, 180, 28, "CLINICAL EXAMINATION", "#f59e0b", 11) + _box(520, 142, 180, 28, "KNOWLEDGE", "#a78bfa", 11))
+    data = [("INTENSITY", ["Mild: simple analgesic", "Moderate: narcotic", "Severe: remove cause or interrupt pathway"]),
+            ("TIME", ["Intermittent, continuous", "Protracted: several days", "Recurrent, periodic", "Intractable: no response"]),
+            ("QUALITY", ["Bright or dull", "Steady or paroxysmal", "Pricking, stinging, burning", "Throbbing, aching, itching"]),
+            ("ONSET", ["Spontaneous", "Induced", "Triggered: response out of proportion"]),
+            ("LOCALIZATION", ["Localized or diffuse", "Radiating, spreading", "Lancinating", "Enlarging, migrating"])]
+    for i, (h, ls) in enumerate(data):
+        x = 24 + i * 172
+        p.append(_panel(x, 190, 164, 176, h) + _wrap(x + 82, 236, ls, 26, 10, 15, 8))
+    p.append(_box(24, 380, 420, 32, "SUBJECTIVE: the patient's own description", "#3b82f6", 11) + _box(456, 380, 420, 32, "OBJECTIVE: vital signs, skin color, pupil size, muscle effects", "#3b82f6", 11))
+    p.append(_t(450, 436, "The higher the intensity, the shorter the time it can be tolerated", _YEL, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m15_neuro():
+    def nerve(cx, cy):
+        s = _oval(cx, cy, 62, 58, "#1e3a5f", "#e2e8f0", 4)
+        for a, b in ((-26, -18), (24, -20), (0, 24)):
+            s += _oval(cx + a, cy + b, 21, 19, "#0b1329", "#fbbf24", 2.5) + _dots([(cx + a + i * 9 - 9, cy + b + j * 9 - 5) for i in range(3) for j in range(2)], 3, "#93c5fd")
+        return s
+
+    def mem(inside, na, k, col):
+        def draw(cx, cy):
+            s = f'<rect x="{cx - 86}" y="{cy - 8}" width="172" height="16" fill="{col}" stroke="#e2e8f0"/>'
+            sg = ("+", "-") if inside == "neg" else ("-", "+")
+            for i in range(6):
+                s += _t(cx - 70 + i * 28, cy - 16, sg[0], "#fca5a5", 13, weight="700") + _t(cx - 70 + i * 28, cy + 24, sg[1], "#93c5fd", 13, weight="700")
+            s += _t(cx, cy - 44, "OUTSIDE", "#94a3b8", 9) + _t(cx, cy + 54, "INSIDE", "#94a3b8", 9)
+            if na:
+                s += _path(f"M{cx - 34} {cy - 40} V{cy + 34} M{cx - 40} {cy + 26} L{cx - 34} {cy + 36} L{cx - 28} {cy + 26}", "#ef4444", 2.5) + _t(cx - 52, cy - 32, "Na+", "#fca5a5", 11, weight="700")
+            if k:
+                s += _path(f"M{cx + 34} {cy + 40} V{cy - 34} M{cx + 28} {cy - 26} L{cx + 34} {cy - 36} L{cx + 40} {cy - 26}", "#10b981", 2.5) + _t(cx + 52, cy + 42, "K+", "#bbf7d0", 11, weight="700")
+            return s
+        return draw
+
+    return _m12("NERVE STRUCTURE AND CONDUCTION OF AN IMPULSE (TOM p410-412)",
+                [("NERVE SECTION", nerve, ["White: epineurium. Yellow: perineurium", ("Between fibers: endoneurium", _YEL)]),
+                 ("1. REST", mem("neg", False, False, "#475569"), ["Polarized: inside negative", "Not permeable to sodium"]),
+                 ("2. DEPOLARIZATION", mem("pos", True, False, "#991b1b"), ["Acetylcholine; sodium enters", "Potential abolished"]),
+                 ("3. REPOLARIZATION", mem("neg", False, True, "#166534"), ["Potassium leaves", "Potential restored"])],
+                [("Sodium pump: active", "#ef4444"), ("Impulse: passive ion movement", "#10b981"), ("Nodes of Ranvier: every 1 mm", "#f59e0b"), ("First synapse: substantia gelatinosa", "#a78bfa")],
+                [("Merkel: oral touch. Meissner: skin touch. Ruffini: warmth and pressure. Krause: cold. Free endings: pain", _WHT)])
+
+
+def _svg_m15_gate():
+    p = _open14(440, "GATE CONTROL THEORY OF PAIN (TOM p412-413)")
+    p.append(f'<rect x="250" y="120" width="330" height="190" rx="14" fill="{_PANEL}" stroke="#3b82f6" stroke-width="2" stroke-dasharray="6,4"/>' + _t(415, 296, "DORSAL HORN OF THE SPINAL CORD", "#93c5fd", 11, weight="700"))
+    p.append(_oval(340, 215, 58, 34, "#1e3a5f", "#fbbf24", 2.5) + _t(340, 211, "SUBSTANTIA", _YEL, 10, weight="700") + _t(340, 225, "GELATINOSA (gate)", _YEL, 10, weight="700"))
+    p.append(_oval(516, 215, 40, 34, "#4c1d95", "#c4b5fd", 2.5) + _t(516, 219, "T-CELL", "#ede9fe", 12, weight="700"))
+    p.append(_path("M398 215 H470 M462 208 L474 215 L462 222", "#fbbf24", 2.5))
+    p.append(_path("M150 170 H240 Q290 170 306 188", "#10b981", 7) + _path("M150 262 H240 Q290 262 306 242", "#ef4444", 2.5))
+    p.append(_box(24, 150, 130, 42, "LARGE FIBERS", "#10b981", 11) + _box(24, 242, 130, 42, "SMALL FIBERS", "#ef4444", 11))
+    p.append(_t(206, 156, "close the gate", _GRN, 10.5) + _t(206, 284, "open the gate", _RED, 10.5))
+    p.append(_box(300, 56, 230, 36, "BRAIN: descending control", "#a78bfa", 11) + _path("M390 92 V176 M384 168 L390 180 L396 168", "#a78bfa", 2.5))
+    p.append(_path("M556 215 H640 M630 208 L644 215 L630 222", "#c4b5fd", 3) + _box(646, 180, 230, 70, "PAIN PERCEPTION AND RESPONSE", "#ef4444", 11))
+    p.append(_t(761, 272, "only when T-cell output reaches", "#cbd5e1", 10.5) + _t(761, 288, "a critical level", "#cbd5e1", 10.5))
+    _strip(p, 330, [("Descartes 1644: specificity", "#64748b"), ("Goldscheiders: pattern", "#64748b"), ("Livingstone: central summation", "#64748b"), ("Noordenbos: sensory interaction", "#64748b")])
+    p.append(_t(450, 392, "Measurement: numeric 1-10; visual analogue line 10 cm; McGill 20 groups, 78 words; multiaxial 61 items", _WHT, 11) + _t(450, 416, "Rubbing works because large fibers close the gate", _YEL, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m15_class():
+    p = _open14(500, "CLASSIFICATION OF OROFACIAL PAIN (TOM p414-415)")
+    p.append(_box(330, 48, 240, 32, "OROFACIAL PAIN", "#e2e8f0", 12) + _line(450, 80, 450, 98) + _line(160, 98, 790, 98))
+    for x in (160, 480, 790):
+        p.append(_line(x, 98, x, 112))
+    p.append(_box(40, 112, 240, 32, "NEUROPATHIC (V, VII, IX, X)", "#ef4444", 11) + _box(340, 112, 280, 32, "NON-NEUROPATHIC", "#3b82f6", 11) + _box(704, 112, 172, 32, "UNKNOWN NATURE", "#94a3b8", 11))
+    for x, h, ls, c in [(24, "PAROXYSMAL", ["Trigeminal", "Geniculate", "Glossopharyngeal"], "#ef4444"), (166, "NON-PAROXYSMAL", ["Trauma", "Viral", "Neoplasm"], "#ef4444"),
+                        (308, "CENTRAL", ["Neuronal damage", "Phantom limb, causalgia", "Brain tumor", "Multiple sclerosis"], "#3b82f6")]:
+        p.append(f'<rect x="{x}" y="164" width="134" height="126" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(x + 67, 184, h, c, 10.5, weight="700") + _wrap(x + 67, 206, ls, 21, 10, 14, 5))
+    p.append(f'<rect x="450" y="164" width="240" height="126" rx="8" fill="{_PANEL}" stroke="#3b82f6" stroke-width="1.5"/>' + _t(570, 184, "EXTRANEURAL", "#3b82f6", 10.5, weight="700") + _wrap(570, 206, ["Dental", "Alveolar and adjacent tissue", "Musculoskeletal", "Vascular", "Referred: ear, sinus, gland, heart"], 40, 10, 14, 2))
+    p.append(f'<rect x="704" y="164" width="172" height="126" rx="8" fill="{_PANEL}" stroke="#94a3b8" stroke-width="1.5"/>' + _wrap(790, 206, ["Nerve affected only secondarily (caries, periodontal disease, mouth ulcers)"], 26, 10, 15))
+    p.append(_panel(24, 306, 420, 134, "ACUTE PAIN") + _wrap(234, 350, ["Protective; sympathetic stimulation", "Shows the nature and site of the disturbance", ("Pulpitis, sinusitis, pericoronitis, quinsy", _YEL)], 60, 10.5, 16, 8))
+    p.append(_panel(456, 306, 420, 134, "CHRONIC PAIN") + _wrap(666, 350, ["Over 6 months; nowadays over 3 months", "No biological function; not self limiting", ("Hyperalgesia, allodynia, depression, dysfunction", _YEL)], 60, 10.5, 16, 8))
+    p.append(_t(450, 470, "Table 15.2: superficial (cutaneous, mucogingival), deep (dental, musculoskeletal, vascular, visceral), neurogenous, psychogenic", _WHT, 10.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m15_dental():
+    def pulp(cx, cy):
+        s = _bone(cx - 70, cy, 140, 62) + _tooth(cx, cy, 48, s=2.2)
+        return s + _path(f"M{cx} {cy - 14} V{cy + 40}", "#ef4444", 5) + _oval(cx + 13, cy - 38, 9, 9, "#3f2a14", "#1c1917") + _path(f"M{cx + 44} {cy - 58} L{cx + 24} {cy - 44}", "#38bdf8", 3) + _t(cx + 50, cy - 60, "heat, cold", "#7dd3fc", 9.5)
+
+    def perio(cx, cy):
+        s = _bone(cx - 70, cy, 140, 62) + _path(f"M{cx - 27} {cy + 2} L{cx - 11} {cy + 54} Q{cx} {cy + 62} {cx + 11} {cy + 54} L{cx + 27} {cy + 2}", "#ef4444", 5) + _tooth(cx, cy, 48, s=2.2)
+        return s + _path(f"M{cx - 74} {cy - 26} H{cx - 38} M{cx - 46} {cy - 32} L{cx - 36} {cy - 26} L{cx - 46} {cy - 20} M{cx} {cy - 64} V{cy - 48}", "#fbbf24", 3) + _t(cx - 56, cy - 40, "press", _YEL, 9.5)
+
+    def crack(cx, cy):
+        s = _bone(cx - 70, cy, 140, 62) + _tooth(cx, cy, 48, s=2.2) + _path(f"M{cx + 4} {cy - 46} L{cx + 9} {cy - 28} L{cx + 3} {cy - 12} L{cx + 8} {cy + 4}", "#b91c1c", 2.5)
+        return s + f'<rect x="{cx + 6}" y="{cy - 58}" width="44" height="9" rx="2" fill="#d6a77a"/>' + _t(cx + 50, cy - 38, "stick", "#fcd34d", 9.5)
+
+    def aero(cx, cy):
+        s = _bone(cx - 70, cy, 140, 62) + _tooth(cx, cy, 48, s=2.2) + _oval(cx, cy + 50, 14, 10, "#7f1d1d", "#ef4444", 1.5)
+        return s + _path(f"M{cx - 60} {cy - 44} L{cx - 34} {cy - 56} L{cx - 30} {cy - 62} L{cx - 26} {cy - 57} L{cx - 14} {cy - 54} L{cx - 26} {cy - 51} L{cx - 36} {cy - 44} Z", "#e2e8f0", 1, "#94a3b8")
+
+    return _m12("PAINS OF DENTAL ORIGIN (TOM p416-417)",
+                [("PULPAL", pulp, ["Poorly located, worse at night", ("Late: heat worse, cold relieves", _YEL)]),
+                 ("PERIODONTAL", perio, ["Exactly located", ("Lateral or axial pressure", _YEL)]),
+                 ("CRACKED TOOTH", crack, ["Pain on starting or releasing the bite", ("Dye, light, stick on one cusp", _YEL)]),
+                 ("AERODONTALGIA", aero, ["Altitude or deep sea diving", ("Subclinical pulpitis, poor obturation", _YEL)])],
+                [("Superficial: bright, exact, proportional", "#10b981"), ("Deep: dull, diffuse, refers", "#ef4444"), ("Many opposing teeth: bruxism", "#f59e0b")],
+                [("Non-dental toothache: nasal mucosa, temporalis, masseter, antrum, heart (TOM p417)", _WHT)], cap=76)
+
+
+def _svg_m15_muscle():
+    p = _open14(470, "ZONES OF PAIN REFERENCE FROM MYOFASCIAL TRIGGERS (TOM p418)")
+    p.append(_panel(24, 50, 400, 330, "PROFILE") + _prof(230, 220, 2.1))
+    z = [(214, 118, 34, 22, "#ef4444", "1"), (190, 290, 40, 24, "#38bdf8", "2"), (256, 288, 20, 14, "#f59e0b", "3"), (238, 222, 12, 12, "#a78bfa", "4"), (288, 214, 13, 20, "#10b981", "5"), (290, 112, 26, 20, "#f472b6", "6"), (290, 330, 20, 22, "#facc15", "7")]
+    for x, y, a, b, c, n in z:
+        p.append(_glow(x, y, a, b, c, 0.65) + _t(x, y + 5, n, "#0b1329", 13, weight="700"))
+    rows = [("1 Temporalis", "Temple, orbit, maxillary teeth", "#ef4444"), ("2 Masseter", "Ear, TMJ, mandibular teeth", "#38bdf8"), ("3 Medial pterygoid", "Below the ear, behind the mandible", "#f59e0b"), ("4 Lateral pterygoid", "TMJ", "#a78bfa"),
+            ("5 Sternomastoid", "Ear, pre-auricular area, whole face", "#10b981"), ("6 Splenius capitis", "Parietal region", "#f472b6"), ("7 Trapezius", "Neck, temple, frontal region", "#facc15")]
+    for i, (m, r, c) in enumerate(rows):
+        y = 50 + i * 48
+        p.append(f'<rect x="440" y="{y}" width="436" height="40" rx="7" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(454, y + 25, m, c, 11.5, "start", "700") + _t(596, y + 25, r, "#e2e8f0", 11, "start"))
+    _strip(p, 396, [("Splinting: painful on active movement only", "#3b82f6"), ("Spasm: contracted even at rest", "#ef4444"), ("Joint surfaces: painless, no receptors", "#10b981")])
+    p.append(_t(450, 454, "TMJ pain arises from the disc attachments, retrodiscal pad and capsule", _WHT, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m15_migraine():
+    def mig(cx, cy):
+        return _face(cx, cy) + _glow(cx + 24, cy - 34, 26, 24) + _rays(cx + 24, cy - 34, 26, 38, 10, col="#fca5a5", sw=1.6)
+
+    def clus(cx, cy):
+        s = _face(cx, cy) + _glow(cx + 19, cy - 14, 20, 16) + _glow(cx + 22, cy + 14, 14, 14, "#f59e0b", 0.45)
+        return s + _dots([(cx + 22, cy + 2), (cx + 25, cy + 12), (cx + 5, cy + 21)], 3, "#38bdf8")
+
+    def vess(cx, cy):
+        s = ""
+        for i, (r, c, t) in enumerate([(9, "#93c5fd", "constriction"), (9, "#64748b", "ischemia"), (24, "#ef4444", "dilatation, pain")]):
+            y = cy - 42 + i * 42
+            s += _oval(cx - 46, y, 25, 25 if r > 10 else 13, "#7f1d1d" if r > 10 else "#1e3a5f", c, 2.5) + _t(cx - 14, y + 4, t, c, 10.5, "start")
+        return s
+
+    return _m12("MIGRAINE AND CLUSTER HEADACHE (TOM p418-419)",
+                [("MIGRAINE", mig, ["Women 4:1; temporal, frontal, orbital", ("Throbbing, nausea, light and sound", _YEL)]),
+                 ("VASCULAR SEQUENCE", vess, ["Trigeminovascular neurons are activated", ("Autosomal dominant tendency", _YEL)]),
+                 ("CLUSTER HEADACHE", clus, ["Men; periorbital, 15 min to 3 hours", ("Tears, runny nose, miosis, same hour", _YEL)])],
+                [("Prophylaxis: propranolol", "#3b82f6"), ("Sumatriptan 50-100 mg", "#a78bfa"), ("Ergotamine 2 mg sublingual", "#f59e0b"), ("Cluster: oxygen 9 L/min", "#10b981")],
+                [("Aura: scintillation, scotoma, aphasia, numbness of one side of face and arm", _WHT)], art=140)
+
+
+def _svg_m15_headaches():
+    def art(cx, cy):
+        s = _prof(cx, cy) + _path(f"M{cx + 6} {cy + 10} Q{cx - 4} {cy - 8} {cx + 6} {cy - 20} Q{cx + 14} {cy - 30} {cx + 2} {cy - 38} M{cx + 4} {cy - 18} Q{cx - 10} {cy - 24} {cx - 16} {cy - 36}", "#ef4444", 4.5)
+        return s + _glow(cx - 30, cy - 12, 12, 9, "#fbbf24", 0.5) + _glow(cx - 20, cy + 34, 18, 9, "#f59e0b", 0.5)
+
+    def tens(cx, cy):
+        s = _face(cx, cy) + f'<rect x="{cx - 48}" y="{cy - 46}" width="96" height="15" rx="6" fill="#ef4444" opacity="0.7"/>'
+        return s + _path(f"M{cx - 72} {cy - 38} H{cx - 54} M{cx - 60} {cy - 44} L{cx - 52} {cy - 38} L{cx - 60} {cy - 32} M{cx + 72} {cy - 38} H{cx + 54} M{cx + 60} {cy - 44} L{cx + 52} {cy - 38} L{cx + 60} {cy - 32}", "#fbbf24", 2.5)
+
+    def cph(cx, cy):
+        return _face(cx, cy) + _glow(cx + 24, cy - 20, 24, 20) + _dots([(cx + 22, cy + 2), (cx + 24, cy + 12)], 3, "#38bdf8")
+
+    def caro(cx, cy):
+        return _prof(cx, cy) + _path(f"M{cx + 14} {cy + 62} V{cy + 40} Q{cx + 12} {cy + 30} {cx + 2} {cy + 24} M{cx + 14} {cy + 42} Q{cx + 20} {cy + 32} {cx + 22} {cy + 22}", "#ef4444", 5) + _glow(cx + 14, cy + 40, 13, 11, "#fbbf24", 0.55)
+
+    return _m12("TEMPORAL ARTERITIS, TENSION HEADACHE, PAROXYSMAL HEMICRANIA, CAROTIDYNIA (TOM p420-421)",
+                [("TEMPORAL ARTERITIS", art, ["Over 50; tender swollen artery; jaw pain", ("Danger: blindness", _RED)]),
+                 ("TENSION", tens, ["Commonest; bilateral, pressing", ("No nausea; activity harmless", _YEL)]),
+                 ("PAROXYSMAL HEMICRANIA", cph, ["Female; short, frequent attacks", ("Indomethacin always works", _YEL)]),
+                 ("CAROTIDYNIA", caro, ["Tender throbbing carotid", ("Worst at the bifurcation", _YEL)])],
+                [("Corticosteroid", "#ef4444"), ("Aspirin, amitriptyline, relaxation", "#3b82f6"), ("Indomethacin 25-150 mg daily", "#10b981")],
+                [("Arteritis: also tongue blanching or gangrene, and polymyalgia rheumatica of shoulders and hips", _WHT)], art=140, cap=76)
+
+
+def _svg_m15_atypical():
+    def tn(cx, cy):
+        s = _face(cx, cy) + _glow(cx - 24, cy + 24, 17, 22)
+        return s + _dots([(cx - 16, cy + 32), (cx - 9, cy + 12), (cx - 28, cy + 8)], 4, "#fbbf24") + _path(f"M{cx} {cy - 62} V{cy + 62}", "#e2e8f0", 1.2, dash="4,4")
+
+    def afp(cx, cy):
+        return _face(cx, cy) + _glow(cx - 8, cy + 22, 48, 28, "#a78bfa", 0.5) + _glow(cx + 40, cy - 22, 24, 26, "#a78bfa", 0.4) + _glow(cx + 6, cy + 62, 34, 14, "#a78bfa", 0.4)
+
+    def psy(cx, cy):
+        s = ""
+        for i, (t, c) in enumerate([("INTENSIFICATION: commonest", "#f59e0b"), ("CONVERSION HYSTERIA", "#38bdf8"), ("DELUSIONAL: very rare", "#ef4444")]):
+            s += _box(cx - 112, cy - 56 + i * 40, 224, 30, t, c, 10.5)
+        return s
+
+    return _m12("ATYPICAL FACIAL PAIN AND PSYCHOGENIC PAIN (TOM p421, p427)",
+                [("TRIGEMINAL NEURALGIA", tn, ["Seconds; one division; trigger zones", ("Never crosses the midline", _YEL)]),
+                 ("ATYPICAL FACIAL PAIN", afp, ["Constant, deep, vague; no anatomy", ("Women, sixth decade; hot spot on scan", _YEL)]),
+                 ("PSYCHOGENIC PAIN", psy, ["Emotion opens the gate; many teeth hurt", ("Gate setting in the brainstem", _YEL)])],
+                [("Diagnosis by exclusion", "#ef4444"), ("Amitriptyline, nortriptyline", "#3b82f6"), ("Care in coronary heart disease", "#f59e0b"), ("Psychotherapy, TENS, nerve block", "#10b981")],
+                [("Rule out: sinus allergy, cracked tooth, referred headache, bone on nerve, myofascial pain, neuralgia, TMJ disorder, nerve trauma", _WHT)], art=140)
+
+
+def _svg_m15_tn():
+    p = _open14(500, "TRIGEMINAL NEURALGIA: DIVISIONS, TRIGGER ZONES AND TREATMENT (TOM p422-424)")
+    p.append(_panel(24, 50, 380, 364, "FACE"))
+    cx, cy = 214, 230
+    p.append(_face(cx, cy, 2.1))
+    p.append(_path(f"M{cx - 92} {cy - 44} Q{cx - 60} {cy - 128} {cx} {cy - 129} V{cy + 2} L{cx - 20} {cy - 14} Z", "#10b981", 1.5, "rgba(16,185,129,0.28)"))
+    p.append(_path(f"M{cx - 92} {cy - 40} L{cx - 20} {cy - 10} L{cx} {cy + 6} V{cy + 66} L{cx - 40} {cy + 66} L{cx - 90} {cy + 14} Z", "#f59e0b", 1.5, "rgba(245,158,11,0.32)"))
+    p.append(_path(f"M{cx - 92} {cy + 20} L{cx - 40} {cy + 70} H{cx} V{cy + 129} Q{cx - 72} {cy + 122} {cx - 92} {cy + 20} Z", "#ef4444", 1.5, "rgba(239,68,68,0.34)"))
+    for x, y, t, c in [(62, 150, "V1", "#10b981"), (62, 232, "V2", "#f59e0b"), (62, 330, "V3", "#ef4444")]:
+        p.append(_t(x, y, t, c, 14, weight="700"))
+    for x, y in [(cx - 34, cy + 66), (cx - 16, cy + 26), (cx - 58, cy + 18), (cx - 38, cy - 46)]:
+        p.append(f'<circle cx="{x}" cy="{y}" r="7" fill="#fef08a" stroke="#1e293b" stroke-width="1.5"/>')
+    p.append(_t(214, 384, "Yellow dots: lip border, ala, cheek, eye", _YEL, 11) + _t(214, 402, "Right side, lower face, women, after 35", _WHT, 10.5))
+    p.append(_t(648, 66, "TREATMENT LADDER", "#93c5fd", 12, weight="700"))
+    steps = [("Carbamazepine 100 mg twice daily, never over 1200 mg a day", "#10b981"), ("Phenytoin 300-400 mg, baclofen 5 mg x 3, gabapentin, oxcarbazepine", "#10b981"), ("Alcohol block: V2 at foramen rotundum, V3 at foramen ovale", "#3b82f6"),
+             ("Peripheral neurectomy: lingual, mental, buccal", "#3b82f6"), ("Radiofrequency 60 to 90 C, balloon compression of the ganglion", "#a78bfa"), ("Microvascular decompression by retromastoid craniotomy", "#ef4444"), ("Rhizotomy (20 percent recur), gamma knife, bulbar tractotomy", "#ef4444")]
+    for i, (s, c) in enumerate(steps):
+        y = 80 + i * 48
+        p.append(_box(420, y, 456, 34, s, c, 11))
+        if i < 6:
+            p.append(_path(f"M648 {y + 34} V{y + 46} M643 {y + 41} L648 {y + 47} L653 {y + 41}", "#94a3b8", 1.8))
+    _strip(p, 428, [("Seconds to a few minutes", "#f59e0b"), ("None during sleep", "#f59e0b"), ("No sensory loss", "#f59e0b"), ("Never crosses the midline", "#f59e0b")])
+    p.append(_t(450, 486, "Cause: superior cerebellar artery on the sensory root, with demyelination (TOM p422)", _WHT, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m15_ninth():
+    def v(cx, cy):
+        return _prof(cx, cy) + _glow(cx - 34, cy + 22, 18, 22) + _dots([(cx - 45, cy + 22), (cx - 46, cy + 8)], 4, "#fef08a")
+
+    def ix(cx, cy):
+        return _prof(cx, cy) + _glow(cx - 4, cy + 34, 18, 14) + _glow(cx + 14, cy + 2, 10, 14, "#ef4444", 0.5) + _dots([(cx - 4, cy + 34)], 5, "#fef08a")
+
+    def vii(cx, cy):
+        return _prof(cx, cy) + _glow(cx + 14, cy + 2, 13, 17) + _glow(cx - 30, cy + 22, 14, 7, "#ef4444", 0.45) + _dots([(cx + 14, cy + 6)], 5, "#fef08a") + _dots([(cx + 9, cy - 6), (cx + 18, cy - 8), (cx + 19, cy + 1)], 2.5, "#7dd3fc")
+
+    def occ(cx, cy):
+        return _prof(cx, cy) + _glow(cx + 40, cy - 12, 17, 28) + _dots([(cx + 42, cy + 12)], 5, "#fef08a")
+
+    return _m12("FOUR NEURALGIAS: SITE OF PAIN AND TRIGGER OR TENDER POINT (TOM p422-425)",
+                [("TRIGEMINAL (V)", v, ["Face and jaws", ("Touch the lip or ala", _YEL)]),
+                 ("GLOSSOPHARYNGEAL (IX)", ix, ["Ear, tonsil, posterior tongue", ("Swallowing; 30-60 seconds", _YEL)]),
+                 ("GENICULATE (VII)", vii, ["Ear, anterior tongue, soft palate", ("Touch the ear; vesicles in zoster", _YEL)]),
+                 ("OCCIPITAL", occ, ["Stabbing pain in the occiput", ("Tender superior nuchal line", _YEL)])],
+                [("IX: syncope, arrhythmia", "#ef4444"), ("VII with zoster: Ramsay Hunt", "#a78bfa"), ("IX test: topical anesthetic on tonsil", "#10b981"), ("Occipital nerve block", "#3b82f6")],
+                [("Red: area of pain. Yellow: trigger or tender point", _WHT)], art=140)
+
+
+def _svg_m15_eagle():
+    def base(cx, cy, long=True, broken=False):
+        s = _path(f"M{cx - 60} {cy - 58} Q{cx} {cy - 72} {cx + 66} {cy - 54} L{cx + 58} {cy - 36} Q{cx + 20} {cy - 44} {cx - 56} {cy - 40} Z", "#94a3b8", 1.5, "#64748b") + _t(cx - 24, cy - 48, "temporal bone", "#e2e8f0", 9)
+        s += _oval(cx - 42, cy + 58, 24, 7, "#e2e8f0", "#64748b") + _t(cx - 42, cy + 61, "hyoid", "#1e293b", 9)
+        if broken:
+            return s + _path(f"M{cx + 30} {cy - 42} L{cx + 12} {cy - 4}", "#f8fafc", 7) + _path(f"M{cx + 16} {cy + 4} L{cx - 22} {cy + 48}", "#f8fafc", 6)
+        return s + _path(f"M{cx + 30} {cy - 42} L{cx - 8} {cy + 30}", "#f8fafc", 7) + _path(f"M{cx - 8} {cy + 30} L{cx - 24} {cy + 50}", "#cbd5e1", 2.5, dash="4,3")
+
+    def classic(cx, cy):
+        return base(cx, cy) + _oval(cx - 34, cy + 6, 15, 20, "#be185d", "#f9a8d4") + _t(cx - 58, cy + 38, "tonsillar scar", "#f9a8d4", 9)
+
+    def carotid(cx, cy):
+        return base(cx, cy) + _path(f"M{cx + 34} {cy + 62} V{cy + 34} Q{cx + 30} {cy + 16} {cx + 10} {cy + 4} M{cx + 34} {cy + 36} Q{cx + 42} {cy + 14} {cx + 44} {cy - 20}", "#ef4444", 7)
+
+    def trauma(cx, cy):
+        return base(cx, cy, broken=True) + _t(cx + 48, cy + 4, "fracture", _YEL, 10)
+
+    return _m12("EAGLE'S SYNDROME: THREE TYPES (TOM p425-426)",
+                [("CLASSIC", classic, ["After tonsillectomy; scar presses on nerve", ("Pain on swallowing", _YEL)]),
+                 ("CAROTID ARTERY", carotid, ["Process or ligament presses on the carotid", ("Vascular pain", _YEL)]),
+                 ("TRAUMATIC", trauma, ["Fracture of the mineralized ligament", ("Pain follows injury", _YEL)])],
+                [("Rotates the head slowly", "#f59e0b"), ("Topical fails, infiltration relieves", "#10b981"), ("Panoramic radiograph", "#3b82f6"), ("Resect the process", "#ef4444")],
+                [("Trotter: nasopharyngeal tumor. Jacod, Godtfredsen, Foix: ophthalmoplegia. Raeder: paratrigeminal. Costen: ear and burning tongue", _WHT)])
+
+
+def _svg_m15_bms():
+    def tongue(cx, cy):
+        s = _path(f"M{cx - 44} {cy - 40} Q{cx - 52} {cy + 62} {cx} {cy + 62} Q{cx + 52} {cy + 62} {cx + 44} {cy - 40} Q{cx} {cy - 58} {cx - 44} {cy - 40} Z", "#e2e8f0", 1.5, "#c0657e")
+        return s + _path(f"M{cx} {cy - 40} V{cy + 40}", "#7f1d1d", 1.5) + "".join(_path(f"M{cx + a} {cy + b} q-8 -12 0 -22 q8 -10 2 -20 q16 14 12 28 q-2 14 -14 14 Z", "#f59e0b", 1, "#fbbf24") for a, b in ((-22, 24), (16, 34), (-4, 54)))
+
+    def curve(cx, cy):
+        s = _path(f"M{cx - 100} {cy + 48} V{cy - 56} M{cx - 100} {cy + 48} H{cx + 104}", "#94a3b8", 1.5)
+        s += _path(f"M{cx - 92} {cy + 30} Q{cx} {cy + 24} {cx + 40} {cy - 14} Q{cx + 70} {cy - 44} {cx + 98} {cy - 48}", "#ef4444", 3)
+        return s + _t(cx - 74, cy + 62, "morning", "#cbd5e1", 9.5) + _t(cx + 78, cy + 62, "evening", "#cbd5e1", 9.5) + _t(cx - 60, cy - 44, "intensity", "#cbd5e1", 9.5)
+
+    def cause(cx, cy):
+        return _wrap(cx - 58, cy - 44, [("LOCAL", _YEL), "Monomer", "Clasp", "Candida", "Dry mouth", "Clenching"], 16, 10.5, 17, 3) + _wrap(cx + 58, cy - 44, [("SYSTEMIC", _YEL), "Iron, B12", "Diabetes", "Depression", "Low estrogen", "Gastritis"], 16, 10.5, 17, 3)
+
+    return _m12("BURNING MOUTH SYNDROME (TOM p427-428)",
+                [("SITES", tongue, ["Tongue, then denture area, cheek, throat, floor", ("Mucosa looks normal", _YEL)]),
+                 ("PAIN THROUGH THE DAY", curve, ["Builds up to the evening", ("Eating, sleep, distraction reduce it", _YEL)]),
+                 ("CAUSES", cause, ["ACE drugs: scaled mouth syndrome", ("Remove the cause first", _YEL)])],
+                [("5.1 percent of people", "#3b82f6"), ("Over 50, females", "#a78bfa"), ("Iron and B vitamins", "#10b981"), ("Chlordiazepoxide, amitriptyline", "#f59e0b")],
+                [("Worse with tension, fatigue and hot food", _WHT)])
+
+
+def _svg_m15_therapy():
+    p = _open14(520, "MANAGEMENT OF OROFACIAL PAIN (FLOW CHART 15.2, TOM p428-431)")
+    p.append(_box(330, 48, 240, 34, "MANAGEMENT OF PAIN", "#e2e8f0", 12) + _line(450, 82, 450, 98) + _line(130, 98, 770, 98))
+    data = [("ANALGESICS", ["Mild: aspirin 650 mg, ibuprofen 200 mg", "Moderate: ibuprofen 400-600 mg, codeine 60-90 mg", "Severe: bupivacaine, narcotics"], "#ef4444"),
+            ("ADJUVANT DRUGS", ["Balms, anticonvulsant, antidepressant", "Antihistaminic, tranquilizer", "95 percent alcohol"], "#f59e0b"),
+            ("RELAXATION", ["Autosedation, yoga", "EMG biofeedback", "Splints: occlusal disengagement"], "#10b981"),
+            ("COUNSELING", ["Explain, reassure", "Coping, distraction", "Hypnotherapy, psychotherapy"], "#38bdf8"),
+            ("PHYSIOTHERAPY", ["Massage, exercise, heat", "Spray and stretch: 15-18 inch, 30 degrees", "Compression 20-30 lbs, 1 minute"], "#a78bfa"),
+            ("SENSORY STIMULATION", ["TENS 50-100 Hz", "Electro-acupuncture 2 Hz", "Percutaneous 100-300 Hz, 45 minutes"], "#f472b6"),
+            ("LOCAL ANESTHESIA", ["Break the pain cycle", "Trigger point injection", "Stellate ganglion block"], "#14b8a6"),
+            ("CAUSE-RELATED, NEUROSURGERY", ["Find and eliminate the cause", "Surgery for neuralgia"], "#e2e8f0")]
+    for i, (h, ls, c) in enumerate(data):
+        x, y = 24 + (i % 4) * 215, 112 + (i // 4) * 168
+        if i < 4:
+            p.append(_line(x + 103, 98, x + 103, 112, c))
+        p.append(f'<rect x="{x}" y="{y}" width="207" height="154" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(x + 103, y + 24, h, c, 10.5, weight="700") + _wrap(x + 103, y + 48, ls, 33, 10, 15, 8))
+    _strip(p, 450, [("Aspirin: platelet block is irreversible", "#ef4444"), ("TENS: no opioid peptides", "#f472b6"), ("Acupuncture: endorphin, enkephalin", "#10b981")])
+    p.append(_t(450, 506, "Aspirin-intolerant: acetaminophen 600-1000 mg, with codeine 60 mg or oxycodone 5 mg", _WHT, 11) + '</svg>')
+    return "".join(p)
+
+
+REGISTRY.update({
+    "om_m15_definitions_types": _svg_m15_types,
+    "om_m15_neurophysiology": _svg_m15_neuro,
+    "om_m15_theories_measurement": _svg_m15_gate,
+    "om_m15_classification_acute_chronic": _svg_m15_class,
+    "om_m15_superficial_deep_dental": _svg_m15_dental,
+    "om_m15_musculoskeletal_tmj": _svg_m15_muscle,
+    "om_m15_vascular_migraine_cluster": _svg_m15_migraine,
+    "om_m15_arteritis_tension_cph": _svg_m15_headaches,
+    "om_m15_atypical_psychogenic": _svg_m15_atypical,
+    "om_m15_trigeminal_neuralgia": _svg_m15_tn,
+    "om_m15_glossopharyngeal_geniculate": _svg_m15_ninth,
+    "om_m15_eagle_symptomatic": _svg_m15_eagle,
+    "om_m15_burning_mouth": _svg_m15_bms,
+    "om_m15_therapeutic_modalities": _svg_m15_therapy,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m15_definitions_types": {"title": "The Fire Alarm", "analogy": "Pain is a fire alarm, not the fire. A loud alarm may come from burnt toast, and a quiet one from a burning basement. That is why the loudness never replaces the search."},
+    "om_m15_neurophysiology": {"title": "A Crowded Doorway", "analogy": "Sodium waits outside a locked door while a guard (the pump) throws out anyone who slips in. A stimulus unlocks the door and sodium rushes in. Potassium then leaves by the back door and calm returns."},
+    "om_m15_theories_measurement": {"title": "The Ticket Gate", "analogy": "Small fibers are passengers pushing to get through. Large fibers are the gatekeeper who closes the gate. The brain is the stationmaster who can phone down and tell the gatekeeper what to do."},
+    "om_m15_classification_acute_chronic": {"title": "Alarm That Works, Alarm That Is Stuck", "analogy": "Acute pain rings while there is a burglar. Chronic pain rings for months after the burglar has gone, and nobody in the house can sleep."},
+    "om_m15_superficial_deep_dental": {"title": "Doorbell and Rumble", "analogy": "Superficial pain is a doorbell: you know exactly which door. Deep pain is a rumble in the building: you feel it, but you point to the wrong floor."},
+    "om_m15_musculoskeletal_tmj": {"title": "Sore Legs After a Climb", "analogy": "Muscle pain behaves like legs after a climb: quiet at rest, sore on use and tender to press. A trigger point is a switch that lights a lamp in another room."},
+    "om_m15_vascular_migraine_cluster": {"title": "Hose and Alarm Clock", "analogy": "In migraine the vessel is a hose that is pinched and then swells and throbs. Cluster headache is an alarm clock that goes off behind the same eye at the same hour."},
+    "om_m15_arteritis_tension_cph": {"title": "A Blocked Pipe and a Tight Hat", "analogy": "Temporal arteritis is a sore, blocked pipe that also feeds the eye. Tension headache is only a tight hat. The first cannot wait."},
+    "om_m15_atypical_psychogenic": {"title": "Smoke Without an Address", "analogy": "The caller reports smoke but gives no street name, and the place keeps changing. Search every likely house before you decide that the trouble is with the caller's worry."},
+    "om_m15_trigeminal_neuralgia": {"title": "A Bare Wire", "analogy": "An artery has rubbed the insulation off a wire. A breeze or a touch makes a spark that lasts seconds, then nothing until the next touch."},
+    "om_m15_glossopharyngeal_geniculate": {"title": "Three Doorbells", "analogy": "Each nerve has its own bell push. Touch the lip for the fifth, swallow for the ninth, touch the ear for the seventh."},
+    "om_m15_eagle_symptomatic": {"title": "A Long Thorn in the Throat", "analogy": "The styloid is a thorn that has grown too long. Painting the skin does nothing; numbing the thorn's base stops the pain; cutting it cures the problem."},
+    "om_m15_burning_mouth": {"title": "A Thermometer That Reads Wrong", "analogy": "The room is cool but the thermometer says hot. The mucosa is normal; the sensor or its supply is at fault. It reads worse as the day goes on."},
+    "om_m15_therapeutic_modalities": {"title": "Eight Ways to Quiet a Noise", "analogy": "Stop the source, put in earplugs, close the door, play music over it, calm the listener, or cut the wire. Good pain control uses more than one."},
+})
+
+FLASHCARDS.update({
+    "om_m15_definitions_types": [{"q": "Poine means?", "a": "Payment or penalty (TOM p409)."}, {"q": "Three factors in diagnosis?", "a": "History, examination, knowledge (TOM p409)."}, {"q": "Intractable pain?", "a": "Does not respond to therapy (TOM p409)."}, {"q": "Throbbing follows?", "a": "Cardiac systole (TOM p409)."}, {"q": "Lancinating?", "a": "Momentary cutting exacerbation (TOM p409)."}],
+    "om_m15_neurophysiology": [{"q": "Covers each bundle?", "a": "Perineurium (TOM p410)."}, {"q": "Node spacing?", "a": "About 1 mm (TOM p410)."}, {"q": "Cold receptor?", "a": "Krause's corpuscle (TOM p411)."}, {"q": "Oral touch receptor?", "a": "Merkel's corpuscle (TOM p411)."}, {"q": "Depolarization?", "a": "Sodium enters the nerve (TOM p412)."}],
+    "om_m15_theories_measurement": [{"q": "Descartes?", "a": "Specificity theory, 1644 (TOM p412)."}, {"q": "Gate location?", "a": "Substantia gelatinosa (TOM p412)."}, {"q": "Large fibers?", "a": "Close the gate (TOM p412)."}, {"q": "McGill?", "a": "20 groups, 78 types (TOM p413)."}, {"q": "VAS length?", "a": "10 cm (TOM p413)."}],
+    "om_m15_classification_acute_chronic": [{"q": "Neuropathic nerves?", "a": "V, VII, IX, X (TOM p414)."}, {"q": "Chronic pain duration?", "a": "6 months; nowadays 3 months (TOM p415)."}, {"q": "Allodynia?", "a": "Pain from a normally painless stimulus (TOM p415)."}, {"q": "Human pain gene?", "a": "COMT (TOM p415)."}, {"q": "Causalgia cured by?", "a": "Stellate ganglion block (TOM p414)."}],
+    "om_m15_superficial_deep_dental": [{"q": "Deep pain quality?", "a": "Dull, depressing (TOM p416)."}, {"q": "Night toothache?", "a": "Acute pulpitis (TOM p416)."}, {"q": "Relief in late pulpitis?", "a": "Cold water (TOM p416)."}, {"q": "Cracked tooth pain?", "a": "Start or release of the bite (TOM p417)."}, {"q": "Aerodontalgia?", "a": "Altitude, subclinical pulpitis (TOM p417)."}],
+    "om_m15_musculoskeletal_tmj": [{"q": "Masseter refers to?", "a": "Ear, TMJ, mandibular teeth (TOM p418)."}, {"q": "Temporalis refers to?", "a": "Temple, orbit, maxillary teeth (TOM p418)."}, {"q": "Splinting?", "a": "Rigidity to avoid pain of movement (TOM p417)."}, {"q": "Spasm?", "a": "Contracted even at rest (TOM p417)."}, {"q": "Retrodiscitis?", "a": "Acute malocclusion (TOM p418)."}],
+    "om_m15_vascular_migraine_cluster": [{"q": "Migraine sex ratio?", "a": "Women 4 to 1 (TOM p419)."}, {"q": "Prophylaxis?", "a": "Propranolol (TOM p419)."}, {"q": "Scotoma?", "a": "Loss of light perception (TOM p419)."}, {"q": "Cluster duration?", "a": "15 minutes to 3 hours (TOM p419)."}, {"q": "Oxygen rate?", "a": "9 L/min (TOM p419)."}],
+    "om_m15_arteritis_tension_cph": [{"q": "Arteritis age?", "a": "Over 50 (TOM p420)."}, {"q": "Its danger?", "a": "Blindness (TOM p420)."}, {"q": "Commonest headache?", "a": "Tension (TOM p420)."}, {"q": "Paroxysmal hemicrania drug?", "a": "Indomethacin (TOM p421)."}, {"q": "Carotidynia tenderness?", "a": "Bifurcation (TOM p421)."}],
+    "om_m15_atypical_psychogenic": [{"q": "Diagnosis by?", "a": "Exclusion (TOM p421)."}, {"q": "Age and sex?", "a": "Sixth decade, women (TOM p421)."}, {"q": "Scan finding?", "a": "Hot spot, technetium 99m MDP (TOM p421)."}, {"q": "Commonest psychogenic pain?", "a": "Intensification (TOM p427)."}, {"q": "Delusional pain?", "a": "Schizophrenia (TOM p427)."}],
+    "om_m15_trigeminal_neuralgia": [{"q": "Synonyms?", "a": "Tic douloureux, Fothergill's disease (TOM p422)."}, {"q": "Trigger zones?", "a": "Lip, ala, cheek, eye (TOM p422)."}, {"q": "Carbamazepine limit?", "a": "1200 mg a day (TOM p423)."}, {"q": "Radiofrequency?", "a": "60 to 90 C (TOM p424)."}, {"q": "Rhizotomy recurrence?", "a": "20 percent (TOM p424)."}],
+    "om_m15_glossopharyngeal_geniculate": [{"q": "Ninth nerve trigger?", "a": "Swallowing (TOM p424)."}, {"q": "Attack time?", "a": "30 to 60 seconds (TOM p424)."}, {"q": "Nerve of Wrisberg?", "a": "Part of VII (TOM p425)."}, {"q": "Ramsay Hunt?", "a": "Zoster of the geniculate ganglion (TOM p425)."}, {"q": "Occipital tenderness?", "a": "Superior nuchal line (TOM p425)."}],
+    "om_m15_eagle_symptomatic": [{"q": "Three types?", "a": "Classic, carotid, traumatic (TOM p425)."}, {"q": "Characteristic sign?", "a": "Slow head rotation (TOM p426)."}, {"q": "Trotter's cause?", "a": "Nasopharyngeal tumor (TOM p426)."}, {"q": "Raeder's other name?", "a": "Paratrigeminal syndrome (TOM p426)."}, {"q": "Sclerosis first symptom?", "a": "Optic neuritis is the commonest (TOM p427)."}],
+    "om_m15_burning_mouth": [{"q": "Mucosa?", "a": "No apparent alteration (TOM p427)."}, {"q": "Prevalence?", "a": "5.1 percent (TOM p427)."}, {"q": "Worst time?", "a": "Evening (TOM p427)."}, {"q": "Commonest site?", "a": "Tongue (TOM p427)."}, {"q": "First step?", "a": "Remove the cause (TOM p428)."}],
+    "om_m15_therapeutic_modalities": [{"q": "Aspirin for mild pain?", "a": "650 mg every 4 hours (TOM p429)."}, {"q": "Carbamazepine success?", "a": "70 percent (TOM p429)."}, {"q": "TENS frequency?", "a": "50 to 100 Hz (TOM p430-431)."}, {"q": "Vapocoolant distance?", "a": "15 to 18 inches (TOM p430)."}, {"q": "Neurolytic agent?", "a": "95 percent ethyl alcohol (TOM p429)."}],
 })
