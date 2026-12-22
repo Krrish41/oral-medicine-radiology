@@ -350,3 +350,315 @@ FLASHCARDS = {
         {"q": "Dental sign of Urbach-Wiethe?", "a": "Hypodontia of maxillary laterals and premolars (p191)."}
     ],
 }
+
+
+# ---------------------------------------------------------------- TOM Chapter 9
+
+def _cols(title, panels, h=450, w=900):
+    """Generic labelled schematic: titled panels, each with a heading and coloured lines."""
+    n = len(panels)
+    pw = (w - 48 - (n - 1) * 14) / n
+    p = [_SVG_OPEN.format(w=w, h=h), _title(w, title)]
+    for i, (head, lines) in enumerate(panels):
+        x = 24 + i * (pw + 14)
+        p.append(_panel(round(x), 50, round(pw), h - 70, head))
+        for j, item in enumerate(lines):
+            txt, col = (item if isinstance(item, tuple) else (item, "#e2e8f0"))
+            p.append(_t(round(x + pw / 2), 88 + j * 26, txt, col, 10))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m09_precancer():
+    return _cols("PRECANCEROUS LESION VERSUS CONDITION AND LEUKOPLAKIA CLASSIFICATION (TOM p193-195)", [
+        ("PRECANCEROUS LESION", ["Altered tissue: cancer more likely", "Leukoplakia", "Erythroplakia", "Smoking mucosal change", "Carcinoma in situ; Bowen", "Actinic keratosis, cheilitis, elastosis", ("69 times risk vs tobacco users", "#fbbf24")]),
+        ("PRECANCEROUS CONDITION", ["Generalized state: higher risk", "Oral submucous fibrosis", "Syphilis", "Sideropenic dysplasia", "Oral lichen planus", "Dyskeratosis congenita", "Lupus erythematosus"]),
+        ("LEUKOPLAKIA TYPES", [("Homogeneous: flat, corrugated,", "#93c5fd"), ("pumice-like, wrinkled", "#93c5fd"), ("Non-homogeneous: nodular, verrucous,", "#f9a8d4"), ("ulcerated, erythroleukoplakia", "#f9a8d4"), ("High risk: floor, lateral/ventral tongue,", "#fca5a5"), ("soft palate", "#fca5a5"), ("Low risk: dorsum tongue, hard palate", "#bbf7d0")]),
+        ("ETIOLOGY (FIG 9.1)", ["Tobacco (smoke, smokeless, snuff pH 8.2-9.3)", "Alcohol; sanguinaria", "Chronic irritation; galvanism", "Candida", "Syphilis; vitamin A, B deficiency", "Xerostomia; HSV, HPV", ("Idiopathic: higher risk", "#fbbf24")])])
+
+
+def _svg_m09_staging():
+    p = [_SVG_OPEN.format(w=900, h=460), _title(900, "LEUKOPLAKIA STAGING: L S C P GRID AND STAGE GROUPS (TOM p197-199)")]
+    p.append(_panel(24, 50, 420, 390, "CATEGORIES"))
+    rows = [("L size", "L1 under 2 cm; L2 2-4 cm; L3 over 4 cm; Lx"), ("S site", "S1 all except floor and tongue; S2 floor, tongue; S3"), ("C clinical", "C1 homogeneous; C2 non-homogeneous; Cx"), ("P pathology", "P1 none; P2 mild; P3 moderate; P4 severe; Px")]
+    for i, (a, b) in enumerate(rows):
+        y = 100 + i * 52
+        p.append(f'<rect x="40" y="{y - 18}" width="388" height="40" fill="#13223e" rx="5"/>')
+        p.append(_t(52, y + 5, a, "#93c5fd", 11, "start", "700"))
+        p.append(_t(130, y + 5, b, "#e2e8f0", 9.5, "start"))
+    p.append(_t(234, 330, "Doubt: choose the lower category", "#fbbf24", 10))
+    p.append(_t(234, 350, "Multiple lesions: highest L or S; multiple biopsies: highest P", "#fbbf24", 9.5))
+    p.append(_panel(466, 50, 410, 390, "STAGE GROUPS"))
+    for i, (a, b, c) in enumerate([("Stage 1", "Any L, S1, C1, P1 or P2", "#10b981"), ("Stage 2", "S1 C2, or S2 C1; P1 or P2", "#f59e0b"), ("Stage 3", "Any L, S2, C2, P1 or P2", "#f97316"), ("Stage 4", "Any L, S, C; P3 or P4", "#ef4444")]):
+        y = 100 + i * 56
+        p.append(_box(484, y - 20, 90, 38, a, c, 11))
+        p.append(_t(590, y + 4, b, "#e2e8f0", 10.5, "start"))
+    p.append(_t(671, 340, "Sharp: I translucent; II opaque elevated; III indurated, fissured", "#cbd5e1", 9.5))
+    p.append(_t(671, 372, "Malignant transformation 0.3-10 percent; women 6, men 3.9 percent", "#fbbf24", 9.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m09_leuk_mgmt():
+    p = [_SVG_OPEN.format(w=900, h=470), _title(900, "LEUKOPLAKIA MANAGEMENT GUIDELINES AFTER FIG 9.20 (TOM p200-202)")]
+    steps = [("Biopsy (cracks, fissures, erythema)", "#e2e8f0"), ("Eliminate smoking, irritants, alcohol, galvanism, syphilis", "#10b981"), ("Heals in 2-3 weeks? yes: follow up", "#f59e0b"), ("No: conservative therapy (vitamin A, retinoids, nystatin)", "#3b82f6"), ("Not healed in 3 months: surgery", "#ef4444"), ("Excision, cryosurgery, laser peel or ablation", "#a78bfa"), ("Recall twice a year; re-biopsy at 5-6 months", "#fbbf24")]
+    for i, (s, c) in enumerate(steps):
+        y = 54 + i * 52
+        p.append(_box(40, y, 500, 38, s, c, 10.5))
+        if i < len(steps) - 1:
+            p.append(_line(290, y + 38, 290, y + 52, c))
+    p.append(_panel(566, 54, 310, 390, "DOSES AND NUMBERS"))
+    for j, s in enumerate(["Vitamin A 4000 IU daily; 75000-300000 IU x 3 mo", "13-cis-retinoic acid 1.5-2 mg/kg x 3 mo,", "relapse 0.5 mg/kg x 9 mo", "Nystatin 500,000 IU twice daily", "Cryo: -20 C; freeze 1 min, thaw 5 min, x 2-3", "CO2 laser 0.2-0.3 mm; ablation 0.5 mm", "Nodular, verrucous: excise", "6-10 percent of dysplastic progress"]):
+        p.append(_t(721, 96 + j * 34, s, "#e2e8f0", 9.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m09_erythro():
+    p = [_SVG_OPEN.format(w=900, h=450), _title(900, "ERYTHROPLAKIA FORMS AND CARCINOMA IN SITU EPITHELIUM (TOM p202-204)")]
+    forms = [("HOMOGENEOUS", "bright red velvety, sharp margin", "#ef4444"), ("GRANULAR / SPECKLED", "elevated, tiny white plaques", "#f97316"), ("ERYTHROLEUKOPLAKIA", "red with white patches; biopsy red", "#fbbf24")]
+    for i, (h, s, c) in enumerate(forms):
+        x = 24 + i * 150
+        p.append(_panel(x, 50, 140, 200, h.split(" ")[0]))
+        p.append(f'<ellipse cx="{x + 70}" cy="130" rx="46" ry="30" fill="{c}" opacity="0.8"/>')
+        if i == 1:
+            for dx in (-20, 0, 18, -8, 22):
+                p.append(f'<circle cx="{x + 70 + dx}" cy="{130 + (dx % 9) - 4}" r="3" fill="#e2e8f0"/>')
+        if i == 2:
+            p.append(f'<ellipse cx="{x + 90}" cy="125" rx="20" ry="14" fill="#e2e8f0" opacity="0.85"/>')
+        p.append(_t(x + 70, 190, s.split(",")[0], "#cbd5e1", 8))
+        p.append(_t(x + 70, 206, s.split(",")[-1].strip(), "#cbd5e1", 8))
+    p.append(_t(240, 280, "Asymptomatic; 6th-7th decades; usually under 1.5 cm", "#e2e8f0", 10))
+    p.append(_t(240, 300, "Toluidine blue 1 %: malignant cells retain dye", "#fbbf24", 10))
+    p.append(_t(240, 322, "Incisional biopsy; recall 3-monthly yr 1, then 6-monthly x 4", "#bbf7d0", 9.5))
+    p.append(_panel(490, 50, 386, 390, "CARCINOMA IN SITU"))
+    p.append('<rect x="520" y="110" width="150" height="150" fill="#13223e" stroke="#94a3b8"/>')
+    for i in range(6):
+        for j in range(5):
+            p.append(f'<ellipse cx="{538 + i * 22}" cy="{128 + j * 26}" rx="8" ry="10" fill="#a78bfa" opacity="0.8" transform="rotate({(i * 37 + j * 53) % 90 - 40} {538 + i * 22} {128 + j * 26})"/>')
+    p.append('<rect x="670" y="110" width="140" height="150" fill="#13223e" stroke="#94a3b8"/>')
+    for i in range(6):
+        for j in range(5):
+            p.append(f'<ellipse cx="{686 + i * 21}" cy="{128 + j * 26}" rx="7" ry="10" fill="#34d399" opacity="0.8"/>')
+    p.append(_line(670, 100, 670, 270, "#fbbf24", True))
+    p.append(_t(595, 282, "altered: loss of polarity", "#c4b5fd", 9.5))
+    p.append(_t(740, 282, "normal", "#6ee7b7", 9.5))
+    p.append(_t(683, 306, "Sharp line of division surface to connective tissue", "#fbbf24", 9.5))
+    p.append(_t(683, 326, "Parakeratin; high N/C ratio; hyperchromatism", "#cbd5e1", 9.5))
+    p.append(_t(683, 356, "Actinic keratosis: UV, p53, under 7 mm, sandpaper,", "#cbd5e1", 9.5))
+    p.append(_t(683, 372, "keratin horn; cryotherapy, 5-FU, photodynamic", "#cbd5e1", 9.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m09_tobacco():
+    p = [_SVG_OPEN.format(w=900, h=450), _title(900, "STOMATITIS NICOTINA PALATE AND SNUFF DIPPER LESION (TOM p204-206)")]
+    p.append(_panel(24, 50, 440, 390, "STOMATITIS NICOTINA (HEAT)"))
+    p.append('<ellipse cx="244" cy="170" rx="150" ry="70" fill="#13223e" stroke="#94a3b8" stroke-width="1.6"/>')
+    for (dx, dy) in [(-80, -20), (-40, 0), (0, -25), (40, -5), (80, -20), (-60, 28), (-10, 30), (50, 28), (96, 10), (-100, 10)]:
+        p.append(f'<circle cx="{244 + dx}" cy="{170 + dy}" r="7" fill="#e2e8f0"/><circle cx="{244 + dx}" cy="{170 + dy}" r="2.5" fill="#ef4444"/>')
+    p.append(_t(244, 268, "White umbilicated nodules with red center = gland orifice", "#cbd5e1", 9.5))
+    for j, s in enumerate(["Mild: red dots on blanched area", "Moderate: elevation, central umbilication", "Severe: papules 5 mm+, umbilication 2-3 mm", "Dried mud appearance; resolves in 2 weeks", "Biopsy if white lesion persists 1 month"]):
+        p.append(_t(244, 296 + j * 24, s, "#e2e8f0" if j < 3 else "#fbbf24", 10))
+    p.append(_panel(486, 50, 390, 390, "SNUFF DIPPER AND LIP LESION"))
+    for j, s in enumerate(["Tobacco pouch keratosis, spit tobacco keratosis", "NNN from curing bacteria and salivary nitrites", "Thin gray translucent plaque; velvety pouch", "Fissures like ebbing tide sand on stretch", "Gingival and periodontal loss; stain; erosion", ("Verrucous carcinoma (snuff dipper cancer)", "#fca5a5"), ("Biopsy if present 6 months after quitting", "#fbbf24"), "Smoker's lip: flat or nodular white lip lesion", "where the cigarette is held; stippling, redness"]):
+        txt, col = (s if isinstance(s, tuple) else (s, "#e2e8f0"))
+        p.append(_t(681, 96 + j * 32, txt, col, 10))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m09_lp_clinical():
+    p = [_SVG_OPEN.format(w=900, h=470), _title(900, "LICHEN PLANUS: SIX Ps, RETICULAR PATTERN AND ORAL TYPES (TOM p206-209)")]
+    p.append(_panel(24, 50, 300, 400, "RETICULAR PATTERN"))
+    for i in range(5):
+        p.append(f'<path d="M50 {110 + i * 30} Q110 {90 + i * 30} 170 {112 + i * 30} T290 {108 + i * 30}" fill="none" stroke="#e2e8f0" stroke-width="1.6"/>')
+    for i in range(4):
+        p.append(f'<path d="M{70 + i * 60} 100 L{100 + i * 60} 240" stroke="#cbd5e1" stroke-width="1.3"/>')
+    for (cx, cy) in [(95, 150), (155, 150), (215, 150), (122, 205), (182, 205), (242, 205)]:
+        p.append(f'<circle cx="{cx}" cy="{cy}" r="3.2" fill="#fbbf24"/>')
+    p.append(_t(174, 268, "Tiny white dots at intersections = Wickham's striae", "#fbbf24", 9))
+    for j, s in enumerate(["Six Ps: planar, polygonal, purple,", "pruritic, papules, plaques", "Koebner: new lesions at trauma sites", "Graham-Little: alopecia (planopilaris)", "Grinspan: LP, diabetes, hypertension", "Vaginogingival: oral plus genital", "Buccal mucosa 84 percent"]):
+        p.append(_t(174, 296 + j * 22, s, "#e2e8f0", 9.5))
+    p.append(_panel(344, 50, 532, 400, "ORAL TYPES AND RISK"))
+    types = [("Reticular", "commonest, bilateral", "#10b981"), ("Papular", "0.5-1 mm pebbled", "#10b981"), ("Plaque", "tongue, papillae lost", "#f59e0b"), ("Atrophic", "red; desquamative gingivitis", "#ef4444"), ("Bullous", "vesicles, painful ulcer", "#ef4444"), ("Hypertrophic", "resembles leukoplakia", "#f59e0b"), ("Annular", "ring, pink center", "#3b82f6")]
+    for i, (a, b, c) in enumerate(types):
+        y = 90 + i * 40
+        p.append(_box(364, y - 4, 120, 30, a, c, 10.5))
+        p.append(_t(500, y + 16, b, "#e2e8f0", 10, "start"))
+    p.append(_t(610, 392, "Malignant transformation 0.4-12.3 percent (India 0.4)", "#fbbf24", 10))
+    p.append(_t(610, 412, "Atrophic, erosive, erythroplakic, tobacco chewers: higher risk", "#fca5a5", 9.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m09_lp_mgmt():
+    p = [_SVG_OPEN.format(w=900, h=470), _title(900, "LICHEN PLANUS TREATMENT GROUPS (TABLE 9.1) AND DRUG DOSES (TOM p211-212)")]
+    groups = [("Group I", "Reticular or atrophic, no symptoms", "No treatment; follow-up; diazepam for anxiety", "#10b981"), ("Group II", "Reticular or atrophic, mild-moderate pain", "Benzocaine 10 %; diazepam 2 mg; topical or intralesional steroid", "#f59e0b"), ("Group III", "Erosive, with or without symptoms", "Immediate biopsy; pain control; intralesional steroid; antibiotic if infected", "#ef4444"), ("Group IV", "Lichenoid reaction", "Discontinue the offending drug; local benzocaine", "#a78bfa")]
+    for i, (g, a, b, c) in enumerate(groups):
+        y = 56 + i * 64
+        p.append(_box(24, y, 90, 50, g, c, 11))
+        p.append(_t(130, y + 20, a, "#e2e8f0", 10.5, "start", "700"))
+        p.append(_t(130, y + 38, b, "#cbd5e1", 9.5, "start"))
+    p.append(_panel(24, 320, 440, 130, "STEROID REGIMEN"))
+    for j, s in enumerate(["Prednisolone 30 mg/day wk 1, 15 mg wk 2, 5 mg wk 3", "Intralesional methylprednisolone 40 mg/mL or triamcinolone 10 mg/mL", "Always add antifungal cover: clotrimazole, nystatin, ketoconazole"]):
+        p.append(_t(244, 366 + j * 24, s, "#e2e8f0", 9.5))
+    p.append(_panel(486, 56, 390, 394, "OTHER AGENTS"))
+    for j, s in enumerate(["Retinoids: tretinoin 0.1 %; recur on withdrawal", "Cyclosporine 8 mg/kg/day x 8 weeks", "Cyclosporine rinse 5 mL TID x 8 weeks", "Dapsone: severe erosive lesions", "PUVA: psoralen plus long-wave UVA", "Surgery, cryosurgery for solitary lesions", "Psychotherapy; avoid treating asymptomatic LP", "Histology: Civatte bodies, saw-tooth rete pegs", "DIF: subepithelial fibrinogen", "Erosive LP: F:M 2:1, age 50, malignancy 1-25 %"]):
+        p.append(_t(681, 98 + j * 34, s, "#e2e8f0", 9.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m09_gvhd():
+    return _cols("LICHEN PLANUS VERSUS LICHENOID REACTION VERSUS GVHD (TOM p207-214)", [
+        ("LICHEN PLANUS", ["Immune, T-cell mediated", "Bilateral reticular", "Band-like infiltrate", "Civatte bodies", "Steroids, retinoids, cyclosporine"]),
+        ("LICHENOID REACTION", ["Drug, dental material, systemic disease", "Often unilateral", "Deep and superficial infiltrate", ("Gold, thiazides, ACE inhibitors, NSAIDs", "#fbbf24"), ("Stop the drug: resolves", "#bbf7d0")]),
+        ("GVHD", ["Allogenic bone marrow graft", "Acute 1-2 weeks; chronic after 3 months", "Tongue, labial, buccal; xerostomia", ("Topical steroids; thalidomide", "#bbf7d0"), ("Prophylaxis: cyclosporine, prednisone", "#bbf7d0")])], h=400)
+
+
+def _svg_m09_osmf():
+    p = [_SVG_OPEN.format(w=940, h=480), _title(940, "ORAL SUBMUCOUS FIBROSIS: MOUTH OPENING GAUGE AND SIGNS (TOM p216-219)")]
+    p.append(_panel(24, 50, 440, 410, "TABLE 9.2 MOUTH OPENING"))
+    grades = [("I", 44, "#10b981", "no fibrosis"), ("II", 31, "#a3e635", "26-35 mm; blanched"), ("III", 20, "#f59e0b", "15-25 mm; vertical bands"), ("IV(a)", 8, "#ef4444", "2-15 mm; thick bands")]
+    for i, (g, mm, c, s) in enumerate(grades):
+        y = 96 + i * 58
+        p.append(_t(52, y + 22, "Grade " + g, "#e2e8f0", 11, "start", "700"))
+        p.append(f'<rect x="130" y="{y}" width="{mm * 5}" height="30" fill="{c}" opacity="0.85" rx="4"/>')
+        p.append(_t(130 + mm * 5 + 8, y + 20, s, "#cbd5e1", 9.5, "start"))
+    p.append(_t(244, 340, "Grade V(b): leukoplakia, lichen planus, malignant change", "#fca5a5", 10))
+    p.append(_t(244, 370, "Khanna and Andrade groups I, II, III, IV A, IV B", "#93c5fd", 10))
+    p.append(_t(244, 394, "Interincisal 26-35, 15-25, under 15 mm (groups II-IV A)", "#cbd5e1", 9.5))
+    p.append(_panel(486, 50, 430, 410, "SIGNS AND AREAS"))
+    for j, s in enumerate(["First: burning on spicy food (prodrome 2-5 years)", "Earliest sign: blanching, marble-like", "Vertical fibrous bands on buccal mucosa", "Circular band around rima oris; elliptical mouth", "Uvula: bud-like or hockey stick; soft palate 49 %", "Faucial pillars short; tonsils buried", "Tongue depapillated; protrusion limited", "Areca: arecoline raises collagen; tannin, catechin", "stabilize it", "Leukoplakia 6-8 times higher; WHO: predisposes"]):
+        p.append(_t(701, 92 + j * 34, s, "#e2e8f0", 9.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m09_osmf_mgmt():
+    p = [_SVG_OPEN.format(w=900, h=470), _title(900, "OSMF MANAGEMENT LADDER AND DOSES (TOM p220-221)")]
+    steps = [("1 Stop the habit; education", "#10b981"), ("2 Vitamin diet, iron, iodine-B complex (2 mL x 5)", "#a3e635"), ("3 Steroid injection with hyaluronidase; vitamin E", "#f59e0b"), ("4 Lycopene, pentoxifylline, placental extract, interferon gamma", "#f97316"), ("5 Physiotherapy, diathermy, cryosurgery", "#3b82f6"), ("6 Surgery: bands excision, tongue flap, laser, stent", "#ef4444")]
+    for i, (s, c) in enumerate(steps):
+        y = 54 + i * 62
+        p.append(_box(40 + i * 18, y, 500, 44, s, c, 10.5))
+    p.append(_panel(566, 54, 310, 396, "NUMBERS"))
+    for j, s in enumerate(["Hydrocortisone 100 mg/day; local fortnightly", "Placentrax 2 mL x 5 regions, every 3 days x 15 d", "Lycopene 2000 mg x 3 months", "Pentoxifylline 400 mg TDS", "Surgery if opening under 1.5 cm", "Tongue mucosa immune to fibrosis", "Diathermy 20 W x 2450 cycles", "Stent: posterior vertical stops"]):
+        p.append(_t(721, 98 + j * 36, s, "#e2e8f0", 9.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m09_dc_lupus():
+    return _cols("DYSKERATOSIS CONGENITA AND LUPUS ERYTHEMATOSUS (TOM p222-224)", [
+        ("DYSKERATOSIS CONGENITA", ["Zinsser-Engman-Cole; DKC1", "Triad: leukoplakia, nail dystrophy, pigmentation", "Males, first decade", ("Age 14-20: ulcers, erythroplasia", "#fbbf24"), ("Age 20-30: erosive leukoplakia, carcinoma", "#fca5a5"), "Thrombocytopenia; pancytopenia", "Periodic check-up"]),
+        ("DISCOID LUPUS", ["Skin and mucosa only; female 5:1", "Carpet tack extension", "Butterfly: malar and nose bridge", "Oral: erythema, white spots, radiating striae", "Sunscreen; steroid; antimalarial; retinoid"]),
+        ("SYSTEMIC LUPUS", ["Multiorgan; female 8:1", "Wire loop kidney; Libman-Sacks", "Central red atrophy, 2-4 mm keratotic rim", "LE cell; lupus band test; Coombs", ("Check platelets; prophylaxis; avoid", "#fbbf24"), ("penicillin, sulfonamide, photosensitizing NSAID", "#fbbf24")])], h=420)
+
+
+REGISTRY.update({
+    "om_m09_precancer_leukoplakia_etiology": _svg_m09_precancer,
+    "om_m09_leukoplakia_clinical_staging": _svg_m09_staging,
+    "om_m09_leukoplakia_dd_management": _svg_m09_leuk_mgmt,
+    "om_m09_erythroplakia_cis_actinic": _svg_m09_erythro,
+    "om_m09_tobacco_associated_lesions": _svg_m09_tobacco,
+    "om_m09_lichen_planus_etiology_clinical": _svg_m09_lp_clinical,
+    "om_m09_lichen_planus_diagnosis_management": _svg_m09_lp_mgmt,
+    "om_m09_gvhd_lichenoid_reaction": _svg_m09_gvhd,
+    "om_m09_oral_submucous_fibrosis_clinical": _svg_m09_osmf,
+    "om_m09_oral_submucous_fibrosis_management": _svg_m09_osmf_mgmt,
+    "om_m09_dyskeratosis_congenita_lupus": _svg_m09_dc_lupus,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m09_precancer_leukoplakia_etiology": {"title": "Cracks in a Dam", "analogy": "A precancerous lesion is a visible crack in a dam wall, a precancerous condition is a dam built on weak ground: neither guarantees collapse, but both raise the risk sharply, and leukoplakia is the crack you can see and test."},
+    "om_m09_leukoplakia_clinical_staging": {"title": "A Spot on a Fruit", "analogy": "Staging looks at the size of the spot (L), where on the fruit it sits (S), how it looks (C) and what is underneath when you cut it (P); a spot with a bad inside (P3 or P4) is stage 4 however small."},
+    "om_m09_leukoplakia_dd_management": {"title": "Remove the Cause, Then Watch or Cut", "analogy": "Like a callus: remove the rubbing shoe, give it a few weeks, treat it gently, and cut it out if it will not go, then keep checking the area because the skin that grew one callus can grow another."},
+    "om_m09_erythroplakia_cis_actinic": {"title": "The Red Flag Patch", "analogy": "A white patch is a thickened roof; a red patch has lost its roof and the raw lining shows through, which is why red is the more dangerous colour and why the red part of a mixed lesion is where you cut the biopsy."},
+    "om_m09_tobacco_associated_lesions": {"title": "A Burnt Roof and a Pouch Under the Lip", "analogy": "Smoker's palate is the roof of the mouth scorched by heat, each red dot a swollen gland opening; a snuff pouch is mucosa soaked in chemicals where the tobacco sits. Remove the heat or the tobacco and both recover."},
+    "om_m09_lichen_planus_etiology_clinical": {"title": "Friendly Fire", "analogy": "In lichen planus the body's own T cells mistake the basal skin cells for invaders and attack them, leaving a lace-like pattern of repair on the surface and, in the worst form, raw erosions."},
+    "om_m09_lichen_planus_diagnosis_management": {"title": "Calming the Army", "analogy": "Treatment calms the immune attack: steroids lower the inflammation, cyclosporine silences the T cells, retinoids slow the keratin, and because steroids also let yeast grow you give an antifungal alongside."},
+    "om_m09_gvhd_lichenoid_reaction": {"title": "Wrong Guest or Wrong Medicine", "analogy": "GVHD is a transplanted immune system attacking its new host; a lichenoid reaction is the host reacting to a drug or metal. Both look like lichen planus, so you find the guest or the medicine."},
+    "om_m09_oral_submucous_fibrosis_clinical": {"title": "Mucosa Turning Into Leather", "analogy": "Betel nut makes the cells build collagen faster and stops it from being broken down, so the soft lining stiffens like a drying leather strap, first a few bands, then the whole cheek, until the mouth cannot open."},
+    "om_m09_oral_submucous_fibrosis_management": {"title": "Loosening a Leather Strap", "analogy": "Stop tanning it (habit), soften it (steroid, hyaluronidase, antioxidants), stretch it (exercises, diathermy), and only if it has set solid cut the bands and cover with tongue mucosa, which never stiffens."},
+    "om_m09_dyskeratosis_congenita_lupus": {"title": "Worn Telomere Clocks and a Misfiring Immune System", "analogy": "In dyskeratosis congenita the cell's lifespan clock (telomerase) is faulty, so skin, nails and mucosa wear out early; lupus is the opposite, an immune system that aims antibodies at the body's own cells and shows up on the cheeks as a butterfly."},
+})
+
+FLASHCARDS.update({
+    "om_m09_precancer_leukoplakia_etiology": [
+        {"q": "Precancerous lesion versus condition?", "a": "Lesion: altered tissue with higher cancer likelihood; condition: generalized state with increased risk (p193)."},
+        {"q": "Risk of oral cancer in precancer?", "a": "69 times that of tobacco users without precancer (p193)."},
+        {"q": "High-risk leukoplakia sites?", "a": "Floor of mouth, lateral or ventral tongue, soft palate (p194)."},
+        {"q": "Snuff pH?", "a": "8.2 to 9.3 (p194)."},
+        {"q": "Banoczy types?", "a": "Simplex, erosiva, verrucosa (p194)."}
+    ],
+    "om_m09_leukoplakia_clinical_staging": [
+        {"q": "Commissural leukoplakia?", "a": "Triangular lesion extending about 2 cm from the commissure (p195)."},
+        {"q": "Homogeneous and ulcerated percentages?", "a": "84 percent and 13 percent (p196-197)."},
+        {"q": "Stage 4?", "a": "Any L, S, C with P3 or P4 (p199)."},
+        {"q": "Malignant transformation range?", "a": "0.3 to 10 percent; women 6, men 3.9 (p199)."},
+        {"q": "PVL features?", "a": "Female, non-tobacco, becomes verrucous or squamous carcinoma (p197)."}
+    ],
+    "om_m09_leukoplakia_dd_management": [
+        {"q": "Vitamin A dosing?", "a": "4000 IU daily; therapeutic 75000 to 300000 IU for 3 months (p200)."},
+        {"q": "13-cis-retinoic acid?", "a": "1.5 to 2 mg/kg x 3 months; relapse 0.5 mg/kg x 9 months (p200)."},
+        {"q": "Cryosurgery cycle?", "a": "-20 C; freeze 1 min, thaw 5 min, repeat 2 to 3 times (p200)."},
+        {"q": "When to proceed to surgery?", "a": "Conservative treatment fails by 3 months (p201)."},
+        {"q": "Recall schedule?", "a": "Twice a year; re-biopsy at 5 to 6 months (p202)."}
+    ],
+    "om_m09_erythroplakia_cis_actinic": [
+        {"q": "Why is erythroplakia red?", "a": "No surface keratin and enlarged capillaries close to the surface (p202)."},
+        {"q": "Toluidine blue use?", "a": "1 percent; retained by malignant cells (p203)."},
+        {"q": "Biopsy type?", "a": "Incisional, from red areas (p203)."},
+        {"q": "Follow-up?", "a": "3-monthly year 1, 6-monthly 4 years, then annual (p203)."},
+        {"q": "CIS histology?", "a": "Loss of polarity, sharp line of division, increased N/C ratio (p204)."}
+    ],
+    "om_m09_tobacco_associated_lesions": [
+        {"q": "Cause of stomatitis nicotina?", "a": "Heat rather than tobacco (p204)."},
+        {"q": "Dried mud appearance?", "a": "Fissured thickened palatal keratin (p205)."},
+        {"q": "Reversal time?", "a": "Within 2 weeks of stopping; biopsy if persists 1 month (p205)."},
+        {"q": "Snuff dipper cancer?", "a": "Verrucous carcinoma (p206)."},
+        {"q": "NNN?", "a": "N-nitroso-nor-nicotine (p206)."}
+    ],
+    "om_m09_lichen_planus_etiology_clinical": [
+        {"q": "Six Ps?", "a": "Planar, polygonal, purple, pruritic, papules, plaques (p207)."},
+        {"q": "Commonest oral site and type?", "a": "Buccal mucosa 84 percent; reticular (p208)."},
+        {"q": "Grinspan syndrome?", "a": "Lichen planus, diabetes mellitus, hypertension (p208)."},
+        {"q": "Malignant transformation?", "a": "0.4 to 12.3 percent; India 0.4 (p209)."},
+        {"q": "Kaliakatsou score 3?", "a": "White striae and erosion over 1 cm sq (p211)."}
+    ],
+    "om_m09_lichen_planus_diagnosis_management": [
+        {"q": "Histology?", "a": "Civatte bodies, saw-tooth rete pegs, band-like infiltrate (p211)."},
+        {"q": "DIF finding?", "a": "Subepithelial fibrinogen (p211)."},
+        {"q": "Cyclosporine?", "a": "8 mg/kg/day x 8 weeks or 5 mL rinse TID (p212)."},
+        {"q": "Table 9.1 Group III?", "a": "Erosive: immediate biopsy, intralesional steroid (p212)."},
+        {"q": "Erosive LP malignant potential?", "a": "1 to 25 percent (p213)."}
+    ],
+    "om_m09_gvhd_lichenoid_reaction": [
+        {"q": "Acute versus chronic GVHD?", "a": "1 to 2 weeks versus after 3 months (p213-214)."},
+        {"q": "Drug for resistant chronic GVHD?", "a": "Thalidomide (p214)."},
+        {"q": "Lichenoid reaction defined by?", "a": "Drug or systemic disease association and resolution on withdrawal (p214)."},
+        {"q": "Lichenoid histology?", "a": "Deep and superficial lymphocyte infiltrate (p214)."}
+    ],
+    "om_m09_oral_submucous_fibrosis_clinical": [
+        {"q": "Sushruta and Schwartz terms?", "a": "Vidhari; atrophica idiopathica mucosae oris (p215)."},
+        {"q": "Earliest sign?", "a": "Blanching, marble-like (p216)."},
+        {"q": "Mouth opening Grade II and III?", "a": "26-35 mm and 15-25 mm (p219)."},
+        {"q": "Uvula changes?", "a": "Bud-like or hockey stick (p217)."},
+        {"q": "WHO evidence?", "a": "Leukoplakia 6 to 8 times higher in OSMF (p220)."}
+    ],
+    "om_m09_oral_submucous_fibrosis_management": [
+        {"q": "First step?", "a": "Stop the habit with education (p220)."},
+        {"q": "Placentrax dose?", "a": "2 mL x 5 regions every 3 days for 15 days (p221)."},
+        {"q": "Pentoxifylline and lycopene?", "a": "400 mg TDS; 2000 mg x 3 months (p221)."},
+        {"q": "Why tongue flap?", "a": "Vascular and tongue mucosa is immune to fibrosis (p221)."},
+        {"q": "Oral stent?", "a": "Acrylic with posterior vertical stops (p221)."}
+    ],
+    "om_m09_dyskeratosis_congenita_lupus": [
+        {"q": "Dyskeratosis congenita triad?", "a": "Oral leukoplakia, nail dystrophy, skin pigmentation (p222)."},
+        {"q": "DLE versus SLE sex ratio?", "a": "5:1 versus 8:1 female (p222-223)."},
+        {"q": "Wire loop lesion?", "a": "Glomerular capillary fibrinoid thickening in SLE (p223)."},
+        {"q": "Lupus band test?", "a": "IgG, IgM or complement in skin (p224)."},
+        {"q": "Dental precautions in SLE?", "a": "Platelet count, endocarditis prophylaxis, avoid penicillin and sulfonamide, avoid elective surgery (p224)."}
+    ],
+})

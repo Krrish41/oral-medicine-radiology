@@ -74,3 +74,71 @@ PRESETS = {
         ]
     }
 }
+
+
+PRESETS.update({
+    "om_m09_precancer_leukoplakia_etiology": {
+        "title": "Clinical Types of Leukoplakia (TOM p193-194)",
+        "types": [
+            {"name": "Homogeneous", "badge": "Flat | Corrugated | Pumice | Wrinkled", "hemodynamics": "Leukoplakia Simplex", "summary": "Completely whitish lesion; 84 percent of cases."},
+            {"name": "Nodular (speckled)", "badge": "Non-homogeneous", "hemodynamics": "High Malignant Potential", "summary": "White nodules on an erythematous base."},
+            {"name": "Verrucous", "badge": "Non-homogeneous", "hemodynamics": "Florid Papillomatosis", "summary": "Papillary proliferations; PVL in non-tobacco females."},
+            {"name": "Ulcerated", "badge": "Non-homogeneous", "hemodynamics": "13 Percent", "summary": "Red area with white patches at the periphery."},
+            {"name": "Erythroleukoplakia", "badge": "Mixed", "hemodynamics": "Red Component", "summary": "Leukoplakia with erythroplakia; biopsy the red area."}
+        ]
+    },
+    "om_m09_leukoplakia_clinical_staging": {
+        "title": "Leukoplakia Stage Groups (TOM p199)",
+        "types": [
+            {"name": "Stage 1", "badge": "L S1 C1", "hemodynamics": "P1 or P2", "summary": "Homogeneous lesion outside floor of mouth and tongue, no or mild dysplasia."},
+            {"name": "Stage 2", "badge": "S1 C2 or S2 C1", "hemodynamics": "P1 or P2", "summary": "Non-homogeneous elsewhere, or homogeneous in floor or tongue."},
+            {"name": "Stage 3", "badge": "S2 C2", "hemodynamics": "P1 or P2", "summary": "Non-homogeneous lesion of floor of mouth or tongue."},
+            {"name": "Stage 4", "badge": "Any L S C", "hemodynamics": "P3 or P4", "summary": "Moderate or severe dysplasia, whatever the size, site or type."}
+        ]
+    },
+    "om_m09_erythroplakia_cis_actinic": {
+        "title": "Forms of Erythroplakia (TOM p202)",
+        "types": [
+            {"name": "Homogeneous", "badge": "Velvety", "hemodynamics": "Under 1.5 cm", "summary": "Bright red, soft, well-demarcated margins."},
+            {"name": "Granular or speckled", "badge": "Elevated", "hemodynamics": "Tiny White Plaques", "summary": "Soft red, irregular outline, finely nodular surface."},
+            {"name": "Erythroleukoplakia", "badge": "Mixed", "hemodynamics": "Biopsy Red Areas", "summary": "Red areas likely to contain dysplastic cells."}
+        ]
+    },
+    "om_m09_tobacco_associated_lesions": {
+        "title": "Stomatitis Nicotina Grades (TOM p204)",
+        "types": [
+            {"name": "Mild", "badge": "Red Dots", "hemodynamics": "Blanched Area", "summary": "Red dot-like openings on a blanched area."},
+            {"name": "Moderate", "badge": "Umbilication", "hemodynamics": "Central Dimple", "summary": "Well-defined elevation with central umbilication."},
+            {"name": "Severe", "badge": "Papules 5 mm+", "hemodynamics": "2-3 mm Umbilication", "summary": "Large papules with umbilication; dried mud look."}
+        ]
+    },
+    "om_m09_lichen_planus_etiology_clinical": {
+        "title": "Oral Types of Lichen Planus (TOM p208-209)",
+        "types": [
+            {"name": "Reticular", "badge": "Commonest", "hemodynamics": "Wickham's Striae", "summary": "Bilateral lace-like white lines on buccal mucosa."},
+            {"name": "Papular", "badge": "0.5-1 mm", "hemodynamics": "Pebbled", "summary": "Elevated papules, often at periphery of reticular pattern."},
+            {"name": "Plaque", "badge": "Tongue", "hemodynamics": "Papillae Lost", "summary": "Pearly or grayish white slightly elevated plaque."},
+            {"name": "Atrophic", "badge": "Red", "hemodynamics": "Desquamative Gingivitis", "summary": "Smooth red area, always symptomatic."},
+            {"name": "Bullous", "badge": "Vesicles", "hemodynamics": "Painful Ulcers", "summary": "Short-lived bullae rupture to ulcers."},
+            {"name": "Hypertrophic", "badge": "Leukoplakia-like", "hemodynamics": "Elevated White", "summary": "Well circumscribed elevated white lesion."},
+            {"name": "Annular", "badge": "Ring", "hemodynamics": "Pink Center", "summary": "Round or ovoid white outline with pink center."}
+        ]
+    },
+    "om_m09_oral_submucous_fibrosis_clinical": {
+        "title": "Clinical Grades of OSMF (TOM p219)",
+        "types": [
+            {"name": "Grade I", "badge": "Incipient", "hemodynamics": "44 mm", "summary": "Burning, vesicles; no mucosal change, no fibrosis."},
+            {"name": "Grade II", "badge": "Mild", "hemodynamics": "26-35 mm", "summary": "Blanched mucosa, loses elasticity, no clear bands."},
+            {"name": "Grade III", "badge": "Moderate", "hemodynamics": "15-25 mm", "summary": "Leather-like mucosa; vertical bands; poor hygiene."},
+            {"name": "Grade IV(a)", "badge": "Advanced", "hemodynamics": "2-15 mm", "summary": "Thick bands; restricted tongue; speech impaired."},
+            {"name": "Grade V(b)", "badge": "Premalignant", "hemodynamics": "Leukoplakia | LP", "summary": "Classical signs with leukoplakia, lichen planus and malignant change."}
+        ]
+    },
+    "om_m09_dyskeratosis_congenita_lupus": {
+        "title": "Discoid versus Systemic Lupus (TOM p222-224)",
+        "types": [
+            {"name": "Discoid (DLE)", "badge": "Skin and Mucosa", "hemodynamics": "Female 5:1", "summary": "Carpet tack scale, butterfly distribution, radiating striae."},
+            {"name": "Systemic (SLE)", "badge": "Multiorgan", "hemodynamics": "Female 8:1", "summary": "Wire loop kidney, endocarditis, acute bilateral skin lesions."}
+        ]
+    }
+})

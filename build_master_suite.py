@@ -50,12 +50,13 @@ from content.rad_intraoral_techniques import CHAPTERS as c_rad11
 from content.rad_extraoral_techniques import CHAPTERS as c_rad12
 from content.rad_panoramic_radiography import CHAPTERS as c_rad13
 from content.om_keratotic_nonkeratotic_lesions import CHAPTERS as c_om08
+from content.om_oral_premalignant_lesions import CHAPTERS as c_om09
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_om08 + c_rad01 + c_rad02 + c_rad03 + c_rad04 + c_rad05 + c_rad06 + c_rad07 + c_rad08 + c_rad09 + c_rad10 + c_rad11 + c_rad12 + c_rad13 + c_cheat
+ALL_CHAPTERS = c1 + c_om08 + c_om09 + c_rad01 + c_rad02 + c_rad03 + c_rad04 + c_rad05 + c_rad06 + c_rad07 + c_rad08 + c_rad09 + c_rad10 + c_rad11 + c_rad12 + c_rad13 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

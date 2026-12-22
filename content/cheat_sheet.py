@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8 and 9.
 """
 
 CHAPTERS = [
@@ -262,6 +262,27 @@ CHAPTERS = [
 | **Psoriasis** | Silvery scale; Auspitz sign; Munro abscess | Dithranol gold standard; oral geographic tongue (p186) |
 | **Heck disease** | HPV 13 and 32; 3-18 years; 1-5 mm papules | Regresses in 4-6 months (p187) |
 | **Genodermatoses** | White sponge nevus (Cannon), Witkop-Von Sallmann, pachyonychia, Mibelli, Darier, pseudoxanthoma, Urbach-Wiethe | Match eponym to inheritance and extra-oral clue (p187-191) |"""
+            },
+            {
+                "title": "15. Oral Medicine Chapter 9: Oral Premalignant Lesions and Conditions",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Precancer** | Lesion (leukoplakia, erythroplakia, CIS, Bowen, actinic) vs condition (OSMF, syphilis, sideropenic dysplasia, LP, dyskeratosis congenita, lupus) | 69 times risk (TOM p193) |
+| **Leukoplakia** | White patch not rubbed off, no other cause; WHO: no cause except tobacco | Homogeneous 84 percent; ulcerated 13 percent (p193-197) |
+| **High-risk sites** | Floor of mouth, lateral and ventral tongue, soft palate | Low: dorsum of tongue, hard palate (p194) |
+| **Staging** | L1 under 2 cm, L2 2-4, L3 over 4; S1, S2; C1, C2; P1-P4 | Stage 4 = P3 or P4 (p197-199) |
+| **Malignant transformation** | 0.3-10 percent; women 6, men 3.9; lip and tongue 16-38.8 | Toluidine blue (p199) |
+| **Leukoplakia drugs** | Vitamin A 4000 IU daily, 75000-300000 IU x 3 mo; 13-cis-retinoic acid 1.5-2 mg/kg x 3 mo; nystatin 500,000 IU BD | Cryo -20 C, 1 min freeze, 5 min thaw (p200) |
+| **Erythroplakia** | Velvety red, 6th-7th decades, under 1.5 cm | Toluidine blue 1 percent; incisional biopsy; recall 3-6 monthly (p202-203) |
+| **Stomatitis nicotina** | Heat; umbilicated nodules with red dots | Resolves in 2 weeks; biopsy at 1 month (p204-205) |
+| **Lichen planus** | Six Ps; Wickham's striae; buccal 84 percent; transformation 0.4-12.3 | Civatte bodies, saw-tooth; fibrinogen DIF (p207-211) |
+| **LP treatment** | Prednisolone 30-15-5 mg; cyclosporine 8 mg/kg x 8 wk | Antifungal cover with steroids; Table 9.1 groups (p211-212) |
+| **Erosive LP** | Female:male 2:1; age 50; malignancy 1-25 percent | Immediate biopsy (p212-213) |
+| **GVHD and lichenoid** | GVHD after allogenic marrow graft; lichenoid by drug | Thalidomide; stop the drug (p213-214) |
+| **OSMF** | Sushruta Vidhari; Schwartz 1952; areca nut arecoline | Grade mouth opening 44, 26-35, 15-25, 2-15 mm (p215-219) |
+| **OSMF treatment** | Stop habit; Placentrax 2 mL; lycopene 2000 mg; pentoxifylline 400 mg TDS | Surgery under 1.5 cm; tongue flap; stent (p220-221) |
+| **Dyskeratosis congenita** | Zinsser-Engman-Cole; DKC1; triad | Erosive leukoplakia and carcinoma at 20-30 years (p222) |
+| **Lupus** | DLE female 5:1; SLE 8:1; wire loop; Libman-Sacks | Platelets and prophylaxis before oral surgery (p222-224) |"""
             }
         ]
     }
