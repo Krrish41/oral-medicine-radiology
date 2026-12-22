@@ -433,3 +433,144 @@ PAIRS.extend([
         ["Cemento-ossifying fibroma", "Capsule; concentric growth from an epicenter", "Teeth displaced and resorbed"],
         ["Fibrous dysplasia", "Ill-defined; blends with normal bone", "Root resorption rare; bone shape kept"]]},
 ])
+
+
+# TOM Chapter 12 with DMR Chapter 26 (non-odontogenic tumors)
+PRESETS.update({
+    "om_m12_characteristics_classification": {"title": "Benign Tumors by Tissue of Origin (TOM p289)", "types": [
+        _t10("Epithelial", "Surface", "Papilloma", "Papilloma, keratoacanthoma, squamous acanthoma, nevus."),
+        _t10("Fibrous", "Connective", "Fibroma", "Fibroma, epulis, histiocytoma, desmoplastic fibroma, myxoma."),
+        _t10("Bone and cartilage", "Hard Tissue", "Osteoma | Chondroma", "Osteoma, osteoid osteoma, osteoblastoma, tori, chondroma."),
+        _t10("Vascular", "Vessels", "Hemangioma", "Hemangioma, lymphangioma, fistula, glomus tumor."),
+        _t10("Neural and muscle", "Nerve | Muscle", "Neurofibroma", "Neurofibroma, neurolemmoma, leiomyoma, rhabdomyoma.")]},
+    "om_m12_papilloma_keratoacanthoma": {"title": "Benign Epithelial Growths (TOM p289-291)", "types": [
+        _t10("Squamous papilloma", "Oral", "Cauliflower", "Pedunculated, white or grayish pink."),
+        _t10("Basal cell papilloma", "Skin", "Senile Wart", "Trunk, face, arms, armpits."),
+        _t10("Verruciform xanthoma", "Foam Cells", "Gingiva", "Slightly elevated, verruciform, middle-aged women."),
+        _t10("Keratoacanthoma", "Self-Healing", "Keratin Plug", "Dome-shaped lesion of sun exposed skin and lip.")]},
+    "om_m12_melanocytic_nevus": {"title": "Types of Nevus (TOM p291-293)", "types": [
+        _t10("Junctional", "Acquired", "Basal Layer", "Flat brown to black macule."),
+        _t10("Compound", "Acquired", "Two Levels", "Slightly elevated soft papule."),
+        _t10("Intradermal", "Acquired", "Dermis", "May lack pigment, hair from surface."),
+        _t10("Congenital", "Birth", "Hypertrichosis", "Plaque from 1 cm to a garment nevus."),
+        _t10("Blue", "Deep", "Jadassohn-Tieche", "Blue tint, unchanged for life."),
+        _t10("Halo", "Immune", "Pale Ring", "Second decade, trunk."),
+        _t10("Spitz", "Children", "Under 6 mm", "Dome-shaped, pink to reddish brown.")]},
+    "om_m12_fibroma_epulis": {"title": "Reactive Fibrous Growths (TOM p293-297)", "types": [
+        _t10("Fibroma", "Irritation", "Dome-Shaped", "Gingiva, tongue, cheek, palate."),
+        _t10("Epulis fissuratum", "Denture", "Rolls and Groove", "Vestibule along the flange."),
+        _t10("Leaf-like denture fibroma", "Denture", "Hard Palate", "Flattened pink mass."),
+        _t10("Fibrous epulis", "Calculus", "Interdental Papilla", "Females 4:1."),
+        _t10("Giant cell fibroma", "No Irritation", "Under 1 cm", "Multinucleated giant fibroblasts.")]},
+    "om_m12_desmoplastic_other_fibrous": {"title": "Less Common Fibrous Lesions (TOM p295-298)", "types": [
+        _t10("Desmoplastic fibroma", "Bone", "Aggressive", "Thick septa, perforated cortex."),
+        _t10("Fibrous histiocytoma", "Dermis", "Cartwheel", "Locally aggressive, displaces teeth."),
+        _t10("Myofibroma", "Rapid", "Spindle Cells", "Lips, cheeks, tongue."),
+        _t10("Focal mucinosis", "Gingiva", "Hyaluronic Acid", "Sessile nodule of normal color."),
+        _t10("Myxofibroma", "Softer", "Myxomatous", "Palate, lip, gingiva."),
+        _t10("Myxoma", "Recurs", "Mucoid", "Tongue, buccal mucosa, retromolar.")]},
+    "om_m12_cartilage_tumors": {"title": "Cartilage Tumors (TOM p298-304)", "types": [
+        _t10("Enchondroma", "Central", "Mottled", "Deep in bone, commonest type."),
+        _t10("Ecchondroma", "Surface", "Mandibular Notch", "Coronoid at a less steep angle."),
+        _t10("Chondroblastoma", "Codman", "Epiphysis", "Painless, under 25 years, males 2:1."),
+        _t10("Chondromyxoid fibroma", "Painful", "Metaphysis", "Central radiopacity, 1 to 6 cm."),
+        _t10("Osteochondroma", "Choristoma", "Drumstick", "Coronoid, condyle, tongue.")]},
+    "om_m12_lipoma": {"title": "Types of Lipoma (TOM p299-301)", "types": [
+        _t10("Encapsulated", "Commonest", "Well-Defined", "Solitary, soft, yellow."),
+        _t10("Diffuse", "Pseudolipoma", "Not Typical", "Lacks typical features."),
+        _t10("Lipomatosis", "Multiple", "Dercum's Disease", "Neck masses in men, painful deposits in women."),
+        _t10("Lipoblastomatosis", "Infants", "Fetal Fat", "Not a true neoplasm."),
+        _t10("Hibernoma", "Brown Fat", "Multivacuolated", "Not reported in the mouth.")]},
+    "om_m12_osteoma_gardner": {"title": "Osteoma by Structure and Origin (TOM p301; DMR p596)", "types": [
+        _t10("Ivory", "Compact", "Homogeneous", "Males over 40; ramus and inferior border."),
+        _t10("Cancellous", "Trabecular", "Alveolar Process", "Females; continuous with parent bone."),
+        _t10("Combination", "Mixed", "Both", "Compact and cancellous bone."),
+        _t10("Osteomatosis", "Multiple", "Gardner's", "Mandible, frontal and maxillary sinus.")]},
+    "om_m12_osteoid_osteoma_osteoblastoma": {"title": "Osteoblastic Lesions (TOM p302-304)", "types": [
+        _t10("Osteoid osteoma", "Under 2 cm", "Night Pain", "Nidus, sclerotic rim, relieved by aspirin."),
+        _t10("Osteoblastoma", "Over 2 cm", "Not Aspirin", "Sun-ray or granular, vertebrae and sacrum."),
+        _t10("Aggressive osteoblastoma", "Older", "Severe Pain", "Locally aggressive behavior.")]},
+    "om_m12_tori_exostosis_enostosis": {"title": "Types of Torus Palatinus (TOM p305)", "types": [
+        _t10("Flat", "Broad Base", "Smooth", "Even on both sides of the midline."),
+        _t10("Spindle", "Midline Ridge", "Raphe", "Ridge along the palatal raphe."),
+        _t10("Nodular", "Multiple", "Separate Bases", "Midline groove may form."),
+        _t10("Lobular", "Single Base", "Lobulated", "Sessile or pedunculated.")]},
+    "om_m12_hemangioma": {"title": "Types of Hemangioma (TOM p307-309)", "types": [
+        _t10("Central", "Bone", "Pumping Tooth", "Throbbing pain, bruit, gingival bleeding."),
+        _t10("Strawberry", "Capillary", "Involutes", "Dark red hemisphere, gone by 7 to 8 years."),
+        _t10("Port-wine stain", "Capillary", "Blanches", "Purple-red macule of the face."),
+        _t10("Salmon patch", "Capillary", "First Year", "Forehead, occiput, midline."),
+        _t10("Cavernous", "Dilated Spaces", "Compressible", "Lips, tongue, buccal mucosa, palate."),
+        _t10("Plexiform", "Arterial", "Earthworms", "Pulsatile, tortuous thick veins.")]},
+    "om_m12_sturge_weber_telangiectasia": {"title": "Sturge-Weber: Roach Scale (TOM p312)", "types": [
+        _t10("Type I", "Face and Brain", "Glaucoma", "Facial and leptomeningeal angioma."),
+        _t10("Type II", "Face Only", "Some Glaucoma", "No CNS involvement."),
+        _t10("Type III", "Brain Only", "No Glaucoma", "Isolated leptomeningeal angioma.")]},
+    "om_m12_lymphangioma_av_fistula": {"title": "Lymphatic and Shunt Lesions (TOM p313-314)", "types": [
+        _t10("Lymphangioma simplex", "Capillary", "Small Blisters", "Slightly elevated patches."),
+        _t10("Cavernous lymphangioma", "Dilated", "Tongue", "Grape-like projections."),
+        _t10("Cystic hygroma", "Cystic", "Neck", "Large, translucent."),
+        _t10("Cirsoid aneurysm", "Shunt", "Tortuous Mass", "Small vessels between larger ones."),
+        _t10("Varicose aneurysm", "Shunt", "Sac", "Endothelium-lined."),
+        _t10("Aneurysmal varix", "Shunt", "Direct", "Artery opens into vein.")]},
+    "om_m12_glomus_angiofibroma_neuroblastoma": {"title": "Rare Vascular and Nasal Tumors (TOM p315-317)", "types": [
+        _t10("Glomus tumor", "Painful", "Under Nails", "Deep red to blue, under 1 cm."),
+        _t10("Hemangiopericytoma", "Painless", "Pericytes", "Firm nodule, rapid growth."),
+        _t10("Nasopharyngeal angiofibroma", "Boys", "Epistaxis", "Antral wall bowed forward."),
+        _t10("Olfactory neuroblastoma", "Neural Crest", "Kadish A to C", "Bleeds profusely, bimodal age.")]},
+    "om_m12_neurofibroma_neurofibromatosis": {"title": "Signs of Neurofibromatosis (TOM p318; DMR p607-608)", "types": [
+        _t10("Cafe au lait spots", "Skin", "Smooth Edge", "Yellowish tan to dark brown macules."),
+        _t10("Crowe's sign", "Axilla", "Freckling", "Brown spots in the armpit."),
+        _t10("Lisch nodules", "Eye", "Iris", "Translucent brown pigmentation."),
+        _t10("Neurofibromas", "Nodules", "Bags of Worms", "Sessile or pedunculated."),
+        _t10("Jaw changes", "Mandible", "Coronoid Notch", "Enlarged notch, long condylar neck, thin ramus.")]},
+    "om_m12_schwannoma_neuroma_mnti": {"title": "Neural Tumors (TOM p320-322)", "types": [
+        _t10("Schwannoma", "Schwann Cells", "Antoni A and B", "Fusiform canal, non-productive aspirate."),
+        _t10("Traumatic neuroma", "Reactive", "Severe Pain", "Mental foramen, history of injury."),
+        _t10("Palisaded neuroma", "Reactive", "Hard Palate", "Dome shaped papule under 1 cm."),
+        _t10("Ganglioneuroma", "Differentiated", "Nerve Bundles", "Slower than neuroblastoma."),
+        _t10("Melanotic neuroectodermal tumor", "Infant", "Blue Black", "Anterior maxilla, raised VMA.")]},
+    "om_m12_muscle_granular_teratoma": {"title": "Muscle Tumors and Teratoma (TOM p322-326)", "types": [
+        _t10("Leiomyoma", "Smooth Muscle", "Pedunculated", "Small, superficial, normal color."),
+        _t10("Rhabdomyoma", "Striated", "Males 2:1", "Floor of mouth, tongue, soft palate."),
+        _t10("Granular cell tumor", "Tongue", "Abrikossoff", "Submucosal nodule, females."),
+        _t10("Teratoma", "Three Layers", "Epignathus", "Present at birth, palate.")]},
+    "om_m12_giant_cell_lesions": {"title": "Giant Cell Lesions (TOM p324-326; DMR p608-613)", "types": [
+        _t10("Giant cell tumor", "Long Bones", "Egg Shell", "Women, 3rd and 4th decades."),
+        _t10("Central granuloma", "Mandible", "Crosses Midline", "Wispy septa, not corticated."),
+        _t10("Reparative granuloma", "Young", "May Regress", "Undulating, poorly defined margin."),
+        _t10("Peripheral granuloma", "Gingiva", "Hourglass", "Cupping of edentulous bone."),
+        _t10("Hyperparathyroidism", "Systemic", "Serum Calcium", "Generalized loss of lamina dura.")]},
+    "om_m12_inflammatory_hyperplasias": {"title": "Inflammatory Hyperplasias (TOM p327-331)", "types": [
+        _t10("Pyogenic granuloma", "Gingiva", "Bleeds", "Females 11 to 40, calculus, trauma."),
+        _t10("Pregnancy tumor", "Third Month", "Regresses", "Endocrine alteration and minor trauma."),
+        _t10("Parulis", "Sinus Opening", "Pus", "Maxillary labial and buccal mucosa."),
+        _t10("Papillary hyperplasia", "Denture", "Cobblestone", "Palate, 3 to 4 percent of wearers."),
+        _t10("Epulis granulomatosa", "Socket", "Bone Spicules", "Dark red, within 2 weeks."),
+        _t10("Nodular fasciitis", "Pseudosarcoma", "Up to 4 cm", "4th and 5th decades.")]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m12_pump", "title": "Honeycomb Radiolucency with a Pumping Tooth", "clue": "Young woman with throbbing jaw pain, bleeding around the necks of the molars and a tooth that rebounds after being pressed into its socket.",
+     "diagnosis": "Central hemangioma.", "viva_pearl": "Aspirate before any surgery; rash excision can cause fatal blood loss (TOM p307, p311)."},
+    {"id": "spot_m12_target", "title": "Small Target-Like Lesion in the Mandibular Body", "clue": "Boy of 12 with severe night pain relieved by aspirin; 1 cm nidus with a calcified center, sclerotic rim and thickened cortex.",
+     "diagnosis": "Osteoid osteoma.", "viva_pearl": "The tumor secretes prostaglandins; osteoblastoma pain is not relieved by aspirin (TOM p302-304)."},
+    {"id": "spot_m12_drum", "title": "Drumstick Coronoid Process", "clue": "Woman of 30 with painful, difficult mouth opening and an enlarged coronoid that indents the maxilla.",
+     "diagnosis": "Osteochondroma of the coronoid process.", "viva_pearl": "Most likely a choristoma, developmental in origin (TOM p304)."},
+    {"id": "spot_m12_tram", "title": "Tram-Track Calcification of the Skull", "clue": "Port-wine stain in the trigeminal distribution, seizures and glaucoma.",
+     "diagnosis": "Sturge-Weber syndrome (encephalotrigeminal angiomatosis).", "viva_pearl": "Plan for hemorrhage in dental treatment (TOM p312-313)."},
+    {"id": "spot_m12_cgcg", "title": "Anterior Mandibular Lesion Crossing the Midline", "clue": "Adolescent with painless swelling, wispy septa, uneven bossing of the buccal cortex and vital mobile teeth.",
+     "diagnosis": "Central giant cell granuloma.", "viva_pearl": "Exclude hyperparathyroidism with serum calcium (DMR p610-611)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m12_torus", "title": "Torus Palatinus versus Torus Mandibularis (TOM p305-306)", "table": [
+        ["Torus palatinus", "Midline of the hard palate; 20 percent; females twice as often", "Flat, spindle, nodular, lobular"],
+        ["Torus mandibularis", "Lingual, above the mylohyoid line, premolars; 8 percent", "Usually bilateral; linked to bruxism"]]},
+    {"id": "comp_m12_oo_ob", "title": "Osteoid Osteoma versus Osteoblastoma (TOM p302-304)", "table": [
+        ["Osteoid osteoma", "Under 2 cm; severe night pain relieved by aspirin", "Complete excision"],
+        ["Osteoblastoma", "Over 2 cm; less painful, not relieved by aspirin", "Curettage and conservative excision"]]},
+    {"id": "comp_m12_neural_vascular", "title": "Neural versus Vascular Lesion of the Mandibular Canal (TOM p319-321)", "table": [
+        ["Neural", "Localized, concentric, fusiform enlargement", "Schwannoma, neurofibroma"],
+        ["Vascular", "Whole canal enlarged; serpiginous path", "Hemangioma, arteriovenous fistula"]]},
+])

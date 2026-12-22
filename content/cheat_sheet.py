@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 (with DMR Chapter 26) and 14.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26) and 14.
 """
 
 CHAPTERS = [
@@ -360,6 +360,40 @@ CHAPTERS = [
 | **Malignant ameloblastoma** | Mean 28-32; lungs, spleen, kidney, nodes, ileum | Same histology in the metastasis (TOM p283) |
 | **Primary intraosseous carcinoma** | 6th-7th decades, male 2:1 | Floating teeth, non-healing socket (TOM p284) |
 | **Clear cell carcinoma** | Women over 60 | Lymphatic, pulmonary spread (TOM p285-286) |"""
+            },
+            {
+                "title": "19. Oral Medicine Chapter 12: Benign Tumors of Orofacial Region (with Radiology Chapter 26)",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Papilloma** | 3rd-4th decades; 2 mm to 2 cm | Cauliflower, pedunculated; elliptic excision (TOM p289-290) |
+| **Verruciform xanthoma** | 2 mm to 1.5 cm; middle-aged women | Histiocytosis Y, foam cells (TOM p290) |
+| **Keratoacanthoma** | 50-70 years, 2:1; HPV 26 or 37 | 4-8 weeks up, 4-8 static, 6-8 down (TOM p291) |
+| **Nevus** | Small 1-20 cm, large over 20 cm; Spitz 1948 | Oral: hard palate, under 1 cm (TOM p291-293) |
+| **Fibrous epulis** | Females 4:1 | Interdental papilla (TOM p295) |
+| **Desmoplastic fibroma** | 2nd decade; molar-ramus-angle | Coarse thick septa; Gardner's (DMR p593) |
+| **Chondroma** | 5th-6th decades, males | Mottled; Ollier, Maffucci (TOM p298) |
+| **Chondroblastoma, chondromyxoid fibroma** | Under 25 years; latter 1-6 cm | Codman's; pain in the latter (TOM p299) |
+| **Lipoma** | Peak 50 years, 1:1, about 1 cm | Slip sign (TOM p299-300) |
+| **Osteoma** | Over 40; 5 percent of facial ones in the maxillary sinus | Ivory male, cancellous female (DMR p596) |
+| **Osteoid osteoma** | Males 10-15 years; core 1 cm | Night pain, aspirin, target sign (TOM p303-304) |
+| **Osteoblastoma** | Over 2 cm; 2nd-3rd decades, 2:1 | Not relieved by aspirin (TOM p302-303) |
+| **Osteochondroma** | Women 20-39 years | Drumstick coronoid (TOM p304) |
+| **Tori** | Palatal 20 percent, mandibular 8 percent | Above the mylohyoid line (TOM p305) |
+| **Enostosis** | 2nd-3rd decades; five or more | Think of multiple polyposis (DMR p559) |
+| **Hemangioma** | 1 mL of 5 percent sodium morrhuate, repeat in 2 weeks | Pumping tooth, honeycomb, phleboliths (TOM p307-311) |
+| **Sturge-Weber syndrome** | Roach I, II, III | Tram-track calcification (TOM p312) |
+| **Arteriovenous fistula** | Cirsoid, varicose, varix | Fatal bleeding on extraction possible (TOM p314) |
+| **Glomus tumor** | 5th decade, under 1 cm | Stabbing pain, under nails (TOM p316) |
+| **Nasopharyngeal angiofibroma** | Males 10-18 years | Posterior antral wall bowed forward (TOM p317) |
+| **Olfactory neuroblastoma** | 2nd and 6th decades | Kadish A, B, C (TOM p317) |
+| **Neurofibromatosis** | 1 in 3000; over 6 spots above 1.5 cm | Crowe, Lisch, bags of worms (TOM p318; DMR p607-608) |
+| **Traumatic neuroma** | Seldom over 1 cm | Mental foramen, reflex neuralgia (TOM p321) |
+| **Melanotic neuroectodermal tumor** | Under 6 months | Anterior maxilla, blue black, VMA (TOM p322) |
+| **Rhabdomyoma, granular cell tumor** | 5th decade 2:1; females, dorsum of tongue | Cross striations; Abrikossoff cells (TOM p323-324) |
+| **Giant cell lesions** | Triamcinolone 10 mg/mL weekly for 6 weeks | Peripheral is 5 times commoner (TOM p325) |
+| **Pyogenic granuloma** | 11-40 years, females; 0.9-1.2 cm | Does not blanch (TOM p327-328) |
+| **Papillary hyperplasia** | 3-4 percent of denture wearers | Suction chamber; cobblestone (TOM p329) |
+| **Epulis granulomatosa, nodular fasciitis** | Within 2 weeks; up to 4 cm | Bone spicule; pseudosarcoma (TOM p330-331) |"""
             }
         ]
     }
