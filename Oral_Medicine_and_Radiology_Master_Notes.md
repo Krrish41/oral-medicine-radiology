@@ -22,21 +22,36 @@
 17. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
 18. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
 19. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-20. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-21. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-22. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-23. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-24. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-25. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-26. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-27. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-28. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-29. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-30. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-31. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-32. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-33. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-34. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+20. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+21. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+22. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+23. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+24. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+25. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+26. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+27. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+28. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+29. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+30. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+31. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+32. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+33. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+34. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+35. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+36. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+37. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+38. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+39. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+40. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+41. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+42. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+43. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+44. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+45. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+46. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+47. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+48. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+49. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -4077,6 +4092,2762 @@ Radiotherapy (patient doses during treatment); radiodiagnosis (minimum dose); pe
 
 ---
 
+<a id='rad_r07_density_contrast'></a>
+## The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve
+**Category:** Radiology: Films and Processing | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Ideal radiograph: great deal of information, proper density and contrast, sharp outlines, same shape and size as the object (DMR Reference, p98).
+- Characteristics: A visual (density, contrast); B geometric (sharpness, magnification, distortion); C anatomical accuracy; D adequate coverage (p98).
+- Density = overall blackness; first degree factors mA, exposure time, kVp, source film distance; second degree factors subject thickness, development, film type, screens, grids, filtration, fog (p98-99).
+- Density varies directly with mA and time (mAs), with the square of kVp and inversely with the square of the source film distance: Density = (kVp)2 x mA x S / [(S-F) distance]2 (p99).
+- Optical density = log10 (I0 / It); D = 0 passes 100 percent, D = 1 passes 10 percent, D = 2 passes 1 percent; useful range about 0.3 to 2 (p100).
+- Characteristic (H and D) curve: Hurter and Driffield, 1890; best diagnostic value on the straight portion, 0.6 to 3 optical density units (p100).
+- Contrast = difference in blackness between adjacent areas; kVp is the only exposure factor with a direct influence on contrast (p100-101).
+- Short scale (low kVp, high contrast, black and white) versus long scale (high kVp, low contrast, many greys); shown with a penetrometer or stepwedge (p101).
+
+> [!TIP]
+> **Clinical Pearl:** mAs is the dial for blackness and kVp is the dial for greyness: change mAs and the film gets darker or lighter with no obvious change in contrast; change kVp and you change contrast and density together - so fix the kVp for the contrast you want, then trim the density with mAs.
+
+> [!NOTE]
+> **Layman's Intuition — Brightness and Contrast Knobs on a Screen:**
+> Density is the brightness knob and contrast is the contrast knob on a screen: mAs and time make the whole picture darker or lighter, while kVp decides whether you see only stark black and white (short scale) or many soft greys (long scale).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define an ideal radiograph and describe its visual characteristics. Discuss the factors that affect density and contrast of a dental radiograph.
+* **Short Notes (5 Marks each):** (a) Factors affecting radiographic density; (b) Radiographic contrast and scale of contrast; (c) Characteristic curve; (d) Relationship between contrast and density; (e) Radiolucent and radiopaque.
+* **Brief Answers (2 Marks each):** (1) Define optical density; (2) Useful range of film density; (3) Which exposure factor controls contrast; (4) Short scale contrast is produced by which kVp; (5) What is a penetrometer.
+
+### Formal Verbatim Definitions *(DMR Reference)*
+> **Ideal radiograph:** "An ideal radiograph is one that provides a great deal of information, the image exhibits proper density and contrast, has sharp outlines and is of the same shape and size as the object being radiographed." *(p98)*
+
+> **Ideal radiograph (HM Worth):** "An Ideal Radiograph is one which has desired density and overall blackness and which shows the part completely without distortion with maximum details and has the right amount of contrast to make the details fully apparent". *(p98)*
+
+> **Radiolucent:** "Radiolucent refers to that portion of a processed radiograph that is dark or black. A structure that appears radiolucent on a radiograph lacks density and permits the passage of the X-ray beam with little or no resistance, e.g. air space, pulp tissue." *(p98)*
+
+> **Radiopaque:** "Radiopaque refers to that portion of the radiograph that appears light or white. Radiopaque structures are dense and absorb or resist the passage of the X-ray beam, e.g. enamel, dentin and bone." *(p98)*
+
+> **Density:** "It is the overall blackness or darkness of a dental radiograph." *(p98)* "Density is this degree of silver blackening." *(p98)*
+
+> **Contrast:** "It is the difference in the degree of blackness (densities) between adjacent areas on a dental radiograph." *(p100)*
+
+> **Characteristic curve:** "A graphic plot of relationship between film density and exposure is called a Characteristic Curve or H and D Curve after Hurter and Driffield who first described this relationship in 1890." *(p100)*
+
+> **Radiographic noise:** "It is the appearance of uneven density of a uniformly exposed radiographic film. It is seen on a small area of film as localized variations in density. The primary cause is radiographic mottle." *(p99)*
+
+> **Film latitude:** "It is measured as a range of exposures that can be recorded as distinguishable densities on a film." *(p99)*
+
+
+#### 2. Classification: Characteristics of an Ideal Radiograph
+
+### Characteristics of an Ideal Radiograph *(DMR Reference, p98)*
+| Group | Characteristic | Notes |
+| :--- | :--- | :--- |
+| **A. Visual** | i. Density; ii. Contrast | Dealt with in this topic |
+| **B. Geometric** | i. Sharpness or detail, resolution or definition; ii. Magnification; iii. Distortion | See the geometric characteristics topic |
+| **C. Anatomical accuracy** | Images reproduced in their true relationship | See the anatomical accuracy topic |
+| **D. Adequate coverage** | Anatomic region of interest fully included | See the anatomical accuracy topic |
+
+### Basic Principle *(p98)*
+* The radiographic image is a **two dimensional representation of a three dimensional object**. To get maximum value the clinician must **mentally reconstruct an accurate three dimensional image** of the anatomical structures of interest.
+* Two terms describe the black and white areas viewed: **radiolucent** and **radiopaque** (definitions above).
+* A radiograph with **correct density** lets the radiographer view **black areas (air spaces), white areas (enamel, dentin, bone) and gray areas (soft tissue)** *(p99)*. If too dark, the images **cannot be visually separated** from each other.
+
+
+#### 3. Density: Mechanism and Factors Affecting It
+
+### What Density Is *(DMR Reference, p98)*
+Viewed against a light source, the relative transparency of an area depends on the **distribution of black silver particles in the emulsion**. **Darker areas = heavier deposits of black silver particles.**
+
+### First Degree Factors *(p98-99)*
+| Factor | Effect on density | Rule |
+| :--- | :--- | :--- |
+| **a. Milliamperage (mA)** | More X-rays reach the film | If mA increases, density increases; if mA decreases, density decreases; **density varies directly and proportionately as the milliamperage or tube current** |
+| **b. Exposure time** | More total X-rays reach the film | Increase time = increase density; decrease time = decrease density. **Exposure time and milliamperage are interchangeable and considered a single factor - mAs** |
+| **c. Operating kilovoltage peak (kVp)** | Higher energy, greater penetration | If kVp increases, density increases; **density varies directly with the square of the relative kVp: D proportional to (kVp)2**. *Thumb rule: an increase of 10 kVp doubles the output of the machine* |
+| **d. Source film distance** | Beam intensity falls with distance | Intensity varies **inversely as the square of the (S-F) distance**, so density varies inversely as the square of the S-F distance |
+
+**Formula as printed (p99):** Density = (kVp)2 x mA x S / [(S-F) distance]2 *(the symbol S in the numerator is not defined on the page; read as exposure time in seconds - unsure, recorded)*.
+
+### Second Degree Factors *(p99)*
+| Factor | Effect |
+| :--- | :--- |
+| **a. Subject thickness** | Fewer X-rays reach the film with more soft tissue or thick dense bone: **subject thickness up = density down**; thickness down = density up. mA, kVp or time can be adjusted to compensate |
+| **b. Development conditions** | Film light or dark if **under or over developed** |
+| **c. Type of film** | **Film speed** - high speed films need less mAs for a density change; **film latitude** - range of exposures recorded as distinguishable densities; **radiographic noise** - uneven density of a uniformly exposed film, primary cause radiographic mottle |
+| **d. Screens** | **Require less mAs** for a density change |
+| **e. Grids** | **Require more mAs** for a density change |
+| **f. Amount of filtration** | **Reduction of added filtration increases** the number of photons reaching the film, so density increases |
+| **g. Fog** | Undesirable darkening of the film |
+
+### Exposure Adjustments for Patient and Pathology *(p99)*
+* **Suspected destruction - exposure time decreased. Suspected deposition - exposure time increased.**
+* **Fair skinned individuals:** increased circulation of blood per unit area of skin; blood contains calcium ions, so **increase exposure time** and use a **lower kVp and/or mA**.
+* **Obese patients:** increased fat deposition, so **increase exposure time** and use a **higher kVp and/or mA**.
+* **Small patient with narrow facial bone structure:** use the **next lower kVp and/or mA**.
+* **Edentulous patient:** use the **next lower kVp and/or mA**.
+
+### Degree of Desired Density *(p99-100)*
+A matter of individual preference. A dental radiograph has the correct density when the dentist can see a **faint outline of the soft tissues in edentulous spaces or distal to the third molar teeth** when viewed under routine conditions.
+
+
+#### 4. Optical Density and the Characteristic (H and D) Curve
+
+### Optical Density *(DMR Reference, p100)*
+Optical density = log10 (I0 / It), where **I0** = intensity of incident light (for example from the view box) and **It** = intensity of light transmitted by the film.
+| Optical density D | Light transmitted |
+| :--- | :--- |
+| **D = 0** | **100%** |
+| **D = 1** | **10%** |
+| **D = 2** | **1%** |
+
+* In routine radiographs the **useful range of film density is approximately 0.3 (very light) to 2 (very dark)**. Beyond these limits the image has **no diagnostic value**.
+
+### Characteristic Curve (Fig. 7.1) *(p100)*
+* Plot of **film density against exposure**; also the **H and D curve** after **Hurter and Driffield, 1890**.
+* The curve is **typical of a screen-film combination** and reveals information about **film contrast, speed and latitude**.
+* As exposure increases, density also increases.
+* The film has **greatest diagnostic value at the relatively straight portion** of the graph, **between 0.6 and 3 optical density units** (as printed; compare the 0.3 to 2 useful range above - both kept).
+* Figure 7.1 caption: characteristic curve of **direct exposure film**; the **contrast (slope of the curve) is greater in the high density region than in the low density region**.
+
+
+#### 5. Contrast: Film Contrast, Subject Contrast, kVp and Scale
+
+### Definition and Types *(DMR Reference, p100)*
+* **High contrast** - very dark and very light areas, strikingly different. **Low contrast** - many shades of gray.
+* Dental radiography prefers **a compromise between low and high contrast**.
+* **Overall contrast = film contrast + subject contrast.**
+
+### a. Film Contrast *(p100-101)*
+**Inherent qualities of the film** (set by the manufacturer, cannot be changed by the radiographer):
+* **Fast film** needs less exposure but gives **decreased contrast and sharpness**.
+* **Double coated film** with less exposure produces **decreased contrast**.
+* Films with a **thicker emulsion layer** need more developing time and give **increased contrast**.
+
+**Film processing** (under the radiographer's control):
+* **Increase in developing time = increased contrast.**
+* **Increase in developer temperature = increased contrast.**
+* **Only Elon (metol)** in the developer gives **indistinct contrast**; **only Hydroquinone** gives a **harsh black and white image**; a **combination of Elon and Hydroquinone** gives better results and adequate contrast.
+* **Film fog** smothers the film with a dull gray shadow, giving **very poor contrast**.
+
+### b. Subject Contrast *(p101)*
+Determined by **thickness**, **density** and **composition (atomic number)** of the subject; controlled by regulating the **kVp**.
+* **kVp above 90 = decreased subject contrast**, many shades of gray.
+* **kVp 65 to 70 = increased subject contrast**, distinct black and white.
+
+### c. Operating kVp *(p101)*
+**The only exposure factor with a direct influence on the contrast of a dental radiograph.** Increase kVp - more energy, more penetrating power, less variation in tissue densities recorded, many shades of gray, **decreased contrast**. Decrease kVp - many areas of black and white, **increased contrast**.
+
+### d. Exposure Time *(p101)*
+Increase in time produces increased contrast, but any **excessive increase or decrease may decrease contrast**.
+
+### Scale of Contrast *(p101)*
+| Scale | How produced | Appearance |
+| :--- | :--- | :--- |
+| **Short scale contrast** | **Decreasing the kVp** | Black and white areas, **high contrast** |
+| **Long scale contrast** | **Increasing the kVp** | Many shades of gray, **low contrast** |
+
+* Illustrated with a **penetrometer** - a radiographic testing device made of **aluminum, built up in steps** (stepwedge, Figs 7.2 and 7.3). Radiographs at **40 kVp** are predominantly black and white (short scale); at **100 kVp** show many shades of gray (long scale).
+
+### Worked Example of the Compromise *(p102)*
+* Enamel has the **highest density of all body tissues**, but in mandibular posterior teeth the X-rays must penetrate **8 mm of bone**, and changes in the thin **lamina dura** must also be recorded.
+* Intraoral film density is therefore a **compromise between a less exposed film that shows periodontal lesions optimally and a more exposed film that shows carious lesions clearly**.
+* X-rays are absorbed **proportional to the total mass** traversed: a small amount of enamel can absorb as much as a large amount of soft tissue - for example the shadow of the **nose and lips** on intraoral radiographs.
+
+### Relationship Between Contrast and Density *(p102)*
+* **When contrast is altered, density also changes. When density is altered by itself, there is no obvious change in contrast.**
+* A change in **kVp** changes **both** contrast and density; a change in **mA alone does not change contrast**.
+* **mAs is the prime factor controlling density** but not a controlling factor in contrast.
+
+
+#### 6. High-Yield Viva Pearls & Must-Draw
+
+* **Radiolucent = black = air space, pulp; radiopaque = white = enamel, dentin, bone** (p98).
+* **mAs = density; kVp = contrast (and density)** (p100-102).
+* **D proportional to kVp squared; 10 kVp rise doubles output** (p99).
+* **D = 0, 1, 2 transmit 100, 10, 1 percent of light** (p100).
+* **Useful density 0.3 to 2; straight portion 0.6 to 3** (p100).
+* **H and D curve: Hurter and Driffield 1890** (p100).
+* **Short scale = low kVp (40 kVp), long scale = high kVp (100 kVp); penetrometer = aluminum stepwedge** (p101).
+* **kVp above 90 = low subject contrast; 65-70 = high** (p101).
+* **Fair skinned or edentulous or small: lower kVp/mA; obese: higher** (p99).
+
+**Must-draw:** characteristic (H and D) curve - film density on the vertical axis, exposure on the horizontal axis, and the relatively straight portion marked as the zone of greatest diagnostic value (extra, not in the source: label the lower curved part the toe and the upper curved part the shoulder); beside it a stepwedge radiographed at 40 kVp (few steps, black and white) and at 100 kVp (many grays). View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### First Degree versus Second Degree Density Factors (DMR p98-99)
+
+| Group | Factors | Effect on density |
+| --- | --- | --- |
+| First degree | mA, exposure time, kVp, source film distance | mA and time directly; kVp as its square; distance inversely as its square |
+| Second degree | Subject thickness, development, type of film, screens, grids, filtration, fog | Thickness up = density down; screens need less mAs; grids need more mAs; less added filtration = more density |
+
+
+##### Short Scale versus Long Scale Contrast (DMR p101)
+
+| Feature | Short scale | Long scale |
+| --- | --- | --- |
+| kVp | Decreased (for example 40 kVp; 65-70 kVp) | Increased (for example 100 kVp; above 90 kVp) |
+| Appearance | Black and white areas | Many shades of gray |
+| Contrast | High | Low |
+| Fig. 8.25 note (p117) | - | Long scale is the contrast preferred by dentists (low kVp gives high contrast, Fig. 8.24) |
+
+
+##### Effect of Developer Agents on Contrast (DMR p100-101)
+
+| Agent | Result |
+| --- | --- |
+| Elon (metol) only | Indistinct contrast |
+| Hydroquinone only | Harsh black and white image |
+| Elon plus hydroquinone | Better results and adequate contrast |
+| Film fog | Dull gray shadow; very poor contrast |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Characteristic (H and D) curve of film density against exposure with the relatively straight portion (0.6 to 3 optical density units, greatest diagnostic value) marked, plus a stepwedge at 40 kVp (short scale) and 100 kVp (long scale).
+
+
+### High-Yield Viva Voce Pearls
+- Define an ideal radiograph. (Answer: One that provides a great deal of information, proper density and contrast, sharp outlines and the same shape and size as the object [p98].)
+- List the characteristics of an ideal radiograph. (Answer: Visual - density, contrast; geometric - sharpness, magnification, distortion; anatomical accuracy; adequate coverage [p98].)
+- What is radiolucent and radiopaque? (Answer: Radiolucent is dark or black, lacks density, passes the beam - air space, pulp; radiopaque is light or white, absorbs the beam - enamel, dentin, bone [p98].)
+- Define density. (Answer: The overall blackness or darkness of a radiograph - the degree of silver blackening [p98].)
+- Name the first degree factors affecting density. (Answer: mA, exposure time, kVp, source film distance [p98-99].)
+- How does kVp affect density? (Answer: Directly, in proportion to the square of the relative kVp [p99].)
+- What does a 10 kVp increase do? (Answer: Doubles the output of the machine - thumb rule [p99].)
+- How does source film distance affect density? (Answer: Inversely as the square of the S-F distance [p99].)
+- Give the density formula as printed. (Answer: Density = (kVp)2 x mA x S / [(S-F) distance]2 [p99].)
+- Effect of screens and grids on the mAs needed? (Answer: Screens need less mAs; grids need more [p99].)
+- How is exposure adjusted for destruction and deposition? (Answer: Destruction - decrease time; deposition - increase time [p99].)
+- How is exposure adjusted for an obese and for an edentulous patient? (Answer: Obese - longer time, higher kVp/mA; edentulous - next lower kVp/mA [p99].)
+- Write the optical density formula. (Answer: log10 of incident light intensity over transmitted light intensity [p100].)
+- What percentage of light passes at D = 0, 1 and 2? (Answer: 100, 10 and 1 percent [p100].)
+- Useful range of film density? (Answer: About 0.3 to 2 [p100].)
+- Who described the characteristic curve and when? (Answer: Hurter and Driffield, 1890 [p100].)
+- Where is the film most diagnostic on the curve? (Answer: The relatively straight portion, 0.6 to 3 optical density units [p100].)
+- Which exposure factor directly controls contrast? (Answer: kVp [p101].)
+- What are short and long scale contrast? (Answer: Short scale - low kVp, black and white, high contrast; long scale - high kVp, many grays, low contrast [p101].)
+- What is a penetrometer? (Answer: A radiographic testing device made of aluminum built up in steps - a stepwedge [p101].)
+- What happens to contrast if only mA is changed? (Answer: No noticeable change; mAs controls density, not contrast [p102].)
+
+
+---
+
+<a id='rad_r07_geometric_characteristics'></a>
+## Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion
+**Category:** Radiology: Films and Processing | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
+
+### High-Yield Key Points
+- Geometric alterations arise because X-rays come from an area not a point, travel in diverging lines, and a 2-D image represents a 3-D object (DMR Reference, p102).
+- Sharpness = capability to reproduce distinct outlines; penumbra = the fuzzy unclear area around an image, from pene (almost) + umbra (shadow) (p102).
+- Unsharpness types: geometric, motion, film, fog, intensifying screen (p102).
+- Geometric unsharpness: smaller focal spot, smallest object film distance, largest target object distance; Ug = F x d / D (p102-103).
+- Faster film = bigger grain = less sharpness; double coated film = parallax unsharpness; scatter controlled by collimation, filtration, lead backed packets, grids (p103-104).
+- Magnification: longer PID = less; shorter object film distance = less; screens add some; percentage formula and S1/S2 = S-O/S-F rule (p105-106).
+- Distortion = variation in true size and shape from unequal magnification; causes object-film alignment and beam angulation (p106).
+- Vertical angulation increased = shortening; decreased = elongation; horizontal angle off = overlapping (p106).
+
+> [!TIP]
+> **Clinical Pearl:** The lingual cusps look sharper than the buccal cusps on an intraoral film because they sit closer to the film - the same penumbra rule (small object film distance = sharp) you apply when you ask for a long PID and a film pressed against the teeth.
+
+> [!NOTE]
+> **Layman's Intuition — A Shadow Cast by a Lamp Instead of a Pinpoint:**
+> A large bulb throws a shadow with a soft edge (penumbra); move the object away from the wall or the lamp farther back and the edge sharpens. Tilt the wall and the shadow stretches or shrinks - foreshortening and elongation.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the geometric characteristics of a dental radiograph. Discuss the factors controlling sharpness, magnification and distortion.
+* **Short Notes (5 Marks each):** (a) Penumbra; (b) Geometric unsharpness and its control; (c) Motion unsharpness; (d) Magnification and its formula; (e) Dimensional distortion - foreshortening and elongation; (f) Role of grids in radiography.
+* **Brief Answers (2 Marks each):** (1) Define sharpness; (2) Meaning of penumbra; (3) Normal focal spot size; (4) Effect of long PID; (5) Why are lingual cusps sharper than buccal cusps.
+
+### Formal Verbatim Definitions *(DMR Reference)*
+> **Sharpness:** "Refers to the capability of X-rays to reproduce distinct outlines of an object or to reproduce the smallest details of an object on a dental radiograph." *(p102)* Also referred to as detail, resolution or definition.
+
+> **Penumbra:** "The fuzzy, unclear area that surrounds a radiographic image is termed 'Penumbra'. Penumbra is derived from two latin words; 'pene' meaning almost and 'umbra' meaning shadow." *(p102)*
+
+> **Umbra:** "Umbra is defined as that part of the shadow where all light is absorbed, or area of total darkness." *(p102)*
+
+> **Penumbra (definition):** "Penumbra is defined as that part of the shadow of an object which is larger than a point and yet represents a single point of the object. It is thus the unsharpness of the image seen at the edge of the image." *(p102)*
+
+> **Magnification:** "This refers to a radiographic image that appears larger than the actual size of the object it represents. This results because of the divergent path of the X-rays from the focal spot." *(p105)*
+
+> **Dimensional distortion:** "Dimensional distortion of a radiographic image is a variation in the true size and shape of the object being recorded. A distorted image results from the unequal magnification of different parts of the same object." *(p106)*
+
+> **Grid:** "A grid is a sheet of radiolucent material in which strips of lead are embedded. It is placed between the object and the film and allows only the X-rays which originate from the anode to pass through the object, without any change in direction to reach the film." *(p104)*
+
+
+#### 2. Causes of Geometric Alteration and Sharpness
+
+### Why Geometric Characteristics Change *(DMR Reference, p102)*
+1. X-rays originate from a **definite area rather than a point source**.
+2. X-rays **travel in diverging straight lines** from their source - an important source of **magnification**.
+3. Dental radiographs are a **two dimensional representation of three dimensional structures**, causing **unequal magnification** of different parts because of the varying distances of the parts from the film.
+
+### Sharpness *(p102)*
+A certain degree of unsharpness is present in **all** dental radiographs.
+
+### Factors Controlling Sharpness - Classification *(p102)*
+| Type of unsharpness | Contributing factors |
+| :--- | :--- |
+| **a. Geometric** | Size of the focal spot; object film distance; target film distance |
+| **b. Motion** | Patient; tube; film |
+| **c. Film** | Grain size; single and double emulsion; film thickness |
+| **d. Fog** | Scattered radiation; unsafe safe light in the darkroom; chemical fog |
+| **e. Intensifying screen** | Crystal size; back screen scatter; mottle |
+
+
+#### 3. Geometric, Motion and Film Unsharpness
+
+### a. Geometric Unsharpness *(DMR Reference, p102-103; Figs 7.4 to 7.6)*
+Due to **criss-crossing of rays at the edges of the object**, giving a fuzzy image border.
+* **Size of the focal spot:** the **smaller the focal spot, the sharper the image**. If a **"point source"** is used (normal focal spot size **0.6 mm2 to 1 mm2**) **no unsharpness** is produced. *(Fig. 7.4: decreasing the angle of the target perpendicular to the long axis of the electron beam decreases the actual focal spot size, decreases heat dissipation and thereby tube life, and also decreases the effective focal spot size, increasing sharpness.)*
+* **Object film distance:** should be **as small as possible** (Fig. 7.5).
+* **Target object distance:** should be **as large as possible** (Fig. 7.6).
+
+**Width of the zone of geometric unsharpness (penumbra):**
+> **Ug = F x d / D**
+where **Ug** = penumbra size; **F** = focal spot size; **D** = source to object distance in inches; **d** = object to film distance in inches. *(p103)*
+
+* Structures **closest to the film have greater sharpness**: the **lingual cusps of teeth are sharper than the buccal cusps** on a dental radiograph (p103).
+
+### b. Motion Unsharpness *(p103)*
+Any movement of the **patient, tube or film** causes unsharpness. **Decreasing the exposure time** gives less time for movement and gives more sharpness.
+
+### c. Film Unsharpness *(p103-104)*
+* **Grain size:** composition of the emulsion influences sharpness. **Faster film speed = bigger grain size of the crystal = decreased image sharpness**, because larger crystals do not produce image outlines as well demarcated as smaller crystals.
+* **Single and double emulsion and film thickness (Fig. 7.7):** double coated films are thicker and produce **unsharpness due to parallax** (slightly greater magnification on the side of the film away from the source).
+
+
+#### 4. Fog and Intensifying Screen Unsharpness; the Grid
+
+### d. Fog Unsharpness *(DMR Reference, p104-105)*
+| Cause | Details | Control |
+| :--- | :--- | :--- |
+| **Scattered radiation** | Scattered, stray, leakage or any radiation not belonging to the primary beam produces film fog | **Intraoral films:** filtration, collimation and film packets with **lead backed sheets**. **Extraoral films:** **grids** (Fig. 7.8) |
+| **Unsafe safe light in the darkroom** | Safe lights must follow specifications; fogging | Verified by the **"Coin Test"** in the darkroom |
+| **Chemical fog** | Produced by **prolonged development or development at high temperatures** | **Potassium bromide (restrainer)** prevents chemical fogging by restraining the developing agents on unexposed silver halide |
+
+**Film storage:** X-ray film is sensitive to **light, pressure and any other type of ionizing radiation**; unexposed silver halide crystals slowly convert to specks of silver. Safeguard films from **excessive temperature, humidity, chemicals and stray radiation**; use before the **expiry date** *(p104)*.
+
+**Processing points that cause stains or artifacts** *(p105)*:
+* If the radiograph is **not adequately rinsed** before the fixer, the **alkaline developer neutralizes the acidic fixer**, impairing fixing and hardening and causing **stains**.
+* After fixing, **wash thoroughly** to remove residual chemicals and silver salts; otherwise they may attack the silver image or decompose to a **yellowish stain**.
+* If the temperature difference between the processing solutions and the rinsing water exceeds **15 degrees F**, an **orange peel appearance (reticulations)** appears.
+* A wet film touched or splashed during drying produces **spots that cannot be removed**.
+* **Potassium alum** shrinks and hardens the gelatin so the radiograph withstands normal handling.
+
+### The Grid *(p104)*
+* A **sheet of radiolucent material with embedded lead strips**, placed **between the object and the film**; the lead strips **absorb secondary radiation** originating in the object and travelling in all directions.
+* **Disadvantage:** lead strips produce **white lines** on the radiograph, **decreasing contrast** and producing distraction; **exposure time must be increased**.
+* To prevent grid lines a **moving grid, the Potter Bucky Diaphragm**, is used - but the movement itself decreases contrast and density and adds unsharpness.
+* Fig. 7.8: in a **focused grid** the absorber plates are angled toward the anode; in a **parallel grid** they are parallel.
+
+### e. Intensifying Screen Unsharpness *(p105)*
+Screens are used in **extraoral radiography to reduce patient exposure**; used singly or in pairs in a **metal cassette** with the film sandwiched; they work on the principle of **fluorescence**.
+* Unsharpness arises from **improper film contact with the screens** (fluorescent crystals emit light in all directions, giving stray radiation), **screen mottle** and **quantum mottle**.
+* Screens **reduce exposure time**, so less movement - **reducing motion unsharpness**.
+
+
+#### 5. Magnification
+
+### Factors Influencing Magnification *(DMR Reference, p105-106)*
+Magnification results from the **divergent path of the X-rays from the focal spot** (Fig. 7.9).
+| Factor | Effect |
+| :--- | :--- |
+| **a. Target film distance** (set in intraoral machines by the **length of the PID**) | **Longer PID** - more parallel X-rays from the middle of the beam strike the object rather than diverging peripheral rays - **less magnification**. **Shorter PID** - more diverging rays - **more magnification** |
+| **b. Object film distance** | **Decrease** the distance = **lesser** magnification; **increase** = **more** magnification |
+| **c. Use of intensifying screens** | Screens **increase the film to object distance**, producing a certain amount of magnification |
+
+### Magnification Formulas *(p106)*
+* **Percentage of magnification** at any source film distance (SFD) and object film distance (OFD): printed as SFD over (SFD - OFD), with OFD x 100% = Percentage of magnification. *The formula is overprinted on a line of text on the page and cannot be read cleanly; recorded as printed, unsure of the exact arrangement of terms (SFD, OFD and SFD - OFD, x 100%). Checked against the page image.*
+* **Rule for magnification:** the actual size of the object is proportional to the size of the projected radiographic image (tooth) as the **S-O distance is to the S-F distance**:
+> **S1 (size of object) / S2 (size of image) = S-O distance / S-F distance** *(p106)*
+
+
+#### 6. Distortion
+
+### Dimensional Distortion *(DMR Reference, p106-107; Figs 7.10 and 7.11)*
+Caused by **unequal magnification of different parts of the same object**. It may occur due to:
+
+**a. Object-film alignment** - object and film should be **parallel**; if not parallel and an angular relationship results, the **variation of distances between tooth and film produces distortion** - the image may appear **too long or too short**.
+* **Foreshortening (Fig. 7.10):** central ray perpendicular to the film but the object **not parallel with the film**.
+* **Elongation (Fig. 7.11):** central ray perpendicular to the object but **not to the film**.
+
+**b. X-ray beam angulation** - to minimize distortion the beam must be **perpendicular to the tooth and the film** so structures are recorded in their true spatial relationship.
+* **Vertical angulation increased = shortening of the image.**
+* **Vertical angulation decreased = elongation of the image.**
+* **Horizontal angulation increased mesially or distally = overlapping of structures.**
+* Teeth and alveolar process are units of the facial bone, fixed components of the skull; if the head is stabilized, tooth position is standardized: the **plane of occlusion should be parallel to the floor** and the **sagittal plane perpendicular to the floor**. These two base lines kept constant help reduce angulation errors.
+* If the **height of the palatal arch is more, the vertical angulation should be decreased** (p107).
+
+**c.** The **film should never be bent in the direction of the long axis of the tooth**, and a **film holder** should be used to prevent movement during exposure *(p107)*.
+
+
+#### 7. High-Yield Viva Pearls & Must-Draw
+
+* **Ug = F x d / D** - penumbra grows with focal spot and object film distance, falls with source object distance (p103).
+* **Focal spot 0.6 to 1 mm2 treated as point source** (p103).
+* **Lingual cusps sharper than buccal cusps** (p103).
+* **Faster film = bigger grain = less sharp; double emulsion = parallax unsharpness** (p103-104).
+* **Intraoral scatter control: filtration, collimation, lead backed packet; extraoral: grid** (p104).
+* **Coin test checks safe light fog** (p104).
+* **Orange peel (reticulation) if solution and rinse water differ by more than 15 degrees F** (p105).
+* **Long PID, short object film distance = less magnification** (p105).
+* **Foreshortening: ray perpendicular to film, object not parallel; elongation: ray perpendicular to object, not film** (p106).
+* **Occlusal plane parallel and sagittal plane perpendicular to the floor** (p106).
+
+**Must-draw:** ray diagram with an extended focal spot, an object and a film showing umbra and penumbra, with F, D and d marked; second panel with the same object at a larger object film distance showing the wider penumbra and magnified image; third panel showing foreshortening and elongation. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Five Types of Unsharpness (DMR p102-105)
+
+| Type | Factors | How reduced |
+| --- | --- | --- |
+| Geometric | Focal spot size, object film distance, target film distance | Small focal spot, small object film distance, large target object distance |
+| Motion | Patient, tube, film | Shorter exposure time, film holders, immobilization |
+| Film | Grain size, emulsion layers, film thickness | Slower film with smaller grain, single emulsion |
+| Fog | Scatter, unsafe safe light, chemical fog | Collimation, filtration, lead backing, grids, correct safe light, restrainer |
+| Intensifying screen | Crystal size, back screen scatter, mottle | Good film screen contact, matched screens |
+
+
+##### Foreshortening versus Elongation (DMR p106; Figs 7.10-7.11)
+
+| Feature | Foreshortening | Elongation |
+| --- | --- | --- |
+| Central ray | Perpendicular to the film | Perpendicular to the object, not the film |
+| Object | Not parallel with the film | Film not parallel to the object |
+| Vertical angulation | Increased (too steep) | Decreased (too flat) |
+| Image | Too short | Too long |
+
+
+##### Factors Controlling Magnification (DMR p105-106)
+
+| Factor | Less magnification | More magnification |
+| --- | --- | --- |
+| PID (target film distance) | Longer | Shorter |
+| Object film distance | Decreased | Increased |
+| Intensifying screens | Not used | Used (increase object film distance) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Penumbra diagram: extended focal spot, object and film with umbra and penumbra, F, D and d labelled (Ug = F x d / D); beside it foreshortening and elongation drawn with film, object and central ray.
+
+
+### High-Yield Viva Voce Pearls
+- Why do geometric characteristics change? (Answer: X-rays come from an area, travel in diverging lines, and a 2-D image represents a 3-D object [p102].)
+- Define sharpness. (Answer: Capability of X-rays to reproduce distinct outlines of an object or its smallest details [p102].)
+- What is penumbra? (Answer: The fuzzy unclear area surrounding a radiographic image - unsharpness at the edge [p102].)
+- Derivation of the word penumbra? (Answer: Latin pene, almost, and umbra, shadow [p102].)
+- Name the five types of unsharpness. (Answer: Geometric, motion, film, fog, intensifying screen [p102].)
+- Write the penumbra formula. (Answer: Ug = F x d / D; F focal spot, D source object distance, d object film distance [p103].)
+- Normal focal spot size? (Answer: 0.6 mm2 to 1 mm2 [p103].)
+- Why are lingual cusps sharper than buccal cusps? (Answer: They are closer to the film [p103].)
+- How does film speed affect sharpness? (Answer: Faster film has bigger grain and less sharpness [p104].)
+- Why does double emulsion film cause unsharpness? (Answer: Parallax from greater magnification on the side away from the source [p104].)
+- How is scatter controlled in intraoral and extraoral radiography? (Answer: Intraoral - filtration, collimation, lead backed packets; extraoral - grids [p104].)
+- What is the disadvantage of a grid? (Answer: White lines, lower contrast, increased exposure time [p104].)
+- Which test detects unsafe safe light? (Answer: Coin test [p104].)
+- What causes chemical fog? (Answer: Prolonged development or high temperature development [p104].)
+- What causes reticulation? (Answer: Temperature difference between solutions and rinse water over 15 degrees F [p105].)
+- How does PID length affect magnification? (Answer: Longer PID, less magnification [p105].)
+- State the rule for magnification. (Answer: Object size over image size equals S-O distance over S-F distance [p106].)
+- Define dimensional distortion. (Answer: Variation in true size and shape from unequal magnification of parts of the object [p106].)
+- What causes foreshortening? (Answer: Central ray perpendicular to film but object not parallel to film [p106].)
+- Effect of increased vertical angulation? (Answer: Shortening; decreased gives elongation [p106].)
+- Which two base lines reduce angulation errors? (Answer: Plane of occlusion parallel and sagittal plane perpendicular to the floor [p106].)
+
+
+---
+
+<a id='rad_r07_anatomical_accuracy_coverage'></a>
+## Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film
+**Category:** Radiology: Films and Processing | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Anatomical accuracy = structures reproduced in exact relationship with minimum superimposition (DMR Reference, p107).
+- Five criteria: CEJs of anterior teeth superimposed; buccal and lingual cusps superimposed; contacts open in at least one projection; buccal and lingual alveolar crest superimposed; no zygoma over maxillary molar roots (p107).
+- Periapical accuracy is best by the paralleling technique (p107).
+- Coverage needs film and beam alignment, correct film type and correct projection technique (p107).
+- Image quality = clinician's subjective judgement; DQE encompasses contrast, blur, speed and noise (p107).
+- Table 7.1 matches each image factor to clarity, image size, shape distortion, film density and contrast; Table 7.2 groups four sets of factors (p107-108).
+
+> [!TIP]
+> **Clinical Pearl:** If the zygoma sits over the maxillary molar roots or the contacts are closed in every view, the film is anatomically inaccurate even when density and contrast are perfect - reshoot with the paralleling technique rather than report on it.
+
+> [!NOTE]
+> **Layman's Intuition — Photographing a Row of Books Straight On:**
+> Shoot the bookshelf square on and every spine is separate and lined up (open contacts, superimposed cusps); shoot it from an angle and the books overlap and the next shelf's edge cuts across them (overlapping and zygoma over the roots).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Enumerate the factors affecting the production of an ideal radiograph; discuss anatomical accuracy and coverage.
+* **Short Notes (5 Marks each):** (a) Anatomical accuracy of a radiograph; (b) Radiographic coverage; (c) Image quality and DQE; (d) Factors affecting the radiographic quality of a diagnostic film.
+* **Brief Answers (2 Marks each):** (1) List the criteria of anatomical accuracy; (2) What is DQE; (3) Which technique gives more accuracy in periapical radiography; (4) Factors adequate coverage depends on.
+
+### Formal Verbatim Definitions *(DMR Reference)*
+> **Anatomical accuracy:** "This occurs when the anatomical structures are reproduced on the film in exact relationship as they normally appear. A radiograph with anatomical accuracy will have a minimum of superimposition of images of adjacent tissues." *(p107)*
+
+> **Image quality:** "This describes the subjective judgement by the clinician of the over all appearance of the radiograph. It combines the features of density, contrast, latitude, sharpness, resolution etc." *(p107)*
+
+> **Detective quantum efficiency (DQE):** "The detective quantum efficiency (DQE) is a basic measure of the efficiency of an imaging system. It encompases image contrast, blur, speed and noise." *(p107)*
+
+
+#### 2. Anatomical Accuracy and Radiographic Coverage
+
+### A Radiograph Has Anatomical Accuracy When *(DMR Reference, p107)*
+1. **Labial and lingual cemento enamel junctions of the anterior teeth are superimposed.**
+2. **Buccal and lingual cusps of the posterior teeth are superimposed.**
+3. **Contacts of the teeth are opened in at least one of the projections of a given area.**
+4. **Buccal portion of the alveolar crest is superimposed over the lingual portion of the alveolar crest.**
+5. **There is no superimposition of the zygoma over the roots of the maxillary molars.**
+
+For intraoral periapical radiography, **more accuracy is achieved by the paralleling technique**.
+
+### Radiographic Coverage *(p107)*
+* The area of interest must be well covered. For an **intraoral periapical radiograph an adequate amount of bone surrounding the apices** of the teeth should be revealed.
+* Adequate coverage depends on:
+ 1. **Proper alignment of the film and the radiation beam** to the area of interest.
+ 2. **Proper selection of the film types.**
+ 3. **Proper selection of the film projection techniques.**
+
+
+#### 3. Image Quality, Table 7.1 and Table 7.2
+
+### Image Quality and DQE *(DMR Reference, p107)*
+Definitions above. DQE encompasses **image contrast, blur, speed and noise**.
+
+### Table 7.1: Factors Affecting the Radiographic Quality of a Diagnostic Film *(p107; read from the page image)*
+X = the factor affects that property.
+| Image factor | Clarity | Image size | Shape distortion | Film density | Radiographic contrast |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **kVp** | | | | X | X |
+| **mAs** | X | | | X | X |
+| **Collimation** | | X | | X | X |
+| **Filtration** | | | | X | X |
+| **Focal spot size** | X | X | | | |
+| **Object-to-film distance** | X | X | | | |
+| **Focal spot-to-film distance** | X | X | | X | |
+| **Motion** | X | X | | | |
+| **Alignment** | | | X | | |
+| **Subject density** | X | | | X | X |
+| **Subject shape** | X | | | X | X |
+| **Film speed** | X | | | X | X |
+| **Developing time** | | | | X | X |
+| **Technique** | X | X | X | | |
+| **Screen speed** | X | X | | X | X |
+
+### Table 7.2: Factors Affecting the Production of an Ideal Radiograph *(p108)*
+| Group | Factors |
+| :--- | :--- |
+| **1. Related to the radiation beam** | Exposure time; milliamperage; kilovoltage peak; tube film distance; focal spot size; collimation; filtration; equipment efficiency |
+| **2. Related to the absorbing medium or object** | Object thickness; object density |
+| **3. Related to the technique** | Position of the patient's head; placement and position of the film; angulation of the X-ray beam |
+| **4. Related to recording of the roentgen image of the object** | Reduction in secondary radiation; films and film storage; intensifying screens; film processing |
+
+
+#### 4. High-Yield Viva Pearls & Must-Draw
+
+* **Five anatomical accuracy criteria** - CEJ, cusps, contacts, alveolar crest, zygoma (p107).
+* **Paralleling technique gives greater periapical accuracy** (p107).
+* **Coverage depends on film beam alignment, film type, projection technique** (p107).
+* **DQE = contrast, blur, speed, noise** (p107).
+* **Table 7.2 has four groups: beam, object, technique, recording of the image** (p108).
+
+**Must-draw:** two bitewing or periapical sketches side by side - an anatomically accurate one (CEJs superimposed, contacts open, crests superimposed, zygoma above the molar apices) and an inaccurate one (overlapped contacts, zygoma over the molar roots). View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Accurate versus Inaccurate Radiograph (DMR p107)
+
+| Feature | Anatomically accurate | Inaccurate |
+| --- | --- | --- |
+| CEJs of anterior teeth | Labial and lingual superimposed | Separated |
+| Posterior cusps | Buccal and lingual superimposed | Separated |
+| Contacts | Open in at least one projection | Overlapped in all |
+| Alveolar crest | Buccal over lingual | Doubled |
+| Zygoma | Not over maxillary molar roots | Superimposed over the roots |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Side by side sketches of an anatomically accurate film (CEJs superimposed, contacts open, crests superimposed, zygoma clear of the molar roots) and an inaccurate film (overlapped contacts, zygoma over the roots).
+
+
+### High-Yield Viva Voce Pearls
+- Define anatomical accuracy. (Answer: Anatomical structures reproduced in exact relationship, with minimum superimposition of adjacent tissue images [p107].)
+- List the criteria of anatomical accuracy. (Answer: Superimposed labial and lingual CEJs of anterior teeth; superimposed buccal and lingual cusps; open contacts in at least one projection; superimposed buccal and lingual alveolar crest; no zygoma over maxillary molar roots [p107].)
+- Which technique gives more accuracy in intraoral periapical radiography? (Answer: Paralleling technique [p107].)
+- What should a periapical film reveal for coverage? (Answer: An adequate amount of bone surrounding the apices of the teeth [p107].)
+- On what does adequate coverage depend? (Answer: Film and beam alignment, film type selection, projection technique selection [p107].)
+- Define image quality. (Answer: The clinician's subjective judgement of the overall appearance, combining density, contrast, latitude, sharpness, resolution [p107].)
+- What is DQE? (Answer: Detective quantum efficiency - a basic measure of imaging system efficiency encompassing contrast, blur, speed and noise [p107].)
+- Which factors affect clarity in Table 7.1? (Answer: mAs, focal spot size, object film distance, focal spot film distance, motion, subject density, subject shape, film speed, technique, screen speed [p107].)
+- Which factor alone affects shape distortion besides technique in Table 7.1? (Answer: Alignment [p107].)
+- Name the four groups of factors in Table 7.2. (Answer: Radiation beam; absorbing medium or object; technique; recording of the roentgen image [p108].)
+- Name the beam related factors. (Answer: Exposure time, milliamperage, kVp, tube film distance, focal spot size, collimation, filtration, equipment efficiency [p108].)
+- Name the factors concerned with recording the image. (Answer: Reduction in secondary radiation, films and film storage, intensifying screens, film processing [p108].)
+
+
+---
+
+<a id='rad_r08_projection_errors'></a>
+## Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)
+**Category:** Radiology: Films and Processing | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Causes of faulty radiographs: A projection errors, B exposure and processing errors, C miscellaneous technique errors, D automatic processing errors (DMR Reference, p109).
+- Apices cut off: film too close (paralleling), too flat vertical angulation, film not placed correctly - no more than 1/8 inch of film beyond incisal-occlusal surfaces (p109).
+- Overlapping of teeth: film not parallel to lingual surfaces, or wrong horizontal angulation; direct ray perpendicular to the facial surfaces (p109).
+- Cone cut, partial image, bite wing positioning errors (canine midline, second premolar midline) and panoramic partial exposure (p110-111).
+- Foreshortening (too acute angulation) versus elongation (too flat); film bending; negative angulation in bite wing - always +10 degrees (p111-112).
+- Herring bone / tyre track = film reversed, lead foil towards the cone; black dot in the apical area = raised dot wrongly placed (p113).
+- Artifacts: writing lines, moisture marks, bending lines, contaminants; double images; blur; radiopaque artifacts; adumbration (cervical burn out) (p113-115).
+- Phalangioma = patient's finger in front of the film with the finger holding method in bisecting angle technique (p124).
+
+> [!TIP]
+> **Clinical Pearl:** Adumbration - cervical burn out - looks like cervical or root caries but is only the buccal and lingual cervical segments appearing separated because the horizontal angle missed the contact; repeat the film with correct horizontal angulation and check clinically before treating a caries that is not there.
+
+> [!NOTE]
+> **Layman's Intuition — Aiming a Camera at a Standing Figure:**
+> Point the camera too steeply down and the figure shrinks; too flat and it stretches; frame it too low and the head is cut off (apices missing); turn the camera sideways and two people overlap (contacts). Always aim through the gap between them.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Classify the causes of faulty radiographs. Describe the projection errors in intraoral radiography with their causes and corrections.
+* **Short Notes (5 Marks each):** (a) Cone cut; (b) Foreshortening and elongation; (c) Herring bone or tyre track effect; (d) Adumbration (cervical burn out); (e) Phalangioma; (f) Double exposure; (g) Overlapping of contacts.
+* **Brief Answers (2 Marks each):** (1) Why is a black dot seen in the apical area; (2) Correct vertical angle for bite wing; (3) How to avoid writing lines; (4) Cause of herring bone pattern; (5) Define phalangioma.
+
+### Formal Verbatim Text *(DMR Reference)*
+> **Introduction:** "Although film processing can produce radiographs of excellent quality, lack of attention to detail may lead to many problems and images that are diagnostically suboptimal. Poor radiographs contribute to a loss of diagnostic information, loss of professional and patient's time." *(p109)*
+
+> **Phalangioma:** "The term phalangioma was coined by Dr David F. Mitchell of the Indiana University of dentistry. It refers to the distal phalanx of the finger seen in radiographs. [A phalanx (phalanges) is any bone of a finger or toe]." *(p124)*
+
+> **Adumbration:** "Horizontal angle of the beam is not directed through the contact area of the teeth. This 'off' angle may be distal or mesial and causes buccal and lingual segment of the cervical portion of the teeth to appear to be separated, with a relative radiolucency that may be mistaken for cervical caries or root caries." *(p115)*
+
+
+#### 2. Classification of Causes of Faulty Radiographs
+
+### Classification *(DMR Reference, p109)*
+| Group | Contents |
+| :--- | :--- |
+| **A. Projection errors** | Positioning and angulation errors during exposure (this topic) |
+| **B. Exposure and processing errors** | Density, contrast, fog, and manual processing faults (next topics) |
+| **C. Miscellaneous technique errors** | Phalangioma (this topic) |
+| **D. Automatic processing errors** | Film density, drying, surface marks, transport (last topic) |
+
+
+#### 3. Projection Errors 1 to 6: Cut Off, Overlap, Tilt, Region, Crowns, Partial Image
+
+### A. Projection Errors *(DMR Reference, p109-111)*
+| Error | Cause | Correction |
+| :--- | :--- | :--- |
+| **1. Apical ends of teeth cut off (Fig. 8.1)** | i. Film placed too close to the teeth in the maxillary arch in paralleling technique | Move the film away from the teeth |
+| | ii. Too flat a vertical angulation which causes elongation | Increase the vertical angulation, especially in shallow vaults |
+| | iii. Film not positioned properly in the mouth | **No more than 1/8th inch of the film edge** should extend beyond the incisal-occlusal surfaces of the teeth |
+| **2. Overlapping of teeth (Fig. 8.2)** | i. Plane of the film not parallel with the lingual surface of the teeth | Place film parallel to the lingual surface of teeth |
+| | ii. Incorrect horizontal angulation of the cone | Direct the central ray perpendicular to the facial surfaces of the teeth |
+| **3. Occlusal plane tipped or tilted (Fig. 8.3)** | i. Edge of the film not parallel to the incisal-occlusal surfaces | Make certain the film edge is parallel to the incisal-occlusal surface |
+| | ii. Patient not instructed to hold the film firmly (finger holding method) | Instruct the patient to hold the film firmly |
+| **4. All of the specific region not showing (Fig. 8.4)** | Faulty film placement | Center the film over the teeth to be radiographed |
+| **5. Crowns of teeth not showing (Fig. 8.5)** | i. Not enough film showing below or above the crowns | Increase the amount of film showing above or below the crown - **approximately 1/8th of the film** should show below or above the crown |
+| | ii. Vertical angulation too flat causing elongation | Increase vertical angulation |
+| **6. Partial image (Fig. 8.6)** | | |
+| a. Cone cut | i. Cone of radiation not covering the area of interest; no film holder | Cone properly centered over the area of interest and film, vertically and horizontally |
+| | ii. PID not properly aligned with the periapical film holder | Position the PID carefully; with an aiming ring holder make sure PID and aiming ring are aligned |
+| | iii. Top of the film not immersed in the developing solution | Maintain the level of solution in the tanks; film completely immersed |
+| b. Distal surface of canine not visible on bite wing | Bite wing too far posterior; front edge not at the midline of the canine | **Anterior edge of the bite wing positioned at the midline of the mandibular canine** |
+| c. Third molar region not visible | Bite wing placed too far anteriorly | **Anterior edge at the midline of the mandibular second premolar**; always center the molar bite wing on the mandibular second molar, even when no erupted third molars are present |
+| d. Only a portion of the film exposed, in panoramic films | Cassette or drum not correctly positioned in the starting position, or cassette not correctly placed on the drum | (no correction printed) |
+
+
+#### 4. Projection Errors 7 to 14: Shape Distortion, Artifacts, Double Images, Blur, Adumbration
+
+### Error 7: Shape Distortion *(DMR Reference, p111-113; Figs 8.7 to 8.13)*
+| Type | Cause | Correction |
+| :--- | :--- | :--- |
+| **a. Foreshortening (Figs 8.7, 8.8)** | i. Bisecting angle: vertical angulation too acute | Reduce the vertical angulation |
+| | ii. Paralleling: film not parallel to the long axis of the teeth | Place film parallel to the long axis (difficult in shallow vault) |
+| | iii. Paralleling: long cone not positioned properly | Position the long cone so the central ray strikes the film at right angles; use position indicating devices |
+| **b. Elongation (Fig. 8.9)** | i. Bisecting angle: vertical angulation too flat | Increase the vertical angulation |
+| | ii. Paralleling: film not parallel to the long axis | Place film parallel to the long axis |
+| | iii. Paralleling: long cone not positioned properly | Position long cone so the central ray strikes the film at right angles |
+| **c. Image distorted (Figs 8.10, 8.11)** | i. Film bent as the patient bites on the holder, bite block or holds the film | Use a film backing |
+| | ii. Negative vertical angulation used in bite wing technique | **Always use +10 degree vertical angulation with bite wing technique** |
+| **d. Overlapped contacts (Fig. 8.12)** | Central ray not directed through the interproximal spaces | Direct the beam through the interproximal regions; **Rinn instruments minimize errors in horizontal angulation** |
+| **e. Magnification (Fig. 8.13)** | i. Film to object distance increased; ii. conical pointed cone used, producing a divergent beam | (no correction printed) |
+
+* Fig. 8.7: foreshortening of the roots and superimposition of the **zygomatic arch over the maxillary molar apices** may be due to excessive positive vertical angulation. Fig. 8.9: elongation may be due to inadequate positive angulation, or failing to have the **ala-tragus plane or occlusal plane parallel to the floor** in the bisecting angle technique. Fig. 8.10: excessive curving of the posterior half of the film from excessive digital pressure. Fig. 8.11: dimensional distortion is **inherent in the bisecting angle technique**.
+
+### Errors 8 to 14 *(p113-115)*
+| Error | Cause | Correction |
+| :--- | :--- | :--- |
+| **8. Herring bone effect or tyre track appearance (Figs 8.14A, B)** | Back side of the film with the lead foil facing the cone (film reversed; tab side faces the beam; X-rays partly absorbed by the lead backing; film appears light, underexposed and foggy) | Always place the pebbled or front side of the film towards the cone |
+| **9. Black dot in the apical area (Fig. 8.15)** | Manufacturer's identifying (raised) dot placed towards the apical area | Place the raised dot towards the occlusal or incisal surface |
+| **10a. Writing lines (Fig. 8.16)** | Writing on the film packet with a ball point pen or lead pencil | Use a **crayon type pencil** to mark the packet |
+| **10b. Black marks (Fig. 8.17)** | Moisture contamination - failure to blot the packet (black protective paper sticks to the emulsion) | Blot the packet immediately after removal from the mouth |
+| **10c. Black lines** | Routine bending of the film to reduce discomfort | Avoid unnecessary bending |
+| **10d. Random artifacts (random less density)** | Contaminants (paper, felt, dust) prevent X-rays reaching the film | Check screens inside the cassettes for contaminants |
+| **11. Double images (Figs 8.18, 8.19)** | Film exposed twice to radiation | Place exposed film in a separate labeled receptacle |
+| **12. Blurred image (Fig. 8.20)** | i. Movement of the film, patient or tube during exposure | Use film holders; ask the patient not to move; no play in the tube head; keep the tube ready and do not waste time after positioning the film and pressing the button |
+| | ii. Double exposure | Keep unexposed and exposed film in different receptacles and label the exposed film |
+| **13. Radiopaque artifacts** | Dental appliances left in the mouth, or foreign bodies near the area | Remove all removable appliances and foreign bodies - **eye glasses, nose ring, ear rings** |
+| **14. Adumbration (cervical burn out) (Fig. 8.21)** | Horizontal angle not directed through the contact area; off angle distal or mesial; buccal and lingual cervical segments appear separated with relative radiolucency | Identified by appearance or by **repeating the radiograph with the proper horizontal angulation; clinical examination helps rule out caries** |
+
+
+#### 5. C. Miscellaneous Technique Errors: Phalangioma
+
+### Phalangioma (Fig. 8.41) *(DMR Reference, p124)*
+* **Cause:** the patient's **finger incorrectly positioned in front of the film instead of behind the film**, so the finger appears on the radiograph. This error occurs when the **finger holding method is used with the bisecting angle technique**.
+* **Term:** coined by **Dr David F. Mitchell of the Indiana University** of dentistry; refers to the **distal phalanx of the finger** seen in radiographs.
+* **Correction:** make certain the finger used to stabilize the film is placed **behind the film and not in front of it**.
+
+
+#### 6. High-Yield Viva Pearls & Must-Draw
+
+* **Four groups: projection, exposure and processing, miscellaneous technique, automatic processing** (p109).
+* **Film edge no more than 1/8 inch beyond the incisal-occlusal surface; about 1/8 of film showing above or below the crown** (p109-110).
+* **Bite wing: front edge at midline of mandibular canine (canine missing = too far back); at midline of second premolar (third molar missing = too far forward); +10 degrees always** (p111-112).
+* **Foreshortening = too acute; elongation = too flat** (p111).
+* **Herring bone = lead foil facing the cone; black dot = raised dot at the apex** (p113).
+* **Crayon type pencil; blot the packet** (p113).
+* **Remove eye glasses, nose ring, ear rings** (p115).
+* **Adumbration is not caries** (p115).
+* **Phalangioma: finger in front of the film** (p124).
+
+**Must-draw:** four small tooth and film sketches - apices cut off, overlapped contacts, foreshortening (steep ray) and elongation (flat ray) - each with the central ray, film and tooth axis drawn. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Foreshortening versus Elongation: Causes and Correction (DMR p111-112)
+
+| Feature | Foreshortening | Elongation |
+| --- | --- | --- |
+| Bisecting angle cause | Vertical angulation too acute | Vertical angulation too flat |
+| Paralleling cause | Film not parallel to the long axis; long cone not positioned properly | Same |
+| Correction | Reduce vertical angulation; film parallel to long axis; ray at right angles to film | Increase vertical angulation; film parallel to long axis; ray at right angles to film |
+
+
+##### Bite Wing Positioning Errors (DMR p111)
+
+| Problem | Cause | Correction |
+| --- | --- | --- |
+| Distal of canine not visible | Film too far posterior | Anterior edge at the midline of the mandibular canine |
+| Third molar region not visible | Film too far anterior | Anterior edge at the midline of the mandibular second premolar; center the molar bite wing on the mandibular second molar |
+| Image distorted | Negative vertical angulation | Always +10 degrees |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four sketches with central ray, film and tooth axis: apices cut off, overlapped contacts, foreshortening (steep ray) and elongation (flat ray).
+
+
+### High-Yield Viva Voce Pearls
+- Classify the causes of faulty radiographs. (Answer: Projection errors, exposure and processing errors, miscellaneous technique errors, automatic processing errors [p109].)
+- Causes of apical ends cut off? (Answer: Film too close in paralleling, too flat vertical angulation, film not positioned properly [p109].)
+- How far may the film edge extend beyond the incisal-occlusal surfaces? (Answer: No more than 1/8th inch [p109].)
+- Cause and correction of overlapping of teeth? (Answer: Film not parallel to lingual surfaces or wrong horizontal angle; ray perpendicular to the facial surfaces [p109].)
+- Why does the occlusal plane appear tipped? (Answer: Film edge not parallel to incisal-occlusal surfaces, or film not held firmly [p110].)
+- How much film should show above or below the crowns? (Answer: Approximately 1/8th [p110].)
+- What is a cone cut and its causes? (Answer: Partial image from the cone not covering the area; no film holder, PID misaligned with holder, film top not immersed in developer [p110-111].)
+- Where should the bite wing front edge lie to show the canine and the third molar region? (Answer: Midline of the mandibular canine; midline of the mandibular second premolar [p111].)
+- Cause of foreshortening in the bisecting angle technique? (Answer: Vertical angulation too acute [p111].)
+- Cause of elongation in the bisecting angle technique? (Answer: Vertical angulation too flat [p111].)
+- What vertical angulation should always be used for bite wings? (Answer: +10 degrees [p112].)
+- What minimizes horizontal angulation errors? (Answer: Rinn instruments [p112].)
+- Cause of herring bone or tyre track appearance? (Answer: Film reversed, lead foil side facing the cone [p113].)
+- Cause of a black dot in the apical area? (Answer: Raised dot placed towards the apex [p113].)
+- How do you avoid writing lines and moisture marks? (Answer: Mark packets with a crayon pencil; blot the packet after removal [p113].)
+- Cause and correction of double images? (Answer: Film exposed twice; keep exposed film in a separate labeled receptacle [p114].)
+- Corrections for a blurred image? (Answer: Film holders, patient still, no tube head play, minimal delay before exposure [p115].)
+- Which foreign bodies produce radiopaque artifacts? (Answer: Appliances, eye glasses, nose ring, ear rings [p115].)
+- What is adumbration and how is it distinguished from caries? (Answer: Cervical burn out from off horizontal angle; repeat the film with correct angulation and examine clinically [p115].)
+- Define phalangioma. (Answer: Distal phalanx of the patient's finger seen on a radiograph because the finger is in front of the film; term by David F. Mitchell [p124].)
+
+
+---
+
+<a id='rad_r08_exposure_errors'></a>
+## Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)
+**Category:** Radiology: Films and Processing | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Low density (light film): underexposure causes (time, distance, kVp, mA, wrong film side, line voltage drop, panoramic slot misalignment, wrong film screen) and underdevelopment (p115-116).
+- High density (dark film): long time, high kVp, short distance, inaccurate timer (check with a spinning top), high mA, overdevelopment, light exposure (p116).
+- High contrast: insufficient penetration (increase kVp), overdevelopment, high contrast film or screens, long exposure; low contrast: excessive penetration, underdevelopment, scatter, underexposure (p116-117).
+- Fog: light (leaks, safe light, white light on too soon), radiation, chemical, film deterioration, wrong film screen (p117-118).
+- Safe light: Wratten 6B filter for screen films, 4 feet distance, reduce wattage; fix 1-2 minutes before white light (p117).
+- Store film at 70 degrees F (cool, or refrigerate) and 50 percent relative humidity, away from fumes and radiation (p118).
+- Developer should be at 70 degrees F; correct time temperature method; timer checked with a spinning top (p116).
+
+> [!TIP]
+> **Clinical Pearl:** A light film is not always underexposed - a tired developer, cold developer or wrong film side gives the same picture - so before raising kVp check the developer temperature and strength and which side of the packet faced the cone.
+
+> [!NOTE]
+> **Layman's Intuition — Underexposed and Overexposed Photographs:**
+> A light film is a photo taken with too little light or developed in tired chemicals; a dark film is too much light or too long in the developer. Before blaming the camera settings check the timer and the chemistry, just as you would with a photograph.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss the causes and corrections of light films, dark films and fogged films.
+* **Short Notes (5 Marks each):** (a) Causes of low density radiograph; (b) Causes of high density radiograph; (c) Film fog and its prevention; (d) Faults leading to high and low contrast.
+* **Brief Answers (2 Marks each):** (1) How do you check the accuracy of the timer; (2) Safe light filter for screen films; (3) Developer temperature; (4) Causes of film deterioration.
+
+### Terms *(DMR Reference)*
+* **Error B1: Low density film (light radiograph) - Fig. 8.22.** *(p115)*
+* **Error B2: High density film (dark radiograph) - Fig. 8.23.** *(p116)*
+* **Error B3: High contrast - Fig. 8.24; Error B4: Low contrast - Fig. 8.25; Error B5: Fog - Fig. 8.26.** *(p116-117)*
+* Fig. 8.25: low contrast "usually produced due to exposure techniques utilizing high kVp. These radiographs have 'long scale' contrast which is preferred by dentists". Fig. 8.24: high contrast "usually produced due to exposure techniques utilizing low kVp". *(p117)*
+
+
+#### 2. B1. Low Density Film (Light Radiograph)
+
+### i. Underexposure *(DMR Reference, p115-116; Fig. 8.22)*
+| Cause | Correction |
+| :--- | :--- |
+| a. Too short an exposure | Set exposure time correctly or check calibration of the exposure timer |
+| b. Source film distance too great | Check the source film distance |
+| c. Too low kVp | Increase kVp by **approximately 5 kVp** |
+| d. Too low mA | Increase the mA or exposure time (**mAs is one factor**) |
+| e. Film packet placed with the wrong side facing the tooth (lead foil image superimposed) | Place the **pebbled side** of the film facing the tooth and towards the cone |
+| f. Drop in the line voltage: (1) elevators, furnaces, blowers on the same circuit as the X-ray unit; (2) insufficient size of the power line | (1) Use a separate circuit for X-ray units; (2) increase the size of the power line and/or transformer |
+| g. Panoramic: X-ray beam not completely aligned with the slot in the cassette holder | Check alignment before exposure |
+| h. Incorrect film screen combination | Always use the right screen film combination |
+
+### ii. Under Development *(p116)*
+| Cause | Correction |
+| :--- | :--- |
+| a. Improper development: (1) time too short; (2) low developer temperature; (3) inaccurate thermometer | Set the darkroom timer correctly (check accuracy); **raise temperature to 70 degrees F**; replace thermometer |
+| b. Exhausted and/or contaminated developer | Replace developer |
+| c. Diluted developer: (1) water added to raise the level; (2) insufficient developer solution added to water | Add replenisher or replace developer; add more developer solution |
+
+### iii. Excessive Fixation *(p116)*
+Regulate the time for fixing as per the time table. *(Fig. 8.22 caption: light radiograph may be due to insufficient exposure time, mAs insufficient for the patient's bone density, inadequate development, weak or depleted developer, insufficient kilovoltage or expired or aged film.)*
+
+
+#### 3. B2. High Density Film (Dark Radiograph)
+
+### Causes and Corrections *(DMR Reference, p116; Fig. 8.23)*
+**i. Exposure parameters**
+| Cause | Correction |
+| :--- | :--- |
+| a. Exposure time too long | Set timer correctly and/or reduce exposure time |
+| b. kVp too high for the exposure time | Reduce kVp |
+| c. Source film distance too short for the exposure time | Measure the source film distance and adjust the exposure time |
+| d. Timer inaccurate | **Check the timer with a spinning top** and adjust the time |
+| e. mA too high for the exposure | Reduce mA or exposure time |
+| f. Incorrect screen-film combination | Do not use too fast a film and/or screen for the kVp and/or mA setting |
+
+**ii. Overdevelopment**
+| Cause | Correction |
+| :--- | :--- |
+| a. Developing time too long | Use the **time temperature method** with a darkroom timer |
+| b. Developer temperature too high | Lower the temperature to **70 degrees F** |
+| c. Inaccurate thermometer | Replace thermometer |
+| d. Overstrength developer | Check tank capacity and mixing instructions |
+
+**iii. Inadequate fixation** - standardize fixation time as per instruction. **iv. Accidental exposure to light** - all darkroom procedures in safe light only. **v. Improper safe lighting** - safe light as per the recommended requirement of the darkroom. *(Fig. 8.42 for automatic: overall dark film from overexposure, overdevelopment, over concentrated solution or darkroom light leak.)*
+
+
+#### 4. B3 and B4. High Contrast and Low Contrast
+
+### B3. High Contrast (Fig. 8.24) *(DMR Reference, p116-117)*
+Usually from low kVp exposure.
+| Cause | Correction |
+| :--- | :--- |
+| i. Insufficient penetration | Increase kilovoltage |
+| ii. Overdevelopment | See corrections of B2 ii |
+| iii. Film and/or intensifying screens of too high contrast | Use lower contrast film or slower speed screens |
+| iv. Too long an exposure | Timer inaccurately set or out of calibration |
+| (v. not printed - the numbering skips from iv to vi in the book; checked on the page image) | |
+| vi. Excessive film fog | See correction of B5 |
+
+### B4. Low Contrast (Fig. 8.25) *(p117)*
+Usually from high kVp (long scale contrast).
+| Cause | Correction |
+| :--- | :--- |
+| i. Excessive penetration (peak voltage) | Decrease kilovoltage |
+| ii. Underdevelopment | See corrections of B1 ii |
+| iii. Film with insufficient contrast and/or cassettes with too slow intensifying screens | Use higher contrast films or higher speed screens |
+| iv. Scattered radiation | Check diaphragm size and use a suitable cone |
+| v. Underexposure | Check exposure time and set the timer correctly |
+
+
+#### 5. B5. Fog
+
+### Fog (Fig. 8.26) *(DMR Reference, p117-118)*
+Fig. 8.26 caption: fogged film may be due to out dated film, storage in a warm place, exposure to scattered radiation, light leaks in the darkroom, excessive proximity of the safe light to the film, improper filtration on the safe light for the film used, or too strong a bulb for the filter used.
+| Cause | Correction |
+| :--- | :--- |
+| **i. Light** | |
+| 1. Light leaks in the darkroom | Check vents, doors and walls for leaks, cracked safe light filter |
+| 2. Improper safe light | Reduce wattage of the bulb; keep adequate **(4 feet)** distance between safe light and work area |
+| 3. Improper filter in safe light | Check type of filter and examine for cracks (**Wratten 6B type for screen films**) |
+| 4. Turning overhead (white) light on too soon | **Fix films for 1-2 minutes** before turning on the light |
+| 5. Prolonged exposure of films to safe light | Reduce exposure time of films to the safe light |
+| 6. Smoking in the darkroom | (no correction printed) |
+| **ii. Radiation** - insufficient protection | Store unexposed films in lead receptacles |
+| **iii. Chemical** | |
+| 1. Developer temperature too high | Reduce to the manufacturer's optimum temperature **(70 degrees F)** |
+| 2. Overstrength developer | Check tank capacity and mixing directions |
+| 3. Prolonged development | Develop by the time temperature method |
+| 4. Contaminated developer | Clean developer tank periodically |
+| **iv. Deterioration of the film** | |
+| 1. Storage temperature too high | Store film in a cool place **(70 degrees F)** or use the refrigerator |
+| 2. Storage humidity too high | Store in a dry place **(50 percent relative humidity)**; use the fridge |
+| 3. Strong fumes (ammonia, paint) | Keep films away from fumes |
+| 4. Outdated film | Limit supply and use older films first |
+| 5. Exposed to radiation | Store unexposed films away from radiation in a protective compartment |
+| **v. Improper film screen combination** | Especially with high speed films, follow the manufacturer's recommended combination |
+
+
+#### 6. High-Yield Viva Pearls & Must-Draw
+
+* **Light film: raise kVp by about 5; mAs is one factor; pebbled side towards the cone; developer to 70 degrees F** (p115-116).
+* **Dark film: check timer with a spinning top; time temperature method** (p116).
+* **High contrast = low kVp, overdevelopment; low contrast = high kVp, scatter, underdevelopment** (p116-117).
+* **Fog: Wratten 6B filter, 4 feet, fix 1-2 minutes before white light** (p117).
+* **Store film at 70 degrees F, 50 percent humidity, away from fumes and radiation** (p118).
+
+**Must-draw:** a flow chart of a light film (under exposure branches, under development, excessive fixation) and a dark film (exposure parameters, overdevelopment, light), each leading to the correction. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Light Film versus Dark Film (DMR p115-116)
+
+| Feature | Low density (light) | High density (dark) |
+| --- | --- | --- |
+| Exposure | Time too short, distance too great, kVp low, mA low | Time too long, kVp high, distance too short, mA high |
+| Timer | Check calibration | Check with spinning top |
+| Development | Time short, temperature low, exhausted or diluted developer | Time long, temperature high, overstrength developer |
+| Other | Wrong film side, line voltage drop, excessive fixation | Inadequate fixation, light exposure, improper safe light |
+
+
+##### High Contrast versus Low Contrast (DMR p116-117)
+
+| Feature | High contrast | Low contrast |
+| --- | --- | --- |
+| kVp | Insufficient penetration - increase kVp | Excessive penetration - decrease kVp |
+| Development | Overdevelopment | Underdevelopment |
+| Film or screens | Too high contrast film or screens | Insufficient contrast film or too slow screens |
+| Other | Too long an exposure; excessive fog | Scattered radiation; underexposure |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Flow chart of the causes of light and dark films branching into exposure parameters, development and other causes with the correction at each branch.
+
+
+### High-Yield Viva Voce Pearls
+- List the causes of a light radiograph from exposure. (Answer: Short time, long source film distance, low kVp, low mA, wrong film side, line voltage drop, panoramic misalignment, wrong film screen [p115-116].)
+- By how much should kVp be increased for underexposure? (Answer: Approximately 5 kVp [p115].)
+- How is a line voltage drop corrected? (Answer: Separate circuit for the X-ray unit; larger power line or transformer [p115].)
+- At what temperature should the developer be kept? (Answer: 70 degrees F [p116].)
+- Causes of a dark radiograph? (Answer: Long exposure, high kVp, short distance, inaccurate timer, high mA, wrong screen film, overdevelopment, inadequate fixation, light exposure, improper safe lighting [p116].)
+- How is the timer checked? (Answer: With a spinning top [p116].)
+- What causes high contrast? (Answer: Insufficient penetration, overdevelopment, high contrast film or screens, long exposure, fog [p116-117].)
+- What causes low contrast? (Answer: Excessive penetration, underdevelopment, low contrast film or slow screens, scatter, underexposure [p117].)
+- Which film contrast do dentists prefer? (Answer: Long scale contrast, from higher kVp [p117].)
+- Sources of light fog in the darkroom? (Answer: Light leaks, improper safe light or filter, white light too soon, prolonged safe light exposure, smoking [p117].)
+- Safe light filter for screen films, and distance? (Answer: Wratten 6B; 4 feet [p117].)
+- How long should films be fixed before white light is turned on? (Answer: 1-2 minutes [p117].)
+- Causes of chemical fog? (Answer: High developer temperature, overstrength developer, prolonged development, contaminated developer [p118].)
+- Film storage conditions? (Answer: 70 degrees F or refrigerator; 50 percent humidity; away from fumes, outdated film and radiation [p118].)
+
+
+---
+
+<a id='rad_r08_processing_errors_manual'></a>
+## Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults
+**Category:** Radiology: Films and Processing | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
+
+### High-Yield Key Points
+- Streaks: no agitation, undue inspection, hanger deposits, excessive drying temperature, insufficient fixing (fixing time twice developing time), dirty wash water, white light before fixing complete (p118).
+- Blisters: unbalanced temperatures, excessive fixer acidity, no agitation in fixer; reticulation: sudden temperature change or weak fixer; frilling: hot solution (p118-119).
+- White spots and lines: grit, emulsion tears, fixer contamination, bending, rough handling, cracked screens; black spots: grit, bending, developer or fluoride contaminated fingers, finger nail artifact (p119-120).
+- Black crescents, smudges, static (naked tree, lightning marks; humidity 50 to 75 percent) and film creasing (p120-121).
+- Stains: yellow or brown (exhausted or oxidized developer, insufficient rinsing 15-20 seconds), dichroic, deposits (p121-122).
+- Clear film, black film, brittle film, faded image (fix three times the clearing time; wash 15-20 minutes), dark flow marks, emulsion peel, grainy film (68 degrees F optimal), vertical white line on panoramic (p122-124).
+
+> [!TIP]
+> **Clinical Pearl:** A brown or yellow stain that appears months after processing, or a film that fades, almost always traces back to a short rinse between developer and fixer or a short final wash - the thiosulfate left behind turns to brown silver sulphide - so rinse 15 to 20 seconds and wash 15 to 20 minutes.
+
+> [!NOTE]
+> **Layman's Intuition — Kitchen Mistakes on a Photograph:**
+> Every artifact is a kitchen mistake: too hot a bath crazes the surface (reticulation), trapped bubbles leave unbaked spots (air bells), dry winter air sparks a static crackle, and unwashed fingers leave their own prints.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the errors of manual processing with their causes and corrections.
+* **Short Notes (5 Marks each):** (a) Reticulation; (b) Streaks on films; (c) Static electricity marks; (d) Stains on radiographs; (e) Air bells; (f) Dark flow marks; (g) Frilling.
+* **Brief Answers (2 Marks each):** (1) Cause of blisters; (2) Cause of frilling; (3) How to remove fluoride contamination from fingers; (4) Cause of clear film; (5) Cause of black film.
+
+### Terms *(DMR Reference)*
+* **Reticulation (orange peel appearance):** Fig. 8.28 - "crazing of the film emulsion due to extreme differences in processing solution temperatures" *(p119)*.
+* **Air bells:** Fig. 8.30 - "Air bubbles trapped on the film surface, which prevents film development, resulting in white spots on the film called air bells" *(p119)*.
+
+
+#### 2. Errors B6 to B12: Streaks, Blisters, Reticulation, Frilling, Air Bells, White and Black Spots
+
+### Errors and Corrections *(DMR Reference, p118-120)*
+| Error | Cause | Correction |
+| :--- | :--- | :--- |
+| **6. Streaks (Fig. 8.27)** | i. Failure to agitate during development | Agitate films on immersing them in the developer |
+| | ii. Undue inspection of film during development (developer runs across films held before the safe light) | Use the time temperature method |
+| | iii. Chemical deposits on hanger clips | Keep hanger clips clean |
+| | iv. Excessive drying temperature | Reduce air flow over films |
+| | v. Insufficient fixing | Usually fixing time should be **twice the developing time** |
+| | vi. Dirty or contaminated wash water | Wash in fresh running water |
+| | vii. Premature exposure to white light before fixing complete | It takes approximately **two minutes** to clear film in fixing solution |
+| **7. Blisters** | i. Unbalanced processing temperatures | Control the water bath temperature, which controls the solution temperature |
+| | ii. Excessive acidity of fixer | Replace fixing solution |
+| | iii. Films not agitated when first immersed in fixer | Agitate |
+| **8. Reticulation (orange peel) (Figs 8.28, 8.29)** | i. Sudden extreme temperature changes in processing | Maintain uniform processing temperatures |
+| | ii. Weakened fixer solution | Replenish or replace fixer |
+| **9. Frilling** | Hot processing solution | Maintain correct processing temperature **(70 degrees F)** |
+| **10. Air bells (Fig. 8.30)** | Air bubbles trapped on film surfaces prevent uniform reduction of the emulsion | Agitate the film upon immersion into the developer |
+| **11. White spots and lines (Fig. 8.31)** | i. Grit or dust on films or screens | Keep the darkroom clean; periodically clean screens with commercial screen cleaner |
+| | ii. Emulsion tears from rough handling in tanks | Do not rub films against the sides of tanks or other hangers |
+| | iii. Film contamination with fixer before processing | Keep the darkroom clean and dry |
+| | iv. Excessive bending of film; v. films handled roughly while mounted on hangers; vi. cracks in intensifying screens; vii. finger contamination with fixer | (no correction printed) |
+| **12. Black spots (Fig. 8.32)** | i. Grit or dust in contact with undeveloped film | (no correction printed) |
+| | v. Excessive bending of film (curvature of hard palate or heavy finger pressure; stretched and distorted images) | Check film placement before exposure; instruct the patient to stabilize the film gently; if bent by the palate use cotton rolls with paralleling, or the bisecting angle technique; film holding devices help |
+| | vi. Finger contamination - developer | Wash hands properly |
+| | vii. Finger contaminated with fluoride compounds such as stannous fluoride | Wash hands with soap and water, or wipe with a mild acid such as **vinegar or lemon juice** |
+| | viii. Finger nail artifact (Fig. 8.34) | (no correction printed) |
+* Fig. 8.32: black marks from fluoride contaminated fingers or developer; Fig. 8.33: a black spot looking like a **fistula** is developer splashed on the film prior to developing. *(The list for error 12 prints numerals i, v, vi, vii and viii; items ii to iv are not on the pages - recorded as printed.)*
+
+
+#### 3. Errors B13 to B15: Processing Artifacts, Static, Stains and Deposits
+
+### Error 13: Artifacts from Processing *(DMR Reference, p120-121)*
+| Artifact | Cause | Correction |
+| :--- | :--- | :--- |
+| **a. Black crescents** | Rough handling of films | Handle films by edges only |
+| | (cause line not printed; a second correction follows the first one on the page) | Prevent fine particles of developer coming in contact with film (dry chemicals) |
+| | ii. Film splashed with developer before the developer tank (Fig. 8.33) | Careful handling of solutions, clean work area |
+| | iii. Films touching during exposure | Films should not touch in the processing tank |
+| | iv. Black wrapping paper sticking to film surface | Remove the black paper carefully with dry hands |
+| **b. Black smudge marks** | Finger prints or finger abrasions | Dry fingers when handling film (processing and mounting) |
+| **c. Black lines i. Static electricity (Fig. 8.35) - naked tree, lightning marks** | Electrical discharges on the surface of the emulsion: rapid movement removing film from the box; film removed rapidly from interleaving paper; film touched by the processor's fingers; **lack of moisture in the air (especially winter)**. *Smudge markings* result from visible light produced by sparks from a low potential discharge next to the film surface, following a path induced by dust, lint or a roughened screen | Install an electric humidifier or cool vapor vaporizers (**relative humidity 50 to 75 percent**); do not remove the film too rapidly from the packet; handle gently and let the paper fall away; place the film in the cassette gently; remove film gently after exposure; **coat the screens with an antistatic solution** |
+| **ii. Film creasing** (emulsion cracks; thin radiolucent line) | Excessive bending or creasing | Do not bend or crease; gently soften the corners before placing in the mouth |
+
+### Error 14: Stains on Film *(p121-122)*
+| Stain | Cause | Correction |
+| :--- | :--- | :--- |
+| **a. Yellow or brown (Fig. 8.36)** | i. Exhausted developer | Replace developer |
+| | ii. Oxidized developer | Keep developer covered |
+| | iii. Prolonged development | Correct development time |
+| | iv. Insufficient rinsing (Fig. 8.36) | Rinse **15 to 20 seconds** in fresh running water |
+| | v. Exhausted fixer | Replace fixer frequently |
+| | vi. Contaminated solutions | No mixing of solutions when moving the radiograph between tanks |
+| **b. Dichroic (two colours)** | i. Old or exhausted developer | Replace developer |
+| | ii. Nearly exhausted fixer | Replace fixer |
+| | iii. Developer containing scum or fixer | Remove scum and/or replace fixer |
+| | iv. Film partially fixed in weak fixer, exposed to light and washed | Replace fixer; follow the recommended cycle |
+| | v. Prolonged intermediate rinse in contaminated water | Fresh running water and recommended cycle |
+
+### Error 15: Deposits on Film *(p122)*
+| Cause | Correction |
+| :--- | :--- |
+| i. Contaminated solutions (oil, impurities) | Make new solutions |
+| ii. Chemical deposits on hangers | Clean clips and hanger tops |
+| iii. Grit from dirty water | Fresh running water |
+| iv. Metallic deposits (oxidized developer products) | Replace developer |
+| v. Fixer with excessive silver | Replace fixer |
+| vi. White deposits (milky fixer from excessive aluminum sulphite) | Follow the manufacturer's mixing instructions |
+| vii. Excessive developer carried into the fixer | Rinse properly; let developer drip into water a few seconds before the fixer |
+
+
+#### 4. Errors B16 to B23: Clear, Black, Brittle, Faded, Dark Flow, Peel, Grainy, Panoramic Line
+
+### Errors and Corrections *(DMR Reference, p122-124)*
+| Error | Cause | Correction |
+| :--- | :--- | :--- |
+| **16. Clear film (Fig. 8.37)** | i. Film not exposed: machine not switched on, electrical failure, malfunction (time exposure button not fully pressed) | Ensure the machine works properly |
+| | ii. Exposed film first put in the fixing solution (image wiped off) | Fix the position of the tanks as the darkroom requires |
+| **17. Black film (Fig. 8.38)** | Film exposed to light (white light or daylight, improperly filtered safe light, or exposed too long) | Careful handling of exposed and unexposed film |
+| **18. Brittleness of finished radiographs** | i. Excessive drying temperature | Reduce dryer temperature |
+| | ii. Excessive drying time; incoming air too humid and cold air velocity too low | Reduce drying time; adjust incoming air; use a **wetting agent** before the dryer |
+| | iii. Excessive fixer acidity | Replace fixer |
+| **19. Faded image (radiopaque appears radiolucent)** | i. Exhausted fixer | Replace fixer |
+| | ii. Inadequate fixing | Fix for **three times the clearing time** |
+| | iii. Insufficient final wash | Wash in fresh running water for a **minimum of 15-20 minutes** |
+| | iv. Kinking; v. blank film; vi. partially developed film | (no correction printed) |
+| **20. Dark flow marks** | Vigorous agitation forms solution currents - common with weak developer, high temperature or insufficient agitation when developed vertically: dark and light drainage streaks below low and high density areas. Alkali bromide, a by-product of development, interferes: an area of high density forms a local concentration of alkali bromide that drains downward and restricts development in the low density area; conversely low density areas contain less bromide so relatively fresh developer drains down and increases development in the high density area | (no correction printed) |
+| **21. Emulsion peel** | i. Abrasion of image during processing; ii. excessive time in wash water | (no correction printed) |
+| **22. Grainy appearance (Fig. 8.39)** | Developer solution too warm (optimal temperature **68 degrees F** as printed in the Fig. 8.39 caption) | (no correction printed) |
+| **23. Vertical white line on panoramic radiograph (Fig. 8.40)** | Push button of the exposure switch accidentally released then pressed down for the remainder of the excursion - a blank space as radiation to the film is cut off | Keep the exposure button pressed until the entire exposure cycle is through |
+
+*Temperature note (both kept as printed):* developer corrections in this chapter quote **70 degrees F** (p116, p118), the grainy film caption quotes **68 degrees F** (p123), and chapter 10 gives an optimum of **68 to 70 degrees F** (p153).
+
+
+#### 5. High-Yield Viva Pearls & Must-Draw
+
+* **Fixing time = twice developing time; film clears in about 2 minutes; faded image needs three times clearing time** (p118, p123).
+* **Reticulation = sudden temperature change or weak fixer; frilling = hot solution; blisters = unbalanced temperature, acid fixer** (p118).
+* **Air bells = trapped air; agitate** (p119).
+* **Fluoride on fingers: soap and water or vinegar or lemon juice** (p120).
+* **Static: humidity 50 to 75 percent; antistatic screen coating** (p121).
+* **Rinse 15-20 seconds; final wash at least 15-20 minutes** (p121, p123).
+* **Dark flow marks: alkali bromide drainage** (p123).
+* **Vertical white line on OPG: exposure switch released** (p123-124).
+
+**Must-draw:** a table sketch of five artifacts - tree-like static discharge, crescent, air bell, reticulated emulsion and dark flow streak - each with its one-line cause. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Reticulation, Frilling and Blisters (DMR p118-119)
+
+| Fault | Appearance | Cause | Correction |
+| --- | --- | --- | --- |
+| Reticulation | Orange peel, crazing of emulsion | Sudden extreme temperature change; weak fixer | Uniform temperatures; replenish or replace fixer |
+| Frilling | Emulsion lifting | Hot processing solution | Correct temperature (70 degrees F) |
+| Blisters | Blisters on film | Unbalanced temperatures; excessive fixer acidity; no agitation in fixer | Control water bath; replace fixer; agitate |
+
+
+##### Static Marks Types (DMR p121)
+
+| Type | Description | Cause |
+| --- | --- | --- |
+| Naked tree, lightning marks | Black lines | Electrical discharges with no visible light on the emulsion surface |
+| Smudge markings | Smudges | Visible light from sparks (low potential discharge) following a path induced by dust, lint or a roughened screen |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Five artifact sketches - static tree discharge, black crescent, air bell, reticulation, dark flow streak - each labelled with its cause.
+
+
+### High-Yield Viva Voce Pearls
+- Causes of streaks on films? (Answer: No agitation, undue inspection, hanger deposits, hot drying, insufficient fixing, dirty wash water, white light before fixing complete [p118].)
+- What should the fixing time be relative to development? (Answer: Twice the developing time [p118].)
+- Cause of blisters on film? (Answer: Unbalanced temperatures, excessive fixer acidity, no agitation in fixer [p118].)
+- What is reticulation and its causes? (Answer: Orange peel crazing from sudden temperature changes or weak fixer [p118-119].)
+- Cause of frilling? (Answer: Hot processing solution [p118].)
+- What are air bells? (Answer: Trapped air bubbles preventing development, giving white spots; agitate on immersion [p119].)
+- Causes of white spots and lines? (Answer: Grit, emulsion tears, fixer contamination, bending, rough handling, cracked screens [p119].)
+- How do you remove fluoride contamination from the fingers? (Answer: Soap and water, or vinegar or lemon juice [p120].)
+- What is the black spot that looks like a fistula? (Answer: Developer splashed on the film before developing [p120].)
+- What are naked tree marks and how are they prevented? (Answer: Static electricity discharges; humidifier at 50-75 percent humidity, gentle handling, antistatic screen coating [p121].)
+- Cause of yellow or brown stains? (Answer: Exhausted or oxidized developer, prolonged development, insufficient rinse, exhausted fixer [p121].)
+- How long should films be rinsed between developer and fixer to avoid stains? (Answer: 15 to 20 seconds in fresh running water [p121].)
+- What is a dichroic stain? (Answer: A two colour stain from exhausted solutions, scum or partial fixing in weak fixer [p122].)
+- Causes of a clear film and a black film? (Answer: Clear - not exposed or put in fixer first; black - exposed to light [p122].)
+- How long should a faded film be fixed and washed? (Answer: Fix three times the clearing time; wash 15-20 minutes minimum [p123].)
+- Why do dark flow marks occur? (Answer: Alkali bromide by-product drains downward, restricting development in low density areas and increasing it in high density areas [p123].)
+- Cause of a vertical white line on an OPG? (Answer: Exposure switch released then pressed again, cutting off radiation [p123-124].)
+
+
+---
+
+<a id='rad_r08_automatic_processing_errors'></a>
+## Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure
+**Category:** Radiology: Films and Processing | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Automatic processing errors fall into film density problems, film drying problems, abnormal film surface marks and jam or failure to transport (DMR Reference, p124-126).
+- Light films: low developer temperature, exhausted or contaminated developer (fixer splashed in), no agitation, processing too fast (p124).
+- Dark films: developer too hot (incoming water 75 to 78 degrees F), light leaks in the processor cover, too much replenisher (p124).
+- Fogged films: developer contaminated with fixer, light leaks, improper safe light (7.5 watt frosted bulb, 4 feet), heat fog, hot developer (p125).
+- Films not dry: depleted fixer, low water flow (half to 1 gallon per minute), low dryer temperature, wrong film for the cycle (p125).
+- Surface marks: peeling, pressure marks, cloudy, scratches, drying pattern, dark spots (rubber from rollers), white line from roller irregularities (p125-126).
+- Jams: contaminated or diluted chemicals, hot chemicals, soft films, dirty rollers, wrong dryer temperature, racks not seated, drive hesitation (p126).
+
+> [!TIP]
+> **Clinical Pearl:** Most automatic processor faults are roller or chemistry faults, not exposure faults: when many films show the same streak, spot or pressure mark in the same place, clean the rollers and replace tired solutions before blaming the X-ray unit.
+
+> [!NOTE]
+> **Layman's Intuition — A Conveyor Belt Car Wash:**
+> In a conveyor car wash a dirty roller scratches every car the same way, tired soap leaves streaks and a jam stops the whole line. When many films show the same mark in the same place, clean the rollers and renew the chemistry.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss the errors encountered with automatic processors and their remedies.
+* **Short Notes (5 Marks each):** (a) Fogged films in automatic processing; (b) Films that are not dry after automatic processing; (c) Roller marks and scratches; (d) Film jams in the automatic processor.
+* **Brief Answers (2 Marks each):** (1) Safe light bulb for automatic processors; (2) Incoming water flow; (3) Cause of dark spots from rollers.
+
+### Grouping *(DMR Reference, p124-126)*
+D. Automatic processing errors: **I. Film density problems; II. Film drying problems; III. Abnormal film surface marks; IV. Jam or failure of films to transport.**
+
+
+#### 2. I. Film Density Problems and Fogged Films
+
+### Decrease in Film Density (overall light films) *(DMR Reference, p124)*
+| Cause | Correction |
+| :--- | :--- |
+| i. Developer temperature low | Increase heat in the developer (check with a thermometer of known accuracy) |
+| ii. Developer reaching exhaustion | Drain and thoroughly clean tank; install new developer |
+| iii. Developer contamination - most likely fixer splashed or dripped into the developer | Drain and clean tank; install new developer |
+| iv. No agitation in the developer tank | Be sure the agitator paddle drive belt is in the proper position on the pulley |
+| v. Processing too fast | (no correction printed) |
+
+### Increase in Film Density (overall dark films) (Fig. 8.42) *(p124)*
+| Cause | Correction |
+| :--- | :--- |
+| i. Developer temperature too high | Check the water is not turned off; check the incoming water temperature and adjust between **75 to 78 degrees F**; decrease heat in the developing solution (check with an accurate thermometer) |
+| ii. Light leaks in the processor cover | (no correction printed) |
+| iii. Too much replenisher | (no correction printed) |
+
+### Streaking (uneven density) *(p125)*
+Causes: developer and fixer replenishment low; rollers and crossovers encrusted with chemical deposits; dirty wash water; improper chemicals and/or films used; films not hardened properly by chemicals.
+
+### Fogged Films *(p125)*
+| Cause | Correction |
+| :--- | :--- |
+| i. Developer contaminated with fixer | Drain and clean tank and rack; new developer |
+| ii. Processor light leaks | Processor cover secure and firmly in place |
+| iii. Light leaks in other areas | Check light tightness of the darkroom |
+| iv. Improper safe light | Use a **7 1/2 watt frosted bulb** in the safe light with a proper filter mounted **no closer than 4 feet** from the working area |
+| v. Heat fog | Film storage area not excessively hot |
+| vi. Excessively high developer temperature | Readjust developer thermostat and water to proper temperature |
+
+
+#### 3. II to IV: Drying Problems, Surface Marks and Transport Failure
+
+### II. Films Are Not Dry *(DMR Reference, p125)*
+| Cause | Correction |
+| :--- | :--- |
+| i. Depleted fixer | New fixer |
+| ii. Insufficient water flow (film not washed properly) | Check incoming water line and valves; incoming flow a **minimum of 1/2 gallon per minute or a maximum of 1 gallon per minute** |
+| iii. Dryer temperature setting too low | Increase dryer temperature |
+| iv. Dryer thermostat or heater inoperative; v. inadequate air circulation (high humidity in dryer section); viii. processing too fast | (no correction printed) |
+| vi. Chemical imbalance | Replace with new solution |
+| vii. Improper film for the time cycle | Check with the dealer (not recommended: acetate base film or any film not designed for automatic processing) |
+
+### III. Abnormal Film Surface Marks *(p125-126)*
+| Error | Cause | Correction |
+| :--- | :--- | :--- |
+| **1. Peeling of the emulsion** | i. Developer temperature too high; ii. improper fixer strength or depleted; iii. heavy developer deposits on rack rollers above solution level; iv. improper film; v. rough handling before processing | Reduce developer temperature; replace fixer; follow recommended housekeeping and cleaning; check film type with the dealer |
+| **2. Pressure marks** | i. Foreign material or rough spot on a roller; ii. rough handling or excessive hand pressure before processing | Clean rollers or remove rough area; gentle handling - emulsions are extremely sensitive after exposure |
+| **3. Cloudy or smudge (greenish or yellowish)** | Depleted fixer; improper film for the time cycle | Replace fixer; check with the dealer |
+| **4. White cloudy appearance** | No water in the water tank | Check incoming controls and lines; drain plug inserted in the wash tank drain outlet |
+| **5. Scratches** | i. Foreign material on rollers; ii. improper handling; iii. damaged or defective film; iv. stalled or sticking roller | Clean rollers; gentle handling; **hand develop films of the same batch or box** to detect batch defects; inspect racks, gears and gear mesh |
+| **6. Drying pattern** | i. Dryer too hot; ii. characteristic of the film | Reduce dryer temperature; process film of the same box through another processor and chemicals |
+| **7. Dark spots or lines (Fig. 8.43)** | i. Excessive roller pressure; ii. dirty rollers; iii. contamination by dirty bench or water droplets | Check with the manufacturer or service the processor; clean rollers carefully |
+| **8. Broad horizontal white line** | Irregularities on the roller surface | (no correction printed) |
+| **9. Film discoloration** | Fixer in developer (brown stains); processing too fast; exhausted fixer | (no correction printed) |
+| **10. Shiny films** | Excessive hardening; wash water not turned on | (no correction printed) |
+| **11. Chalky or dirty films** | No or dirty wash water; precipitate in fixer | (no correction printed) |
+
+Fig. 8.43: the rubber may actually come off the rollers and adhere to the radiograph; static electricity can be seen superimposed over the mesial root of a mandibular molar.
+
+### IV. Jam or Failure of Films to Transport *(p126)*
+Causes: i. chemicals contaminated or diluted; ii. chemical temperature too high; iii. films excessively soft and not adequately hardened - enough gelatin lubricates the rollers and films jam one another; iv. dirty rollers; v. incorrect dryer temperature; vi. racks not seated properly; vii. dirty wash water; viii. hesitation in the drive assembly causing the film to pause in transit; ix. film not tracking through the processor in a straight course (improper feeding).
+
+
+#### 4. High-Yield Viva Pearls & Must-Draw
+
+* **Four groups: density, drying, surface marks, transport** (p124-126).
+* **Fixer in developer is the commonest cause of light or fogged films** (p124-125).
+* **Incoming water 75 to 78 degrees F for dark films** (p124).
+* **Safe light: 7 1/2 watt frosted bulb, 4 feet** (p125).
+* **Water flow 1/2 to 1 gallon per minute** (p125).
+* **Scratches: hand develop films from the same box** (p126).
+* **Rubber from rollers causes dark spots** (p126).
+
+**Must-draw:** a simple in-line processor diagram (feed, developer rack, crossover roller, fixer, wash, dryer) with the fault zones labelled: fixer drip into developer, light leak at the cover, dirty roller marks. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Light versus Dark Films in Automatic Processing (DMR p124)
+
+| Feature | Decreased density | Increased density |
+| --- | --- | --- |
+| Developer temperature | Low | Too high (incoming water 75 to 78 degrees F) |
+| Developer | Exhaustion or contamination with fixer | Too much replenisher |
+| Other | No agitation; processing too fast | Light leaks in the processor cover |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** In-line automatic processor (feed, developer, crossover, fixer, wash, dryer) with fault zones: fixer dripping into developer, cover light leak and dirty rollers.
+
+
+### High-Yield Viva Voce Pearls
+- Name the four groups of automatic processing errors. (Answer: Film density, film drying, abnormal surface marks, jam or failure to transport [p124-126].)
+- Causes of overall light films in an automatic processor? (Answer: Low developer temperature, exhausted or contaminated developer, no agitation, processing too fast [p124].)
+- Most likely cause of developer contamination? (Answer: Fixer splashed or dripped into the developer [p124].)
+- Water temperature adjustment for overall dark films? (Answer: Incoming water between 75 and 78 degrees F [p124].)
+- Causes of streaking? (Answer: Low replenishment, encrusted rollers and crossovers, dirty wash water, improper chemicals or films, poor hardening [p125].)
+- Safe light specification for automatic processing darkroom? (Answer: 7 1/2 watt frosted bulb, proper filter, no closer than 4 feet [p125].)
+- Incoming water flow requirement? (Answer: Minimum 1/2 gallon, maximum 1 gallon per minute [p125].)
+- Causes of peeling of the emulsion? (Answer: High developer temperature, weak fixer, deposits on rollers, improper film, rough handling [p125].)
+- How can scratches from a defective film batch be detected? (Answer: Hand develop films from the same box or batch [p126].)
+- What causes dark spots or lines from rollers? (Answer: Excessive roller pressure, dirty rollers, dirty bench or water droplets; rubber may stick to the film [p126].)
+- Causes of a jam in the processor? (Answer: Contaminated or diluted chemicals, hot chemicals, soft films, dirty rollers, wrong dryer temperature, racks not seated, drive hesitation, improper feeding [p126].)
+- Which films are not recommended for automatic processing? (Answer: Acetate base films or films not designed for automatic processing [p125].)
+
+
+---
+
+<a id='rad_r09_film_classification_composition'></a>
+## X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed
+**Category:** Radiology: Films and Processing | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- X-ray film is the image receptor system of dental radiology; classified by use, emulsion coating, speed, packaging, screens and barrier envelopes (DMR Reference, p127).
+- Speeds: slow A, B, C; fast D (ultra speed), E (ekta speed), F (ultra ekta speed); G hyper speed 800 speed film halves patient exposure; only D and E used intraorally (p127-128).
+- Film layers: base (polyethylene terephthalate about 0.2 mm), substratum, emulsion (silver halide in gelatin), super coat (p127-128).
+- Silver halide: silver bromide 80-99 percent plus silver iodide 1-10 percent; grain mean diameter about 0.70-0.75 mm as printed; sulphur contamination raises sensitivity (p128).
+- Film speed depends on halide crystal size, emulsion thickness and radiosensitive dyes; larger crystal = faster film but lower contrast (p128).
+- Direct exposure film = film exposed to X-rays directly; all intraoral dental films are direct exposure films (p128).
+
+> [!TIP]
+> **Clinical Pearl:** Speed is bought with grain: a faster film needs less radiation because its silver halide crystals are larger, but those larger crystals cost you contrast and sharpness - which is why D and E speed are the only intraoral speeds in routine use and why G speed still has to prove its image quality.
+
+> [!NOTE]
+> **Layman's Intuition — A Sandwich With Silver Crumbs:**
+> The film is a sandwich: a clear plastic base in the middle, glue (substratum) on each face, a gelatin spread full of silver halide crumbs (emulsion) and a protective glaze on top (super coat). Bigger crumbs catch light faster but give a coarser picture.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the composition of an X-ray film. Add notes on classification and film speed.
+* **Short Notes (5 Marks each):** (a) Emulsion of X-ray film; (b) Film speed and its determinants; (c) Classification of dental X-ray films; (d) Role of silver iodide in emulsion; (e) Gelatin matrix.
+* **Brief Answers (2 Marks each):** (1) Film base material and thickness; (2) What is a safe film; (3) Which film speeds are used intraorally; (4) What is the super coat; (5) Define direct exposure film.
+
+### Formal Verbatim Definitions *(DMR Reference)*
+> **X-ray film:** "The X-ray film is the image receptor system used in dental radiology. The image reception is modified by the composition of the film and also the use of intensifying screens and grids." *(p127)*
+
+> **Intraoral film speed:** "This refers to the amount of radiation required to produce a radiograph of standard density." *(p128)*
+
+> **Direct exposure films:** "The films intended to be exposed to X-rays are called Direct Exposure Films. All intraoral dental films are 'Direct Exposure Films'." *(p128)*
+
+> **Super coat:** "Is a protective, transparent, nonabrasive layer over the emulsion." *(p128)*
+
+
+#### 2. Classification of X-ray Films
+
+### The X-ray Films Are Classified According To *(DMR Reference, p127)*
+| Basis | Types |
+| :--- | :--- |
+| **A. Use** | a. **Intraoral films** - i. periapical (No 0 for children, No 1 for anterior adult projections, No 2 for standard adult projections); ii. occlusal; iii. bite wing. b. **Extraoral films** |
+| **B. Coating of emulsion** | a. **Single coated** - better and sharper images but more patient exposure; mostly used in industrial radiography. b. **Double coated** - emulsion on both sides; most dental films; less exposure to the patient |
+| **C. Speed** | a. **Slow films** - very small grain of silver bromide, emulsion on one side only; better definition but more exposure required, not routinely used; speeds **A, B, C**. b. **Fast films** - larger grain, emulsion both sides; **D - ultra speed, E - ekta speed, F - ultra ekta speed**. c. **Hyper speed G** - an **800-speed film** that can **half the patient exposure without blurring image quality** |
+| **D. Packaging** | a. Single film packet. b. **Double film packet** - two films close together; the second serves as a **duplicate** |
+| **E. Use of screens** | a. **Screen films** - i. sensitive to **blue light**, e.g. calcium tungstate screens; ii. sensitive to **green light**, e.g. rare earth screens. b. **Non-screen films** |
+| **F. Barrier envelopes** | a. With barrier envelopes - ensure no gross contamination in the darkroom. b. Without barrier envelopes |
+
+
+#### 3. Composition of the X-ray Film
+
+### Layers *(DMR Reference, p127-128; Fig. 9.1)*
+| Layer | Details |
+| :--- | :--- |
+| **1. Base** | Transparent supporting material on which the emulsion is coated. Dental film base is **polyethylene terephthalate (a polyester), about 0.2 mm thick (0.007 inches)**. Should: (i) have proper flexibility for ease of handling; (ii) be translucent, casting no pattern on the radiograph; (iii) have a **bluish tint** for optimal viewing of diagnostic detail; (iv) withstand processing solutions without distorting, heat, moisture and chemical exposure. A film is a **"safe film"** if the base is **acetate polyester**, because it is **not easily inflammable** |
+| **2. Substratum (subcoating)** | A thin adhesive material on **both sides of the base**, ensuring good adhesion between the sensitive emulsion and the base |
+| **3. Emulsion** | Coated on **both sides** of the base; **silver bromide crystals suspended in gelatin**; photosensitive to visible light and X-rays; records the radiographic image |
+| **4. Super coat** | Protective, transparent, nonabrasive additional layer of gelatin over the emulsion; protects from **scratching, contamination and pressure from rollers during automatic processing** |
+
+### The Emulsion Layer *(p128)*
+**i. Silver halide crystals** - photosensitive; **silver bromide (80-99%)** and to a lesser extent **silver iodide (1-10%)**. Mean diameter of the grain about **0.70 to 0.75 mm** *(as printed; unit recorded exactly - grains are of microscopic size, unsure of the unit)*. **Silver iodide adds greatly to the sensitivity, reducing the radiation dose**. Photosensitivity is further increased by **sulphur contamination** during manufacture. The crystals **absorb radiation during exposure and store energy**.
+
+**ii. Gelatin matrix** - supports the silver halide crystals, suspended in a gelatin framework on **both sides** of the base. Made from **cattle bone**; keeps the silver grains **evenly dispersed**. During processing the gelatin **absorbs the processing solutions** so the chemicals react with the halide grains.
+
+
+#### 4. Film Speed
+
+### Film Speed *(DMR Reference, p128)*
+**Definition above.** Speed (sensitivity) is determined by:
+* The **size of the halide crystal**.
+* The **thickness of the emulsion**.
+* The presence of **special radiosensitive dyes**.
+
+Film speed determines the amount of radiation and exposure time needed. A **fast film** requires less radiation because the film responds more quickly - the silver halide crystals are **larger**: **the larger the crystal, the faster the film**.
+* **Disadvantage of fast films:** exposure to the patient is reduced, but **at the cost of contrast quality, which is also reduced**.
+* **Alphabetical classification:** speed ratings from **A (slowest) to F (fastest)**. **Only D-speed and E-speed are used for intraoral radiography.**
+
+
+#### 5. High-Yield Viva Pearls & Must-Draw
+
+* **Base: polyethylene terephthalate, 0.2 mm (0.007 inch), bluish tint; safe film = acetate polyester** (p127-128).
+* **Silver bromide 80-99 percent, silver iodide 1-10 percent; sulphur contamination adds sensitivity** (p128).
+* **Gelatin from cattle bone** (p128).
+* **Speed A to F; only D and E intraorally; G = 800 speed, halves exposure** (p127-128).
+* **Larger crystal = faster film = less contrast** (p128).
+* **Double film packet: second film is a duplicate** (p127).
+* **Screen films: blue light (calcium tungstate) and green light (rare earth)** (p127).
+
+**Must-draw:** cross section of a double coated dental film - super coat, emulsion (silver halide in gelatin), substratum, base, substratum, emulsion, super coat - with thicknesses noted. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Single Coated versus Double Coated Film (DMR p127)
+
+| Feature | Single coated | Double coated |
+| --- | --- | --- |
+| Emulsion | One side | Both sides |
+| Image | Better and sharper | Less sharp |
+| Patient exposure | More | Less |
+| Use | Mostly industrial radiography | Most dental films |
+
+
+##### Slow versus Fast versus Hyper Speed Films (DMR p127)
+
+| Class | Speeds | Grain / emulsion | Notes |
+| --- | --- | --- | --- |
+| Slow | A, B, C | Very small silver bromide grain; emulsion one side | Better definition, more exposure; not used routinely |
+| Fast | D (ultra), E (ekta), F (ultra ekta) | Larger grain; emulsion both sides | Only D and E used intraorally |
+| Hyper speed | G | 800-speed film | Half the patient exposure without blurring |
+
+
+##### Layers of the Dental Film (DMR p127-128)
+
+| Layer | Material | Function |
+| --- | --- | --- |
+| Base | Polyethylene terephthalate polyester, 0.2 mm, bluish tint | Transparent support |
+| Substratum | Thin adhesive layer on both sides | Adhesion of emulsion to the base |
+| Emulsion | Silver halide in gelatin (cattle bone) | Records the image |
+| Super coat | Transparent nonabrasive gelatin | Protects from scratching, contamination and roller pressure |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Cross section of a double coated dental X-ray film: super coat, emulsion, substratum, base, substratum, emulsion, super coat.
+
+
+### High-Yield Viva Voce Pearls
+- How are X-ray films classified? (Answer: By use, emulsion coating, speed, packaging, use of screens, barrier envelopes [p127].)
+- Sizes of periapical films? (Answer: No 0 for children, No 1 for anterior adult, No 2 for standard adult [p127].)
+- Why are most dental films double coated? (Answer: Emulsion on both sides allows less exposure to the patient [p127].)
+- Which speeds are slow and fast? (Answer: Slow A, B, C; fast D, E, F; hyper speed G [p127].)
+- What is G speed film? (Answer: An 800 speed film that can halve the patient exposure without blurring image quality [p127].)
+- What is a double film packet used for? (Answer: The second film serves as a duplicate [p127].)
+- Material and thickness of the film base? (Answer: Polyethylene terephthalate polyester, about 0.2 mm (0.007 inches) [p127].)
+- What is a safe film? (Answer: A film whose base is acetate polyester, not easily inflammable [p128].)
+- What is the substratum? (Answer: Thin adhesive layer on both sides of the base for emulsion adhesion [p128].)
+- Composition of the silver halide crystals? (Answer: Silver bromide 80-99 percent, silver iodide 1-10 percent [p128].)
+- Role of silver iodide and sulphur contamination? (Answer: They increase sensitivity, reducing the radiation dose [p128].)
+- What is the gelatin matrix made of and what does it do? (Answer: From cattle bone; keeps silver grains evenly dispersed and absorbs processing solutions [p128].)
+- What is the super coat? (Answer: A protective, transparent, nonabrasive gelatin layer over the emulsion [p128].)
+- What determines film speed? (Answer: Halide crystal size, emulsion thickness, radiosensitive dyes [p128].)
+- Which film speeds are used intraorally? (Answer: D and E [p128].)
+- What is the disadvantage of fast films? (Answer: Reduced contrast [p128].)
+
+
+---
+
+<a id='rad_r09_intraoral_packet_holders'></a>
+## Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)
+**Category:** Radiology: Films and Processing | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Intraoral films: periapical (No 0 22 x 35 mm, No 1 24 x 40 mm, No 2 31 x 41 mm), occlusal 57 x 76 mm, bite wing sizes 0-3 (p129).
+- Packet: outer wrapper (raised dot towards the tube), lead foil, black paper, film with embossed dot (p129-131).
+- Lead foil absorbs the rays passing through, back scatter, adds rigidity; reversed packet gives tyre track or herring bone (p130-131).
+- Holders: blade type (throat stick, acrylic blade, Snap-A-Ray), bite blocks, position indicating devices (Rinn XCP, Precision) (p131).
+- Rinn XCP designed by Dr William J Updegrave, Temple University; three parts - bite block, indicator rod, locator ring (p132-133).
+- Fitzgerald hemostat - Dr Gordon Fitzgerald, University of California; serrations run lengthwise; useful in limited mouth opening (p132).
+- Plastic XCP only steam autoclaved; Precision autoclaved or dry heat, with disposable bite blocks; store in 16 x 10 3/4 inch bags (p134).
+
+> [!TIP]
+> **Clinical Pearl:** Film holders gain parallelism and a flat film but cost you apical coverage and make beam angulation harder in abnormal anatomy - so choose the Snap-A-Ray for gaggers, children, edentulous and endodontic projections, and the XCP with its locator ring when cone cutting and angulation errors are the worry.
+
+> [!NOTE]
+> **Layman's Intuition — A Lead-Backed Envelope and a Rigid Frame:**
+> The packet is a light-tight envelope with a lead-lined back so no X-ray escapes to the tongue; the XCP is a rigid frame that keeps the envelope straight and the beam square to it, like a picture frame with a sight on top.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the intraoral film packet and the film holders used in dental radiography.
+* **Short Notes (5 Marks each):** (a) Lead foil in the film packet; (b) Rinn XCP instruments; (c) Snap-A-Ray film holder; (d) Fitzgerald hemostat; (e) Advantages and disadvantages of film holders; (f) Sterilization of film holding devices; (g) Bite wing film.
+* **Brief Answers (2 Marks each):** (1) Sizes of periapical films; (2) Function of the raised dot; (3) Why are corners of the packet rounded; (4) What is the XCP; (5) Size of occlusal film.
+
+### Terms *(DMR Reference)*
+> **Occlusal films:** "(also called 'bite film' or 'topographical film') Used to show larger areas of the maxilla or mandible. The size of the film is 57 x 76 mm." *(p129)*
+
+> **Bite wing films:** "Used to record the crowns of maxillary and mandibular teeth in one film. These films have a paper tab projecting from the middle of the film (Fig. 9.3) on which the patient bites, to support the film." *(p129)*
+
+> **Periapical films:** "usually used to record crowns, roots and periapical areas related to the tooth." *(p128)*
+
+
+#### 2. Film Sizes
+
+### Intraoral Films *(DMR Reference, p128-129; Fig. 9.2)*
+| Film | Size | Use |
+| :--- | :--- | :--- |
+| **Periapical No. 0** | **22 x 35 mm** | Children |
+| **Periapical No. 1** | **24 x 40 mm** | Anterior adult projections |
+| **Periapical No. 2** | **31 x 41 mm** | Posterior (standard) adult projections |
+| **Occlusal** | **57 x 76 mm** | Larger areas of the maxilla or mandible |
+| **Bite wing size 0** | 22 x 35 mm | Child (posterior) |
+| **Bite wing size 1** | 24 x 40 mm | Child (anterior) |
+| **Bite wing size 2** | 31 x 41 mm | Adult (posterior) |
+| **Bite wing size 3** | 27 x 54 mm | Adult (anterior) |
+
+Bite wings **detect interproximal caries, visualize the alveolar crest and help assess periodontal disease** *(p129)*.
+
+### Extraoral Film Sizes *(p134)*
+4 3/4 x 6 1/2 inch; 5 x 7 inch; 6 1/2 x 8 inch; 8 x 10 inch; 6 x 12 inch; 10 x 12 inch. Commonly used in dentistry: **5 x 7, 8 x 10, and panoramic 5 x 12 and 6 x 12 inch**.
+
+
+#### 3. The Film Packet and Lead Foil
+
+### Components of the Plastic Film Packet *(DMR Reference, p129-131; Figs 9.4 to 9.7)*
+**1. Outer plastic wrapping** - white paper or soft vinyl, **hermetically sealed, semistiff, moisture proof, light proof**, clearly indicating which side faces the tube; protects from **light and saliva**.
+* **Two sides:** tube side and label side. The **tube side is solid white and bears a raised dot** - placed towards the X-ray tube or object; when inserted in the mouth the **edge carrying the dot goes at the incisive or occlusal margin**.
+* The film inside has a **corresponding embossed dot** that identifies the film position when mounting.
+* **Label side (Fig. 9.6)** has a flap used to open the packet before processing; **colour coded** to distinguish one film from two film packets and film speeds; the **colour coded side must face the tongue**. Printed on the label side: a circle or dot corresponding to the raised dot; the statement **"opposite side of the tube"**; the manufacturer's name; the film speed; the number of films enclosed.
+* **Corners of the packet and film are rounded** to avoid discomfort.
+
+**2. Lead foil (Figs 9.7A, B)** - thin sheet placed in the wrapper on the side of the film **remote from the tooth and the X-ray tube**.
+* Absorbs most X-rays passing through the film, **preventing them reaching the tongue and other oral tissues**.
+* Absorbs **back scatter radiation**, preventing fogging and loss of diagnostic detail.
+* Secondary function: gives **sufficient but not excessive rigidity** to the packet.
+* If the packet is **reversed**, the foil's **embossed (raised diamond) pattern** appears as **tyre track marks or herring bone appearance**.
+
+**3. Black paper** wraps the film to protect it from light leak.
+
+**4. The X-ray film** - rounded corners and an embossed raised dot for orientation.
+
+### Methods of Stabilizing the Film *(p131)*
+1. **Finger holding technique.** 2. **Biting on the film or film tab.** 3. **Use of film holders.**
+
+
+#### 4. Film Holders
+
+### Types *(DMR Reference, p131)*
+| Group | Examples |
+| :--- | :--- |
+| **Blade type (Fig. 9.8A)** | i. Throat stick; ii. acrylic blade with slot; iii. Snap-A-Ray |
+| **Bite block** | i. Styrofoam block; ii. Snap-A-Ray; iii. artery forceps with bite block |
+| **Position indicating device** | i. **Rinn XCP (extension cone paralleling)** with normal or rectangular collimator; ii. **Precision X-ray holder** |
+
+### Rinn Snap-A-Ray Film Holder (Figs 9.8Ac, 9.8B) *(p131-132)*
+Simple plastic holder usable in anterior and posterior regions; **no film backing, so the film may bend and cause image distortion**; useful for patients who cannot tolerate a film backing. Particularly useful for:
+* **Mandibular premolars and molars** (almost perpendicular roots, film close to the teeth) - but **no alignment extension** to aid vertical and horizontal angulation.
+* **Maxillary and mandibular third molar projections.**
+* Patients with **hypersensitive gag reflexes.**
+* **Children and edentulous** projections.
+* **Endodontic** projections.
+
+**Use:** after the patient bites on the rubber bite block, the film and backing are **rotated until parallel to the long axis of the teeth**; film placed against the palate, usually **parallel to the midline**; beam directed **through the apices at right angles to the teeth**; **vertical angle is determined by the position of the hemostat handles**; for horizontal angle the beam is directed through the interproximal spaces.
+
+### Bite Blocks (Fig. 9.10) *(p132)*
+Used for **anterior (mandibular and maxillary) and mandibular premolars**. **Anterior projection:** film inserted in the slot in the **small end** of the wooden bite block; patient bites on the large end. **Mandibular anterior and premolar:** film in the slot in the **large end**; patient bites on the small end. Position the head with the **sagittal plane perpendicular to the floor** and the **occlusal planes of the maxillary and mandibular teeth parallel to the floor** when radiographing maxillary and mandibular teeth respectively.
+
+### Fitzgerald Hemostat (Fig. 9.9) *(p132)*
+Designed by **Dr Gorden (Gordon) Fitzgerald, University of California**. Differs from the usual surgical hemostat in that the **serrations on the beak run lengthwise rather than across**. Comes with a **rubber bite block and metal film backings**; **especially useful in patients with limited mouth opening**; the patient holds it by biting the rubber block with the maxillary and mandibular incisors.
+
+### Rinn XCP Instruments (Figs 9.11A, B) *(p132-133)*
+A set of **two instruments, anterior and posterior**, designed by **Dr William J Updegrave, School of Dentistry, Temple University, Philadelphia**. Each has **three parts:**
+1. **Anterior and posterior bite blocks** - retain the film packet by tension of a **semi-flexible plastic backing**.
+2. **Indicator rod** - **stainless steel**; aligns the X-ray cone with the film; an **anterior rod offset** and a **posterior right angled rod** inserted into the receptacle holes of the bite blocks.
+3. **Locator ring (Figs 9.12, 9.13)** - slides on the rod to establish alignment of the cone and **rectangular shaped extension cone** with the film; **prevents cone cutting**.
+The XCP has been modified with a **rectangular locator ring that can be rotated on its own axis**: (i) **reduces exposure to the patient**; (ii) **simplifies cone and film alignment**. Fig. 9.12: precision film holders restrict the beam size; Fig. 9.13: Rinn snap-on collimator reduces patient radiation.
+
+
+#### 5. Advantages, Disadvantages and Sterilization of Film Holders
+
+### Advantages *(DMR Reference, p133)*
+* Allows the film to be placed **parallel to the long axis of the teeth**, maintaining a **flat plane at all times**, and retaining the film in position until properly exposed.
+
+### Disadvantages *(p133)*
+* The **bite block resting on the teeth** may prevent the film extending far enough beyond the apices, leaving no latitude to examine apical tissues.
+* **Mouth closing over the block prevents the operator checking** the film position.
+* **Difficult to angulate the tube** for abnormal conditions; exposures with holders often result in **distortions of the teeth**.
+
+### Sterilization and Disinfection *(p134)*
+* **Mechanically clean and rinse well in running tap water** to remove saliva before sterilizing.
+* **Plastic XCP: steam autoclave only.** **Precision: steam autoclave or dry heat sterilization**; its **bite blocks are disposable and discarded**.
+* After sterilization place instruments in **16 x 10 3/4 inch plastic bags** (with new disposable bite blocks for Precision) for storage and transport; place in the bag with **clean gloved hands on a clean disinfected surface**; after use return them in the same bag to the cleaning and sterilizing area.
+
+
+#### 6. High-Yield Viva Pearls & Must-Draw
+
+* **No 0 22 x 35; No 1 24 x 40; No 2 31 x 41; occlusal 57 x 76; bite wing 3 = 27 x 54 mm** (p129).
+* **Raised dot to the incisal or occlusal edge; colour coded label side faces the tongue** (p129).
+* **Lead foil: protects tissues, stops back scatter, rigidity; reversed = herring bone** (p130-131).
+* **Snap-A-Ray - no backing, gaggers, children, endo, third molars** (p131-132).
+* **Fitzgerald hemostat - serrations lengthwise; limited mouth opening** (p132).
+* **XCP - Updegrave, Temple University; bite block + indicator rod + locator ring** (p132-133).
+* **Plastic XCP: steam autoclave only** (p134).
+
+**Must-draw:** exploded view of a film packet (outer wrapper with raised dot, lead foil, black paper, film) and a labelled Rinn XCP (bite block, indicator rod, locator ring, extension cone). View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Film Holders at a Glance (DMR p131-133)
+
+| Holder | Features | Best for |
+| --- | --- | --- |
+| Snap-A-Ray (blade / bite block) | Plastic; no film backing; no alignment extension | Mandibular premolars and molars; third molars; gaggers; children; edentulous; endodontic |
+| Bite block (wooden / styrofoam) | Film in a slot; patient bites the block | Anterior teeth and mandibular premolars |
+| Fitzgerald hemostat | Lengthwise serrations; rubber bite block; metal backings | Limited mouth opening |
+| Rinn XCP | Bite block, indicator rod, locator ring; rectangular collimator; prevents cone cutting | Paralleling technique; lower exposure |
+
+
+##### Film Packet Components and Functions (DMR p129-131)
+
+| Component | Function |
+| --- | --- |
+| Outer wrapper | Light proof, moisture proof; protects from saliva; raised dot orientation |
+| Lead foil | Absorbs transmitted rays and back scatter; rigidity; embossed pattern if reversed |
+| Black paper | Protects the film from light leak |
+| Film with embossed dot | Orientation when mounting |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Exploded film packet (wrapper with raised dot, lead foil with diamond pattern, black paper, film) and a Rinn XCP with bite block, indicator rod, locator ring and extension cone.
+
+
+### High-Yield Viva Voce Pearls
+- Give the sizes of intraoral periapical films. (Answer: No 0 22 x 35 mm child, No 1 24 x 40 mm anterior adult, No 2 31 x 41 mm posterior adult [p129].)
+- Size and alternate names of the occlusal film? (Answer: 57 x 76 mm; bite film or topographical film [p129].)
+- Give the bite wing film sizes. (Answer: 0 child posterior 22 x 35; 1 child anterior 24 x 40; 2 adult posterior 31 x 41; 3 adult anterior 27 x 54 mm [p129].)
+- What are bite wings used for? (Answer: Interproximal caries, alveolar crest, periodontal disease assessment [p129].)
+- Where does the raised dot go? (Answer: Towards the tube, at the incisal or occlusal margin [p129].)
+- What does the colour coded label side indicate? (Answer: One or two film packets and film speed; faces the tongue [p129].)
+- What does lead foil do? (Answer: Absorbs rays reaching tongue and oral tissues, absorbs back scatter, gives rigidity [p130-131].)
+- What appears if the packet is placed reversed? (Answer: Tyre track or herring bone pattern of the lead foil [p131].)
+- Three methods of stabilizing the film? (Answer: Finger holding, biting on the film or tab, film holders [p131].)
+- Name the types of film holders. (Answer: Blade type, bite block, position indicating devices [p131].)
+- For which projections is the Snap-A-Ray useful? (Answer: Mandibular premolars and molars, third molars, gaggers, children, edentulous, endodontic [p132].)
+- What is special about the Fitzgerald hemostat? (Answer: Serrations lengthwise; rubber bite block; useful in limited opening; designed by Gordon Fitzgerald [p132].)
+- Who designed the Rinn XCP and what are its parts? (Answer: Dr William J Updegrave; bite block, indicator rod, locator ring [p132-133].)
+- What does the locator ring do? (Answer: Aligns the cone and extension cone with the film and prevents cone cutting [p133].)
+- Disadvantages of film holders? (Answer: Reduced apical coverage, cannot check position, difficult to angulate, distortion [p133].)
+- How are film holders sterilized? (Answer: Plastic XCP steam autoclave only; Precision autoclave or dry heat with disposable bite blocks [p134].)
+
+
+---
+
+<a id='rad_r09_extraoral_cassettes_screens'></a>
+## Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage
+**Category:** Radiology: Films and Processing | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Extraoral films are not packeted; used in cassettes with or without screens; screen films are blue sensitive (X-Omat, Ektamat) or green sensitive (Ortho, T-Mat) (DMR Reference, p134).
+- Cassette: rigid (book like, two aluminum or bakelite leaves, lead lined back plate) or flexible (panoramic); light tight; L or R marker on the front cover (p135).
+- Intensifying screen converts X-ray energy into light; screen film system 10 to 60 times more sensitive than film alone (p135-136).
+- Screen layers: base (about 0.25 mm), reflecting layer (magnesium oxide or titanium dioxide), phosphor layer, coat (p136).
+- Phosphors: calcium tungstate (blue); rare earth - terbium activated gadolinium oxysulphide and thulium activated lanthanum oxybromide (green), four times more efficient than calcium (p136).
+- Unsharpness 0.15 mm (high definition) to 0.45 mm (high speed); mottle: screen and quantum (p136-137).
+- Lead screens only for 250 kV or cobalt 60; front 0.1 mm, back 0.15 mm; intensification factor 2 to 3 (p137).
+- Storage 50 to 70 degrees F, humidity 30 to 50 percent, first in first out (p138).
+
+> [!TIP]
+> **Clinical Pearl:** The film and its screens must match: a green sensitive film under a calcium tungstate screen (blue) or the reverse wastes the light, so check the emission-absorption match, keep screens clean and in perfect contact, and remember that any debris on a screen prints as a light spot on every film.
+
+> [!NOTE]
+> **Layman's Intuition — A Book With Glow-in-the-Dark Pages:**
+> The cassette is a book whose two inside pages (the screens) glow when X-rays hit them, and the film is the photographic paper between the pages; because the glow does most of the exposing, far fewer X-rays are needed, as long as the book closes flat with no gap.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe intensifying screens - composition, types of phosphors and the effect of screens on the radiograph.
+* **Short Notes (5 Marks each):** (a) Cassette; (b) Rare earth screens; (c) Screen mottle and quantum mottle; (d) Lead intensifying screens; (e) Duplicating film; (f) Storage of X-ray films; (g) Screen films versus non-screen films.
+* **Brief Answers (2 Marks each):** (1) Why the term rare earth; (2) Purpose of the reflecting layer; (3) Optimum film storage temperature; (4) What is a 'first in, first out' rule; (5) Which side of duplicating film is emulsion.
+
+### Formal Verbatim Definitions *(DMR Reference)*
+> **Cassette:** "This is a special device that is used to hold the extraoral film and the intensifying screens." *(p135)*
+
+> **Intensifying screen:** "Intensifying screen (Fig. 9.16) is a device that transfers X-ray energy into visible light; the visible light, in turn exposes the screen film." *(p135)*
+
+> **Mottle:** "This consists of faint irregular pattern of density variations which are not present in the X-ray beam." *(p137)*
+
+> **Duplicating film:** "A duplicating film is a type of photographic film that is used to make an identical copy of an intraoral and extraoral radiograph, but unlike the radiographs, this duplicating film is used only in a dark room setting and is not exposed to X-rays." *(p137)*
+
+
+#### 2. Extraoral Films
+
+### Extraoral Films *(DMR Reference, p134)*
+* Placed **outside the mouth** during exposure to examine **large areas of the skull and jaws**; **not enclosed in moisture proof packets**.
+* Two types: **non-screen films and screen films**. Sizes: 4 3/4 x 6 1/2; 5 x 7; 6 1/2 x 8; 8 x 10; 6 x 12; 10 x 12 inch. Commonly used: **5 x 7, 8 x 10, panoramic 5 x 12 and 6 x 12**.
+* Boxed in **50 or 100 films**; some manufacturers separate each film with protective paper; boxes labelled with type, size, number and **expiration date**. Usually placed in a **cassette** with or without screens.
+* **High contrast medium speed films** - panoramic and skull radiography. **Faster films with less detail** - panoramic radiography. **Films with less contrast and wider latitude** (wide range of densities) - **cephalometric radiography** where soft tissue detail is required.
+
+### Non-Screen Films *(p134)*
+Used **without intensifying screens**; emulsion sensitive to **direct X-ray exposure rather than fluorescent light**; **much slower, longer exposure, but much sharper detail**; **not recommended for dental use**.
+
+### Screen Films *(p134)*
+Used with intensifying screens that emit visible light, placed in the cassette on either side of the film and **held rigidly under pressure** so the fluorescent layers and the emulsion are pressed closely; **poor contact blurs the image**. The screens convert X-ray energy into light which exposes the film; screen film is sensitive to **fluorescent light rather than direct X-radiation**.
+* **Blue light sensitive:** Kodak **X-Omat and Ektamat**.
+* **Green light sensitive:** Kodak **Ortho and T-Mat**; used with **rare earth screens**; **two or more times faster** and clear enough for most tasks. **T-Mat** has **tubular shaped silver halide grains oriented with flat faces to the radiation source** - larger cross section, more speed without loss of sharpness; **green sensitizing dyes** increase light gathering and reduce **crossover** of light from one side of the screen to the emulsion on the other side. Used for **skull, cephalometric and panoramic** radiography.
+* It is important to use the **right screen film combination** so emission and absorption characteristics match.
+
+
+#### 3. The Cassette
+
+### Cassette (Figs 9.14, 9.15) *(DMR Reference, p135)*
+* Sizes correspond to film and screen sizes. **Flexible or rigid - most are rigid except the panoramic cassette, which may be flexible.**
+* **Rigid cassette:** more expensive but lasts longer; protects screens from damage; **film fits exactly and cannot be loaded incorrectly**. **Flexible cassette:** film must be placed **between the two screens and pushed to the end**.
+* Both must be **light tight** and hold the screens in **perfect contact** with the film (contact is critical - lack of it loses sharpness).
+* Rigid cassette = **book like container of two aluminum or bakelite leaves** on hinges. **Front cover lid faces the tube head**, of plastic or low density metal, little resistance to the ray. **Back plate: heavy metal lined with lead** to absorb rays passing through the film and reduce scatter. Screens are installed inside the front and back covers, the film between them; **each screen exposes one side of the film**. The cassette is **loaded and unloaded in the dark room**.
+* Holders retain the cassette stable, mounted with a **Potter Bucky diaphragm** or a special framework.
+* A **metal letter 'L' or 'R'** is attached to the front cover to indicate the patient's left or right side.
+
+
+#### 4. Intensifying Screens
+
+### Principle and Benefits *(DMR Reference, p135-136)*
+Screens convert X-ray energy to visible light; amount of light emitted is **strictly proportional to the X-ray energy absorbed**. The film screen combination is **ten to sixty times more sensitive to X-rays than film alone**: exposure reduced, **contrast improved, radiation back scatter minimized**. The screen is a **smooth plastic sheet coated with minute fluorescent crystals (phosphors)** that emit **blue or green** light.
+
+### Composition *(p136)*
+| Layer | Details |
+| :--- | :--- |
+| **a. Base** | Stiff cardboard or polyester plastic, **about 0.25 mm thick**; supporting component |
+| **b. Reflecting layer** | Thin white layer (**magnesium oxide or titanium dioxide**) between base and luminescent layer; redirects light moving away from the film; **raises sensitivity but creates some unsharpness** from divergence of reflected light |
+| **c. Phosphor layer** | Phosphor crystals suspended in plastic; **a single absorbed X-ray photon generates many light photons**; speed rises with crystal size but image quality may fall |
+| **d. Coat** | Protects the phosphor layer from abrasion and scratching |
+
+**Types of phosphor** *(p136)*:
+* **i. Crystalline calcium tungstate** - fluoresces **blue**; conventional screens (**Kodak X-Omatic Regular**), used with **blue sensitive films**.
+* **ii. Rare earth screens** - **terbium activated gadolinium oxysulphide and thulium activated lanthanum oxybromide** (printed "thelium"), fluoresce **green**. **"Rare earth" because it is difficult and expensive to separate these elements, not because they are rare.** **Four times more efficient than calcium screens**; less exposure required; **Kodak Lanex Regular and Medium** screens, used with **green sensitive films**.
+
+**Keep screens clean:** debris, spots opaque to light or scratches give **light (underexposed) spots** on the radiograph.
+
+### Effect of Screens *(p136-137)*
+**1. Unsharpness** - three types: **high definition, normal, high speed**. The manufacturer controls screen thickness, crystal size and dye amount; unsharpness ranges from **0.15 mm (high definition) to 0.45 mm (high speed)**. Extra blurring is greater with a higher intensification factor, but is **compensated by the reduction in exposure**, so **total unsharpness is less with screens than without**.
+
+**2. Mottle** - faint irregular density variations not present in the beam:
+* **a. Screen mottle** - nonuniformity of the fluorescent layer (intensification factor varies over the screen); less marked in newer screens.
+* **b. Quantum mottle** - related to the number of X-ray photons reaching the cassette; with fast films the photons forming the image are comparatively few; emission of X-rays is a random process, so intensity varies over the screen and shows on the film. Fast films with screens reduce patient exposure.
+
+### Care and Use of Screens *(p137)*
+1. **No gap between screen and film**, to avoid light spreading and blurring.
+2. A buckled or bent cassette cannot keep close contact even with the felt lining.
+3. **Scratches, dust or grease** block light photons and show a pattern on the film.
+
+### Lead Intensifying Screens *(p137)*
+Used **only with high kV radiography - 250 kV X-rays or cobalt 60 gamma rays**; **intensification factor about 2-3**; act by **fast moving electrons (photoelectric or Compton)** releasing the latent image - completely different from salt screens; used in pairs but thinner: **front about 0.1 mm (0.004 in), back 0.15 mm (0.006 in)**; **no additional screen blurring, no reciprocity law failure**; metal screens work only at kV high enough for electrons to leave the screen and reach the emulsion.
+
+
+#### 5. Duplicating Film and Film Storage
+
+### Duplicating Film *(DMR Reference, p137)*
+* A **duplicate radiograph is identical to the original** - useful when the patient is referred, for **insurance claims and teaching aids**.
+* Used **only in a dark room**, **not exposed to X-rays**; **emulsion on one side only** - the **emulsion side is shiny, the other dull**; the **emulsion side must contact the radiograph**.
+* Available in periapical sizes and **5 x 12 and 8 x 10 inch** sheets.
+* A **small photographic printer** may be used with an **ultra violet bulb** replacing the bulb.
+
+### Film Protection and Storage *(p138)*
+* Film is adversely affected by **heat, humidity and radiation**; keep unexposed, unprocessed film **cool and dry** to prevent fog.
+* **Optimum temperature 50 to 70 degrees F. Optimum relative humidity 30 to 50 percent.**
+* Store in areas adequately **shielded from radiation**, not where patients are exposed; **lead-lined or radiation-resistant dispensers and boxes** are ideal.
+* All film has a **limited shelf life** with an expiration date; **'first in, first out'** - the oldest film used before new stock.
+* *Source note:* Chapter 8 recommends storage at **70 degrees F (or refrigerator) and 50 percent relative humidity** (p118); both kept as printed.
+
+
+#### 6. High-Yield Viva Pearls & Must-Draw
+
+* **Screen film 10 to 60 times more sensitive; rare earth four times more efficient than calcium tungstate** (p136).
+* **Calcium tungstate - blue; rare earth - green** (p136).
+* **Rare earth = difficult to separate, not rare** (p136).
+* **Screen unsharpness 0.15 to 0.45 mm** (p137).
+* **Quantum mottle = few photons with fast film** (p137).
+* **Lead screens: 250 kV, cobalt 60; 0.1 mm front, 0.15 mm back** (p137).
+* **Duplicating film: emulsion side shiny; UV bulb** (p137).
+* **Storage 50-70 degrees F, 30-50 percent humidity; first in first out** (p138).
+
+**Must-draw:** cross section of a loaded cassette - front cover, screen, film, screen, lead lined back plate - and a screen cross section (base, reflecting layer, phosphor layer, coat) with the light photons striking the film. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Calcium Tungstate versus Rare Earth Screens (DMR p136)
+
+| Feature | Calcium tungstate | Rare earth |
+| --- | --- | --- |
+| Light emitted | Blue | Green |
+| Phosphor | Crystalline calcium tungstate | Terbium activated gadolinium oxysulphide; thulium activated lanthanum oxybromide |
+| Efficiency | Baseline | Four times more efficient; less exposure |
+| Film used | Blue sensitive (X-Omat, Ektamat) | Green sensitive (Ortho, T-Mat) |
+| Brand examples | Kodak X-Omatic Regular | Kodak Lanex Regular and Medium |
+
+
+##### Screen Film versus Non-Screen Film (DMR p134)
+
+| Feature | Screen film | Non-screen film |
+| --- | --- | --- |
+| Sensitive to | Fluorescent light from screens | Direct X-ray exposure |
+| Speed | Faster; lower exposure | Much slower; longer exposure |
+| Detail | Adequate | Much sharper |
+| Dental use | Used for extraoral films | Not recommended for dental use |
+
+
+##### Salt Screens versus Lead Screens (DMR p136-137)
+
+| Feature | Salt (phosphor) screens | Lead screens |
+| --- | --- | --- |
+| Mechanism | Fluorescence - light exposes film | Fast moving electrons (photoelectric or Compton) form the latent image |
+| kV range | Diagnostic | High kV - 250 kV or cobalt 60 |
+| Intensification | 10 to 60 times with film | About 2-3 |
+| Thickness | Base about 0.25 mm | Front about 0.1 mm, back 0.15 mm |
+| Blurring | Adds unsharpness (0.15-0.45 mm) | No additional screen blurring; no reciprocity failure |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Loaded cassette cross section (front cover, screen, film, screen, lead lined back plate) and a screen cross section (base, reflecting layer, phosphor layer, coat).
+
+
+### High-Yield Viva Voce Pearls
+- Types of extraoral films? (Answer: Non-screen films and screen films [p134].)
+- Which films suit cephalometric radiography? (Answer: Films with less contrast and wider latitude [p134].)
+- Why are non-screen films not used in dentistry? (Answer: Slower, requiring longer exposure, not recommended for dental use [p134].)
+- Name blue and green sensitive screen films. (Answer: Blue - Kodak X-Omat, Ektamat; green - Kodak Ortho, T-Mat [p134].)
+- What is special about T-Mat grains? (Answer: Tubular grains with flat faces to the source - more speed without loss of sharpness [p134].)
+- Describe a rigid cassette. (Answer: Book like container of two aluminum or bakelite leaves; front lid plastic or low density metal; back plate heavy metal lead lined; screens inside covers [p135].)
+- How is the patient's side marked on a cassette? (Answer: Metal letter L or R on the front cover [p135].)
+- What is an intensifying screen? (Answer: A device converting X-ray energy into visible light that exposes the screen film [p135].)
+- How much more sensitive is a screen film system? (Answer: Ten to sixty times [p136].)
+- Layers of an intensifying screen? (Answer: Base, reflecting layer, phosphor layer, coat [p136].)
+- Why is a reflecting layer used? (Answer: Redirects light toward the film, increasing sensitivity but creating some unsharpness [p136].)
+- Phosphors used in dental screens? (Answer: Calcium tungstate (blue); terbium activated gadolinium oxysulphide and thulium activated lanthanum oxybromide (green) [p136].)
+- Why is it called rare earth? (Answer: Because it is difficult and expensive to separate the elements, not because they are rare [p136].)
+- Range of screen unsharpness? (Answer: 0.15 mm high definition to 0.45 mm high speed [p137].)
+- Define quantum mottle. (Answer: Density variation from the random, uneven number of X-ray photons reaching the screen [p137].)
+- When are lead screens used and how thick? (Answer: Only at 250 kV or cobalt 60; front about 0.1 mm, back 0.15 mm [p137].)
+- Which side of a duplicating film is the emulsion? (Answer: The shiny side; it must contact the radiograph [p137].)
+- Optimum film storage temperature and humidity? (Answer: 50 to 70 degrees F; 30 to 50 percent [p138].)
+
+
+---
+
+<a id='rad_r09_grids_filtration_collimation'></a>
+## Grids, Filtration, Collimation and the Film Illuminator
+**Category:** Radiology: Films and Processing | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Grid: reduces scattered radiation reaching the film; types - focused, non-focused, stationary (linear, focused, pseudo-focused, crossed), moving (Potter Bucky) (DMR Reference, p138-139).
+- Grid removes 80-90 percent of scatter; contrast improvement factor K = contrast with grid / without; K 1.5 to 3.5; grid ratio 8 to 10 preferred; 80 or more line pairs per inch hide grid lines (p140).
+- Grid roughly doubles the exposure (p140).
+- Filtration removes low energy photons: inherent plus added; aluminum for 30-120 kV; total 1.5 mm Al up to 70 kVp, 2.5 mm Al above (p141).
+- Useful X-ray energies are 35 to 55 keV; rare earth filters cut exposure by 20-80 percent more than aluminum alone but raise exposure time 50 percent (p141-142).
+- Collimation controls beam size and shape; types - diaphragm, tubular, rectangular, slit (OPG) (p143-144).
+- Film illuminator: uniform brightness, dimmer, flicker free (p144).
+
+> [!TIP]
+> **Clinical Pearl:** Every layer of beam control has a price: a grid buys contrast but doubles the exposure, an added filter buys lower skin dose but hardens the beam, and a rectangular collimator saves tissue but invites cone cutting unless a locator ring is used - so use each where the image needs it, not by habit.
+
+> [!NOTE]
+> **Layman's Intuition — Blinds, Sunglasses and a Peephole:**
+> A grid is Venetian blinds that let straight light through and stop slanting stray light; a filter is sunglasses that cut the weak rays you do not need; a collimator is a peephole that limits the beam to the size of the film.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the types, working, advantages and disadvantages of grids. Add notes on filtration and collimation.
+* **Short Notes (5 Marks each):** (a) Types of grids; (b) Grid ratio and contrast improvement factor; (c) Potter Bucky diaphragm; (d) Filtration - inherent, added, total; (e) Collimation and types of collimators; (f) Wedge filters; (g) Film illuminator.
+* **Brief Answers (2 Marks each):** (1) Define grid; (2) Grid ratio preferred; (3) Material used for filtration; (4) Total filtration at 70 kVp; (5) Which collimator is used in OPG.
+
+### Formal Verbatim Definitions *(DMR Reference)*
+> **Grids:** "These are devices which reduce the amount of scattered radiation reaching the film whilst still allowing the patterns containing the primary beams to reach the film." *(p138)*
+
+> **Grid ratio:** "The ratio of the grid thickness to the width of the radiolucent spacer is known as 'grid ratio' (Fig. 9.22)." *(p140)*
+
+> **Filtration:** "This involves removal of unwanted radiation whilst leaving the wanted radiation undiminished." *(p140)*
+
+> **Collimation:** "Collimation is the method by which one can control the size and shape of the X-ray beam." *(p143)*
+
+
+#### 2. Grids: Types, Composition and Working
+
+### Why a Grid *(DMR Reference, p138)*
+Scattered radiation causes **fog and reduces contrast**; the scattered photon has **lower energy than the primary photon**, so it is less penetrating and fogs the film (Figs 9.17, 9.18).
+
+### Types *(p138-139)*
+**A. Focused and non-focused grids. B. Stationary and moving grids.**
+
+**Stationary grids** - the grid does not move; it projects the image of its radiopaque absorbing material onto the film.
+1. **Linear grid** - lead strips strictly **parallel**; primary radiation travelling radially from the focal spot meets the grid obliquely, so the grid lines look wider and, at a sufficient distance from the beam centre, a **complete cut off of primary radiation** may occur. The central beam should lie in a plane parallel with the grid lines.
+2. **Focused grid** - lead strips **angled progressively from the centre to the edge** so interspaces point at the focal spot; direction coincides with diverging primary photons - **prevents primary cut off**.
+3. **Pseudo-focused grid (Fig. 9.19)** - the **height of the strips reduces progressively from the centre**, reducing the grid ratio from centre to edge.
+4. **Crossed grid** - two linear grids placed **mutually at right angles**, blocking even a small amount of scatter.
+
+**Moving grid (Potter Bucky grid)** - moved **sideways across the film during exposure**, **at 90 degrees to the grid lines (not moving the object)**, **blurring out the shadows of the grid strips**, giving a more uniform exposure; **does not interfere with absorption of scattered photons**.
+
+### Composition *(p139; Figs 9.20, 9.21)*
+A series of **long parallel strips of an opaque material (usually lead)** held apart by an **X-ray transparent interspace material (usually plastic)**, enclosed in a metal covering. Controlling dimensions: **width (d) of the lead strips, width (D) of the interspace, height (h) of the strips**.
+
+### Working *(p139-140)*
+The grid is placed **between the patient's head and the film**. The beam passes between the strips; **scatter, moving obliquely because of its change of direction, is mostly stopped by the lead**; primary radiation moving forward passes through the interspace and forms the pattern on the film.
+
+
+#### 3. Grid Performance: K Factor, Grid Ratio, Advantages and Disadvantages
+
+### Performance *(DMR Reference, p140)*
+* A grid usually removes **80 - 90 percent of scattered radiation**, improving contrast.
+* **Contrast improvement factor K = X-ray contrast with grid / X-ray contrast without grid.** The larger the K, the better the contrast; grids usually have **K = 1.5 to 3.5**.
+* The grid also removes **some primary radiation** (photons hitting the lead strips); only photons on the interspace are transmitted, producing thin parallel white (clear) lines called **"grid lines"** with fixed grids. Closer lines are less objectionable: **grids with 80 or more line pairs per inch** do not show objectionable lines.
+* **Grid ratio** (definition above): the **higher the ratio, the more effectively scatter is removed**; **ratios of 8 to 10 are preferred** (Fig. 9.22: grid A has a smaller ratio than grids B and C which have the same ratio).
+
+### Advantages *(p140)*
+* Scatter leaving the object is largely removed or reduced, **reducing film fog and increasing radiographic (film) contrast**.
+* Some clinicians **superimpose fine wire grids forming 1 mm squares**, visible as fine radiopaque lines, to **measure relative alveolar bone height quantitatively** - particularly useful to evaluate **osseous changes in radiographs made at different times** with a reproducible positioning technique.
+
+### Disadvantages *(p140)*
+* The exposure with a grid **approximately doubles** to compensate for the lead strips; therefore use a grid **only when improved image quality and high contrast are necessary**.
+
+
+#### 4. Filtration
+
+### Why Filter *(DMR Reference, p141)*
+Radiation from the tube contains photons of many energies. **Maximum photon energy depends only on the kilovoltage**; **minimum energy depends on the nature and thickness of the tube wall**. Low energy photons are absorbed in the superficial layers and produce unwanted effects, so they are removed by **filtration**.
+
+### Methods *(p141)*
+* **i. Inherent filtration** - the beam passes through the **glass wall of the tube, a layer of oil and the aperture window**; usually not sufficient.
+* **ii. Additional (added) filtration** - extra material placed in the beam path (Fig. 9.23: aluminum disks between the collimator and tube head seal).
+* **Total filtration = inherent filtration + added filtration.**
+
+### Requirements of Filter Material *(p141)*
+i. Discriminates against lower energy photons - attenuates principally by the **photo-electric effect** in the energy range dealt with.
+ii. **No absorption 'edge'** at an energy close to the energies of photons wanted.
+iii. Not too thin - irregularities and **pin holes** would produce unfiltered beams; **0.25 mm is the minimum acceptable thickness**.
+
+### Materials by Generating Voltage *(p141)*
+| Voltage | Material |
+| :--- | :--- |
+| **30 kV - 120 kV** | **Aluminum (most commonly used)** |
+| **100 kV - 250 kV** | Copper (with appropriate backing) |
+| **200 kV - 600 kV** | Tin (with appropriate backing) |
+| **600 kV - 2 mV** | Lead (with appropriate backing) |
+| **Above 2 mV** | None |
+
+**Recommended total filtration:** **1.5 mm of aluminum for up to 70 kVp; 2.5 mm of aluminum for all higher voltages.**
+
+### Effects of Filtration *(p141)*
+1. Removes unwanted radiation and **hardens the beam**, increasing penetrating power.
+2. With progressively thicker filters there is first a **substantial increase in quality with a substantial reduction in intensity**; there is an **optimum thickness beyond which no further hardening occurs**.
+3. Reduces unnecessary less penetrating radiation (**skin dose**) of no diagnostic value.
+
+### Rare Earth Filters *(p141-142)*
+Patient exposure may be reduced further by removing low energy photons and leaving the mid range photons. **X-ray energies most effective in producing the image are between 35 keV and 55 keV.** Materials: **samarium, erbium, yttrium, niobium, gemdolium (as printed), terbium activated gadolinium oxysulfide and thulium activated lanthanum oxybromide**. Used with aluminum they **reduce exposure by 20 - 80% more than aluminum alone**, **but exposure time increases 50%** with **decreased contrast, sharpness and resolution**.
+
+### Profile Wedge Filter and Wedge Filters *(p142-143; Figs 9.23A to C)*
+* **Profile wedge filter** reduces the density of the **soft tissue profile** (as in cephalometry): a vertical bar **wedge shaped anteroposteriorly**, **thin edge posteriorly over the bone** (absorbs less), **thick edge over the soft tissue**; usually **aluminum**; positions - in the cassette, between the patient and cassette, or **between the tube and patient (preferred, as the exposure reduction applies to the patient too)**. A strip of black paper in the cassette over one screen at the soft tissue profile is another method (Fig. 9.23A).
+* **Wedge filters (Fig. 9.23C)** are used with **megavoltage radiation and in radiotherapy** to treat from one side with more than one beam; material (aluminum, copper, brass or lead) matters little; denser materials give thinner filters.
+
+
+#### 5. Collimation and the Film Illuminator
+
+### Collimation *(DMR Reference, p143-144; Figs 9.24, 9.25)*
+Most of the beam is absorbed by the overlying tissues; some absorbed radiation is **given out in all directions (Compton effect)**, adding to film fog. The beam size and shape should be **just adequate to irradiate the required area** - achieved by a **radiopaque barrier containing an aperture** in the beam path; it **reduces patient exposure and improves film image quality**.
+
+### Types of Collimators *(p143-144)*
+They may be **fixed or adjustable type**:
+1. **Diaphragm collimator** - thick plate of radiopaque material (usually lead) with an aperture, placed over the port in the X-ray head; aperture size and shape as required (Fig. 9.25A: round).
+2. **Tubular collimator** - a tube lined with or made of radiopaque material. **Combination of tubular and diaphragm** collimators reduces the **penumbra at the periphery of the image**: **the longer the tube, the smaller the penumbra**.
+3. **Rectangular collimator** - limits the beam to a size **just larger than the film** (Fig. 9.25B); can be incorporated in a film holding device.
+4. **Slit collimator** - used in **OPG machines**.
+
+### Film Illuminator (Fig. 9.26) *(p144)*
+Needed for proper viewing and interpretation: **uniform brightness and luminance, with a dimmer** so intensity can be adjusted for different film densities and reading room lighting; **flicker free** to prevent eye strain.
+
+
+#### 6. High-Yield Viva Pearls & Must-Draw
+
+* **Grid removes 80-90 percent scatter; K 1.5-3.5; ratio 8-10; 80 line pairs per inch; doubles exposure** (p140).
+* **Linear, focused, pseudo-focused (height falls), crossed (two linear at right angles); Potter Bucky moves at 90 degrees to the strips** (p138-139).
+* **Inherent filtration = glass wall, oil, aperture window** (p141).
+* **Aluminum 30-120 kV; copper 100-250; tin 200-600; lead 600 kV-2 mV; none above 2 mV** (p141).
+* **Total filtration 1.5 mm Al to 70 kVp; 2.5 mm Al above; minimum thickness 0.25 mm** (p141).
+* **Useful energies 35-55 keV** (p141).
+* **Rare earth filters: 20-80 percent less exposure but 50 percent more time** (p141-142).
+* **Collimators: diaphragm, tubular, rectangular, slit (OPG); longer tube = smaller penumbra** (p143-144).
+
+**Must-draw:** a grid cross section showing lead strips of width d, interspace D and height h with a primary ray passing through and a scattered ray stopped; beside it the aluminum filter placed between the tube head seal and the collimator. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Types of Stationary Grids (DMR p138-139)
+
+| Grid | Arrangement of lead strips | Effect |
+| --- | --- | --- |
+| Linear | Strictly parallel | Primary cut off at the periphery; central beam parallel to grid lines |
+| Focused | Angled progressively centre to edge; interspaces point at the focal spot | Prevents primary cut off |
+| Pseudo-focused | Height reduced progressively from the centre | Grid ratio falls from centre to edge |
+| Crossed | Two linear grids at right angles | Blocks even a small amount of scatter |
+
+
+##### Filter Materials and Voltage Range (DMR p141)
+
+| Voltage | Material |
+| --- | --- |
+| 30 - 120 kV | Aluminum (most commonly used) |
+| 100 - 250 kV | Copper with backing |
+| 200 - 600 kV | Tin with backing |
+| 600 kV - 2 mV | Lead with backing |
+| Above 2 mV | None |
+
+
+##### Types of Collimators (DMR p143-144)
+
+| Collimator | Description | Use |
+| --- | --- | --- |
+| Diaphragm | Lead plate with an aperture over the tube port | Fixed or adjustable round or other shape |
+| Tubular | Tube lined with radiopaque material | Longer tube = smaller penumbra |
+| Rectangular | Just larger than the film size | Periapical film; can be built into a holder |
+| Slit | Narrow slit | OPG machines |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Grid cross section (lead strips width d, interspace D, height h) stopping scattered rays while primary rays pass, and an aluminum disk filter between the tube head seal and the collimator.
+
+
+### High-Yield Viva Voce Pearls
+- Define grid. (Answer: A device that reduces scattered radiation reaching the film while letting the primary beam pattern through [p138].)
+- Why does scatter fog the film? (Answer: The scattered photon has lower energy, is less penetrating and causes fog [p138].)
+- Classify grids. (Answer: Focused and non-focused; stationary and moving [p138].)
+- What is a focused grid? (Answer: Lead strips angled from centre to edge so interspaces point at the focal spot [p139].)
+- What is a pseudo-focused grid? (Answer: Strip height reduced progressively from the centre, reducing grid ratio [p139].)
+- What is a crossed grid? (Answer: Two linear grids at right angles [p139].)
+- What is the Potter Bucky grid? (Answer: A grid moved sideways across the film at 90 degrees to the lines during exposure to blur the grid lines [p139].)
+- How much scatter does a grid remove and what is K? (Answer: 80-90 percent; K is the contrast improvement factor, 1.5 to 3.5 [p140].)
+- Define grid ratio and the preferred value. (Answer: Ratio of grid thickness to the width of the radiolucent spacer; 8 to 10 [p140].)
+- How does a grid affect exposure? (Answer: It approximately doubles it [p140].)
+- What is inherent filtration? (Answer: Filtration by the tube glass wall, oil layer and aperture window [p141].)
+- What is total filtration? (Answer: Inherent plus added filtration [p141].)
+- Which material is used at 30-120 kV? (Answer: Aluminum [p141].)
+- What total filtration is recommended? (Answer: 1.5 mm Al up to 70 kVp; 2.5 mm Al above [p141].)
+- What is the minimum acceptable filter thickness? (Answer: 0.25 mm [p141].)
+- Which X-ray energies are most effective for the image? (Answer: 35 to 55 keV [p141].)
+- What are the advantages and drawbacks of rare earth filters? (Answer: 20-80 percent more exposure reduction than aluminum alone, but 50 percent longer exposure time with less contrast, sharpness and resolution [p141-142].)
+- Where is the profile wedge filter best placed? (Answer: Between the tube and the patient, as that also reduces patient exposure [p142].)
+- Define collimation and name the collimators. (Answer: Control of beam size and shape; diaphragm, tubular, rectangular and slit [p143-144].)
+- Which collimator is used in OPG machines? (Answer: Slit collimator [p144].)
+- What are the requirements of a film illuminator? (Answer: Uniform brightness and luminance, a dimmer, flicker free [p144].)
+
+
+---
+
+<a id='rad_r10_latent_image_chemistry'></a>
+## Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying
+**Category:** Radiology: Films and Processing | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
+
+### High-Yield Key Points
+- Processing = series of darkroom operations converting the invisible latent image into a visible permanent image (DMR Reference, p145).
+- Latent image sites (sulphur compounds and iodide irregularities) trap electrons; interstitial silver ions neutralize the site and deposit metallic silver (p145-146).
+- Developer reduces exposed silver halide to black metallic silver; unexposed crystals reduced by prolonged contact give chemical fog (p146).
+- Developer: reducing agents (hydroquinone, metol/elon, phenidone), preservative sodium sulphite, activator carbonate, restrainer potassium bromide, hardener glutaraldehyde, fungicide, buffer, water (p147-148).
+- Fixer: clearing agent (ammonium or sodium thiosulphate), preservative sodium sulphite, acidifier acetic acid (pH 4 to 4.5), hardener (aluminum chloride, sulphate or potassium alum), water (p148-149).
+- Rinse 30 seconds; fix at least twice the developing time; fixer exhausted when clearing time doubles; wash efficiency falls below 60 degrees F; wash less than 30 minutes (p146, p149).
+- Developer replenisher: 8 ounces per gallon daily for about 30 periapical or 5 panoramic films (p148).
+
+> [!TIP]
+> **Clinical Pearl:** Hydroquinone gives contrast but sleeps in the cold; metol gives the greys and detail and is not bothered by temperature - that is why a cold developer gives a flat grey film and why you combine both at 68 degrees F (20 degrees C).
+
+> [!NOTE]
+> **Layman's Intuition — Invisible Ink and a Developer:**
+> Exposure writes the picture in invisible ink (the latent image); the developer is the reagent that turns the written crystals black, the fixer washes away the unwritten ones, and the washing removes the chemicals so the picture does not stain with age.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the formation of the latent image and the chemistry of the developer and fixer solutions.
+* **Short Notes (5 Marks each):** (a) Latent image; (b) Constituents of the developing solution; (c) Constituents of the fixing solution; (d) Role of hydroquinone and metol; (e) Developer replenishment; (f) Rinsing and washing of films.
+* **Brief Answers (2 Marks each):** (1) Role of potassium bromide; (2) Role of acetic acid in the fixer; (3) Role of sodium sulphite; (4) What is selective reduction; (5) When is the fixer exhausted.
+
+### Formal Verbatim Definitions *(DMR Reference)*
+> **Processing:** "Processing is a collective title given to a series of operations carried out in the dark room, which effect chemical changes in the exposed radiographic film, making the invisible latent image, contained in the sensitized film emulsion into a visible, permanent radiographic image." *(p145)*
+
+> **Latent image:** "When this film is exposed to the information carrying beam of photons exiting an object, the photosensitive silver halide crystals in the film emulsion interact with these photons and are chemically changed. These chemically altered crystals are said to constitute the latent (invisible) image of the film." *(p145)*
+
+> **Reduction:** "During processing a chemical reaction occurs, and the halide portion of the exposed, energized silver halide crystal is removed chemically, this is referred to as reduction. Reduction of the silver halide crystals results in precipitated metallic silver." *(p146)*
+
+> **Selective reduction:** "Selective reduction refers to the reduction of the energized, exposed silver halide crystals into black metallic silver, while the unenergized, unexposed silver halide crystals are removed from the film." *(p146)*
+
+
+#### 2. Formation of the Latent Image
+
+### Mechanism *(DMR Reference, p145-146; Figs 10.1A to D)*
+The emulsion = **silver bromide and silver iodide crystals precipitated in gelatin**, layered on a thin transparent base. The crystals are **imperfect**:
+1. **Interstitial silver ions** - free ions in the spaces between the crystalline lattice.
+2. **Physical distortion** of the regular rectangular array of silver and bromide ions because **iodine atoms occupy some bromide sites**.
+3. **Chemical sensitization by sulphur compounds**, which cause physical irregularities in the crystal produced by iodide ions - called **latent image sites**.
+
+**Function of latent image sites:** begin the process of image formation by **trapping the electrons** generated when the emulsion is irradiated.
+
+**Sequence:**
+1. X-ray photons release electrons, **usually from bromide ions** (by Compton and photoelectric interactions); the bromide is converted to a **bromine atom** by loss of an electron (the **recoil electron**).
+2. The recoil electron has enough kinetic energy to move in the crystal and strike the image site, **imparting a negative charge** to that region.
+3. The free **positively charged interstitial silver ions are attracted** to the negative site and **neutralize it, depositing an atom of metallic silver**.
+4. After exposure, the **aggregate of silver atoms at the latent image sites is the latent image**. The metallic silver at each site **catalyses the development** of the halide crystal in which it formed and renders it sensitive to development.
+
+Fig. 10.1: A - distribution of silver halide grains, gray areas = latent image; B - partial development begins to produce metallic silver (black) in exposed grains; C - development complete; D - unexposed silver grains removed by fixation.
+
+**Primary action of the processing solutions:** convert crystals with latent images into **black metallic silver grains** and **remove the unexposed silver bromide crystals** *(p146)*.
+
+
+#### 3. The Processing Sequence: Develop, Rinse, Fix, Wash, Dry, Mount
+
+### Steps *(DMR Reference, p146-147)*
+| Step | What happens | Key points |
+| :--- | :--- | :--- |
+| **1. Developer** | Reduces exposed silver halide to **metallic silver (black areas)**; unexposed halide virtually unaffected | Specific **time and temperature**; the developer distinguishes exposed from unexposed crystals. **Prolonged contact reduces unexposed crystals too - chemical fog, not a dark radiograph** |
+| **2. Rinse** | Water rinse removes remaining developer | Emulsion swells and is saturated with developer; rinse **30 seconds with continuous gentle agitation**; dilutes developer, slows development, **removes the alkali activator preventing neutralization of the acid fixer**; **manual method only, not used in automatic processing** |
+| **3. Fixer** | Removes **unexposed silver halide crystals**, creating **white or clear areas**; **black metallic silver is not removed** | Undeveloped silver bromide gives a dense opalescent appearance and darkens slowly if exposed to light. **Second function: harden and shrink the emulsion** |
+| **4. Wash** | Removes traces of chemicals | **Efficiency declines rapidly below 60 degrees F**; **warm water must not be used** (softens emulsion); residual silver compound or thiosulfate discolors - **brown silver sulphide** (yellow stains or white deposits), most apparent in radiopaque areas; **avoid washing longer than 30 minutes** |
+| **5. Drying** | Cabinet or hung in a well ventilated dust free room | Do not touch or splash wet emulsion - spots cannot be removed |
+| **6. Hanger care** | Clean in running water; **periodically soak overnight in acetic acid and scrub in warm soapy water**; clean and dry before reloading | |
+| **7. Mounting** | Preserves the radiograph as part of the patient's record; inscribe **name and date**; **convex side of the dot placed towards the viewer** | |
+
+### Image Formation on the Film *(p147)*
+* **Radiolucent structures** allow more X-rays to reach the film, exposing more silver halide, giving **more metallic silver - the film appears black (radiolucent)**.
+* **Radiopaque structures** limit the rays reaching the film; unexposed silver halide is removed in processing, **no metallic silver deposit - the film appears white (radiopaque)**.
+
+### Forms of Solutions *(p147)*
+Powder; ready to use liquid; liquid concentrate. Solutions: **developer** and **fixing** solution.
+
+
+#### 4. Developer Solution Constituents
+
+### a. Developer *(DMR Reference, p147-148)*
+| Constituent | Agent | Function |
+| :--- | :--- | :--- |
+| **i. Reducing agents** | **Hydroquinone (paradihydroxy benzene)** - benzene derivative | Produces **high contrast**; **relatively inactive in low temperatures** |
+| | **Metol or elon (mono methyl-para amine phenol sulphate)** - by-product of aniline dyes | Develops **shadow areas, shades of gray and detail**; **does not produce high contrast**; **less sensitive to temperature changes**. **Together, hydroquinone and metol give adequate contrast and detail at 68 degrees F or 20 degrees C** |
+| | **Metol phenidone (1-phenyl-3-pyrazolidone)** | **First electron donor** converting silver ions to metallic silver at the latent image site; hydroquinone re-reduces the oxidized phenidone to its active state; efficient activator for hydroquinone at very low concentration, works at lower alkalinity, longer keeping properties, **less likely to cause dermatitis**; needs a special restrainer; **used in automatic processing** |
+| **ii. Preservative** | **Sodium sulphite** | Inhibits the developing agent combining with dissolved oxygen in water or air; keeps the solution usable for several weeks; oxidation forms coloured substances that stain the film and add fog |
+| **iii. Activator (accelerator)** | **Potassium carbonate or sodium carbonate** | Provides and maintains the alkalinity the developing agent needs; **low alkalinity slows development; excessive alkalinity causes rapid reduction even of unexposed crystals (fog)** and may soften the gelatin, which may swell, **blister or frill**; makes the solution 'soapy'. **Sodium hydroxide with sodium carbonate** may give higher contrast |
+| **iv. Restrainer** | **Potassium bromide or benzotriazole** | Slows the reduction action, **greatest retarding effect on unexposed crystals**; prevents excessive fogging and **increases contrast** |
+| **v. Hardener** | **Glutaraldehyde** | Added especially in **automatic processing** to prevent the emulsion softening and sticking to the rollers |
+| **vi. Fungicide** | | Prevents bacterial growth |
+| **vii. Buffer** | | Maintains the pH (printed as "+ 7") |
+| **viii. Solvent** | **Water** | Solvent and reaction medium; normal supply usually satisfactory, but **high calcium may precipitate** and metallic impurities or hydrogen sulphide cause trouble - **distilled water** avoids this |
+
+* In **automatic processing, sulphate compounds** are added to the developer to minimize emulsion swelling so rollers transport films uniformly *(p148)*.
+* **Make up per the manufacturer's instructions; tank covered; keep at 68 degrees F** or the manufacturer's temperature. **Cold developer** - slow, unduly long development. **Too warm** - rapid image, short time, **uneven development and excessive fog**; at very high temperatures the emulsion may be excessively softened *(p148)*.
+
+### Developer Replenisher *(p148)*
+Phenidone and hydroquinone are consumed; bromide ions and by-products are released; developer is inactivated by oxygen - a **'seasoned' solution** in which film speed and contrast stabilize. Replenish **each morning** (manual and automatic): **8 ounces of fresh developer (replenisher) per gallon of developing solution if about 30 periapical films or 5 panoramic films are developed per day**; some used solution may need removing to make room.
+
+
+#### 5. Fixing Solution Constituents and Reduction
+
+### b. Fixing Solution *(DMR Reference, p148-149)*
+| Constituent | Agent | Function |
+| :--- | :--- | :--- |
+| **i. Clearing agent** | **Ammonium thiosulphate or sodium thiosulphate (hypo)** | One of the few substances that remove silver bromide without adverse effect on the film; converts undeveloped silver bromide into a **soluble substance washed out of the film** |
+| **ii. Preservative** | **Sodium sulphite** | Prevents oxidation of the clearing agent (unstable in acid); **binds coloured oxidized developer carried over**, preventing film stain |
+| **iii. Acidifier** | **Acetic acid** (buffer system **pH 4 to 4.5**) | Keeps fixer pH constant; acid pH promotes diffusion of thiosulphate into the emulsion and of **silver thiosulphate complex out of it**; **neutralizes carried-over developer**, blocking further development of unexposed crystals in the fixer |
+| **iv. Hardener** | **Aluminum chloride, aluminum sulphate or potassium alum** | Form complexes with the gelatin during fixing, preventing further damage in handling; **reduce emulsion swelling during the final wash**, limit water absorption and **shorten drying time** |
+| **v. Solvent** | Water | |
+
+* Make up per the manufacturer's instructions; use at about **68 degrees F (20 degrees C)**. To **clear completely films remain in the fixer at least twice the time they were in the developer**; clearing time depends on the film type and fixer activity. **When the clearing time has doubled, the fixer is exhausted** and replaced *(p149)*.
+* Do not switch on the light until the film has been in the fixer about **30 seconds** (development has stopped). **No film is exhibited for general viewing until thoroughly fixed** *(p149)*.
+
+### Reduction *(p149)*
+An overexposed or grossly overdeveloped film is too dark. A **photographic reducer** contains an oxidizing agent, **potassium ferricyanide**, which oxidizes silver to **silver ferrocyanide**, dissolved by **sodium thiosulphate**. **Farmer's reducer** - two solutions:
+* **Solution A:** potassium ferricyanide **75 grams**; water to make **1000 ml**.
+* **Solution B:** sodium thiosulphate crystals **240 grams**; water to make **1000 ml**.
+* **Method:** take **1 part of A, 4 parts of B, add 27 parts of water**; immerse the radiograph and watch carefully; when sufficiently reduced, **wash in running water for 30 minutes**. Work in **weak artificial light**; **mix A and B just prior to use**.
+
+
+#### 6. High-Yield Viva Pearls & Must-Draw
+
+* **Latent image sites = sulphur compounds + iodide irregularities; trap electrons; interstitial silver ions neutralize** (p145-146).
+* **Developer reduces exposed halide to silver; fixer removes unexposed halide** (p146).
+* **Rinse 30 seconds; wash efficiency falls under 60 degrees F; wash not over 30 minutes** (p146).
+* **Hydroquinone = contrast, temperature sensitive; metol = detail, temperature insensitive; together 68 degrees F** (p147).
+* **Sodium sulphite preservative; carbonate activator; potassium bromide restrainer; glutaraldehyde hardener** (p147-148).
+* **Replenisher: 8 oz per gallon for 30 periapical or 5 panoramic films** (p148).
+* **Fixer: thiosulphate clearing agent; acetic acid pH 4-4.5; alum hardener; fix twice the development time; exhausted when clearing time doubles** (p148-149).
+* **Farmer's reducer: A 75 g, B 240 g; 1:4:27** (p149).
+
+**Must-draw:** four silver halide grain panels - exposed grain with latent image site, after development (black silver), after fixation (unexposed grains removed) - mirroring Fig. 10.1A to D, plus a labelled list of developer and fixer constituents. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Developer versus Fixer Constituents (DMR p147-149)
+
+| Role | Developer | Fixer |
+| --- | --- | --- |
+| Main agent | Hydroquinone, metol (elon), phenidone (reducing agents) | Ammonium or sodium thiosulphate (clearing agent) |
+| Preservative | Sodium sulphite | Sodium sulphite |
+| pH control | Activator - potassium or sodium carbonate (alkaline) | Acidifier - acetic acid (pH 4 to 4.5) |
+| Other | Restrainer: potassium bromide or benzotriazole | Hardener: aluminum chloride or sulphate, potassium alum |
+| Hardener role | Glutaraldehyde (automatic processing) | Shrinks and hardens the gelatin, shortens drying |
+
+
+##### Hydroquinone versus Metol (DMR p147)
+
+| Feature | Hydroquinone | Metol (elon) |
+| --- | --- | --- |
+| Effect | High contrast | Shadow areas, shades of gray, detail; not high contrast |
+| Temperature | Relatively inactive at low temperature | Less sensitive to temperature |
+| Chemical | Paradihydroxy benzene | Mono methyl-para amine phenol sulphate |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Silver halide grain sequence (latent image site, development, fixation) after Fig. 10.1A to D, with the developer and fixer constituents listed.
+
+
+### High-Yield Viva Voce Pearls
+- Define processing. (Answer: Darkroom operations converting the invisible latent image into a visible permanent radiographic image [p145].)
+- What is the latent image? (Answer: Chemically altered silver halide crystals from photon interaction; aggregate of silver atoms at latent image sites [p145-146].)
+- What are latent image sites? (Answer: Irregularities created by sulphur compounds and iodide ions that trap electrons [p145].)
+- What neutralizes the image site? (Answer: Interstitial silver ions, depositing metallic silver [p146].)
+- What is selective reduction? (Answer: Exposed halide reduced to metallic silver while unexposed halide is removed [p146].)
+- What happens if developer acts on unexposed crystals? (Answer: Chemical fog, not a dark radiograph [p146].)
+- Why is the film rinsed after developing? (Answer: Dilutes developer, slows development, removes alkali activator, preventing fixer neutralization; 30 seconds [p146].)
+- What does the fixer do? (Answer: Removes unexposed silver halide to give clear areas, and hardens and shrinks the emulsion [p146].)
+- What temperature affects washing efficiency? (Answer: Below 60 degrees F it declines rapidly; warm water softens emulsion; wash under 30 minutes [p146].)
+- What causes brown stains from poor washing? (Answer: Thiosulphate reacting with silver to form brown silver sulphide [p146].)
+- Role of hydroquinone and metol? (Answer: Hydroquinone gives contrast; metol gives gray shades and detail; together at 68 degrees F [p147].)
+- Role of phenidone? (Answer: First electron donor, used in automatic processing, less dermatitis [p147].)
+- Role of sodium sulphite, carbonate, potassium bromide and glutaraldehyde? (Answer: Preservative, activator, restrainer, hardener [p147-148].)
+- Replenishment rate? (Answer: 8 ounces per gallon each morning for about 30 periapical or 5 panoramic films per day [p148].)
+- Constituents of the fixer? (Answer: Thiosulphate, sodium sulphite, acetic acid, aluminum hardener, water [p148-149].)
+- pH of the fixer buffer? (Answer: 4 to 4.5 [p148].)
+- When is the fixer exhausted? (Answer: When the clearing time has doubled [p149].)
+- Composition of Farmer's reducer? (Answer: A - potassium ferricyanide 75 g in 1000 ml; B - sodium thiosulphate 240 g in 1000 ml; 1 part A, 4 parts B, 27 parts water [p149].)
+
+
+---
+
+<a id='rad_r10_darkroom_equipment'></a>
+## The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment
+**Category:** Radiology: Films and Processing | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Darkroom: as small as 3 x 3 feet for one dentist, 16 to 20 square feet for a group practice or institution; temperature 70 degrees F, humidity 50 to 70 percent (DMR Reference, p149-150).
+- No fluorescent lights (after glow); safe light low intensity, orange-red, three zones - dimmest (loading), medium (develop and fix), bright (wash and dry) (p150-151).
+- Safe light filters: Moralite (not for screen films), Wratten Series 6B, Red GBX-2; bulb 7.5 to 15 watts; 4 feet above the work area; film handling under safe light about 5 minutes (p151).
+- Coin or penny test checks safe light fog; light leak check by looking round doors and windows in the dark (p151-152).
+- Manual processing tank: master tank (8 x 10 inch) with developer on the left and fixer on the right in insert tanks of one gallon; stainless steel ISI type 316 with 23 percent molybdenum preferred (p152).
+- Thermometer, timer, drying racks, stirring rod, plastic apron; never soldered tanks (chemical fog) (p152-153).
+
+> [!TIP]
+> **Clinical Pearl:** A safe light is only safe for a few minutes: the penny test - a coin on an unwrapped film for about 5 minutes under your normal safe light - tells you in one film whether the filter, bulb and distance you use are fogging your work.
+
+> [!NOTE]
+> **Layman's Intuition — A Photographer's Darkroom With a Red Lamp:**
+> The red lamp works because film barely sees red, but even a red lamp fogs film if it is too bright, too close or left on too long - the coin test is simply leaving a coin on a film and seeing whether its shadow appears.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions, Definitions & Terminology
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the requirements and layout of a darkroom, the safe light, and the equipment for manual processing.
+* **Short Notes (5 Marks each):** (a) Safe light and its filters; (b) Coin or penny test; (c) Master tank and insert tanks; (d) Darkroom illumination; (e) Darkroom size and ventilation; (f) Equipment of manual processing.
+* **Brief Answers (2 Marks each):** (1) Wattage and distance of a safe light; (2) Filters used in a safe light; (3) Material preferred for the tanks; (4) Why fluorescent lights are not used in the darkroom; (5) Which films cannot use a Moralite filter.
+
+### Formal Text *(DMR Reference)*
+> **Darkroom function:** "The primary function of the darkroom is to provide a completely darkened environment where the X-ray film can be handled and processed to produce a diagnostic image in an efficient, precise and standardized procedure." *(p149)*
+
+> **Manual processing:** "Manual processing (also known as Hand or Tank processing). This is the simplest and most efficient procedure for developing with accurate control." *(p152)*
+
+
+#### 2. Darkroom Layout, Size and Environment
+
+### General Layout (Fig. 10.2) *(DMR Reference, p149-150)*
+* Every piece of equipment must be in a **specific place** because processing is done in near total darkness.
+* **Size:** as small as **3 feet x 3 feet** for an individual dentist, or **16 to 20 square feet** for a group practice or institution - varies with the **volume of radiographs processed, number of persons, type of equipment (tanks or automatic processor) and space for duplication and storage**.
+* **Work space:** an adequate **counter area where films are unwrapped**, **absolutely clean, dry and free of chemicals, water, dust and debris**, ideally **at least three feet away from the processing tank**.
+* **Storage space** for solutions, cassettes and supplies. In busy hospitals, **built in hatches** in the walls pass cassettes to and from the operating rooms.
+* **Ventilation:** well ventilated; **air conditioner recommended**; windows and doors left open in non-working hours. **Fumes from the solutions may damage unexposed film emulsion, causing fog.**
+* **Temperature 70 degrees F; humidity 50 to 70 percent** recommended.
+* **Plumbing:** **hot and cold running water with mixing valves** to adjust the tank water temperature; a **utility sink** is useful.
+* Other requirements: **waste basket** for film wrappings and an **X-ray view box**.
+* Fig. 10.2 labels: darkroom lamp, electric fan, rack for drying films, storage rack for intraoral hangers, bulletin board, exposure and processing chart, drip pan, shelf, timer, utility safe lamp, goose neck faucet, loading area, processing area, splash board, hot and cold water valves, 8 x 10 dental processing tank, utility sink, supply cabinet.
+
+
+#### 3. Illumination and the Safe Light
+
+### Illumination *(DMR Reference, p150)*
+* The room must be **completely dark - light tight or light proof**: exclusion of all external light; a **light tight door** (or a lock to prevent accidental opening).
+* **Fluorescent lights are not used** - a short **after glow** may fog the first few films opened after the light is switched off.
+* **White light** is used when cleaning tanks and preparing solutions; **safe light** during film handling.
+
+### Safe Light Illumination (Figs 10.3A, B) *(p150-151)*
+a. **Low intensity, relatively long wavelength (orange-red)** that does not rapidly affect open film but allows enough seeing.
+b. **Films are sensitive to light until after fixation.**
+c. Three zones of illumination: **i. Dimmest zone** - cassettes loaded and intraoral films opened; **ii. Medium zone** - films developed and fixed; **iii. Bright zone** - films washed and placed in the drier. Achieved by **one safe light above the working area and another on the wall behind the processing tanks**.
+
+**Excess safe light exposure causes fog. Three factors** *(p151)*:
+| Factor | Details |
+| :--- | :--- |
+| **i. Type of filter** | X-ray film is most sensitive in the **blue-green** region and less sensitive to yellow and red, so **amber or red filters** are safe. Filters: **Moralite filter (cannot be used for screen films)**; **Wratten Series 6B**; **Red GBX-2** |
+| **ii. Intensity of illumination** | **Wattage 7 1/2 to 15 watts; distance of the safe light above the work area 4 feet.** Intensity follows the **inverse square law**, so correct intensity is obtained by adjusting distance, wattage or both |
+| **iii. Time of exposure** | More exposure = more fogging; handling under a safe light should be **limited to about 5 minutes** before the emulsion shows some sensitivity |
+
+Fig. 10.3: safe light with a **GBX-2 filter and 15 watt bulb**; wall or ceiling mounted, **at least 4 feet** from the work surface.
+
+
+#### 4. Tests for Checking Unsafe Illumination
+
+### Causes of Fogging *(DMR Reference, p151)*
+i. Use of **inappropriate safe light filters**; ii. **excessive exposure** to safe light filters; iii. **stray light**.
+
+### a. Coin Test / Penny Test (Figs 10.4A, B) *(p151-152)*
+* Shut all lights and **put on the safe lights**.
+* Open a film packet and place the **base film** in the area where films are usually unwrapped (Fig. 10.4: a penny is left on the exposed duplicate film from a double film pack).
+* Place a **coin on the film** for about the time needed to unwrap and mount a full mouth set - **usually 5 minutes**.
+* **Develop the test film as usual.**
+* **Inference:** if the **image of the coin can be seen** on the resultant film, the room is **not light safe for the particular film tested**.
+
+### b. Light Leak Check *(p152)*
+Shut the door and **switch off all lights**; after a few minutes' dark adaptation, **carefully view all areas, such as the periphery of doors and windows**, for any outside light seen inside.
+
+
+#### 5. Processing Equipment for Manual Processing
+
+### Manual (Hand or Tank) Processing Equipment *(DMR Reference, p152-153)*
+The tank has **two parts (Fig. 10.5)**:
+**i. Master tank - size 8 x 10 inch.** A **heater jacket** holding the insert tanks; large enough to leave space **between the two insert tanks for rinsing and washing**; maintains developer and fixer temperature; an **overflow pipe** controls the water level. **Cover** (a) reduces oxidation, (b) protects the film from accidental light, (c) minimizes evaporation, (d) prevents dust contamination. **Running cold and hot water; ideal temperature 70 degrees F.**
+
+**ii. Insert tanks** - removable containers for individual solutions. **Developer in the insert tank on the left side; fixer on the right.** Capacity **one gallon** of developer or fixer.
+
+**Materials for all three tanks:** 1. **Stainless steel (ISI type 316 SS with 23% Molybdenum) - preferred**: does not react with solutions, adapts rapidly to master tank temperature changes, easy to clean. 2. Enamel. 3. Earthenware. 4. Hard rubber. **Do not use soldered tanks or containers - reaction of the solution with solder metals can cause chemical fogging.**
+
+| Item | Details |
+| :--- | :--- |
+| **Thermometer (Fig. 10.6)** | Checks and maintains the temperature of developing, fixing and washing solutions; clipped to the tank side or free floating |
+| **Timer** | Controls the time of development and fixation |
+| **Drying racks** | Wet films are damaged by scratching and abrasion; dry in a dust free environment - a rack above a **drip tray**, an **electric fan** to speed drying, or a **cabinet dryer using moderately dry air** |
+| **Stirring rod or paddle** | Agitates developer and fixer before developing to mix chemicals and equalize temperature; plastic or glass; separate paddle for each solution |
+| **Plastic apron** | Protects clothing while processing and mixing chemicals |
+| **Film hangers (Fig. 10.7)** | Hold films during processing |
+
+
+#### 6. High-Yield Viva Pearls & Must-Draw
+
+* **Size 3 x 3 feet to 16-20 square feet; 70 degrees F; 50-70 percent humidity** (p149-150).
+* **No fluorescent lights - after glow** (p150).
+* **Safe light: orange-red; filters Moralite (not screen films), Wratten 6B, GBX-2; 7 1/2-15 W; 4 feet; about 5 minutes** (p150-151).
+* **Three zones: dimmest (load), medium (develop, fix), bright (wash, dry)** (p150-151).
+* **Penny test: coin on film for 5 minutes - image of the coin = unsafe** (p151-152).
+* **Master tank 8 x 10 inch; developer left, fixer right; one gallon insert tanks** (p152).
+* **Stainless steel type 316 with 23 percent molybdenum; no soldered tanks** (p152).
+
+**Must-draw:** plan of the darkroom with the loading area, processing area (master tank with developer left and fixer right), wash and drying area, safe lights at 4 feet and the bright, medium and dimmest zones. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Safe Light Filters (DMR p151)
+
+| Filter | Note |
+| --- | --- |
+| Moralite | Cannot be used for screen films |
+| Wratten Series 6B | Used for screen films (p117) |
+| Red GBX-2 | Used with a 15 watt bulb (Fig. 10.3) |
+
+
+##### Three Darkroom Illumination Zones (DMR p150-151)
+
+| Zone | Activity |
+| --- | --- |
+| Dimmest | Cassettes loaded and intraoral films opened |
+| Medium | Films developed and fixed |
+| Bright | Films washed and placed in the drier |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Darkroom plan: loading area, processing area with the master tank (developer left, fixer right), wash and drying area, with safe lights at 4 feet and the three illumination zones marked.
+
+
+### High-Yield Viva Voce Pearls
+- State the function of the darkroom. (Answer: A completely darkened environment where film is handled and processed to a diagnostic image in an efficient, precise, standardized way [p149].)
+- Size of a dental darkroom? (Answer: As small as 3 x 3 feet for one dentist; 16-20 square feet for a group or institution [p149].)
+- Ideal darkroom temperature and humidity? (Answer: 70 degrees F; 50 to 70 percent [p150].)
+- Why are fluorescent lights not used? (Answer: Their after glow may fog the first films opened [p150].)
+- What are the characteristics of a safe light? (Answer: Low intensity, long wavelength orange-red [p150].)
+- Name the three illumination zones. (Answer: Dimmest - loading; medium - developing and fixing; bright - washing and drying [p150-151].)
+- Filters used in safe lights? (Answer: Moralite (not for screen films), Wratten Series 6B, Red GBX-2 [p151].)
+- Bulb wattage and distance of a safe light? (Answer: 7 1/2 to 15 watts; 4 feet [p151].)
+- Maximum time of film handling under a safe light? (Answer: About 5 minutes [p151].)
+- Describe the penny test. (Answer: Coin left on an unwrapped film for about 5 minutes under the safe light; develop - coin image means not light safe [p151-152].)
+- How is a light leak checked? (Answer: Switch off all lights, adapt, and inspect door and window peripheries [p152].)
+- What are the master tank and insert tanks? (Answer: Master tank - 8 x 10 inch heater jacket with running water; insert tanks - one gallon removable developer and fixer containers [p152].)
+- Which side is the developer insert tank? (Answer: Left; fixer on the right [p152].)
+- Preferred tank material? (Answer: Stainless steel ISI type 316 with 23 percent molybdenum [p152].)
+- Why are soldered tanks avoided? (Answer: Solder metals react with the solution causing chemical fog [p152].)
+- Name the accessories of manual processing. (Answer: Thermometer, timer, drying racks, stirring rod or paddle, plastic apron, hangers [p152-153].)
+
+
+---
+
+<a id='rad_r10_manual_processing_methods'></a>
+## Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification
+**Category:** Radiology: Films and Processing | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Methods: manual (time temperature, visual, rapid), automatic, monobath, day light, digitized, self developing (DMR Reference, p153).
+- Time temperature method: best for mass processing; developer optimum 68 to 70 degrees F; Table 10.1 gives times at 65 to 80 degrees F (p153-154).
+- Develop: gentle agitation, no film touching, no further agitation; rinse 20-30 seconds; fix about double the development time agitating 5 of every 30 seconds (p154).
+- Wash running water at least 10 minutes; Table 10.1 wash 20 minutes; dry; heated cabinet not above 120 degrees F (p154).
+- Tank cleaning with 1.5 ounces HCl in 128 ounces water; developer exhausted by oxidation, hydroquinone depletion, bromide build up; fixer by silver thiosulphate and halide build up (p155).
+- Reference film method: double film packet on the first patient after fresh solutions; fixer changed when developer changed (p155).
+- Visual method; rapid processing in about 15 seconds - then fix 4 minutes, wash 10 minutes (p155).
+- Intensification (In-4 chromium, In-5 silver, copper iodide, XR-10, line toner) for light films, 3 to 8 minutes; Farmer's reducer for dark films (p149).
+
+> [!TIP]
+> **Clinical Pearl:** Process by time and temperature, not by eye: with the developer at a known temperature the time is fixed, so any change in density or contrast on the next film is telling you about exposure - not about processing - which is exactly the error you want to find.
+
+> [!NOTE]
+> **Layman's Intuition — Baking by the Clock:**
+> Time temperature processing is baking by the recipe: a fixed temperature and a fixed time, never opening the oven door - so if the cake comes out wrong, you know the batter (the exposure) was at fault, not the oven.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the time temperature method of manual film processing with the steps and precautions.
+* **Short Notes (5 Marks each):** (a) Time temperature method; (b) Visual method; (c) Rapid processing; (d) When should processing solutions be changed; (e) Chemical intensification of a radiograph; (f) Mounting of radiographs.
+* **Brief Answers (2 Marks each):** (1) Developing time at 68 degrees F; (2) Time in fixer relative to developer; (3) Maximum dryer temperature; (4) How do you know the solutions need changing; (5) Rapid processing development time.
+
+### Verbatim Text *(DMR Reference)*
+> **Time temperature method:** "This method is best for mass processing of radiographs, keeping all other exposure parameters standard (kVp, mAs, exposure time, etc). The films do not have to be viewed during the developing process and a large number of films can be processed at one time." *(p153)*
+
+> **Visual method:** "This manual method consists of placing the films in the developing solution and viewing them from time to time in the safe light, thus the degree of developing is at the operator's discretion." *(p155)*
+
+
+#### 2. Classification of Methods of Processing
+
+### Different Methods *(DMR Reference, p153)*
+1. **Manual method** - i. time temperature method; ii. visual method; iii. rapid processing method.
+2. **Automatic method.**
+3. **Monobath method.**
+4. **Day light method.**
+5. **Digitized processing method.**
+6. **Self developing films.**
+
+(Methods 2 to 6 are in the next topic.)
+
+
+#### 3. Time Temperature Method: Steps
+
+### Advantages *(DMR Reference, p153)*
+Standard processing means **any change in density or contrast reflects a disparity in the exposure parameters**; films need not be viewed during development; many films can be processed at once.
+
+### Step by Step *(p153-154)*
+1. **Replenish** the developer and fixer; check the levels so **film on the top clips is adequately immersed**.
+2. **Stir** the solutions with a **separate paddle** for developer and fixer. Check developer temperature - **optimum 68 to 70 degrees F**; if outside, adjust the circulating water temperature (Table 10.1).
+3. **Mount the films on hangers** (Fig. 10.7); **label the hangers with the patient's name and date**. **Close and lock the darkroom door, turn off the overhead white light, switch on the safe light.**
+4. **Intraoral films:** unwrap each exposed film over a clean surface with infection control; **dispose of all wrappings**. **Extraoral film:** remove from the cassette. **Handle films by the edges only.** **Clip each film to the labelled hanger; verify security by running a finger along the edge.**
+5. **Set the timer** from the developer temperature and the manufacturer's instructions (Table 10.1). Processing at higher or lower temperatures and for longer or shorter times than recommended **reduces contrast**; too long or too hot can **fog the film**.
+6. **Develop:** start the timer and **gently immerse** the hanger; films must **not contact another film or the tank side**; **gently agitate up and down** to prevent air bubbles clinging; hang the hanger on the rack edge and leave for the set time **without further agitation**; **cover the tank**. *(Before immersing it is advisable to wet the film uniformly in water so the developer acts uniformly.)*
+7. **Rinse:** when the timer goes off, remove the hanger, drain excess developer into the wash bath, place the hanger in the **circulating water of the master tank, agitate 20 to 30 seconds**, drain for several seconds - slows development and reduces contamination of the fixer.
+8. **Fix:** fixation time is based on development - **usually approximately double the development time**; place the hanger in the fixer; **agitate 5 of every 30 seconds** (eliminates bubbles, brings fresh fixer to the emulsion); hang on the rack edge; cover the tank. When the timer goes off, drain excess fixer into the fixer tank and place in circulating water. **Excess fixation removes some metallic silver grains, diminishing film density.**
+9. **Wash:** hanger in running water for **at least 10 minutes**; shake off surface moisture; cover the tank.
+10. **Dry:** air dry on a rod or rack in a dust free area over a drip pan, **or a heated cabinet not exceeding 120 degrees F**. Rapid drying with small drops clinging gives **uneven drying, gelatin distortion and drying artifact spots**.
+11. **After drying:** remove films from the hangers and place in an **envelope labelled with the patient's name and exposure date**; outside the darkroom use a view box and place in a **labelled film mount**.
+12. **Clean** all processing equipment and surfaces; a clean darkroom is essential.
+
+
+#### 4. Table 10.1 and Tank Care; Changing Solutions
+
+### Table 10.1: Processing Temperature and Times *(DMR Reference, p154; read from the page image)*
+| Solution temperature | Time in developer (minutes) | Rinse time (minutes) | Time in fixer (minutes) | Wash time (minutes) |
+| :--- | :---: | :---: | :---: | :---: |
+| **65 degrees F (18.5 C)** | **6.0** | 0.5 | 10-12 | 20 |
+| **68 degrees F (20.0 C)** | **5.0** | 0.5 | 10 | 20 |
+| **70 degrees F (21.0 C)** | **4.5** | 0.5 | 9-10 | 20 |
+| **72 degrees F (22.0 C)** | **4.0** | 0.5 | 8-9 | 20 |
+| **75 degrees F (24.0 C)** | **3.0** | 0.5 | 6-7 | 20 |
+| **80 degrees F (26.5 C)** | **2.5** | 0.5 | 5-6 | 20 |
+
+*Source note:* Table 10.1 gives a wash of 20 minutes; the text says wash at least 10 minutes (p154) and chapter 8 says a minimum of 15-20 minutes for a faded film (p123) - all kept as printed.
+
+### Tank Cleaning and Changing Solutions *(p155)*
+* Mineral salts in water interact with carbonate in the solutions and **deposit inside the insert tanks**, contaminating solutions; **clean master and insert tanks each time solutions are changed** with a **commercial stainless steel tank cleaner** or **hydrochloric acid and water (1.5 ounces HCl to 128 ounces water)**; **abrasive cleaners are not recommended**.
+* All solutions deteriorate with continuous processing and air exposure; replenishing prolongs life but the build up of reaction products eventually stops them working.
+* **Exhausted developer:** oxidation of developing agents, **depletion of hydroquinone and build up of bromide** - films with **reduced density and contrast**.
+* **Exhausted fixer:** **silver thiosulphate complexes and halide ions build up**; complexes slow diffusion out of the emulsion, halide ions slow clearing - films with **incomplete clearing that turn brown with age**.
+* **Reference film procedure:** expose a **double film packet** on one projection for the **first patient after new solutions**; one film goes in the patient's chart, the other is mounted on a corner of the view box in the darkroom; successive films are compared - loss of contrast and density shows when to change. **The fixer is changed when the developer is changed.**
+
+
+#### 5. Visual Method, Rapid Processing and Chemical Intensification
+
+### ii. Visual Method *(DMR Reference, p155)*
+Films are placed in the developer and **viewed from time to time in the safe light**; the degree of development is at the operator's discretion.
+* **Advantage:** film can be developed to the desired contrast and detail; an **overexposed film** can give good detail by **underdeveloping**.
+* **Disadvantage:** each film processed individually - **very time consuming**.
+
+### iii. Rapid Processing Chemicals *(p155)*
+Rapid solutions typically **develop a film in 15 seconds at room temperature**; contain a **higher concentration of hydroquinone and a more alkaline pH**, which makes the emulsion swell more. Applications: **endodontics and emergencies**. The images lack the same contrast and **may discolor over time if not fully washed**. If kept in the **conventional fixer (after viewing) for 4 minutes and washed 10 minutes**, contrast improves and the film is more stable.
+
+### Chemical Reduction (Farmer's Reducer) *(p149)*
+For overexposed or overdeveloped dark films - see the chemistry topic (solutions A and B, 1:4:27).
+
+### Chemical Intensification of Radiographs *(p149)*
+A film too light from **underexposure, underdevelopment or both** can be chemically intensified rather than repeated. Most methods convert the image silver to a compound that is **more opaque, more coloured or of different physical form**. Commercial solutions:
+* **In-4 chromium intensifier.**
+* **In-5 silver intensifier.**
+* **Copper iodide** intensifying solution.
+* **XR-10** intensifying solution.
+* **Line toner solution** - three solutions: **A** diglycolic acid 60 g, sodium hydroxide 36 g, water 750 ml; **B** boric nitrate 14 g, potassium fluoride 1 g, water 100 ml; **C** potassium ferricyanide 5 g, sodium nitrite 1 g, water 100 ml.
+* The low density processed radiograph is immersed in the intensifying solution for **three to eight minutes** depending on the density increase required.
+
+
+#### 6. High-Yield Viva Pearls & Must-Draw
+
+* **Developer 68-70 degrees F; 5 min at 68 F, 4.5 at 70 F, 3 at 75 F** (p153-154).
+* **Rinse 20-30 seconds; fix about twice the development time; agitate 5 of 30 seconds; wash at least 10 minutes; dry at or below 120 F** (p154).
+* **Reference film: double film packet on the first patient** (p155).
+* **Tank cleaning: 1.5 oz HCl in 128 oz water** (p155).
+* **Exhausted developer: reduced density and contrast; exhausted fixer: incomplete clearing, brown with age** (p155).
+* **Visual method time consuming; rapid process 15 seconds** (p155).
+* **Intensification 3 to 8 minutes** (p149).
+
+**Must-draw:** a time temperature chart (temperature on the x axis, developer time on the y axis) from Table 10.1 plus a flow diagram of the steps from developer to mounting. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Time Temperature versus Visual versus Rapid Processing (DMR p153-155)
+
+| Feature | Time temperature | Visual | Rapid |
+| --- | --- | --- | --- |
+| Principle | Fixed time at a measured temperature | Films inspected under safe light | Concentrated hydroquinone, more alkaline |
+| Best for | Mass processing; standardization | Overexposed film - good detail by underdeveloping | Endodontics and emergencies |
+| Time | Table 10.1 (5 min at 68 F) | Operator's discretion; time consuming | About 15 seconds at room temperature |
+| Drawback | None stated | Each film individually | Less contrast; discolors if not fully washed |
+
+
+##### Exhausted Developer versus Exhausted Fixer (DMR p155)
+
+| Feature | Exhausted developer | Exhausted fixer |
+| --- | --- | --- |
+| Cause | Oxidation, hydroquinone depletion, bromide build up | Silver thiosulphate complex and halide ion build up |
+| Result | Reduced density and contrast | Incomplete clearing; films turn brown with age |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Time temperature chart from Table 10.1 (developer time against temperature 65 to 80 degrees F) and a flow diagram of the manual steps from developer to mounted film.
+
+
+### High-Yield Viva Voce Pearls
+- List the methods of processing. (Answer: Manual (time temperature, visual, rapid), automatic, monobath, day light, digitized, self developing [p153].)
+- Why is the time temperature method best for mass processing? (Answer: Standardized development, films need not be viewed, many can be processed at once [p153].)
+- Optimum developer temperature? (Answer: 68 to 70 degrees F [p153].)
+- Developing time at 68 and 70 degrees F? (Answer: 5.0 and 4.5 minutes [p154].)
+- Why wet the film before developer immersion? (Answer: So developer acts uniformly [p154].)
+- How long to rinse after developing? (Answer: Agitate 20 to 30 seconds [p154].)
+- Fixing time relative to development and agitation? (Answer: About double; agitate 5 of every 30 seconds [p154].)
+- Minimum wash and maximum dryer temperature? (Answer: At least 10 minutes; 120 degrees F [p154].)
+- What causes drying artifacts? (Answer: Rapid drying with drops clinging, giving uneven gelatin distortion [p154].)
+- How are the tanks cleaned? (Answer: Commercial stainless steel cleaner or 1.5 ounces HCl in 128 ounces water, no abrasives [p155].)
+- Why does developer become exhausted? (Answer: Oxidation, hydroquinone depletion, bromide build up - reduced density and contrast [p155].)
+- How do you know when to change solutions? (Answer: Compare successive films with a reference double film exposed after fresh solutions; fixer changes with the developer [p155].)
+- What is the visual method and its disadvantage? (Answer: Viewing under safe light at the operator's discretion; time consuming [p155].)
+- How fast is rapid processing and how is it improved? (Answer: 15 seconds; fix 4 minutes and wash 10 minutes in conventional solutions to improve contrast and stability [p155].)
+- What is chemical intensification? (Answer: Converting image silver to a more opaque or coloured compound for light films; 3 to 8 minutes [p149].)
+- Name intensifying solutions. (Answer: In-4 chromium, In-5 silver, copper iodide, XR-10, line toner [p149].)
+
+
+---
+
+<a id='rad_r10_automatic_other_processing'></a>
+## Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films
+**Category:** Radiology: Films and Processing | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Automatic processing: dunking models (washed, still to be dried) and miniature roller type (dried film); whole process 4-7 minutes (DMR Reference, p155-156).
+- Advantages: rapid, uniform, less space, daylight loading, dry films; disadvantages: more grain, high cost (p155-156).
+- In-line transport of rollers through developing, fixing, washing and drying; crossover roller prevents developer carryover (p156-157).
+- Developer 81 to 83 F for the longer cycle (80 F for 5.5 min; 83 F for 4 min); replenish 8 ounces per gallon per day (p156-157).
+- Monobath: developer and fixer in one alkaline solution in a waterproof packet - no darkroom; day light method: glove compartments and yellow dye daylight film (p157).
+- Digitized: CR with imaging plate cassette and reader unit; DR with sensor wired or wireless; outputs - printer, dry laser imager, CD, LAN/WAN (p157-158).
+- Self developing film: developer tab, then fixer tab after about 30 seconds, rinse 10 minutes; ready in about a minute but poor quality, no lead foil (p160).
+
+> [!TIP]
+> **Clinical Pearl:** Automatic processing trades quality for speed and consistency - more grain but a dry diagnostic film in 4 to 7 minutes - so keep the weekly roller wash and the daily cleaning film routine, because a dirty roller reproduces the same artifact on every film.
+
+> [!NOTE]
+> **Layman's Intuition — A Self Service Photo Booth:**
+> The automatic processor is a photo booth: fast, uniform and dry, but a little grainier than hand-developed prints; CR and DR are the digital camera versions - no chemicals at all, only a plate reader or a sensor and a computer.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe automatic film processing - mechanism, advantages, disadvantages and maintenance. Add notes on other methods of processing.
+* **Short Notes (5 Marks each):** (a) Automatic processor; (b) Replenishment in automatic processing; (c) Monobath method; (d) Day light method; (e) CR and DR systems; (f) Self developing films; (g) Maintenance schedule of an automatic processor.
+* **Brief Answers (2 Marks each):** (1) Types of automatic processors; (2) Time for automatic processing; (3) Drawback of the monobath; (4) Why is the daylight film yellow; (5) What is an IP cassette.
+
+### Verbatim Text *(DMR Reference)*
+> **Automatic method:** "This method uses equipment that automates all the processing steps. There are two types: a. Automatic Dunking Models that produces a washed film that still has to be dried. b. Miniature Roller type that produces a dried film." *(p155)*
+
+> **Monobath method:** "In this method the developer and fixer are combined in one solution. The fixer is alkaline and does not neutralize the developer." *(p157)*
+
+
+#### 2. Automatic Processing: Types, Advantages, Disadvantages, Mechanism
+
+### Types *(DMR Reference, p155; Figs 10.8A, B: Excel, A/T 2000XR)*
+a. **Automatic dunking models** - produce a washed film that still has to be dried. b. **Miniature roller type** - produces a **dried** film. The processor may have a **day light loading compartment** for intraoral films, removing the need to work in the darkroom (Table 10.2).
+
+### Advantages *(p155-156)*
+* **Rapidity - the whole process may take less than 4-7 minutes.**
+* **Uniformity** of results; **density and contrast consistent**.
+* **Less floor space** and daylight loading capability.
+* **No wet films, no hangers, no film dryer.** **No wet reading** - a dry film is more useful diagnostically.
+
+### Disadvantages *(p156)*
+* **Quality not as high as a manually developed radiograph - more grain** in the final image.
+* **High cost of equipment and maintenance** (Table 10.3).
+
+### Mechanism (Fig. 10.9) *(p156-157)*
+* **In-line arrangement:** a transport mechanism picks up the unwrapped film and passes it through the **developing, fixing, washing and drying sections**. Most often a **series of rollers driven by a constant-speed motor through gears, belts or chains**, in independent multiple roller racks (one rack per step) designed so the film **crosses over from one roller to the next**; operators can remove racks for soaking, cleaning and repairing.
+* **Function of the rollers:** primarily **move the film**; their motion **keeps the solutions agitated**; in developer, fixer and water tanks they **press on the emulsion, forcing solution out, and the emulsion refills rapidly**, promoting exchange; the **top roller at the crossover between developer and fixer removes developing solution**, minimizing carryover and keeping the chemicals uniform.
+* The developer and fixer are modified for **higher temperatures** and faster steps; the **fixer has an additional hardener** to help the emulsion withstand the transport system.
+
+### Replenishment *(p157)*
+To compensate for loss of activity some processors include an **automatic replenisher**. As in manual processing, **8 ounces of fresh developer and fixer per gallon of solution per day**, assuming **30 intraoral or 5 extraoral films** a day. **Insufficient developer replenishment loses contrast**; **exhausted fixer causes poor clearing, insufficient hardening and unreliable transport from the fixer assembly to the dryer**.
+
+
+#### 3. Feeding Guide and Maintenance Schedule of the Automatic Processor
+
+### Table 10.2: Guide to Feeding of Films *(DMR Reference, p156)*
+1. Feed the film **slowly and carefully, in a straight line**, to avoid a jam-up.
+2. If the film is bent, **insert the unbent side first**.
+3. **Do not feed damp or wet films** - contaminates the rollers and causes streaking.
+4. **Do not feed films too quickly in succession** - they may stick and jam the machine.
+
+### Table 10.3: Proposed Maintenance Schedule *(p156)*
+| Interval | Tasks |
+| :--- | :--- |
+| **A. Daily** | Developer temperature **81 to 83 degrees F for the longer cycle; 80 degrees F for the 5 1/2 minute cycle; 83 degrees F for the 4 minute cycle**. **Drain the water section daily; run a cleaning film through each morning.** Check transport sections for alignment. **Cover the processor at the end of the day but leave it slightly open** so chemical fumes escape |
+| **B. Weekly** | **Soak and wash the roller sections with warm water for 10 to 15 minutes**, then run **at least two cleaning films** before use. **Change or replenish solutions every two or four weeks** depending on workload. **Use only automatic processing solutions - manual solutions can damage the processor** |
+| **C. Monthly** | Clean the **developer section with special developer cleaner** (prevents fogging); the **fixer section with warm water** (prevents crystals on rollers); the **wash section with a household bleach and water solution** (prevents scum, spots and artifacts); rinse all racks thoroughly after cleaning solutions; visually check the dryer and dust as needed; **lubricate all moving parts (gears, sprockets, idlers, bearings, drive mechanisms, ring points)**, keeping oil off the rollers |
+
+### Table 10.4: Removing Processing Stains from the Operator's Uniform *(p157)*
+1. Wet spots - **wash immediately with a strong concentrated soap solution**. 2. Dried stains - best removed with a **commercial stain remover** before washing. 3. Home remedies: **weak bleach solution and vinegar immediately prior to washing the uniform**.
+
+
+#### 4. Monobath, Day Light and Self Developing Methods
+
+### Monobath Method *(DMR Reference, p157)*
+* **Developer and fixer combined in one solution**; the fixer is **alkaline** and does not neutralize the developer. The monobath is **injected into a special waterproof film packet** and the film is developed by **simply rubbing the packet**. **No darkroom needed.**
+* **Advantage:** ideal for **root canal treatment or quick spot diagnosis**.
+* **Disadvantages:** the alkaline fixer **very rapidly oxidizes** in the atmosphere; results **not as satisfactory** as conventional processing because **fixing starts while developing is in progress**.
+
+### Day Light Method *(p157)*
+A special device with **safe light filters and two glove like compartments** through which the operator puts the hands in to develop films; films opened and processed in **subdued daylight**; **no darkroom needed**; a **special day light film (Kodak)** is used - the emulsion has a **yellow dye**, so the film appears **yellow and black** instead of the conventional blue-white and black.
+
+### Self Developing Films (Figs 10.11A, B) *(p160)*
+A recent advance in manual processing: the film is in a **sachet containing developer and fixer**. After exposure **the developer tab is pulled**, releasing developer that is **milked down towards the film and massaged around it**; after about **30 seconds the fixer tab is pulled**, releasing fixer similarly; then the chemicals are discarded and the film **rinsed under running water for about 10 minutes**.
+| Advantages | Disadvantages |
+| :--- | :--- |
+| **No darkroom or processing facilities required**; **time saving** - the radiograph is ready in about a minute | **Poor overall image quality**; **image deteriorates rapidly with time**; **no lead foil** inside the packet; packet **very flexible, easily bent**; **difficult to use in positioning holders**; **relatively expensive** (a rigid plastic backing tray reduces the flexibility and lack of lead foil problems) |
+
+
+#### 5. Digitized Processing: CR and DR
+
+### Digitized Processing Method *(DMR Reference, p157-158)*
+Digital images may be processed by two systems:
+* **1. CR system (Computed Radiography)** - instead of a cassette with film, an **IP (imaging plate) cassette** (Fig. 10.10A) is used. After exposure the cassette is loaded into a **Reader Unit** (Fig. 10.10B); the image is **read off the cassette and the cassette is cleared**. The captured image goes to a **workstation** where the operator views it on the monitor; it may be **enhanced, restored, analyzed, compressed or synthesized** as required, then **stored in the computer** or output to a **printer (paper), dry laser imager (Figs 10.10C, D, Ea, Eb), or compact disc**; it may also be transferred to other departments or hospitals via **LAN/WAN connections and e-mail**.
+* **2. DR system (Digital Radiography)** - the **cassette is replaced by a sensor** directly connected to the workstation, **via cables or wireless devices**; the image can be analyzed, interpreted, stored or sent to other departments like the CR system (Fig. 10.10F).
+
+Figure notes (p158-159): **dry laser imaging** - interpolation to magnify or reduce images; a modulating laser exposes the film surface, giving ultra-precise images and reducing throughput time, **with no messy chemicals to handle or dispose of**; the **(A-VR) flowchart** automatically detects and distinguishes image data from alphanumeric characters.
+
+
+#### 6. High-Yield Viva Pearls & Must-Draw
+
+* **Automatic: dunking (wet film) and roller type (dry film); 4-7 minutes; more grain; costly** (p155-156).
+* **Developer 81-83 F (80 F for 5.5 min; 83 F for 4 min); 8 oz per gallon per day for 30 intraoral or 5 extraoral films** (p156-157).
+* **Weekly roller soak 10-15 minutes and two cleaning films; monthly bleach solution for the wash section** (p156).
+* **Monobath: alkaline combined solution, rub the packet, oxidizes quickly** (p157).
+* **Day light film yellow and black; glove compartments** (p157).
+* **CR = IP cassette + reader; DR = sensor wired or wireless** (p157-158).
+* **Self developing: developer tab, fixer tab at 30 seconds, rinse 10 minutes, ready in about a minute; no lead foil** (p160).
+
+**Must-draw:** in-line processor flow (feed, developer rack, crossover roller, fixer rack, wash, dryer) and a side by side flow of CR (exposed IP cassette, reader unit, workstation, printer or storage) versus DR (sensor, cable or wireless, workstation). View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Manual versus Automatic Processing (DMR p153-157)
+
+| Feature | Manual | Automatic |
+| --- | --- | --- |
+| Time | Several minutes (5 min developer at 68 F plus fix, wash, dry) | Less than 4-7 minutes in total |
+| Quality | Higher, less grain | More grain |
+| Handling | Wet films, hangers, dryer | No wet films; dry film |
+| Space and cost | Tanks; lower cost | Less floor space; high equipment and maintenance cost |
+| Rinse step | Used | Not used |
+
+
+##### CR versus DR (DMR p157-158)
+
+| Feature | CR | DR |
+| --- | --- | --- |
+| Receptor | IP cassette read in a Reader Unit | Sensor connected to workstation by cable or wireless |
+| Step | Read off cassette, cassette cleared | Direct transfer |
+| Output | Workstation, printer, dry laser imager, CD, LAN/WAN | Analyzed, interpreted, stored, sent like CR |
+
+
+##### Self Developing, Monobath and Day Light Methods (DMR p157, p160)
+
+| Method | Feature | Drawback |
+| --- | --- | --- |
+| Monobath | Combined alkaline developer and fixer in a waterproof packet; rub the packet | Fixer oxidizes rapidly; fixing starts while developing |
+| Day light | Glove compartments, safe light filters; yellow dye film | Needs special Kodak day light film |
+| Self developing | Sachet with developer and fixer; ready in about a minute | Poor quality, deteriorates, no lead foil, bends easily, expensive |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** In-line automatic processor (feed, developer, crossover roller, fixer, wash, dryer) and a CR versus DR workflow diagram.
+
+
+### High-Yield Viva Voce Pearls
+- Types of automatic processors? (Answer: Automatic dunking models giving a washed film still to be dried; miniature roller type giving a dried film [p155].)
+- How long does automatic processing take? (Answer: Less than 4-7 minutes [p155].)
+- Advantages of automatic processing? (Answer: Rapid, uniform, less space, daylight loading, no wet films, consistent density and contrast [p155-156].)
+- Disadvantages? (Answer: More grain, lower quality than manual, high cost of equipment and maintenance [p156].)
+- How is the film moved in an automatic processor? (Answer: A series of rollers driven by a constant speed motor through the developing, fixing, washing and drying sections [p156].)
+- What is the crossover roller for? (Answer: Removes developer to minimize carryover into the fixer [p157].)
+- Replenishment in automatic processing? (Answer: 8 ounces of fresh developer and fixer per gallon per day for 30 intraoral or 5 extraoral films [p157].)
+- What happens with insufficient developer replenishment or exhausted fixer? (Answer: Loss of contrast; poor clearing, hardening and transport [p157].)
+- Developer temperatures for automatic processing? (Answer: 81 to 83 F for the longer cycle; 80 F for the 5.5 minute cycle; 83 F for the 4 minute cycle [p156].)
+- Weekly maintenance of an automatic processor? (Answer: Soak and wash rollers 10-15 minutes, run two cleaning films, change solutions every two to four weeks, use only automatic solutions [p156].)
+- What is the monobath method? (Answer: Combined alkaline developer and fixer injected into a waterproof packet, developed by rubbing; ideal for root canal work [p157].)
+- Disadvantages of the monobath? (Answer: Alkaline fixer oxidizes rapidly; fixing starts while developing proceeds [p157].)
+- Describe the day light method. (Answer: Device with safe light filters and two glove compartments; special Kodak yellow dye film appears yellow and black [p157].)
+- What are CR and DR? (Answer: CR - imaging plate cassette read by a reader unit; DR - sensor directly connected to the workstation [p157-158].)
+- Output options of digital images? (Answer: Monitor, printer, dry laser imager, compact disc, LAN/WAN and e-mail [p158].)
+- How does a self developing film work? (Answer: Developer tab pulled, fixer tab after 30 seconds, rinse 10 minutes; ready in about a minute [p160].)
+- Disadvantages of self developing films? (Answer: Poor quality, rapid deterioration, no lead foil, flexible packet, hard to use in holders, expensive [p160].)
+
+
+---
+
 <a id='rad_r11_paralleling_technique'></a>
 ## Principles of Shadow Casting and the Paralleling (Long Cone) Technique
 **Category:** Radiology: Techniques | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
@@ -6887,6 +9658,70 @@ Head not centred - ramus and posterior teeth **unequally magnified**: the side *
 | **Other errors** | Slumped: pyramid in centre; tongue down: dark band over maxillary apices | Up-down movement mimics fracture (p262-263) |
 | **Landmarks** | Zygomatic process J or U; ANS V; hyoid bilateral U; genial tubercles ring | Starred landmarks not on periapicals (p265-269) |
 | **Air spaces** | Palatoglossal horizontal; nasopharyngeal diagonal; glossopharyngeal vertical | (p269) |
+
+
+#### 10. Radiology Chapter 7: Ideal Radiographs
+
+| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Characteristics** | Visual (density, contrast); geometric (sharpness, magnification, distortion); anatomical accuracy; coverage | (DMR p98) |
+| **Density** | mA, time (mAs), kVp squared, inverse square of S-F distance | 10 kVp rise doubles output; screens need less mAs, grids more (p99) |
+| **Optical density** | log10 (I0/It); D = 0, 1, 2 transmit 100, 10, 1 percent | Useful 0.3 to 2; H and D curve 1890 (p100) |
+| **Contrast** | kVp is the only exposure factor with direct influence | Short scale low kVp (40); long scale high kVp (100); penetrometer (p101) |
+| **Subject contrast** | Above 90 kVp low; 65-70 kVp high | mAs changes density not contrast (p101-102) |
+| **Penumbra** | Ug = F x d / D | Focal spot 0.6-1 mm2; lingual cusps sharper (p103) |
+| **Magnification** | Longer PID, smaller OFD = less; S1/S2 = S-O / S-F | Screens add some (p105-106) |
+| **Distortion** | Vertical angle up = shortening; down = elongation | Occlusal plane parallel and sagittal plane perpendicular to floor (p106) |
+| **Anatomical accuracy** | CEJs, cusps, contacts, crest superimposed; no zygoma over molar roots | Paralleling gives more accuracy (p107) |
+
+
+#### 11. Radiology Chapter 8: Faulty Radiographs
+
+| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Classification** | Projection; exposure and processing; miscellaneous technique; automatic processing | (DMR p109) |
+| **Apices cut off / crowns missing** | Film edge not more than 1/8 inch beyond crowns; 1/8 of film above or below | (p109-110) |
+| **Bite wing** | +10 degrees; front edge at mandibular canine midline; second premolar midline for third molar | (p111-112) |
+| **Herring bone / black dot** | Lead foil toward cone / raised dot toward the apex | (p113) |
+| **Adumbration / phalangioma** | Cervical burn out (off horizontal angle) / finger in front of the film | (p115, p124) |
+| **Light film** | Raise kVp about 5; pebbled side to cone; developer 70 F | Check timer with a spinning top for dark films (p115-116) |
+| **Fog** | Wratten 6B, 4 feet; fix 1-2 minutes before white light; store 70 F, 50 percent humidity | (p117-118) |
+| **Streaks / stains** | Fix twice developing time; rinse 15-20 s; wash 15-20 min for faded films | Static humidity 50-75 percent (p118-123) |
+| **Automatic errors** | Incoming water 75-78 F; safe light 7 1/2 W at 4 feet; flow 1/2-1 gallon per minute | Fixer in developer = commonest (p124-126) |
+
+
+#### 12. Radiology Chapter 9: X-ray Films and Accessories
+
+| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Film base** | Polyethylene terephthalate, 0.2 mm, bluish; acetate = safe film | (DMR p127-128) |
+| **Emulsion** | Silver bromide 80-99 percent, silver iodide 1-10 percent in gelatin | Sulphur contamination adds sensitivity (p128) |
+| **Speeds** | A-C slow; D, E, F fast; G = 800 | Only D and E intraorally (p127-128) |
+| **Sizes (mm)** | No 0 22x35; No 1 24x40; No 2 31x41; occlusal 57x76; bite wing 3 = 27x54 | (p129) |
+| **Lead foil** | Protects tissues, stops back scatter; reversed gives herring bone | (p130-131) |
+| **Holders** | Snap-A-Ray (no backing); Fitzgerald hemostat; Rinn XCP (Updegrave) | XCP plastic: autoclave only (p131-134) |
+| **Screens** | 10 to 60 times more sensitive; calcium tungstate blue; rare earth green, 4 x | Unsharpness 0.15-0.45 mm (p136-137) |
+| **Lead screens** | 250 kV or cobalt 60; 0.1 and 0.15 mm | (p137) |
+| **Storage** | 50-70 F; 30-50 percent humidity; first in first out | (p138) |
+| **Grid** | 80-90 percent scatter; K 1.5-3.5; ratio 8-10; exposure doubles | (p140) |
+| **Filtration** | 1.5 mm Al to 70 kVp; 2.5 mm above; minimum 0.25 mm; 35-55 keV | Al 30-120 kV; Cu 100-250; Sn 200-600 (p141) |
+| **Collimators** | Diaphragm, tubular, rectangular, slit (OPG) | (p143-144) |
+
+
+#### 13. Radiology Chapter 10: Processing
+
+| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Latent image** | Sulphur and iodide sites trap electrons; interstitial Ag+ forms Ag atom | (DMR p145-146) |
+| **Developer** | Hydroquinone, metol, phenidone; sulphite; carbonate; KBr; glutaraldehyde | Hydroquinone contrast, metol detail (p147-148) |
+| **Fixer** | Thiosulphate; sulphite; acetic acid pH 4-4.5; alum | Fix twice develop time; exhausted when clearing time doubles (p148-149) |
+| **Replenisher** | 8 oz per gallon for 30 periapical or 5 panoramic films | (p148) |
+| **Reducer / intensifier** | Farmer's 1 A : 4 B : 27 water; intensify 3-8 min | (p149) |
+| **Darkroom** | 3x3 ft to 16-20 sq ft; 70 F; 50-70 percent humidity | No fluorescent lights (p149-150) |
+| **Safe light** | Orange-red; 7 1/2-15 W; 4 feet; about 5 min | Moralite not for screen films; coin test (p151-152) |
+| **Time temperature** | 68 F 5.0 min; 70 F 4.5 min; rinse 20-30 s; fix double; wash 10+ min; dry max 120 F | Table 10.1 (p153-154) |
+| **Automatic** | 4-7 minutes; developer 81-83 F; 8 oz per gallon per day | Weekly roller soak 10-15 min (p155-157) |
+| **Other methods** | Monobath, day light, CR/DR, self developing | Self developing: ready in about 1 minute, no lead foil (p157-160) |
 
 
 ### High-Yield Viva Voce Pearls

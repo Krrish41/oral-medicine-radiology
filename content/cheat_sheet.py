@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 6 and 11 to 13.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13.
 """
 
 CHAPTERS = [
@@ -183,6 +183,66 @@ CHAPTERS = [
 | **Other errors** | Slumped: pyramid in centre; tongue down: dark band over maxillary apices | Up-down movement mimics fracture (p262-263) |
 | **Landmarks** | Zygomatic process J or U; ANS V; hyoid bilateral U; genial tubercles ring | Starred landmarks not on periapicals (p265-269) |
 | **Air spaces** | Palatoglossal horizontal; nasopharyngeal diagonal; glossopharyngeal vertical | (p269) |"""
+            },
+            {
+                "title": "10. Radiology Chapter 7: Ideal Radiographs",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Characteristics** | Visual (density, contrast); geometric (sharpness, magnification, distortion); anatomical accuracy; coverage | (DMR p98) |
+| **Density** | mA, time (mAs), kVp squared, inverse square of S-F distance | 10 kVp rise doubles output; screens need less mAs, grids more (p99) |
+| **Optical density** | log10 (I0/It); D = 0, 1, 2 transmit 100, 10, 1 percent | Useful 0.3 to 2; H and D curve 1890 (p100) |
+| **Contrast** | kVp is the only exposure factor with direct influence | Short scale low kVp (40); long scale high kVp (100); penetrometer (p101) |
+| **Subject contrast** | Above 90 kVp low; 65-70 kVp high | mAs changes density not contrast (p101-102) |
+| **Penumbra** | Ug = F x d / D | Focal spot 0.6-1 mm2; lingual cusps sharper (p103) |
+| **Magnification** | Longer PID, smaller OFD = less; S1/S2 = S-O / S-F | Screens add some (p105-106) |
+| **Distortion** | Vertical angle up = shortening; down = elongation | Occlusal plane parallel and sagittal plane perpendicular to floor (p106) |
+| **Anatomical accuracy** | CEJs, cusps, contacts, crest superimposed; no zygoma over molar roots | Paralleling gives more accuracy (p107) |"""
+            },
+            {
+                "title": "11. Radiology Chapter 8: Faulty Radiographs",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Classification** | Projection; exposure and processing; miscellaneous technique; automatic processing | (DMR p109) |
+| **Apices cut off / crowns missing** | Film edge not more than 1/8 inch beyond crowns; 1/8 of film above or below | (p109-110) |
+| **Bite wing** | +10 degrees; front edge at mandibular canine midline; second premolar midline for third molar | (p111-112) |
+| **Herring bone / black dot** | Lead foil toward cone / raised dot toward the apex | (p113) |
+| **Adumbration / phalangioma** | Cervical burn out (off horizontal angle) / finger in front of the film | (p115, p124) |
+| **Light film** | Raise kVp about 5; pebbled side to cone; developer 70 F | Check timer with a spinning top for dark films (p115-116) |
+| **Fog** | Wratten 6B, 4 feet; fix 1-2 minutes before white light; store 70 F, 50 percent humidity | (p117-118) |
+| **Streaks / stains** | Fix twice developing time; rinse 15-20 s; wash 15-20 min for faded films | Static humidity 50-75 percent (p118-123) |
+| **Automatic errors** | Incoming water 75-78 F; safe light 7 1/2 W at 4 feet; flow 1/2-1 gallon per minute | Fixer in developer = commonest (p124-126) |"""
+            },
+            {
+                "title": "12. Radiology Chapter 9: X-ray Films and Accessories",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Film base** | Polyethylene terephthalate, 0.2 mm, bluish; acetate = safe film | (DMR p127-128) |
+| **Emulsion** | Silver bromide 80-99 percent, silver iodide 1-10 percent in gelatin | Sulphur contamination adds sensitivity (p128) |
+| **Speeds** | A-C slow; D, E, F fast; G = 800 | Only D and E intraorally (p127-128) |
+| **Sizes (mm)** | No 0 22x35; No 1 24x40; No 2 31x41; occlusal 57x76; bite wing 3 = 27x54 | (p129) |
+| **Lead foil** | Protects tissues, stops back scatter; reversed gives herring bone | (p130-131) |
+| **Holders** | Snap-A-Ray (no backing); Fitzgerald hemostat; Rinn XCP (Updegrave) | XCP plastic: autoclave only (p131-134) |
+| **Screens** | 10 to 60 times more sensitive; calcium tungstate blue; rare earth green, 4 x | Unsharpness 0.15-0.45 mm (p136-137) |
+| **Lead screens** | 250 kV or cobalt 60; 0.1 and 0.15 mm | (p137) |
+| **Storage** | 50-70 F; 30-50 percent humidity; first in first out | (p138) |
+| **Grid** | 80-90 percent scatter; K 1.5-3.5; ratio 8-10; exposure doubles | (p140) |
+| **Filtration** | 1.5 mm Al to 70 kVp; 2.5 mm above; minimum 0.25 mm; 35-55 keV | Al 30-120 kV; Cu 100-250; Sn 200-600 (p141) |
+| **Collimators** | Diaphragm, tubular, rectangular, slit (OPG) | (p143-144) |"""
+            },
+            {
+                "title": "13. Radiology Chapter 10: Processing",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Latent image** | Sulphur and iodide sites trap electrons; interstitial Ag+ forms Ag atom | (DMR p145-146) |
+| **Developer** | Hydroquinone, metol, phenidone; sulphite; carbonate; KBr; glutaraldehyde | Hydroquinone contrast, metol detail (p147-148) |
+| **Fixer** | Thiosulphate; sulphite; acetic acid pH 4-4.5; alum | Fix twice develop time; exhausted when clearing time doubles (p148-149) |
+| **Replenisher** | 8 oz per gallon for 30 periapical or 5 panoramic films | (p148) |
+| **Reducer / intensifier** | Farmer's 1 A : 4 B : 27 water; intensify 3-8 min | (p149) |
+| **Darkroom** | 3x3 ft to 16-20 sq ft; 70 F; 50-70 percent humidity | No fluorescent lights (p149-150) |
+| **Safe light** | Orange-red; 7 1/2-15 W; 4 feet; about 5 min | Moralite not for screen films; coin test (p151-152) |
+| **Time temperature** | 68 F 5.0 min; 70 F 4.5 min; rinse 20-30 s; fix double; wash 10+ min; dry max 120 F | Table 10.1 (p153-154) |
+| **Automatic** | 4-7 minutes; developer 81-83 F; 8 oz per gallon per day | Weekly roller soak 10-15 min (p155-157) |
+| **Other methods** | Monobath, day light, CR/DR, self developing | Self developing: ready in about 1 minute, no lead foil (p157-160) |"""
             }
         ]
     }

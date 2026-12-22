@@ -2,6 +2,44 @@
 """Interactive classification presets, spotters, comparison pairs and exam rubric for Oral Medicine and Radiology Pro."""
 
 CLASSIFICATION_PRESETS = {
+    "rad_r07_geometric_characteristics": {
+        "title": "Five Types of Unsharpness (DMR p102-105)",
+        "types": [
+            {"name": "Geometric", "badge": "Focal Spot | OFD | Target Distance", "hemodynamics": "Ug = F x d / D", "summary": "Criss-crossing of rays at the object edge; small focal spot, small object film distance, large target object distance."},
+            {"name": "Motion", "badge": "Patient | Tube | Film", "hemodynamics": "Short Exposure", "summary": "Any movement during exposure; reduced by shorter time and film holders."},
+            {"name": "Film", "badge": "Grain | Double Emulsion | Thickness", "hemodynamics": "Faster = Coarser", "summary": "Bigger crystals and double coated films (parallax) reduce sharpness."},
+            {"name": "Fog", "badge": "Scatter | Safe Light | Chemical", "hemodynamics": "Collimate, Filter, Grid", "summary": "Scatter, unsafe safe light (coin test) and chemical fog (restrainer)."},
+            {"name": "Intensifying Screen", "badge": "Crystal Size | Contact | Mottle", "hemodynamics": "Fluorescence", "summary": "Poor film screen contact, screen mottle and quantum mottle."}
+        ]
+    },
+    "rad_r09_film_classification_composition": {
+        "title": "Film Speed Classes (DMR p127-128)",
+        "types": [
+            {"name": "Slow", "badge": "A | B | C", "hemodynamics": "Very Small Grain", "summary": "Better definition, more exposure; emulsion on one side; not used routinely."},
+            {"name": "Fast", "badge": "D Ultra | E Ekta | F Ultra Ekta", "hemodynamics": "Larger Grain", "summary": "Emulsion both sides; only D and E used for intraoral radiography."},
+            {"name": "Hyper Speed", "badge": "G", "hemodynamics": "800 Speed", "summary": "Can halve the patient exposure without blurring image quality."}
+        ]
+    },
+    "rad_r09_grids_filtration_collimation": {
+        "title": "Types of Grids (DMR p138-139)",
+        "types": [
+            {"name": "Linear", "badge": "Stationary", "hemodynamics": "Parallel Strips", "summary": "Primary cut off at the periphery; central beam parallel to the lines."},
+            {"name": "Focused", "badge": "Stationary", "hemodynamics": "Angled Strips", "summary": "Interspaces point at the focal spot; prevents primary cut off."},
+            {"name": "Pseudo-focused", "badge": "Stationary", "hemodynamics": "Height Reduced", "summary": "Strip height reduced from the centre, reducing grid ratio to the edge."},
+            {"name": "Crossed", "badge": "Stationary", "hemodynamics": "Two Linear Grids", "summary": "Mutually at right angles; blocks even a small amount of scatter."},
+            {"name": "Moving (Potter Bucky)", "badge": "Moving", "hemodynamics": "90 Degrees", "summary": "Moved sideways during exposure to blur the grid lines."}
+        ]
+    },
+    "rad_r10_manual_processing_methods": {
+        "title": "Methods of Film Processing (DMR p153)",
+        "types": [
+            {"name": "Time Temperature", "badge": "Manual", "hemodynamics": "68-70 F", "summary": "Standard development by Table 10.1; best for mass processing."},
+            {"name": "Visual", "badge": "Manual", "hemodynamics": "Operator Discretion", "summary": "Inspected under the safe light; time consuming."},
+            {"name": "Rapid", "badge": "Manual", "hemodynamics": "15 Seconds", "summary": "Higher hydroquinone, more alkaline; endodontics and emergencies."},
+            {"name": "Automatic", "badge": "Machine", "hemodynamics": "4-7 Minutes", "summary": "Dunking or roller type; uniform, dry film, more grain."},
+            {"name": "Monobath | Day Light | Digitized | Self Developing", "badge": "Other", "hemodynamics": "No Darkroom (Except CR)", "summary": "Combined solution; glove box with yellow film; CR and DR; sachet film."}
+        ]
+    },
     "rad_r01_discovery_and_pioneers": {
         "title": "Pioneers of Dental Radiology Explorer (DMR p18-28)",
         "types": [
@@ -158,6 +196,34 @@ CLASSIFICATION_PRESETS = {
 
 SPOTTER_HOTSPOTS = [
     {
+        "id": "spot_r08_herring_bone",
+        "title": "Light Foggy Film With a Diamond Tyre Track Pattern",
+        "clue": "A periapical film that is light and foggy with a repeating embossed pattern superimposed over the teeth.",
+        "diagnosis": "Film placed in the mouth reversed - lead foil towards the cone (herring bone or tyre track effect).",
+        "viva_pearl": "Always place the pebbled or front side towards the cone; a black apical dot means the raised dot was placed towards the apex (DMR p113)."
+    },
+    {
+        "id": "spot_r08_adumbration",
+        "title": "Radiolucency at the Necks of Teeth on One Film",
+        "clue": "A thin radiolucent band at the cervical region of several teeth, buccal and lingual segments appearing separated; repeat film with a different horizontal angle shows nothing.",
+        "diagnosis": "Adumbration (cervical burn out), not cervical or root caries.",
+        "viva_pearl": "Off horizontal angle; repeat with correct angulation and examine clinically (DMR p115)."
+    },
+    {
+        "id": "spot_r08_naked_tree",
+        "title": "Black Branching Tree-Like Lines on a Film",
+        "clue": "Fine black branching lines on the emulsion in winter after the film was pulled quickly from its packet.",
+        "diagnosis": "Static electricity discharge (naked tree or lightning marks).",
+        "viva_pearl": "Humidify the darkroom to 50-75 percent, remove film gently, coat screens with antistatic solution (DMR p121)."
+    },
+    {
+        "id": "spot_r10_penny_test",
+        "title": "Coin Outline on a Developed Test Film",
+        "clue": "A test film left unwrapped with a coin on it for about 5 minutes under the safe light shows the outline of the coin after development.",
+        "diagnosis": "Positive coin (penny) test - the safe light conditions fog the film.",
+        "viva_pearl": "Check the filter (Moralite not for screen films; Wratten 6B), bulb 7 1/2-15 W and distance 4 feet (DMR p151-152)."
+    },
+    {
         "id": "spot_r01_benoist",
         "title": "Silver Disk Ringed by an Aluminium Step Wedge",
         "clue": "A device with a central silver disk and a circular aluminium wedge 1 to 12 mm thick, radiographed to judge a tube.",
@@ -265,6 +331,46 @@ SPOTTER_HOTSPOTS = [
 ]
 
 COMPARISON_PAIRS = [
+    {
+        "id": "comp_r07_short_long_scale",
+        "title": "Short Scale versus Long Scale Contrast (DMR p101)",
+        "table": [
+            ["Short scale", "Low kVp (40 kVp; 65-70 kVp)", "Black and white areas; high contrast"],
+            ["Long scale", "High kVp (100 kVp; above 90 kVp)", "Many shades of gray; low contrast"]
+        ]
+    },
+    {
+        "id": "comp_r07_foreshortening_elongation",
+        "title": "Foreshortening versus Elongation (DMR p106)",
+        "table": [
+            ["Foreshortening", "Ray perpendicular to film, object not parallel; vertical angle too steep", "Short image"],
+            ["Elongation", "Ray perpendicular to object, not to film; vertical angle too flat", "Long image"]
+        ]
+    },
+    {
+        "id": "comp_r09_calcium_rare_earth",
+        "title": "Calcium Tungstate versus Rare Earth Screens (DMR p136)",
+        "table": [
+            ["Calcium tungstate", "Blue light; X-Omatic Regular; blue sensitive film", "Baseline efficiency"],
+            ["Rare earth", "Green light; Lanex Regular and Medium; green sensitive film", "Four times more efficient"]
+        ]
+    },
+    {
+        "id": "comp_r10_hydroquinone_metol",
+        "title": "Hydroquinone versus Metol (DMR p147)",
+        "table": [
+            ["Hydroquinone", "High contrast; inactive in the cold", "Paradihydroxy benzene"],
+            ["Metol (elon)", "Gray shades and detail; less temperature sensitive", "Mono methyl-para amine phenol sulphate"]
+        ]
+    },
+    {
+        "id": "comp_r10_manual_automatic",
+        "title": "Manual versus Automatic Processing (DMR p153-157)",
+        "table": [
+            ["Manual", "Wet films, hangers, dryer; rinse step; higher quality", "Time temperature, visual or rapid"],
+            ["Automatic", "4-7 minutes; dry film; more grain; costly", "Dunking or roller type; no rinse step"]
+        ]
+    },
     {
         "id": "comp_r01_make_break",
         "title": "Make Current versus Break Current (DMR p22-23)",

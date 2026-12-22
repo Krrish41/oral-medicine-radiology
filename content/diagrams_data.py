@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, intuitive analogies, and active-recall flashcards
 for Oral Medicine and Radiology Pro. Zero textbook images, radiographs or Unicode emojis.
-Coverage: Part B Radiology, DMR Reference Chapters 1 to 6 and 11 to 13.
+Coverage: Part B Radiology, DMR Reference Chapters 1 to 13.
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -1054,7 +1054,406 @@ def _svg_r13_landmarks():
         </svg>''')
 
 
+# ------------------------------------------------------- Chapters 7 to 10
+
+def _arrow(x1, y1, x2, y2, color="#fbbf24", width=2):
+    return (f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{color}" stroke-width="{width}"/>'
+            f'<circle cx="{x2}" cy="{y2}" r="3.5" fill="{color}"/>')
+
+
+def _box(x, y, w, h, label, color="#60a5fa", size=10, fill="#13223e"):
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{fill}" stroke="{color}" stroke-width="1.4" rx="6"/>'
+            f'<text x="{x + w / 2}" y="{y + h / 2 + 4}" fill="#e2e8f0" font-size="{size}" text-anchor="middle">{label}</text>')
+
+
+def _svg_r07_density_contrast():
+    return (_SVG_OPEN.format(w=900, h=440) + _title(900, "CHARACTERISTIC (H AND D) CURVE AND SCALE OF CONTRAST (DMR p100-101)") + f'''
+            <rect x="24" y="50" width="420" height="360" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="234" y="72" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">FILM DENSITY AGAINST EXPOSURE</text>
+            <line x1="80" y1="360" x2="420" y2="360" stroke="#94a3b8" stroke-width="1.6"/><line x1="80" y1="360" x2="80" y2="90" stroke="#94a3b8" stroke-width="1.6"/>
+            <text x="250" y="388" fill="#cbd5e1" font-size="10" text-anchor="middle">Exposure</text>
+            <text x="40" y="230" fill="#cbd5e1" font-size="10" transform="rotate(-90 40 230)" text-anchor="middle">Film density</text>
+            <path d="M85 350 Q130 346 170 322 L330 150 Q365 118 410 112" fill="none" stroke="#e2e8f0" stroke-width="3"/>
+            <line x1="170" y1="322" x2="330" y2="150" stroke="#fbbf24" stroke-width="5" stroke-opacity="0.85"/>
+            <text x="282" y="262" fill="#fde68a" font-size="10">relatively straight portion</text>
+            <text x="282" y="276" fill="#fde68a" font-size="10">greatest diagnostic value</text>
+            <text x="282" y="290" fill="#fde68a" font-size="10">0.6 to 3 optical density units</text>
+            <line x1="80" y1="338" x2="420" y2="338" stroke="#60a5fa" stroke-dasharray="4,4"/><text x="425" y="342" fill="#93c5fd" font-size="9" text-anchor="end">0.3 light limit</text>
+            <line x1="80" y1="118" x2="420" y2="118" stroke="#f472b6" stroke-dasharray="4,4"/><text x="425" y="112" fill="#f9a8d4" font-size="9" text-anchor="end">2 dark limit</text>
+            <text x="90" y="85" fill="#cbd5e1" font-size="9.5">Hurter and Driffield, 1890; D = log10(I0 / It)</text>
+            <rect x="468" y="50" width="408" height="360" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="672" y="72" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">STEPWEDGE (PENETROMETER)</text>
+            <text x="672" y="100" fill="#fbbf24" font-size="10.5" font-weight="700" text-anchor="middle">40 kVp = SHORT SCALE (high contrast)</text>
+            <g stroke="#94a3b8"><rect x="490" y="110" width="52" height="50" fill="#f8fafc"/><rect x="542" y="110" width="52" height="50" fill="#f8fafc"/><rect x="594" y="110" width="52" height="50" fill="#f8fafc"/><rect x="646" y="110" width="52" height="50" fill="#0b1329"/><rect x="698" y="110" width="52" height="50" fill="#0b1329"/><rect x="750" y="110" width="52" height="50" fill="#0b1329"/></g>
+            <text x="672" y="178" fill="#cbd5e1" font-size="10" text-anchor="middle">black and white only</text>
+            <text x="672" y="226" fill="#fbbf24" font-size="10.5" font-weight="700" text-anchor="middle">100 kVp = LONG SCALE (low contrast)</text>
+            <g stroke="#94a3b8"><rect x="490" y="236" width="52" height="50" fill="#f1f5f9"/><rect x="542" y="236" width="52" height="50" fill="#cbd5e1"/><rect x="594" y="236" width="52" height="50" fill="#94a3b8"/><rect x="646" y="236" width="52" height="50" fill="#64748b"/><rect x="698" y="236" width="52" height="50" fill="#334155"/><rect x="750" y="236" width="52" height="50" fill="#1e293b"/></g>
+            <text x="672" y="304" fill="#cbd5e1" font-size="10" text-anchor="middle">many shades of gray</text>
+            <text x="672" y="340" fill="#e2e8f0" font-size="10" text-anchor="middle">mAs controls density; kVp controls contrast</text>
+            <text x="672" y="358" fill="#cbd5e1" font-size="10" text-anchor="middle">Penetrometer = aluminum built up in steps</text>
+            <text x="672" y="376" fill="#cbd5e1" font-size="10" text-anchor="middle">kVp above 90 = low subject contrast; 65-70 = high</text>
+        </svg>''')
+
+
+def _svg_r07_geometric():
+    return (_SVG_OPEN.format(w=900, h=440) + _title(900, "PENUMBRA, MAGNIFICATION AND DISTORTION (DMR p102-106)") + f'''
+            <rect x="24" y="50" width="440" height="360" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="244" y="72" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">GEOMETRIC UNSHARPNESS  Ug = F x d / D</text>
+            <rect x="60" y="88" width="60" height="16" fill="#f59e0b" rx="3"/><text x="90" y="82" fill="#fbbf24" font-size="10" text-anchor="middle">focal spot F</text>
+            <rect x="215" y="195" width="34" height="34" fill="#64748b" stroke="#e2e8f0"/><text x="232" y="190" fill="#e2e8f0" font-size="10" text-anchor="middle">object</text>
+            <line x1="60" y1="104" x2="400" y2="320" stroke="#a78bfa" stroke-width="1.4"/><line x1="120" y1="104" x2="450" y2="320" stroke="#a78bfa" stroke-width="1.4"/>
+            <line x1="60" y1="104" x2="450" y2="320" stroke="#f472b6" stroke-width="1" stroke-dasharray="4,3"/><line x1="120" y1="104" x2="400" y2="320" stroke="#f472b6" stroke-width="1" stroke-dasharray="4,3"/>
+            <rect x="40" y="320" width="410" height="8" fill="#e2e8f0"/><text x="440" y="346" fill="#e2e8f0" font-size="10" text-anchor="end">film</text>
+            <rect x="400" y="320" width="50" height="8" fill="#fbbf24"/><text x="425" y="362" fill="#fde68a" font-size="10" text-anchor="middle">penumbra Ug</text>
+            <line x1="40" y1="104" x2="40" y2="212" stroke="#94a3b8"/><text x="34" y="164" fill="#93c5fd" font-size="10" text-anchor="end">D</text>
+            <line x1="40" y1="212" x2="40" y2="320" stroke="#94a3b8"/><text x="34" y="270" fill="#93c5fd" font-size="10" text-anchor="end">d</text>
+            <text x="244" y="388" fill="#cbd5e1" font-size="10" text-anchor="middle">Small focal spot, small d, large D = sharp (lingual cusps sharper than buccal)</text>
+            <rect x="488" y="50" width="388" height="360" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="682" y="72" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">DISTORTION</text>
+            <text x="582" y="100" fill="#fbbf24" font-size="10.5" font-weight="700" text-anchor="middle">FORESHORTENING</text>
+            <line x1="540" y1="260" x2="640" y2="260" stroke="#e2e8f0" stroke-width="5"/><line x1="580" y1="236" x2="604" y2="140" stroke="#64748b" stroke-width="10"/>
+            {_arrow(590, 112, 590, 256, "#f472b6")}
+            <text x="582" y="290" fill="#cbd5e1" font-size="9.5" text-anchor="middle">ray perpendicular to film,</text><text x="582" y="303" fill="#cbd5e1" font-size="9.5" text-anchor="middle">object not parallel</text>
+            <text x="782" y="100" fill="#fbbf24" font-size="10.5" font-weight="700" text-anchor="middle">ELONGATION</text>
+            <line x1="730" y1="270" x2="840" y2="226" stroke="#e2e8f0" stroke-width="5"/><line x1="760" y1="256" x2="784" y2="140" stroke="#64748b" stroke-width="10"/>
+            {_arrow(742, 112, 787, 252, "#f472b6")}
+            <text x="782" y="290" fill="#cbd5e1" font-size="9.5" text-anchor="middle">ray perpendicular to object,</text><text x="782" y="303" fill="#cbd5e1" font-size="9.5" text-anchor="middle">not to the film</text>
+            <text x="682" y="350" fill="#e2e8f0" font-size="10" text-anchor="middle">Vertical angle up = shortening; down = elongation</text>
+            <text x="682" y="368" fill="#e2e8f0" font-size="10" text-anchor="middle">Horizontal angle off = overlapping</text>
+            <text x="682" y="388" fill="#cbd5e1" font-size="10" text-anchor="middle">Longer PID, smaller OFD = less magnification</text>
+        </svg>''')
+
+
+def _svg_r07_accuracy():
+    def film(x, title, color, overlap):
+        width = 60 if overlap else 34
+        teeth = "".join(f'<rect x="{x + 70 + i * 52}" y="130" width="{width}" height="60" fill="#e2e8f0" fill-opacity="0.9" stroke="#0b1329" rx="8"/>' for i in range(5))
+        return (f'<rect x="{x}" y="60" width="400" height="320" fill="{_PANEL}" stroke="{color}" stroke-width="1.5" rx="8"/>'
+                f'<text x="{x + 200}" y="84" fill="{color}" font-size="11.5" font-weight="700" text-anchor="middle">{title}</text>'
+                f'<rect x="{x + 40}" y="110" width="320" height="130" fill="#13223e" stroke="#94a3b8"/>'
+                + teeth +
+                f'<path d="M{x + 56} 210 L{x + 344} 210" stroke="#fbbf24" stroke-width="3"/>')
+    return (_SVG_OPEN.format(w=900, h=440) + _title(900, "ANATOMICAL ACCURACY: ACCURATE VERSUS INACCURATE FILM (DMR p107)")
+            + film(24, "ACCURATE", "#10b981", False)
+            + film(476, "INACCURATE", "#f472b6", True)
+            + f'''<text x="224" y="270" fill="#cbd5e1" font-size="10" text-anchor="middle">contacts open in at least one projection</text>
+            <text x="224" y="288" fill="#cbd5e1" font-size="10" text-anchor="middle">CEJs and cusps superimposed</text>
+            <text x="224" y="306" fill="#cbd5e1" font-size="10" text-anchor="middle">buccal crest over lingual crest</text>
+            <text x="224" y="324" fill="#cbd5e1" font-size="10" text-anchor="middle">no zygoma over maxillary molar roots</text>
+            <text x="224" y="350" fill="#fde68a" font-size="10" text-anchor="middle">paralleling technique = more accuracy</text>
+            <text x="676" y="270" fill="#cbd5e1" font-size="10" text-anchor="middle">contacts overlapped (horizontal angle off)</text>
+            <text x="676" y="288" fill="#cbd5e1" font-size="10" text-anchor="middle">cusps and CEJs separated</text>
+            <text x="676" y="306" fill="#cbd5e1" font-size="10" text-anchor="middle">alveolar crest doubled</text>
+            <text x="676" y="324" fill="#cbd5e1" font-size="10" text-anchor="middle">zygoma over molar roots</text>
+            <text x="450" y="412" fill="#93c5fd" font-size="10" text-anchor="middle">Coverage: film and beam alignment, film type, projection technique</text>
+        </svg>''')
+
+
+def _svg_r08_projection():
+    def panel(x, title, note1, note2, body):
+        return (f'<rect x="{x}" y="50" width="208" height="330" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.4" rx="8"/>'
+                f'<text x="{x + 104}" y="74" fill="{_ACCENT_TEXT}" font-size="11" font-weight="700" text-anchor="middle">{title}</text>'
+                + body +
+                f'<text x="{x + 104}" y="332" fill="#e2e8f0" font-size="9.5" text-anchor="middle">{note1}</text>'
+                f'<text x="{x + 104}" y="348" fill="#cbd5e1" font-size="9.5" text-anchor="middle">{note2}</text>')
+    tooth = lambda x, y, h: f'<rect x="{x}" y="{y}" width="22" height="{h}" fill="#e2e8f0" rx="8"/>'
+    return (_SVG_OPEN.format(w=900, h=420) + _title(900, "PROJECTION ERRORS (DMR p109-112)")
+            + panel(24, "APICES CUT OFF", "Film too close / flat angle", "Film edge max 1/8 inch beyond crown",
+                    f'<rect x="60" y="150" width="130" height="90" fill="#13223e" stroke="#94a3b8"/>{tooth(100, 112, 90)}<text x="125" y="258" fill="#f472b6" font-size="9.5" text-anchor="middle">roots beyond the film</text>')
+            + panel(250, "OVERLAPPED CONTACTS", "Horizontal angle not through", "interproximal spaces",
+                    f'<rect x="276" y="130" width="156" height="100" fill="#13223e" stroke="#94a3b8"/>{tooth(310, 146, 70)}{tooth(322, 146, 70)}{tooth(354, 146, 70)}{tooth(366, 146, 70)}<text x="354" y="258" fill="#f472b6" font-size="9.5" text-anchor="middle">crowns overlap</text>')
+            + panel(476, "FORESHORTENING", "Vertical angle too steep (bisecting)", "or film not parallel (paralleling)",
+                    f'<line x1="500" y1="250" x2="660" y2="250" stroke="#e2e8f0" stroke-width="5"/><rect x="570" y="190" width="22" height="60" fill="#e2e8f0" rx="8"/>{_arrow(580, 100, 580, 188, "#f472b6")}<text x="580" y="276" fill="#f472b6" font-size="9.5" text-anchor="middle">short image</text>')
+            + panel(702, "ELONGATION", "Vertical angle too flat", "or film not parallel to long axis",
+                    f'<line x1="726" y1="250" x2="886" y2="250" stroke="#e2e8f0" stroke-width="5"/><rect x="796" y="150" width="22" height="100" fill="#e2e8f0" rx="8"/>{_arrow(740, 110, 800, 190, "#f472b6")}<text x="806" y="276" fill="#f472b6" font-size="9.5" text-anchor="middle">long image</text>')
+            + f'''<text x="450" y="402" fill="#fbbf24" font-size="10" text-anchor="middle">Bite wing: +10 degrees; front edge at midline of mandibular canine (distal canine) or second premolar (third molar)</text>
+        </svg>''')
+
+
+def _svg_r08_exposure():
+    return (_SVG_OPEN.format(w=900, h=440) + _title(900, "LIGHT FILM AND DARK FILM: CAUSE TO CORRECTION (DMR p115-117)")
+            + _box(340, 52, 220, 30, "FAULTY DENSITY", "#fbbf24", 11)
+            + '<line x1="450" y1="82" x2="450" y2="100" stroke="#94a3b8"/><line x1="170" y1="100" x2="730" y2="100" stroke="#94a3b8"/><line x1="170" y1="100" x2="170" y2="116" stroke="#94a3b8"/><line x1="730" y1="100" x2="730" y2="116" stroke="#94a3b8"/>'
+            + _box(60, 116, 220, 30, "LOW DENSITY (LIGHT)", "#60a5fa", 11)
+            + _box(620, 116, 220, 30, "HIGH DENSITY (DARK)", "#f472b6", 11)
+            + _box(24, 170, 292, 40, "Exposure short; distance long; kVp or mA low", "#60a5fa", 9.5)
+            + _box(24, 222, 292, 40, "Wrong film side; line voltage drop; wrong screen", "#60a5fa", 9.5)
+            + _box(24, 274, 292, 40, "Underdevelopment: short, cold, exhausted, dilute", "#60a5fa", 9.5)
+            + _box(24, 326, 292, 40, "Excessive fixation", "#60a5fa", 9.5)
+            + _box(584, 170, 292, 40, "Exposure long; kVp or mA high; distance short", "#f472b6", 9.5)
+            + _box(584, 222, 292, 40, "Timer inaccurate (check with spinning top)", "#f472b6", 9.5)
+            + _box(584, 274, 292, 40, "Overdevelopment: long, hot, overstrength", "#f472b6", 9.5)
+            + _box(584, 326, 292, 40, "Light exposure; improper safe light", "#f472b6", 9.5)
+            + f'''<text x="450" y="200" fill="#fbbf24" font-size="10.5" text-anchor="middle" font-weight="700">CORRECTIONS</text>
+            <text x="450" y="222" fill="#cbd5e1" font-size="9.5" text-anchor="middle">Light: raise kVp about 5; mAs one factor;</text>
+            <text x="450" y="236" fill="#cbd5e1" font-size="9.5" text-anchor="middle">developer to 70 F; separate circuit</text>
+            <text x="450" y="268" fill="#cbd5e1" font-size="9.5" text-anchor="middle">Dark: reduce time, kVp or mA;</text>
+            <text x="450" y="282" fill="#cbd5e1" font-size="9.5" text-anchor="middle">time temperature method; 70 F</text>
+            <text x="450" y="320" fill="#93c5fd" font-size="9.5" text-anchor="middle">Safe light: Wratten 6B, 4 feet;</text>
+            <text x="450" y="334" fill="#93c5fd" font-size="9.5" text-anchor="middle">fix 1-2 minutes before white light</text>
+            <text x="450" y="412" fill="#fde68a" font-size="10" text-anchor="middle">High contrast = low kVp, overdevelopment; low contrast = high kVp, scatter, underdevelopment</text>
+        </svg>''')
+
+
+def _svg_r08_artifacts():
+    def cell(x, title, cause, body):
+        return (f'<rect x="{x}" y="56" width="168" height="260" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.4" rx="8"/>'
+                f'<text x="{x + 84}" y="78" fill="{_ACCENT_TEXT}" font-size="10.5" font-weight="700" text-anchor="middle">{title}</text>'
+                f'<rect x="{x + 24}" y="92" width="120" height="110" fill="#13223e" stroke="#94a3b8"/>' + body +
+                f'<text x="{x + 84}" y="226" fill="#e2e8f0" font-size="9" text-anchor="middle">{cause[0]}</text>'
+                f'<text x="{x + 84}" y="240" fill="#cbd5e1" font-size="9" text-anchor="middle">{cause[1]}</text>'
+                f'<text x="{x + 84}" y="254" fill="#cbd5e1" font-size="9" text-anchor="middle">{cause[2]}</text>')
+    return (_SVG_OPEN.format(w=900, h=400) + _title(900, "MANUAL PROCESSING ARTIFACTS (DMR p118-123)")
+            + cell(24, "STATIC (NAKED TREE)", ("Electrical discharge;", "low humidity; rapid film", "removal; humidify 50-75%"),
+                   '<path d="M84 100 L84 150 M84 120 L64 140 M84 128 L108 146 M84 150 L74 190 M84 150 L102 188" stroke="#0b1329" stroke-width="2.4" fill="none" stroke-linecap="round" transform="translate(12 0)"/>')
+            + cell(204, "BLACK CRESCENT", ("Rough handling;", "handle by the edges", "only"),
+                   '<path d="M70 120 Q110 100 120 150" stroke="#0b1329" stroke-width="6" fill="none"/>')
+            + cell(384, "AIR BELLS", ("Air trapped on film;", "agitate on immersion", "in developer"),
+                   '<circle cx="86" cy="130" r="7" fill="#e2e8f0"/><circle cx="118" cy="160" r="5" fill="#e2e8f0"/><circle cx="104" cy="115" r="4" fill="#e2e8f0"/>')
+            + cell(564, "RETICULATION", ("Sudden temperature", "change or weak fixer;", "orange peel crazing"),
+                   '<path d="M70 110 L96 124 L88 150 L116 160 L100 186 M96 124 L124 120 M116 160 L138 150" stroke="#0b1329" stroke-width="1.5" fill="none"/>')
+            + cell(744, "DARK FLOW MARKS", ("Alkali bromide drains;", "weak or hot developer;", "vertical agitation"),
+                   '<path d="M80 100 L80 190 M100 100 L100 190 M120 100 L120 190" stroke="#0b1329" stroke-width="5" stroke-opacity="0.7" fill="none"/>')
+            + f'''<text x="450" y="344" fill="#fbbf24" font-size="10" text-anchor="middle">Fixing time = twice developing; rinse 15-20 seconds; final wash at least 15-20 minutes</text>
+            <text x="450" y="364" fill="#cbd5e1" font-size="10" text-anchor="middle">Fluoride on fingers: soap and water or vinegar; vertical white line on OPG = exposure switch released</text>
+        </svg>''')
+
+
+def _svg_r08_automatic():
+    stages = [("FEED", 40), ("DEVELOPER", 170), ("CROSSOVER", 310), ("FIXER", 440), ("WASH", 570), ("DRYER", 700)]
+    parts = [_SVG_OPEN.format(w=900, h=420), _title(900, "AUTOMATIC PROCESSOR: IN-LINE ROLLER TRANSPORT AND FAULT ZONES (DMR p124-126)")]
+    for name, x in stages:
+        w = 100 if name != "CROSSOVER" else 90
+        parts.append(_box(x, 100, w, 90, name, "#60a5fa", 10))
+        parts.append(f'<circle cx="{x + 25}" cy="176" r="8" fill="none" stroke="#94a3b8"/><circle cx="{x + w - 25}" cy="176" r="8" fill="none" stroke="#94a3b8"/>')
+    parts.append('<line x1="20" y1="150" x2="840" y2="150" stroke="#fbbf24" stroke-dasharray="5,4" stroke-width="2"/><text x="440" y="90" fill="#fbbf24" font-size="10.5" text-anchor="middle">film path (rollers driven by a constant speed motor)</text>')
+    notes = [(220, "Fixer splashed in = light or fogged films", "#f472b6"), (440, "Weak or depleted fixer = films not dry, smudges", "#f472b6"),
+             (620, "Dirty rollers = scratches, pressure marks, dark spots", "#f472b6"), (750, "Hot dryer = drying pattern; cold = wet", "#f472b6")]
+    for i, (x, t, c) in enumerate(notes):
+        y = 230 + i * 28
+        parts.append(f'<line x1="{x}" y1="190" x2="{x}" y2="{y - 10}" stroke="{c}" stroke-dasharray="3,3"/><text x="{x}" y="{y}" fill="#e2e8f0" font-size="9.5" text-anchor="middle">{t}</text>')
+    parts.append('<text x="450" y="382" fill="#93c5fd" font-size="10" text-anchor="middle">Dark films: developer too hot (water 75-78 F), cover light leak, too much replenisher | Water flow 1/2 to 1 gallon per minute</text>')
+    parts.append('<text x="450" y="402" fill="#cbd5e1" font-size="10" text-anchor="middle">Safe light 7 1/2 watt frosted bulb, 4 feet | Hand develop films of the same box to find batch defects</text>')
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_r09_film():
+    layers = [("SUPER COAT (protective gelatin)", "#94a3b8", 40), ("EMULSION: silver halide in gelatin", "#a78bfa", 56), ("SUBSTRATUM (adhesive)", "#60a5fa", 22),
+              ("BASE: polyethylene terephthalate 0.2 mm, blue tint", "#38bdf8", 70), ("SUBSTRATUM (adhesive)", "#60a5fa", 22),
+              ("EMULSION: silver halide in gelatin", "#a78bfa", 56), ("SUPER COAT (protective gelatin)", "#94a3b8", 40)]
+    parts = [_SVG_OPEN.format(w=900, h=460), _title(900, "COMPOSITION OF A DOUBLE COATED DENTAL FILM (DMR p127-128)")]
+    y = 56
+    for label, col, h in layers:
+        parts.append(f'<rect x="60" y="{y}" width="420" height="{h}" fill="#13223e" stroke="{col}" stroke-width="1.6"/><text x="270" y="{y + h / 2 + 4}" fill="#e2e8f0" font-size="10.5" text-anchor="middle">{label}</text>')
+        y += h + 4
+    parts.append(f'<rect x="520" y="56" width="356" height="330" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>')
+    lines = ["Silver bromide 80-99 percent", "Silver iodide 1-10 percent (adds sensitivity)", "Sulphur contamination adds sensitivity", "Gelatin from cattle bone keeps grains dispersed",
+             "Speed: A, B, C slow; D, E, F fast; G = 800", "Only D and E used intraorally", "Larger crystal = faster = less contrast", "Safe film = acetate polyester base"]
+    for i, t in enumerate(lines):
+        parts.append(f'<text x="540" y="{86 + i * 28}" fill="#cbd5e1" font-size="10.5">{t}</text>')
+    parts.append('<text x="450" y="440" fill="#fbbf24" font-size="10.5" text-anchor="middle">Single coated = sharper but more exposure (industrial); double coated = less exposure (most dental films)</text>')
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_r09_packet():
+    return (_SVG_OPEN.format(w=900, h=440) + _title(900, "FILM PACKET AND RINN XCP FILM HOLDER (DMR p129-133)") + f'''
+            <rect x="24" y="50" width="420" height="360" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="234" y="72" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">EXPLODED FILM PACKET</text>
+            <rect x="60" y="90" width="150" height="100" fill="#f8fafc" stroke="#94a3b8" rx="8"/><circle cx="80" cy="106" r="4" fill="#64748b"/>
+            <text x="135" y="144" fill="#0b1329" font-size="9.5" text-anchor="middle">outer wrapper, tube side</text><text x="135" y="158" fill="#0b1329" font-size="9" text-anchor="middle">raised dot to incisal edge</text>
+            <rect x="240" y="90" width="150" height="100" fill="#64748b" stroke="#94a3b8"/><path d="M250 100 L380 180 M250 180 L380 100" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+            <text x="315" y="144" fill="#f1f5f9" font-size="9.5" text-anchor="middle">lead foil (diamond pattern)</text>
+            <rect x="60" y="214" width="150" height="100" fill="#0f172a" stroke="#94a3b8"/><text x="135" y="268" fill="#e2e8f0" font-size="9.5" text-anchor="middle">black paper wrap</text>
+            <rect x="240" y="214" width="150" height="100" fill="#1d4ed8" stroke="#94a3b8" rx="8"/><circle cx="258" cy="230" r="4" fill="#e2e8f0"/><text x="315" y="268" fill="#e2e8f0" font-size="9.5" text-anchor="middle">film, embossed dot</text>
+            <text x="234" y="346" fill="#cbd5e1" font-size="10" text-anchor="middle">Lead foil: stops rays to the tongue, back scatter, rigidity</text>
+            <text x="234" y="364" fill="#f472b6" font-size="10" text-anchor="middle">Reversed packet = tyre track or herring bone</text>
+            <text x="234" y="384" fill="#cbd5e1" font-size="10" text-anchor="middle">No 0 22x35; No 1 24x40; No 2 31x41; occlusal 57x76 mm</text>
+            <rect x="468" y="50" width="408" height="360" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="672" y="72" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">RINN XCP (PARALLELING)</text>
+            <rect x="520" y="230" width="90" height="26" fill="#475569" stroke="#e2e8f0" rx="4"/><text x="565" y="248" fill="#e2e8f0" font-size="9.5" text-anchor="middle">bite block</text>
+            <rect x="500" y="150" width="14" height="100" fill="#1d4ed8" stroke="#e2e8f0"/><text x="506" y="140" fill="#93c5fd" font-size="9.5" text-anchor="middle">film</text>
+            <line x1="610" y1="243" x2="810" y2="243" stroke="#94a3b8" stroke-width="6"/><text x="710" y="268" fill="#cbd5e1" font-size="9.5" text-anchor="middle">indicator rod (stainless steel)</text>
+            <rect x="760" y="210" width="40" height="66" fill="none" stroke="#fbbf24" stroke-width="2.5"/><text x="780" y="300" fill="#fde68a" font-size="9.5" text-anchor="middle">locator ring (rectangular)</text>
+            <rect x="820" y="200" width="40" height="86" fill="#13223e" stroke="#a78bfa"/><text x="840" y="190" fill="#c4b5fd" font-size="9.5" text-anchor="middle">cone</text>
+            {_arrow(842, 160, 842, 198, "#f472b6")}
+            <text x="672" y="340" fill="#e2e8f0" font-size="10" text-anchor="middle">Designed by Updegrave, Temple University</text>
+            <text x="672" y="358" fill="#cbd5e1" font-size="10" text-anchor="middle">Locator ring prevents cone cutting; reduces exposure</text>
+            <text x="672" y="376" fill="#cbd5e1" font-size="10" text-anchor="middle">Plastic XCP: steam autoclave only</text>
+        </svg>''')
+
+
+def _svg_r09_cassette():
+    return (_SVG_OPEN.format(w=900, h=440) + _title(900, "CASSETTE AND INTENSIFYING SCREEN (DMR p135-137)") + f'''
+            <rect x="24" y="50" width="420" height="360" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="234" y="72" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">LOADED RIGID CASSETTE</text>
+            <rect x="70" y="100" width="320" height="30" fill="#13223e" stroke="#94a3b8"/><text x="230" y="120" fill="#e2e8f0" font-size="10" text-anchor="middle">front cover (plastic or low density metal) faces the tube</text>
+            <rect x="70" y="138" width="320" height="22" fill="#14532d" stroke="#10b981"/><text x="230" y="153" fill="#bbf7d0" font-size="10" text-anchor="middle">intensifying screen</text>
+            <rect x="70" y="164" width="320" height="10" fill="#e2e8f0"/><text x="230" y="190" fill="#e2e8f0" font-size="10" text-anchor="middle">film (between the two screens)</text>
+            <rect x="70" y="198" width="320" height="22" fill="#14532d" stroke="#10b981"/><text x="230" y="213" fill="#bbf7d0" font-size="10" text-anchor="middle">intensifying screen</text>
+            <rect x="70" y="224" width="320" height="34" fill="#475569" stroke="#e2e8f0"/><text x="230" y="245" fill="#f1f5f9" font-size="10" text-anchor="middle">back plate: heavy metal lined with lead</text>
+            {_arrow(230, 82, 230, 98, "#f472b6")}
+            <text x="230" y="290" fill="#cbd5e1" font-size="10" text-anchor="middle">Light tight; screen and film in perfect contact</text>
+            <text x="230" y="308" fill="#cbd5e1" font-size="10" text-anchor="middle">Loaded in the dark room; metal L or R on front cover</text>
+            <text x="230" y="334" fill="#fde68a" font-size="10" text-anchor="middle">Screen film system 10 to 60 times more sensitive</text>
+            <rect x="468" y="50" width="408" height="360" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="672" y="72" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">SCREEN LAYERS</text>
+            <rect x="520" y="96" width="300" height="26" fill="#13223e" stroke="#94a3b8"/><text x="670" y="113" fill="#e2e8f0" font-size="10" text-anchor="middle">coat (protects the phosphor layer)</text>
+            <rect x="520" y="126" width="300" height="44" fill="#14532d" stroke="#10b981"/><text x="670" y="152" fill="#bbf7d0" font-size="10" text-anchor="middle">phosphor layer (X-ray photon to many light photons)</text>
+            <rect x="520" y="174" width="300" height="26" fill="#f8fafc" stroke="#94a3b8"/><text x="670" y="191" fill="#0b1329" font-size="10" text-anchor="middle">reflecting layer: MgO or TiO2</text>
+            <rect x="520" y="204" width="300" height="36" fill="#13223e" stroke="#94a3b8"/><text x="670" y="226" fill="#e2e8f0" font-size="10" text-anchor="middle">base 0.25 mm (cardboard or polyester)</text>
+            <text x="672" y="276" fill="#e2e8f0" font-size="10" text-anchor="middle">Calcium tungstate = blue; rare earth = green (4 x more efficient)</text>
+            <text x="672" y="294" fill="#cbd5e1" font-size="10" text-anchor="middle">Unsharpness 0.15 mm (high definition) to 0.45 mm (high speed)</text>
+            <text x="672" y="312" fill="#cbd5e1" font-size="10" text-anchor="middle">Mottle: screen mottle and quantum mottle</text>
+            <text x="672" y="334" fill="#fbbf24" font-size="10" text-anchor="middle">Lead screens: 250 kV or cobalt 60 only; 0.1 and 0.15 mm</text>
+            <text x="672" y="356" fill="#cbd5e1" font-size="10" text-anchor="middle">Store film 50-70 F, humidity 30-50 percent</text>
+        </svg>''')
+
+
+def _svg_r09_grid():
+    strips = "".join(f'<rect x="{90 + i * 38}" y="150" width="8" height="90" fill="#475569" stroke="#e2e8f0"/>' for i in range(9))
+    return (_SVG_OPEN.format(w=900, h=440) + _title(900, "GRID, FILTER AND COLLIMATOR (DMR p138-144)") + f'''
+            <rect x="24" y="50" width="420" height="360" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="234" y="72" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">GRID BETWEEN PATIENT AND FILM</text>
+            <rect x="70" y="90" width="340" height="36" fill="#13223e" stroke="#94a3b8"/><text x="240" y="113" fill="#e2e8f0" font-size="10" text-anchor="middle">patient (scatter produced)</text>
+            {strips}
+            <rect x="80" y="150" width="330" height="90" fill="none" stroke="#94a3b8"/>
+            <rect x="70" y="250" width="340" height="10" fill="#e2e8f0"/><text x="240" y="276" fill="#e2e8f0" font-size="10" text-anchor="middle">film</text>
+            {_arrow(145, 128, 145, 250, "#60a5fa")}{_arrow(260, 128, 260, 250, "#60a5fa")}
+            <line x1="330" y1="128" x2="370" y2="188" stroke="#f472b6" stroke-width="2"/><text x="350" y="210" fill="#f9a8d4" font-size="9.5" text-anchor="middle">scatter absorbed</text>
+            <text x="234" y="302" fill="#cbd5e1" font-size="10" text-anchor="middle">strip width d, interspace D, height h; grid ratio 8 to 10</text>
+            <text x="234" y="320" fill="#cbd5e1" font-size="10" text-anchor="middle">Removes 80-90 percent scatter; K 1.5 to 3.5; exposure doubles</text>
+            <text x="234" y="340" fill="#fde68a" font-size="10" text-anchor="middle">Potter Bucky moves at 90 degrees to the strips</text>
+            <text x="234" y="360" fill="#cbd5e1" font-size="10" text-anchor="middle">Types: linear, focused, pseudo-focused, crossed</text>
+            <rect x="468" y="50" width="408" height="360" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="672" y="72" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">FILTRATION AND COLLIMATION</text>
+            <rect x="500" y="96" width="140" height="44" fill="#13223e" stroke="#a78bfa"/><text x="570" y="122" fill="#c4b5fd" font-size="10" text-anchor="middle">tube head</text>
+            <rect x="640" y="102" width="12" height="32" fill="#cbd5e1"/><text x="646" y="94" fill="#e2e8f0" font-size="9" text-anchor="middle">Al</text>
+            <rect x="660" y="96" width="54" height="44" fill="#475569" stroke="#e2e8f0"/><rect x="678" y="104" width="18" height="28" fill="#0b1329"/><text x="687" y="152" fill="#cbd5e1" font-size="9" text-anchor="middle">collimator</text>
+            {_arrow(687, 150, 687, 196, "#fbbf24")}
+            <text x="672" y="226" fill="#e2e8f0" font-size="10" text-anchor="middle">Total = inherent (glass, oil, window) + added</text>
+            <text x="672" y="244" fill="#cbd5e1" font-size="10" text-anchor="middle">1.5 mm Al to 70 kVp; 2.5 mm Al above; minimum 0.25 mm</text>
+            <text x="672" y="262" fill="#cbd5e1" font-size="10" text-anchor="middle">Al 30-120 kV; Cu 100-250; Sn 200-600; Pb 600 kV-2 mV</text>
+            <text x="672" y="280" fill="#cbd5e1" font-size="10" text-anchor="middle">Useful energies 35 to 55 keV; hardens the beam</text>
+            <text x="672" y="306" fill="#fde68a" font-size="10" text-anchor="middle">Collimators: diaphragm, tubular, rectangular, slit (OPG)</text>
+            <text x="672" y="324" fill="#cbd5e1" font-size="10" text-anchor="middle">Longer tube = smaller penumbra</text>
+            <text x="672" y="350" fill="#cbd5e1" font-size="10" text-anchor="middle">Illuminator: uniform, dimmer, flicker free</text>
+        </svg>''')
+
+
+def _svg_r10_latent():
+    def grain(x, title, fill, note, dot):
+        return (f'<rect x="{x}" y="60" width="200" height="270" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.4" rx="8"/>'
+                f'<text x="{x + 100}" y="84" fill="{_ACCENT_TEXT}" font-size="11" font-weight="700" text-anchor="middle">{title}</text>'
+                f'<polygon points="{x + 100},110 {x + 160},150 {x + 140},215 {x + 60},215 {x + 40},150" fill="{fill}" stroke="#e2e8f0" stroke-width="1.6"/>'
+                f'{dot}<text x="{x + 100}" y="250" fill="#e2e8f0" font-size="9.5" text-anchor="middle">{note[0]}</text>'
+                f'<text x="{x + 100}" y="266" fill="#cbd5e1" font-size="9.5" text-anchor="middle">{note[1]}</text>'
+                f'<text x="{x + 100}" y="282" fill="#cbd5e1" font-size="9.5" text-anchor="middle">{note[2]}</text>')
+    return (_SVG_OPEN.format(w=900, h=420) + _title(900, "LATENT IMAGE, DEVELOPMENT AND FIXATION OF A SILVER HALIDE GRAIN (DMR p145-146)")
+            + grain(24, "1. EXPOSED GRAIN", "#334155", ("X-ray photon frees an electron;", "image site traps it (negative);", "interstitial Ag+ neutralizes: Ag atom"),
+                    '<circle cx="124" cy="196" r="6" fill="#fbbf24"/><text x="150" y="200" fill="#fde68a" font-size="9">image site</text>')
+            + grain(246, "2. DEVELOPER", "#0b1329", ("Reduces exposed halide to", "black metallic silver; unexposed", "unaffected (fog if too long)"),
+                    '<circle cx="124" cy="170" r="4" fill="#e2e8f0"/><circle cx="144" cy="190" r="4" fill="#e2e8f0"/><circle cx="110" cy="195" r="4" fill="#e2e8f0"/>')
+            + grain(468, "3. FIXER", "#0b1329", ("Removes unexposed silver halide", "(clear areas); black silver stays;", "hardens and shrinks the emulsion"),
+                    '<circle cx="124" cy="170" r="4" fill="#e2e8f0"/><circle cx="144" cy="190" r="4" fill="#e2e8f0"/>')
+            + grain(690, "4. WASH AND DRY", "#13223e", ("Remove thiosulphate or brown", "silver sulphide stains; rinse 30 s,", "wash not over 30 min, dry"),
+                    '<circle cx="124" cy="180" r="4" fill="#e2e8f0"/>')
+            + f'''<text x="450" y="356" fill="#fbbf24" font-size="10.5" text-anchor="middle">Developer: hydroquinone (contrast) + metol (detail) + sulphite + carbonate + bromide + glutaraldehyde</text>
+            <text x="450" y="376" fill="#cbd5e1" font-size="10.5" text-anchor="middle">Fixer: thiosulphate + sulphite + acetic acid (pH 4 to 4.5) + alum hardener; fix twice the developing time</text>
+            <text x="450" y="398" fill="#93c5fd" font-size="10" text-anchor="middle">Radiolucent = much silver = black; radiopaque = no silver deposit = white</text>
+        </svg>''')
+
+
+def _svg_r10_darkroom():
+    return (_SVG_OPEN.format(w=900, h=440) + _title(900, "DARKROOM PLAN AND SAFE LIGHT (DMR p149-152)") + f'''
+            <rect x="24" y="50" width="600" height="360" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <rect x="40" y="70" width="170" height="150" fill="#13223e" stroke="#60a5fa" stroke-dasharray="5,3"/><text x="125" y="92" fill="#93c5fd" font-size="10.5" font-weight="700" text-anchor="middle">DIMMEST ZONE</text><text x="125" y="108" fill="#cbd5e1" font-size="9.5" text-anchor="middle">load cassettes; open films</text>
+            <rect x="228" y="70" width="180" height="150" fill="#1e293b" stroke="#fbbf24" stroke-dasharray="5,3"/><text x="318" y="92" fill="#fde68a" font-size="10.5" font-weight="700" text-anchor="middle">MEDIUM ZONE</text>
+            <rect x="244" y="116" width="70" height="80" fill="#475569" stroke="#e2e8f0"/><text x="279" y="146" fill="#f1f5f9" font-size="9" text-anchor="middle">developer</text><text x="279" y="160" fill="#f1f5f9" font-size="9" text-anchor="middle">(left)</text>
+            <rect x="322" y="116" width="70" height="80" fill="#475569" stroke="#e2e8f0"/><text x="357" y="146" fill="#f1f5f9" font-size="9" text-anchor="middle">fixer</text><text x="357" y="160" fill="#f1f5f9" font-size="9" text-anchor="middle">(right)</text>
+            <rect x="426" y="70" width="180" height="150" fill="#334155" stroke="#f472b6" stroke-dasharray="5,3"/><text x="516" y="92" fill="#f9a8d4" font-size="10.5" font-weight="700" text-anchor="middle">BRIGHT ZONE</text><text x="516" y="108" fill="#cbd5e1" font-size="9.5" text-anchor="middle">wash; dry rack and drip pan</text>
+            <circle cx="140" cy="262" r="10" fill="#dc2626"/><text x="170" y="266" fill="#fecaca" font-size="10">safe light: orange-red, 7 1/2-15 W, 4 feet above work area</text>
+            <text x="324" y="300" fill="#cbd5e1" font-size="10" text-anchor="middle">Counter for unwrapping films: clean and dry, 3 feet from the tank</text>
+            <text x="324" y="320" fill="#cbd5e1" font-size="10" text-anchor="middle">3 x 3 feet (single dentist) to 16-20 square feet; 70 F; humidity 50-70 percent</text>
+            <text x="324" y="340" fill="#cbd5e1" font-size="10" text-anchor="middle">No fluorescent lights (after glow); light tight door; hot and cold water, utility sink</text>
+            <text x="324" y="364" fill="#fbbf24" font-size="10" text-anchor="middle">Master tank 8 x 10 inch; insert tanks one gallon; stainless steel type 316, no solder</text>
+            <rect x="648" y="50" width="228" height="360" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="762" y="72" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">COIN TEST</text>
+            <rect x="680" y="96" width="164" height="90" fill="#0f172a" stroke="#94a3b8"/><circle cx="762" cy="141" r="22" fill="#e2e8f0"/>
+            <text x="762" y="212" fill="#cbd5e1" font-size="9.5" text-anchor="middle">coin on unwrapped film, safe light on,</text><text x="762" y="226" fill="#cbd5e1" font-size="9.5" text-anchor="middle">about 5 minutes; develop</text>
+            <text x="762" y="252" fill="#f9a8d4" font-size="9.5" text-anchor="middle">coin image seen = unsafe light</text>
+            <text x="762" y="280" fill="#93c5fd" font-size="9.5" text-anchor="middle">Filters: Moralite (not screen films),</text><text x="762" y="294" fill="#93c5fd" font-size="9.5" text-anchor="middle">Wratten 6B, Red GBX-2</text>
+            <text x="762" y="322" fill="#cbd5e1" font-size="9.5" text-anchor="middle">Handling time under safe light</text><text x="762" y="336" fill="#cbd5e1" font-size="9.5" text-anchor="middle">about 5 minutes</text>
+        </svg>''')
+
+
+def _svg_r10_manual():
+    temps = [(65, 6.0), (68, 5.0), (70, 4.5), (72, 4.0), (75, 3.0), (80, 2.5)]
+    parts = [_SVG_OPEN.format(w=900, h=440), _title(900, "TIME TEMPERATURE METHOD: TABLE 10.1 AND STEPS (DMR p153-155)")]
+    parts.append(f'<rect x="24" y="50" width="440" height="360" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>')
+    parts.append('<line x1="80" y1="350" x2="440" y2="350" stroke="#94a3b8"/><line x1="80" y1="350" x2="80" y2="90" stroke="#94a3b8"/>')
+    parts.append('<text x="260" y="384" fill="#cbd5e1" font-size="10" text-anchor="middle">Developer temperature (degrees F)</text><text x="44" y="220" fill="#cbd5e1" font-size="10" transform="rotate(-90 44 220)" text-anchor="middle">Developing time (minutes)</text>')
+    pts = []
+    for t, m in temps:
+        x = 80 + (t - 62) * 20
+        y = 350 - m * 36
+        pts.append((x, y))
+        parts.append(f'<circle cx="{x}" cy="{y}" r="5" fill="#fbbf24"/><text x="{x}" y="{y - 10}" fill="#fde68a" font-size="9.5" text-anchor="middle">{m}</text><text x="{x}" y="366" fill="#94a3b8" font-size="9" text-anchor="middle">{t}</text>')
+    parts.append('<polyline points="' + " ".join(f"{x},{y}" for x, y in pts) + '" fill="none" stroke="#60a5fa" stroke-width="2"/>')
+    parts.append('<text x="260" y="76" fill="#93c5fd" font-size="10.5" text-anchor="middle">Optimum 68 to 70 F; fixer about twice the developer time</text>')
+    parts.append(f'<rect x="488" y="50" width="388" height="360" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>')
+    steps = ["1 Replenish and stir (separate paddles)", "2 Check temperature 68-70 F; set timer", "3 Mount on hangers; label; safe light on",
+             "4 Develop: immerse, agitate, then leave", "5 Rinse 20-30 s in circulating water", "6 Fix about double time; agitate 5 of 30 s",
+             "7 Wash at least 10 minutes", "8 Dry; heated cabinet not above 120 F", "9 Envelope, view box, labelled mount"]
+    for i, s in enumerate(steps):
+        parts.append(f'<text x="508" y="{82 + i * 28}" fill="#e2e8f0" font-size="10.5">{s}</text>')
+    parts.append('<text x="682" y="350" fill="#fbbf24" font-size="10" text-anchor="middle">Reference film: double packet after fresh solutions</text>')
+    parts.append('<text x="682" y="368" fill="#cbd5e1" font-size="10" text-anchor="middle">Change fixer when developer is changed</text>')
+    parts.append('<text x="682" y="388" fill="#cbd5e1" font-size="10" text-anchor="middle">Tank cleaning: 1.5 oz HCl in 128 oz water</text>')
+    parts.append('</svg>')
+    return "".join(parts)
+
+
+def _svg_r10_other():
+    return (_SVG_OPEN.format(w=900, h=440) + _title(900, "AUTOMATIC PROCESSING, CR AND DR WORKFLOWS (DMR p155-160)")
+            + _box(40, 60, 100, 44, "feed", "#60a5fa", 10) + _box(160, 60, 110, 44, "developer", "#60a5fa", 10) + _box(290, 60, 100, 44, "crossover", "#60a5fa", 10)
+            + _box(410, 60, 100, 44, "fixer", "#60a5fa", 10) + _box(530, 60, 100, 44, "wash", "#60a5fa", 10) + _box(650, 60, 100, 44, "dryer", "#60a5fa", 10)
+            + '<line x1="30" y1="82" x2="770" y2="82" stroke="#fbbf24" stroke-dasharray="5,4"/>'
+            + '<text x="450" y="130" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Automatic: 4-7 minutes, uniform, dry film, more grain; developer 81-83 F; replenish 8 oz per gallon per day</text>'
+            + f'''<rect x="24" y="156" width="420" height="250" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="234" y="178" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">CR (COMPUTED RADIOGRAPHY)</text>
+            {_box(44, 200, 110, 40, "IP cassette exposed", "#a78bfa", 9.5)}{_box(184, 200, 100, 40, "reader unit", "#a78bfa", 9.5)}{_box(314, 200, 110, 40, "workstation", "#a78bfa", 9.5)}
+            <text x="234" y="272" fill="#cbd5e1" font-size="10" text-anchor="middle">Image read off; cassette cleared; image enhanced,</text>
+            <text x="234" y="288" fill="#cbd5e1" font-size="10" text-anchor="middle">restored, analyzed, compressed or synthesized</text>
+            <text x="234" y="312" fill="#fde68a" font-size="10" text-anchor="middle">Output: printer, dry laser imager, CD, LAN/WAN, e-mail</text>
+            <rect x="468" y="156" width="408" height="250" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
+            <text x="672" y="178" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">DR (DIGITAL RADIOGRAPHY) AND OTHER METHODS</text>
+            {_box(488, 200, 120, 40, "sensor", "#10b981", 9.5)}{_box(660, 200, 130, 40, "workstation", "#10b981", 9.5)}
+            <line x1="608" y1="220" x2="660" y2="220" stroke="#10b981" stroke-dasharray="4,3"/><text x="634" y="214" fill="#bbf7d0" font-size="8.5" text-anchor="middle">cable or wireless</text>
+            <text x="672" y="272" fill="#cbd5e1" font-size="10" text-anchor="middle">Monobath: alkaline combined solution; rub the packet</text>
+            <text x="672" y="290" fill="#cbd5e1" font-size="10" text-anchor="middle">Day light: glove compartments; yellow dye film</text>
+            <text x="672" y="308" fill="#cbd5e1" font-size="10" text-anchor="middle">Self developing: developer tab, fixer tab at 30 s, rinse 10 min</text>
+            <text x="672" y="334" fill="#f9a8d4" font-size="10" text-anchor="middle">Self developing: no lead foil; poor quality; ready in about 1 minute</text>
+        </svg>''')
+
+
 _REGISTRY = {
+    "rad_r07_density_contrast": _svg_r07_density_contrast,
+    "rad_r07_geometric_characteristics": _svg_r07_geometric,
+    "rad_r07_anatomical_accuracy_coverage": _svg_r07_accuracy,
+    "rad_r08_projection_errors": _svg_r08_projection,
+    "rad_r08_exposure_errors": _svg_r08_exposure,
+    "rad_r08_processing_errors_manual": _svg_r08_artifacts,
+    "rad_r08_automatic_processing_errors": _svg_r08_automatic,
+    "rad_r09_film_classification_composition": _svg_r09_film,
+    "rad_r09_intraoral_packet_holders": _svg_r09_packet,
+    "rad_r09_extraoral_cassettes_screens": _svg_r09_cassette,
+    "rad_r09_grids_filtration_collimation": _svg_r09_grid,
+    "rad_r10_latent_image_chemistry": _svg_r10_latent,
+    "rad_r10_darkroom_equipment": _svg_r10_darkroom,
+    "rad_r10_manual_processing_methods": _svg_r10_manual,
+    "rad_r10_automatic_other_processing": _svg_r10_other,
     "rad_r13_panoramic_principles": _svg_r13_principle,
     "rad_r13_panoramic_errors": _svg_r13_errors,
     "rad_r13_panoramic_landmarks": _svg_r13_landmarks,
@@ -1100,6 +1499,66 @@ def generate_svg_schematic(ch_id, title=""):
 
 
 LAYMAN_ANALOGIES = {
+    "rad_r07_density_contrast": {
+        "title": "Brightness and Contrast Knobs on a Screen",
+        "analogy": "Density is the brightness knob and contrast is the contrast knob on a screen: mAs and time make the whole picture darker or lighter, while kVp decides whether you see only stark black and white (short scale) or many soft greys (long scale)."
+    },
+    "rad_r07_geometric_characteristics": {
+        "title": "A Shadow Cast by a Lamp Instead of a Pinpoint",
+        "analogy": "A large bulb throws a shadow with a soft edge (penumbra); move the object away from the wall or the lamp farther back and the edge sharpens. Tilt the wall and the shadow stretches or shrinks - foreshortening and elongation."
+    },
+    "rad_r07_anatomical_accuracy_coverage": {
+        "title": "Photographing a Row of Books Straight On",
+        "analogy": "Shoot the bookshelf square on and every spine is separate and lined up (open contacts, superimposed cusps); shoot it from an angle and the books overlap and the next shelf's edge cuts across them (overlapping and zygoma over the roots)."
+    },
+    "rad_r08_projection_errors": {
+        "title": "Aiming a Camera at a Standing Figure",
+        "analogy": "Point the camera too steeply down and the figure shrinks; too flat and it stretches; frame it too low and the head is cut off (apices missing); turn the camera sideways and two people overlap (contacts). Always aim through the gap between them."
+    },
+    "rad_r08_exposure_errors": {
+        "title": "Underexposed and Overexposed Photographs",
+        "analogy": "A light film is a photo taken with too little light or developed in tired chemicals; a dark film is too much light or too long in the developer. Before blaming the camera settings check the timer and the chemistry, just as you would with a photograph."
+    },
+    "rad_r08_processing_errors_manual": {
+        "title": "Kitchen Mistakes on a Photograph",
+        "analogy": "Every artifact is a kitchen mistake: too hot a bath crazes the surface (reticulation), trapped bubbles leave unbaked spots (air bells), dry winter air sparks a static crackle, and unwashed fingers leave their own prints."
+    },
+    "rad_r08_automatic_processing_errors": {
+        "title": "A Conveyor Belt Car Wash",
+        "analogy": "In a conveyor car wash a dirty roller scratches every car the same way, tired soap leaves streaks and a jam stops the whole line. When many films show the same mark in the same place, clean the rollers and renew the chemistry."
+    },
+    "rad_r09_film_classification_composition": {
+        "title": "A Sandwich With Silver Crumbs",
+        "analogy": "The film is a sandwich: a clear plastic base in the middle, glue (substratum) on each face, a gelatin spread full of silver halide crumbs (emulsion) and a protective glaze on top (super coat). Bigger crumbs catch light faster but give a coarser picture."
+    },
+    "rad_r09_intraoral_packet_holders": {
+        "title": "A Lead-Backed Envelope and a Rigid Frame",
+        "analogy": "The packet is a light-tight envelope with a lead-lined back so no X-ray escapes to the tongue; the XCP is a rigid frame that keeps the envelope straight and the beam square to it, like a picture frame with a sight on top."
+    },
+    "rad_r09_extraoral_cassettes_screens": {
+        "title": "A Book With Glow-in-the-Dark Pages",
+        "analogy": "The cassette is a book whose two inside pages (the screens) glow when X-rays hit them, and the film is the photographic paper between the pages; because the glow does most of the exposing, far fewer X-rays are needed, as long as the book closes flat with no gap."
+    },
+    "rad_r09_grids_filtration_collimation": {
+        "title": "Blinds, Sunglasses and a Peephole",
+        "analogy": "A grid is Venetian blinds that let straight light through and stop slanting stray light; a filter is sunglasses that cut the weak rays you do not need; a collimator is a peephole that limits the beam to the size of the film."
+    },
+    "rad_r10_latent_image_chemistry": {
+        "title": "Invisible Ink and a Developer",
+        "analogy": "Exposure writes the picture in invisible ink (the latent image); the developer is the reagent that turns the written crystals black, the fixer washes away the unwritten ones, and the washing removes the chemicals so the picture does not stain with age."
+    },
+    "rad_r10_darkroom_equipment": {
+        "title": "A Photographer's Darkroom With a Red Lamp",
+        "analogy": "The red lamp works because film barely sees red, but even a red lamp fogs film if it is too bright, too close or left on too long - the coin test is simply leaving a coin on a film and seeing whether its shadow appears."
+    },
+    "rad_r10_manual_processing_methods": {
+        "title": "Baking by the Clock",
+        "analogy": "Time temperature processing is baking by the recipe: a fixed temperature and a fixed time, never opening the oven door - so if the cake comes out wrong, you know the batter (the exposure) was at fault, not the oven."
+    },
+    "rad_r10_automatic_other_processing": {
+        "title": "A Self Service Photo Booth",
+        "analogy": "The automatic processor is a photo booth: fast, uniform and dry, but a little grainier than hand-developed prints; CR and DR are the digital camera versions - no chemicals at all, only a plate reader or a sensor and a computer."
+    },
     "rad_r01_discovery_and_pioneers": {
         "title": "A Shadow Play Before Anyone Knew the Lamp Was Dangerous",
         "analogy": "The first radiographs were shadow plays: a lamp nobody could see threw the shadow of bone onto a glowing screen. The pioneers learnt the rules of the play (put the plate close and parallel, keep the lamp far away) years before they learnt that the lamp itself burned, which is why the early safety ideas of Rollins and Price read like rules written after the fire."
@@ -1235,6 +1694,111 @@ LAYMAN_ANALOGIES = {
 }
 
 FLASHCARDS = {
+    "rad_r07_density_contrast": [
+        {"q": "Which exposure factor directly controls contrast?", "a": "kVp (p101)."},
+        {"q": "Useful optical density range?", "a": "About 0.3 to 2; D = 0, 1, 2 transmit 100, 10, 1 percent of light (p100)."},
+        {"q": "Who described the characteristic curve?", "a": "Hurter and Driffield, 1890 (p100)."},
+        {"q": "Short scale versus long scale?", "a": "Short scale = low kVp, high contrast; long scale = high kVp, many grays (p101)."},
+        {"q": "How does kVp affect density?", "a": "Directly as the square of kVp; 10 kVp rise doubles output (p99)."}
+    ],
+    "rad_r07_geometric_characteristics": [
+        {"q": "Penumbra formula?", "a": "Ug = F x d / D (p103)."},
+        {"q": "Five types of unsharpness?", "a": "Geometric, motion, film, fog, intensifying screen (p102)."},
+        {"q": "Effect of a longer PID?", "a": "Less magnification (p105)."},
+        {"q": "Foreshortening cause?", "a": "Ray perpendicular to film but object not parallel to it (p106)."},
+        {"q": "Rule for magnification?", "a": "S1/S2 = S-O distance / S-F distance (p106)."}
+    ],
+    "rad_r07_anatomical_accuracy_coverage": [
+        {"q": "Criteria of anatomical accuracy?", "a": "CEJs superimposed; cusps superimposed; contacts open; crest superimposed; no zygoma over molar roots (p107)."},
+        {"q": "Technique with greater periapical accuracy?", "a": "Paralleling (p107)."},
+        {"q": "What does DQE encompass?", "a": "Contrast, blur, speed and noise (p107)."},
+        {"q": "Four groups of factors in Table 7.2?", "a": "Radiation beam; object; technique; recording of the image (p108)."},
+        {"q": "Coverage depends on?", "a": "Film and beam alignment, film type, projection technique (p107)."}
+    ],
+    "rad_r08_projection_errors": [
+        {"q": "Bite wing vertical angulation?", "a": "Always +10 degrees (p112)."},
+        {"q": "Cause of herring bone?", "a": "Film reversed - lead foil facing the cone (p113)."},
+        {"q": "Define phalangioma.", "a": "Patient's finger seen in front of the film, bisecting angle finger holding (p124)."},
+        {"q": "Adumbration?", "a": "Cervical burn out from off horizontal angle; mimics cervical caries (p115)."},
+        {"q": "Bite wing front edge position?", "a": "Midline of mandibular canine; midline of second premolar for the third molar region (p111)."}
+    ],
+    "rad_r08_exposure_errors": [
+        {"q": "How is the timer checked?", "a": "With a spinning top (p116)."},
+        {"q": "Increase in kVp for an underexposed film?", "a": "About 5 kVp (p115)."},
+        {"q": "Safe light filter and distance?", "a": "Wratten 6B for screen films; 4 feet (p117)."},
+        {"q": "Film storage?", "a": "70 F or refrigerator; 50 percent humidity (p118)."},
+        {"q": "High contrast causes?", "a": "Insufficient penetration, overdevelopment, high contrast film or screens, long exposure (p116)."}
+    ],
+    "rad_r08_processing_errors_manual": [
+        {"q": "Fixing time relative to developing?", "a": "Twice the developing time (p118)."},
+        {"q": "Static electricity humidity?", "a": "Dark room humidity 50 to 75 percent; antistatic coating on screens (p121)."},
+        {"q": "Rinse time to avoid stains?", "a": "15 to 20 seconds (p121)."},
+        {"q": "Faded image fixing and wash?", "a": "Fix three times the clearing time; wash 15-20 minutes (p123)."},
+        {"q": "Vertical white line on OPG?", "a": "Exposure switch released then pressed again (p123-124)."}
+    ],
+    "rad_r08_automatic_processing_errors": [
+        {"q": "Most likely developer contaminant?", "a": "Fixer splashed or dripped in (p124)."},
+        {"q": "Incoming water for dark films?", "a": "75 to 78 F (p124)."},
+        {"q": "Safe light for automatic darkroom?", "a": "7 1/2 watt frosted bulb, 4 feet (p125)."},
+        {"q": "Water flow requirement?", "a": "1/2 to 1 gallon per minute (p125)."},
+        {"q": "Detect a bad film batch?", "a": "Hand develop films of the same box (p126)."}
+    ],
+    "rad_r09_film_classification_composition": [
+        {"q": "Film base?", "a": "Polyethylene terephthalate, 0.2 mm, bluish tint (p127)."},
+        {"q": "Silver halide composition?", "a": "Silver bromide 80-99 percent, silver iodide 1-10 percent (p128)."},
+        {"q": "Intraoral film speeds?", "a": "D and E only (p128)."},
+        {"q": "G speed film?", "a": "800 speed, halves patient exposure (p127)."},
+        {"q": "Factors determining speed?", "a": "Halide crystal size, emulsion thickness, radiosensitive dyes (p128)."}
+    ],
+    "rad_r09_intraoral_packet_holders": [
+        {"q": "Periapical film sizes?", "a": "No 0 22x35; No 1 24x40; No 2 31x41 mm (p129)."},
+        {"q": "Occlusal film size?", "a": "57 x 76 mm (p129)."},
+        {"q": "Lead foil functions?", "a": "Stops rays to the tongue, back scatter, rigidity (p130-131)."},
+        {"q": "Rinn XCP designer and parts?", "a": "Updegrave, Temple University; bite block, indicator rod, locator ring (p132-133)."},
+        {"q": "Plastic XCP sterilization?", "a": "Steam autoclave only (p134)."}
+    ],
+    "rad_r09_extraoral_cassettes_screens": [
+        {"q": "Screen film sensitivity gain?", "a": "Ten to sixty times (p136)."},
+        {"q": "Rare earth versus calcium tungstate?", "a": "Green versus blue; four times more efficient (p136)."},
+        {"q": "Screen unsharpness range?", "a": "0.15 to 0.45 mm (p137)."},
+        {"q": "Lead screens are used with?", "a": "250 kV or cobalt 60; 0.1 and 0.15 mm (p137)."},
+        {"q": "Film storage?", "a": "50-70 F; 30-50 percent humidity; first in first out (p138)."}
+    ],
+    "rad_r09_grids_filtration_collimation": [
+        {"q": "Grid scatter removal and K?", "a": "80-90 percent; K 1.5 to 3.5 (p140)."},
+        {"q": "Preferred grid ratio?", "a": "8 to 10 (p140)."},
+        {"q": "Total filtration?", "a": "1.5 mm Al to 70 kVp; 2.5 mm above (p141)."},
+        {"q": "Useful X-ray energies?", "a": "35 to 55 keV (p141)."},
+        {"q": "Collimator in OPG?", "a": "Slit collimator (p144)."}
+    ],
+    "rad_r10_latent_image_chemistry": [
+        {"q": "Latent image sites?", "a": "Sulphur and iodide irregularities that trap electrons (p145)."},
+        {"q": "Hydroquinone versus metol?", "a": "Contrast, temperature sensitive versus detail, temperature insensitive (p147)."},
+        {"q": "Replenisher rate?", "a": "8 ounces per gallon for 30 periapical or 5 panoramic films (p148)."},
+        {"q": "Fixer pH and exhaustion?", "a": "pH 4 to 4.5; exhausted when clearing time doubles (p148-149)."},
+        {"q": "Farmer's reducer mix?", "a": "1 part A (75 g/1000 ml), 4 parts B (240 g/1000 ml), 27 parts water (p149)."}
+    ],
+    "rad_r10_darkroom_equipment": [
+        {"q": "Safe light specification?", "a": "Orange-red, 7 1/2-15 W bulb, 4 feet; Moralite, Wratten 6B, GBX-2 (p151)."},
+        {"q": "Coin test?", "a": "Coin on film about 5 minutes under safe light; image of the coin = unsafe (p151-152)."},
+        {"q": "Master tank size?", "a": "8 x 10 inch; developer left, fixer right (p152)."},
+        {"q": "Tank material?", "a": "Stainless steel ISI 316 with 23 percent molybdenum; no solder (p152)."},
+        {"q": "Darkroom environment?", "a": "70 F; humidity 50-70 percent (p150)."}
+    ],
+    "rad_r10_manual_processing_methods": [
+        {"q": "Developing time at 68 F and 70 F?", "a": "5.0 and 4.5 minutes (p154)."},
+        {"q": "Fixation time and agitation?", "a": "About double development; agitate 5 of every 30 seconds (p154)."},
+        {"q": "Maximum drying temperature?", "a": "120 F (p154)."},
+        {"q": "Tank cleaner?", "a": "1.5 ounces HCl in 128 ounces water (p155)."},
+        {"q": "Rapid processing time?", "a": "About 15 seconds at room temperature (p155)."}
+    ],
+    "rad_r10_automatic_other_processing": [
+        {"q": "Automatic processing time?", "a": "Less than 4-7 minutes (p155)."},
+        {"q": "Developer temperature for the 4 minute cycle?", "a": "83 F; 80 F for 5.5 minute cycle (p156)."},
+        {"q": "Monobath drawback?", "a": "Alkaline fixer oxidizes rapidly; fixing starts while developing proceeds (p157)."},
+        {"q": "CR versus DR?", "a": "IP cassette plus reader versus sensor connected to the workstation (p157-158)."},
+        {"q": "Self developing film steps?", "a": "Developer tab, fixer tab after 30 seconds, rinse 10 minutes (p160)."}
+    ],
     "rad_r01_discovery_and_pioneers": [
         {"q": "Who discovered X-rays and with what screen?", "a": "W.C. Roentgen, 1895, barium platinocyanide screen and a Crooke's tube in black paper (p18)."},
         {"q": "First dental radiograph?", "a": "Otto Walkhoff, 1896, 25 minutes; in fact the first bite-wing image (p20)."},
