@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26) and 14.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27) and 14.
 """
 
 CHAPTERS = [
@@ -394,6 +394,38 @@ CHAPTERS = [
 | **Pyogenic granuloma** | 11-40 years, females; 0.9-1.2 cm | Does not blanch (TOM p327-328) |
 | **Papillary hyperplasia** | 3-4 percent of denture wearers | Suction chamber; cobblestone (TOM p329) |
 | **Epulis granulomatosa, nodular fasciitis** | Within 2 weeks; up to 4 cm | Bone spicule; pseudosarcoma (TOM p330-331) |"""
+            },
+            {
+                "title": "20. Oral Medicine Chapter 13: Malignant Tumors of Orofacial Region (with Radiology Chapter 27)",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Oral cancer** | 95 percent after 40 years | Tobacco, alcohol, poor diet explain over 90 percent (TOM p334-335) |
+| **Squamous cell carcinoma** | Males 2:1, about 60 years; 90 percent of oral malignancy | Lateral tongue, lower lip; raised everted edge (TOM p336) |
+| **Bone invasion** | More than 50 percent | Bays, floating teeth, no periosteal reaction (DMR p623; TOM p340-341) |
+| **Toluidine blue** | Retest in 10-14 days | Second positive: biopsy (DMR p626) |
+| **Puffed cheek CT** | 1 mm, within 10 seconds | Parts cheek from gingiva (DMR p617) |
+| **Metastatic carcinoma** | Under 1 percent reach the jaws | Numb chin, salt and pepper (TOM p342-343; DMR p631) |
+| **Basal cell carcinoma** | Under 1 cm: excision | Rodent ulcer, middle third of face, never in the mouth (TOM p343-344) |
+| **Melanoma** | Grades I to V; about 55 years in the mouth | Palate; radial then vertical phase (TOM p345-347) |
+| **Verrucous carcinoma** | Ackerman 1948; 60-70 years | Pushing margin, inflammatory nodes (TOM p347-348) |
+| **Synovial sarcoma** | Mean 19 years | Biphasic pattern (TOM p351) |
+| **Chondrosarcoma** | Mesenchymal type 10-30 years | Flocculent, band-like ligament widening (TOM p352-353) |
+| **Osteosarcoma** | Jaws 7 percent, mean 33 years; doubles in 32 days | Symmetrical ligament widening, sunray, Codman's (TOM p354-355) |
+| **Ewing's sarcoma** | 5-25 years, 2:1; jaw 10-15 percent | Onion skin, fever, no sequestra (TOM p356-357) |
+| **Neuroblastoma** | Under 5 years | Spoke wheel, sunburst (TOM p358) |
+| **Rhabdomyosarcoma** | Four types | Tonsil, soft palate; racquet cells (TOM p359) |
+| **Hodgkin's lymphoma** | 1832; stages I-IV, A and B | Reed-Sternberg cell, Pel-Ebstein fever (TOM p359-361) |
+| **Non-Hodgkin's lymphoma** | B-lymphocyte | Bluish palatal mass; molar pushed occlusally (TOM p361; DMR p642) |
+| **Burkitt's lymphoma** | 6-9 years; doubles in under 24 hours | Jaw 75 percent in the African form; starry sky (TOM p363-364) |
+| **Leukemoid reaction** | Neutrophils above 30,000/mm3 | Patient is non-leukemic (TOM p364) |
+| **Acute leukemia** | 15-39 years, 3:2 | Boggy bleeding gingiva; three phases (TOM p365-366) |
+| **Chronic leukemia** | Busulfan 4 mg daily; chlorambucil 6-10 mg daily | Philadelphia chromosome; stages A to C (TOM p366-367) |
+| **Multiple myeloma** | 40-70 years, 4:1 | Punched-out, Bence Jones, renal failure (TOM p368-369) |
+| **Plasmacytoma** | Mean 51 years; 4000 cGy | Destructive or expansile (TOM p370) |
+| **Cobalt 60** | 1.17-1.33 MeV; 5.27 years | Large penumbra (TOM p371) |
+| **Fractionation** | 5-6 hours between fractions | Oxygen enhancement ratio 2.5 to 3.5 (TOM p374) |
+| **Radiation mucositis** | Second week | Topical anesthetic (TOM p375) |
+| **Photodynamic therapy** | 2 mg/kg, 48 hours, 628-635 nm | Depth 0.5-1 cm only (TOM p376) |"""
             }
         ]
     }

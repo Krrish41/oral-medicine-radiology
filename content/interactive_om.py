@@ -574,3 +574,179 @@ PAIRS.extend([
         ["Neural", "Localized, concentric, fusiform enlargement", "Schwannoma, neurofibroma"],
         ["Vascular", "Whole canal enlarged; serpiginous path", "Hemangioma, arteriovenous fistula"]]},
 ])
+
+
+# ---------------------------------------------------------------- TOM Chapter 13 with DMR Chapter 27 (malignant tumors)
+
+PRESETS.update({
+    "om_m13_characteristics_classification": {"title": "Malignant Tumors by Tissue of Origin (TOM p334-335; DMR p615)", "types": [
+        _t10("Epithelial", "Carcinoma", "Commonest", "Squamous cell carcinoma leads the group."),
+        _t10("Connective tissue", "Sarcoma", "Posterior Jaw", "Bone, cartilage, fibrous, fat, muscle, vessel."),
+        _t10("Lymphoid", "Lymphoma", "Leukemia", "Hodgkin's, non-Hodgkin's, Burkitt's."),
+        _t10("Plasma cell", "Myeloma", "Marrow", "Multiple myeloma and plasmacytoma."),
+        _t10("Metastatic", "Secondary", "Distant Primary", "Posterior mandible is favored.")]},
+    "om_m13_etiology_risk_factors": {"title": "Risk Factors of Oral Cancer (TOM p335-336)", "types": [
+        _t10("Tobacco", "Major", "Nitrosamine", "Direct contact or salivary pooling."),
+        _t10("Alcohol", "Contributing", "Permeability", "Dehydrates the mucosa."),
+        _t10("Sunlight", "Minor", "Lip", "Fair skinned outdoor workers."),
+        _t10("Viruses", "Infective", "HSV, HPV, HIV", "Three viruses are linked."),
+        _t10("Vitamin A lack", "Nutritional", "Mucosa", "Deficiency predisposes.")]},
+    "om_m13_oscc_clinical": {"title": "Oral Squamous Cell Carcinoma by Site (TOM p336-339)", "types": [
+        _t10("Tongue", "Commonest", "Lateral Border", "Posterior and lateral borders."),
+        _t10("Floor of mouth", "Midline", "Slurred Speech", "Often spreads to the opposite nodes."),
+        _t10("Buccal mucosa", "Quid Site", "Third Molar", "At or below the occlusal line."),
+        _t10("Labial mucosa", "Khaini", "Lower Lip", "Where tobacco lime is held."),
+        _t10("Palate", "Reverse Smoking", "Females", "May reach pillar, uvula and nasal cavity."),
+        _t10("Oropharynx", "Dysphagia", "Ear Pain", "Usually large when found.")]},
+    "om_m13_oscc_radiology_management": {"title": "Reading the Bone (TOM p340-341; DMR p623)", "types": [
+        _t10("Erosion", "Smooth", "Saucer", "Bone worn from outside."),
+        _t10("Invasion", "Ragged", "Bays", "Finger-like extensions and promontories."),
+        _t10("Floating teeth", "No Support", "Lucent Mass", "Bone gone, teeth left hanging."),
+        _t10("Canal change", "Nerve", "Cortex Lost", "Widens, then loses its boundary."),
+        _t10("Periosteum", "No Reaction", "Key Point", "Separates it from osteomyelitis.")]},
+    "om_m13_early_detection_aids": {"title": "Aids to Early Detection (DMR p626-629)", "types": [
+        _t10("Toluidine blue", "Dye", "DNA", "Malignant tissue turns blue."),
+        _t10("Lugol's iodine", "Dye", "Glycogen", "Malignant tissue stays pale."),
+        _t10("Vizilite", "Light", "Acetic Acid", "Abnormal epithelium looks white."),
+        _t10("Exfoliative cytology", "Smear", "Class I to V", "IV and V make biopsy mandatory."),
+        _t10("Oral CDx", "Brush", "Computer", "Negative, positive or atypical.")]},
+    "om_m13_odontogenic_central_carcinomas": {"title": "Carcinomas Inside the Jaw (DMR p620-622, p649)", "types": [
+        _t10("Malignant ameloblastoma", "Metastasis", "Looks Benign", "Nodes, lungs, spine and others."),
+        _t10("Primary intraosseous", "Rests", "Normal Mucosa", "Tooth bearing parts only."),
+        _t10("Carcinoma in a cyst", "Dull Pain", "Cortex Lost", "Starts round and corticated."),
+        _t10("Clear cell carcinoma", "Women", "Over 60", "Odontogenic origin."),
+        _t10("Central mucoepidermoid", "Corticated", "Above Canal", "Soap bubble, looks benign.")]},
+    "om_m13_metastatic_carcinoma": {"title": "Two Types of Jaw Metastasis (TOM p342-343; DMR p631)", "types": [
+        _t10("Osteolytic", "Lucent", "Moth Eaten", "Most carcinomas."),
+        _t10("Osteoblastic", "Mixed", "Salt and Pepper", "Prostate, breast; also thyroid.")]},
+    "om_m13_basal_cell_carcinoma": {"title": "Clinical Types of Basal Cell Carcinoma (TOM p343-344)", "types": [
+        _t10("Nodular", "Classic", "Rolled Edge", "Crusts, heals and breaks down again."),
+        _t10("Pigmented", "Dark", "Color", "Pigmented form of the tumor."),
+        _t10("Sclerosing", "Morpheaform", "Scar-Like", "Mohs surgery suits it."),
+        _t10("Superficial", "Patch", "Psoriasis-Like", "May be mistaken for psoriasis."),
+        _t10("Nevoid", "Syndrome", "Associated", "Occurs as part of a syndrome.")]},
+    "om_m13_malignant_melanoma": {"title": "Four Types of Melanoma (TOM p345-346)", "types": [
+        _t10("Superficial spreading", "Commonest", "Sun Exposed Skin", "Tan to black macule."),
+        _t10("Nodular", "Men", "Head and Neck", "Delineated nodule."),
+        _t10("Lentigo maligna", "Women", "Malar Area", "Ill-defined macule."),
+        _t10("Acral lentiginous", "Mouth", "Palms, Soles", "Dark irregular macule.")]},
+    "om_m13_verrucous_spindle_carcinoma": {"title": "Verrucous and Spindle Lesions (TOM p347-349)", "types": [
+        _t10("Verrucous hyperplasia", "Above", "Not Invasive", "Folds stand above the mucosa."),
+        _t10("Verrucous carcinoma", "Below", "Pushing Margin", "White pebbly folds with clefts."),
+        _t10("Spindle cell carcinoma", "Lane Tumor", "Polypoid", "Often after radiotherapy.")]},
+    "om_m13_adenoid_transitional_nasopharyngeal": {"title": "Less Common Carcinomas (TOM p344-345, p349)", "types": [
+        _t10("Adenoid squamous", "Lower Lip", "Good Prognosis", "Adenoacanthoma."),
+        _t10("Transitional cell", "Hidden Primary", "Mean 44 Years", "Tonsil, tongue base, nasopharynx."),
+        _t10("Nasopharyngeal", "Epstein-Barr", "Neck Node", "Hearing loss; salt fish."),
+        _t10("Multicentric", "Many Primaries", "10 Percent", "Alcoholics and heavy smokers.")]},
+    "om_m13_fibrosarcoma_soft_tissue": {"title": "Soft Tissue Sarcomas (TOM p349-352)", "types": [
+        _t10("Fibrosarcoma", "Collagen", "Marrow Spread", "Elongated, ragged lucency."),
+        _t10("Malignant fibrous histiocytoma", "Storiform", "Six Types", "Pinwheel spindle cells."),
+        _t10("Synovial sarcoma", "Biphasic", "Mean 19 Years", "Slit-like clefts."),
+        _t10("Liposarcoma", "Lipoblasts", "Cheek", "Soft, normal or yellow in color.")]},
+    "om_m13_chondrosarcoma": {"title": "Subtypes of Chondrosarcoma (TOM p352-354; DMR p634)", "types": [
+        _t10("Primary", "Cartilage", "De Novo", "Arises directly from cartilage."),
+        _t10("Secondary", "Benign Tumor", "Change", "Within a benign cartilaginous tumor."),
+        _t10("Clear cell, myxoid, dedifferentiated", "Subtypes", "Craniofacial", "Listed by DMR."),
+        _t10("Mesenchymal", "Aggressive", "10 to 30 Years", "Maxilla, poor prognosis.")]},
+    "om_m13_osteosarcoma": {"title": "Radiographic Types of Osteosarcoma (TOM p354-355)", "types": [
+        _t10("Osteolytic", "No Bone", "Moth Eaten", "Spiking root resorption."),
+        _t10("Mixed", "Some Bone", "Honeycomb", "Strands of tumor bone."),
+        _t10("Osteoblastic", "Excess Bone", "Dense", "Granular, sclerosing type."),
+        _t10("Parosteal", "On the Cortex", "Slow", "Short stalk; periosteum not lifted."),
+        _t10("Periosteal", "Within the Cortex", "Aggressive", "Periosteum lifted.")]},
+    "om_m13_ewings_sarcoma": {"title": "Theories of Origin of Ewing's Sarcoma (TOM p356)", "types": [
+        _t10("Endothelial", "Vessel", "Theory", "Origin from endothelium."),
+        _t10("Neuroblastoma deposit", "Neural", "Theory", "Secondary from neuroblastoma."),
+        _t10("Reticulum cell", "Marrow", "Theory", "Reticulum cell lining."),
+        _t10("Metastatic", "Secondary", "Theory", "Spread from elsewhere.")]},
+    "om_m13_vascular_neural_malignancies": {"title": "Vascular and Neural Malignancies (TOM p357-358)", "types": [
+        _t10("Hemangioendothelioma", "Endothelium", "Dark Red", "Bleeds after slight trauma."),
+        _t10("Angiosarcoma", "Vessel", "Scalp", "Bleeds spontaneously."),
+        _t10("Neuroblastoma", "Under 5", "Spoke Wheel", "Adrenal; jaw usually metastatic."),
+        _t10("Neurofibrosarcoma", "Nerve Sheath", "Dilated Canal", "Linked with neurofibromatosis.")]},
+    "om_m13_muscle_alveolar_sarcomas": {"title": "Types of Rhabdomyosarcoma (TOM p359)", "types": [
+        _t10("Pleomorphic", "Racquet Cells", "Strap, Ribbon", "Three cell shapes."),
+        _t10("Alveolar", "Septa", "Dropping Off", "Cells float in the spaces."),
+        _t10("Embryonal", "Four Cells", "Children", "Four cell types are seen."),
+        _t10("Botryoid", "Polypoid", "Fourth Type", "Listed with the other three.")]},
+    "om_m13_hodgkins_lymphoma": {"title": "Ann Arbor Staging (TOM p360)", "types": [
+        _t10("Stage I", "One Region", "Radiotherapy", "A single node region."),
+        _t10("Stage II", "Same Side", "Radiotherapy", "Two or more regions, one side of the diaphragm."),
+        _t10("Stage III", "Both Sides", "Chemotherapy", "Regions on both sides of the diaphragm."),
+        _t10("Stage IV", "Diffuse", "Chemotherapy", "Liver or bone marrow."),
+        _t10("Suffix B", "Symptoms", "Systemic", "Weight loss, fever, night sweats.")]},
+    "om_m13_non_hodgkins_mycosis": {"title": "Lymphomas other than Hodgkin's (TOM p361-363)", "types": [
+        _t10("Non-Hodgkin's", "B-Cell", "Widespread", "Tonsils, bluish palatal mass."),
+        _t10("Primary lymphoma of bone", "One Bone", "Loose Teeth", "Mucosa stays intact."),
+        _t10("Mycosis fungoides", "T-Cell", "Skin", "Eczematous, plaque and tumor stages."),
+        _t10("Sezary syndrome", "T-Cell", "Erythroderma", "Dermatopathic T cell leukemia.")]},
+    "om_m13_burkitts_lymphoma": {"title": "Forms of Burkitt's Lymphoma (TOM p363)", "types": [
+        _t10("African", "Jaw 75 Percent", "Epstein-Barr", "More than one quadrant; molar area."),
+        _t10("American", "Abdomen", "One Quadrant", "Abdominal involvement is more common.")]},
+    "om_m13_leukemia_acute": {"title": "Classes of Acute Leukemia (TOM p364; DMR p645)", "types": [
+        _t10("L1", "Pediatric", "Small Cells", "Round nuclei."),
+        _t10("L2", "Adult", "Varied Size", "Cleft nuclei."),
+        _t10("L3", "Burkitt's", "Large Cells", "Prominent nucleoli."),
+        _t10("M1 to M3", "Granulocytic", "Auer Rods", "Myeloblastic and promyelocytic; rods in M2 and M3."),
+        _t10("M4, M5", "Monocytic", "Monocytosis", "Myelomonocytic and monocytic."),
+        _t10("M6, M7", "Erythroid, Platelet", "Myelofibrosis in M7", "Erythroleukemia and megakaryocytic.")]},
+    "om_m13_chronic_leukemia_dental": {"title": "Stages of Chronic Lymphatic Leukemia (TOM p367)", "types": [
+        _t10("Stage A", "Under Three", "No Anemia", "Fewer than three lymphoid areas."),
+        _t10("Stage B", "Over Three", "No Anemia", "More than three lymphoid areas."),
+        _t10("Stage C", "Any Number", "Anemia", "Anemia or thrombocytopenia.")]},
+    "om_m13_multiple_myeloma_plasmacytoma": {"title": "Plasma Cell Tumors (TOM p368-370)", "types": [
+        _t10("Multiple myeloma", "Many Bones", "Paraprotein", "Punched-out lesions, renal failure."),
+        _t10("Solitary myeloma", "One Bone", "Normal Blood", "No anemia, normal serum protein."),
+        _t10("Plasmacytoma", "Unifocal", "4000 cGy", "Destructive or expansile form.")]},
+    "om_m13_radiotherapy_equipment": {"title": "Teletherapy Units (TOM p371)", "types": [
+        _t10("Superficial X-ray", "50-140 kV", "Photoelectric", "Skin lesions only."),
+        _t10("Orthovoltage", "250-350 kV", "Skin Maximum", "Palliative therapy."),
+        _t10("Cobalt 60", "1.17-1.33 MeV", "5.27 Years", "Large penumbra."),
+        _t10("Linear accelerator", "4-8 MeV", "Compton", "Skin sparing, narrow penumbra.")]},
+    "om_m13_radiotherapy_planning": {"title": "Fractionation Schedules (TOM p374)", "types": [
+        _t10("Hypofractionation", "Fewer", "10 of 600 Rads", "Palliation; injures late reacting tissue."),
+        _t10("Hyperfractionation", "More", "5-6 Hours Apart", "Same total dose."),
+        _t10("Accelerated", "Several a Day", "5-6 Hours Apart", "Fraction size unchanged."),
+        _t10("Combined", "Mixed", "Under Study", "Permutations of the three.")]},
+    "om_m13_surgery_new_therapies": {"title": "Operations for Oral Cancer (TOM p375)", "types": [
+        _t10("En bloc resection", "One Specimen", "No Nodes", "Tumor with normal margins."),
+        _t10("Radical neck resection", "Nodes", "Neck", "Lymphatics, muscles, veins, nerve, glands."),
+        _t10("Commando operation", "Bone and Neck", "Composite", "Primary, bone and neck dissection."),
+        _t10("Palliative", "Debulking", "Relief", "Pain, infection, airway obstruction.")]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m13_float", "title": "Teeth Floating in a Ragged Radiolucency", "clue": "Man of 60, quid chewer, with an indurated ulcer of the gingiva; the alveolar bone is lost with bays and finger-like extensions and no periosteal reaction.",
+     "diagnosis": "Squamous cell carcinoma invading bone.", "viva_pearl": "No periosteal reaction, which separates it from osteomyelitis (TOM p340-341)."},
+    {"id": "spot_m13_pdl", "title": "Symmetrical Widening of One Periodontal Ligament Space", "clue": "Man of 33 with a fast painful swelling and a numb lip; the ligament space is evenly widened and spicules stand out from the cortex.",
+     "diagnosis": "Osteosarcoma.", "viva_pearl": "The ligament change is the earliest sign; serum alkaline phosphatase is raised (TOM p354-356)."},
+    {"id": "spot_m13_punch", "title": "Punched-Out Lesions of the Skull", "clue": "Man of 60 with back pain, anemia and an enlarged tongue with garnet-colored nodules.",
+     "diagnosis": "Multiple myeloma.", "viva_pearl": "Bence Jones protein in the urine; renal failure is the common cause of death (TOM p368-369)."},
+    {"id": "spot_m13_balloon", "title": "Ballooned Jaw in a Child", "clue": "Child of 7 with a jaw swelling that grows rapidly, loose teeth, displaced tooth buds and lost lamina dura.",
+     "diagnosis": "Burkitt's lymphoma.", "viva_pearl": "Starry sky histology; doubles in less than 24 hours (TOM p363-364)."},
+    {"id": "spot_m13_onion", "title": "Onion Skin Layers with Fever", "clue": "Boy of 14 with attacks of jaw pain, fever and leukocytosis; ill-defined lucency with layered periosteal bone and no sequestra.",
+     "diagnosis": "Ewing's sarcoma.", "viva_pearl": "Osteomyelitis would show sequestra (TOM p356-357)."},
+    {"id": "spot_m13_gum", "title": "Boggy Bleeding Gingival Enlargement", "clue": "Young adult with sudden fever, pallor, petechiae, deep red swollen gingiva and toothache in sound teeth.",
+     "diagnosis": "Acute leukemia.", "viva_pearl": "Toothache comes from leukemic infiltration of the pulp (TOM p365)."},
+    {"id": "spot_m13_rodent", "title": "Facial Ulcer with a Rolled Edge", "clue": "Outdoor worker with an ulcer beside the nose that crusts, heals and breaks down again.",
+     "diagnosis": "Basal cell carcinoma (rodent ulcer).", "viva_pearl": "Never arises in the mouth unless it invades from skin (TOM p343-344)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m13_scc_osteo", "title": "Squamous Cell Carcinoma versus Osteomyelitis (TOM p341)", "table": [
+        ["Squamous cell carcinoma", "Ragged margin, no periosteal reaction", "Indurated ulcer with rolled margin"],
+        ["Osteomyelitis", "Periosteal reaction usually produced", "Signs of infection"]]},
+    {"id": "comp_m13_hl_nhl", "title": "Hodgkin's versus Non-Hodgkin's Lymphoma (TOM p359-362)", "table": [
+        ["Hodgkin's", "Reed-Sternberg cell; starts in one node group", "Radiotherapy, MOPP or ABVD"],
+        ["Non-Hodgkin's", "B-lymphocyte; widespread at diagnosis", "Chemotherapy"]]},
+    {"id": "comp_m13_cml_cll", "title": "Chronic Myeloid versus Chronic Lymphatic Leukemia (TOM p366-367)", "table": [
+        ["Chronic myeloid", "35 to 60 years; splenomegaly, nodes normal", "Busulfan"],
+        ["Chronic lymphatic", "Males over 45; rubbery nodes", "Chlorambucil"]]},
+    {"id": "comp_m13_ortho_mega", "title": "Orthovoltage versus Megavoltage (TOM p371-372)", "table": [
+        ["Orthovoltage", "Maximum at the skin; bone absorbs more", "More osteoradionecrosis"],
+        ["Megavoltage", "Skin sparing; same dose to bone and soft tissue", "Less osteoradionecrosis"]]},
+    {"id": "comp_m13_mets", "title": "Osteolytic versus Osteoblastic Metastasis (TOM p342-343)", "table": [
+        ["Osteolytic", "Moth eaten radiolucency", "Most carcinomas"],
+        ["Osteoblastic", "Salt and pepper, patchy sclerosis", "Prostate, breast; also thyroid"]]},
+])

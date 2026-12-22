@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, analogies and flashcards for Part A (Oral Medicine, TOM Reference).
 Merged into the registries of diagrams_data.py. Zero textbook images, radiographs or Unicode emojis.
-Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26) and 14.
+Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27) and 14.
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -3141,4 +3141,797 @@ FLASHCARDS.update({
         {"q": "Fasciitis maximum size?", "a": "4 cm (TOM p331)."},
         {"q": "Pregnancy tumor treatment?", "a": "None at first (TOM p328)."}
     ],
+})
+
+
+# ---------------------------------------------------------------- TOM Chapter 13 with DMR Chapter 27 (malignant tumors)
+
+def _rag(cx, cy, rx, ry, fill="#0b1329", col="#f8fafc", n=22, k=0.74, sw=1.8):
+    """Ragged, spiky outline for an ill-defined malignant margin."""
+    import math as _m
+    wob = [1, 0.9, 1.08, 0.86, 1.04, 0.95, 1.1]
+    pts = []
+    for i in range(n * 2):
+        a = _m.pi * i / n
+        r = wob[i % 7] * (1 if i % 2 == 0 else k)
+        pts.append(f"{cx + rx * r * _m.cos(a):.0f} {cy + ry * r * _m.sin(a):.0f}")
+    return f'<path d="M{" L".join(pts)} Z" fill="{fill}" stroke="{col}" stroke-width="{sw}" stroke-linejoin="round"/>'
+
+
+def _rays(cx, cy, r0, r1, n=14, a0=0, a1=360, col="#f8fafc", sw=2.2):
+    import math as _m
+    s = ""
+    for i in range(n):
+        a = _m.radians(a0 + (a1 - a0) * i / (n - 1 if a1 - a0 < 360 else n))
+        s += f'<line x1="{cx + r0 * _m.cos(a):.0f}" y1="{cy + r0 * _m.sin(a):.0f}" x2="{cx + r1 * _m.cos(a):.0f}" y2="{cy + r1 * _m.sin(a):.0f}" stroke="{col}" stroke-width="{sw}"/>'
+    return s
+
+
+def _jawb(cx, cy, w=172, top=-14, h=72):
+    return _bone(cx - w / 2, cy + top, w, h)
+
+
+def _field(cx, cy, w=160, h=104, fill="#3b1f35"):
+    return f'<rect x="{cx - w / 2}" y="{cy - h / 2}" width="{w}" height="{h}" rx="8" fill="{fill}"/>'
+
+
+def _grid(cx, cy, cols, rows, dx, dy, r, col, off=True):
+    return _dots([(cx + (i - (cols - 1) / 2) * dx + (dx / 2 if off and j % 2 else 0), cy + (j - (rows - 1) / 2) * dy) for j in range(rows) for i in range(cols)], r, col)
+
+
+def _person(cx, cy, s=1.0, col="#334155"):
+    """Simple front outline, about 120 units tall at s=1."""
+    return (_oval(cx, cy - 48 * s, 10 * s, 12 * s, col, "#94a3b8") +
+            _path(f"M{cx - 24 * s} {cy - 32 * s} Q{cx} {cy - 38 * s} {cx + 24 * s} {cy - 32 * s} L{cx + 27 * s} {cy + 10 * s} H{cx + 20 * s} L{cx + 17 * s} {cy - 16 * s} L{cx + 15 * s} {cy + 60 * s} H{cx + 3 * s} L{cx} {cy + 20 * s} L{cx - 3 * s} {cy + 60 * s} H{cx - 15 * s} L{cx - 17 * s} {cy - 16 * s} L{cx - 20 * s} {cy + 10 * s} H{cx - 27 * s} Z", "#94a3b8", 1.3, col))
+
+
+def _svg_m13_class():
+    def border(cx, cy):
+        s = _jawb(cx, cy, top=-52, h=108) + _rag(cx, cy, 44, 32)
+        return s + "".join(_path(f"M{cx + a} {cy + b} l{c} {d}", "#0b1329", 7) for a, b, c, d in [(38, 6, 26, 12), (34, 16, 14, 22), (-38, 8, -26, 10), (-20, 24, -8, 20)])
+
+    def floating(cx, cy):
+        return _jawb(cx, cy, top=-6, h=62) + _rag(cx, cy + 8, 62, 34) + _tooth(cx - 24, cy - 14, 34) + _tooth(cx + 4, cy - 20, 34) + _tooth(cx + 30, cy - 12, 34)
+
+    def canal(cx, cy):
+        return _jawb(cx, cy, top=-52, h=108) + _path(f"M{cx - 84} {cy - 6} Q{cx - 30} {cy - 2} {cx - 10} {cy - 16} Q{cx + 20} {cy - 26} {cx + 40} {cy - 2} L{cx + 84} {cy + 8} V{cy + 16} L{cx + 40} {cy + 14} Q{cx + 14} {cy + 36} {cx - 10} {cy + 22} Q{cx - 30} {cy + 6} {cx - 84} {cy + 4} Z", "#fbbf24", 1.8, "#0b1329")
+
+    def burst(cx, cy):
+        return _jawb(cx, cy, top=4, h=52) + _rays(cx, cy + 10, 16, 62, 13, 195, 345) + _rag(cx, cy + 16, 30, 16)
+
+    return _m12("GENERAL RADIOGRAPHIC SIGNS OF MALIGNANCY (TOM p335; DMR p615-616)",
+                [("RAGGED BORDER", border, ["Ill-defined margin", ("Finger-like extensions", _YEL)]),
+                 ("FLOATING TEETH", floating, ["Alveolar bone lost quickly", ("Teeth stay in position", _YEL)]),
+                 ("WIDENED CANAL", canal, ["Inferior alveolar canal enlarged", ("Tumor along the nerve", _YEL)]),
+                 ("SUN BURST SPICULES", burst, ["New periosteal bone", ("Osteosarcoma", _YEL)])],
+                [("Benign: capsule, cortex expanded", "#10b981"), ("Malignant: no capsule, cortex destroyed", "#ef4444"), ("Primary, or secondary (metastatic)", "#3b82f6")],
+                [("A radiograph with no visible sign does not rule out malignancy (DMR p615)", _RED), ("Spread: direct, lymphatic and by blood (TOM p335)", _WHT)])
+
+
+def _svg_m13_etiology():
+    p = _open14(470, "ETIOLOGY OF ORAL CANCER (TOM p335-336, p342)")
+    data = [("TOBACCO", ["Major factor; smoked or smokeless", "Nitrosamine, polonium"], "#ef4444", 28, 60),
+            ("ALCOHOL", ["Dehydrates the mucosa", "Raises permeability"], "#f59e0b", 322, 50),
+            ("POOR DIET", ["With tobacco and alcohol:", "over 90 percent of cases"], "#10b981", 616, 60),
+            ("SUNLIGHT", ["Minor factor", "Lip of outdoor workers"], "#fbbf24", 28, 178),
+            ("VIRUSES", ["Herpes simplex type I", "HPV and HIV"], "#a78bfa", 616, 178),
+            ("VITAMIN A LACK", ["Predisposes the mucosa"], "#38bdf8", 28, 296),
+            ("SYPHILIS", ["Arsenic and heavy metals", "once used in treatment"], "#f472b6", 322, 312),
+            ("SEPSIS, SPICES", ["Two of the five S"], "#14b8a6", 616, 296)]
+    for h, ls, c, x, y in data:
+        p.append(_line(450, 212, x + 128, y + 42, c))
+    for h, ls, c, x, y in data:
+        p.append(f'<rect x="{x}" y="{y}" width="256" height="84" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.6"/>')
+        p.append(_t(x + 128, y + 24, h, c, 12, weight="700") + _wrap(x + 128, y + 45, ls, 40, 10.5, 16))
+    p.append(_oval(450, 212, 92, 50, "#9f1239", "#fecdd3", 3) + _oval(450, 230, 48, 22, "#f9a8d4", "#be185d"))
+    p.append(_t(450, 194, "MOUTH", "#ffffff", 13, weight="700"))
+    p.append(_box(24, 416, 852, 34, "THE FIVE S TO REMOVE: smoking, spices, spirit, sepsis and syphilis (TOM p342)", "#fbbf24", 12))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m13_clinical():
+    def ulcer(cx, cy):
+        s = f'<rect x="{cx - 120}" y="{cy - 4}" width="240" height="64" fill="#5b3a4a"/>'
+        s += _path(f"M{cx - 120} {cy - 10} H{cx - 72} Q{cx - 56} {cy - 44} {cx - 40} {cy - 14} Q{cx - 30} {cy + 16} {cx} {cy + 16} Q{cx + 30} {cy + 16} {cx + 40} {cy - 14} Q{cx + 56} {cy - 44} {cx + 72} {cy - 10} H{cx + 120} V{cy + 2} H{cx + 70} Q{cx + 40} {cy + 30} {cx} {cy + 28} Q{cx - 40} {cy + 30} {cx - 70} {cy + 2} H{cx - 120} Z", "#e2e8f0", 1.2, "#f9a8d4")
+        return s + "".join(_oval(cx + a, cy + b, 9, 7, "#f9a8d4", "#be185d") for a, b in [(-42, 42), (-14, 46), (14, 42), (42, 46), (0, 56 - 2)])
+
+    def exo(cx, cy):
+        s = _muc(cx, cy + 26, w=230)
+        for a, b, r in [(-34, 14, 18), (-14, -8, 20), (14, -14, 20), (34, 10, 18), (0, 12, 24)]:
+            s += _oval(cx + a, cy + b, r, r, "#fb7185", "#9f1239")
+        return s
+
+    def mouth(cx, cy):
+        s = _oval(cx, cy, 96, 58, "#9f1239", "#fecdd3", 5) + _oval(cx, cy - 26, 48, 22, "#fda4af", "#be185d") + _oval(cx, cy + 14, 40, 30, "#f9a8d4", "#be185d")
+        for a, b, n in [(-36, 18, "1"), (36, 18, "1"), (0, 55, "2"), (0, 40, "3"), (-74, 0, "4"), (0, -28, "5")]:
+            s += _oval(cx + a, cy + b, 9, 9, "#0b1329", "#fbbf24") + _t(cx + a, cy + b + 4, n, "#fbbf24", 10, weight="700")
+        return s
+
+    return _m12("ORAL SQUAMOUS CELL CARCINOMA: CLINICAL PICTURE (TOM p336-339)",
+                [("CARCINOMATOUS ULCER", ulcer, ["Raised everted edge, indurated base", ("Tumor islands in the connective tissue", _YEL)]),
+                 ("EXOPHYTIC GROWTH", exo, ["Fungating, papillary or verruciform", ("Hard on palpation", _YEL)]),
+                 ("MOUTH MAP", mouth, ["1 lateral tongue, 2 lower lip, 3 floor of mouth, 4 buccal mucosa, 5 palate", ("1 and 2 are the commonest", _YEL)])],
+                [("Males 2:1, about 60 years", "#3b82f6"), ("Nodes: firm to hard, non-tender", "#ef4444"), ("90 percent of oral malignancy", "#f59e0b")],
+                [("Floor of mouth lies near the midline, so it often spreads to the opposite nodes (TOM p337-338)", _RED)])
+
+
+def _svg_m13_radiology():
+    def saucer(cx, cy):
+        return _path(f"M{cx - 86} {cy - 20} H{cx - 48} Q{cx} {cy + 40} {cx + 48} {cy - 20} H{cx + 86} V{cy + 56} H{cx - 86} Z", "#f8fafc", 2.2, "#475569") + _oval(cx, cy - 26, 50, 26, "#fb7185", "#9f1239")
+
+    def bays(cx, cy):
+        return _path(f"M{cx - 86} {cy - 20} H{cx - 50} L{cx - 44} {cy + 14} L{cx - 32} {cy - 2} L{cx - 22} {cy + 36} L{cx - 10} {cy + 6} L{cx + 2} {cy + 44} L{cx + 14} {cy + 6} L{cx + 26} {cy + 30} L{cx + 36} {cy - 2} L{cx + 48} {cy + 12} L{cx + 52} {cy - 20} H{cx + 86} V{cy + 56} H{cx - 86} Z", "#f8fafc", 1.8, "#475569") + _oval(cx, cy - 30, 52, 20, "#fb7185", "#9f1239")
+
+    def frac(cx, cy):
+        s = _path(f"M{cx - 88} {cy + 2} H{cx - 40} L{cx - 14} {cy + 50} H{cx - 88} Z", "#f8fafc", 1.5, "#475569") + _path(f"M{cx + 88} {cy + 8} H{cx + 40} L{cx + 2} {cy + 58} H{cx + 88} Z", "#f8fafc", 1.5, "#475569")
+        return s + _tooth(cx - 20, cy - 22, 34) + _tooth(cx + 6, cy - 16, 34) + _tooth(cx + 32, cy - 24, 34)
+
+    def cheek(cx, cy):
+        s = _path(f"M{cx - 62} {cy - 52} Q{cx - 104} {cy} {cx - 62} {cy + 56} M{cx + 62} {cy - 52} Q{cx + 104} {cy} {cx + 62} {cy + 56}", "#f9a8d4", 9)
+        for k in (-1, 1):
+            s += _tooth(cx + k * 42, cy - 10, 26, up=True) + _tooth(cx + k * 42, cy + 18, 26) + f'<rect x="{cx + k * 42 - 14}" y="{cy + 26}" width="28" height="30" rx="6" fill="#475569" opacity="0.7"/>'
+        return s + _oval(cx, cy + 14, 24, 16, "#f9a8d4", "#be185d") + _t(cx - 68, cy + 4, "air", "#93c5fd", 9) + _t(cx + 68, cy + 4, "air", "#93c5fd", 9)
+
+    return _m12("SQUAMOUS CELL CARCINOMA ON FILM AND CT (TOM p340-341; DMR p617, p623)",
+                [("EROSION", saucer, ["Smooth saucer-shaped defect", ("Pressure from outside", _YEL)]),
+                 ("INVASION", bays, ["Bays with jagged promontories", ("Finger-like extensions", _YEL)]),
+                 ("FLOATING TEETH", frac, ["All bony support lost", ("Pathological fracture", _YEL)]),
+                 ("PUFFED CHEEK CT", cheek, ["Air parts cheek from gingiva", ("1 mm cuts, within 10 seconds", _YEL)])],
+                [("Bone invaded in over 50 percent", "#ef4444"), ("No periosteal reaction", "#3b82f6"), ("Osteomyelitis does show one", "#10b981")],
+                [("Canal widens, then loses its cortical boundary (TOM p340)", _WHT)])
+
+
+def _svg_m13_detection():
+    p = _open14(470, "EARLY DETECTION: FROM SUSPICION TO BIOPSY (DMR p626-629)")
+    steps = [("Suspicious lesion", "#f59e0b"), ("Toluidine blue", "#3b82f6"), ("Positive: blue", "#60a5fa"), ("Retest in 10-14 days", "#a78bfa"), ("Still positive: BIOPSY", "#ef4444")]
+    for i, (s, c) in enumerate(steps):
+        x = 24 + i * 174
+        p.append(_box(x, 58, 156, 44, s, c, 11))
+        if i < 4:
+            p.append(_t(x + 165, 85, "&gt;", "#e2e8f0", 16, weight="700"))
+    p.append(_t(450, 128, "The repeat test separates an inflamed traumatic lesion, which also stains", "#cbd5e1", 11))
+    heads = ["TEST", "ACTS ON", "NORMAL MUCOSA", "MALIGNANT MUCOSA"]
+    rows = [("Toluidine blue", "Nuclear DNA", "Unstained", "Blue", "#334155", "#2563eb"),
+            ("Lugol's iodine", "Glycogen", "Brown", "Pale, unstained", "#78350f", "#fde68a"),
+            ("Vizilite, 1 percent acetic acid", "Light reflected by nuclei", "Dark", "White", "#1e1b4b", "#ffffff")]
+    xs, w = [24, 252, 480, 678], [218, 218, 188, 198]
+    for x, ww, h in zip(xs, w, heads):
+        p.append(_box(x, 146, ww, 30, h, "#e2e8f0", 11))
+    for j, r in enumerate(rows):
+        y = 184 + j * 50
+        p.append(_box(xs[0], y, w[0], 42, r[0], "#60a5fa", 11) + _box(xs[1], y, w[1], 42, r[1], "#60a5fa", 11))
+        for k in (0, 1):
+            fill = r[4 + k]
+            tc = "#0b1329" if fill in ("#fde68a", "#ffffff") else "#ffffff"
+            p.append(f'<rect x="{xs[2 + k]}" y="{y}" width="{w[2 + k]}" height="42" rx="7" fill="{fill}" stroke="#94a3b8"/>' + _t(xs[2 + k] + w[2 + k] / 2, y + 26, r[2 + k], tc, 11.5, weight="700"))
+    p.append(_box(24, 344, 420, 40, "CYTOLOGY: class III biopsy advised, IV and V mandatory", "#f59e0b", 11))
+    p.append(_box(456, 344, 420, 40, "ORAL CDx: brush biopsy; negative, positive or atypical", "#10b981", 11))
+    p.append(_box(24, 396, 852, 34, "Biomarkers: genomic, proliferative, differentiation. Flow cytometry: aneuploid DNA", "#a78bfa", 11))
+    p.append(_t(450, 452, "Every aid guides the biopsy; histology makes the diagnosis (DMR p628-629)", _RED, 11.5, weight="700"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m13_central():
+    def base(cx, cy):
+        return _jawb(cx, cy, w=184, top=-46, h=104) + _path(f"M{cx - 92} {cy + 42} H{cx + 92}", "#0b1329", 6) + _tooth(cx - 66, cy - 46, 32) + _tooth(cx + 66, cy - 46, 32)
+
+    def amelo(cx, cy):
+        return base(cx, cy) + _blob(cx, cy - 4, 36, sw=3) + _path(f"M{cx - 14} {cy - 34} Q{cx} {cy} {cx - 10} {cy + 28} M{cx + 14} {cy - 34} Q{cx + 4} {cy} {cx + 18} {cy + 26}", "#e2e8f0", 1.8)
+
+    def pioc(cx, cy):
+        return base(cx, cy) + _rag(cx, cy - 4, 42, 32) + _path(f"M{cx - 88} {cy - 52} H{cx + 88}", "#f9a8d4", 6)
+
+    def cyst(cx, cy):
+        s = base(cx, cy) + _rag(cx + 8, cy - 2, 34, 30, col="none")
+        return s + _path(f"M{cx + 2} {cy - 36} A34 34 0 1 0 {cx + 2} {cy + 32}", "#f8fafc", 3.5, "#0b1329")
+
+    def muco(cx, cy):
+        s = base(cx, cy) + _path(f"M{cx - 46} {cy + 8} Q{cx - 50} {cy - 34} {cx - 18} {cy - 28} Q{cx} {cy - 42} {cx + 18} {cy - 28} Q{cx + 50} {cy - 34} {cx + 46} {cy + 8} Q{cx + 24} {cy + 30} {cx} {cy + 22} Q{cx - 24} {cy + 30} {cx - 46} {cy + 8} Z", "#f8fafc", 3, "#0b1329")
+        return s + "".join(_oval(cx + a, cy + b, r, r, "none", "#cbd5e1", 1.6) for a, b, r in [(-22, -8, 13), (4, -14, 13), (26, -4, 13), (-4, 10, 10)])
+
+    return _m12("ODONTOGENIC AND CENTRAL CARCINOMAS (DMR p620-622, p649)",
+                [("MALIGNANT AMELOBLASTOMA", amelo, ["Corticated, scalloped, looks benign", ("Metastasis makes the diagnosis", _YEL)]),
+                 ("PRIMARY INTRAOSSEOUS", pioc, ["Ragged, inside the bone", ("Surface mucosa stays normal", _YEL)]),
+                 ("CARCINOMA IN A CYST", cyst, ["Cortex being lost on one side", ("Dull pain for months", _YEL)]),
+                 ("MUCOEPIDERMOID", muco, ["Corticated soap bubble", ("Lies above the canal", _YEL)])],
+                [("PIOC: tooth bearing parts only", "#3b82f6"), ("Clear cell type: women over 60", "#f472b6"), ("Socket that does not heal", "#ef4444")],
+                [("An infected cyst shows reactive peripheral sclerosis; carcinoma in a cyst does not (DMR p622)", _WHT)])
+
+
+def _svg_m13_metastatic():
+    def body(cx, cy):
+        s = _person(cx - 20, cy + 2, 1.0)
+        for a, b, n in [(-20, -44, "Thyroid"), (-8, -18, "Breast"), (-30, -14, "Lung"), (-30, 4, "Kidney"), (-12, 12, "Colon"), (-20, 24, "Prostate")]:
+            pass
+        lab = [("Thyroid", -20, -34, -44), ("Lung", -28, -22, -22), ("Breast", -10, -20, 0), ("Kidney", -28, -2, 22), ("Colon", -12, 4, 44)]
+        for i, (n, a, b, yy) in enumerate(lab):
+            left = i % 2 == 0
+            x = cx - 100 if left else cx + 92
+            s += _dots([(cx + a, cy + b)], 4, "#ef4444") + _line(cx + a, cy + b, x + (22 if left else -22), cy + yy - 4, "#fca5a5") + _t(x, cy + yy, n, _RED, 10)
+        s += _dots([(cx - 20, cy + 14)], 4, "#ef4444") + _line(cx - 20, cy + 14, cx + 66, cy + 52, "#fca5a5") + _t(cx + 90, cy + 56, "Prostate", _RED, 10)
+        return s + _path(f"M{cx - 26} {cy - 42} Q{cx - 20} {cy - 34} {cx - 14} {cy - 42}", "#fbbf24", 4)
+
+    def moth(cx, cy):
+        s = _jawb(cx, cy, w=236, top=-34, h=92) + _tooth(cx - 80, cy - 34, 34) + _tooth(cx - 44, cy - 34, 34)
+        return s + "".join(_rag(cx + a, cy + b, rx, ry, n=10) for a, b, rx, ry in [(10, 4, 22, 17), (52, -6, 16, 13), (40, 32, 18, 12), (84, 18, 14, 15), (-14, 38, 12, 9)])
+
+    def salt(cx, cy):
+        s = _jawb(cx, cy, w=236, top=-34, h=92) + _tooth(cx - 80, cy - 34, 34) + _tooth(cx - 44, cy - 34, 34)
+        import math as _m
+        for i in range(34):
+            x, y = cx - 14 + (i % 7) * 18 + (i // 7 % 2) * 8, cy - 24 + (i // 7) * 16 + (i % 3) * 4
+            s += _oval(x, y, 5 if i % 2 else 4, 5 if i % 2 else 4, "#f8fafc" if i % 2 else "#0b1329", "none", 0)
+        return s
+
+    return _m12("METASTATIC CARCINOMA OF THE JAWS (TOM p342-343; DMR p616, p631-632)",
+                [("SIX COMMON PRIMARIES", body, ["All travel to the posterior mandible", ("Rich marrow, slow blood flow", _YEL)]),
+                 ("OSTEOLYTIC", moth, ["Moth eaten, irregular lucencies", ("Most carcinomas", _YEL)]),
+                 ("OSTEOBLASTIC", salt, ["Salt is sclerosis, pepper is tumor nests (TOM p343)", ("Prostate, breast; also thyroid", _YEL)])],
+                [("Numb chin syndrome", "#ef4444"), ("Socket that does not heal", "#f59e0b"), ("Send all curettings for histology", "#10b981")],
+                [("Ligament space widened irregularly up the side of the root, not centred at the apex (DMR p632)", _WHT)])
+
+
+def _svg_m13_bcc():
+    def face(cx, cy):
+        s = _oval(cx, cy, 46, 62, "#d6a77a", "#e2e8f0") + f'<rect x="{cx - 45}" y="{cy - 20}" width="90" height="42" fill="#ef4444" opacity="0.45"/>'
+        s += _oval(cx - 17, cy - 14, 6, 3, "#0b1329", "none", 0) + _oval(cx + 17, cy - 14, 6, 3, "#0b1329", "none", 0) + _path(f"M{cx} {cy - 12} L{cx - 7} {cy + 12} H{cx + 6}", "#5b3a29", 2) + _path(f"M{cx - 15} {cy + 32} Q{cx} {cy + 26} {cx + 15} {cy + 32} Q{cx} {cy + 42} {cx - 15} {cy + 32}", "#9f1239", 1, "#e11d48")
+        return s + _dots([(cx - 26, cy + 8), (cx + 9, cy + 22)], 4, "#1c1917")
+
+    def ulcer(cx, cy):
+        s = f'<rect x="{cx - 120}" y="{cy}" width="240" height="60" fill="#5b3a4a"/>'
+        s += _path(f"M{cx - 120} {cy - 8} H{cx - 60} Q{cx - 46} {cy - 30} {cx - 34} {cy - 6} Q{cx} {cy + 14} {cx + 34} {cy - 6} Q{cx + 46} {cy - 30} {cx + 60} {cy - 8} H{cx + 120} V{cy + 4} H{cx + 56} Q{cx} {cy + 24} {cx - 56} {cy + 4} H{cx - 120} Z", "#e2e8f0", 1.2, "#f5c9a6")
+        s += _path(f"M{cx - 28} {cy - 2} Q{cx} {cy - 12} {cx + 28} {cy - 2} Q{cx} {cy + 12} {cx - 28} {cy - 2} Z", "#78350f", 1, "#92400e")
+        for a, b in [(-54, 24), (-24, 34), (8, 36), (40, 26), (68, 18), (-80, 18)]:
+            s += _oval(cx + a, cy + b, 13, 9, "#312e81", "#c7d2fe", 2)
+        return s
+
+    def mohs(cx, cy):
+        s = _oval(cx, cy, 66, 48, "#f5c9a6", "#94a3b8")
+        for r, c in [(54, "#fbbf24"), (40, "#fbbf24"), (26, "#fbbf24")]:
+            s += _oval(cx, cy, r, r * 0.72, "none", c, 2)
+        return s + _rag(cx + 4, cy + 2, 20, 13, "#312e81", "#c7d2fe", 9)
+
+    return _m12("BASAL CELL CARCINOMA, THE RODENT ULCER (TOM p343-344)",
+                [("MIDDLE THIRD OF FACE", face, ["Sun exposed skin; upper lip more than lower", ("Never starts in the mouth", _YEL)]),
+                 ("SECTION", ulcer, ["Rolled edge, crusted centre", ("Nests of basal-like cells spread beneath the skin", _YEL)]),
+                 ("MOHS SURGERY", mohs, ["Excise layer by layer with frozen section", ("Stop when no tumor is left", _YEL)])],
+                [("Ultraviolet light is the main cause", "#fbbf24"), ("Slow; metastasis only occasional", "#10b981"), ("Under 1 cm: simple excision", "#3b82f6")],
+                [("Types: nodular, pigmented, sclerosing, superficial, nevoid. Sclerosing looks like a scar", _WHT)])
+
+
+def _svg_m13_melanoma():
+    p = _open14(470, "MALIGNANT MELANOMA: GRADES BY DEPTH AND GROWTH PHASES (TOM p345-347)")
+    layers = [(70, 40, "#f5c9a6", "Epithelium", "#0b1329"), (110, 50, "#a16272", "Papillary dermis", "#ffffff"), (160, 80, "#7f4a5a", "Reticular dermis", "#ffffff"), (240, 60, "#fde68a", "Subcutaneous fat", "#0b1329")]
+    for y, h, c, n, tc in layers:
+        p.append(f'<rect x="24" y="{y}" width="600" height="{h}" fill="{c}"/>' + _t(36, y + h / 2 + 4, n, tc, 11, "start", "700"))
+    p.append(_path("M24 160 H624", "#fef3c7", 1.5, dash="6,4"))
+    for i, (g, d) in enumerate([("I", 102), ("II", 138), ("III", 160), ("IV", 212), ("V", 276)]):
+        x = 200 + i * 92
+        p.append(_path(f"M{x - 28} 74 H{x + 28} L{x + 14} {d - 8} Q{x} {d + 4} {x - 14} {d - 8} Z", "#fbbf24", 1.6, "#1c1917") + _t(x, 64, g, "#fbbf24", 13, weight="700"))
+    p.append(_panel(640, 56, 236, 118, "RADIAL PHASE") + _panel(640, 184, 236, 116, "VERTICAL PHASE"))
+    p.append('<rect x="656" y="92" width="204" height="14" fill="#f5c9a6"/><rect x="696" y="94" width="124" height="10" fill="#1c1917"/>')
+    p.append(_path("M690 99 H668 M674 94 L666 99 L674 104 M826 99 H848 M842 94 L850 99 L842 104", "#fbbf24", 2) + _wrap(758, 128, ["Spreads sideways in the basal layer", ("Months to years", _YEL)], 40, 10.5, 16))
+    p.append('<rect x="656" y="216" width="204" height="12" fill="#f5c9a6"/>' + _path("M730 214 H786 L770 252 H746 Z", "#fbbf24", 1, "#1c1917") + _path("M758 254 V268 M752 262 L758 270 L764 262", "#fbbf24", 2) + _wrap(758, 286, [("Larger, nodular, invades", _YEL)], 40, 10.5, 16))
+    p.append(_box(24, 316, 204, 36, "Superficial spreading: skin", "#f59e0b") + _box(240, 316, 204, 36, "Nodular: head and neck", "#ef4444") + _box(456, 316, 204, 36, "Lentigo maligna: malar, women", "#f472b6") + _box(672, 316, 204, 36, "Acral lentiginous: mouth", "#a78bfa"))
+    p.append(_t(450, 384, "Mouth: palate and maxillary gingiva, men, about 55 years, painless", "#e2e8f0", 12))
+    p.append(_t(450, 410, "Little induration and no rolled margin, unlike squamous cell carcinoma (TOM p346)", "#bbf7d0", 11.5))
+    p.append(_t(450, 436, "Grade III: to the level of the reticular dermis. Amelanotic melanoma has no pigment", _RED, 11.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m13_verrucous():
+    def folds(cx, y, base, n=6, w=26):
+        d = f"M{cx - n * w / 2} {base}"
+        for i in range(n):
+            x = cx - n * w / 2 + i * w
+            d += f" L{x + 3} {y + 8} Q{x + w / 2} {y - 12} {x + w - 3} {y + 8} L{x + w} {base}"
+        return _path(d + " Z", "#94a3b8", 1.4, "#f1f5f9")
+
+    def hyper(cx, cy):
+        return f'<rect x="{cx - 120}" y="{cy + 20}" width="240" height="40" fill="#5b3a4a"/><rect x="{cx - 120}" y="{cy + 12}" width="240" height="10" fill="#f9a8d4"/>' + folds(cx, cy - 28, cy + 18) + _path(f"M{cx - 120} {cy + 22} H{cx + 120}", "#fbbf24", 1.6, dash="6,4")
+
+    def carc(cx, cy):
+        s = f'<rect x="{cx - 120}" y="{cy}" width="240" height="60" fill="#5b3a4a"/><rect x="{cx - 120}" y="{cy - 8}" width="240" height="10" fill="#f9a8d4"/>' + folds(cx, cy - 34, cy)
+        s += "".join(_path(f"M{cx - 78 + i * 26} {cy} V{cy + 28} Q{cx - 65 + i * 26} {cy + 46} {cx - 52 + i * 26} {cy + 28} V{cy} Z", "#be185d", 1.4, "#f9a8d4") for i in range(6))
+        return s + _path(f"M{cx - 120} {cy + 2} H{cx + 120}", "#fbbf24", 1.6, dash="6,4")
+
+    def spindle(cx, cy):
+        s = _muc(cx, cy + 26, w=230) + _path(f"M{cx - 14} {cy + 28} Q{cx - 50} {cy + 6} {cx - 36} {cy - 28} Q{cx} {cy - 60} {cx + 38} {cy - 26} Q{cx + 48} {cy + 8} {cx + 14} {cy + 28} Z", "#fecdd3", 1.5, "#be123c")
+        return s + "".join(f'<ellipse cx="{cx + a}" cy="{cy + b}" rx="9" ry="2.6" fill="#fecdd3" transform="rotate({r} {cx + a} {cy + b})"/>' for a, b, r in [(-18, -20, 40), (4, -30, -20), (20, -12, 60), (-6, -4, 15), (-22, 2, -40), (14, 8, -15), (0, 18, 70)])
+
+    return _m12("VERRUCOUS HYPERPLASIA, VERRUCOUS CARCINOMA, SPINDLE CELL CARCINOMA (TOM p347-349)",
+                [("VERRUCOUS HYPERPLASIA", hyper, ["Folds lie above the surrounding mucosa", ("Connective tissue not invaded", _YEL)]),
+                 ("VERRUCOUS CARCINOMA", carc, ["Folds sink below the mucosal level", ("Broad pushing margin", _YEL)]),
+                 ("SPINDLE CELL CARCINOMA", spindle, ["Polypoid growth, Lane tumor", ("Often follows radiotherapy", _YEL)])],
+                [("Ackerman 1948; snuff dippers", "#3b82f6"), ("Nodes enlarged by inflammation", "#10b981"), ("Buccal mucosa, gingiva; 60-70 years", "#f59e0b")],
+                [("The dashed line marks the level of the surrounding mucosa", _WHT)])
+
+
+def _svg_m13_naso():
+    p = _open14(470, "HIDDEN CARCINOMAS OF THE NASOPHARYNX, TONSIL AND TONGUE BASE (TOM p344-345, p349)")
+    p.append(_path("M250 70 Q400 60 420 170 Q428 250 400 290 L396 400 H262 L258 330 Q190 340 182 312 L186 286 L170 276 L182 262 L172 248 L182 236 L148 222 Q172 180 172 150 Q180 80 250 70 Z", "#e2e8f0", 2, "#5b3a4a"))
+    p.append(_path("M186 200 Q250 184 316 196 L330 236 H196 Z", "#93c5fd", 1.2, "#0b1329"))
+    p.append(_path("M316 196 Q344 200 344 240 L340 400 H318 L316 250 Z", "#93c5fd", 1.2, "#0b1329"))
+    p.append(_path("M192 240 H316", "#e2e8f0", 5) + _path("M198 286 Q210 250 266 252 Q314 258 314 316 Q262 312 198 286 Z", "#be185d", 1.5, "#f9a8d4"))
+    p.append(_path("M338 206 Q366 196 386 176", "#fbbf24", 5))
+    for x, y, r in [(334, 206, 9), (322, 262, 8), (308, 300, 8)]:
+        p.append(_rag(x, y, r, r, "#ef4444", "#fecaca", 8))
+    p.append(_oval(376, 340, 17, 13, "#ef4444", "#fecaca", 2))
+    for x1, y1, y, s, c in [(344, 204, 84, "Nasopharynx: Epstein-Barr virus, salt fish", "#ef4444"), (386, 176, 126, "Eustachian tube blocked: hearing loss", "#fbbf24"), (330, 262, 200, "Tonsil: transitional cell carcinoma", "#fb7185"), (314, 302, 262, "Base of tongue: transitional cell carcinoma", "#fb7185"), (392, 340, 336, "Firm to hard cervical node: often the first sign", "#ef4444")]:
+        p.append(_line(x1, y1, 470, y + 17, c) + _box(470, y, 406, 34, s, c, 11.5))
+    p.append(_box(24, 416, 420, 34, "ADENOID SQUAMOUS: lower lip vermilion, excision, good prognosis", "#10b981", 11))
+    p.append(_box(456, 416, 420, 34, "Two primaries or more in about 10 percent of patients", "#3b82f6", 11))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m13_fibro():
+    def jaw(cx, cy):
+        return _jawb(cx, cy, w=184, top=-10, h=68) + _rag(cx, cy + 20, 84, 26, n=26) + _tooth(cx - 30, cy - 8, 32) + _tooth(cx, cy - 14, 32) + _tooth(cx + 30, cy - 6, 32)
+
+    def sauc(cx, cy):
+        return _path(f"M{cx - 90} {cy - 10} H{cx - 44} Q{cx} {cy + 40} {cx + 44} {cy - 10} H{cx + 90} V{cy + 56} H{cx - 90} Z", "#f8fafc", 2, "#475569") + _oval(cx, cy - 22, 50, 30, "#fb7185", "#9f1239")
+
+    def stor(cx, cy):
+        s = _field(cx, cy)
+        for ox, oy in [(-38, -20), (38, -20), (0, 26)]:
+            s += _rays(cx + ox, cy + oy, 5, 26, 14, col="#f9a8d4", sw=2.4)
+        return s
+
+    def bi(cx, cy):
+        s = _field(cx, cy) + "".join(f'<line x1="{cx - 76 + i * 14}" y1="{cy - 46}" x2="{cx - 66 + i * 14}" y2="{cy + 46}" stroke="#a05a78" stroke-width="2"/>' for i in range(11))
+        for a, b, r in [(-30, -14, 24), (32, 14, 26)]:
+            s += _oval(cx + a, cy + b, r, 9, "#0b1329", "#fbbf24", 5)
+        return s
+
+    return _m12("FIBROSARCOMA AND OTHER SOFT TISSUE SARCOMAS (TOM p349-352; DMR p633-634)",
+                [("FIBROSARCOMA IN BONE", jaw, ["Elongates through the marrow", ("Ragged, floating teeth", _YEL)]),
+                 ("SAUCER DEPRESSION", sauc, ["From a soft tissue tumor beside the bone", ("No tumor bone is formed", _YEL)]),
+                 ("STORIFORM", stor, ["Pinwheel spindle cells", ("Malignant fibrous histiocytoma", _YEL)]),
+                 ("BIPHASIC", bi, ["Clefts lined by cuboidal cells", ("Synovial sarcoma, mean 19 years", _YEL)])],
+                [("Fibrosarcoma: mandible more", "#3b82f6"), ("Can follow radiation", "#ef4444"), ("Liposarcoma: cheek, then tongue", "#fbbf24")],
+                [("Books differ on fibrosarcoma: TOM mean 50 years, males; DMR fourth decade, equal sexes", _WHT)])
+
+
+def _svg_m13_chondro():
+    def condyle(cx, cy):
+        s = _path(f"M{cx - 110} {cy - 34} H{cx - 70} Q{cx} {cy - 78} {cx + 70} {cy - 34} H{cx + 110}", "#94a3b8", 8)
+        s += _path(f"M{cx - 22} {cy + 60} L{cx - 18} {cy + 30} Q{cx - 62} {cy + 10} {cx - 46} {cy - 18} Q{cx} {cy - 44} {cx + 46} {cy - 18} Q{cx + 62} {cy + 10} {cx + 18} {cy + 30} L{cx + 22} {cy + 60} Z", "#f8fafc", 2, "#475569")
+        return s + _dots([(cx - 34 + (i % 5) * 17 + (i // 5 % 2) * 6, cy - 16 + (i // 5) * 13 + (i % 2) * 5) for i in range(14)], 3.6, "#ffffff")
+
+    def speck(cx, cy):
+        s = _jawb(cx, cy, w=236, top=-50, h=106)
+        for a, b in [(-58, -10), (0, 6), (56, -12)]:
+            s += _oval(cx + a, cy + b, 21, 21, "#0b1329", "#f8fafc", 1) + "".join(_dots([(cx + a + x, cy + b + y)], 2.6, "#ffffff") for x, y in [(0, -14), (10, -10), (14, 0), (10, 10), (0, 14), (-10, 10), (-14, 0), (-10, -10)])
+        return s
+
+    def pdl(cx, cy):
+        s = _jawb(cx, cy, w=236, top=-24, h=80)
+        s += _path(f"M{cx - 22} {cy - 24} L{cx - 14} {cy + 40} Q{cx} {cy + 50} {cx + 14} {cy + 40} L{cx + 22} {cy - 24} Z", "#fbbf24", 1.8, "#0b1329") + _tooth(cx, cy - 24, 52)
+        return s + _tooth(cx - 72, cy - 24, 52) + _tooth(cx + 72, cy - 24, 52)
+
+    return _m12("CHONDROSARCOMA (TOM p352-354; DMR p634-635)",
+                [("CONDYLAR LESION", condyle, ["Expanded condyle with snow-like flecks", ("Fossa and eminence remodel", _YEL)]),
+                 ("SPECKLED PATTERN", speck, ["Calcification around a lucent cartilage nidus", ("Flocculent means snow-like", _YEL)]),
+                 ("PERIODONTAL LIGAMENT", pdl, ["Band-like widening at the centre tooth", ("Fibrous dysplasia: normal or thin", _YEL)])],
+                [("Slow growing, may look benign", "#10b981"), ("Spreads by blood to the lung", "#ef4444"), ("Mesenchymal: 10-30 years, maxilla", "#a78bfa")],
+                [("Primary from cartilage; secondary in a benign cartilaginous tumor. Treat by complete resection", _WHT)])
+
+
+def _svg_m13_osteo():
+    def pdl(cx, cy):
+        s = _jawb(cx, cy, w=184, top=-26, h=84)
+        s += _path(f"M{cx - 24} {cy - 26} L{cx - 15} {cy + 38} Q{cx} {cy + 50} {cx + 15} {cy + 38} L{cx + 24} {cy - 26} Z", "#fbbf24", 1.8, "#0b1329") + _tooth(cx, cy - 26, 52)
+        return s + _tooth(cx - 62, cy - 26, 50)
+
+    def sun(cx, cy):
+        return _jawb(cx, cy, w=184, top=14, h=44) + _rays(cx, cy + 26, 16, 78, 15, 200, 340) + _rag(cx, cy + 30, 34, 14)
+
+    def cod(cx, cy):
+        s = _jawb(cx, cy, w=184, top=16, h=40) + _path(f"M{cx - 78} {cy + 14} Q{cx - 40} {cy - 34} {cx} {cy - 40} Q{cx + 40} {cy - 34} {cx + 78} {cy + 14}", "#94a3b8", 1.5, dash="4,3")
+        s += _rag(cx, cy + 2, 42, 30, "#7f1d1d", "#fecaca")
+        for k in (-1, 1):
+            s += _path(f"M{cx + k * 80} {cy + 15} L{cx + k * 44} {cy + 15} L{cx + k * 47} {cy - 20} Z", "#fbbf24", 1.5, "#f8fafc")
+        return s
+
+    def onion(cx, cy):
+        return _jawb(cx, cy, w=184, top=14, h=44) + "".join(_path(f"M{cx - 76} {cy + 10 - i * 11} Q{cx} {cy - 22 - i * 11} {cx + 76} {cy + 10 - i * 11}", "#f8fafc", 3) for i in range(4))
+
+    return _m12("OSTEOSARCOMA: FOUR FILM SIGNS (TOM p354-355; DMR p636-637)",
+                [("LIGAMENT WIDENING", pdl, ["Symmetrical, around the tooth", ("Earliest sign", _YEL)]),
+                 ("SUNRAY", sun, ["Spicules at right angles to the surface", ("Periosteum invaded", _YEL)]),
+                 ("CODMAN'S TRIANGLE", cod, ["New bone where periosteum lifts", ("At the edge of the lesion", _YEL)]),
+                 ("ONION PEEL", onion, ["Layers parallel to the cortex", ("Rare in osteosarcoma", _YEL)])],
+                [("Jaw mean age 33 years, males", "#3b82f6"), ("Alkaline phosphatase raised", "#f59e0b"), ("Doubling time 32 days", "#ef4444")],
+                [("Osteolytic: moth eaten. Mixed: honeycomb strands. Osteoblastic: dense, granular", _WHT)])
+
+
+def _svg_m13_ewing():
+    def jaw(cx, cy):
+        s = _jawb(cx, cy, w=236, top=-40, h=70) + _rag(cx + 34, cy - 4, 56, 24, n=24) + _tooth(cx - 80, cy - 40, 34) + _tooth(cx - 44, cy - 40, 34)
+        return s + "".join(_path(f"M{cx - 40} {cy + 34 + i * 7} Q{cx + 34} {cy + 48 + i * 8} {cx + 108} {cy + 34 + i * 7}", "#f8fafc", 2.6) for i in range(3))
+
+    def cells(cx, cy):
+        return _field(cx, cy, 200, 110) + _grid(cx - 6, cy, 11, 7, 16, 14, 6, "#6366f1")
+
+    def temp(cx, cy):
+        s = _path(f"M{cx - 100} {cy + 40} H{cx + 100} M{cx - 100} {cy + 40} V{cy - 50}", "#94a3b8", 1.5)
+        s += _path(f"M{cx - 96} {cy + 30} Q{cx - 78} {cy + 30} {cx - 68} {cy - 30} Q{cx - 58} {cy + 30} {cx - 34} {cy + 28} Q{cx - 18} {cy + 24} {cx - 6} {cy - 38} Q{cx + 6} {cy + 28} {cx + 32} {cy + 26} Q{cx + 48} {cy + 20} {cx + 58} {cy - 42} Q{cx + 70} {cy + 20} {cx + 96} {cy + 22}", "#ef4444", 2.5)
+        return s + _t(cx, cy + 56, "attacks of pain and fever (sketch)", "#94a3b8", 9.5)
+
+    return _m12("EWING'S SARCOMA (TOM p356-357; DMR p639-640)",
+                [("POSTERIOR MANDIBLE", jaw, ["Ill-defined, never corticated", ("Onion skin layers of periosteal bone", _YEL)]),
+                 ("ROUND CELL FIELD", cells, ["Sheets of small round cells", ("Very little stroma", _YEL)]),
+                 ("MIMICS INFECTION", temp, ["Fever, leukocytosis, warm swelling", ("Osteomyelitis has sequestra", _YEL)])],
+                [("5 to 25 years, males 2:1", "#3b82f6"), ("James Ewing, 1921", "#a78bfa"), ("Surgery with multidrug chemotherapy", "#10b981")],
+                [("Books differ: the layered periosteal reaction is classic in TOM and quite rare in DMR", _WHT)])
+
+
+def _svg_m13_vascular():
+    def sun(cx, cy):
+        return _jawb(cx, cy, w=184, top=14, h=44) + _rays(cx, cy + 24, 16, 74, 13, 200, 340) + _rag(cx, cy + 28, 30, 13)
+
+    def spoke(cx, cy):
+        return _jawb(cx, cy, w=184, top=-56, h=114) + _oval(cx, cy, 48, 48, "#0b1329", "#f8fafc", 1.5) + _rays(cx, cy, 8, 46, 12)
+
+    def canal(cx, cy):
+        s = _jawb(cx, cy, w=184, top=-50, h=106) + _tooth(cx - 60, cy - 50, 32) + _tooth(cx + 60, cy - 50, 32)
+        return s + _path(f"M{cx - 92} {cy + 14} H{cx - 50} Q{cx} {cy - 28} {cx + 50} {cy + 14} H{cx + 92} V{cy + 22} H{cx + 50} Q{cx} {cy + 58} {cx - 50} {cy + 22} H{cx - 92} Z", "#fbbf24", 1.8, "#0b1329")
+
+    def vess(cx, cy):
+        s = _field(cx, cy)
+        for a, b, x, y, r in [(-44, -22, 22, 10, 20), (20, -26, 26, 9, -15), (-20, 14, 30, 11, 35), (44, 18, 20, 12, -40)]:
+            s += f'<ellipse cx="{cx + a}" cy="{cy + b}" rx="{x}" ry="{y}" fill="#ef4444" stroke="#fecaca" stroke-width="3" transform="rotate({r} {cx + a} {cy + b})"/>'
+        return s
+
+    return _m12("VASCULAR AND NEURAL MALIGNANCIES (TOM p357-358; DMR p640)",
+                [("NEUROBLASTOMA", sun, ["Sunburst spicules", ("Under 5 years; jaw usually metastatic", _YEL)]),
+                 ("SPOKE WHEEL", spoke, ["Trabeculae arranged radially", ("Neuroblastoma", _YEL)]),
+                 ("NEUROFIBROSARCOMA", canal, ["Dilates the mandibular canal", ("Look for neurofibromatosis", _YEL)]),
+                 ("ANGIOSARCOMA", vess, ["Irregular vascular channels", ("Bleeds on its own", _YEL)])],
+                [("Hemangioendothelioma: slight trauma bleeds", "#ef4444"), ("Neuroblastoma: adrenal, ganglia", "#3b82f6"), ("Rosettes on biopsy", "#a78bfa")],
+                [("Angiosarcoma makes up only 2 percent of soft tissue sarcomas (TOM p357)", _WHT)])
+
+
+def _svg_m13_muscle():
+    def cells(cx, cy):
+        s = _field(cx, cy, 220, 112)
+        s += _oval(cx - 70, cy - 24, 15, 15, "#fb7185", "#fecdd3") + _path(f"M{cx - 60} {cy - 14} L{cx - 34} {cy + 10}", "#fb7185", 7) + _dots([(cx - 70, cy - 24)], 5, "#4c0519") + _t(cx - 62, cy + 40, "racquet", "#fecdd3", 10)
+        s += f'<rect x="{cx - 16}" y="{cy - 40}" width="20" height="62" rx="6" fill="#fb7185"/>' + "".join(_line(cx - 16, cy - 32 + i * 9, cx + 4, cy - 32 + i * 9, "#9f1239") for i in range(6)) + _dots([(cx - 6, cy - 12), (cx - 6, cy + 4)], 4, "#4c0519") + _t(cx - 6, cy + 40, "strap", "#fecdd3", 10)
+        return s + _path(f"M{cx + 44} {cy - 40} Q{cx + 74} {cy - 24} {cx + 56} {cy - 8} Q{cx + 38} {cy + 8} {cx + 72} {cy + 22}", "#fb7185", 8) + _dots([(cx + 58, cy - 12)], 4, "#4c0519") + _t(cx + 60, cy + 40, "ribbon", "#fecdd3", 10)
+
+    def alv(cx, cy):
+        import math as _m
+        s = _field(cx, cy, 220, 112)
+        for ox in (-54, 54):
+            s += _oval(cx + ox, cy, 44, 44, "#0b1329", "#f9a8d4", 3)
+            s += _dots([(round(cx + ox + 37 * _m.cos(i * _m.pi / 7)), round(cy + 37 * _m.sin(i * _m.pi / 7))) for i in range(14)], 5.5, "#818cf8")
+            s += _dots([(cx + ox - 10, cy - 8), (cx + ox + 12, cy + 4), (cx + ox - 2, cy + 16)], 5.5, "#818cf8")
+        return s
+
+    def polyp(cx, cy):
+        s = _path(f"M{cx - 110} {cy - 34} H{cx + 30} Q{cx + 72} {cy - 26} {cx + 74} {cy + 20}", "#f9a8d4", 12)
+        return s + _path(f"M{cx + 24} {cy - 28} Q{cx - 10} {cy - 8} {cx - 2} {cy + 22} Q{cx + 24} {cy + 52} {cx + 48} {cy + 20} Q{cx + 56} {cy - 6} {cx + 44} {cy - 24} Z", "#fecdd3", 1.5, "#e11d48") + _t(cx - 60, cy - 14, "palate", "#fecdd3", 10)
+
+    return _m12("RHABDOMYOSARCOMA AND RELATED SARCOMAS (TOM p358-359)",
+                [("PLEOMORPHIC TYPE", cells, ["Three cell shapes", ("Racquet, strap and ribbon", _YEL)]),
+                 ("ALVEOLAR TYPE", alv, ["Cells hang from the septa and float free", ("Dropping off appearance", _YEL)]),
+                 ("SOFT PALATE POLYP", polyp, ["Fast fleshy polyp in a child", ("Tonsil and soft palate commonest", _YEL)])],
+                [("Leiomyosarcoma: smooth muscle, blood spread", "#f59e0b"), ("Alveolar soft part: tongue, young females", "#f472b6"), ("Vincristine, actinomycin D, cyclophosphamide", "#10b981")],
+                [("Rhabdomyosarcoma is the most common soft tissue sarcoma of children and adolescents", _WHT)])
+
+
+def _svg_m13_hodgkin():
+    def stage(nodes, liver=False):
+        def draw(cx, cy):
+            s = _person(cx, cy + 2, 1.0) + _path(f"M{cx - 38} {cy - 4} Q{cx} {cy - 14} {cx + 38} {cy - 4}", "#fbbf24", 2.5)
+            if liver:
+                s += _oval(cx - 5, cy + 5, 10, 6, "#b91c1c", "#fecaca", 1)
+            return s + _dots([(cx + a, cy + b) for a, b in nodes], 4.5, "#ef4444")
+        return draw
+
+    def rs(cx, cy):
+        return _oval(cx, cy, 56, 44, "#f5d0fe", "#a21caf", 2) + "".join(_oval(cx + k * 20, cy, 17, 23, "#faf5ff", "#7e22ce", 2) + _oval(cx + k * 20, cy, 7, 8, "#7e22ce", "none", 0) for k in (-1, 1))
+
+    return _m12("HODGKIN'S LYMPHOMA: ANN ARBOR STAGES AND THE DIAGNOSTIC CELL (TOM p359-361)",
+                [("STAGE I", stage([(-7, -34)]), ["One node region"]),
+                 ("STAGE II", stage([(-7, -34), (17, -26)]), ["Two or more, same side of the diaphragm"]),
+                 ("STAGE III", stage([(-7, -34), (17, -26), (8, 16)]), ["Both sides of the diaphragm"]),
+                 ("STAGE IV", stage([(-7, -34), (17, -26), (8, 16), (-9, 40)], True), ["Diffuse: liver or bone marrow"]),
+                 ("REED-STERNBERG", rs, ["Paired mirror nuclei", ("Diagnostic", _YEL)])],
+                [("A: no systemic signs", "#10b981"), ("B: weight loss, fever, night sweats", "#ef4444"), ("I and II: radiotherapy", "#3b82f6"), ("III and IV: MOPP or ABVD", "#a78bfa")],
+                [("The yellow line is the diaphragm. Nodes: cervical first, discrete, rubbery, painless", _WHT)])
+
+
+def _svg_m13_nhl():
+    def molar(cx, cy):
+        s = _jawb(cx, cy, w=236, top=-30, h=88) + _tooth(cx - 82, cy - 30, 42) + _tooth(cx - 44, cy - 30, 42)
+        s += _rag(cx + 36, cy + 24, 56, 26, n=20) + _path(f"M{cx + 20} {cy - 22} Q{cx + 16} {cy - 48} {cx + 36} {cy - 46} Q{cx + 56} {cy - 48} {cx + 52} {cy - 22} L{cx + 46} {cy - 10} L{cx + 36} {cy - 18} L{cx + 26} {cy - 10} Z", "#64748b", 1.5, "#e2e8f0")
+        return s + _path(f"M{cx + 84} {cy + 6} V{cy - 44} M{cx + 77} {cy - 36} L{cx + 84} {cy - 46} L{cx + 91} {cy - 36}", "#fbbf24", 2.5)
+
+    def palate(cx, cy):
+        s = _path(f"M{cx - 78} {cy + 56} Q{cx - 84} {cy - 58} {cx} {cy - 60} Q{cx + 84} {cy - 58} {cx + 78} {cy + 56} Z", "#e2e8f0", 2, "#f9a8d4")
+        for i in range(5):
+            for k in (-1, 1):
+                s += _oval(cx + k * (74 - i * i * 1.6), cy + 44 - i * 21, 8, 9, "#f1f5f9", "#64748b")
+        return s + _path(f"M{cx} {cy - 44} V{cy + 54}", "#be185d", 1.2) + _oval(cx + 28, cy + 22, 25, 21, "#6366f1", "#c7d2fe")
+
+    def myco(cx, cy):
+        s = ""
+        for i, n in enumerate(["eczema", "plaque", "tumor"]):
+            x = cx - 80 + i * 80
+            s += f'<rect x="{x - 36}" y="{cy + 14}" width="72" height="30" fill="#d6a77a"/>' + _t(x, cy + 58, n, "#e2e8f0", 10)
+            s += [_dots([(x - 22 + j * 11, cy + 14 + (j % 2) * 6) for j in range(5)], 3.5, "#ef4444"), _dome(x, cy + 15, 28, 12, "#dc2626"), _dome(x, cy + 15, 26, 46, "#991b1b")][i]
+        return s
+
+    return _m12("NON-HODGKIN'S LYMPHOMA AND MYCOSIS FUNGOIDES (TOM p361-363; DMR p641-643)",
+                [("DEVELOPING MOLAR", molar, ["Pushed occlusally by the lymphoma", ("Also leukemia and histiocytosis", _YEL)]),
+                 ("PALATAL MASS", palate, ["Slow, painless, bluish", ("The tonsils come first", _YEL)]),
+                 ("MYCOSIS FUNGOIDES", myco, ["T cell lymphoma of skin", ("Three stages", _YEL)])],
+                [("B-lymphocyte, widespread at diagnosis", "#ef4444"), ("Lymphoma of bone: 50-60 percent at 5 years", "#3b82f6"), ("Sezary syndrome: T cell leukemia", "#a78bfa")],
+                [("Primary lymphoma of bone starts in a single bone, with long pain and very loose teeth (TOM p362)", _WHT)])
+
+
+def _svg_m13_burkitt():
+    def jaw(cx, cy):
+        s = _path(f"M{cx - 118} {cy - 26} H{cx - 20} Q{cx + 40} {cy - 60} {cx + 100} {cy - 26} Q{cx + 124} {cy + 10} {cx + 100} {cy + 44} Q{cx + 40} {cy + 72} {cx - 20} {cy + 40} H{cx - 118} Z", "#f8fafc", 1.6, "#475569")
+        s += _rag(cx + 42, cy + 4, 58, 38, n=24) + _tooth(cx - 92, cy - 26, 32) + _tooth(cx - 56, cy - 26, 32)
+        return s + _oval(cx + 22, cy - 40, 11, 9, "#e2e8f0", "#64748b") + _oval(cx + 62, cy + 40, 11, 9, "#e2e8f0", "#64748b")
+
+    def sky(cx, cy):
+        s = _field(cx, cy, 220, 114, "#1e1b4b") + _grid(cx - 4, cy, 17, 9, 12.5, 12, 4.6, "#6366f1")
+        for a, b in [(-66, -24), (-16, 20), (30, -26), (72, 22), (-78, 34)]:
+            s += _oval(cx + a, cy + b, 12, 11, "#f8fafc", "#c7d2fe") + _dots([(cx + a + 2, cy + b)], 3, "#94a3b8")
+        return s
+
+    def resp(cx, cy):
+        s = _path(f"M{cx - 100} {cy + 44} H{cx + 104} M{cx - 100} {cy + 44} V{cy - 54}", "#94a3b8", 1.5)
+        s += _path(f"M{cx - 98} {cy + 38} Q{cx - 40} {cy + 34} {cx - 18} {cy - 44}", "#ef4444", 3) + _path(f"M{cx - 18} {cy - 44} Q{cx} {cy + 34} {cx + 100} {cy + 38}", "#10b981", 3) + _line(cx - 18, cy - 52, cx - 18, cy + 44, "#fbbf24", True)
+        return s + _t(cx + 40, cy - 40, "chemotherapy", "#fbbf24", 10) + _t(cx, cy + 58, "tumor size against time (sketch)", "#94a3b8", 9.5)
+
+    return _m12("BURKITT'S LYMPHOMA, AFRICAN JAW LYMPHOMA (TOM p363-364; DMR p643-644)",
+                [("CHILD'S JAW", jaw, ["Balloon-like expansion, lamina dura lost", ("Tooth buds displaced", _YEL)]),
+                 ("STARRY SKY", sky, ["Pale spots in a dark sea of identical cells", ("Abundant mitoses", _YEL)]),
+                 ("RESPONSE", resp, ["Doubles in under 24 hours", ("Teeth return in 1 to 2 weeks", _YEL)])],
+                [("African: jaw in 75 percent", "#ef4444"), ("American: abdomen", "#3b82f6"), ("Epstein-Barr virus, B-cell", "#a78bfa"), ("Peak 6 to 9 years", "#f59e0b")],
+                [("Untreated: death within 6 months. Cyclophosphamide 40 mg/kg IV, repeated about 2 weeks later", _RED)])
+
+
+def _svg_m13_leuk_acute():
+    p = _open14(500, "ACUTE LEUKEMIA: ONE BLOCK, THREE FAILURES (TOM p364-366; DMR p644-645)")
+    p.append(_panel(24, 50, 250, 220, "MARROW FULL OF BLASTS"))
+    p.append('<rect x="44" y="84" width="210" height="136" rx="14" fill="#7f1d1d" stroke="#fecaca" stroke-width="3"/>')
+    p.append(_grid(146, 152, 9, 6, 21, 21, 8, "#818cf8") + _dots([(80, 110), (190, 194), (214, 130)], 6, "#fca5a5"))
+    p.append(_t(149, 244, "Failure of maturation: blasts pile up", "#fbbf24", 10.5))
+    rows = [("RED CELLS FALL", "Anemia", "Pallor of mucosa, dyspnea, fatigue", "#ef4444"), ("WHITE CELLS FAIL", "Granulocytopenia", "Ulcers, candidal and other infection", "#f8fafc"), ("PLATELETS FALL", "Thrombocytopenia", "Petechiae, ecchymosis, bleeding gingiva", "#fbbf24")]
+    for i, (a, b, c, col) in enumerate(rows):
+        y = 58 + i * 72
+        p.append(_line(276, 160, 306, y + 28, col) + _box(306, y, 150, 56, a, col, 11) + _box(468, y, 140, 56, b, col, 11) + _box(620, y, 256, 56, c, col, 11))
+    p.append(_line(450, 284, 450, 296, "#94a3b8") + _line(140, 296, 760, 296, "#94a3b8") + _t(450, 280, "LEUKEMIA", "#e2e8f0", 11, weight="700"))
+    for x, h, s, c in [(24, "ACUTE LYMPHOBLASTIC", ["L1 pediatric, L2 adult, L3 Burkitt's"], "#818cf8"), (314, "ACUTE MYELOID", ["M1 to M7; Auer rods in M2 and M3"], "#fb7185"), (604, "CHRONIC", ["Lymphatic; myeloid"], "#34d399")]:
+        p.append(_line(x + 136, 296, x + 136, 306, c) + f'<rect x="{x}" y="306" width="272" height="60" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.6"/>' + _t(x + 136, 330, h, c, 12, weight="700") + _wrap(x + 136, 351, s, 46, 10.5, 15))
+    for i, (s, c) in enumerate([("INDUCTION: vincristine, prednisone", "#3b82f6"), ("CONSOLIDATION: plus cranial irradiation", "#a78bfa"), ("MAINTENANCE: two or three years", "#10b981")]):
+        p.append(_box(24 + i * 290, 382, 272, 38, s, c, 11))
+        if i < 2:
+            p.append(_t(305 + i * 290, 406, "&gt;", "#e2e8f0", 16, weight="700"))
+    p.append(_t(450, 448, "Gingiva: boggy, edematous, deep red, bleeds easily. Toothache from infiltration of the pulp", _RED, 11.5))
+    p.append(_t(450, 474, "Chloroma: tumor of leukemic cells that turns green in light from myeloperoxidase", _GRN, 11.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m13_leuk_chronic():
+    def jaw(cx, cy):
+        s = _jawb(cx, cy, w=236, top=-30, h=74)
+        s += "".join(_rag(cx + a, cy + b, r, r * 0.7, n=9, col="#94a3b8", sw=1) for a, b, r in [(-60, 20, 20), (-20, 26, 17), (14, 8, 16), (52, 22, 22), (90, 4, 15)])
+        s += _tooth(cx - 84, cy - 32, 38) + _tooth(cx - 48, cy - 32, 38) + _path(f"M{cx + 30} {cy - 30} Q{cx + 26} {cy - 56} {cx + 46} {cy - 54} Q{cx + 66} {cy - 56} {cx + 62} {cy - 30} Z", "#64748b", 1.5, "#e2e8f0")
+        s += _path(f"M{cx + 92} {cy - 26} V{cy - 54} M{cx + 86} {cy - 47} L{cx + 92} {cy - 56} L{cx + 98} {cy - 47}", "#fbbf24", 2.5)
+        return s + _path(f"M{cx - 114} {cy + 53} H{cx + 114}", "#f8fafc", 2.6)
+
+    def spleen(cx, cy):
+        s = _person(cx, cy + 2, 1.05) + _oval(cx + 7, cy + 0, 11, 15, "#7c3aed", "#ddd6fe")
+        return s + _line(cx + 16, cy, cx + 50, cy - 10, "#ddd6fe") + _t(cx + 82, cy - 8, "big spleen", "#ddd6fe", 10) + _t(cx - 74, cy - 30, "nodes normal", _GRN, 10)
+
+    def nodes(cx, cy):
+        s = _person(cx, cy + 2, 1.05) + _dots([(cx - 8, cy - 35), (cx + 8, cy - 35), (cx - 20, cy - 24), (cx + 20, cy - 24), (cx - 8, cy + 20), (cx + 8, cy + 20)], 4.5, "#ef4444")
+        return s + _t(cx + 78, cy - 34, "cervical", _RED, 10) + _t(cx + 78, cy - 18, "axillary", _RED, 10) + _t(cx + 78, cy + 26, "inguinal", _RED, 10)
+
+    return _m12("CHRONIC LEUKEMIA AND THE RADIOGRAPH (TOM p366-368; DMR p645-646)",
+                [("JAW IN LEUKEMIA", jaw, ["Patchy lucencies, lamina dura lost, tooth germ pushed occlusally", ("One periosteal line, no expansion (DMR)", _YEL)]),
+                 ("CHRONIC MYELOID", spleen, ["35 to 60 years; Philadelphia chromosome", ("Busulfan 4 mg daily", _YEL)]),
+                 ("CHRONIC LYMPHATIC", nodes, ["Males over 45; firm rubbery nodes", ("Chlorambucil 6-10 mg/day", _YEL)])],
+                [("A: under three areas", "#10b981"), ("B: over three areas", "#f59e0b"), ("C: anemia or low platelets", "#ef4444")],
+                [("Stages A, B and C are for chronic lymphatic leukemia (TOM p367)", _WHT), ("Platelet transfusion and intravenous antibiotics come before any dental treatment (TOM p368)", _RED)])
+
+
+def _svg_m13_myeloma():
+    def skull(cx, cy):
+        s = _path(f"M{cx + 92} {cy + 4} Q{cx + 92} {cy - 60} {cx + 10} {cy - 60} Q{cx - 72} {cy - 58} {cx - 74} {cy - 4} L{cx - 84} {cy + 16} L{cx - 70} {cy + 20} V{cy + 54} H{cx - 20} L{cx + 10} {cy + 30} Q{cx + 86} {cy + 32} {cx + 92} {cy + 4} Z", "#e2e8f0", 2, "#475569")
+        return s + _dots([(cx - 40, cy - 34, ), (cx - 12, cy - 44), (cx + 18, cy - 36), (cx + 48, cy - 40), (cx + 68, cy - 14), (cx + 34, cy - 12), (cx + 2, cy - 18), (cx - 30, cy - 10), (cx + 56, cy + 10), (cx - 30, cy + 40)], 7, "#0b1329")
+
+    def cell(cx, cy):
+        import math as _m
+        s = _oval(cx, cy, 70, 46, "#a5b4fc", "#e0e7ff", 2) + _oval(cx - 26, cy, 28, 28, "#eef2ff", "#312e81", 2)
+        for i in range(8):
+            a = i * _m.pi / 4
+            s += _oval(round(cx - 26 + 19 * _m.cos(a)), round(cy + 19 * _m.sin(a)), 5.5, 5.5, "#312e81", "none", 0)
+        return s + _dots([(cx - 26, cy)], 5, "#312e81") + _oval(cx + 34, cy + 6, 11, 11, "#fb7185", "#ffe4e6")
+
+    def flow(cx, cy):
+        s = ""
+        for i, (n, c) in enumerate([("One clone of plasma cells", "#818cf8"), ("Paraprotein in blood", "#fbbf24"), ("Light chains in urine: Bence Jones", "#f59e0b"), ("Renal failure", "#ef4444")]):
+            s += _box(cx - 112, cy - 62 + i * 33, 224, 25, n, c, 10.5)
+            if i < 3:
+                s += _line(cx, cy - 37 + i * 33, cx, cy - 29 + i * 33, "#e2e8f0")
+        return s
+
+    return _m12("MULTIPLE MYELOMA (TOM p368-370; DMR p646-648)",
+                [("PUNCHED-OUT SKULL", skull, ["Small, round, discrete, no sclerotic rim", ("Jaw: angle of the mandible", _YEL)]),
+                 ("PLASMA CELL", cell, ["Eccentric nucleus, cartwheel chromatin", ("Russell bodies are common", _YEL)]),
+                 ("WHERE THE PROTEIN GOES", flow, [("Bleeding: globulins bind clotting factors", _YEL)])],
+                [("40-70 years, males 4:1", "#3b82f6"), ("Tongue: garnet amyloid nodules", "#ef4444"), ("Serum protein 8-16 gm percent", "#f59e0b")],
+                [("Solitary myeloma: one bone, normal blood. Plasmacytoma: mean 51 years, 4000 cGy (TOM p369-370)", _WHT)])
+
+
+def _svg_m13_beams():
+    p = _open14(500, "RADIOTHERAPY BEAMS: DOSE AGAINST DEPTH, SKETCH NOT TO SCALE (TOM p370-373)")
+    x0, y0, x1 = 80, 320, 600
+    p.append('<rect x="80" y="70" width="14" height="250" fill="#f5c9a6" opacity="0.35"/><rect x="330" y="70" width="60" height="250" fill="#ef4444" opacity="0.25"/>')
+    p.append(_line(x0, y0, x1, y0, "#e2e8f0") + _line(x0, 66, x0, y0, "#e2e8f0") + _t(340, 344, "Depth in tissue", "#cbd5e1", 11) + _t(44, 74, "Dose", "#cbd5e1", 11))
+    p.append(_t(87, 62, "skin", "#f5c9a6", 10) + _t(360, 62, "deep tumor", _RED, 10))
+    p.append(_path("M82 92 Q180 150 300 226 T600 296", "#f59e0b", 3))
+    p.append(_path("M82 190 Q104 92 134 90 Q300 140 600 228", "#3b82f6", 3))
+    p.append(_path("M82 108 H170 Q206 110 220 300 L600 314", "#10b981", 3))
+    p.append(_path("M82 268 Q260 262 326 226 Q352 84 364 82 Q378 84 388 312 H600", "#e879f9", 3))
+    p.append(_t(372, 78, "Bragg's peak", "#e879f9", 10.5, "start"))
+    for i, (h, s, c) in enumerate([("ORTHOVOLTAGE 250-350 kV", "Maximum at the skin; bone takes more", "#f59e0b"), ("MEGAVOLTAGE 4-8 MeV", "Skin sparing; Compton effect", "#3b82f6"), ("ELECTRONS 4-20 MeV", "Even dose, then virtually none", "#10b981"), ("PROTONS", "Maximum at the end of their range", "#e879f9")]):
+        y = 62 + i * 68
+        p.append(f'<rect x="620" y="{y}" width="256" height="58" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.8"/>' + _t(748, y + 24, h, c, 11.5, weight="700") + _t(748, y + 44, s, "#e2e8f0", 10.5))
+    p.append(_box(24, 362, 272, 38, "COBALT 60: 1.17-1.33 MeV, 5.27 years", "#fbbf24", 11) + _box(314, 362, 272, 38, "SUPERFICIAL X-RAY: 50-140 kV", "#94a3b8", 11) + _box(604, 362, 272, 38, "NEUTRONS: dense ionization", "#f472b6", 11))
+    p.append(_box(24, 410, 272, 38, "MOULD: Ir-192, Co-60, Cs-137, Au-198", "#14b8a6", 11) + _box(314, 410, 272, 38, "INTERSTITIAL: source in the tumor", "#14b8a6", 11) + _box(604, 410, 272, 38, "INTRACAVITARY: source in a cavity", "#14b8a6", 11))
+    p.append(_t(450, 476, "Brachytherapy dose falls by the inverse square law. Isotopes: iodine-131, phosphorus-32, yttrium-90", "#cbd5e1", 11.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m13_planning():
+    p = _open14(500, "RADIOTHERAPY: FRACTIONATION, FIELDS AND COMPLICATIONS (TOM p372-375)")
+    rows = [("Conventional", "30 x 200 rads", 15, 26, 22, "#3b82f6"), ("Hypofractionation", "10 x 600 rads: fewer, larger", 5, 78, 44, "#ef4444"), ("Hyperfractionation", "same total, more fractions", 30, 13, 13, "#10b981"), ("Accelerated", "several usual fractions a day", 14, 26, 22, "#f59e0b")]
+    for j, (n, s, k, dx, h, c) in enumerate(rows):
+        y = 104 + j * 56
+        p.append(_t(24, y - 16, n, c, 12, "start", "700") + _t(24, y, s, "#cbd5e1", 10, "start") + _line(212, y + 6, 606, y + 6, "#475569"))
+        for i in range(k):
+            x = 216 + (i * dx if j < 3 else (i // 2) * 34 + (i % 2) * 11)
+            p.append(f'<rect x="{x}" y="{y + 6 - h}" width="8" height="{h}" fill="{c}"/>')
+    p.append(_t(410, 296, "Sketch: bar height is dose per fraction. Two in a day need 5 to 6 hours between them", "#94a3b8", 10.5))
+    for i, (n, kind) in enumerate([("Parallel opposed", 0), ("Wedge pair", 1), ("Four field brick", 2), ("Rotation or arc", 3)]):
+        x, y = 690 + (i % 2) * 120, 104 + (i // 2) * 116
+        s = _oval(x, y, 30, 30, "#5b3a4a", "#e2e8f0") + _oval(x, y, 9, 9, "#ef4444", "#fecaca")
+        ar = {0: [(-1, 0), (1, 0)], 1: [(-1, 0), (0, -1)], 2: [(-1, 0), (1, 0), (0, -1), (0, 1)], 3: []}[kind]
+        for a, b in ar:
+            s += _path(f"M{x + a * 50} {y + b * 46} L{x + a * 16} {y + b * 16}", "#fbbf24", 4)
+        if kind == 3:
+            s += _path(f"M{x - 38} {y + 14} A40 40 0 1 1 {x + 38} {y + 14}", "#fbbf24", 3, dash="6,4")
+        p.append(s + _t(x, y + 62, n, "#e2e8f0", 10))
+    for i, (s, c) in enumerate([("Plastic shell", "#60a5fa"), ("Simulator", "#60a5fa"), ("Lead strip outline", "#60a5fa"), ("Isodose under 5 percent", "#60a5fa")]):
+        p.append(_box(24 + i * 218, 316, 198, 34, f"{i + 1}. {s}", c, 11))
+    p.append(_box(24, 364, 420, 40, "OSTEORADIONECROSIS: starts at a mandibular molar papilla", "#ef4444", 11) + _box(456, 364, 420, 40, "MUCOSITIS: second week, redness then pseudomembrane", "#f472b6", 11))
+    p.append(_t(450, 432, "Remove unhealthy teeth BEFORE radiation. Extraction and deep curettage are contraindicated after it", _RED, 12, weight="700"))
+    p.append(_t(450, 458, "Hypoxic cells need about three times the dose; oxygen enhancement ratio 2.5 to 3.5", "#cbd5e1", 11.5))
+    p.append(_t(450, 482, "Osteoradionecrosis: remove sequestra carefully, antibiotics, hyperbaric oxygen", _GRN, 11.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m13_surgery():
+    p = _open14(500, "SURGERY AND PHOTODYNAMIC THERAPY (TOM p375-376; DMR p630)")
+    p.append(_panel(24, 50, 420, 300, "RADICAL NECK RESECTION: WHAT IS REMOVED"))
+    p.append(_path("M60 100 Q110 84 176 92 L182 130 Q176 154 150 158 Q112 172 74 160 Q58 134 60 100 Z", "#e2e8f0", 1.8, "#5b3a4a"))
+    p.append(_path("M176 110 Q206 120 206 170 Q208 270 236 326 H90 Q116 270 112 166 Z", "#94a3b8", 1.5, "#7c5563"))
+    p.append(_path("M196 124 L122 318", "#ef4444", 13) + _path("M110 178 Q150 210 214 296", "#f59e0b", 5) + _path("M170 160 Q164 240 160 324", "#3b82f6", 6) + _path("M190 150 Q206 230 198 322", "#60a5fa", 4) + _path("M186 150 Q214 200 224 270", "#fde047", 2.5))
+    p.append(_oval(128, 160, 18, 9, "#fdba74", "#7c2d12") + _oval(186, 116, 9, 14, "#fdba74", "#7c2d12") + _dots([(152, 186), (176, 200), (170, 236), (186, 262), (146, 280)], 5, "#4ade80"))
+    for i, (s, c) in enumerate([("Sternocleidomastoid", "#ef4444"), ("Omohyoid", "#f59e0b"), ("Internal jugular vein", "#3b82f6"), ("External jugular vein", "#60a5fa"), ("Accessory nerve", "#fde047"), ("Submandibular, lower parotid", "#fdba74"), ("Cervical lymph nodes", "#4ade80")]):
+        p.append(f'<rect x="250" y="{92 + i * 34}" width="14" height="14" rx="3" fill="{c}"/>' + _t(272, 104 + i * 34, s, "#e2e8f0", 11.5, "start"))
+    p.append(_panel(456, 50, 420, 300, "PHOTODYNAMIC THERAPY"))
+    for i, (h, s, c) in enumerate([("1. Inject", "Porphyrin 2 mg/kg in the blood", "#a78bfa"), ("2. Wait 48 hours", "It stays longer in tumor cells", "#f59e0b"), ("3. Laser", "628-635 nm on the tumor", "#ef4444"), ("4. Singlet oxygen", "Kills cells, damages vessels", "#10b981")]):
+        y = 88 + i * 54
+        p.append(f'<rect x="474" y="{y}" width="384" height="44" rx="7" fill="#0b1329" stroke="{c}" stroke-width="1.6"/>' + _t(490, y + 27, h, c, 12, "start", "700") + _t(640, y + 27, s, "#e2e8f0", 11, "start"))
+    p.append(_wrap(666, 318, ["Works only to 0.5-1 cm depth", ("Cannot treat metastasis", _RED)], 56, 11, 17))
+    for i, (s, c) in enumerate([("EN BLOC: tumor with margins", "#3b82f6"), ("COMMANDO: tumor, bone, neck", "#ef4444"), ("PALLIATIVE: debulking", "#94a3b8")]):
+        p.append(_box(24 + i * 290, 366, 272, 36, s, c, 11))
+    for i, (s, c) in enumerate([("p53 gene addition", "#10b981"), ("Antisense RNA: myc, ras", "#a78bfa"), ("Suicide gene: HSV-TK", "#f472b6"), ("Vaccines: treat or prevent", "#14b8a6")]):
+        p.append(_box(24 + i * 218, 414, 198, 34, s, c, 11))
+    p.append(_t(450, 476, "Clear the tumor at the first operation: scarring hides what is left behind (TOM p375)", _RED, 11.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+REGISTRY.update({
+    "om_m13_characteristics_classification": _svg_m13_class,
+    "om_m13_etiology_risk_factors": _svg_m13_etiology,
+    "om_m13_oscc_clinical": _svg_m13_clinical,
+    "om_m13_oscc_radiology_management": _svg_m13_radiology,
+    "om_m13_early_detection_aids": _svg_m13_detection,
+    "om_m13_odontogenic_central_carcinomas": _svg_m13_central,
+    "om_m13_metastatic_carcinoma": _svg_m13_metastatic,
+    "om_m13_basal_cell_carcinoma": _svg_m13_bcc,
+    "om_m13_malignant_melanoma": _svg_m13_melanoma,
+    "om_m13_verrucous_spindle_carcinoma": _svg_m13_verrucous,
+    "om_m13_adenoid_transitional_nasopharyngeal": _svg_m13_naso,
+    "om_m13_fibrosarcoma_soft_tissue": _svg_m13_fibro,
+    "om_m13_chondrosarcoma": _svg_m13_chondro,
+    "om_m13_osteosarcoma": _svg_m13_osteo,
+    "om_m13_ewings_sarcoma": _svg_m13_ewing,
+    "om_m13_vascular_neural_malignancies": _svg_m13_vascular,
+    "om_m13_muscle_alveolar_sarcomas": _svg_m13_muscle,
+    "om_m13_hodgkins_lymphoma": _svg_m13_hodgkin,
+    "om_m13_non_hodgkins_mycosis": _svg_m13_nhl,
+    "om_m13_burkitts_lymphoma": _svg_m13_burkitt,
+    "om_m13_leukemia_acute": _svg_m13_leuk_acute,
+    "om_m13_chronic_leukemia_dental": _svg_m13_leuk_chronic,
+    "om_m13_multiple_myeloma_plasmacytoma": _svg_m13_myeloma,
+    "om_m13_radiotherapy_equipment": _svg_m13_beams,
+    "om_m13_radiotherapy_planning": _svg_m13_planning,
+    "om_m13_surgery_new_therapies": _svg_m13_surgery,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m13_characteristics_classification": {"title": "The Polite Guest and the Burglar", "analogy": "A benign tumor is a guest who asks the walls to move over. A malignant tumor is a burglar who breaks them, leaves the furniture (teeth) hanging in the air and sends friends to other houses."},
+    "om_m13_etiology_risk_factors": {"title": "Fire, Fuel and an Open Door", "analogy": "Tobacco is the fire. Alcohol opens the door by making the mucosa leaky. A poor diet leaves nobody at home to put the fire out."},
+    "om_m13_oscc_clinical": {"title": "A Crater with a Raised Rim", "analogy": "A harmless ulcer is a puddle with flat edges. A carcinoma is a crater: the rim is rolled up because tumor is pushing underneath, and the ground around it is hard."},
+    "om_m13_oscc_radiology_management": {"title": "Waves on a Cliff", "analogy": "Gentle waves wear a smooth hollow in a cliff: that is erosion. A storm cuts bays and leaves jagged headlands: that is invasion. The houses on top (teeth) end up floating."},
+    "om_m13_early_detection_aids": {"title": "Metal Detector, Not a Judge", "analogy": "Dyes, lights and brushes are metal detectors at the gate. They beep and tell you where to look. Only the biopsy opens the bag and says what is inside."},
+    "om_m13_odontogenic_central_carcinomas": {"title": "Fire Inside the Wall", "analogy": "The paint on the wall (mucosa) looks perfect because the fire began inside the wall. The first clue is smoke from a hole that will not close: the socket that does not heal."},
+    "om_m13_metastatic_carcinoma": {"title": "Seeds on Rich Soil", "analogy": "Seeds blown from a distant garden settle where the soil is rich and the stream runs slowly. In the jaws that is the marrow of the posterior mandible."},
+    "om_m13_basal_cell_carcinoma": {"title": "A Slow Rodent", "analogy": "Like a rat gnawing at a floorboard, it rarely travels far, but it destroys everything where it sits. The scab hides the hole and it spreads under the edge."},
+    "om_m13_malignant_melanoma": {"title": "Oil on Water, then a Drill", "analogy": "First it spreads flat like oil on water (radial phase). Then it turns into a drill going down (vertical phase). How deep the drill has gone sets the grade."},
+    "om_m13_verrucous_spindle_carcinoma": {"title": "A Bulldozer, Not a Needle", "analogy": "Verrucous carcinoma pushes a broad front like a bulldozer. Ordinary carcinoma sends out needles. The bulldozer is slow, local and easier to stop."},
+    "om_m13_adenoid_transitional_nasopharyngeal": {"title": "The Thief in the Attic", "analogy": "The thief hides in a small attic at the back of the nose. You meet the accomplice first: a hard lump in the neck, and an ear that is blocked."},
+    "om_m13_fibrosarcoma_soft_tissue": {"title": "Damp Along the Beam", "analogy": "Damp creeps along inside a wooden beam further than the stain shows. Fibrosarcoma runs along the marrow in the same way."},
+    "om_m13_chondrosarcoma": {"title": "Snow in the Bone", "analogy": "The cartilage lobules collect flecks of calcium like falling snow. The snowfall is slow, so the lesion can pass for something harmless."},
+    "om_m13_osteosarcoma": {"title": "A Builder Gone Wrong", "analogy": "This tumor builds bone, but in the wrong places: spikes like sun rays, triangles at the corners, and a wide gap round the tooth before anything else is seen."},
+    "om_m13_ewings_sarcoma": {"title": "A Wolf in a Fever Coat", "analogy": "It arrives dressed as an infection, with fever, white cells and a warm swelling. Look for the pus and the dead bone. If there is none, take a biopsy."},
+    "om_m13_vascular_neural_malignancies": {"title": "Leaky Pipes and Frayed Wires", "analogy": "Vascular tumors are badly built pipes that leak at a touch. Neural tumors are swollen wires that stretch the conduit they run in, the mandibular canal."},
+    "om_m13_muscle_alveolar_sarcomas": {"title": "Grapes from a Ceiling", "analogy": "In the alveolar type the cells line small rooms and some drop off into the space, like grapes falling from a ceiling vine."},
+    "om_m13_hodgkins_lymphoma": {"title": "The Owl in the Node", "analogy": "One cell with two mirror nuclei stares back like an owl. Find the owl and you have Hodgkin's lymphoma. Then ask how many trees it has visited, on which side of the river (diaphragm)."},
+    "om_m13_non_hodgkins_mycosis": {"title": "Already in Every Town", "analogy": "Hodgkin's lymphoma starts in one town. Non-Hodgkin's has usually reached many towns, and the marrow, by the time anyone notices."},
+    "om_m13_burkitts_lymphoma": {"title": "A Balloon That Doubles Daily", "analogy": "Few tumors grow as fast: it doubles in less than a day. The same speed makes it melt when chemotherapy reaches it, and the teeth go back to their places."},
+    "om_m13_leukemia_acute": {"title": "A Factory Full of Trainees", "analogy": "The marrow fills with trainees (blasts) who never learn the job and block the benches. So no red cells, no working white cells and no platelets leave the factory."},
+    "om_m13_chronic_leukemia_dental": {"title": "Too Many Staff, Little Work", "analogy": "In chronic leukemia the workers look grown up but do little. The trouble builds quietly and is often found by chance on a routine count."},
+    "om_m13_multiple_myeloma_plasmacytoma": {"title": "Holes from a Paper Punch", "analogy": "Plasma cells punch neat round holes in the bones, then flood the blood with one useless protein that finally chokes the kidneys."},
+    "om_m13_radiotherapy_equipment": {"title": "Torch, Spear and Depth Charge", "analogy": "Orthovoltage is a torch: brightest at the skin. A photon beam is a spear that goes right through. A proton is a depth charge that goes off at a set depth."},
+    "om_m13_radiotherapy_planning": {"title": "Rest Between Punches", "analogy": "Healthy tissue gets up again if it is given 5 to 6 hours between blows. Tumor is hit again before it recovers. That is the reason for fractions."},
+    "om_m13_surgery_new_therapies": {"title": "Lift the Whole Root", "analogy": "Pull a weed with a ball of clean soil round it in one piece. If you break it, scar hides the pieces, and the second dig seldom gets them all."},
+})
+
+FLASHCARDS.update({
+    "om_m13_characteristics_classification": [{"q": "Origin of the word cancer?", "a": "Latin for crab (TOM p334)."}, {"q": "Cortex in malignancy?", "a": "Destroyed, not expanded (TOM p335)."}, {"q": "Three routes of spread?", "a": "Direct, lymphatic, blood (TOM p335)."}, {"q": "Why do teeth float?", "a": "Rapid loss of alveolar bone (DMR p616)."}, {"q": "Normal film excludes malignancy?", "a": "No (DMR p615)."}],
+    "om_m13_etiology_risk_factors": [{"q": "Major factor?", "a": "Tobacco (TOM p335)."}, {"q": "Action of alcohol?", "a": "Dehydrates, raises permeability (TOM p335)."}, {"q": "Khaini?", "a": "Tobacco and lime (TOM p335)."}, {"q": "Three viruses?", "a": "Herpes simplex type I, HPV, HIV (TOM p336)."}, {"q": "Five S?", "a": "Smoking, spices, spirit, sepsis, syphilis (TOM p342)."}],
+    "om_m13_oscc_clinical": [{"q": "Synonyms?", "a": "Epidermoid carcinoma, epithelioma (TOM p336)."}, {"q": "Commonest sites?", "a": "Posterior and lateral tongue, lower lip (TOM p336)."}, {"q": "Edge of the ulcer?", "a": "Raised and everted (TOM p336)."}, {"q": "Field cancerization?", "a": "Multiple mucosal cancers (TOM p337)."}, {"q": "Reverse smoking?", "a": "Carcinoma of the palate (TOM p339)."}],
+    "om_m13_oscc_radiology_management": [{"q": "Smooth saucer defect?", "a": "Erosion (TOM p340)."}, {"q": "Bays and promontories?", "a": "Invasion (TOM p340)."}, {"q": "Periosteal reaction?", "a": "Not produced (TOM p341)."}, {"q": "Puffed cheek CT?", "a": "1 mm sections within 10 seconds (DMR p617)."}, {"q": "Bone invaded in?", "a": "More than 50 percent (DMR p623)."}],
+    "om_m13_early_detection_aids": [{"q": "Toluidine blue binds?", "a": "Cells with increased DNA (DMR p626)."}, {"q": "Repeat test?", "a": "10 to 14 days (DMR p626)."}, {"q": "Lugol's: malignant tissue?", "a": "Unstained; little glycogen (DMR p626)."}, {"q": "Vizilite rinse?", "a": "1 percent acetic acid (DMR p628)."}, {"q": "Class III smear?", "a": "Biopsy recommended (DMR p628)."}],
+    "om_m13_odontogenic_central_carcinomas": [{"q": "Malignant ameloblastoma diagnosed by?", "a": "Metastasis (DMR p620)."}, {"q": "PIOC arises in?", "a": "Tooth bearing parts only (DMR p621)."}, {"q": "Mucosa in PIOC?", "a": "Normal (DMR p621)."}, {"q": "Clear cell carcinoma?", "a": "Women over 60 (DMR p622)."}, {"q": "Central mucoepidermoid site?", "a": "Premolar-molar, above the canal (DMR p649)."}],
+    "om_m13_metastatic_carcinoma": [{"q": "Six primaries?", "a": "Breast, lung, kidney, thyroid, prostate, colon (TOM p342)."}, {"q": "Numb chin syndrome?", "a": "Inferior alveolar nerve involved (TOM p342)."}, {"q": "Salt?", "a": "Sclerosis around tumor nests (TOM p343)."}, {"q": "Reach the jaws?", "a": "Less than 1 percent (DMR p631)."}, {"q": "Socket curettings?", "a": "Send all for histology (DMR p631)."}],
+    "om_m13_basal_cell_carcinoma": [{"q": "Other name?", "a": "Rodent ulcer (TOM p344)."}, {"q": "Main cause?", "a": "Ultraviolet radiation (TOM p343)."}, {"q": "Site?", "a": "Middle third of the face (TOM p343)."}, {"q": "Lip?", "a": "Upper more than lower (TOM p343)."}, {"q": "Surgery for the sclerosing type?", "a": "Mohs micrographic surgery (TOM p344)."}],
+    "om_m13_malignant_melanoma": [{"q": "Four types?", "a": "Superficial spreading, nodular, lentigo maligna, acral lentiginous (TOM p345)."}, {"q": "Commonest in the mouth?", "a": "Acral lentiginous (TOM p345)."}, {"q": "Oral sites?", "a": "Palate, maxillary gingiva (TOM p346)."}, {"q": "Grade II?", "a": "Papillary dermis (TOM p346)."}, {"q": "Grade V?", "a": "Subcutaneous fat (TOM p347)."}],
+    "om_m13_verrucous_spindle_carcinoma": [{"q": "Described by?", "a": "Ackerman, 1948 (TOM p347)."}, {"q": "Margin?", "a": "Pushing (TOM p348)."}, {"q": "Nodes?", "a": "Inflammatory (TOM p348)."}, {"q": "Hyperplasia folds?", "a": "Above the mucosa (TOM p348)."}, {"q": "Lane tumor?", "a": "Spindle cell carcinoma (TOM p348)."}],
+    "om_m13_adenoid_transitional_nasopharyngeal": [{"q": "Adenoacanthoma site?", "a": "Lower lip vermilion (TOM p349)."}, {"q": "Transitional cell mean age?", "a": "44 years (TOM p344)."}, {"q": "Nasopharyngeal virus?", "a": "Epstein-Barr (TOM p349)."}, {"q": "First sign?", "a": "Cervical node (TOM p349)."}, {"q": "Multiple primaries?", "a": "About 10 percent (TOM p349)."}],
+    "om_m13_fibrosarcoma_soft_tissue": [{"q": "Fibrosarcoma shape?", "a": "Elongated through marrow (DMR p633)."}, {"q": "Storiform?", "a": "Pinwheel fascicles (TOM p351)."}, {"q": "Synovial sarcoma age?", "a": "Mean 19 years (TOM p351)."}, {"q": "Biphasic pattern?", "a": "Synovial sarcoma (TOM p351)."}, {"q": "Liposarcoma site?", "a": "Cheek, then tongue (TOM p352)."}],
+    "om_m13_chondrosarcoma": [{"q": "Flocculent?", "a": "Snow-like opacities (TOM p352)."}, {"q": "Ligament space?", "a": "Band-like widening (TOM p353)."}, {"q": "Spread?", "a": "Blood, to the lung (TOM p352)."}, {"q": "Mesenchymal age?", "a": "10 to 30 years (TOM p353)."}, {"q": "Treatment?", "a": "Complete resection (TOM p353)."}],
+    "om_m13_osteosarcoma": [{"q": "Earliest sign?", "a": "Symmetrical ligament widening (TOM p354)."}, {"q": "Share in the jaws?", "a": "7 percent (TOM p354)."}, {"q": "Mean jaw age?", "a": "33 years (TOM p354)."}, {"q": "Codman's triangle?", "a": "Ossified lifted periosteum at the edge (TOM p355)."}, {"q": "Enzyme?", "a": "Alkaline phosphatase raised (TOM p356)."}],
+    "om_m13_ewings_sarcoma": [{"q": "Year and name?", "a": "James Ewing, 1921 (TOM p356)."}, {"q": "Age?", "a": "5 to 25 years (TOM p356)."}, {"q": "Jaw share?", "a": "10 to 15 percent (TOM p356)."}, {"q": "Margin?", "a": "Never corticated (TOM p356)."}, {"q": "Osteomyelitis differs by?", "a": "Sequestra (TOM p357)."}],
+    "om_m13_vascular_neural_malignancies": [{"q": "Angiosarcoma share?", "a": "2 percent of soft tissue sarcomas (TOM p357)."}, {"q": "Neuroblastoma age?", "a": "Under 5 (TOM p358)."}, {"q": "Neuroblastoma film?", "a": "Sunburst, spoke wheel (TOM p358)."}, {"q": "Neurofibrosarcoma link?", "a": "Neurofibromatosis (TOM p358)."}, {"q": "Canal?", "a": "Dilated (DMR p640)."}],
+    "om_m13_muscle_alveolar_sarcomas": [{"q": "Commonest child sarcoma?", "a": "Rhabdomyosarcoma (TOM p359)."}, {"q": "Four types?", "a": "Pleomorphic, alveolar, embryonal, botryoid (TOM p359)."}, {"q": "Dropping off?", "a": "Alveolar type (TOM p359)."}, {"q": "Oral sites?", "a": "Tonsils, soft palate (TOM p359)."}, {"q": "Leiomyosarcoma spread?", "a": "Blood (TOM p358)."}],
+    "om_m13_hodgkins_lymphoma": [{"q": "Cell?", "a": "Reed-Sternberg (TOM p361)."}, {"q": "Fever?", "a": "Pel-Ebstein (TOM p360)."}, {"q": "Stage II?", "a": "Same side of the diaphragm (TOM p360)."}, {"q": "Best prognosis?", "a": "Lymphocyte predominance (TOM p359)."}, {"q": "ABVD?", "a": "Adriamycin, bleomycin, vinblastine, dacarbazine (TOM p361)."}],
+    "om_m13_non_hodgkins_mycosis": [{"q": "Cell?", "a": "B-lymphocyte (TOM p361)."}, {"q": "Palate?", "a": "Bluish painless mass (TOM p361)."}, {"q": "Occlusal tooth shift?", "a": "Lymphoma, leukemia, histiocytosis (DMR p643)."}, {"q": "Mycosis stages?", "a": "Eczematous, plaque, tumor (TOM p362-363)."}, {"q": "Lymphoma of bone survival?", "a": "50-60 percent at 5 years (TOM p362)."}],
+    "om_m13_burkitts_lymphoma": [{"q": "Peak age?", "a": "6 to 9 years (TOM p363)."}, {"q": "Doubling time?", "a": "Under 24 hours (TOM p363)."}, {"q": "African form?", "a": "Jaw in 75 percent (TOM p363)."}, {"q": "Histology?", "a": "Starry sky (TOM p364)."}, {"q": "Untreated?", "a": "Death within 6 months (TOM p363)."}],
+    "om_m13_leukemia_acute": [{"q": "Synonym?", "a": "Leucosis (TOM p364)."}, {"q": "Auer rods?", "a": "M2 and M3 (TOM p364)."}, {"q": "Chloroma color?", "a": "Green, myeloperoxidase (TOM p365)."}, {"q": "Toothache?", "a": "Pulp infiltration (TOM p365)."}, {"q": "Phases?", "a": "Induction, consolidation, maintenance (TOM p365-366)."}],
+    "om_m13_chronic_leukemia_dental": [{"q": "Myeloid marker?", "a": "Philadelphia chromosome (TOM p366)."}, {"q": "Busulfan?", "a": "4 mg daily (TOM p367)."}, {"q": "Lymphatic cell?", "a": "Non-functional B lymphocyte (TOM p367)."}, {"q": "Stage C?", "a": "Anemia or thrombocytopenia (TOM p367)."}, {"q": "Before dental work?", "a": "Platelets and intravenous antibiotics (TOM p368)."}],
+    "om_m13_multiple_myeloma_plasmacytoma": [{"q": "Cell?", "a": "Plasma cell (TOM p368)."}, {"q": "Bence Jones?", "a": "Light chains in urine (TOM p368)."}, {"q": "Skull film?", "a": "Punched-out lesions (TOM p369)."}, {"q": "Death from?", "a": "Renal failure (TOM p368)."}, {"q": "Plasmacytoma dose?", "a": "4000 cGy (TOM p370)."}],
+    "om_m13_radiotherapy_equipment": [{"q": "Cobalt half life?", "a": "5.27 years (TOM p371)."}, {"q": "Bragg's peak?", "a": "Protons, end of range (TOM p371)."}, {"q": "Megavoltage effect?", "a": "Compton (TOM p371)."}, {"q": "Electron energy?", "a": "4-20 MeV (TOM p372)."}, {"q": "Iodine-131 half life?", "a": "8 days (TOM p373)."}],
+    "om_m13_radiotherapy_planning": [{"q": "Immobilization?", "a": "Transparent plastic shell (TOM p372)."}, {"q": "Isodose variation?", "a": "Less than 5 percent (TOM p373)."}, {"q": "Oxygen enhancement ratio?", "a": "2.5 to 3.5 (TOM p374)."}, {"q": "Gap between fractions?", "a": "5-6 hours (TOM p374)."}, {"q": "Mucositis starts?", "a": "Second week (TOM p375)."}],
+    "om_m13_surgery_new_therapies": [{"q": "Commando?", "a": "Primary, bone and radical neck dissection (TOM p375)."}, {"q": "Porphyrin dose?", "a": "2 mg/kg (TOM p376)."}, {"q": "Laser?", "a": "628-635 nm (TOM p376)."}, {"q": "IMRT also called?", "a": "Tomotherapy (TOM p376)."}, {"q": "Suicide gene?", "a": "HSV thymidine kinase (TOM p376)."}],
 })
