@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25) and 14.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 (with DMR Chapter 26) and 14.
 """
 
 CHAPTERS = [
@@ -333,6 +333,33 @@ CHAPTERS = [
 | **Thyroglossal** | Midline, moves with tongue; week 4 to week 10 | Sistrunk, 1 cm block (TOM p251-252) |
 | **Parasitic** | Echinococcus; Taenia solium | Calcareous bubbles; drop shaped calcification (TOM p253) |
 | **Treatment** | Partsch marsupialization; enucleation | Enucleate keratocyst and recurrences (TOM p255) |"""
+            },
+            {
+                "title": "18. Oral Medicine Chapter 11: Odontogenic Tumors (with Radiology Chapter 26)",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Neoplasm, hamartoma** | Willis' definition; hamartoma stops with the body | Benign root resorption smooth, malignant spiked (DMR p552-554) |
+| **WHO 2005** | Epithelium; epithelium with ectomesenchyme; ectomesenchyme | Malignant: carcinomas and sarcomas (TOM p259-260) |
+| **Ameloblastoma** | Falkson 1879, Malassez 1885, Churchill 1934; 1 and 11 percent | 20-50 years, molar ramus; curettage recurs (TOM p266-271) |
+| **Ameloblastoma types** | Peripheral 3 mm-2 cm; desmoplastic Eversole 1984 anterior maxilla | Pituitary: Rathke's pouch, under 25 (TOM p270-271) |
+| **CEOT (Pindborg)** | 1 percent; men, mean 42; mandible 2:1 | Driven snow; Liesegang rings (TOM p261-262) |
+| **AOT** | 3 percent, 73 percent follicular; female, upper canine | Target, pebbles; beyond the CEJ (DMR p567-568) |
+| **Squamous odontogenic tumor** | Rests of Malassez; 11-67, mean 40 | Triangular cervical radiolucency (TOM p271-272) |
+| **Ameloblastic fibroma** | Under 20, 40 percent under 10; 1-8.5 cm | Rosettes; no hard tissue (TOM p260-261) |
+| **Fibro-odontoma, ameloblastic odontoma** | Mean 12 years; early second decade | Doughnut opacities; latter treated as ameloblastoma (TOM p281-282; DMR p585) |
+| **Odontoma** | Compound upper canine; complex lower molars; 2:1 | 70 percent disturb adjacent teeth (TOM p264) |
+| **Enameloma, dentinoma** | Upper molar furcation; dentinoma average 26 years | Exclude projection shadow (TOM p263) |
+| **Myxoma** | 3-6 percent; female 10-30; mandible 3:1 | Tennis racket, missing tooth, T2 bright (TOM p272; DMR p586) |
+| **Peripheral odontogenic fibroma** | 5-25 years, peak 13 | Free gingiva, separates teeth (TOM p273) |
+| **Central odontogenic fibroma** | Mean 40 (TOM); 11-39 (DMR) | Equidistant fibroblasts (TOM p274) |
+| **KCOT** | WHO 2005; 4-8 cells; 87 percent parakeratin | Satellite cysts; Carnoy's solution (TOM p274-278) |
+| **Periapical cemental dysplasia** | Mean 39; male to female 1:9; lower incisors | Three stages; vital tooth; observe (TOM p278-280) |
+| **Florid osseous dysplasia** | Three or four quadrants; middle-aged women | Above canal; avoid infection (DMR p580-581) |
+| **Cementoblastoma** | Norberg 1930; under 1 percent; lower first molar | Wheel spoke, halo, pain (TOM p280-281) |
+| **Cemento-ossifying fibroma** | Concentric; capsule; five forms | Enucleate; recurrence rare (DMR p577-580) |
+| **Malignant ameloblastoma** | Mean 28-32; lungs, spleen, kidney, nodes, ileum | Same histology in the metastasis (TOM p283) |
+| **Primary intraosseous carcinoma** | 6th-7th decades, male 2:1 | Floating teeth, non-healing socket (TOM p284) |
+| **Clear cell carcinoma** | Women over 60 | Lymphatic, pulmonary spread (TOM p285-286) |"""
             }
         ]
     }

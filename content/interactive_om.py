@@ -325,3 +325,111 @@ PAIRS = [
         ["Marsupialization", "Opened and packed; deeper lining left", "Preserves teeth and nerve; long aftercare"],
         ["Enucleation", "Whole cyst removed; primary closure", "Rapid healing; may weaken the mandible"]]},
 ]
+
+
+# TOM Chapter 11 with DMR Chapter 26 (odontogenic tumors)
+PRESETS.update({
+    "om_m11_general_classification": {"title": "WHO (2005) Classification of Odontogenic Tumors (TOM p259-260)", "types": [
+        _t10("Epithelium only", "Benign", "No Ectomesenchyme", "Ameloblastoma, squamous odontogenic tumor, Pindborg's tumor."),
+        _t10("Epithelium with ectomesenchyme", "Benign", "With or Without Hard Tissue", "Ameloblastic fibroma group, odontoameloblastoma, adenomatoid odontogenic tumor, odontomas."),
+        _t10("Ectomesenchyme", "Benign", "With or Without Epithelium", "Odontogenic fibroma, myxoma, benign cementoblastoma."),
+        _t10("Odontogenic carcinoma", "Malignant", "Epithelial", "Malignant ameloblastoma, primary intraosseous carcinoma, carcinoma in a cyst, clear cell tumor."),
+        _t10("Odontogenic sarcoma", "Malignant", "Mesenchymal", "Ameloblastic fibrosarcoma and fibrodentinosarcoma.")]},
+    "om_m11_ameloblastoma": {"title": "Biopsy Types of Ameloblastoma (TOM p269-270)", "types": [
+        _t10("Follicular", "Islands", "Columnar Rim", "Small discrete islands with peripheral cuboidal and columnar cells."),
+        _t10("Plexiform", "Network", "Strands", "Interconnecting strands with stellate reticulum-like cells between."),
+        _t10("Acanthomatous", "Squamous", "Keratin", "Squamous metaplasia with keratin in the center of islands."),
+        _t10("Granular", "Eosinophilic", "Coarse Granules", "Stellate reticulum cells become coarsely granular."),
+        _t10("Basal", "Baseloid", "Dark Cells", "Baseloid pattern."),
+        _t10("Unicystic", "Cystic", "Second to Third Decade", "Resembles a dentigerous cyst with ameloblastic changes.")]},
+    "om_m11_types_of_ameloblastoma": {"title": "Types of Ameloblastoma by Site (TOM p267-271)", "types": [
+        _t10("Peripheral", "Soft Tissue", "Gingiva", "Nodule 3 mm to 2 cm, saucer-shaped erosion, simple excision."),
+        _t10("Mural", "Cyst Wall", "Dentigerous Cyst", "Unilocular radiolucency from the cyst lining."),
+        _t10("Unicystic", "Young", "Ramus Expansion", "2nd and 3rd decades."),
+        _t10("Desmoplastic", "Eversole 1984", "Anterior Maxilla", "Mixed density with minute flecks of bone."),
+        _t10("Pituitary", "Under 25 Years", "Suprasellar", "Craniopharyngioma, diabetes insipidus."),
+        _t10("Long bones", "Tibia", "Implanted Epithelium", "Sometimes aggressive and metastasizing.")]},
+    "om_m11_ceot_pindborg": {"title": "Radiographic Appearances of CEOT (TOM p261-262; DMR p566-567)", "types": [
+        _t10("Early", "Radiolucent", "Pericoronal", "Radiolucency around the crown of an unerupted tooth."),
+        _t10("Trabeculated", "Honeycomb", "Multilocular", "Small irregular trabeculae cross in many directions."),
+        _t10("Driven snow", "Mixed", "Foci Near Crown", "Scattered foci of varying size and density."),
+        _t10("Dense", "Mostly Radiopaque", "Mineralized Product", "Mineralization of amorphous proteinaceous material.")]},
+    "om_m11_aot_squamous": {"title": "Types of Adenomatoid Odontogenic Tumor (DMR p568)", "types": [
+        _t10("Central follicular", "73 Percent", "Embedded Tooth", "Surrounds an unerupted tooth, most often a canine."),
+        _t10("Central extrafollicular", "Central", "No Embedded Tooth", "Hard to separate from the calcifying odontogenic cyst."),
+        _t10("Peripheral", "Very Uncommon", "Gingiva", "Extraosseous tumor on the gingiva.")]},
+    "om_m11_ameloblastic_mixed_tumors": {"title": "Mixed Ameloblastic Tumors (TOM p260-282; DMR p583-585)", "types": [
+        _t10("Ameloblastic fibroma", "Radiolucent", "No Hard Tissue", "Under 20 years; curettage, excise recurrence."),
+        _t10("Ameloblastic fibro-odontoma", "Mixed", "Doughnut Opacities", "Mean 12 years; swelling and unerupted tooth."),
+        _t10("Ameloblastic odontoma", "Mixed or Opaque", "Ameloblastoma Inside", "Cortex destroyed; treat like ameloblastoma.")]},
+    "om_m11_odontoma": {"title": "Radiographic Types of Odontoma (TOM p264-265; DMR p590-592)", "types": [
+        _t10("Compound", "Denticles", "Upper Canine", "Many tooth-like structures, each with its own dark line."),
+        _t10("Complex", "Solid Mass", "Lower Molars", "Dense mass equal to or greater than tooth density."),
+        _t10("Cystic complex", "Mass in a Cyst", "No Unerupted Tooth", "Solid mass in a corticated cystic cavity."),
+        _t10("Cystic compound", "Denticles in a Cyst", "White Specks", "Numerous opacities within a corticated cavity."),
+        _t10("Dilated", "Doughnut", "Single", "Calcified structure with a radiolucent center.")]},
+    "om_m11_enameloma_dentinoma": {"title": "Odontomes of a Single Tissue (TOM p263)", "types": [
+        _t10("Enameloma", "Ectodermal", "Enamel", "Pearl at the upper molar furcation."),
+        _t10("Dentinoma", "Mesodermal", "Dentin", "Painful swelling at the crown of an impacted lower molar."),
+        _t10("Cementoma", "Mesodermal", "Cementum", "Periapical, described as periapical cemental dysplasia.")]},
+    "om_m11_odontogenic_myxoma": {"title": "Radiographic Patterns of Odontogenic Myxoma (TOM p272; DMR p586)", "types": [
+        _t10("Tennis racket", "Classic", "Right Angles", "Small uniform locules with straight septa."),
+        _t10("Step ladder", "DMR Term", "Thin Etched", "Straight thin septa crossing the lesion."),
+        _t10("Soap bubble", "Exceptional", "Fine Septa", "Fine septa cross the radiolucent area."),
+        _t10("Cyst-like", "Unilocular", "Pericoronal", "With an impacted tooth; crenated margin.")]},
+    "om_m11_odontogenic_fibromas": {"title": "Odontogenic Fibromas (TOM p273-278; DMR p581-583)", "types": [
+        _t10("Peripheral", "Gingiva", "Peak 13 Years", "Sessile or pedunculated, calcified foci, simple excision."),
+        _t10("Central, simple", "Bone", "Sparse Rests", "Mature fibrous tissue with scattered epithelial rests."),
+        _t10("Central, WHO type", "Bone", "More Cellular", "More rests and calcifications."),
+        _t10("Granular cell", "Over 40", "Eosinophilic", "Painless mandibular radiolucency; no recurrence.")]},
+    "om_m11_keratocystic_odontogenic_tumor": {"title": "Management of KCOT (TOM p277)", "types": [
+        _t10("Enucleation", "Standard", "Vigorous Curettage", "Whole cyst removed, periodic examination."),
+        _t10("Peripheral osteotomy", "Adjunct", "Bony Cavity", "Reduces chances of recurrence."),
+        _t10("Chemical cauterization", "Adjunct", "Carnoy's Solution", "Frees the cyst from the bony wall."),
+        _t10("Decompression", "Conservative", "Polyethylene Tube", "Drain kept in the bony cavity.")]},
+    "om_m11_cemental_dysplasia": {"title": "Stages of Periapical Cemental Dysplasia (TOM p278-279; DMR p572)", "types": [
+        _t10("Stage I", "Radiolucent", "Fibrous", "Circumscribed radiolucency at the apex of a vital tooth."),
+        _t10("Stage II", "Mixed", "Cementoblastic", "Small radiopacities coalesce within the radiolucency."),
+        _t10("Stage III", "Radiopaque", "Mature", "Complete opacification with a radiolucent capsule."),
+        _t10("Florid", "Widespread", "Three or Four Quadrants", "Cotton wool masses above the inferior alveolar canal.")]},
+    "om_m11_cementoblastoma_ossifying_fibroma": {"title": "Forms of Ossifying Fibroma (DMR p577)", "types": [
+        _t10("Ossifying", "Form 1", "Bone", "Bone is the predominant calcified product."),
+        _t10("Cementifying, psammomatoid", "Form 2", "Cementum", "Cementum is the predominant product; amorphous cementicles."),
+        _t10("Aggressive juvenile", "Form 3", "First Two Decades", "Rapid growth and severe deformity."),
+        _t10("Multiple", "Form 4", "Several", "Multiple ossifying fibromas."),
+        _t10("Familial", "Form 5", "Gigantiform", "Familial gigantiform cementoma.")]},
+    "om_m11_malignant_ameloblastoma_sarcomas": {"title": "Malignant Odontogenic Tumors Other Than Primary Intraosseous Carcinoma (TOM p282-286)", "types": [
+        _t10("Malignant ameloblastoma", "Metastasis", "Same Histology", "Mandible, males, mean 28 to 32 years."),
+        _t10("Ameloblastic carcinoma", "Malignant Cells", "Changed Histology", "Obvious malignant transformation."),
+        _t10("Ameloblastic fibrosarcoma", "Mesenchyme", "Painful", "Radical resection; recurrence common."),
+        _t10("Ameloblastic odontosarcoma", "Hard Tissue", "Dysplastic Dentin", "As fibrosarcoma with limited dentin and enamel."),
+        _t10("Odontogenic fibrosarcoma", "Mesenchyme", "Fleshy Bulky", "Radical removal; poor prognosis."),
+        _t10("Clear cell carcinoma", "Epithelial", "Women Over 60", "Extensive resection; nodes and lungs.")]},
+    "om_m11_primary_intraosseous_carcinoma": {"title": "Types of Primary Intraosseous Carcinoma (TOM p284)", "types": [
+        _t10("From a cyst", "Type 1", "Odontogenic Cyst", "Epithelial dysplasia in the cyst lining."),
+        _t10("From ameloblastoma", "Type 2", "Well or Poorly Differentiated", "Malignant ameloblastoma or ameloblastic carcinoma."),
+        _t10("De novo", "Type 3", "Epithelial Residues", "Keratinizing or non-keratinizing.")]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m11_soap", "title": "Soap Bubble Radiolucency at the Angle of the Mandible", "clue": "Adult with painless facial asymmetry; multilocular corticated lesion of the molar ramus area with resorbed roots and an egg-shell cortex.",
+     "diagnosis": "Ameloblastoma.", "viva_pearl": "Its actual margin lies beyond the radiological margin, so curettage makes recurrence inevitable (TOM p268, p271)."},
+    {"id": "spot_m11_racket", "title": "Tennis Racket Septa with a Missing Tooth", "clue": "Young woman, lesion running along the mandibular body with thin straight septa at right angles and a congenitally missing premolar.",
+     "diagnosis": "Odontogenic myxoma.", "viva_pearl": "Loose consistency makes enucleation difficult; resect with surrounding bone (TOM p272-273)."},
+    {"id": "spot_m11_snow", "title": "Driven Snow Around an Unerupted Lower Molar", "clue": "Mixed lesion with scattered radiopaque foci gathered close to the crown of an unerupted mandibular molar.",
+     "diagnosis": "Calcifying epithelial odontogenic tumor (Pindborg's tumor).", "viva_pearl": "Biopsy shows Liesegang rings (TOM p262; DMR p567)."},
+    {"id": "spot_m11_spoke", "title": "Round Opacity Fused to a Lower First Molar Root", "clue": "Painful vital tooth, wheel spoke radiopaque mass with a dark halo, root outline lost.",
+     "diagnosis": "Benign cementoblastoma (true cementoma).", "viva_pearl": "A radiolucent halo rules out chronic focal sclerosing osteomyelitis (TOM p280-281)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m11_amelo_kcot", "title": "Ameloblastoma versus Keratocystic Odontogenic Tumor (TOM p267-277)", "table": [
+        ["Ameloblastoma", "Expands bone; egg-shell cortex; usually multilocular", "Resection or peripheral osteotomy"],
+        ["Keratocystic odontogenic tumor", "Grows along the bone with little expansion; cloudy", "Enucleation, osteotomy, Carnoy's solution"]]},
+    {"id": "comp_m11_compound_complex", "title": "Compound versus Complex Odontoma (TOM p264-266)", "table": [
+        ["Compound", "Tooth-like denticles; anterior maxilla", "Twice as common"],
+        ["Complex", "One disorganized mass; mandibular molars", "Mature tubular dentin on biopsy"]]},
+    {"id": "comp_m11_of_fd", "title": "Ossifying Fibroma versus Fibrous Dysplasia (DMR p579-580)", "table": [
+        ["Cemento-ossifying fibroma", "Capsule; concentric growth from an epicenter", "Teeth displaced and resorbed"],
+        ["Fibrous dysplasia", "Ill-defined; blends with normal bone", "Root resorption rare; bone shape kept"]]},
+])

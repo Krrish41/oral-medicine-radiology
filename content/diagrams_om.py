@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, analogies and flashcards for Part A (Oral Medicine, TOM Reference).
 Merged into the registries of diagrams_data.py. Zero textbook images, radiographs or Unicode emojis.
-Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25) and 14.
+Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 (with DMR Reference Chapter 26) and 14.
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -1776,5 +1776,616 @@ FLASHCARDS.update({
         {"q": "Main risk of marsupialization?", "a": "Invagination and new cyst formation (TOM p255)."},
         {"q": "What fills an enucleated cavity?", "a": "Blood clot that organizes into bone (TOM p255)."},
         {"q": "Cyst size that may regress?", "a": "Perhaps up to 1.5 cm (TOM p255)."}
+    ],
+})
+
+
+# ---------------------------------------------------------------- TOM Chapter 11 with DMR Chapter 26 (odontogenic tumors)
+
+def _dots(pts, r=4, col="#f8fafc"):
+    return "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{col}"/>' for x, y in pts)
+
+
+def _blob(cx, cy, r, col="#f8fafc", fill="#0b1329", sw=2.5):
+    """Lobulated outline of roughly radius r."""
+    k = r / 40
+    pts = [(-44, 4), (-46, -26), (-20, -34), (0, -46), (22, -34), (48, -24), (44, 4), (46, 28), (20, 34), (0, 44), (-22, 34), (-46, 28)]
+    d = f"M{cx + pts[0][0] * k:.0f} {cy + pts[0][1] * k:.0f} "
+    for i in range(1, 12, 2):
+        a, b = pts[i], pts[(i + 1) % 12]
+        d += f"Q{cx + a[0] * k * 1.12:.0f} {cy + a[1] * k * 1.12:.0f} {cx + b[0] * k:.0f} {cy + b[1] * k:.0f} "
+    return f'<path d="{d}Z" fill="{fill}" stroke="{col}" stroke-width="{sw}"/>'
+
+
+def _strip(p, y, items, h=36):
+    """Row of evenly spaced fact boxes across the canvas."""
+    n = len(items)
+    w = (852 - 10 * (n - 1)) / n
+    for i, (s, c) in enumerate(items):
+        p.append(_box(round(24 + i * (w + 10)), y, round(w), h, s, c, 10))
+
+
+def _cases(p, y, h, data, bone=True, art=130):
+    """Equal panels: (heading, drawing function(cx, cy), [captions])."""
+    n = len(data)
+    w = round((852 - 10 * (n - 1)) / n)
+    for i, (head, draw, caps) in enumerate(data):
+        x = 24 + i * (w + 10)
+        cx, cy = x + w / 2, y + 34 + art / 2
+        p.append(_panel(x, y, w, h, head))
+        if bone:
+            p.append(_bone(x + 12, y + 34, w - 24, art))
+        p.append(draw(cx, cy))
+        p.append(_wrap(cx, y + 34 + art + 20, caps, int(w / 5.9), 10, 14, 4))
+
+
+def _svg_m11_general():
+    p = _open14(500, "BENIGN JAW TUMORS: ORIGIN, CORTEX, ROOTS AND WHO 2005 GROUPS (DMR p553-554; TOM p259-260)")
+    p.append(_panel(24, 50, 420, 236, "WHERE THE EPICENTER LIES"))
+    p.append('<path d="M50 150 H300 Q326 150 334 116 L344 88 H404 Q420 88 418 116 L406 214 Q396 262 340 262 H80 Q46 262 50 220 Z" fill="#475569" stroke="#94a3b8" stroke-width="2"/>')
+    for x in (90, 140, 190, 240):
+        p.append(_tooth(x, 152, 38, s=0.9))
+    p.append('<path d="M396 120 Q392 214 344 232 H74" fill="none" stroke="#fbbf24" stroke-width="4" stroke-dasharray="7,4"/>')
+    p.append(_cyst(292, 184, 24, 18, "#7dd3fc") + _cyst(210, 232, 20, 9, "#fca5a5") + _cyst(388, 96, 16, 10, "#a7f3d0"))
+    p.append(_t(292, 214, "odontogenic", "#7dd3fc", 9.5) + _t(210, 254, "vascular, neural", "#fca5a5", 9.5) + _t(376, 82, "cartilaginous", "#a7f3d0", 9.5))
+    p.append(_t(234, 278, "Odontogenic lesions start above the inferior alveolar canal", "#fbbf24", 10))
+    p.append(_panel(454, 50, 206, 236, "CORTEX BOWS OUTWARD"))
+    p.append('<path d="M474 150 Q556 250 640 150" fill="none" stroke="#e2e8f0" stroke-width="8"/>' + _cyst(557, 150, 50, 34, "#94a3b8", True))
+    p.append(_t(557, 150, "tumor", "#7dd3fc") + _wrap(557, 226, ["Resorption inside, periosteal bone outside; the cortex is maintained"], 34, 10, 14))
+    p.append(_panel(670, 50, 206, 236, "ROOT RESORPTION"))
+    p.append(_tooth(722, 120, 38) + '<path d="M812 120 Q808 98 822 100 Q836 98 834 120 L824 194 L821 194 Z" fill="#fca5a5" stroke="#64748b"/>')
+    p.append(_t(722, 214, "Benign: smooth", "#a7f3d0") + _t(822, 214, "Malignant:", "#fca5a5") + _t(822, 228, "spiked", "#fca5a5"))
+    p.append(_t(773, 262, "Fibrous dysplasia: none", "#cbd5e1", 9.5))
+    p.append(_box(310, 300, 280, 30, "WHO 2005 ODONTOGENIC TUMORS", "#e2e8f0", 11))
+    cols = [("Epithelium only", ["Ameloblastoma, squamous odontogenic tumor, Pindborg's tumor"], "#3b82f6"),
+            ("Epithelium + ectomesenchyme", ["Ameloblastic fibroma group, odontoameloblastoma, AOT, odontomas"], "#10b981"),
+            ("Ectomesenchyme", ["Odontogenic fibroma, myxoma, benign cementoblastoma"], "#f59e0b"),
+            ("Malignant", ["Odontogenic carcinomas and odontogenic sarcomas"], "#ef4444")]
+    for i, (h, c, col) in enumerate(cols):
+        x = 24 + i * 215
+        p.append(_line(450, 330, x + 103, 352, col))
+        p.append(f'<rect x="{x}" y="352" width="206" height="126" rx="8" fill="{_PANEL}" stroke="{col}" stroke-width="1.5"/>')
+        p.append(_t(x + 103, 378, h, col, 11, weight="700") + _wrap(x + 103, 404, c, 32, 10.5, 17))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m11_ameloblastoma():
+    p = _open14(520, "AMELOBLASTOMA: RADIOGRAPHIC PATTERNS AND HISTOLOGY (TOM p268-270; DMR p560-564)")
+
+    def uni(cx, cy):
+        return _cyst(cx, cy, 56, 38, "#f8fafc")
+
+    def spider(cx, cy):
+        s = _cyst(cx, cy, 60, 42, "#f8fafc")
+        for dx, dy in [(-46, -26), (-20, -39), (24, -38), (48, -24), (50, 20), (20, 39), (-24, 38), (-50, 20)]:
+            s += _line(cx, cy, cx + dx, cy + dy, "#cbd5e1")
+        return s + _dots([(cx, cy)], 6, "#cbd5e1")
+
+    def honey(cx, cy):
+        s = ""
+        for r in range(5):
+            for c in range(6):
+                s += _cyst(cx - 50 + c * 19 + (r % 2) * 8, cy - 36 + r * 18, 9, 9, "#f8fafc")
+        return s
+
+    def soap(cx, cy):
+        return "".join(_cyst(cx + dx, cy + dy, r, r * 0.9, "#f8fafc") for dx, dy, r in [(-42, -14, 26), (2, -24, 22), (42, -10, 28), (-20, 24, 24), (24, 28, 22), (66, 20, 14)])
+
+    _cases(p, 50, 236, [("UNILOCULAR", uni, ["Cyst-like, hyperostotic border, usually in the ramus"]),
+                        ("SPIDER", spider, ["Coarse strands, some over 2 mm wide"]),
+                        ("HONEYCOMB", honey, ["Numerous small, fairly uniform compartments"]),
+                        ("SOAP BUBBLE", soap, ["Larger compartments of variable size"])])
+    p.append(_panel(24, 298, 270, 164, "FOLLICULAR"))
+    for cx, cy in [(90, 372), (160, 356), (228, 378)]:
+        for a in range(0, 12):
+            import math as _m
+            p.append(f'<circle cx="{cx + 26 * _m.cos(a * _m.pi / 6):.0f}" cy="{cy + 22 * _m.sin(a * _m.pi / 6):.0f}" r="5" fill="#3b82f6"/>')
+        p.append(_dots([(cx - 6, cy - 4), (cx + 7, cy + 2), (cx - 2, cy + 8)], 2.5, "#93c5fd"))
+    p.append(_wrap(159, 424, ["Discrete islands, peripheral columnar cells, stellate center"], 44))
+    p.append(_panel(304, 298, 270, 164, "PLEXIFORM"))
+    p.append('<path d="M326 350 Q370 326 410 356 T500 350 T554 366 M330 396 Q376 372 414 396 T504 388 T552 400 M370 342 Q380 368 372 388 M452 352 Q444 374 456 392 M520 358 Q514 376 524 394" fill="none" stroke="#3b82f6" stroke-width="9"/>')
+    p.append(_wrap(439, 424, ["Network of interconnecting strands bounded by columnar cells"], 44))
+    p.append(_panel(584, 298, 292, 164, "WHY IT RECURS"))
+    p.append(_cyst(700, 366, 84, 40, "#ef4444", True) + _cyst(700, 366, 44, 28, "#f8fafc"))
+    p.append(_dots([(638, 360), (644, 380), (762, 350), (768, 378), (700, 334), (690, 400)], 4, "#ef4444"))
+    p.append(_t(700, 368, "visible margin", "#e2e8f0", 9) + _t(730, 424, "Red: actual margin between the trabeculae", "#fca5a5", 10) + _t(730, 442, "Curettage leaves tumor; resect with normal bone", "#fbbf24", 10))
+    _strip(p, 474, [("Falkson 1879, Churchill 1934", "#3b82f6"), ("11 percent of odontogenic tumors", "#10b981"), ("Molar ramus area", "#f59e0b"), ("Teeth pushed apically", "#ef4444")], 32)
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m11_types():
+    p = _open14(470, "TYPES OF AMELOBLASTOMA BY SITE (TOM p267-271)")
+
+    def peri(cx, cy):
+        return (_bone(cx - 80, cy + 10, 160, 50) + _tooth(cx - 40, cy + 10, 36) + _tooth(cx + 46, cy + 10, 36)
+                + f'<path d="M{cx - 22} {cy + 10} Q{cx + 4} {cy + 32} {cx + 28} {cy + 10}" fill="#0b1329" stroke="#fbbf24" stroke-width="2.5"/>'
+                + f'<ellipse cx="{cx + 3}" cy="{cy - 6}" rx="26" ry="18" fill="#f472b6" stroke="#fda4af"/>')
+
+    def mural(cx, cy):
+        return (_bone(cx - 100, cy - 56, 200, 116) + _cyst(cx, cy, 62, 44) + _tooth(cx, cy + 22, 22, s=0.9)
+                + f'<path d="M{cx + 40} {cy - 32} Q{cx + 20} {cy - 14} {cx + 46} {cy - 4} Q{cx + 66} {cy - 12} {cx + 40} {cy - 32} Z" fill="#3b82f6"/>')
+
+    def desmo(cx, cy):
+        s = _bone(cx - 100, cy - 56, 200, 116) + _blob(cx, cy, 42)
+        return s + _dots([(cx - 26, cy - 16), (cx - 8, cy - 24), (cx + 14, cy - 10), (cx + 28, cy + 8), (cx - 18, cy + 12), (cx + 4, cy + 18), (cx - 30, cy + 4)], 3)
+
+    _cases(p, 50, 250, [("PERIPHERAL", peri, ["Gingival nodule 3 mm to 2 cm", ("Saucer-shaped erosion; simple excision", "#fbbf24")]),
+                        ("MURAL, UNICYSTIC", mural, ["Grows from the lining of a dentigerous cyst", ("2nd and 3rd decades", "#fbbf24")]),
+                        ("DESMOPLASTIC", desmo, ["Anterior maxilla, minute flecks of bone", ("Eversole et al 1984", "#fbbf24")])], bone=False)
+    p.append(_panel(24, 312, 421, 140, "PITUITARY AMELOBLASTOMA"))
+    p.append('<path d="M60 410 Q90 410 100 384 Q124 420 148 384 Q158 410 190 410" fill="none" stroke="#e2e8f0" stroke-width="5"/>' + _cyst(124, 366, 30, 18, "#ef4444"))
+    p.append(_t(124, 434, "sella tursica", "#94a3b8", 9.5) + _wrap(320, 362, ["Craniopharyngioma, Rathke's pouch tumor", "Before 25 years; suprasellar", ("Diabetes insipidus, nerve compression", "#fbbf24")], 40, 10, 15))
+    p.append(_panel(455, 312, 421, 140, "ADAMANTINOMA OF LONG BONES"))
+    p.append('<path d="M500 346 Q494 360 506 368 L506 414 Q494 422 500 434 H540 Q546 422 534 414 L534 368 Q546 360 540 346 Z" fill="#475569" stroke="#94a3b8" stroke-width="2"/>' + _cyst(520, 392, 11, 16, "#ef4444"))
+    p.append(_wrap(700, 366, ["Tibia, ulna, femur, occasionally others", "Misplaced rests or trauma implanting epithelium", ("Sometimes aggressive and metastasizing", "#fbbf24")], 52, 10, 15))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _snow(cx, cy, n=22, rx=48, ry=30):
+    pts = []
+    for i in range(n):
+        import math as _m
+        a, r = i * 2.4, (i + 1) / n
+        pts.append((round(cx + rx * r * _m.cos(a)), round(cy + ry * r * _m.sin(a))))
+    return "".join(_dots([pt], 2 + (i % 3)) for i, pt in enumerate(pts))
+
+
+def _svg_m11_ceot():
+    p = _open14(440, "CALCIFYING EPITHELIAL ODONTOGENIC TUMOR (TOM p261-262; DMR p566-567)")
+
+    def film(cx, cy):
+        return _blob(cx, cy, 56) + _tooth(cx, cy + 14, 40) + _snow(cx, cy - 16, 26, 58, 30) + _line(cx - 52, cy - 16, cx + 48, cy + 30, "#64748b") + _line(cx + 50, cy - 24, cx - 46, cy + 34, "#64748b")
+
+    def histo(cx, cy):
+        s = _cells(round(cx - 120), round(cy - 58), 10, 6)
+        for dx, dy in [(-60, -10), (40, 16)]:
+            s += "".join(f'<circle cx="{cx + dx}" cy="{cy + dy}" r="{r}" fill="{"#312e81" if r == 26 else "none"}" stroke="#c4b5fd" stroke-width="2"/>' for r in (26, 19, 12, 5))
+        return s
+
+    _cases(p, 50, 260, [("DRIVEN SNOW ON THE FILM", film, ["Radiopaque foci close to the crown of an unerupted tooth", "Fine trabeculae cross in many directions"]),
+                        ("LIESEGANG RINGS ON THE SLIDE", histo, ["Sheets of polyhedral epithelial cells", "Ringed calcification in amyloid-like material"])])
+    _strip(p, 326, [("1 percent of odontogenic tumors", "#3b82f6"), ("Men, 8 to 92, mean 42 years", "#10b981"), ("Mandible 2:1, premolar-molar", "#f59e0b")])
+    _strip(p, 374, [("Painless hard swelling", "#a78bfa"), ("Locally invasive, high recurrence", "#ef4444"), ("Local excision, limited margins", "#14b8a6")])
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m11_aot():
+    p = _open14(440, "ADENOMATOID AND SQUAMOUS ODONTOGENIC TUMORS (DMR p567-571; TOM p271-272)")
+
+    def aot(cx, cy):
+        s = _cyst(cx, cy, 58, 56) + _tooth(cx, cy - 6, 50)
+        import math as _m
+        return s + _dots([(round(cx + 46 * _m.cos(a * 0.5)), round(cy + 44 * _m.sin(a * 0.5))) for a in range(13)], 3)
+
+    def dent(cx, cy):
+        return _cyst(cx, cy - 20, 48, 34) + _tooth(cx, cy + 8, 46) + _line(cx - 30, cy + 8, cx + 30, cy + 8, "#fbbf24", True)
+
+    def target(cx, cy):
+        return _cyst(cx, cy, 48, 44) + _dots([(cx, cy)], 20)
+
+    def sot(cx, cy):
+        return (f'<path d="M{cx - 26} {cy - 46} H{cx + 26} L{cx} {cy + 26} Z" fill="#0b1329" stroke="#f8fafc" stroke-width="2.5"/>'
+                + _tooth(cx - 38, cy - 42, 78) + _tooth(cx + 38, cy - 42, 78))
+
+    _cases(p, 50, 270, [("AOT, FOLLICULAR", aot, ["Encloses part of the root; pebbles at the periphery"]),
+                        ("DENTIGEROUS CYST", dent, ["Attached at the cementoenamel junction"]),
+                        ("TARGET APPEARANCE", target, ["Radiolucent halo around a dense center"]),
+                        ("SQUAMOUS TUMOR", sot, ["Triangular or semicircular, cervical part of vital roots"])])
+    _strip(p, 336, [("AOT: female, upper canine", "#3b82f6"), ("3 percent; 73 percent follicular", "#10b981"), ("First reported by Stafne", "#f59e0b")])
+    _strip(p, 384, [("Squamous: rests of Malassez", "#a78bfa"), ("11 to 67 years, mean 40", "#14b8a6"), ("Enucleation and curettage", "#ef4444")])
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m11_mixed():
+    p = _open14(440, "THREE MIXED TUMORS OVER AN UNERUPTED MOLAR (TOM p260-282; DMR p583-585)")
+
+    def fib(cx, cy):
+        return _cyst(cx, cy - 14, 62, 40) + _tooth(cx, cy + 34, 22)
+
+    def fo(cx, cy):
+        s = fib(cx, cy)
+        for dx, dy in [(-34, -20), (-12, -34), (14, -18), (36, -28), (-8, -6), (34, -2)]:
+            s += f'<circle cx="{cx + dx}" cy="{cy + dy}" r="6" fill="none" stroke="#f8fafc" stroke-width="4"/>'
+        return s
+
+    def ao(cx, cy):
+        return (_blob(cx, cy - 10, 54, "#fca5a5") + _blob(cx, cy - 14, 24, "#f8fafc", "#e2e8f0") + _tooth(cx, cy + 36, 20)
+                + _line(cx - 60, cy - 50, cx - 84, cy - 66, "#ef4444") + _line(cx + 60, cy - 50, cx + 84, cy - 66, "#ef4444"))
+
+    _cases(p, 50, 290, [("AMELOBLASTIC FIBROMA", fib, ["No enamel, dentin or cementum", "Under 20 years, 40 percent under 10", ("Curettage", "#a7f3d0")]),
+                        ("FIBRO-ODONTOMA", fo, ["Scattered doughnut opacities", "Mean 12 years, tooth fails to erupt", ("Curettage or enucleation", "#a7f3d0")]),
+                        ("AMELOBLASTIC ODONTOMA", ao, ["Ameloblastoma with composite odontome", "Cortex destroyed, teeth displaced", ("Treat like ameloblastoma", "#fca5a5")])])
+    _strip(p, 356, [("Cortex intact", "#10b981"), ("Expanded, smooth corticated border", "#f59e0b"), ("Cortical destruction", "#ef4444")])
+    p.append(_t(450, 420, "Left alone, ameloblastic fibroma may differentiate to fibro-odontoma and mature into complex odontoma (TOM p260)", "#fbbf24", 11))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m11_odontoma():
+    p = _open14(450, "ODONTOMA: RADIOGRAPHIC TYPES (TOM p264-265; DMR p589-592)")
+
+    def comp(cx, cy):
+        s = _cyst(cx, cy - 18, 52, 34, "#cbd5e1")
+        for dx, dy in [(-30, -20), (-8, -32), (16, -22), (32, -10), (-16, -4), (8, 0)]:
+            s += _tooth(cx + dx, cy + dy, 14, s=0.55)
+        return s + _tooth(cx, cy + 40, 18)
+
+    def cplx(cx, cy):
+        return _cyst(cx, cy - 14, 52, 40, "#cbd5e1") + _blob(cx, cy - 14, 32, "#f8fafc", "#e2e8f0") + _tooth(cx, cy + 42, 16)
+
+    def cyst(cx, cy):
+        return _cyst(cx, cy, 62, 46) + _blob(cx - 14, cy + 12, 20, "#f8fafc", "#e2e8f0")
+
+    def dil(cx, cy):
+        return _cyst(cx, cy, 46, 46, "#cbd5e1") + f'<circle cx="{cx}" cy="{cy}" r="27" fill="none" stroke="#f8fafc" stroke-width="17"/>'
+
+    _cases(p, 50, 260, [("COMPOUND", comp, ["Denticles, each with a dark line; upper canine region"]),
+                        ("COMPLEX", cplx, ["One disorganized mass; lower first and second molars"]),
+                        ("CYSTIC", cyst, ["Mass or denticles inside a corticated cavity"]),
+                        ("DILATED", dil, ["Doughnut with a radiolucent center"])])
+    _strip(p, 326, [("Hamartoma: fails at morphodifferentiation", "#3b82f6"), ("Compound twice as common", "#10b981"), ("70 percent: adjacent tooth changes", "#f59e0b")])
+    p.append(_t(450, 392, "Dark band around the mass = soft tissue capsule. Enostosis has none.", "#fbbf24", 11.5))
+    p.append(_t(450, 418, "Treatment: simple local excision", "#a7f3d0", 11.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m11_enameloma():
+    p = _open14(420, "ENAMEL PEARL, PROJECTION SHADOW AND DENTINOMA (TOM p263-264; DMR p571)")
+
+    def molar(cx, cy):
+        return (f'<path d="M{cx - 40} {cy - 30} Q{cx - 44} {cy - 62} {cx} {cy - 56} Q{cx + 44} {cy - 62} {cx + 40} {cy - 30} L{cx + 32} {cy + 56} L{cx + 18} {cy + 56} Q{cx + 10} {cy + 4} {cx} {cy} Q{cx - 10} {cy + 4} {cx - 18} {cy + 56} L{cx - 32} {cy + 56} Z" fill="#cbd5e1" stroke="#64748b"/>')
+
+    def pearl(cx, cy):
+        return molar(cx, cy) + f'<circle cx="{cx}" cy="{cy + 4}" r="8" fill="#ffffff" stroke="#3b82f6" stroke-width="2"/><path d="M{cx + 37} {cy - 8} q12 6 -2 16 Z" fill="#ffffff" stroke="#3b82f6" stroke-width="2"/>'
+
+    def shadow(cx, cy):
+        return molar(cx, cy) + f'<ellipse cx="{cx}" cy="{cy + 8}" rx="9" ry="12" fill="#94a3b8" stroke="#fbbf24" stroke-width="2" stroke-dasharray="3,3"/>' + _line(cx - 84, cy - 40, cx + 70, cy + 40, "#fbbf24", True)
+
+    def dentinoma(cx, cy):
+        return _cyst(cx, cy - 14, 58, 38, "#cbd5e1") + _dots([(cx - 30, cy - 16), (cx - 8, cy - 30), (cx + 18, cy - 18)], 9, "#e2e8f0") + _dots([(cx + 36, cy - 4), (cx - 14, cy - 2)], 6, "#e2e8f0") + _tooth(cx, cy + 40, 18)
+
+    _cases(p, 50, 256, [("ENAMEL PEARL", pearl, ["Furcation of the upper molar, or profile on the root", ("Pocket formation", "#fbbf24")]),
+                        ("PROJECTION SHADOW", shadow, ["Overlap of the two roots at the furcation", ("Gone when rays pass between the roots", "#fbbf24")]),
+                        ("DENTINOMA", dentinoma, ["Masses at the crown of an impacted lower molar", ("Swelling with pain; dentinoid", "#fbbf24")])], bone=True)
+    _strip(p, 322, [("Enameloma: 1 to 3 mm or more, hemispherical", "#3b82f6"), ("Misplaced ameloblasts", "#10b981"), ("Dentinoma: under 36, average 26 years", "#f59e0b")])
+    p.append(_t(450, 392, "Pearl: remove only if it causes periodontal disease. Dentinoma: excise and curette thoroughly.", "#a7f3d0", 11))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m11_myxoma():
+    p = _open14(450, "ODONTOGENIC MYXOMA (TOM p272-273; DMR p585-588)")
+
+    def racket(cx, cy):
+        s = f'<path d="M{cx - 120} {cy - 30} Q{cx - 90} {cy - 46} {cx - 60} {cy - 34} Q{cx - 30} {cy - 46} {cx} {cy - 34} Q{cx + 40} {cy - 46} {cx + 80} {cy - 34} Q{cx + 122} {cy - 40} {cx + 124} {cy} Q{cx + 120} {cy + 42} {cx + 60} {cy + 40} H{cx - 90} Q{cx - 128} {cy + 30} {cx - 120} {cy - 30} Z" fill="#0b1329" stroke="#f8fafc" stroke-width="2.5"/>'
+        for i in range(-3, 4):
+            s += _line(cx + i * 30, cy - 34, cx + i * 30, cy + 38, "#cbd5e1")
+        for dy in (-12, 12):
+            s += _line(cx - 116, cy + dy, cx + 116, cy + dy, "#cbd5e1")
+        for dx in (-90, -30, 90):
+            s += _tooth(cx + dx, cy - 58, 26, s=0.8)
+        return s + _t(cx + 30, cy - 52, "missing", "#fbbf24", 9.5)
+
+    def cells(cx, cy):
+        s = ""
+        for i, (dx, dy) in enumerate([(-90, -30), (-40, 10), (10, -34), (60, 0), (100, -36), (-80, 36), (20, 38), (96, 34)]):
+            x, y = cx + dx, cy + dy
+            s += f'<path d="M{x - 26} {y - 8} Q{x} {y - 2} {x + 26} {y + 10} M{x - 18} {y + 14} Q{x} {y} {x + 18} {y - 16}" stroke="#93c5fd" stroke-width="2" fill="none"/><ellipse cx="{x}" cy="{y}" rx="7" ry="5" fill="#3b82f6"/>'
+        return s
+
+    _cases(p, 50, 256, [("TENNIS RACKET PATTERN", racket, ["Straight thin septa at right angles; scalloped between roots", ("Runs along the bone with little expansion", "#fbbf24")]),
+                        ("BIOPSY", cells, ["Loose spindle and stellate cells with long fibrillar processes", ("Loose consistency: difficult to enucleate", "#fbbf24")])])
+    _strip(p, 322, [("3 to 6 percent of odontogenic tumors", "#3b82f6"), ("Female, 10 to 30 years", "#10b981"), ("Mandible 3:1, zygoma", "#f59e0b")])
+    _strip(p, 370, [("Bosselated surface", "#a78bfa"), ("Bright on T2 weighted MRI", "#14b8a6"), ("Resect with surrounding bone", "#ef4444")])
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m11_fibromas():
+    p = _open14(430, "ODONTOGENIC FIBROMAS (TOM p273-278; DMR p581-583)")
+
+    def peri(cx, cy):
+        return (_bone(cx - 110, cy + 14, 220, 50) + _tooth(cx - 42, cy + 14, 40) + _tooth(cx + 42, cy + 14, 40)
+                + f'<path d="M{cx - 8} {cy + 14} Q{cx - 34} {cy - 6} {cx - 22} {cy - 36} Q{cx} {cy - 56} {cx + 24} {cy - 34} Q{cx + 34} {cy - 6} {cx + 8} {cy + 14} Z" fill="#f472b6" stroke="#fda4af"/>'
+                + _dots([(cx - 6, cy - 26), (cx + 8, cy - 18), (cx, cy - 8)], 3))
+
+    def cent(cx, cy):
+        return (_bone(cx - 120, cy - 60, 240, 124) + _blob(cx, cy - 6, 46) + _line(cx - 40, cy - 28, cx + 30, cy + 26, "#cbd5e1") + _line(cx + 34, cy - 30, cx - 26, cy + 26, "#cbd5e1")
+                + _tooth(cx - 72, cy + 36, 60, up=True) + _tooth(cx + 72, cy + 36, 60, up=True))
+
+    def gran(cx, cy):
+        s = ""
+        for r in range(4):
+            for c in range(6):
+                x, y = cx - 90 + c * 36, cy - 46 + r * 32
+                s += f'<circle cx="{x}" cy="{y}" r="14" fill="#7f1d1d" stroke="#fda4af"/>' + _dots([(x - 5, y - 4), (x + 4, y - 5), (x + 5, y + 4), (x - 4, y + 5)], 1.6, "#fecaca")
+        return s + f'<path d="M{cx - 60} {cy - 14} Q{cx} {cy + 6} {cx + 60} {cy - 20}" stroke="#3b82f6" stroke-width="7" fill="none"/>'
+
+    _cases(p, 50, 270, [("PERIPHERAL", peri, ["Free gingival margin and papilla; separates teeth", ("5 to 25 years, peak 13; irritation", "#fbbf24")]),
+                        ("CENTRAL", cent, ["Sclerotic margin; roots diverge or resorb", ("TOM: anterior maxilla. DMR: molar-premolar mandible", "#fbbf24")]),
+                        ("GRANULAR CELL TUMOR", gran, ["Eosinophilic granular cells with cords of epithelium", ("Over 40 years, premolar-molar mandible", "#fbbf24")])], bone=False)
+    _strip(p, 336, [("Simple excision, send for microscopy", "#10b981"), ("Enucleation and curettage", "#3b82f6"), ("Curettage; no recurrence", "#a78bfa")])
+    p.append(_t(450, 402, "Females are affected more often in all three", "#e2e8f0", 11))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m11_kcot():
+    p = _open14(470, "KERATOCYSTIC ODONTOGENIC TUMOR: LINING, SPREAD, RECURRENCE (TOM p274-278)")
+    p.append(_panel(24, 50, 420, 236, "LINING UNDER THE MICROSCOPE"))
+    p.append('<path d="M44 112 Q56 100 68 112 T92 112 T116 112 T140 112 T164 112 T188 112 T212 112 T236 112 T260 112" fill="none" stroke="#fbbf24" stroke-width="5"/>')
+    p.append(_cells(44, 118, 9, 2))
+    for i in range(14):
+        x = 44 + i * 15.6
+        p.append(f'<rect x="{x:.0f}" y="160" width="13" height="30" rx="4" fill="#1d4ed8" stroke="#93c5fd"/><circle cx="{x + 6.5:.0f}" cy="168" r="3.5" fill="#dbeafe"/>')
+    p.append('<rect x="44" y="192" width="216" height="66" fill="#334155"/>' + _cyst(110, 226, 17, 13, "#ef4444") + _cyst(196, 232, 14, 11, "#ef4444"))
+    for y, s, c in [(112, "Corrugated parakeratin (87 percent)", "#fbbf24"), (140, "4 to 8 cells, no rete pegs", "#93c5fd"), (178, "Picket fence or tombstone layer", "#93c5fd"), (230, "Satellite (daughter) cysts", "#fca5a5")]:
+        p.append(_t(350, y, s, c, 9.5))
+    p.append(_t(234, 276, "Thin fragile wall is hard to enucleate in one piece", "#e2e8f0", 10))
+    p.append(_panel(454, 50, 422, 236, "SPREAD ALONG THE MANDIBLE"))
+    p.append('<path d="M480 150 H740 Q768 150 776 112 L784 86 H840 Q858 86 854 118 L840 216 Q830 256 780 256 H510 Q478 256 480 216 Z" fill="#475569" stroke="#94a3b8" stroke-width="2"/>')
+    for x in (510, 556, 602):
+        p.append(_tooth(x, 152, 34, s=0.9))
+    p.append('<path d="M620 190 Q650 176 680 186 Q720 170 760 172 Q790 160 802 130 Q824 124 824 156 Q820 206 780 218 Q720 230 680 220 Q640 226 620 206 Z" fill="#0b1329" stroke="#f8fafc" stroke-width="2.5"/><path d="M838 116 Q832 236 782 240 H496" fill="none" stroke="#fbbf24" stroke-width="3" stroke-dasharray="7,4"/>')
+    p.append(_t(712, 204, "cloudy", "#93c5fd", 9.5) + _t(560, 230, "canal pushed down", "#fde68a", 9.5))
+    p.append(_t(665, 276, "Over 50 percent at the angle; little expansion", "#fbbf24", 10))
+    p.append(_t(450, 310, "WHY IT RECURS", _ACCENT_TEXT, 12, weight="700"))
+    _strip(p, 322, [("Satellite cyst left", "#ef4444"), ("New cyst forms", "#f59e0b"), ("Lining tears", "#a78bfa"), ("Intrinsic growth (Toller)", "#3b82f6"), ("Oral basal cells", "#10b981")])
+    p.append(_t(450, 382, "MANAGEMENT", _ACCENT_TEXT, 12, weight="700"))
+    _strip(p, 394, [("Enucleation, curettage", "#14b8a6"), ("Peripheral osteotomy", "#14b8a6"), ("Carnoy's solution", "#14b8a6"), ("Decompression tube", "#14b8a6")])
+    p.append(_t(450, 454, "Renamed by WHO in 2005. Aspirate: odorless, creamy or caseous", "#e2e8f0", 10.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m11_cemental():
+    p = _open14(480, "PERIAPICAL CEMENTAL DYSPLASIA AND FLORID OSSEOUS DYSPLASIA (TOM p278-280; DMR p571-581)")
+
+    def st1(cx, cy):
+        return _tooth(cx, cy - 42, 50) + _cyst(cx, cy + 26, 26, 22, "#cbd5e1") + _tooth(cx - 44, cy - 42, 50) + _tooth(cx + 44, cy - 42, 50)
+
+    def st2(cx, cy):
+        return st1(cx, cy) + _dots([(cx - 8, cy + 24), (cx + 8, cy + 32), (cx + 2, cy + 16), (cx - 6, cy + 38)], 4.5)
+
+    def st3(cx, cy):
+        return st1(cx, cy) + f'<ellipse cx="{cx}" cy="{cy + 26}" rx="19" ry="15" fill="#f1f5f9"/>'
+
+    _cases(p, 50, 236, [("STAGE I: RADIOLUCENT", st1, ["Fibrous tissue replaces bone; the tooth is vital"]),
+                        ("STAGE II: MIXED", st2, ["Cementicles coalesce in the radiolucency"]),
+                        ("STAGE III: RADIOPAQUE", st3, ["Dense mass, usually with a radiolucent rim"])])
+    p.append(_panel(24, 298, 480, 166, "FLORID OSSEOUS DYSPLASIA"))
+    p.append('<path d="M50 330 Q50 440 264 440 Q478 440 478 330 L440 330 Q440 396 264 396 Q88 396 88 330 Z" fill="#475569" stroke="#94a3b8" stroke-width="2"/>')
+    p.append(_dots([(84, 384), (112, 398), (146, 408), (184, 412), (344, 412), (382, 408), (414, 398), (444, 384)], 9, "#f1f5f9"))
+    p.append('<path d="M62 380 Q90 434 264 434 Q438 434 466 380" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="6,4"/>')
+    p.append(_t(264, 352, "Cotton wool masses, bilateral, behind the canines", "#e2e8f0", 10) + _t(264, 370, "Above the canal; three or four quadrants", "#fbbf24", 10) + _t(264, 456, "Poor blood supply: avoid infection and denture pressure", "#fca5a5", 10))
+    p.append(_panel(514, 298, 362, 166, "RADIOLUCENT RIM?"))
+    for i, (a, b, c) in enumerate([("Cemental dysplasia", "Rim, vital tooth", "#10b981"), ("Condensing osteitis", "No rim, non-vital", "#ef4444"), ("Idiopathic osteosclerosis", "No rim, vital", "#f59e0b"), ("Hypercementosis", "Ligament space only", "#3b82f6")]):
+        p.append(_box(526, 330 + i * 32, 168, 26, a, c) + _box(700, 330 + i * 32, 164, 26, b, c))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m11_cementoblastoma():
+    p = _open14(450, "CEMENTOBLASTOMA, OSSIFYING FIBROMA AND FIBROUS DYSPLASIA (TOM p280-281; DMR p574-580)")
+
+    def cb(cx, cy):
+        import math as _m
+        s = _tooth(cx, cy - 34, 40, s=1.3) + f'<circle cx="{cx}" cy="{cy + 20}" r="40" fill="#0b1329" stroke="#e2e8f0" stroke-width="2"/><circle cx="{cx}" cy="{cy + 20}" r="31" fill="#cbd5e1"/>'
+        for a in range(8):
+            s += _line(cx, cy + 20, round(cx + 30 * _m.cos(a * _m.pi / 4)), round(cy + 20 + 30 * _m.sin(a * _m.pi / 4)), "#475569")
+        return s
+
+    def of(cx, cy):
+        s = "".join(_cyst(cx, cy + 6, r, r * 0.72, c, d) for r, c, d in [(66, "#f8fafc", False), (48, "#475569", True), (28, "#475569", True)])
+        return s + _snow(cx, cy + 6, 18, 48, 32) + f'<path d="M{cx - 120} {cy + 50} Q{cx} {cy + 72} {cx + 120} {cy + 50}" fill="none" stroke="#fbbf24" stroke-width="3" stroke-dasharray="6,4"/>'
+
+    def fd(cx, cy):
+        s = "".join(f'<ellipse cx="{cx}" cy="{cy}" rx="{r}" ry="{r * 0.5:.0f}" fill="#cbd5e1" opacity="0.14"/>' for r in (110, 96, 82, 66, 50))
+        return s + _dots([(cx + dx, cy + dy) for dx in range(-60, 70, 20) for dy in (-18, 0, 18)], 1.8, "#f1f5f9")
+
+    _cases(p, 50, 266, [("CEMENTOBLASTOMA", cb, ["Mass fused to the root of a vital lower first molar", ("Wheel spokes, dark halo, pain", "#fbbf24")]),
+                        ("OSSIFYING FIBROMA", of, ["Capsule; grows concentrically from an epicenter", ("Canal and teeth displaced; roots resorbed", "#fbbf24")]),
+                        ("FIBROUS DYSPLASIA", fd, ["Granular, blends into normal bone", ("Bone keeps its shape; no epicenter", "#fbbf24")])])
+    _strip(p, 332, [("Remove tooth with mass, or amputate and root fill", "#10b981"), ("Conservative enucleation", "#3b82f6"), ("Resorption rare", "#a78bfa")])
+    p.append(_t(450, 396, "Cementoblastoma: Norberg 1930, under 1 percent of odontogenic tumors", "#e2e8f0", 11))
+    p.append(_t(450, 420, "Juvenile ossifying fibroma: first two decades, rapid growth, severe deformity", "#fca5a5", 11))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m11_malignant():
+    p = _open14(470, "MALIGNANT AMELOBLASTOMA AND ODONTOGENIC SARCOMAS (TOM p282-286)")
+    p.append(_box(330, 52, 240, 36, "AMELOBLASTOMA", "#e2e8f0", 12))
+    p.append(_line(400, 88, 232, 116, "#f59e0b") + _line(500, 88, 668, 116, "#ef4444"))
+    for x, h, c, ls in [(24, "MALIGNANT AMELOBLASTOMA", "#f59e0b", ["Primary looks like ordinary ameloblastoma", "Metastasis has the SAME histology", "Diagnosis rests on metastasis"]),
+                        (456, "AMELOBLASTIC CARCINOMA", "#ef4444", ["Obvious histological malignant change", "Metastasis does NOT resemble the primary odontogenic tumor"])]:
+        p.append(f'<rect x="{x}" y="116" width="420" height="96" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>')
+        p.append(_t(x + 210, 138, h, c, 12, weight="700") + _wrap(x + 210, 160, ls, 64, 10.5, 15, 3))
+    p.append(_t(450, 238, "METASTATIC SITES", _ACCENT_TEXT, 12, weight="700"))
+    _strip(p, 248, [("Lungs", "#ef4444"), ("Spleen", "#f59e0b"), ("Kidney", "#a78bfa"), ("Lymph nodes", "#3b82f6"), ("Ileum", "#14b8a6")], 32)
+    data = [("FIBROSARCOMA", ["Ameloblastic; mesenchyme malignant", "Average 30, males, painful, soft"], "#ef4444"), ("ODONTOSARCOMA", ["As fibrosarcoma with limited dysplastic dentin and enamel"], "#f59e0b"),
+            ("ODONTOGENIC FIBROSARCOMA", ["Fleshy bulky growth, poor prognosis"], "#a78bfa"), ("CLEAR CELL CARCINOMA", ["Women over 60", "Glycogen-rich clear cells"], "#3b82f6")]
+    for i, (h, ls, c) in enumerate(data):
+        x = 24 + i * 215
+        p.append(f'<rect x="{x}" y="296" width="206" height="116" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>')
+        p.append(_t(x + 103, 320, h, c, 10.5, weight="700") + _wrap(x + 103, 344, ls, 34, 10, 15))
+    p.append(_t(450, 442, "Radical or en-bloc resection; radiation and chemotherapy for pulmonary metastasis of malignant ameloblastoma", "#fbbf24", 11))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m11_pioc():
+    p = _open14(460, "PRIMARY INTRAOSSEOUS CARCINOMA AND CARCINOMA IN A CYST (TOM p284-285)")
+    p.append(_panel(24, 50, 420, 220, "TEETH FLOATING IN SPACE"))
+    p.append(_bone(44, 116, 380, 118))
+    p.append('<path d="M120 116 L134 142 L122 160 L146 182 L140 206 L170 200 L190 220 L214 204 L246 216 L262 196 L290 200 L286 172 L306 158 L292 138 L304 116 Z" fill="#0b1329" stroke="#fca5a5" stroke-width="2"/>')
+    for x in (80, 170, 212, 254, 350):
+        p.append(_tooth(x, 118, 42))
+    p.append(_t(212, 194, "ragged, purely lytic", "#fca5a5", 9.5) + _t(234, 256, "Lamina dura and supporting bone are lost", "#fbbf24", 10.5))
+    p.append(_panel(454, 50, 422, 220, "THREE TYPES AND KEY FACTS"))
+    for i, (s, c) in enumerate([("1. From an odontogenic cyst", "#3b82f6"), ("2. From an ameloblastoma", "#f59e0b"), ("3. De novo from epithelial residues", "#ef4444")]):
+        p.append(_box(474, 84 + i * 36, 382, 28, s, c, 11))
+    p.append(_wrap(665, 210, ["6th and 7th decades, males 2:1, molar region of the mandible", ("Non-healing socket, lip paresthesia, normal surface epithelium", "#fbbf24")], 66, 10.5, 16))
+    p.append(_panel(24, 282, 852, 160, "CARCINOMA EX ODONTOGENIC CYST: THE BORDER TELLS THE STORY"))
+
+    def ragged(cx, cy):
+        return f'<path d="M{cx - 60} {cy - 8} L{cx - 40} {cy - 34} L{cx - 14} {cy - 24} L{cx + 12} {cy - 40} L{cx + 34} {cy - 20} L{cx + 66} {cy - 14} L{cx + 46} {cy + 8} L{cx + 58} {cy + 28} L{cx + 16} {cy + 22} L{cx - 8} {cy + 36} L{cx - 32} {cy + 20} L{cx - 64} {cy + 24} Z" fill="#0b1329" stroke="#475569" stroke-width="1"/>'
+
+    p.append(_bone(44, 314, 246, 84) + _cyst(167, 356, 52, 30, "#f8fafc") + _bone(327, 314, 246, 84) + _cyst(450, 356, 54, 30, "#f8fafc", True)
+             + '<path d="M486 334 Q520 340 506 372 Q480 388 470 366 Z" fill="#7f1d1d" stroke="#ef4444"/>' + _bone(610, 314, 246, 84) + ragged(733, 356))
+    for x, s in [(167, "Early: round, corticated"), (450, "Smooth border being lost"), (733, "Advanced: infiltrative, not hydraulic")]:
+        p.append(_t(x, 418, s, "#e2e8f0", 10.5))
+    p.append(_t(450, 435, "Keratocyst is most likely to change. Reactive sclerosis at the edge suggests infection instead.", "#fbbf24", 10))
+    p.append('</svg>')
+    return "".join(p)
+
+
+REGISTRY.update({
+    "om_m11_general_classification": _svg_m11_general,
+    "om_m11_ameloblastoma": _svg_m11_ameloblastoma,
+    "om_m11_types_of_ameloblastoma": _svg_m11_types,
+    "om_m11_ceot_pindborg": _svg_m11_ceot,
+    "om_m11_aot_squamous": _svg_m11_aot,
+    "om_m11_ameloblastic_mixed_tumors": _svg_m11_mixed,
+    "om_m11_odontoma": _svg_m11_odontoma,
+    "om_m11_enameloma_dentinoma": _svg_m11_enameloma,
+    "om_m11_odontogenic_myxoma": _svg_m11_myxoma,
+    "om_m11_odontogenic_fibromas": _svg_m11_fibromas,
+    "om_m11_keratocystic_odontogenic_tumor": _svg_m11_kcot,
+    "om_m11_cemental_dysplasia": _svg_m11_cemental,
+    "om_m11_cementoblastoma_ossifying_fibroma": _svg_m11_cementoblastoma,
+    "om_m11_malignant_ameloblastoma_sarcomas": _svg_m11_malignant,
+    "om_m11_primary_intraosseous_carcinoma": _svg_m11_pioc,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m11_general_classification": {"title": "A Guest Who Leaves and a Guest Who Stays", "analogy": "A hamartoma grows with the child and stops when the child stops. A neoplasm is the guest who keeps taking more rooms long after the party has ended."},
+    "om_m11_ameloblastoma": {"title": "Roots Under a Fence", "analogy": "The tumor creeps between the bony trabeculae like roots under a garden fence. Cutting the grass on your side (curettage) leaves the roots next door, so it grows back."},
+    "om_m11_types_of_ameloblastoma": {"title": "One Family, Many Addresses", "analogy": "The same tissue settles at different addresses: the gum, the wall of a cyst, the front of the maxilla, beside the pituitary and in the shin bone. The address decides how it behaves and how it looks."},
+    "om_m11_ceot_pindborg": {"title": "Snow Blown Against a Post", "analogy": "The unerupted crown stands like a post in an empty dark field and white flecks collect against it. That is driven snow around the crown."},
+    "om_m11_aot_squamous": {"title": "A Sock and a Hat", "analogy": "A dentigerous cyst is a hat that stops at the neck of the tooth. An AOT is a sock pulled further down over the root."},
+    "om_m11_ameloblastic_mixed_tumors": {"title": "Three Stages of a Building Site", "analogy": "Ameloblastic fibroma has the workers but no bricks. The fibro-odontoma has bricks scattered around. The ameloblastic odontoma has a finished heap of bricks and also a gang of trespassers who will come back unless cleared out properly."},
+    "om_m11_odontoma": {"title": "A Bag of Toy Teeth and a Lump of Clay", "analogy": "The compound odontoma is a bag full of toy teeth. The complex odontoma is the same clay never shaped into teeth. Both sit in a thin soft wrapper, the dark line on the film."},
+    "om_m11_enameloma_dentinoma": {"title": "A Drop of Paint on the Wrong Wall", "analogy": "A few painters (ameloblasts) wander down to the root and leave one drop of enamel there. Plaque cannot be brushed from behind the drop, so a pocket forms."},
+    "om_m11_odontogenic_myxoma": {"title": "Jelly in a Net", "analogy": "The tumor is jelly held in a net of thin straight strings. Lift it and the jelly slips through into the marrow, so the surgeon takes the net and some of the wall around it."},
+    "om_m11_odontogenic_fibromas": {"title": "Outside the Door and Inside the Wall", "analogy": "The peripheral fibroma grows outside the door, on the gum, where rough calculus keeps rubbing. The central one grows inside the wall of bone and is seen only when the wall bulges."},
+    "om_m11_keratocystic_odontogenic_tumor": {"title": "Dandelion Seeds in the Lawn", "analogy": "Pull up the dandelion and it returns, because small seeds (satellite cysts) lie in the turf around it. So the surgeon also treats the turf: osteotomy, Carnoy's solution and removal of the mucosa above."},
+    "om_m11_cemental_dysplasia": {"title": "Wet Cement Setting", "analogy": "Stage I is the empty hole, stage II is cement with lumps, stage III is the hard set block with a thin gap around it. The tooth standing above it stays alive throughout."},
+    "om_m11_cementoblastoma_ossifying_fibroma": {"title": "A Golf Ball Stuck to the Root", "analogy": "Cementoblastoma is a golf ball glued to the root with a thin dark gap around it. Ossifying fibroma is a balloon blown up from one point, while fibrous dysplasia is dough that swells the whole loaf without an edge."},
+    "om_m11_malignant_ameloblastoma_sarcomas": {"title": "The Traveller and the Changed Man", "analogy": "Malignant ameloblastoma travels to the lung but keeps the same face. Ameloblastic carcinoma has already changed its face at home before it travels."},
+    "om_m11_primary_intraosseous_carcinoma": {"title": "A Balloon That Loses Its Skin", "analogy": "A cyst is a full balloon with a smooth white skin on the film. When the skin blurs and the balloon stops looking tight, suspect that something is eating through the wall."},
+})
+
+FLASHCARDS.update({
+    "om_m11_general_classification": [
+        {"q": "Hamartoma?", "a": "Growth of tissue in its usual location that stops with the associated parts (DMR p552)."},
+        {"q": "Benign root resorption?", "a": "Smooth; malignant gives a spiked root (DMR p554)."},
+        {"q": "Tumors above the canal?", "a": "Odontogenic (DMR p553)."},
+        {"q": "WHO 2005 epithelium only?", "a": "Ameloblastoma, SOT, Pindborg's tumor (TOM p259)."},
+        {"q": "Driven snow?", "a": "CEOT (DMR p553)."}
+    ],
+    "om_m11_ameloblastoma": [
+        {"q": "First described?", "a": "Falkson, 1879 (TOM p266)."},
+        {"q": "Share of odontogenic tumors?", "a": "11 percent (TOM p266)."},
+        {"q": "Tooth displacement?", "a": "Apical (DMR p563)."},
+        {"q": "Least efficient treatment?", "a": "Curettage (TOM p271)."},
+        {"q": "Never infiltrates?", "a": "Haversian canal (TOM p268)."}
+    ],
+    "om_m11_types_of_ameloblastoma": [
+        {"q": "Peripheral type size?", "a": "3 mm to 2 cm (TOM p270)."},
+        {"q": "Rathke's pouch tumor?", "a": "Pituitary ameloblastoma, craniopharyngioma (TOM p270)."},
+        {"q": "Desmoplastic site?", "a": "Anterior maxilla (TOM p270)."},
+        {"q": "Mural ameloblastoma from?", "a": "Dentigerous cyst lining (TOM p267)."},
+        {"q": "Long bones?", "a": "Tibia, ulna, femur (TOM p270)."}
+    ],
+    "om_m11_ceot_pindborg": [
+        {"q": "Synonym?", "a": "Pindborg's tumor, calcifying ameloblastoma (TOM p261)."},
+        {"q": "Radiographic sign?", "a": "Driven snow (TOM p262)."},
+        {"q": "Histology sign?", "a": "Liesegang rings (TOM p262)."},
+        {"q": "Mean age?", "a": "42 years (TOM p261)."},
+        {"q": "Treatment?", "a": "Local excision, limited margins (TOM p262)."}
+    ],
+    "om_m11_aot_squamous": [
+        {"q": "AOT patient?", "a": "Young female, upper canine (DMR p568)."},
+        {"q": "AOT follicular share?", "a": "73 percent (DMR p568)."},
+        {"q": "Target appearance?", "a": "Halo with a dense central mass (DMR p568)."},
+        {"q": "SOT origin?", "a": "Rests of Malassez (TOM p271)."},
+        {"q": "SOT shape?", "a": "Semicircular or triangular, cervical (TOM p272)."}
+    ],
+    "om_m11_ameloblastic_mixed_tumors": [
+        {"q": "Soft odontoma?", "a": "Ameloblastic fibroma (TOM p260)."},
+        {"q": "Under 10 years?", "a": "40 percent of ameloblastic fibromas (TOM p260)."},
+        {"q": "Doughnut opacities?", "a": "Ameloblastic fibro-odontoma (DMR p585)."},
+        {"q": "Mean age of fibro-odontoma?", "a": "12 years (TOM p281)."},
+        {"q": "Treat ameloblastic odontoma?", "a": "As ameloblastoma (TOM p282)."}
+    ],
+    "om_m11_odontoma": [
+        {"q": "Commonest type?", "a": "Compound, 2 to 1 (TOM p264)."},
+        {"q": "Complex site?", "a": "Mandibular first and second molar (TOM p264)."},
+        {"q": "Failed stage?", "a": "Morphodifferentiation (TOM p264)."},
+        {"q": "Tooth disturbance?", "a": "70 percent (TOM p264)."},
+        {"q": "Treatment?", "a": "Simple excision (TOM p266)."}
+    ],
+    "om_m11_enameloma_dentinoma": [
+        {"q": "Enameloma site?", "a": "Upper molar furcation (TOM p263)."},
+        {"q": "Enameloma shape?", "a": "Hemispherical (TOM p263)."},
+        {"q": "Mimic at the furcation?", "a": "Projection shadow (TOM p263)."},
+        {"q": "Dentinoma age?", "a": "Average 26 (TOM p263)."},
+        {"q": "Dentinoma histology?", "a": "Dentinoid or osteodentin (TOM p264)."}
+    ],
+    "om_m11_odontogenic_myxoma": [
+        {"q": "Pattern?", "a": "Tennis racket (TOM p272)."},
+        {"q": "Incidence?", "a": "3 to 6 percent (TOM p272)."},
+        {"q": "Tooth clue?", "a": "Congenitally missing (TOM p272)."},
+        {"q": "MRI?", "a": "Bright on T2 (DMR p586)."},
+        {"q": "Treatment?", "a": "Resection with surrounding bone (TOM p273)."}
+    ],
+    "om_m11_odontogenic_fibromas": [
+        {"q": "Peripheral peak age?", "a": "13 years (TOM p273)."},
+        {"q": "Peripheral cause?", "a": "Calculus, faulty restoration (TOM p273)."},
+        {"q": "Central types?", "a": "Simple, WHO granular cell (DMR p581)."},
+        {"q": "Central biopsy?", "a": "Equidistant fibroblasts (TOM p274)."},
+        {"q": "Granular cell age?", "a": "Over 40 (TOM p278)."}
+    ],
+    "om_m11_keratocystic_odontogenic_tumor": [
+        {"q": "Renamed?", "a": "WHO, 2005 (TOM p274)."},
+        {"q": "Para to ortho?", "a": "87 to 13 percent (TOM p274)."},
+        {"q": "Basal layer?", "a": "Picket fence, tombstone (TOM p277)."},
+        {"q": "Aspirate?", "a": "Creamy, caseous, odorless (TOM p275)."},
+        {"q": "Drain material?", "a": "Polyethylene tube (TOM p277)."}
+    ],
+    "om_m11_cemental_dysplasia": [
+        {"q": "Sex ratio?", "a": "1:9 male to female (TOM p278)."},
+        {"q": "Stage II name?", "a": "Cementoblastic stage (TOM p279)."},
+        {"q": "Usual size?", "a": "Less than 1 cm (DMR p572)."},
+        {"q": "FOD quadrants?", "a": "Three or four (DMR p580)."},
+        {"q": "FOD infection reason?", "a": "Poor vascular supply (DMR p580)."}
+    ],
+    "om_m11_cementoblastoma_ossifying_fibroma": [
+        {"q": "Described by?", "a": "Norberg, 1930 (TOM p280)."},
+        {"q": "Commonest tooth?", "a": "Mandibular first molar (TOM p280)."},
+        {"q": "Pattern?", "a": "Wheel spoke (TOM p280)."},
+        {"q": "COF growth?", "a": "Concentric (DMR p577)."},
+        {"q": "COF treatment?", "a": "Conservative enucleation (DMR p580)."}
+    ],
+    "om_m11_malignant_ameloblastoma_sarcomas": [
+        {"q": "Same histology in the lung?", "a": "Malignant ameloblastoma (TOM p283)."},
+        {"q": "Mean age?", "a": "28 to 32 years (TOM p283)."},
+        {"q": "Fibrosarcoma swelling?", "a": "Soft and painful (TOM p282)."},
+        {"q": "Clear cell patient?", "a": "Woman over 60 (TOM p285)."},
+        {"q": "Lung metastasis treatment?", "a": "Radiation and chemotherapy (TOM p284)."}
+    ],
+    "om_m11_primary_intraosseous_carcinoma": [
+        {"q": "Sex ratio?", "a": "Males 2:1 (TOM p284)."},
+        {"q": "Socket sign?", "a": "Non-healing (TOM p284)."},
+        {"q": "Floating teeth?", "a": "Lamina dura and bone lost (TOM p284)."},
+        {"q": "Cyst most at risk?", "a": "Keratocyst (TOM p285)."},
+        {"q": "Infected cyst clue?", "a": "Reactive sclerosis (TOM p285)."}
     ],
 })
