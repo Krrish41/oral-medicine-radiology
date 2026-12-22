@@ -283,6 +283,29 @@ CHAPTERS = [
 | **OSMF treatment** | Stop habit; Placentrax 2 mL; lycopene 2000 mg; pentoxifylline 400 mg TDS | Surgery under 1.5 cm; tongue flap; stent (p220-221) |
 | **Dyskeratosis congenita** | Zinsser-Engman-Cole; DKC1; triad | Erosive leukoplakia and carcinoma at 20-30 years (p222) |
 | **Lupus** | DLE female 5:1; SLE 8:1; wire loop; Libman-Sacks | Platelets and prophylaxis before oral surgery (p222-224) |"""
+            },
+            {
+                "title": "16. Oral Medicine Chapter 14: Vesicular, Bullous and Erosive Lesions",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Vesicle, bulla** | Clear fluid; under 1 cm, over 1 cm | Persistent ulcer: over three weeks (TOM p380-382) |
+| **Traumatic ulcer** | Decubitus, tropic, Bednar's; heals 5-10 days | Not responding: excise, entire tissue to histopathology (p382-383) |
+| **Anesthetic necrosis** | Hard palate; rapid or excess injection, vasoconstrictor | Bone may sequestrate (p383) |
+| **Aphthae** | Minor 0.3-1 cm, no scar; major over 1 cm, scar (Sutton); herpetiform under 0.5 cm, up to 100 | HLA-B51; worse after stopping smoking (p384-385) |
+| **RAS drugs** | Triamcinolone 0.1 percent 3-4 times daily; tetracycline 250 mg per 30 mL x4, 5-7 days; prednisolone 20-30 mg/day, 4-8 days | Topical does not prevent recurrence (p386-387) |
+| **Behcet's (ISG)** | Oral 3 times in 12 months plus 2 of genital, eye, skin, pathergy | Oral ulcers in 99-100 percent (p387) |
+| **Allergy** | Medicamentosa (drug), venenata (contact) | Patch test 48 hours; amalgam lichenoid (p387-390) |
+| **Angioedema** | Quincke's; ACE inhibitor bradykinin; 24-36 hours | Antihistamine 50-75 mg; IM epinephrine if severe (p390-391) |
+| **Erythema multiforme** | Minor HSV, one site; major drugs, two or more sites; target lesion | Nikolsky negative; 20-40 or 40-80 mg/day; acyclovir 400 mg BD 4-6 months (p391-393) |
+| **SJS, TEN** | Under 10, 10-30 overlap, over 30 percent; FasL, granulysin | Mortality 1-5 and 25-35 percent (p393-395) |
+| **Pemphigus vulgaris** | Dsg3; suprabasilar; tombstone; Tzanck cells; IgG4 active | Oral first in 60 percent; biopsy blister under 24 hours (p395-398) |
+| **Pemphigus variants** | Neumann, Hallopeau; Senear-Usher; Dsg1 foliaceous; Dsg2 IgA; Hailey-Hailey | Paraneoplastic: palmar and plantar bullae (p398, p403) |
+| **Pemphigus treatment** | Prednisolone 40-60, severe 60-100 mg/day; pulse above 100 | Taper 50 percent every 2 weeks; azathioprine 1-3 mg/kg (p399) |
+| **Bullous pemphigoid** | Over 60; BP 230, BP 180; thick-walled; Nikolsky negative | Prednisolone 40-80 mg/day (p400-401) |
+| **Mucous membrane pemphigoid** | Over 50, female 2:1; desquamative gingivitis; eye 80 percent | Dapsone 50-100 mg/day, not in G6PD deficiency (p399-402) |
+| **Dermatitis herpetiformis** | Celiac; granular IgA; dapsone 100-200 mg/day | Linear IgA disease: BP 180, oral 25 percent (p403-404) |
+| **Epidermolysis bullosa** | Simplex, dystrophic, junctional (Herlitz), acquired (type VII collagen) | Mitten deformity: recessive dystrophic (p404-406) |
+| **Angina bullosa hemorrhagica** | Badham 1967; blood blister, soft palate | Antiseptic mouthwash; airway risk (p406) |"""
             }
         ]
     }

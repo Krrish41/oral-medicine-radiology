@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, analogies and flashcards for Part A (Oral Medicine, TOM Reference).
 Merged into the registries of diagrams_data.py. Zero textbook images, radiographs or Unicode emojis.
-Coverage so far: TOM Reference Chapter 8.
+Coverage so far: TOM Reference Chapters 8, 9 and 14.
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -660,5 +660,487 @@ FLASHCARDS.update({
         {"q": "Wire loop lesion?", "a": "Glomerular capillary fibrinoid thickening in SLE (p223)."},
         {"q": "Lupus band test?", "a": "IgG, IgM or complement in skin (p224)."},
         {"q": "Dental precautions in SLE?", "a": "Platelet count, endocarditis prophylaxis, avoid penicillin and sulfonamide, avoid elective surgery (p224)."}
+    ],
+})
+
+
+# ---------------------------------------------------------------- TOM Chapter 14
+import textwrap as _tw
+
+
+def _wrap(cx, y, items, chars=46, size=10, step=15, gap=5):
+    """Centred text lines, wrapped to the panel width. Items are strings or (string, colour)."""
+    out = []
+    for it in items:
+        txt, col = it if isinstance(it, tuple) else (it, "#e2e8f0")
+        for ln in _tw.wrap(txt, chars):
+            out.append(_t(cx, y, ln, col, size))
+            y += step
+        y += gap
+    return "".join(out)
+
+
+def _open14(h, title):
+    return [_SVG_OPEN.format(w=900, h=h), _title(900, title)]
+
+
+def _cell(x, y, w=22, h=18, fill="#24406f", nucleus=True):
+    n = f'<circle cx="{x + w / 2}" cy="{y + h / 2}" r="3.4" fill="#93c5fd"/>' if nucleus else ""
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="5" fill="{fill}" stroke="#60a5fa" stroke-width="1"/>{n}'
+
+
+def _cells(x, y, cols, rows, fill="#24406f"):
+    return "".join(_cell(x + c * 24, y + r * 20, fill=fill) for r in range(rows) for c in range(cols))
+
+
+def _svg_m14_definitions():
+    p = _open14(470, "VESICLE, BULLA, EROSION, ULCER AND BURKET'S GROUPS (TOM p380-382)")
+    base = '<rect x="{x}" y="185" width="196" height="34" fill="#3b1f35"/>'
+    names = [("VESICLE", "Clear fluid, under 1 cm"), ("BULLA", "Clear fluid, over 1 cm"), ("EROSION", "Superficial, within epithelium"), ("ULCER", "Epidermal layer lost")]
+    for i, (n, cap) in enumerate(names):
+        x = 24 + i * 215
+        p.append(_panel(x, 50, 206, 200, n))
+        p.append(base.format(x=x + 5))
+        l, r = x + 5, x + 201
+        if n == "VESICLE":
+            p.append(f'<path d="M{l} 150 H{l + 70} Q{l + 98} 112 {l + 126} 150 H{r} V185 H{l} Z" fill="#24406f" stroke="#60a5fa"/><ellipse cx="{l + 98}" cy="153" rx="20" ry="14" fill="#7dd3fc"/>')
+        elif n == "BULLA":
+            p.append(f'<path d="M{l} 150 H{l + 28} Q{l + 98} 74 {l + 168} 150 H{r} V185 H{l} Z" fill="#24406f" stroke="#60a5fa"/><ellipse cx="{l + 98}" cy="148" rx="54" ry="24" fill="#7dd3fc"/>')
+        elif n == "EROSION":
+            p.append(f'<path d="M{l} 150 H{l + 50} Q{l + 98} 184 {l + 146} 150 H{r} V185 H{l} Z" fill="#24406f" stroke="#60a5fa"/><path d="M{l + 50} 150 Q{l + 98} 184 {l + 146} 150" fill="none" stroke="#ef4444" stroke-width="4"/>')
+        else:
+            p.append(f'<path d="M{l} 150 H{l + 50} L{l + 64} 185 H{l} Z M{r} 150 H{l + 146} L{l + 132} 185 H{r} Z" fill="#24406f" stroke="#60a5fa"/><path d="M{l + 60} 186 Q{l + 98} 214 {l + 136} 186 Z" fill="#fbbf24"/>')
+            p.append(_t(x + 103, 214, "necrotic surface", "#fde68a", 8.5))
+        p.append(_t(x + 103, 238, cap, "#fbbf24", 10))
+    p.append(_t(450, 276, "BURKET'S CLASSIFICATION", _ACCENT_TEXT, 12, weight="700"))
+    groups = [("Acute multiple", "Herpetic stomatitis, erythema multiforme, zoster, CMV, Coxsackie, NUG, allergy", "#ef4444"),
+              ("Chronic", "Pemphigus, pemphigoid, epidermolysis bullosa, linear IgA, paraneoplastic", "#a78bfa"),
+              ("Recurrent", "Recurrent aphthous stomatitis, Behcet's disease", "#f59e0b"),
+              ("Single", "Traumatic, eosinophilic, histoplasmosis, blastomycosis, mucormycosis", "#10b981")]
+    for i, (g, m, c) in enumerate(groups):
+        x = 24 + i * 215
+        p.append(_box(x, 290, 206, 30, g, c, 11))
+        p.append(_wrap(x + 103, 340, [m], 34, 9.5, 14))
+    p.append(_box(24, 410, 420, 36, "SHORT-TERM: less than three weeks", "#10b981", 11))
+    p.append(_box(456, 410, 420, 36, "PERSISTENT: more than three weeks (exclude carcinoma)", "#ef4444", 11))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m14_trauma():
+    p = _open14(450, "ULCERS ASSOCIATED WITH TRAUMA (TOM p382-383)")
+    p.append(_panel(24, 50, 274, 380, "TRAUMATIC ULCER"))
+    p.append('<path d="M110 90 h100 l-10 60 l-22 34 l-14 -28 l-20 20 l-22 -26 Z" fill="#e2e8f0" stroke="#94a3b8"/>')
+    p.append(_t(160, 112, "sharp tooth", "#0b1329", 10))
+    p.append('<rect x="44" y="222" width="234" height="60" rx="8" fill="#7f1d3a"/><ellipse cx="161" cy="246" rx="60" ry="20" fill="#ef4444"/><ellipse cx="161" cy="246" rx="52" ry="15" fill="#cbd5e1"/>')
+    p.append(_t(161, 250, "grayish slough", "#0b1329", 9.5))
+    p.append(_t(161, 276, "narrow red border", "#fecaca", 9.5))
+    p.append(_wrap(161, 306, ["Single; round, oval or elliptical", "Flat or slightly depressed; red raw base", ("Heals in 5 to 10 days", "#bbf7d0"), "Repeated trauma: crater-like ulcer"], 44))
+    p.append(_panel(313, 50, 274, 380, "MANAGEMENT LADDER"))
+    steps = [("1. Remove the cause", "#10b981"), ("2. Dyclonine HCl for pain", "#3b82f6"), ("3. Persistent: triamcinolone in base", "#f59e0b"), ("4. No response: excise completely", "#ef4444"), ("5. Entire tissue to histopathology", "#a78bfa")]
+    for i, (s, c) in enumerate(steps):
+        p.append(_box(333, 90 + i * 62, 234, 40, s, c, 10.5))
+        if i < 4:
+            p.append(_line(450, 130 + i * 62, 450, 152 + i * 62, c))
+    p.append(_panel(602, 50, 274, 380, "SPECIAL SITES"))
+    p.append('<path d="M660 190 Q660 90 739 90 Q818 90 818 190 Z" fill="#7f1d3a" stroke="#fda4af" stroke-width="2"/><line x1="664" y1="158" x2="814" y2="158" stroke="#fda4af" stroke-dasharray="4,3"/><circle cx="712" cy="130" r="9" fill="#e2e8f0" stroke="#ef4444" stroke-width="2"/><circle cx="739" cy="175" r="9" fill="#ef4444"/>')
+    p.append(_t(766, 134, "hard palate", "#fecaca", 9))
+    p.append(_t(776, 179, "soft palate", "#fecaca", 9))
+    p.append(_wrap(739, 218, [("White dot: anesthetic necrosis", "#e2e8f0"), "Rapid or excess injection, vasoconstrictor; delayed healing; bone may sequestrate", ("Red dot: fellatio lesion", "#fca5a5"), ("Floor of mouth: cunnilingus lesion", "#fbbf24"), "Taut frenum rubs on mandibular incisors; horizontal ulcer, linear fibrous hyperplasia", ("No treatment needed", "#bbf7d0")], 44))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m14_aphthae():
+    p = _open14(470, "APHTHOUS ULCERS: THREE TYPES AND PREDISPOSING FACTORS (TOM p383-385)")
+    data = [("MINOR (CANKER SORE)", ["0.3 to 1 cm, oval", "10 to 14 days", "Non-keratinized mucosa", ("No scar", "#bbf7d0")]),
+            ("MAJOR (SUTTON'S DISEASE)", ["Over 1 cm, up to 5 cm; crater form", "10 to 40 days", "Both mucosal types", ("Heals with scar", "#fca5a5")]),
+            ("HERPETIFORM", ["Pinhead, under 0.5 cm, up to 100", "Continuous for 1 to 3 years", "Both mucosal types; older, female", ("Not a herpes infection", "#fbbf24")])]
+    for i, (h, ls) in enumerate(data):
+        x = 24 + i * 289
+        c = x + 137
+        p.append(_panel(x, 50, 274, 240, h))
+        p.append(f'<rect x="{x + 22}" y="84" width="230" height="100" rx="10" fill="#7f1d3a"/>')
+        if i == 0:
+            p.append(f'<ellipse cx="{c}" cy="134" rx="21" ry="16" fill="#ef4444"/><ellipse cx="{c}" cy="134" rx="15" ry="11" fill="#e5e7eb"/>')
+        elif i == 1:
+            p.append(f'<path d="M{c - 62} 134 Q{c - 44} 92 {c} 100 Q{c + 50} 92 {c + 62} 130 Q{c + 50} 176 {c} 168 Q{c - 50} 176 {c - 62} 134 Z" fill="#e5e7eb" stroke="#ef4444" stroke-width="7"/>')
+        else:
+            for k in range(26):
+                cx = c - 88 + (k * 37) % 180
+                cy = 98 + (k * 23) % 74
+                p.append(f'<circle cx="{cx}" cy="{cy}" r="4" fill="#e5e7eb" stroke="#ef4444" stroke-width="2"/>')
+        p.append(_wrap(c, 206, ls, 46))
+    p.append(_t(450, 316, "PREDISPOSING FACTORS (IDIOPATHIC DISEASE)", _ACCENT_TEXT, 12, weight="700"))
+    f = [("Immune: T-cell mediated", "#ef4444"), ("Genetic: HLA-B51, 40 percent", "#a78bfa"), ("L-form Streptococcus", "#f59e0b"), ("B12, folic acid, iron", "#10b981"), ("Menstruation; stress", "#3b82f6"), ("Stopping smoking", "#f97316"), ("Food or drug allergy", "#14b8a6"), ("Crohn's, celiac disease", "#eab308")]
+    for i, (s, c) in enumerate(f):
+        p.append(_box(24 + (i % 4) * 215, 332 + (i // 4) * 46, 206, 34, s, c, 10.5))
+    p.append(_t(450, 446, "Prodrome 24 to 48 hours, enlarges over 48 to 72 hours, 2 to 6 lesions per episode; pregnancy brings remission", "#fbbf24", 10.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m14_aph_mgmt():
+    p = _open14(480, "MANAGEMENT OF APHTHOUS ULCER AND BEHCET'S CRITERIA (TOM p386-387)")
+    p.append(_panel(24, 50, 500, 410, "TREATMENT LADDER"))
+    steps = [("1. Correct the cause", "Vitamin B12, ferritin, folate, iron", "#10b981"),
+             ("2. Topical steroid", "Triamcinolone 0.1 percent, 3 to 4 times daily", "#3b82f6"),
+             ("3. Topical adjuncts", "Lidocaine 2 percent; tetracycline 250 mg per 30 mL x 4", "#14b8a6"),
+             ("4. Intralesional", "Triamcinolone 0.1 to 0.5 mL per lesion (major)", "#f59e0b"),
+             ("5. Systemic steroid", "Prednisolone 20 to 30 mg/day, 4 to 8 days", "#f97316"),
+             ("6. Severe", "IV pulse 100 mg/day for 3 days", "#ef4444"),
+             ("7. Laser or cautery", "Nd:YAG, CO2; silver nitrate 1 to 2 percent", "#a78bfa")]
+    for i, (a, b, c) in enumerate(steps):
+        y = 84 + i * 48
+        p.append(_box(40, y, 150, 36, a, c, 10.5))
+        p.append(_t(202, y + 22, b, "#e2e8f0", 10.5, "start"))
+    p.append(_t(274, 440, "Topical treatment does not prevent recurrence", "#fbbf24", 10.5))
+    p.append(_panel(540, 50, 336, 410, "BEHCET'S DISEASE (ISG)"))
+    p.append('<g fill="#24406f" stroke="#60a5fa" stroke-width="1.5"><circle cx="610" cy="118" r="24"/><rect x="584" y="146" width="52" height="96" rx="14"/><rect x="560" y="150" width="18" height="84" rx="9"/><rect x="642" y="150" width="18" height="84" rx="9"/><rect x="586" y="246" width="21" height="104" rx="9"/><rect x="613" y="246" width="21" height="104" rx="9"/></g>')
+    marks = [(618, 113, "C. Eye: uveitis, vasculitis", 104, "#38bdf8"), (610, 129, "A. Mouth: 3 times in 12 months", 136, "#ef4444"), (651, 205, "E. Pathergy test positive", 200, "#a78bfa"), (610, 240, "B. Genital aphthae or scar", 244, "#f59e0b"), (624, 312, "D. Skin: erythema nodosum-like", 306, "#10b981")]
+    for (mx, my, lab, ly, c) in marks:
+        p.append(f'<circle cx="{mx}" cy="{my}" r="5" fill="{c}"/>')
+        p.append(_line(mx + 5, my, 676, ly, c, True))
+        p.append(_t(680, ly + 4, lab, "#e2e8f0", 10, "start"))
+    p.append(_box(560, 372, 296, 34, "DIAGNOSIS: A plus 2 or more of B, C, D, E", "#fbbf24", 11))
+    p.append(_t(708, 430, "Oral ulcers in 99 to 100 percent of patients", "#cbd5e1", 10.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m14_allergy():
+    p = _open14(470, "ALLERGIC ORAL REACTIONS: MECHANISM MAP (TOM p387-391)")
+    p.append(_panel(24, 50, 274, 400, "DRUG ALLERGY (MEDICAMENTOSA)"))
+    p.append(_box(96, 84, 130, 30, "Drug", "#e2e8f0", 11))
+    p.append(_line(161, 114, 95, 140) + _line(161, 114, 228, 140))
+    p.append(_box(36, 140, 118, 34, "Hapten: immune", "#ef4444", 10) + _box(168, 140, 118, 34, "Direct mast cell", "#f59e0b", 10))
+    p.append(_wrap(95, 194, ["IgE", "Cytotoxic", "Immune complex"], 22) + _wrap(227, 194, ["Overdose", "Toxicity", "Side effect"], 22))
+    p.append(_wrap(161, 272, [("Erythema to extensive erosion", "#e2e8f0"), ("Fixed reaction: same site each time", "#fbbf24"), "Stop drug; antihistamine; topical steroid", "Prednisone 10 to 20 mg/day, 1 to 2 weeks", ("Anaphylactic stomatitis: adrenaline", "#fca5a5")], 44))
+    p.append(_panel(313, 50, 274, 400, "CONTACT ALLERGY (VENENATA)"))
+    p.append(_box(333, 84, 234, 30, "Delayed hypersensitivity", "#a78bfa", 11))
+    p.append('<rect x="340" y="136" width="220" height="70" rx="10" fill="#c08457"/><rect x="420" y="150" width="60" height="42" rx="6" fill="#ef4444"/><rect x="426" y="156" width="48" height="30" rx="4" fill="#e2e8f0"/>')
+    p.append(_t(450, 175, "patch", "#0b1329", 10))
+    p.append(_t(450, 226, "Upper back, 48 hours, persistent erythema", "#fbbf24", 10))
+    p.append(_wrap(450, 254, ["Amalgam: lichenoid reaction on cheek and lateral tongue", "Gingiva: plasma cell gingivitis", "Acute: erosion. Chronic: white hyperkeratosis", ("Remove the allergen", "#bbf7d0"), "Severe: prednisolone 20 to 30 mg/day"], 44))
+    p.append(_panel(602, 50, 274, 400, "ANGIOEDEMA (QUINCKE'S)"))
+    p.append('<path d="M660 122 Q700 88 739 108 Q778 88 818 122 Q778 134 739 128 Q700 134 660 122 Z" fill="#fb7185"/><path d="M660 122 Q739 146 818 122 Q800 186 739 188 Q678 186 660 122 Z" fill="#f43f5e"/>')
+    p.append(_t(739, 210, "smooth, diffuse puffy lip", "#fecdd3", 10))
+    p.append(_wrap(739, 238, ["Food allergy, physical stimuli: histamine", "ACE inhibitors: bradykinin", "Hereditary: complement pathway", ("Lasts 24 to 36 hours", "#fbbf24"), ("Danger: edema of the glottis", "#fca5a5"), "Antihistamine 50 to 75 mg", ("Severe: IM epinephrine", "#bbf7d0")], 44))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m14_em():
+    p = _open14(460, "ERYTHEMA MULTIFORME: TARGET LESION, LIP AND TYPES (TOM p391-393)")
+    p.append(_panel(24, 50, 274, 390, "TARGET (BULL'S EYE) LESION"))
+    p.append('<rect x="44" y="84" width="234" height="190" rx="10" fill="#d6a77a"/><circle cx="161" cy="179" r="80" fill="#dc2626"/><circle cx="161" cy="179" r="54" fill="#fbcfe8"/><circle cx="161" cy="179" r="26" fill="#7f1d1d"/>')
+    p.append(_t(161, 183, "bulla", "#ffffff", 10) + _t(161, 142, "edema", "#7f1d1d", 10) + _t(161, 114, "erythema", "#ffffff", 10))
+    p.append(_wrap(161, 298, ["Central bulla or pale clearing area", "Then edema, then band of erythema", "Hands, feet, elbows, knees; symmetric", "Lesions 0.5 to 2 cm", ("Nikolsky's sign negative", "#bbf7d0")], 44))
+    p.append(_panel(313, 50, 274, 390, "LIP: HEMORRHAGIC CRUSTING"))
+    p.append('<path d="M345 150 Q400 100 450 128 Q500 100 555 150 Q500 160 450 154 Q400 160 345 150 Z" fill="#e11d48"/><path d="M345 150 Q450 176 555 150 Q530 222 450 224 Q370 222 345 150 Z" fill="#be123c"/><g fill="#3f0d12"><ellipse cx="392" cy="136" rx="14" ry="6"/><ellipse cx="486" cy="134" rx="18" ry="6"/><ellipse cx="410" cy="190" rx="22" ry="9"/><ellipse cx="470" cy="200" rx="26" ry="9"/><ellipse cx="516" cy="178" rx="13" ry="7"/></g>')
+    p.append(_wrap(450, 254, ["Bullae on erythematous base break rapidly", "Large, irregular, deep, bleed freely", "Blood tinged saliva drools", ("Gingiva rarely involved", "#fbbf24"), "Skin and mouth together in 45 percent"], 44))
+    p.append(_panel(602, 50, 274, 390, "MINOR VERSUS MAJOR"))
+    p.append(_t(672, 98, "MINOR", "#10b981", 11, weight="700") + _t(806, 98, "MAJOR", "#ef4444", 11, weight="700"))
+    rows = [("Herpes simplex", "Drugs"), ("One mucosal site", "Two or more sites"), ("Skin under 10 percent", "Skin under 10 percent"), ("Heals up to 3 weeks", "Heals up to 6 weeks"), ("Prednisolone", "Prednisolone"), ("20 to 40 mg/day", "40 to 80 mg/day"), ("4 to 6 days", "taper 2 to 3 weeks")]
+    for i, (a, b) in enumerate(rows):
+        y = 126 + i * 30
+        p.append(_t(672, y, a, "#e2e8f0", 10) + _t(806, y, b, "#e2e8f0", 10))
+    p.append(_line(739, 90, 739, 316))
+    p.append(_wrap(739, 346, [("HSV recurrences: acyclovir 400 mg twice a day for 4 to 6 months", "#fbbf24"), "Cells: CD8 T lymphocytes, macrophages; keratinocyte apoptosis"], 44))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m14_sjs():
+    p = _open14(440, "SJS TO TEN: BODY SURFACE SCALE AND PATHOGENESIS (TOM p393-395)")
+    p.append(_t(450, 66, "EPIDERMAL INVOLVEMENT (PERCENT OF BODY SURFACE)", _ACCENT_TEXT, 12, weight="700"))
+    p.append('<rect x="60" y="84" width="130" height="46" fill="#f59e0b"/><rect x="190" y="84" width="260" height="46" fill="#f97316"/><rect x="450" y="84" width="390" height="46" fill="#dc2626"/>')
+    p.append(_t(125, 112, "SJS", "#0b1329", 13, weight="700") + _t(320, 112, "OVERLAP", "#0b1329", 13, weight="700") + _t(645, 112, "TEN (LYELL'S DISEASE)", "#ffffff", 13, weight="700"))
+    p.append(_t(60, 150, "0") + _t(190, 150, "10") + _t(450, 150, "30") + _t(836, 150, "over 30"))
+    p.append(_wrap(125, 176, ["Atypical flat targets", "Widespread, multiple mucosae", ("Mortality 1 to 5 percent", "#fbbf24")], 30))
+    p.append(_wrap(320, 176, ["No typical target lesions", "Flat atypical targets"], 40))
+    p.append(_wrap(645, 176, ["Large epidermal sheets, as if badly scalded", ("Mortality 25 to 35 percent", "#fca5a5")], 60))
+    p.append(_t(450, 262, "PATHWAY", _ACCENT_TEXT, 12, weight="700"))
+    steps = [("Culprit drug", "#e2e8f0"), ("CD8 T-cells", "#a78bfa"), ("FasL, granulysin, TNF", "#ef4444"), ("Keratinocyte apoptosis", "#f59e0b"), ("Skin sloughs", "#dc2626")]
+    for i, (s, c) in enumerate(steps):
+        x = 24 + i * 174
+        p.append(_box(x, 278, 156, 38, s, c, 10.5))
+        if i < 4:
+            p.append(_line(x + 156, 297, x + 174, 297, c))
+    p.append(_t(450, 346, "Drugs: allopurinol, barbiturates, carbamazepine, NSAIDs, penicillin, phenytoin, sulfonamides", "#e2e8f0", 10.5))
+    p.append(_t(450, 370, "Flu-like prodrome 1 to 3 days; mucosa in 85 to 95 percent; Nikolsky's sign positive", "#e2e8f0", 10.5))
+    p.append(_t(450, 400, "Withdraw the drug; hospital or burn center; fluids and electrolytes; steroids; IV immunoglobulin", "#bbf7d0", 10.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m14_pv():
+    p = _open14(470, "PEMPHIGUS VULGARIS: SUPRABASILAR SPLIT AND IMMUNOFLUORESCENCE (TOM p396-398)")
+    p.append(_panel(24, 50, 420, 400, "HISTOLOGY"))
+    p.append('<path d="M44 128 H432 V148 H44 Z" fill="#1e3a5f"/>')
+    p.append(_cells(46, 130, 16, 3))
+    p.append('<rect x="44" y="192" width="388" height="64" fill="#0e7490" opacity="0.45"/>')
+    for (cx, cy) in [(90, 214), (150, 232), (214, 212), (276, 234), (338, 214), (392, 232)]:
+        p.append(f'<circle cx="{cx}" cy="{cy}" r="11" fill="#24406f" stroke="#7dd3fc" stroke-width="1.5"/><circle cx="{cx}" cy="{cy}" r="5.5" fill="#c4b5fd"/>')
+    for c in range(16):
+        p.append(_cell(46 + c * 24, 258, 18, 26, "#31558f"))
+    p.append('<rect x="44" y="286" width="388" height="5" fill="#fbbf24"/><rect x="44" y="291" width="388" height="34" fill="#3b1f35"/>')
+    p.append(_t(234, 98, "Roof: spinous layer", "#cbd5e1", 10) + _t(234, 116, "Blister with free floating Tzanck cells below it", "#7dd3fc", 10))
+    p.append(_t(234, 312, "connective tissue, scant inflammation", "#fecdd3", 10))
+    p.append(_wrap(234, 350, [("Basal cells stay on the basal lamina: tombstone row", "#fbbf24"), "Split just above the basal layer (acantholysis)", "IgG against Dsg3; half also against Dsg1", "IgG4 in active disease, IgG1 in remission"], 66))
+    p.append(_panel(460, 50, 416, 400, "DIRECT IMMUNOFLUORESCENCE"))
+    p.append('<rect x="490" y="86" width="356" height="150" fill="#04120a"/>')
+    for r in range(5):
+        for c in range(10):
+            x = 494 + c * 35 + (17 if r % 2 else 0)
+            if x < 815:
+                p.append(f'<rect x="{x}" y="{90 + r * 28}" width="32" height="25" rx="8" fill="#052e16" stroke="#4ade80" stroke-width="2.5"/>')
+    p.append(_t(668, 256, "IgG and complement on every keratinocyte surface: net pattern", "#86efac", 10))
+    p.append(_t(668, 288, "NIKOLSKY'S SIGN", _ACCENT_TEXT, 11.5, weight="700"))
+    p.append(_wrap(668, 310, ["Lateral pressure removes the upper epidermis", ("Wet base: active disease", "#fca5a5"), ("Dry base: re-epithelization", "#bbf7d0"), "Asboe-Hansen: vertical pressure, blister spreads", ("Biopsy an intact blister under 24 hours old", "#fbbf24"), "IIF: patient's serum on monkey esophagus"], 64))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m14_variants():
+    p = _open14(490, "VARIANTS OF PEMPHIGUS: ANTIGEN AND HALLMARK (TOM p395-398, p403)")
+    p.append(_box(350, 48, 200, 34, "PEMPHIGUS", "#e2e8f0", 12))
+    v = [("VEGETANS", "Variant of vulgaris", ["Neumann: bullae", "Hallopeau: pustules", "Vegetations, eosinophils"], "#10b981"),
+         ("FOLIACEOUS", "Dsg1", ["Scales; mouth rarely involved", "Brazilian: endemic", "Erythematosus: Senear-Usher"], "#3b82f6"),
+         ("PARANEOPLASTIC", "Desmoplakin", ["Lymphoma, thymoma, CLL", "Palmar and plantar bullae", "Lung in up to 40 percent"], "#ef4444"),
+         ("IgA", "Dsg2", ["IgA autoantibodies", "Desmosomal junction"], "#a78bfa"),
+         ("DRUG-INDUCED", "Chemical group", ["Thiol: captopril, penicillamine", "Phenol: aspirin, rifampin", "Neither: NSAIDs, glibenclamide"], "#f59e0b")]
+    for i, (n, a, ls, c) in enumerate(v):
+        x = 20 + i * 174
+        p.append(_line(450, 82, x + 82, 112, c))
+        p.append(_box(x, 112, 164, 32, n, c, 10.5))
+        p.append(_t(x + 82, 164, a, "#fbbf24", 10, weight="700"))
+        p.append(_wrap(x + 82, 184, ls, 29, 9.5, 13, 4))
+    p.append(_panel(24, 272, 852, 200, "FAMILIAL BENIGN CHRONIC PEMPHIGUS (HAILEY-HAILEY DISEASE)"))
+    offs = [(0, 0), (5, -4), (-3, 3), (4, 5), (-4, -3), (3, 2), (-2, 5), (5, -2)]
+    for r in range(4):
+        for c in range(10):
+            dx, dy = offs[(r * 3 + c) % 8]
+            p.append(_cell(56 + c * 36 + dx + (10 if r % 2 else 0), 312 + r * 30 + dy, 28, 20))
+    p.append(_t(236, 456, "Dilapidated brick wall: some bridges persist", "#fbbf24", 10))
+    p.append(_wrap(660, 318, ["Autosomal dominant; adolescents and young adults", "Axillae, groin, neck, genital area", "Worse with heat and sweating, better in cold weather", ("Nikolsky's sign positive; heals in the center", "#fca5a5"), "Mouth: crops of vesicles, raw eroded areas", ("Antibiotics, aluminium acetate, intermittent steroid", "#bbf7d0")], 62))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m14_pem_mgmt():
+    p = _open14(470, "PEMPHIGUS: STEROID LADDER, TAPER AND ADJUVANTS (TOM p399-400)")
+    p.append(_panel(24, 50, 500, 400, "PREDNISOLONE COURSE"))
+    p.append(_line(84, 330, 500, 330) + _line(84, 330, 84, 90))
+    p.append('<path d="M84 210 H140 V170 H190 V120 H270 L330 225 L390 276 L490 312" fill="none" stroke="#f59e0b" stroke-width="3"/>')
+    p.append(_t(74, 214, "40-60", "#e2e8f0", 9, "end") + _t(74, 174, "60-100", "#e2e8f0", 9, "end") + _t(74, 124, "over 100", "#fca5a5", 9, "end") + _t(74, 100, "mg/day", "#94a3b8", 9, "end"))
+    p.append(_t(230, 108, "pulse IV above 100 mg/day", "#fca5a5", 10))
+    p.append(_t(390, 208, "50 percent cut every 2 weeks", "#bbf7d0", 10) + _t(436, 262, "slower below 20 mg", "#bbf7d0", 10))
+    p.append(_t(292, 350, "time", "#94a3b8", 10))
+    p.append(_wrap(274, 374, ["No response in 5 to 7 days: raise by 50 to 100 percent", "Blistering stops in 2 to 3 weeks; healing in 6 to 8 weeks", ("Pulse: methylprednisolone 250 to 1000 mg, 1 to 5 days", "#fbbf24")], 74))
+    p.append(_panel(540, 50, 336, 400, "ADJUVANTS"))
+    a = [("Azathioprine", "1 to 3 mg/kg"), ("Cyclophosphamide", "100 mg oral"), ("Mycophenolate mofetil", "2 to 2.5 g/day"), ("Methotrexate", "12 mg weekly"), ("Tetracycline", "2 g/day"), ("Nicotinamide", "1 to 1.5 g/day"), ("IV immunoglobulin", "every 2 to 4 weeks"), ("Plasma exchange", "with immunosuppression"), ("Photopheresis", "2-day cycles, 2 or more")]
+    for i, (d, s) in enumerate(a):
+        y = 92 + i * 30
+        p.append(f'<rect x="552" y="{y - 15}" width="312" height="24" rx="5" fill="#13223e"/>')
+        p.append(_t(562, y + 1, d, "#93c5fd", 10, "start", "700") + _t(854, y + 1, s, "#e2e8f0", 10, "end"))
+    p.append(_wrap(708, 382, [("Topical: betamethasone 0.5 mg in 10 mL water", "#fbbf24"), "Treat oral candidiasis", ("Maintain on the minimum dose", "#bbf7d0")], 52))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m14_pemphigoid():
+    p = _open14(480, "PEMPHIGOID: SUBEPITHELIAL SPLIT AND LINEAR DEPOSIT (TOM p400-403)")
+    p.append(_panel(24, 50, 420, 270, "HISTOLOGY AND IMMUNE DEPOSIT"))
+    p.append(_cells(46, 84, 16, 4))
+    p.append('<rect x="44" y="166" width="388" height="5" fill="#4ade80"/>')
+    p.append('<rect x="44" y="171" width="388" height="56" fill="#0e7490" opacity="0.5"/><rect x="44" y="227" width="388" height="5" fill="#4ade80"/><rect x="44" y="232" width="388" height="34" fill="#3b1f35"/>')
+    p.append(_t(234, 204, "blister below the whole epithelium, no Tzanck cells", "#cffafe", 10.5))
+    p.append(_t(234, 253, "lymphocytes, histiocytes, eosinophils", "#fecdd3", 10))
+    p.append(_t(234, 286, "Green line: IgG and C3 at the basement membrane zone", "#86efac", 10.5))
+    p.append(_t(234, 306, "Schematic; the split is in the lamina lucida region", "#94a3b8", 9.5))
+    p.append(_panel(460, 50, 416, 270, "HEMIDESMOSOME ANTIGENS"))
+    p.append('<rect x="490" y="86" width="250" height="70" fill="#24406f" stroke="#60a5fa"/><rect x="490" y="156" width="250" height="40" fill="#13223e"/><rect x="490" y="196" width="250" height="16" fill="#fbbf24"/><rect x="490" y="212" width="250" height="40" fill="#3b1f35"/>')
+    for x in (540, 612, 684):
+        p.append(f'<rect x="{x - 16}" y="140" width="32" height="12" rx="4" fill="#f472b6"/><rect x="{x - 3}" y="134" width="6" height="62" fill="#4ade80"/>')
+    p.append(_t(615, 114, "basal cell", "#e2e8f0", 10) + _t(615, 236, "connective tissue", "#fecdd3", 10))
+    p.append(_t(750, 150, "BP 230: plaque", "#f9a8d4", 10, "start") + _t(750, 180, "BP 180: crosses", "#86efac", 10, "start") + _t(750, 208, "lamina densa", "#fbbf24", 10, "start") + _t(577, 180, "lamina lucida", "#cbd5e1", 9))
+    p.append(_t(668, 286, "Mucous membrane type: IgG 97, C3 78, IgA 27, IgM 12 percent", "#e2e8f0", 10))
+    p.append(_panel(24, 332, 420, 130, "BULLOUS PEMPHIGOID"))
+    p.append(_wrap(234, 374, ["Over 60; pruritus, then thick-walled bullae on scalp and limbs", ("Nikolsky's sign negative; self-limited, up to 5 years", "#fbbf24"), "Prednisolone 40 to 80 mg/day, then alternate day"], 70))
+    p.append(_panel(460, 332, 416, 130, "MUCOUS MEMBRANE (CICATRICIAL) PEMPHIGOID"))
+    p.append(_wrap(668, 374, ["Over 50, female 2:1; desquamative gingivitis", ("Eye: symblephron, entropion, trichiasis, blindness", "#fca5a5"), "Steroid in mouth guard; 30 to 60 mg/day; dapsone if no G6PD defect"], 70))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m14_dh():
+    p = _open14(450, "IgA PATTERNS: DERMATITIS HERPETIFORMIS VERSUS LINEAR IgA DISEASE (TOM p399, p403-404)")
+    wave = "M{a} 170 q20 -44 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"
+    for i, a in enumerate((44, 482)):
+        p.append(_panel(a - 20, 50, 414, 380, "DERMATITIS HERPETIFORMIS" if i == 0 else "LINEAR IgA DISEASE"))
+        p.append(f'<rect x="{a}" y="88" width="360" height="140" fill="#04120a"/>')
+        d = wave.format(a=a)
+        p.append(f'<path d="{d} V88 H{a} Z" fill="#0f2a4a"/>')
+        if i:
+            p.append(f'<path d="{d}" fill="none" stroke="#4ade80" stroke-width="5"/>')
+        else:
+            p.append(f'<path d="{d}" fill="none" stroke="#334155" stroke-width="2"/>')
+            for k in range(5):
+                for j, (dx, dy) in enumerate([(12, -13), (18, -19), (24, -17), (29, -10), (15, -7), (22, -9), (10, -4), (28, -3)]):
+                    p.append(f'<circle cx="{a + k * 80 + dx}" cy="{170 + dy + 10}" r="2.6" fill="#4ade80"/>')
+    p.append(_t(224, 248, "GRANULAR IgA and C3 in the papillary dermis", "#86efac", 10.5, weight="700"))
+    p.append(_t(662, 248, "Smooth LINE of IgA at the basement membrane", "#86efac", 10.5, weight="700"))
+    p.append(_wrap(224, 278, ["Celiac disease; tissue transglutaminase", "20 to 55 years, male at least 2:1, worse in summer", "Itching papules and vesicles on extensor surfaces", "Oral lesions very rare; halogen patch test positive", ("Gluten-free diet", "#bbf7d0"), ("Dapsone 100 to 200 mg/day, then sulfapyridine 1 to 2 g/day", "#bbf7d0")], 66))
+    p.append(_wrap(662, 278, ["Antigen BP 180, lamina lucida or densa", "Pruritic papules and blisters at sites of trauma", "Arms, knees and buttocks", ("Oral lesions in 25 percent", "#fbbf24"), "Desquamative gingivitis", "Indirect immunofluorescence usually negative"], 66))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m14_eb():
+    p = _open14(490, "EPIDERMOLYSIS BULLOSA AND ANGINA BULLOSA HEMORRHAGICA (TOM p404-406)")
+    p.append(_panel(24, 50, 274, 420, "SITES OF THE DEFECT"))
+    p.append('<rect x="44" y="84" width="234" height="60" fill="#24406f" stroke="#60a5fa"/><rect x="44" y="144" width="234" height="34" fill="#13223e"/><rect x="44" y="178" width="234" height="14" fill="#fbbf24"/><rect x="44" y="192" width="234" height="60" fill="#3b1f35"/>')
+    for x in (62, 92, 230, 260):
+        p.append(f'<rect x="{x - 10}" y="134" width="20" height="10" rx="3" fill="#f472b6"/><path d="M{x} 192 q-8 14 0 28 q8 14 0 26" fill="none" stroke="#4ade80" stroke-width="2.5"/>')
+    p.append(_t(161, 112, "basal cell", "#e2e8f0", 10) + _t(161, 165, "lamina lucida", "#cbd5e1", 9.5) + _t(161, 189, "lamina densa", "#0b1329", 9.5) + _t(161, 226, "type VII collagen", "#86efac", 9.5))
+    p.append(_wrap(161, 276, [("Hereditary: genetic defect in basal cells, hemidesmosomes or anchoring filaments, by type", "#e2e8f0"), ("Acquired: IgG against type VII collagen below the lamina densa", "#fbbf24"), "Minor trauma then raises a blister", "Prednisolone 30 to 100 mg/day, colchicine, IV immunoglobulin"], 42))
+    p.append(_panel(313, 50, 274, 420, "TYPES, SCAR AND TEETH"))
+    t = [("Simplex", "No scar; teeth normal; good outlook", "#10b981"), ("Dystrophic dominant", "Scar; oral milia; teeth normal", "#3b82f6"), ("Dystrophic recessive", "Scar, mitten hand; dental defects", "#f59e0b"), ("Junctional (Herlitz)", "No scar; enamel and dentin; fatal", "#ef4444"), ("Acquired", "Adult onset; autoimmune", "#a78bfa")]
+    for i, (a, b, c) in enumerate(t):
+        y = 86 + i * 74
+        p.append(_box(331, y, 238, 30, a, c, 11))
+        p.append(_t(450, y + 50, b, "#e2e8f0", 10))
+    p.append(_panel(602, 50, 274, 420, "ANGINA BULLOSA HEMORRHAGICA"))
+    p.append('<path d="M650 236 Q650 90 739 90 Q828 90 828 236 Z" fill="#9f1239" stroke="#fda4af" stroke-width="2"/><path d="M654 180 H824" stroke="#fda4af" stroke-dasharray="4,3"/><path d="M726 236 q13 26 26 0" fill="#9f1239" stroke="#fda4af" stroke-width="2"/><ellipse cx="772" cy="206" rx="24" ry="17" fill="#3f0713" stroke="#fecdd3" stroke-width="1.5"/>')
+    p.append(_t(739, 140, "hard palate", "#fecdd3", 9.5) + _t(692, 210, "soft palate", "#fecdd3", 9.5) + _t(772, 209, "blood", "#fecdd3", 9))
+    p.append(_wrap(739, 286, ["Badham, 1967", "Middle aged or elderly; solitary blister", "Hot, crispy food; injection; steroid inhaler", "Up to 1 to 3 cm; heals without scar", ("Tightness; may obstruct the airway", "#fca5a5"), ("Antiseptic mouthwash only", "#bbf7d0")], 44))
+    p.append('</svg>')
+    return "".join(p)
+
+
+REGISTRY.update({
+    "om_m14_ulcer_definitions_classification": _svg_m14_definitions,
+    "om_m14_traumatic_ulcers": _svg_m14_trauma,
+    "om_m14_aphthous_stomatitis_clinical": _svg_m14_aphthae,
+    "om_m14_aphthous_management_behcet": _svg_m14_aph_mgmt,
+    "om_m14_allergic_ulcers_angioedema": _svg_m14_allergy,
+    "om_m14_erythema_multiforme": _svg_m14_em,
+    "om_m14_sjs_ten": _svg_m14_sjs,
+    "om_m14_pemphigus_vulgaris": _svg_m14_pv,
+    "om_m14_pemphigus_variants": _svg_m14_variants,
+    "om_m14_pemphigus_dd_management": _svg_m14_pem_mgmt,
+    "om_m14_pemphigoid": _svg_m14_pemphigoid,
+    "om_m14_dermatitis_herpetiformis_liga": _svg_m14_dh,
+    "om_m14_epidermolysis_bullosa_abh": _svg_m14_eb,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m14_ulcer_definitions_classification": {"title": "Paint on a Wall", "analogy": "A vesicle is a small bubble under the paint, a bulla a large one. When it bursts and only the top coat is gone you have an erosion; when the coat is lost down to the plaster you have an ulcer."},
+    "om_m14_traumatic_ulcers": {"title": "A Blister from a Bad Shoe", "analogy": "Take off the shoe and the sore heals within days. If it does not heal once the shoe is gone, the shoe was never the whole problem, and the tissue has to be examined."},
+    "om_m14_aphthous_stomatitis_clinical": {"title": "Potholes on a Soft Road", "analogy": "Minor aphthae are small potholes that fill in smoothly, major ones are deep craters that leave a patch mark, and herpetiform ulcers are a stretch of road peppered with tiny pits. They appear mostly on the soft, unpaved (non-keratinized) stretches."},
+    "om_m14_aphthous_management_behcet": {"title": "Cooling a Fire That Returns", "analogy": "Topical treatment puts out the present fire but does not stop the next one, so you also look for what feeds it. In Behcet's disease fires break out in several rooms: mouth, genitals, eyes and skin."},
+    "om_m14_allergic_ulcers_angioedema": {"title": "A Guard Who Overreacts", "analogy": "In drug allergy the guard has learned a face and attacks it on sight; in contact allergy he reacts a day or two after touching the visitor; in angioedema he opens the water valves and the lips swell."},
+    "om_m14_erythema_multiforme": {"title": "A Dartboard on the Hand", "analogy": "The skin lesion is a dartboard: a dark center, a pale swollen ring and a red outer ring. The immune system is aiming at a virus or drug and hits the skin and lips."},
+    "om_m14_sjs_ten": {"title": "Wallpaper Coming Off in Sheets", "analogy": "The glue-bearing cells die all at once, so the surface peels like wet wallpaper. How much of the wall is bare, under 10, 10 to 30 or over 30 percent, gives the disease its name and its danger."},
+    "om_m14_pemphigus_vulgaris": {"title": "Bricks Without Mortar", "analogy": "Desmogleins are the mortar between bricks. Antibodies dissolve it, the bricks float loose (Tzanck cells), and only the bottom row, cemented to the floor, still stands like a row of tombstones."},
+    "om_m14_pemphigus_variants": {"title": "One Family, Different Locks", "analogy": "Each variant attacks a different lock: Dsg3 in the mouth, Dsg1 in the skin, Dsg2 in the IgA type, desmoplakin in the tumor-related type. In Hailey-Hailey disease the wall is poorly built from birth and sags without falling."},
+    "om_m14_pemphigus_dd_management": {"title": "Brakes on a Runaway Car", "analogy": "Brake hard first with steroid, use the engine (adjuvant drugs) to share the load, then ease off the pedal slowly. Release too fast and the car runs away again."},
+    "om_m14_pemphigoid": {"title": "A Carpet Lifting from the Floor", "analogy": "In pemphigoid the carpet stays whole but its fixing to the floor fails, so it lifts as a thick, tough blister. In pemphigus the carpet itself falls apart."},
+    "om_m14_dermatitis_herpetiformis_liga": {"title": "Sand or a Chalk Line", "analogy": "Both diseases leave IgA at the same border. In dermatitis herpetiformis it looks like scattered sand, in linear IgA disease like one clean chalk line."},
+    "om_m14_epidermolysis_bullosa_abh": {"title": "A Label with Weak Glue", "analogy": "In epidermolysis bullosa the skin is a label with poor glue: the slightest rub lifts it. In angina bullosa hemorrhagica one small spot on the soft palate lifts and fills with blood after a hot, crisp bite."},
+})
+
+FLASHCARDS.update({
+    "om_m14_ulcer_definitions_classification": [
+        {"q": "Vesicle versus bulla?", "a": "Clear fluid under 1 cm versus over 1 cm (p380)."},
+        {"q": "Define erosion.", "a": "Moist red superficial lesion within epithelium (p380)."},
+        {"q": "Burket's four groups?", "a": "Acute multiple, chronic, recurrent, single (p381)."},
+        {"q": "Persistent ulcer?", "a": "Lasts more than three weeks (p381)."},
+        {"q": "Local allergic ulcer name?", "a": "Stomatitis venenata (p381)."}
+    ],
+    "om_m14_traumatic_ulcers": [
+        {"q": "Synonyms of traumatic ulcer?", "a": "Decubitus, tropic, Bednar's ulcer (p382)."},
+        {"q": "Healing time?", "a": "5 to 10 days (p383)."},
+        {"q": "Not responding?", "a": "Excise; entire tissue to histopathology (p383)."},
+        {"q": "Site of anesthetic necrosis?", "a": "Hard palate (p383)."},
+        {"q": "Cunnilingus lesion?", "a": "Floor of mouth, horizontal ulcer with linear fibrous hyperplasia (p383)."}
+    ],
+    "om_m14_aphthous_stomatitis_clinical": [
+        {"q": "Sutton's disease?", "a": "Major aphthae: over 1 cm, scars, 10 to 40 days (p384-385)."},
+        {"q": "HLA type?", "a": "HLA-B51 (p384)."},
+        {"q": "Smoking and RAS?", "a": "Stopping increases frequency and severity (p384)."},
+        {"q": "Herpetiform count?", "a": "Up to 100, under 0.5 cm (p384-385)."},
+        {"q": "Complex aphthosis?", "a": "Almost constant three or more ulcers, or orogenital aphthosis (p384)."}
+    ],
+    "om_m14_aphthous_management_behcet": [
+        {"q": "Tetracycline mouthwash?", "a": "250 mg per 30 mL, four times daily, 5 to 7 days (p387)."},
+        {"q": "Aphtha versus herpes site?", "a": "Movable mucosa versus mucosa bound to periosteum (p386)."},
+        {"q": "Systemic steroid in RAS?", "a": "Prednisolone 20 to 30 mg/day for 4 to 8 days (p387)."},
+        {"q": "ISG rule?", "a": "A plus two or more of B, C, D, E (p387)."},
+        {"q": "Pathergy needle?", "a": "20-gauge or smaller, oblique, sterile (p387)."}
+    ],
+    "om_m14_allergic_ulcers_angioedema": [
+        {"q": "Medicamentosa versus venenata?", "a": "Systemic drug versus contact (p387, p389)."},
+        {"q": "Patch test?", "a": "48 hours on the upper back; persistent erythema (p390)."},
+        {"q": "Amalgam allergy?", "a": "Lichenoid reaction; clears when restoration is removed (p390)."},
+        {"q": "ACE inhibitor mediator?", "a": "Bradykinin (p390)."},
+        {"q": "Severe angioedema?", "a": "Intramuscular epinephrine (p391)."}
+    ],
+    "om_m14_erythema_multiforme": [
+        {"q": "Minor and major triggers?", "a": "Herpes simplex virus; drugs (p391)."},
+        {"q": "Target lesion zones?", "a": "Central bulla or clearing, edema, band of erythema (p391)."},
+        {"q": "Nikolsky's sign?", "a": "Negative (p392)."},
+        {"q": "Steroid doses?", "a": "20 to 40 mg/day minor; 40 to 80 mg/day major (p393)."},
+        {"q": "Acyclovir?", "a": "400 mg twice a day for 4 to 6 months (p393)."}
+    ],
+    "om_m14_sjs_ten": [
+        {"q": "Body surface cut-offs?", "a": "Under 10 SJS, 10 to 30 overlap, over 30 TEN (p393)."},
+        {"q": "Lyell's disease?", "a": "Toxic epidermal necrolysis (p393)."},
+        {"q": "Cytolytic molecules?", "a": "FasL and granulysin (p395)."},
+        {"q": "Mucosal involvement?", "a": "85 to 95 percent (p395)."},
+        {"q": "Mortality?", "a": "SJS 1 to 5, TEN 25 to 35 percent (p395)."}
+    ],
+    "om_m14_pemphigus_vulgaris": [
+        {"q": "Main antigen?", "a": "Desmoglein 3; 50 percent also Dsg1 (p396)."},
+        {"q": "Split level?", "a": "Suprabasilar, tombstone basal cells (p397)."},
+        {"q": "Oral lesion first?", "a": "In 60 percent (p396)."},
+        {"q": "Wet Nikolsky?", "a": "Active disease (p396-397)."},
+        {"q": "IIF substrate?", "a": "Monkey esophagus (p398)."}
+    ],
+    "om_m14_pemphigus_variants": [
+        {"q": "Senear-Usher syndrome?", "a": "Pemphigus erythematosus (p398)."},
+        {"q": "Hallopeau type starts with?", "a": "Pustules (p398)."},
+        {"q": "Foliaceous antigen?", "a": "Dsg1 (p398)."},
+        {"q": "Paraneoplastic clue?", "a": "Palmar and plantar bullae (p398)."},
+        {"q": "Hailey-Hailey histology?", "a": "Dilapidated brick wall (p403)."}
+    ],
+    "om_m14_pemphigus_dd_management": [
+        {"q": "Starting prednisolone?", "a": "40 to 60 mg/day; severe 60 to 100 (p399)."},
+        {"q": "When to pulse?", "a": "Need above 100 mg/day (p399)."},
+        {"q": "Taper?", "a": "50 percent every 2 weeks, slower below 20 mg (p399)."},
+        {"q": "Methotrexate?", "a": "Mean 12 mg weekly (p399)."},
+        {"q": "Eye involvement in MMP?", "a": "80 percent (p399)."}
+    ],
+    "om_m14_pemphigoid": [
+        {"q": "BP 230 and BP 180 position?", "a": "Intracellular plaque; transmembrane (p400)."},
+        {"q": "Nikolsky in bullous pemphigoid?", "a": "Negative (p400)."},
+        {"q": "Cicatricial pemphigoid sex ratio?", "a": "Female 2:1, over 50 (p401)."},
+        {"q": "Eye triad?", "a": "Symblephron, entropion, trichiasis (p401)."},
+        {"q": "Dapsone caution?", "a": "G6PD deficiency (p402)."}
+    ],
+    "om_m14_dermatitis_herpetiformis_liga": [
+        {"q": "Duhring-Brocq disease?", "a": "Dermatitis herpetiformis (p403)."},
+        {"q": "IgA pattern?", "a": "Granular in DH, linear in linear IgA disease (p399, p403)."},
+        {"q": "First line drug in DH?", "a": "Dapsone 100 to 200 mg/day (p404)."},
+        {"q": "Linear IgA antigen?", "a": "BP 180 (p404)."},
+        {"q": "Oral lesions in linear IgA?", "a": "25 percent (p404)."}
+    ],
+    "om_m14_epidermolysis_bullosa_abh": [
+        {"q": "Weber-Cockayne?", "a": "Localized EB simplex (p404)."},
+        {"q": "Herlitz?", "a": "Junctional EB, death within three months (p404, p406)."},
+        {"q": "Acquired EB antigen?", "a": "Type VII collagen (p404)."},
+        {"q": "Mitten deformity?", "a": "Recessive dystrophic EB (p406)."},
+        {"q": "Angina bullosa hemorrhagica?", "a": "Badham 1967; blood blister, soft palate (p406)."}
     ],
 })

@@ -142,3 +142,79 @@ PRESETS.update({
         ]
     }
 })
+
+
+# ---------------------------------------------------------------- TOM Chapter 14
+PRESETS.update({
+    "om_m14_ulcer_definitions_classification": {
+        "title": "Burket's Classification of Ulcers (TOM p381)",
+        "types": [
+            {"name": "Acute multiple", "badge": "Sudden", "hemodynamics": "Herpes | EM | Zoster", "summary": "Herpetic stomatitis, erythema multiforme, zoster, CMV, Coxsackie, NUG, allergic reaction."},
+            {"name": "Chronic", "badge": "Autoimmune", "hemodynamics": "Pemphigus | Pemphigoid", "summary": "Pemphigus, pemphigoid, epidermolysis bullosa, linear IgA, paraneoplastic pemphigus."},
+            {"name": "Recurrent", "badge": "Returns", "hemodynamics": "Aphthae | Behcet", "summary": "Recurrent aphthous stomatitis and Behcet's disease."},
+            {"name": "Single", "badge": "One Ulcer", "hemodynamics": "Trauma | Mycosis", "summary": "Traumatic, eosinophilic, histoplasmosis, blastomycosis, mucormycosis."}
+        ]
+    },
+    "om_m14_aphthous_stomatitis_clinical": {
+        "title": "Types of Aphthous Ulcer (TOM p384-385)",
+        "types": [
+            {"name": "Minor", "badge": "Canker Sore", "hemodynamics": "0.3-1 cm | 10-14 Days", "summary": "Oval, non-keratinized mucosa, heals without scar."},
+            {"name": "Major", "badge": "Sutton", "hemodynamics": "Over 1 cm | 10-40 Days", "summary": "Up to 5 cm, crater form, heals with scar."},
+            {"name": "Herpetiform", "badge": "Up to 100", "hemodynamics": "Under 0.5 cm", "summary": "Pinhead erosions that coalesce; continuous for one to three years."},
+            {"name": "Simple aphthosis", "badge": "Severity", "hemodynamics": "Ulcer-free Periods", "summary": "Majority of RAS cases."},
+            {"name": "Complex aphthosis", "badge": "Severity", "hemodynamics": "Three or More Ulcers", "summary": "Primary idiopathic, or secondary to HIV, neutropenia, celiac disease, Behcet's."}
+        ]
+    },
+    "om_m14_allergic_ulcers_angioedema": {
+        "title": "Allergic Reactions of the Oral Mucosa (TOM p387-391)",
+        "types": [
+            {"name": "Drug allergy", "badge": "Medicamentosa", "hemodynamics": "Hapten | Mast Cell", "summary": "Erythema to extensive erosion; stop the drug."},
+            {"name": "Contact allergy", "badge": "Venenata", "hemodynamics": "Delayed | Patch Test", "summary": "Lesion at the site of contact; 48 hour patch test."},
+            {"name": "Plasma cell gingivitis", "badge": "Gingiva", "hemodynamics": "Contact Allergy", "summary": "Generalized erythema and edema of attached gingiva."},
+            {"name": "Angioedema", "badge": "Quincke", "hemodynamics": "24-36 Hours", "summary": "Puffy lips; antihistamine, IM epinephrine if severe."}
+        ]
+    },
+    "om_m14_erythema_multiforme": {
+        "title": "Types of Erythema Multiforme (TOM p391)",
+        "types": [
+            {"name": "Minor", "badge": "Herpes Simplex", "hemodynamics": "One Mucosal Site", "summary": "Target lesions under 10 percent of skin; heals up to 3 weeks."},
+            {"name": "Major", "badge": "Drugs", "hemodynamics": "Two or More Sites", "summary": "Symmetric targets under 10 percent; widespread oral lesions; up to 6 weeks."}
+        ]
+    },
+    "om_m14_sjs_ten": {
+        "title": "SJS and TEN by Body Surface (TOM p393)",
+        "types": [
+            {"name": "SJS", "badge": "Under 10 Percent", "hemodynamics": "Mortality 1-5 Percent", "summary": "Atypical flat targets or macules, multiple mucosal sites."},
+            {"name": "Overlap", "badge": "10-30 Percent", "hemodynamics": "Flat Atypical Targets", "summary": "No typical target lesions."},
+            {"name": "TEN", "badge": "Over 30 Percent", "hemodynamics": "Mortality 25-35 Percent", "summary": "Lyell's disease; large epidermal sheets."}
+        ]
+    },
+    "om_m14_pemphigus_variants": {
+        "title": "Types of Pemphigus (TOM p395-398)",
+        "types": [
+            {"name": "Vulgaris", "badge": "Over 95 Percent", "hemodynamics": "Dsg3", "summary": "Flaccid bullae, tombstone appearance, oral lesions first in 60 percent."},
+            {"name": "Vegetans", "badge": "Benign Variant", "hemodynamics": "Neumann | Hallopeau", "summary": "Vegetations and eosinophil abscesses."},
+            {"name": "Foliaceous", "badge": "Skin", "hemodynamics": "Dsg1", "summary": "Scales; Brazilian endemic form; erythematosus variant (Senear-Usher)."},
+            {"name": "Paraneoplastic", "badge": "Tumor", "hemodynamics": "Desmoplakin", "summary": "Lymphoma, thymoma, CLL; palmar and plantar bullae."},
+            {"name": "IgA", "badge": "IgA Antibody", "hemodynamics": "Dsg2", "summary": "Directed against desmoglein 2."},
+            {"name": "Drug-induced", "badge": "Thiol | Phenol", "hemodynamics": "Captopril | Penicillamine", "summary": "May improve when the drug is stopped."}
+        ]
+    },
+    "om_m14_pemphigoid": {
+        "title": "Bullous versus Mucous Membrane Pemphigoid (TOM p400-403)",
+        "types": [
+            {"name": "Bullous pemphigoid", "badge": "Skin", "hemodynamics": "BP 230 | BP 180", "summary": "Over 60, pruritus, thick-walled bullae, self-limited."},
+            {"name": "Mucous membrane pemphigoid", "badge": "Cicatricial", "hemodynamics": "Gingiva | Eye", "summary": "Over 50, female 2:1, desquamative gingivitis, eye scarring."}
+        ]
+    },
+    "om_m14_epidermolysis_bullosa_abh": {
+        "title": "Types of Epidermolysis Bullosa (TOM p404-406)",
+        "types": [
+            {"name": "Simplex", "badge": "Dominant", "hemodynamics": "No Scar", "summary": "Generalized, or localized Weber-Cockayne; good prognosis."},
+            {"name": "Dystrophic dominant", "badge": "Infancy", "hemodynamics": "Scar | Milia", "summary": "Teeth unaffected; gingival recession."},
+            {"name": "Dystrophic recessive", "badge": "Birth", "hemodynamics": "Mitten Deformity", "summary": "Obliterated sulci, esophageal strictures, dental defects."},
+            {"name": "Junctional", "badge": "Herlitz", "hemodynamics": "Fatal", "summary": "No scar; enamel and dentin disturbance; death within three months."},
+            {"name": "Acquired", "badge": "Adult", "hemodynamics": "Type VII Collagen", "summary": "Autoimmune; classic and inflammatory forms."}
+        ]
+    }
+})
