@@ -2031,3 +2031,13 @@ FLASHCARDS = {
         {"q": "Genial tubercles?", "a": "Ring shaped radiopacity around the lingual foramen (p269)."}
     ],
 }
+
+
+# ---------------------------------------------------------------- Part A: Oral Medicine (TOM Reference)
+import importlib.util as _ilu, os as _os
+_spec_om = _ilu.spec_from_file_location('omr_diagrams_om', _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'diagrams_om.py'))
+_mod_om = _ilu.module_from_spec(_spec_om)
+_spec_om.loader.exec_module(_mod_om)
+_REGISTRY.update(_mod_om.REGISTRY)
+LAYMAN_ANALOGIES.update(_mod_om.LAYMAN_ANALOGIES)
+FLASHCARDS.update(_mod_om.FLASHCARDS)

@@ -243,6 +243,25 @@ CHAPTERS = [
 | **Time temperature** | 68 F 5.0 min; 70 F 4.5 min; rinse 20-30 s; fix double; wash 10+ min; dry max 120 F | Table 10.1 (p153-154) |
 | **Automatic** | 4-7 minutes; developer 81-83 F; 8 oz per gallon per day | Weekly roller soak 10-15 min (p155-157) |
 | **Other methods** | Monobath, day light, CR/DR, self developing | Self developing: ready in about 1 minute, no lead foil (p157-160) |"""
+            },
+            {
+                "title": "14. Oral Medicine Chapter 8: Keratotic and Non-keratotic Lesions",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Table 8.1 groups** | Normal variation; non-keratotic; candidiasis; keratotic; genodermatoses | (TOM p173) |
+| **Leukoedema** | 15-35 years, black, male 2:1; bilateral buccal mucosa | Disappears on stretching; no treatment (p173) |
+| **Fordyce's granules** | Heterotopic sebaceous glands; yellow spots opposite molars | Increase at puberty (p173-174) |
+| **Cheek biting** | Morsicatio buccarum, labiorum, linguarum | Diazepam 5-10 mg at bedtime; acrylic guard (p175) |
+| **Electrical burn** | Child, commissure, painless, up to 3000 C | Slough 2-4 weeks; tetanus, penicillin, splint (p176) |
+| **Chemical burn** | Peroxide above 3 percent; aspirin; phenol; alcohol 25 percent | Dyclonine; cotton roll stomatitis (p176-177) |
+| **Radiation mucositis** | Over 3500-4000 rads; week 1; non-keratinized first | Betamethasone mouthwash (p177-178) |
+| **Uremic stomatitis** | Raised urea or creatinine; ammonia breath; Type I and II | Mimics hairy leukoplakia (p178) |
+| **Candida albicans** | Dimorphic; creamy colonies; gray on blood agar | Thrush 6th-10th day in infants (p178-180) |
+| **Candidiasis drugs** | Clotrimazole 10 mg x5; fluconazole 100 mg x2 weeks; itraconazole 200 mg x14 days; ketoconazole 200 mg | Itraconazole not with astemizole, triazolam, midazolam, cisapride (p183) |
+| **CMC** | Autosomal recessive; five types | Candida granuloma in diffuse type (p183-184) |
+| **Psoriasis** | Silvery scale; Auspitz sign; Munro abscess | Dithranol gold standard; oral geographic tongue (p186) |
+| **Heck disease** | HPV 13 and 32; 3-18 years; 1-5 mm papules | Regresses in 4-6 months (p187) |
+| **Genodermatoses** | White sponge nevus (Cannon), Witkop-Von Sallmann, pachyonychia, Mibelli, Darier, pseudoxanthoma, Urbach-Wiethe | Match eponym to inheritance and extra-oral clue (p187-191) |"""
             }
         ]
     }

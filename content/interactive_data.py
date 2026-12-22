@@ -560,3 +560,8 @@ EXAM_RUBRIC_CRITERIA = [
         "criteria": "Labelled must-draw diagrams (tube, spectrum, interactions, survival curve, barrier geometry) and exact numbers."
     },
 ]
+
+
+# ---------------------------------------------------------------- Part A: Oral Medicine (TOM Reference)
+from content.interactive_om import PRESETS as _OM_PRESETS
+CLASSIFICATION_PRESETS.update(_OM_PRESETS)
