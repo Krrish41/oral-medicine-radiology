@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17 and 18 (with DMR Chapter 21).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22).
 """
 
 CHAPTERS = [
@@ -537,6 +537,33 @@ CHAPTERS = [
 | **Arrested caries** | Eburnation of dentin | Occlusal surfaces; sclerotic line (TOM p520) |
 | **Cervical burnout** | Triangular, all teeth | Neck has only dentin (TOM p521; DMR p428) |
 | **Fluoride** | Rinse: caution under 4 years | Water fluoridation most effective (TOM p523) |"""
+            },
+            {
+                "title": "25. Oral Medicine Chapter 21: Gingival and Periodontal Diseases (with DMR Chapter 22)",
+                "content": """| Item | Value | Highest-Yield Note |
+|---|---|---|
+| **Periodontal ligament** | 0.25 to 0.40 mm | Transseptal, crest, horizontal, oblique, apical, interradicular (TOM p562) |
+| **Crest to CEJ** | 1-1.5 mm; 2-3 mm on DMR p437 | Only reliable sign of health (TOM p563; DMR p436-437) |
+| **Extent; severity** | 30 percent of sites; 1-2, 3-4, 5 mm or more | 1999 workshop (TOM p563) |
+| **Hereditary fibromatosis** | Autosomal dominant | Hypertrichosis, epilepsy, mental retardation (TOM p563-564) |
+| **Stages of gingivitis** | 2-4, 4-7, 14-21 days | Stage IV reaches bone (TOM p566) |
+| **Plasma cell gingivitis** | Allergic | Attached gingiva, bright red (TOM p568) |
+| **Gingival abscess** | Fluctuant in 24-48 hours | Foreign body; margin or papilla (TOM p568) |
+| **Dilantin** | From two weeks | Test-tube pegs; valproate (TOM p570-571) |
+| **Nifedipine; cyclosporine** | 20 percent; tacrolimus | Same picture as dilantin (TOM p570-571) |
+| **Pregnancy tumor** | After 3rd month | Scale in 2nd trimester; subsides 1 month postpartum (TOM p572) |
+| **NUG** | 16-30 years | Fusospirochetes; metronidazole 400 mg 8 hourly, 7 days (TOM p573-574) |
+| **Herpetic gingivostomatitis** | Vesicles rupture in 24 hours | Heals in 10-14 days (TOM p574-575) |
+| **Miller's classes** | I, II complete; III, IV partial or none | Interdental loss decides (TOM p576) |
+| **Carcinoma of gingiva** | Under 3 cm: 80 percent cured | Permeated, moth-eaten, pressure (TOM p577-578) |
+| **Periodontal abscess** | Pocket 5 to 8 mm | Extract if denuded beyond the apical third (TOM p579-580) |
+| **Chronic periodontitis** | Smoking risk 2.5-7.0 | Floating teeth when severe (TOM p580-581) |
+| **Aggressive periodontitis** | Tetracycline 250 mg four times daily, 1 week | First molars and incisors; familial (TOM p583-584) |
+| **Papillon-Lefevre syndrome** | Teeth lost by 5 and 20 years | Palms and soles, bone, dura (TOM p585; DMR p447) |
+| **Occlusal trauma** | Hourglass space | Hypercementosis, root fracture (DMR p446) |
+| **Films** | 80 kVp or more | OPG underestimates minor, overestimates major loss (DMR p436) |
+| **Before loss shows** | 6 to 8 months | Bone loss does not show activity (DMR p439) |
+| **Osseous defects** | Crater seen at 1 mm | Three wall, two wall, one wall hemiseptum (TOM p587; DMR p441-444) |"""
             }
         ]
     }

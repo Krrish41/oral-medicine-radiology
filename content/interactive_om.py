@@ -984,3 +984,58 @@ PAIRS.extend([
     {"id": "comp_m18_acute_chronic", "title": "Acute versus Chronic Caries (TOM p520)", "table": [["Acute caries", "Small opening, constant pain, young adults", "Early pulp involvement"], ["Chronic caries", "Large opening, brown dentin, little pain", "Late pulp involvement"]]},
     {"id": "comp_m18_occ_buccal", "title": "Occlusal versus Buccal Caries on the Film (DMR p425)", "table": [["Occlusal caries", "Extensive, poorly defined", "Under the DEJ"], ["Buccal caries", "Small, round, sharp border", "Ring of sound enamel"]]},
 ])
+
+# ---- TOM Chapter 21 with DMR Chapter 22 (gingival and periodontal diseases)
+PRESETS.update({
+    "om_m21_gingivitis": {"title": "Stages of Gingivitis (TOM p566)", "types": [
+        {"name": "Stage I, initial", "badge": "2-4 days", "hemodynamics": "Capillaries dilate", "summary": "No clinical signs."},
+        {"name": "Stage II, early", "badge": "4-7 days", "hemodynamics": "Capillaries proliferate", "summary": "Erythema; bleeding on probing may appear."},
+        {"name": "Stage III, established", "badge": "14-21 days", "hemodynamics": "Congestion, sluggish flow", "summary": "Moderate to severe inflammation."},
+        {"name": "Stage IV, advanced", "badge": "Bone", "hemodynamics": "Extends into alveolar bone", "summary": "Phase of periodontal destruction."},
+    ]},
+    "om_m21_drug_enlargement": {"title": "Drugs That Enlarge the Gingiva (TOM p570-571)", "types": [
+        {"name": "Dilantin sodium", "badge": "Anticonvulsant", "hemodynamics": "From two weeks | Anterior", "summary": "Bead like, then warty; replace with sodium valproate."},
+        {"name": "Cyclosporine", "badge": "Immunosuppressive", "hemodynamics": "Papillae first | Pink", "summary": "Transplant patients; replace with tacrolimus."},
+        {"name": "Nifedipine", "badge": "Calcium channel blocker", "hemodynamics": "20 percent", "summary": "Same picture as dilantin; use another antihypertensive."},
+    ]},
+    "om_m21_nug": {"title": "Membranes Compared (Table 21.4, TOM p575)", "types": [
+        {"name": "ANUG", "badge": "Peels easily", "hemodynamics": "Marginal gingiva | Painful", "summary": "Fusospirochetes; serology normal."},
+        {"name": "Diphtheria", "badge": "Difficult to remove", "hemodynamics": "Throat, fauces, tonsil", "summary": "Corynebacterium diphtheriae; contagious."},
+        {"name": "Secondary syphilis", "badge": "Not detachable", "hemodynamics": "Any oral site | Minimal pain", "summary": "Treponema pallidum; serology abnormal."},
+    ]},
+    "om_m21_recession_trauma": {"title": "Miller's Classes of Recession (TOM p576)", "types": [
+        {"name": "Class I", "badge": "Complete coverage", "hemodynamics": "Short of the junction", "summary": "No interdental loss."},
+        {"name": "Class II", "badge": "Complete coverage", "hemodynamics": "To or beyond the junction", "summary": "No interdental loss."},
+        {"name": "Class III", "badge": "Partial or none", "hemodynamics": "Interdental loss or malposition", "summary": "Bone and/or soft tissue lost between the teeth."},
+        {"name": "Class IV", "badge": "Partial or none", "hemodynamics": "Severe interdental loss", "summary": "Severe loss and/or severe malposition."},
+    ]},
+    "om_m21_pocket": {"title": "Types of Pocket (TOM p578-579)", "types": [
+        {"name": "Gingival", "badge": "False", "hemodynamics": "Gingiva enlarged", "summary": "Supporting tissue is intact."},
+        {"name": "Suprabony", "badge": "True", "hemodynamics": "Base coronal to bone", "summary": "Also supracrestal or supra-alveolar."},
+        {"name": "Infrabony", "badge": "True", "hemodynamics": "Base apical to bone", "summary": "Also intrabony, subcrestal or intra-alveolar."},
+    ]},
+    "om_m21_bone_loss_patterns": {"title": "Osseous Defects (TOM p587; DMR p441-444)", "types": [
+        {"name": "Interproximal crater", "badge": "Commonest", "hemodynamics": "Buccal and lingual walls", "summary": "Trough in the septal crest, visible at 1 mm or more."},
+        {"name": "Proximal intrabony", "badge": "Three walls", "hemodynamics": "V-shaped beside the root", "summary": "Hemiseptum with both cortical plates."},
+        {"name": "Two walled", "badge": "Two walls", "hemodynamics": "One plate and the hemiseptum", "summary": "Hard to tell from the intrabony defect."},
+        {"name": "Hemiseptum", "badge": "One wall", "hemodynamics": "Better demarcated", "summary": "Part of the septum left on the adjacent tooth."},
+        {"name": "Furcation", "badge": "Multirooted", "hemodynamics": "Widened space first", "summary": "Triangular shadow in maxillary molars."},
+    ]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m21_fibromatosis", "title": "Pale Pebbled Gums Over the Teeth", "clue": "Child with firm, pale, pebbled gingiva covering the crowns, hypertrichosis and epilepsy; the gingiva does not bleed.", "diagnosis": "Hereditary gingival fibromatosis.", "viva_pearl": "Mostly autosomal dominant; recurrence after surgery is common (TOM p563-565)."},
+    {"id": "spot_m21_nug", "title": "Punched Out Papillae", "clue": "Stressed smoker of 22 years with sudden painful gums, metallic taste, fetid odor and a gray slough on blunted papillae.", "diagnosis": "Necrotizing ulcerative gingivitis.", "viva_pearl": "Fusiform bacilli and spirochetes (TOM p573)."},
+    {"id": "spot_m21_pregnancy", "title": "Mushroom Between the Teeth", "clue": "Woman in the fifth month of pregnancy with a flattened magenta mass from the interproximal gingiva that bleeds easily.", "diagnosis": "Pregnancy tumor.", "viva_pearl": "Usually subsides one month postpartum (TOM p572)."},
+    {"id": "spot_m21_plasma", "title": "Bright Red Attached Gingiva", "clue": "Young woman with a burning mouth and angular cheilitis after changing her chewing gum; whole attached gingiva is red and granular.", "diagnosis": "Plasma cell gingivitis.", "viva_pearl": "Allergic; stop the allergen (TOM p568)."},
+    {"id": "spot_m21_papillon", "title": "Rough Palms, No Milk Teeth", "clue": "Child of five who has lost the primary teeth and has scaly palms and soles.", "diagnosis": "Papillon-Lefevre syndrome.", "viva_pearl": "Look for calcification of the dura (TOM p585)."},
+    {"id": "spot_m21_lap", "title": "Mirror-image Molar Defects", "clue": "Boy of 14 with little plaque; saucer-shaped vertical bone loss at all first molars and a gap between the incisors.", "diagnosis": "Localized aggressive periodontitis.", "viva_pearl": "Strong left-right symmetry (DMR p445)."},
+    {"id": "spot_m21_lch", "title": "Scoop at the Midroot", "clue": "Radiolucent scoops centered on the middle of the roots while the alveolar crest is intact.", "diagnosis": "Langerhans' cell histiocytosis.", "viva_pearl": "Periodontitis begins at the crest instead (DMR p439, p447)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m21_anug_herpes", "title": "ANUG versus Herpetic Gingivostomatitis (TOM p574)", "table": [["ANUG", "Punched out papilla, slough; rare in children", "Debridement, peroxide, metronidazole"], ["Herpetic gingivostomatitis", "Vesicles and round ulcers; mostly children", "Plaque removal; acyclovir if severe"]]},
+    {"id": "comp_m21_chronic_aggr", "title": "Chronic versus Aggressive Periodontitis (TOM p580-583)", "table": [["Chronic", "Adults, slow, plaque driven", "Scaling, flap surgery"], ["Aggressive", "Under 30, rapid, familial, little plaque", "Scaling with tetracycline"]]},
+    {"id": "comp_m21_perio_ca", "title": "Periodontitis versus Carcinoma of the Gingiva (TOM p577)", "table": [["Periodontitis", "Smooth sclerotic margin, no fragments", "Usually generalized"], ["Carcinoma", "Ill-defined, bony fragments, no sclerosis", "Localized; biopsy"]]},
+    {"id": "comp_m21_abscess", "title": "Gingival versus Periodontal Abscess (TOM p568, p579)", "table": [["Gingival abscess", "Foreign body; margin or papilla", "Incise and rinse"], ["Periodontal abscess", "Occluded pocket of 5 to 8 mm", "Drain; debride or extract"]]},
+])

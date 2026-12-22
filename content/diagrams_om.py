@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, analogies and flashcards for Part A (Oral Medicine, TOM Reference).
 Merged into the registries of diagrams_data.py. Zero textbook images, radiographs or Unicode emojis.
-Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27), 14, 15, 16 (with DMR Reference Chapter 24), 17 and 18 (with DMR Reference Chapter 21).
+Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27), 14, 15, 16 (with DMR Reference Chapter 24), 17, 18 (with DMR Reference Chapter 21) and 21 (with DMR Reference Chapter 22).
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -5680,4 +5680,480 @@ FLASHCARDS.update({
     "om_m18_arrested_other": [{"q": "Define arrested caries.", "a": "Caries that becomes static or stationary with no tendency for further progression (TOM p520)."}, {"q": "On which surfaces does arrested caries occur?", "a": "Exclusively occlusal surfaces (TOM p520)."}, {"q": "What is pre-eruptive caries?", "a": "A defect on the crown of a developing permanent tooth without infection of the primary tooth (TOM p520; DMR p427)."}, {"q": "Its cause?", "a": "Metabolic disturbances or trauma (TOM p520)."}, {"q": "Who gets acute caries?", "a": "Young adults most commonly (TOM p520)."}],
     "om_m18_radiographic_dd_burnout": [{"q": "Define cervical burnout.", "a": "An artefactual radiolucency created by tooth anatomy and variable penetration of the beam (DMR p428)."}, {"q": "What bounds burnout above and below?", "a": "Enamel cap or restoration above, alveolar bone level below (TOM p521; DMR p428)."}, {"q": "What makes burnout more obvious?", "a": "Increased exposure and metallic restorations (DMR p429)."}, {"q": "How is a non-opaque filling recognized?", "a": "By its sharp, prepared margins (TOM p520; DMR p427)."}, {"q": "How does hypoplasia appear?", "a": "Several small dark spots across the tooth (TOM p521; DMR p428)."}],
     "om_m18_control": [{"q": "What is the first step in caries control?", "a": "Treat all active lesions by excavation and restoration (TOM p522)."}, {"q": "What does floss reach that a brush cannot?", "a": "Plaque gingival to the contact areas on proximal surfaces (TOM p522)."}, {"q": "Most effective public measure?", "a": "Communal water fluoridation (TOM p523)."}, {"q": "How long are fluoride supplements given?", "a": "From shortly after birth to eruption of the second permanent molars (TOM p523)."}, {"q": "How does urea act?", "a": "Urease releases ammonia, which neutralizes acid (TOM p523)."}],
+})
+
+
+# ---------------------------------------------------------------- TOM Chapter 21 (gingival and periodontal diseases, with DMR Chapter 22)
+
+_INF, _BON, _PUS = "#dc2626", "#64748b", "#fde047"
+
+
+def _perio21(cx, cy, bl=4, br=4, gl=-22, gr=-22, gum=_GUM, over="", tooth="#e2e8f0"):
+    """Single tooth in section. bl, br: bone crest; gl, gr: gingival margin, all relative to cy."""
+    s = ""
+    for k, b, g in ((-1, bl, gl), (1, br, gr)):
+        i = max(11, 24 - 13.4 * (b + 14) / 64)
+        s += _path(f"M{cx + k * 10} {cy + 62} L{cx + k * 21} {cy + g} Q{cx + k * 40} {cy + g - 2} {cx + k * 54} {cy + g + 30} L{cx + k * 56} {cy + 62} Z", "#be185d", 1, gum)
+        s += _path(f"M{cx + k * 10} {cy + 62} L{cx + k * i:.0f} {cy + b} L{cx + k * 40} {cy + b} L{cx + k * 46} {cy + 62} Z", "#cbd5e1", 1, _BON)
+    return s + _tooth(cx, cy - 14, 64, col=tooth, s=1.9) + over
+
+
+def _molar21(x, y, col="#e2e8f0"):
+    return _path(f"M{x - 20} {y} Q{x - 27} {y - 30} {x - 12} {y - 30} L{x} {y - 24} L{x + 12} {y - 30} Q{x + 27} {y - 30} {x + 20} {y} L{x + 16} {y + 44} Q{x + 12} {y + 51} {x + 8} {y + 44} L{x} {y + 14} L{x - 8} {y + 44} Q{x - 12} {y + 51} {x - 16} {y + 44} Z", "#94a3b8", 1, col)
+
+
+def _film21(cx, cy, pts, over="", w=84, under=""):
+    """Film-like view: bone below the crest line through pts (relative x, y), two molars in front."""
+    d = " L".join(f"{cx + a} {cy + b}" for a, b in pts)
+    return f'<rect x="{cx - w}" y="{cy - 62}" width="{2 * w}" height="124" rx="6" fill="#020617"/>' + _path(f"M{cx - w} {cy + 60} L{d} L{cx + w} {cy + 60} Z", "#cbd5e1", 1.5, _BON) + under + _molar21(cx - 40, cy - 12) + _molar21(cx + 40, cy - 12) + over
+
+
+def _gum21(cx, cy, rise=0, gum=_GUM, n=4, tw=40, over=""):
+    """Teeth with the gingiva raised over the crowns by 'rise'."""
+    x0 = cx - n * tw / 2
+    s = "".join(f'<rect x="{x0 + i * tw + 2:.0f}" y="{cy - 50}" width="{tw - 4}" height="70" rx="9" fill="#f1f5f9" stroke="#64748b"/>' for i in range(n))
+    return s + _path(_scallop(cx, cy - rise, n, tw) + f"V{cy + 54} H{x0:.0f} Z", "#be185d", 1, gum) + over
+
+
+def _svg_m21_normal():
+    def gin(cx, cy):
+        s = _perio21(cx - 26, cy)
+        for y, a, x in [(-22, "free gingiva", 14), (0, "attached gingiva", 26), (26, "alveolar mucosa", 30), (48, "alveolar bone", 8)]:
+            s += _line(cx + x - 6, cy + y, cx + 34, cy + y) + _t(cx + 36, cy + y + 4, a, _YEL, 8.5, "start")
+        return s
+
+    def fib(cx, cy):
+        s = _bone(cx - 84, cy + 2, 56, 62) + _bone(cx + 28, cy + 2, 56, 62) + _tooth(cx, cy - 14, 58, s=1.9)
+        for k in (-1, 1):
+            for a, b, c, e, col in [(17, -6, 34, 6, "#f472b6"), (17, 8, 29, 8, "#38bdf8"), (13, 28, 29, 16, "#fbbf24"), (10, 40, 29, 28, "#fbbf24"), (5, 48, 18, 60, "#a78bfa")]:
+                s += _path(f"M{cx + k * a} {cy + b} L{cx + k * c} {cy + e}", col, 2.5)
+        return s + _t(cx - 56, cy - 14, "crest", "#f472b6", 9.5) + _t(cx + 58, cy - 8, "horizontal", "#38bdf8", 9.5) + _t(cx + 57, cy + 28, "oblique", _YEL, 9.5) + _t(cx - 56, cy + 56, "apical", "#ddd6fe", 9.5)
+
+    def fre(cx, cy):
+        s = ""
+        for i, (y, a) in enumerate([(30, "I"), (14, "II"), (-3, "III"), (-22, "IV")]):
+            x = cx - 63 + i * 42
+            s += f'<rect x="{x - 19}" y="{cy - 40}" width="17" height="40" rx="5" fill="#f1f5f9"/><rect x="{x + 2}" y="{cy - 40}" width="17" height="40" rx="5" fill="#f1f5f9"/>' + _path(f"M{x - 20} {cy + 60} V{cy - 6} Q{x - 10} {cy + 6} {x} {cy - 14} Q{x + 10} {cy + 6} {x + 20} {cy - 6} V{cy + 60} Z", "#be185d", 1, _GUM)
+            s += _path(f"M{x - 20} {cy + 34} H{x + 20}", "#9d174d", 1, dash="3,3") + _path(f"M{x - 5} {cy + 60} L{x} {cy + y} L{x + 5} {cy + 60} Z", "#7f1d1d", 1, "#b91c1c") + _t(x, cy - 48, a, _YEL, 11)
+        return s
+    return _m12("NORMAL PERIODONTIUM (TOM p561-563)",
+                [("GINGIVA AND BONE", gin, ["Pale coral pink, firm, stippled; child: redder, not stippled"]), ("PRINCIPAL FIBERS", fib, ["Also transseptal and, in furcated teeth, interradicular"]), ("FRENUM TYPES I TO IV", fre, ["Junction; attached gingiva; papilla; across the papilla"])],
+                [("Ligament 0.25-0.40 mm", "#38bdf8"), ("Epithelial attachment 0.2 cm", "#f472b6"), ("Crest 1-1.5 mm from the CEJ", "#fbbf24")],
+                [("Col: concavity below the contact, lined by remnants of the enamel organs", _WHT), ("Lymph: anterior lower gingiva to submental nodes, the rest to submandibular nodes", _YEL)])
+
+
+def _svg_m21_class():
+    p = _open14(500, "CLASSIFICATION OF PERIODONTAL DISEASES AND CONDITIONS, 1999 (TOM p563)")
+    data = [("1. GINGIVAL DISEASES", "Plaque-induced; non-plaque-induced", "#f472b6"), ("2. CHRONIC PERIODONTITIS", "Localized; generalized", "#38bdf8"), ("3. AGGRESSIVE PERIODONTITIS", "Localized; generalized", "#ef4444"), ("4. SYSTEMIC DISEASE", "Periodontitis as a manifestation", "#a78bfa"),
+            ("5. NECROTIZING", "NUG; NUP", "#94a3b8"), ("6. ABSCESSES", "Gingival; periodontal; pericoronal", "#fde047"), ("7. ENDODONTIC LESION", "Endo-perio; perio-endo; combined", "#f59e0b"), ("8. DEFORMITIES", "Tooth-related; mucogingival; occlusal trauma", "#10b981")]
+    for i, (a, b, c) in enumerate(data):
+        x, y = 24 + (i % 4) * 215, 50 + (i // 4) * 104
+        p.append(f'<rect x="{x}" y="{y}" width="207" height="92" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(x + 103, y + 28, a, c, 11, weight="700") + _wrap(x + 103, y + 52, [b], 32, 10.5))
+    p.append(_t(230, 288, "SEVERITY: CLINICAL ATTACHMENT LOSS", _TITLE, 12, weight="700") + _t(670, 288, "EXTENT: SITES INVOLVED", _TITLE, 12, weight="700"))
+    for i, (a, b, w, c) in enumerate([("Slight", "1-2 mm", 60, "#10b981"), ("Moderate", "3-4 mm", 130, "#f59e0b"), ("Severe", "5 mm or more", 210, "#ef4444")]):
+        y = 304 + i * 34
+        p.append(_t(100, y + 17, a, _WHT, 11, "end") + f'<rect x="110" y="{y}" width="{w}" height="24" rx="4" fill="{c}"/>' + _t(118 + w, y + 17, b, _WHT, 11, "start"))
+    p.append(f'<rect x="490" y="312" width="108" height="34" fill="#38bdf8"/><rect x="598" y="312" width="252" height="34" fill="#1d4ed8"/>' + _t(544, 334, "Localized", "#0f172a", 11) + _t(724, 334, "Generalized", _WHT, 11) + _line(598, 304, 598, 360) + _t(598, 378, "30 percent", _YEL, 11))
+    p.append(_t(450, 440, "Gingivitis has no attachment loss, or a stable one; periodontitis has clinically detectable loss", _YEL, 11) + _t(450, 466, "DMR p438: acute and chronic gingivitis; acute, chronic and early onset periodontitis; systemic conditions", _WHT, 11))
+    return "".join(p) + '</svg>'
+
+
+def _svg_m21_fibro():
+    def mouth(cx, cy):
+        s = _gum21(cx, cy, 30, "#fbcfe8")
+        return s + _dots([(cx - 70 + (i * 23) % 142, cy - 12 + (i * 17) % 60) for i in range(26)], 3, "#f9a8d4")
+
+    def his(cx, cy):
+        s = f'<rect x="{cx - 86}" y="{cy - 60}" width="172" height="122" fill="#fce7f3"/>' + _path(f"M{cx - 86} {cy - 60} H{cx + 86} V{cy - 30} " + " ".join(f"L{cx + 74 - i * 24} {cy - 30} L{cx + 70 - i * 24} {cy + 12} L{cx + 64 - i * 24} {cy - 30}" for i in range(6)) + f" H{cx - 86} Z", "#9d174d", 1, "#c084a8")
+        return s + "".join(_path(f"M{cx - 82} {cy + 26 + i * 10} q22 -9 42 0 t42 0 t42 0 t38 0", "#be185d", 2.5) for i in range(4))
+
+    def syn(cx, cy):
+        return "".join(_box(cx - 80, cy - 60 + i * 42, 160, 32, a, c, 11.5) for i, (a, c) in enumerate([("Hypertrichosis", "#a78bfa"), ("Epilepsy", "#f59e0b"), ("Mental retardation", "#38bdf8")]))
+    return _m12("HEREDITARY GINGIVAL FIBROMATOSIS (TOM p563-565)",
+                [("PEBBLED, PALE, FIRM", mouth, ["Covers the crowns and may prevent eruption; no pain or bleeding"]), ("HISTOLOGY", his, ["Long rete pegs over dense, coarse collagen; few cells or vessels"]), ("COMMONEST SYNDROME", syn, ["Also hearing loss, growth retardation, limb abnormalities"])],
+                [("Autosomal dominant", "#3b82f6"), ("Not related to plaque control", "#f59e0b"), ("At birth or tooth eruption", "#10b981")],
+                [("Synonyms: elephantiasis gingivae, congenital macrogingivae", _WHT), ("Surgery exposes the teeth but recurrence is common; extraction gives dramatic improvement", _YEL)])
+
+
+def _svg_m21_gingivitis():
+    def st(gum, g, b, dots):
+        def f(cx, cy):
+            o = "".join(_path(f"M{cx + k * 28} {cy - 6 + i * 9} q{k * 5} -5 {k * 12} 0", "#7f1d1d", 1 + dots * 0.7) for k in (-1, 1) for i in range(dots))
+            return _perio21(cx, cy, b, b, g, g, gum) + o
+        return f
+    return _m12("STAGES OF GINGIVITIS AND THE AGE OF PLAQUE (TOM p566)",
+                [("I: 2-4 DAYS", st("#f9a8d4", -22, 14, 1), ["Dilated capillaries; no clinical sign"]), ("II: 4-7 DAYS", st("#fb7185", -24, 14, 1), ["Erythema; bleeding on probing"]), ("III: 14-21 DAYS", st("#e11d48", -30, 14, 2), ["Engorged vessels, sluggish flow"]), ("IV: ADVANCED", st("#9f1239", -20, 32, 2), ["Bone involved: periodontal destruction"])],
+                [("First signs: more fluid, bleeding", "#ef4444"), ("Color starts in the papilla", "#f472b6"), ("Reversible", "#10b981")],
+                [("Collagenase, hyaluronidase, protease and endotoxin open the spaces of the junctional epithelium", _WHT), ("Chlorhexidine 0.2 percent for 2 weeks; follow-up every 6 months", _GRN)])
+
+
+def _svg_m21_systemic():
+    def pl(cx, cy):
+        return _gum(cx, cy, margin="#dc2626")
+
+    def pc(cx, cy):
+        return _gum(cx, cy, gum="#ef2b2b") + _dots([(cx - 70 + (i * 29) % 142, cy + 18 + (i * 13) % 30) for i in range(20)], 2, "#fecaca")
+
+    def lst(cx, cy):
+        s = ""
+        for i, (a, b) in enumerate([("Puberty", "sex hormones"), ("Pregnancy", "2nd trimester"), ("Diabetes", "type I, children"), ("Leukemia", "acute myeloid"), ("Neutropenia", "14-36 day cycle"), ("Scurvy", "vitamin C")]):
+            s += _t(cx - 90, cy - 50 + i * 21, a, _YEL, 11, "start") + _t(cx + 90, cy - 50 + i * 21, b, _WHT, 10.5, "end")
+        return s
+    return _m12("MODIFIED GINGIVITIS AND PLASMA CELL GINGIVITIS (TOM p566-568)",
+                [("PLAQUE GINGIVITIS", pl, ["Begins at the papilla and margin"]), ("PLASMA CELL GINGIVITIS", pc, ["Whole free and attached gingiva bright red, granular, friable"]), ("SYSTEMIC FACTORS", lst, ["They exaggerate the response to plaque"])],
+                [("Allergen: gum, dentifrice, diet", "#f59e0b"), ("Burning mouth, angular cheilitis", "#ef4444"), ("Stop the allergen", "#10b981")],
+                [("Local factors: enamel pearl, cemental tear, subgingival margin, root fracture, deep bite, palatogingival groove", _WHT), ("Ovulation: gingival fluid rises by 20 percent in 75 percent of women", _YEL)])
+
+
+def _svg_m21_enlarge():
+    def ab(cx, cy):
+        s = _gum(cx, cy) + _dome(cx + 2, cy + 34, 24, 44, "#e11d48", "#fecdd3") + _oval(cx + 2, cy + 4, 6, 5, _PUS, "#b45309", 1)
+        return s + _path(f"M{cx + 30} {cy - 34} L{cx + 10} {cy + 18}", "#38bdf8", 3) + _t(cx + 58, cy - 54, "bristle", "#bae6fd", 10)
+
+    def life(cx, cy):
+        s = _gum(cx, cy)
+        return s + "".join(_path(f"M{cx - 78 + i * 40} {cy - 2} Q{cx - 60 + i * 40} {cy + 24} {cx - 42 + i * 40} {cy - 2}", "#be123c", 13) + _path(f"M{cx - 76 + i * 40} {cy - 4} Q{cx - 60 + i * 40} {cy + 19} {cx - 44 + i * 40} {cy - 4}", "#fb7185", 2) for i in range(4))
+
+    def mass(cx, cy):
+        return _gum(cx, cy) + _path(f"M{cx - 5} {cy + 4} Q{cx - 34} {cy - 2} {cx - 28} {cy - 26} Q{cx} {cy - 46} {cx + 28} {cy - 26} Q{cx + 34} {cy - 2} {cx + 5} {cy + 4} Z", "#fecdd3", 1.2, "#be123c")
+    return _m12("INFLAMMATORY GINGIVAL ENLARGEMENT (TOM p568-570)",
+                [("GINGIVAL ABSCESS", ab, ["Foreign body; red and shiny, fluctuant in 24 to 48 hours"]), ("LIFE PRESERVER BULGE", life, ["Chronic type: soft, deep red, painless, bleeds easily"]), ("DISCRETE MASS", mass, ["Sessile or pedunculated; may shrink and flare"])],
+                [("Inflammatory", "#ef4444"), ("Drug induced", "#a78bfa"), ("Combined", "#f59e0b"), ("Systemic disease", "#38bdf8"), ("Neoplastic", "#94a3b8")],
+                [("Mouth breathing: anterior gingiva. Abscess: incise, drain, rinse every 2 hours", _WHT), ("Residual enlargement: gingivoplasty, gingivectomy or flap surgery", _GRN)])
+
+
+def _svg_m21_drug():
+    P = "#fda4c4"
+
+    def bead(cx, cy):
+        return _gum(cx, cy) + "".join(_oval(cx + a, cy - 4, 10, 12, P, "#be185d", 1.2) for a in (-40, 0))
+
+    def lob(cx, cy):
+        s = _gum21(cx, cy, 14)
+        s += "".join(_oval(cx + a, cy - 14, 17, 22, P, "#be185d", 1.2) for a in (-80, -40, 0, 40, 80))
+        return s + _dots([(cx - 84 + (i * 19) % 170, cy - 26 + (i * 11) % 30) for i in range(30)], 1.4, "#be185d")
+
+    def peg(cx, cy):
+        s = f'<rect x="{cx - 86}" y="{cy - 60}" width="172" height="122" fill="#fce7f3"/><rect x="{cx - 86}" y="{cy - 60}" width="172" height="30" fill="#c084a8"/><rect x="{cx - 86}" y="{cy - 60}" width="172" height="5" fill="#fef3c7"/>'
+        return s + "".join(_path(f"M{cx - 76 + i * 25} {cy - 32} V{cy + (34 if i % 2 else 50)}", "#c084a8", 9) + _oval(cx - 76 + i * 25, cy + (34 if i % 2 else 50), 4.5, 5, "#c084a8", "none", 0) for i in range(7))
+    return _m12("DRUG-INFLUENCED GINGIVAL ENLARGEMENT (TOM p570-571)",
+                [("BEAD LIKE START", bead, ["One or two papillae; dilantin from two weeks"]), ("LOBULES AND CLEFTS", lob, ["Pink, firm, pebbled or warty; little bleeding"]), ("TEST-TUBE RETE PEGS", peg, ["Thick epithelium, thin keratin, few mitoses"])],
+                [("Dilantin to sodium valproate", "#a78bfa"), ("Cyclosporine to tacrolimus", "#38bdf8"), ("Nifedipine to another antihypertensive", "#f59e0b")],
+                [("Nifedipine: 20 percent of cases. Worst site: anterior region", _WHT), ("Plaque does not seem to start it; hygiene limits it but cannot reverse it alone", _YEL)])
+
+
+def _svg_m21_hormone():
+    def mush(cx, cy):
+        s = _gum(cx, cy) + _path(f"M{cx - 5} {cy + 8} Q{cx - 8} {cy - 4} {cx - 34} {cy - 8} Q{cx - 42} {cy - 34} {cx} {cy - 34} Q{cx + 42} {cy - 34} {cx + 34} {cy - 8} Q{cx + 8} {cy - 4} {cx + 5} {cy + 8} Z", "#fecdd3", 1.2, "#a21caf")
+        return s + _dots([(cx - 24 + (i * 13) % 50, cy - 28 + (i * 7) % 18) for i in range(14)], 1.6, "#7f1d1d")
+
+    def bulb(cx, cy):
+        return _gum(cx, cy) + "".join(_oval(cx + a, cy - 6, 13, 17, "#fb7185", "#be123c", 1.2) for a in (-40, 0, 40))
+
+    def line(cx, cy):
+        s = _line(cx - 84, cy, cx + 84, cy)
+        for x, a, b, c in [(-66, "3rd month", "tumor appears", "#ef4444"), (-6, "2nd trimester", "scaling", "#38bdf8"), (58, "1 month after", "subsides", "#10b981")]:
+            up = x == -6
+            s += _oval(cx + x, cy, 7, 7, c) + _t(cx + x, cy + (-32 if up else 26), a, _WHT, 10) + _t(cx + x, cy + (-18 if up else 40), b, c, 10)
+        return s
+    return _m12("PREGNANCY AND PUBERTY ENLARGEMENT (TOM p571-573)",
+                [("PREGNANCY TUMOR", mush, ["Mushroom like, flattened by tongue and cheek; pinpoint dots"]), ("PUBERTY", bulb, ["Bulbous papillae, often on the facial side only"]), ("PREGNANCY CALENDAR", line, ["Excise only what remains after delivery"])],
+                [("Reaction to local irritants", "#f59e0b"), ("Bright red or magenta", "#e879f9"), ("Chlorhexidine 0.2 %, 2 weeks", "#10b981")],
+                [("Histology: engorged capillaries lined by cuboidal endothelial cells", _WHT), ("Puberty enlargement shrinks later, but only after irritants are removed", _YEL)])
+
+
+def _svg_m21_nug():
+    def st(k):
+        def f(cx, cy):
+            s = _gum(cx, cy)
+            if k >= 3:
+                s += _path(f"M{cx - 80} {cy + 2} Q{cx} {cy + 60} {cx + 80} {cy + 2} L{cx + 80} {cy - 8} H{cx - 80} Z", "#dc2626", 1.5, "#cbd5e1")
+                s += "".join(f'<rect x="{cx - 78 + i * 40}" y="{cy - 46}" width="36" height="{66 if k == 4 else 58}" rx="9" fill="#f1f5f9" stroke="#64748b"/>' for i in range(4))
+            if k == 4:
+                s += _path(f"M{cx - 60} {cy + 34} Q{cx} {cy + 16} {cx + 60} {cy + 34} Q{cx} {cy + 48} {cx - 60} {cy + 34} Z", "#a16207", 1.2, "#fef3c7") + _t(cx, cy + 36, "bone", "#451a03", 10)
+            if k == 2:
+                s += _path(_scallop(cx, cy + 4), "#dc2626", 13) + _path(_scallop(cx, cy + 2), "#cbd5e1", 8)
+            if k <= 2:
+                s += "".join(_path(f"M{cx - 40 + i * 40 - 12} {cy + 9} Q{cx - 40 + i * 40} {cy + 22} {cx - 40 + i * 40 + 12} {cy + 9} L{cx - 40 + i * 40} {cy - 8} Z", "#dc2626", 2, "#cbd5e1") for i in range(3))
+            return s
+        return f
+    return _m12("NECROTIZING ULCERATIVE GINGIVITIS: STAGES I TO IV (TOM p573-574)",
+                [("STAGE I", st(1), ["Tips of the papillae; bleeds on probing"]), ("STAGE II", st(2), ["Marginal gingiva, punched out"]), ("STAGE III", st(3), ["Attached gingiva as well"]), ("STAGE IV", st(4), ["Bone is denuded"])],
+                [("Fusiform bacilli + spirochetes", "#a78bfa"), ("16 to 30 years", "#38bdf8"), ("Metallic taste, fetid odor", "#f59e0b"), ("Stress, smoking, AIDS", "#ef4444")],
+                [("Slough: ANUG peels easily, diphtheria with difficulty, syphilis not at all", _YEL), ("3 percent peroxide with warm water 2 hourly; penicillin or erythromycin with metronidazole 400 mg 8 hourly, 7 days", _GRN)])
+
+
+def _svg_m21_nonplaque():
+    def ulc(xs):
+        def f(cx, cy):
+            return _gum(cx, cy) + "".join(_oval(cx + a, cy + b, r + 3, r + 2, "#dc2626", "none", 0) + _oval(cx + a, cy + b, r, r - 1, "#fef9c3", "none", 0) for a, b, r in xs)
+        return f
+
+    def lge(cx, cy):
+        return _gum(cx, cy, margin="#ef1414")
+    z = ulc([(14, 26, 5), (28, 34, 6), (40, 22, 5), (54, 32, 6), (68, 22, 5), (22, 44, 4)])
+
+    def zos(cx, cy):
+        return z(cx, cy) + _path(f"M{cx} {cy - 58} V{cy + 58}", "#fbbf24", 1.5, dash="5,4") + _t(cx, cy + 66, "midline", _YEL, 9.5)
+    return _m12("NON-PLAQUE-INDUCED GINGIVAL DISEASES (TOM p574-576)",
+                [("HERPES SIMPLEX", ulc([(-64, 24, 5), (-44, 40, 4), (-20, 22, 6), (4, 38, 5), (24, 22, 4), (46, 36, 6), (66, 22, 4)]), ["Vesicles rupture in 24 hours; red halo; heals in 10-14 days"]), ("HERPES ZOSTER", zos, ["Unilateral with severe pain; heals in 1 to 2 weeks"]), ("LINEAR GINGIVAL ERYTHEMA", lge, ["Free gingiva only; plaque control does not cure it"])],
+                [("Candida: red, granular attached gingiva", "#f472b6"), ("Histoplasmosis may look malignant", "#a78bfa"), ("Allergy: type IV more than type I", "#f59e0b")],
+                [("Desquamative gingivitis: lichen planus, pemphigoid, pemphigus, erythema multiforme, lupus", _WHT), ("Leukemia: swelling, ulcers, petechiae and spontaneous bleeding from thrombocytopenia", _YEL)])
+
+
+def _svg_m21_recession():
+    def cl(depth, loss):
+        def f(cx, cy):
+            s = "".join(_tooth(cx + a, cy - 14, 58, col="#f1f5f9", s=2.0) for a in (-48, 0, 48))
+            j = cy + 28
+            L, R = (8 if loss == 1 else 30 if loss == 2 else -14), (8 if loss == 1 else 30 if loss == 2 else -14)
+            s += _path(f"M{cx - 84} {cy - 8} Q{cx - 48} {cy + 6} {cx - 24} {cy + L} Q{cx - 14} {cy + depth} {cx} {cy + depth} Q{cx + 14} {cy + depth} {cx + 24} {cy + R} Q{cx + 48} {cy + 6} {cx + 84} {cy - 8} V{cy + 62} H{cx - 84} Z", "#be185d", 1.2, _GUM)
+            return s + _path(f"M{cx - 84} {j} H{cx + 84}", "#7f1d1d", 1.8, dash="5,4")
+        return f
+    return _m12("MILLER'S CLASSES OF GINGIVAL RECESSION (TOM p576)",
+                [("CLASS I", cl(14, 0), ["Short of the mucogingival junction"]), ("CLASS II", cl(36, 0), ["To or beyond it; papillae intact"]), ("CLASS III", cl(36, 1), ["Interdental loss or malposition"]), ("CLASS IV", cl(44, 2), ["Severe interdental loss"])],
+                [("I and II: complete root coverage", "#10b981"), ("III and IV: partial or none", "#ef4444"), ("Dashed line: mucogingival junction", "#f59e0b")],
+                [("Trauma: hard horizontal brushing, fingernail or pin, piercing, toothpick, aspirin burn, hot pizza", _WHT)])
+
+
+def _svg_m21_carcinoma():
+    def jaw(kind):
+        def f(cx, cy):
+            s = _bone(cx - 90, cy - 26, 180, 86) + _path(f"M{cx - 88} {cy + 40} H{cx + 88}", "#0b1329", 6)
+            if kind == "perm":
+                s += _path(f"M{cx - 50} {cy - 28} l8 20 l-9 14 l14 10 l-6 22 l16 -6 l8 18 l12 -14 l10 16 l8 -20 l14 4 l-4 -20 l14 -10 l-10 -14 l10 -20 Z", "#0b1329", 1, "#0b1329")
+            if kind == "moth":
+                s += _path(f"M{cx - 54} {cy - 28} q-4 26 10 34 q16 24 40 18 q34 6 48 -20 q14 -10 8 -32 Z", "#0b1329", 1, "#0b1329") + "".join(_oval(cx + a, cy + b, r, r * 0.7, "#94a3b8", "none", 0) for a, b, r in [(-30, -10, 6), (-8, 6, 7), (16, -8, 5), (30, 6, 6), (4, -18, 4)])
+            if kind == "press":
+                s += _path(f"M{cx - 58} {cy - 28} Q{cx} {cy + 50} {cx + 58} {cy - 28} Z", "#e2e8f0", 1.5, "#0b1329")
+            return s + _teeth16(cx, cy - 20, [-74, 74] if kind != "press" else [-76, 76], 0.9)
+        return f
+
+    def per(cx, cy):
+        return _film21(cx, cy, [(-84, 14), (-60, 14), (-18, 15), (18, 15), (60, 14), (84, 14)])
+    return _m12("CARCINOMA OF THE GINGIVA VERSUS PERIODONTITIS (TOM p577-578)",
+                [("PERMEATED", jaw("perm"), ["Ragged, like water into sand; canal destroyed"]), ("MOTH-EATEN", jaw("moth"), ["Remnants of bony fragments"]), ("PRESSURE", jaw("press"), ["Dished out, fairly smooth margin"]), ("PERIODONTITIS", per, ["Smooth, defined margin; no fragments"])],
+                [("Mandible, premolar-molar", "#38bdf8"), ("Edentulous, fixed gingiva", "#f472b6"), ("5th and 6th decades", "#a78bfa"), ("Tobacco", "#ef4444")],
+                [("Loosening of teeth may be the first symptom; bone is invaded early", _YEL), ("Localized lesions under 3 cm: 80 percent cured by surgical excision", _GRN)])
+
+
+def _svg_m21_pocket():
+    probe = lambda x, a, b: _path(f"M{x} {a} V{b}", "#fbbf24", 3)
+
+    def nor(cx, cy):
+        return _perio21(cx, cy, over=probe(cx + 23, cy - 58, cy - 14))
+
+    def gin(cx, cy):
+        return _perio21(cx, cy, gl=-44, gr=-44, gum="#fb7185", over=probe(cx + 25, cy - 62, cy - 14))
+
+    def sup(cx, cy):
+        return _perio21(cx, cy, bl=30, br=30, gl=-18, gr=-18, gum="#fb7185", over=probe(cx + 19, cy - 58, cy + 20))
+
+    def inf(cx, cy):
+        o = _path(f"M{cx + 17} {cy + 5} L{cx + 38} {cy + 5} L{cx + 12} {cy + 42} Z", "#fb7185", 1, "#fb7185") + _path(f"M{cx + 22} {cy - 58} L{cx + 14} {cy + 32}", "#fbbf24", 3)
+        return _perio21(cx, cy, bl=6, br=4, gl=-18, gr=-18, gum="#fb7185", over=o)
+    return _m12("TYPES OF PERIODONTAL POCKET (TOM p578-579)",
+                [("NORMAL SULCUS", nor, ["Shallow; attachment at the neck"]), ("GINGIVAL (FALSE)", gin, ["Gingiva has grown up; no destruction"]), ("SUPRABONY", sup, ["Base coronal to the bone"]), ("INFRABONY", inf, ["Base apical to the adjacent bone"])],
+                [("1. Collagen destroyed", "#ef4444"), ("2. Epithelium migrates", "#f59e0b"), ("3. Coronal part detaches", "#a78bfa"), ("4. Sulcus base shifts apically", "#38bdf8")],
+                [("A pocket is soft tissue and is not seen on the film: use a probe, or a guttapercha or silver point", _YEL), ("Yellow line: the periodontal probe", _WHT)])
+
+
+def _svg_m21_abscess():
+    def a1(cx, cy):
+        return _perio21(cx, cy, br=34, gr=-24, gum="#fb7185", over=_path(f"M{cx + 21} {cy - 18} L{cx + 12} {cy + 30}", "#7f1d1d", 4) + _dots([(cx + 23, cy - 24)], 5, "#a16207")) + _t(cx + 62, cy - 34, "plugged", _YEL, 10)
+
+    def a2(cx, cy):
+        return _perio21(cx, cy, br=44, gr=-24, gum="#e11d48", over=_path(f"M{cx + 20} {cy - 14} Q{cx + 66} {cy} {cx + 44} {cy + 40} Q{cx + 24} {cy + 52} {cx + 11} {cy + 42} Z", "#b45309", 1.5, _PUS)) + _t(cx + 36, cy + 20, "pus", "#451a03", 11)
+
+    def a3(cx, cy):
+        return a2(cx, cy) + _path(f"M{cx + 46} {cy + 44} L{cx + 34} {cy - 32}", "#ffffff", 3, dash="6,4") + _arr(cx + 38, cy - 10, cx + 33, cy - 40, "#ffffff")
+    return _m12("PERIODONTAL ABSCESS (TOM p579-580; DMR p444)",
+                [("PLUGGED POCKET", a1, ["5 to 8 mm deep; the orifice closes"]), ("PUS ALONG THE ROOT", a2, ["Extreme pain, swelling, mobile tender tooth"]), ("DRAINAGE", a3, ["Incise from the depth to the gingiva"])],
+                [("Pus from the gingival crevice", "#fde047"), ("Cortical plate may be destroyed", "#ef4444"), ("Think of diabetes", "#a78bfa")],
+                [("Keep the tooth and debride the root if the surrounding tissue is normal", _GRN), ("Extract if the root is denuded beyond its apical third", _RED)])
+
+
+def _svg_m21_chronic():
+    lv = lambda y, a=0: [(-84, y), (-62, y), (-18, y + a), (18, y - a), (62, y), (84, y)]
+
+    def c4(cx, cy):
+        return _film21(cx, cy, [(-84, 0), (-66, 6), (-60, 52), (60, 52), (66, 48), (84, 44)])
+    return _m12("CHRONIC PERIODONTITIS: PROGRESS ON THE FILM (TOM p580-582)",
+                [("HEALTHY", lambda x, y: _film21(x, y, lv(-8)), ["Corticated crest, sharp angle"]), ("EARLY", lambda x, y: _film21(x, y, lv(-1, 2)), ["Crest blunted, edges irregular"]), ("MODERATE", lambda x, y: _film21(x, y, lv(14, 4)), ["Horizontal and vertical loss, furcation"]), ("SEVERE", c4, ["Floating teeth appearance"])],
+                [("Mild: 1-2 mm", "#10b981"), ("Moderate: 3-4 mm", "#f59e0b"), ("Severe: over 5 mm", "#ef4444"), ("Smoking risk 2.5-7.0", "#94a3b8")],
+                [("Extent: 1-10 sites low, 11-20 medium, over 20 high", _WHT), ("Scaling for mild to moderate; flap surgery for moderate to severe disease and furcations", _GRN)])
+
+
+def _svg_m21_aggressive():
+    p = _open14(490, "AGGRESSIVE PERIODONTITIS (TOM p582-584; DMR p444-445)")
+    p.append(_panel(24, 50, 560, 270, "LOCALIZED FORM: MIRROR-IMAGE DEFECTS AT FIRST MOLARS AND INCISORS"))
+    xs = [60, 104, 146, 180, 212, 246, 284, 324, 362, 396, 428, 462, 504, 548]
+    for y0, d in ((128, -1), (252, 1)):
+        c, e = y0 + d * 6, y0 + d * 52
+        s = f"M40 {e} V{c} "
+        for i, x in enumerate(xs):
+            if i in (1, 12):
+                s += f"L{x - 22} {c} Q{x} {c + d * 66} {x + 22} {c} "
+            elif i == 6:
+                s += f"L{x - 16} {c} Q{(xs[6] + xs[7]) // 2} {c + d * 56} {xs[7] + 16} {c} "
+        p.append(_path(s + f"L568 {c} V{e} Z", "#cbd5e1", 1.2, _BON))
+        p.append("".join(_tooth(x, y0, 34, up=d < 0, s=1.5 if i in (0, 1, 12, 13) else 1.05) for i, x in enumerate(xs)))
+    p.append(_t(304, 194, "gap between the incisors", _YEL, 10))
+    p.append(_panel(598, 50, 278, 270, "LOCALIZED OR GENERALIZED") + _wrap(737, 96, [("LOCALIZED", "#38bdf8"), "Around puberty", "First molars and incisors", "Robust antibody response", ("GENERALIZED", "#ef4444"), "Usually under 30 years", "At least three other teeth", "Poor antibody response, episodic"], 40, 11, 17, 8))
+    _strip(p, 334, [("Healthy patient", "#10b981"), ("Rapid destruction", "#ef4444"), ("Runs in families", "#a78bfa"), ("Little plaque for the damage", "#f59e0b")])
+    p.append(_t(450, 400, "A. actinomycetemcomitans in the localized form; P. gingivalis and B. forsythus in the generalized form", _WHT, 11) + _t(450, 424, "Pink gingiva may hide deep pockets: probe", _YEL, 11) + _t(450, 448, "Tetracycline 250 mg four times daily for 1 week with scaling; refractory: amoxicillin with metronidazole", _GRN, 11))
+    return "".join(p) + '</svg>'
+
+
+def _svg_m21_papillon():
+    def palm(cx, cy):
+        s = "".join(f'<rect x="{cx + a}" y="{cy + b}" width="15" height="{h}" rx="7" fill="#e8b48a" stroke="#92400e"/>' for a, b, h in [(-34, -52, 60), (-16, -62, 70), (2, -58, 66), (20, -44, 52)])
+        s += f'<rect x="{cx - 36}" y="{cy - 4}" width="74" height="64" rx="18" fill="#e8b48a" stroke="#92400e"/>' + _path(f"M{cx + 32} {cy + 36} Q{cx + 60} {cy + 24} {cx + 62} {cy - 2} Q{cx + 50} {cy - 6} {cx + 34} {cy + 14} Z", "#92400e", 1, "#e8b48a")
+        return s + "".join(_path(f"M{cx - 28 + (i * 17) % 52} {cy + 6 + (i * 11) % 46} l8 -4 l6 6 l-8 5 Z", "#b91c1c", 1, "#fca5a5") for i in range(12))
+
+    def jaw(cx, cy):
+        return f'<rect x="{cx - 88}" y="{cy + 34}" width="176" height="28" rx="8" fill="{_BON}" stroke="#cbd5e1"/>' + "".join(_tooth(cx + a, cy - 10, 40, s=1.35) for a in (-66, -33, 0, 33, 66)) + _t(cx, cy - 50, "teeth without bone", _YEL, 10)
+
+    def skull(cx, cy):
+        s = _path(f"M{cx - 40} {cy + 50} Q{cx - 74} {cy + 10} {cx - 56} {cy - 30} Q{cx} {cy - 84} {cx + 56} {cy - 30} Q{cx + 74} {cy + 10} {cx + 40} {cy + 50} Z", "#cbd5e1", 4, "#1e293b")
+        s += _path(f"M{cx} {cy - 54} V{cy + 4}", "#ffffff", 5) + _oval(cx - 24, cy + 22, 13, 10, "#0b1329", "#cbd5e1", 2) + _oval(cx + 24, cy + 22, 13, 10, "#0b1329", "#cbd5e1", 2)
+        return s + _line(cx + 4, cy - 26, cx + 60, cy - 50) + _t(cx + 70, cy - 54, "dura", _YEL, 10)
+    return _m12("PAPILLON-LEFEVRE SYNDROME: THE TRIAD (TOM p585; DMR p447-448)",
+                [("1. PALMS AND SOLES", palm, ["Reddened, scaly, rough hyperkeratosis"]), ("2. PERIODONTAL BONE", jaw, ["Prepubertal, generalized horizontal loss"]), ("3. CALCIFIED DURA", skull, ["Seen on the skull radiograph"])],
+                [("Primary teeth lost by 5 years", "#f59e0b"), ("Permanent teeth lost by 20", "#ef4444"), ("Recessive (TOM), dominant (DMR)", "#a78bfa")],
+                [("Prepubertal periodontitis: generalized form resists antibiotics; localized form responds", _WHT), ("NUP: interdental bony craters without deep pockets, after repeated NUG or with AIDS", _YEL)])
+
+
+def _svg_m21_mobility():
+    def hour(cx, cy):
+        s = _bone(cx - 80, cy - 14, 160, 78) + _path(f"M{cx - 30} {cy - 14} Q{cx - 8} {cy + 18} {cx - 22} {cy + 54} H{cx + 22} Q{cx + 8} {cy + 18} {cx + 30} {cy - 14} Z", "#0b1329", 1, "#0b1329") + _tooth(cx, cy - 14, 54, s=1.35)
+        return s + _arr(cx - 6, cy - 50, cx - 40, cy - 50) + _arr(cx + 6, cy - 50, cx + 40, cy - 50)
+
+    def mol(cx, cy):
+        s = _bone(cx - 80, cy - 10, 160, 74) + "".join(_oval(cx + a, cy + 40, 13, 13, "#0b1329", "none", 0) for a in (-15, 15)) + _oval(cx, cy + 14, 9, 14, "#0b1329", "none", 0)
+        return s + _path(f"M{cx - 23} {cy - 12} L{cx - 20} {cy + 36} M{cx + 23} {cy - 12} L{cx + 20} {cy + 36}", "#0b1329", 5) + _molar21(cx, cy - 12)
+
+    def cau(cx, cy):
+        s = ""
+        for i, (a, c) in enumerate([("Trauma from occlusion", "#f59e0b"), ("Loss of support", "#ef4444"), ("Inflammation", "#f472b6"), ("Surgery, pregnancy", "#a78bfa"), ("Osteomyelitis, tumor", "#94a3b8")]):
+            s += _box(cx - 88, cy - 64 + i * 26, 176, 22, a, c, 11)
+        return s
+    return _m12("TOOTH MOBILITY AND OCCLUSAL TRAUMA (TOM p585; DMR p446)",
+                [("SINGLE ROOT", hour, ["Hourglass shape of the widened space"]), ("MULTIROOTED", mol, ["Wide at the apices and in the furcation"]), ("CAUSES", cau, ["Slight physiologic mobility is normal"])],
+                [("Wear facets, odd percussion", "#f59e0b"), ("Lamina dura less definite", "#38bdf8"), ("Hypercementosis, root fracture", "#a78bfa")],
+                [("Open contacts, uneven marginal ridges and tipped teeth favor early and excessive bone loss", _WHT), ("Malalignment does not cause periodontal disease; it provides the environment", _YEL)])
+
+
+def _svg_m21_assess():
+    def ant(cx, cy):
+        s = f'<rect x="{cx - 84}" y="{cy - 62}" width="168" height="124" rx="6" fill="#020617"/>' + _path(f"M{cx - 84} {cy + 60} V{cy + 4} L{cx - 63} {cy - 8} L{cx - 42} {cy + 14} L{cx - 21} {cy - 8} L{cx} {cy + 14} L{cx + 21} {cy - 8} L{cx + 42} {cy + 14} L{cx + 63} {cy - 8} L{cx + 84} {cy + 4} V{cy + 60} Z", "#f8fafc", 1.5, _BON)
+        return s + "".join(_tooth(cx + a, cy - 14, 62, s=1.35) for a in (-42, 0, 42))
+
+    def post(cx, cy):
+        o = _path(f"M{cx - 18} {cy - 7} H{cx + 18}", "#ffffff", 3) + _path(f"M{cx - 20} {cy - 14} H{cx + 20}", "#fbbf24", 1.5, dash="3,3")
+        return _film21(cx, cy, [(-84, -7), (-62, -7), (-18, -7), (18, -7), (62, -7), (84, -7)], o) + _t(cx, cy - 46, "CEJ line", _YEL, 9.5)
+
+    def opg(cx, cy):
+        s = ""
+        for i, (a, r, f) in enumerate([("minor loss", 24, 10), ("major loss", 60, 84)]):
+            y = cy - 40 + i * 54
+            s += _t(cx - 86, y - 8, a, _YEL, 10.5, "start") + f'<rect x="{cx - 86}" y="{y}" width="{r * 2}" height="12" fill="#ef4444"/><rect x="{cx - 86}" y="{y + 15}" width="{f * 2}" height="12" fill="#38bdf8"/>'
+        return s + _t(cx - 40, cy + 62, "real", _RED, 10) + _t(cx + 40, cy + 62, "as seen on the OPG", "#7dd3fc", 10)
+    return _m12("RADIOGRAPHIC ASSESSMENT OF THE PERIODONTIUM (TOM p586; DMR p435-437)",
+                [("HEALTHY: ANTERIOR", ant, ["Thin, even, pointed crest; cortex not always seen"]), ("HEALTHY: POSTERIOR", post, ["Corticated crest, sharp angle with the lamina dura"]), ("PANORAMIC ERROR", opg, ["Bars are schematic, not measurements"])],
+                [("80 kVp or more, slightly light", "#38bdf8"), ("Crest: 1-1.5 mm; 2-3 mm (DMR p437)", "#f59e0b"), ("Loss shows after 6-8 months", "#ef4444")],
+                [("Films show less destruction than is present, no pockets, and not the present activity", _YEL), ("Bitewing and paralleling periapical films; digital subtraction for small changes", _WHT)])
+
+
+def _svg_m21_defects():
+    def hor(cx, cy):
+        return _film21(cx, cy, [(-74, 16), (-60, 16), (-18, 16), (18, 16), (60, 16), (74, 16)], w=74)
+
+    def cra(cx, cy):
+        return _film21(cx, cy, [(-74, -8), (-58, -8), (-20, -8), (-14, 10), (14, 10), (20, -8), (58, -8), (74, -8)], w=74)
+
+    def intr(cx, cy):
+        return _film21(cx, cy, [(-74, -8), (-58, -8), (-20, -8), (2, -8), (24, 34), (58, -8), (74, -8)], w=74)
+
+    def fur(cx, cy):
+        s = f'<rect x="{cx - 74}" y="{cy - 62}" width="148" height="124" rx="6" fill="#020617"/>' + _path(f"M{cx - 74} {cy + 60} V{cy - 4} L{cx - 26} {cy + 10} L{cx - 20} {cy + 28} H{cx + 20} L{cx + 26} {cy + 10} L{cx + 74} {cy - 4} V{cy + 60} Z", "#cbd5e1", 1.5, _BON)
+        return s + _molar21(cx, cy - 12) + _oval(cx, cy + 14, 7, 11, "#020617", "#fbbf24", 1.5)
+
+    def tri(cx, cy):
+        s = f'<rect x="{cx - 74}" y="{cy - 62}" width="148" height="124" rx="6" fill="#020617"/>' + _path(f"M{cx - 74} {cy - 60} V{cy + 6} H{cx + 74} V{cy - 60} Z", "#cbd5e1", 1.5, _BON)
+        s += _path(f"M{cx - 24} {cy + 14} Q{cx - 30} {cy + 46} {cx - 12} {cy + 44} L{cx} {cy + 38} L{cx + 12} {cy + 44} Q{cx + 30} {cy + 46} {cx + 24} {cy + 14} L{cx + 22} {cy - 34} Q{cx + 16} {cy - 42} {cx + 12} {cy - 32} L{cx + 7} {cy - 46} Q{cx} {cy - 54} {cx - 7} {cy - 46} L{cx - 12} {cy - 32} Q{cx - 16} {cy - 42} {cx - 22} {cy - 34} Z", "#94a3b8", 1, "#e2e8f0")
+        return s + _path(f"M{cx - 24} {cy + 12} L{cx - 23} {cy - 14} L{cx - 6} {cy + 8} Z", "#fbbf24", 1.5, "#020617")
+    return _m12("PATTERNS OF BONE LOSS (TOM p586-588; DMR p439-444)",
+                [("HORIZONTAL", hor, ["Both plates and the septum lost; crest level"]), ("CRATER", cra, ["Trough between two teeth; seen at 1 mm"]), ("ANGULAR DEFECT", intr, ["V-shaped at the root; one, two or three walls"]), ("LOWER FURCATION", fur, ["Widened space comes first"]), ("UPPER FURCATION", tri, ["Triangular mesial shadow"])],
+                [("Early: blunted crest, lost angle", "#10b981"), ("Hemiseptum: one wall left", "#f59e0b"), ("Histiocytosis: midroot scoop, crest intact", "#a78bfa")],
+                [("A dense corticated crest after treatment suggests a stable state; bone loss alone does not show activity", _WHT), ("The external oblique ridge can hide craters and furcation loss at the lower third molar", _YEL)], cap=84)
+
+
+REGISTRY.update({
+    "om_m21_normal_periodontium": _svg_m21_normal,
+    "om_m21_classification": _svg_m21_class,
+    "om_m21_fibromatosis": _svg_m21_fibro,
+    "om_m21_gingivitis": _svg_m21_gingivitis,
+    "om_m21_systemic_gingivitis": _svg_m21_systemic,
+    "om_m21_inflammatory_enlargement": _svg_m21_enlarge,
+    "om_m21_drug_enlargement": _svg_m21_drug,
+    "om_m21_pregnancy_puberty": _svg_m21_hormone,
+    "om_m21_nug": _svg_m21_nug,
+    "om_m21_nonplaque": _svg_m21_nonplaque,
+    "om_m21_recession_trauma": _svg_m21_recession,
+    "om_m21_carcinoma_gingiva": _svg_m21_carcinoma,
+    "om_m21_pocket": _svg_m21_pocket,
+    "om_m21_periodontal_abscess": _svg_m21_abscess,
+    "om_m21_chronic_periodontitis": _svg_m21_chronic,
+    "om_m21_aggressive_periodontitis": _svg_m21_aggressive,
+    "om_m21_papillon_prepubertal": _svg_m21_papillon,
+    "om_m21_mobility_occlusal": _svg_m21_mobility,
+    "om_m21_radiographic_assessment": _svg_m21_assess,
+    "om_m21_bone_loss_patterns": _svg_m21_defects,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m21_normal_periodontium": {"title": "A Tent Pole", "analogy": "The tooth is the pole, the ligament fibers are the guy ropes, the bone is the ground and the gingiva is the skirt that keeps rain out."},
+    "om_m21_classification": {"title": "How Many, How Deep", "analogy": "Describe a flood by how many houses are wet (extent) and how deep the water is (severity). Periodontitis is recorded the same way."},
+    "om_m21_fibromatosis": {"title": "Snow Over the Fence", "analogy": "The teeth are fence posts and the gingiva is snow that never stops falling. Sweeping (plaque control) does not help; shoveling (surgery) works until the next fall."},
+    "om_m21_gingivitis": {"title": "Smoke Before Fire", "analogy": "Redness and bleeding are smoke. Put the match out in time and the house is untouched. Reach stage IV and the beams (bone) are burning."},
+    "om_m21_systemic_gingivitis": {"title": "Volume Knob", "analogy": "Plaque plays the music; hormones, diabetes and leukemia only turn the volume up. Plasma cell gingivitis is a different song: an allergy."},
+    "om_m21_inflammatory_enlargement": {"title": "Splinter and Swim Ring", "analogy": "A gingival abscess is a splinter that festers. Chronic enlargement is a swim ring inflating slowly around each tooth."},
+    "om_m21_drug_enlargement": {"title": "Fertilizer on the Lawn", "analogy": "The drug is fertilizer: the lawn grows thick and green, not sick. Mowing (hygiene) keeps it down, but only a change of fertilizer stops it."},
+    "om_m21_pregnancy_puberty": {"title": "Mushroom After Rain", "analogy": "Hormones are the rain and calculus the rotten log. Remove the log and the mushroom does not grow; when the rain stops, it shrinks."},
+    "om_m21_nug": {"title": "Punched Tickets", "analogy": "The papillae look like tickets punched by a conductor: a clean hole with a gray edge, a bad smell and a passenger under stress."},
+    "om_m21_nonplaque": {"title": "Not Every Leak Is Rain", "analogy": "A wet ceiling can come from a pipe. When cleaning the roof (plaque control) does not help, look for viruses, fungi, allergy or blood disease."},
+    "om_m21_recession_trauma": {"title": "A Shrinking Sweater", "analogy": "If only the hem has crept up, you can pull it down (class I and II). If the sides have shrunk too, it will never cover fully (class III and IV)."},
+    "om_m21_carcinoma_gingiva": {"title": "Tide or Termites", "analogy": "Periodontitis lowers the beach evenly like a tide. Carcinoma is termites in one plank: ragged holes with splinters left behind."},
+    "om_m21_pocket": {"title": "Deeper Pocket, Two Ways", "analogy": "A trouser pocket gets deeper if you sew cloth on top (gingival) or if the bottom rips lower (periodontal)."},
+    "om_m21_periodontal_abscess": {"title": "Blocked Drain", "analogy": "A deep pocket drains quietly for years. Block the mouth of the drain and pressure builds overnight."},
+    "om_m21_chronic_periodontitis": {"title": "River and Bridge", "analogy": "A slow river washes sand from around the bridge pillars. Nothing hurts and nothing moves until the pillars stand free."},
+    "om_m21_aggressive_periodontitis": {"title": "Termites in a New House", "analogy": "The house is new and freshly painted, yet the same two corner posts on each side are hollow. Check the houses of the relatives too."},
+    "om_m21_papillon_prepubertal": {"title": "Rough Hands, Empty Gums", "analogy": "Shake hands with the child who has lost all the milk teeth by five: the rough palm gives you the diagnosis."},
+    "om_m21_mobility_occlusal": {"title": "Loose Fence Post", "analogy": "Rock a post and the hole widens at the top and bottom and stays narrow in the middle: that is the hourglass."},
+    "om_m21_radiographic_assessment": {"title": "An Old Photograph", "analogy": "A radiograph is a photograph of the shoreline. It tells how much land has gone, not whether the sea is still eating it today."},
+    "om_m21_bone_loss_patterns": {"title": "Sand Castle Walls", "analogy": "Count the walls that still stand around the hole. Three walls can hold new sand; one wall can hold very little."},
+})
+
+FLASHCARDS.update({
+    "om_m21_normal_periodontium": [{"q": "What makes up the periodontium?", "a": "Gingiva, periodontal ligament, cementum and alveolar bone (TOM p561)."}, {"q": "What is stippling compared to?", "a": "An orange peel surface (TOM p562)."}, {"q": "What do circular fibers do?", "a": "Maintain the position of the free gingiva (TOM p562)."}, {"q": "Direction of oblique fibers?", "a": "From bone coronally to cementum apically (TOM p562)."}, {"q": "Where does the anterior lower gingiva drain?", "a": "Submental nodes (TOM p562)."}],
+    "om_m21_classification": [{"q": "After which age is a majority of adults affected?", "a": "35 to 40 years (TOM p561)."}, {"q": "Who organized the 1999 workshop?", "a": "American Academy of Periodontology (TOM p563)."}, {"q": "Define generalized periodontitis.", "a": "More than 30 percent of sites involved (TOM p563)."}, {"q": "Name the necrotizing periodontal diseases.", "a": "NUG and NUP (TOM p563)."}, {"q": "Which region had the widest range of deep pockets?", "a": "Africa, 1 to 74 percent (TOM p561)."}],
+    "om_m21_fibromatosis": [{"q": "Give two synonyms.", "a": "Elephantiasis gingivae and congenital macrogingivae (TOM p563)."}, {"q": "Does plaque control prevent it?", "a": "No, it develops irrespective of plaque removal (TOM p563)."}, {"q": "When does it appear?", "a": "At birth or with eruption of teeth (TOM p564)."}, {"q": "Is it painful?", "a": "No, and it does not tend to bleed (TOM p564)."}, {"q": "Radiographic finding?", "a": "Significant bone loss can be present (TOM p564)."}],
+    "om_m21_gingivitis": [{"q": "Define gingivitis.", "a": "Inflammation of the gingiva (TOM p565)."}, {"q": "What is diffuse gingivitis?", "a": "Involves the margin, interdental papilla and attached gingiva (TOM p566)."}, {"q": "When does bleeding on probing appear?", "a": "Stage II, at 4 to 7 days (TOM p566)."}, {"q": "What is stage IV?", "a": "Extension into alveolar bone, the phase of periodontal destruction (TOM p566)."}, {"q": "Why is gingiva sometimes blue?", "a": "Venous stasis (TOM p566)."}],
+    "om_m21_systemic_gingivitis": [{"q": "Which tooth most often has enamel pearls?", "a": "Maxillary second molar (TOM p566)."}, {"q": "Which hormones act at puberty?", "a": "Estrogens and testosterone (TOM p567)."}, {"q": "Which leukemia most often affects the gingiva?", "a": "Acute myeloid leukemia (TOM p567)."}, {"q": "Which vitamin deficiency causes scurvy?", "a": "Vitamin C (TOM p567)."}, {"q": "Its cause?", "a": "Allergy to chewing gum, dentifrice or diet components (TOM p568)."}],
+    "om_m21_inflammatory_enlargement": [{"q": "Classify gingival enlargement.", "a": "Inflammatory, drug induced, combined, systemic and neoplastic (TOM p568)."}, {"q": "Site of a gingival abscess?", "a": "Marginal gingiva or interdental papilla (TOM p568)."}, {"q": "How often does the patient rinse after drainage?", "a": "Every 2 hours (TOM p568)."}, {"q": "Color of chronic inflammatory enlargement?", "a": "Deep red or bluish red (TOM p569)."}, {"q": "When are antibiotics given?", "a": "With lymphadenopathy, localized abscess or suppuration, after scaling (TOM p570)."}],
+    "om_m21_drug_enlargement": [{"q": "Name three drugs causing gingival enlargement.", "a": "Dilantin sodium, cyclosporine and nifedipine (TOM p568)."}, {"q": "First sign with dilantin?", "a": "Painless bead like enlargement of the papillae (TOM p570)."}, {"q": "Does plaque initiate it?", "a": "It does not seem to (TOM p570)."}, {"q": "Incidence with nifedipine?", "a": "20 percent of cases (TOM p571)."}, {"q": "Replacement for dilantin?", "a": "Sodium valproate (TOM p571)."}],
+    "om_m21_pregnancy_puberty": [{"q": "When does a pregnancy tumor appear?", "a": "After the 3rd month (TOM p572)."}, {"q": "Describe its shape.", "a": "Discrete, mushroom like, flattened spherical mass (TOM p572)."}, {"q": "What marks its surface?", "a": "Numerous deep red pinpoint markings (TOM p572)."}, {"q": "When does the enlargement subside?", "a": "One month postpartum (TOM p572)."}, {"q": "Typical sign in puberty?", "a": "Prominent bulbous interproximal papillae (TOM p572)."}],
+    "om_m21_nug": [{"q": "Why is it called trench mouth?", "a": "It was prevalent in combat trenches (TOM p573)."}, {"q": "Commonest age?", "a": "16 to 30 years (TOM p573)."}, {"q": "How do the teeth feel?", "a": "Slightly extruded, with a woody sensation (TOM p573)."}, {"q": "Which rinse is used?", "a": "Equal warm water and 3 percent hydrogen peroxide every 2 hours (TOM p574)."}, {"q": "How does ANUG differ from diphtheria in site?", "a": "ANUG affects marginal gingiva, diphtheria the throat, fauces and tonsil (TOM p575)."}],
+    "om_m21_nonplaque": [{"q": "Name bacteria causing non-plaque gingival infection.", "a": "Neisseria gonorrhoeae, Treponema pallidum, streptococci and Mycobacterium chelonae (TOM p574)."}, {"q": "When do the vesicles rupture?", "a": "After about 24 hours (TOM p574)."}, {"q": "Which antivirals are used?", "a": "Acyclovir or valacyclovir (TOM p575)."}, {"q": "What is linear gingival erythema?", "a": "A distinct red band limited to the free gingiva, a sign of immunosuppression (TOM p575)."}, {"q": "Name three causes of desquamative gingivitis.", "a": "Lichen planus, pemphigoid and pemphigus vulgaris (TOM p575)."}],
+    "om_m21_recession_trauma": [{"q": "Whose classification of recession is used?", "a": "Miller's (TOM p576)."}, {"q": "Define class II.", "a": "Recession to or beyond the junction with no interdental loss (TOM p576)."}, {"q": "Which classes allow complete root coverage?", "a": "I and II (TOM p576)."}, {"q": "Which brushing motion is harmful?", "a": "Horizontal movement (TOM p577)."}, {"q": "Which sites suffer thermal burns?", "a": "Palatal and labial mucosa (TOM p577)."}],
+    "om_m21_carcinoma_gingiva": [{"q": "Commonest cancer of the gingiva?", "a": "Squamous cell carcinoma (TOM p577)."}, {"q": "Age group?", "a": "5th and 6th decades (TOM p577)."}, {"q": "Which area of the arch?", "a": "Edentulous premolar-molar area (TOM p577)."}, {"q": "Name the three radiographic types.", "a": "Permeated, moth-eaten and pressure (TOM p577)."}, {"q": "How does the bone margin differ in periodontitis?", "a": "Smooth and well defined with sclerosis (TOM p577)."}],
+    "om_m21_pocket": [{"q": "Define periodontitis.", "a": "Inflammatory disease of the supporting tissues with progressive destruction of ligament and bone, with pocket, recession or both (TOM p578)."}, {"q": "Which bacteria are mainly responsible?", "a": "Anaerobic bacteria (TOM p578)."}, {"q": "What is a false pocket?", "a": "Sulcus deepened by enlarged gingiva without tissue destruction (TOM p578)."}, {"q": "Which enzymes are responsible?", "a": "Collagenase and lysosomal enzymes of PMNs and macrophages (TOM p579)."}, {"q": "Can a pocket be seen on a radiograph?", "a": "No, it is a soft tissue change (TOM p579)."}],
+    "om_m21_periodontal_abscess": [{"q": "What usually precedes a periodontal abscess?", "a": "A long period of chronic periodontitis (TOM p579)."}, {"q": "What event triggers it?", "a": "Occlusion of the pocket orifice (TOM p579)."}, {"q": "Main symptom?", "a": "Sudden extreme pain (TOM p579)."}, {"q": "Histology?", "a": "Pus cavity between the root and a connective tissue wall (TOM p579)."}, {"q": "When is the tooth extracted?", "a": "When the root is denuded beyond its apical third (TOM p580)."}],
+    "om_m21_chronic_periodontitis": [{"q": "Most common form of periodontitis?", "a": "Chronic periodontitis (TOM p580)."}, {"q": "What is moderate severity?", "a": "3 to 4 mm clinical attachment loss (TOM p580)."}, {"q": "Is it painful?", "a": "Usually painless (TOM p581)."}, {"q": "First radiographic sign?", "a": "Blunting of the alveolar crest (TOM p581)."}, {"q": "Primary goal of treatment?", "a": "Removal of local irritants and prevention of their accumulation (TOM p582)."}],
+    "om_m21_aggressive_periodontitis": [{"q": "Former name of aggressive periodontitis?", "a": "Early onset periodontitis (TOM p582)."}, {"q": "Organisms of the generalized form?", "a": "Porphyromonas gingivalis, Bacteroides forsythus and A. actinomycetemcomitans (TOM p582)."}, {"q": "Antibody response in LAP and GAP?", "a": "Robust in LAP, poor in GAP (TOM p583)."}, {"q": "What cell defect is important?", "a": "Reduced PMN migration and function (TOM p582)."}, {"q": "Tetracycline dose?", "a": "250 mg four times daily for at least 1 week (TOM p584)."}],
+    "om_m21_papillon_prepubertal": [{"q": "When does prepubertal periodontitis start?", "a": "During or just after eruption of the primary teeth (TOM p584)."}, {"q": "Which form resists antibiotics?", "a": "Generalized (TOM p584)."}, {"q": "Which disease is associated with NUP?", "a": "AIDS (TOM p584)."}, {"q": "Its inheritance?", "a": "Autosomal recessive in TOM, autosomal dominant in DMR (TOM p585; DMR p447)."}, {"q": "Type of bone loss?", "a": "Extensive generalized horizontal loss (TOM p585; DMR p447)."}],
+    "om_m21_mobility_occlusal": [{"q": "What is pathologic mobility?", "a": "Mobility beyond the physiologic range (TOM p585)."}, {"q": "First change in trauma from occlusion?", "a": "Resorption of the cortical layer of bone (TOM p585)."}, {"q": "Name two bone diseases causing mobility.", "a": "Osteomyelitis and jaw tumor (TOM p585)."}, {"q": "Clinical signs of occlusal trauma?", "a": "Mobility, wear facets and unusual response to percussion (DMR p446)."}, {"q": "What root changes occur?", "a": "Hypercementosis and root fracture (DMR p446)."}],
+    "om_m21_radiographic_assessment": [{"q": "Define bone loss.", "a": "Difference between the present septal bone height and the assumed normal height for that patient (TOM p586)."}, {"q": "Recommended kilovoltage?", "a": "80 kVp or more (DMR p436)."}, {"q": "What does digital subtraction detect?", "a": "Small bone loss between films taken at different times (DMR p436)."}, {"q": "What cannot be seen at all?", "a": "Soft tissue to hard tissue relationship (TOM p586; DMR p436)."}, {"q": "Angle between crest and lamina dura?", "a": "Sharp (TOM p586; DMR p437)."}],
+    "om_m21_bone_loss_patterns": [{"q": "Earliest radiographic sign of periodontitis?", "a": "Localized erosion or blunting of the alveolar crest (TOM p586; DMR p439)."}, {"q": "Commonest bony deformity?", "a": "Interproximal crater (TOM p587)."}, {"q": "What is a hemiseptum?", "a": "The part of the interdental septum left on the adjacent tooth, a one wall defect (TOM p587; DMR p444)."}, {"q": "Sign of maxillary molar furcation loss?", "a": "Triangular radiolucency (TOM p588; DMR p443)."}, {"q": "What is an unfavorable crown to root ratio?", "a": "Length out of the bone exceeds the root length in bone (DMR p447)."}],
 })
