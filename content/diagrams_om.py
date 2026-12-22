@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, analogies and flashcards for Part A (Oral Medicine, TOM Reference).
 Merged into the registries of diagrams_data.py. Zero textbook images, radiographs or Unicode emojis.
-Coverage so far: TOM Reference Chapters 8, 9 and 14.
+Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25) and 14.
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -1142,5 +1142,639 @@ FLASHCARDS.update({
         {"q": "Acquired EB antigen?", "a": "Type VII collagen (p404)."},
         {"q": "Mitten deformity?", "a": "Recessive dystrophic EB (p406)."},
         {"q": "Angina bullosa hemorrhagica?", "a": "Badham 1967; blood blister, soft palate (p406)."}
+    ],
+})
+
+
+# ---------------------------------------------------------------- TOM Chapter 10 with DMR Chapter 25
+
+def _bone(x, y, w, h):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="12" fill="#475569" stroke="#94a3b8" stroke-width="1.5"/>'
+
+
+def _tooth(x, y, h=60, up=False, col="#e2e8f0", s=1.0):
+    """Tooth with its neck at (x, y). Root runs down (mandibular) or up (maxillary)."""
+    d = -1 if up else 1
+    a = 11 * s
+    return (f'<path d="M{x - a} {y} Q{x - a - 3} {y - d * 22 * s} {x} {y - d * 20 * s} Q{x + a + 3} {y - d * 22 * s} {x + a} {y} '
+            f'L{x + 4 * s} {y + d * h} Q{x} {y + d * (h + 6)} {x - 4 * s} {y + d * h} Z" fill="{col}" stroke="#64748b"/>')
+
+
+def _cyst(cx, cy, rx, ry, col="#e2e8f0", dash=False):
+    d = ' stroke-dasharray="5,4"' if dash else ""
+    return f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" fill="#0b1329" stroke="{col}" stroke-width="2.5"{d}/>'
+
+
+def _svg_m10_general():
+    p = _open14(470, "GROWTH OF A JAW CYST AND ASPIRATION (TOM p228-229; DMR p511-512)")
+    data = [("1. EXPANSION", "Smooth, hard, painless; new subperiosteal bone", 20, "#e2e8f0", 7),
+            ("2. ELASTIC", "Thin bone, indented by pressure", 32, "#93c5fd", 3),
+            ("3. WINDOW", "Round boneless area at the summit; egg shell crackling", 42, "#fbbf24", 3),
+            ("4. FLUCTUATION", "Lining lies under the mucosa; fluid may discharge", 50, "#fca5a5", 0)]
+    for i, (h, cap, r, c, sw) in enumerate(data):
+        x = 24 + i * 215
+        cx = x + 103
+        p.append(_panel(x, 50, 206, 210, h))
+        p.append(f'<rect x="{x + 14}" y="150" width="178" height="42" fill="#475569"/>')
+        p.append(f'<path d="M{cx - r - 14} 152 Q{cx} {152 - r * 1.6} {cx + r + 14} 152 Q{cx} {152 + r * 0.9} {cx - r - 14} 152 Z" fill="#0b1329" stroke="{c}" stroke-width="{max(sw, 1.5)}"{" stroke-dasharray=" + chr(34) + "14,9" + chr(34) if i == 2 else ""}/>')
+        p.append(_t(cx, 154, "cyst", "#7dd3fc", 9.5))
+        p.append(_wrap(cx, 212, [cap], 34, 10, 14))
+    p.append(_panel(24, 276, 420, 176, "ASPIRATION"))
+    for i, (a, b, c) in enumerate([("Straw colored fluid", "Cyst", "#fbbf24"), ("Air", "Needle is in the antrum", "#7dd3fc"), ("Neither", "Solid lesion", "#ef4444")]):
+        p.append(_box(44, 310 + i * 44, 170, 34, a, c))
+        p.append(_line(214, 327 + i * 44, 254, 327 + i * 44, c))
+        p.append(_box(254, 310 + i * 44, 170, 34, b, c))
+    p.append(_panel(456, 276, 420, 176, "RADIOGRAPHIC SHAPES"))
+    p.append(_cyst(510, 340, 30, 22))
+    p.append('<path d="M618 324 Q600 304 590 326 Q588 346 618 368 Q648 346 646 326 Q636 304 618 324 Z" fill="#0b1329" stroke="#fda4af" stroke-width="2.5"/>')
+    p.append('<path d="M722 312 Q752 312 748 340 Q742 360 722 372 Q702 360 696 340 Q692 312 722 312 Z" fill="#0b1329" stroke="#a7f3d0" stroke-width="2.5"/>')
+    p.append('<path d="M784 346 Q790 316 800 340 Q812 312 824 340 Q836 316 846 346 Q842 372 815 372 Q788 372 784 346 Z" fill="#0b1329" stroke="#fbbf24" stroke-width="2.5"/>')
+    for x, a, b in [(510, "Round, oval", "radicular, dentigerous"), (618, "Heart", "incisive canal"), (722, "Inverted pear", "globulomaxillary"), (815, "Scalloped", "traumatic bone")]:
+        p.append(_t(x, 398, a, "#fbbf24", 10))
+        p.append(_t(x, 414, b, "#cbd5e1", 9))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m10_enlargement():
+    p = _open14(470, "THEORIES OF CYST ENLARGEMENT, AFTER HARRIES (TOM p229)")
+    cols = [("MURAL GROWTH", ["Peripheral cell division from an irritant stimulus", "Accumulation of mural squames (Kramer)", ("Example: keratocyst, finger-like projections", "#fbbf24")], "#a78bfa"),
+            ("HYDROSTATIC ENLARGEMENT", ["Secretion: goblet cells", "Transudation: follicular cyst", "Exudation: periodontal cyst", ("Dialysis: fluid 10 mosmoles above serum", "#fbbf24")], "#3b82f6"),
+            ("BONE RESORBING FACTOR", ["Capsule and leukocytes", "Phospholipid to arachidonic acid to prostaglandin", ("PGE2 and PGE3", "#fbbf24")], "#ef4444")]
+    for i, (h, ls, c) in enumerate(cols):
+        x = 24 + i * 289
+        p.append(_panel(x, 50, 274, 160, h))
+        p.append(_wrap(x + 137, 92, ls, 46))
+        p.append(_line(x + 137, 210, 450, 238, c))
+    p.append(_cyst(450, 306, 150, 66, "#93c5fd"))
+    p.append(_t(450, 296, "CYST CAVITY", _ACCENT_TEXT, 12, weight="700"))
+    p.append(_t(450, 314, "raised internal hydrostatic pressure", "#e2e8f0", 10))
+    p.append(_t(450, 332, "fluid enters from capsule capillaries", "#7dd3fc", 9.5))
+    for i, s in enumerate(["1. Attraction of fluid", "2. Retention of fluid", "3. Raised pressure", "4. Bone resorption"]):
+        p.append(_box(24 + i * 215, 398, 206, 36, s, ["#10b981", "#14b8a6", "#f59e0b", "#ef4444"][i], 11))
+    p.append(_t(450, 456, "The mechanism may be the same irrespective of the type of cyst", "#fbbf24", 10.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m10_keratocyst():
+    p = _open14(490, "ODONTOGENIC KERATOCYST: MANDIBLE AND FOUR RADIOLOGICAL TYPES (DMR p513-518)")
+    p.append(_panel(24, 50, 520, 300, "TYPICAL LESION AT THE ANGLE"))
+    p.append('<path d="M60 170 H350 Q380 170 392 120 L404 88 H470 Q492 88 488 130 L470 270 Q460 326 400 326 H90 Q56 326 60 280 Z" fill="#475569" stroke="#94a3b8" stroke-width="2"/>')
+    for x in (100, 150, 200, 250):
+        p.append(_tooth(x, 172, 50))
+    p.append('<path d="M232 246 Q252 226 280 238 Q306 216 336 226 Q366 206 396 196 Q420 150 446 148 Q464 160 452 210 Q440 262 396 278 Q352 292 312 282 Q276 294 244 276 Q222 264 232 246 Z" fill="#0b1329" stroke="#f8fafc" stroke-width="3"/>')
+    p.append('<path d="M476 130 Q470 262 430 296 Q380 312 300 306 H80" fill="none" stroke="#fbbf24" stroke-width="3" stroke-dasharray="7,4"/>')
+    p.append(_t(346, 250, "cloudy interior", "#93c5fd", 10))
+    p.append(_t(150, 298, "canal displaced downward", "#fde68a", 9.5))
+    p.append(_t(284, 344, "Grows along the bone with little expansion; undulating hyperostotic border", "#fbbf24", 10))
+    p.append(_panel(558, 50, 318, 300, "FOUR TYPES"))
+    for i, (n, c) in enumerate([("Envelopmental", "embraces an unerupted tooth"), ("Replacement", "in place of a tooth"), ("Extraneous", "ramus, away from teeth"), ("Collateral", "beside the roots")]):
+        x = 638 + (i % 2) * 158
+        y = 84 + (i // 2) * 132
+        p.append(_bone(x - 66, y, 132, 72))
+        if i == 0:
+            p.append(_cyst(x, y + 36, 32, 27) + _tooth(x, y + 38, 20, s=0.7))
+        elif i == 1:
+            p.append(_tooth(x - 48, y + 20, 34, s=0.7) + _cyst(x, y + 36, 26, 22) + _tooth(x + 48, y + 20, 34, s=0.7))
+        elif i == 2:
+            p.append(_tooth(x - 50, y + 20, 34, s=0.7) + _tooth(x - 26, y + 20, 34, s=0.7) + _cyst(x + 32, y + 36, 26, 22))
+        else:
+            p.append(_tooth(x - 28, y + 20, 34, s=0.7) + _tooth(x + 28, y + 20, 34, s=0.7) + _cyst(x, y + 42, 13, 18))
+        p.append(_t(x, y + 90, n, "#93c5fd", 10.5, weight="700"))
+        p.append(_t(x, y + 105, c, "#cbd5e1", 9))
+    for i, (s, c) in enumerate([("11 percent of jaw cysts", "#3b82f6"), ("Over 50 percent at the angle", "#f59e0b"), ("Aspirate: cheesy keratin", "#fbbf24"), ("Satellite cysts: recurrence", "#ef4444")]):
+        p.append(_box(24 + i * 215, 366, 206, 36, s, c))
+    p.append(_t(450, 430, "PRIMORDIAL CYST: cystic change in the stellate reticulum before mineralization, so the tooth is missing", "#a7f3d0", 11))
+    p.append(_t(450, 456, "Multiple keratocysts: Gorlin Goltz, Marfan, Ehlers-Danlos and Noonan's syndromes", "#e2e8f0", 10.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m10_gorlin():
+    p = _open14(490, "GORLIN-GOLTZ SYNDROME BODY MAP (TOM p254; DMR p518-519)")
+    p.append(_panel(310, 50, 280, 420, "PTCH, AUTOSOMAL DOMINANT"))
+    p.append('<ellipse cx="450" cy="136" rx="46" ry="52" fill="#334155" stroke="#93c5fd" stroke-width="2"/><line x1="450" y1="88" x2="450" y2="118" stroke="#fbbf24" stroke-width="4"/><circle cx="428" cy="134" r="5" fill="#e2e8f0"/><circle cx="472" cy="134" r="5" fill="#e2e8f0"/>')
+    p.append(_cyst(432, 168, 9, 6) + _cyst(452, 174, 8, 6) + _cyst(470, 166, 8, 6))
+    p.append('<path d="M388 208 Q450 188 512 208 L522 380 H378 Z" fill="#1e293b" stroke="#93c5fd" stroke-width="2"/><line x1="450" y1="212" x2="450" y2="360" stroke="#94a3b8" stroke-width="4"/>')
+    for i in range(4):
+        y = 236 + i * 30
+        p.append(f'<path d="M450 {y} Q410 {y - 12} 396 {y + 12}" fill="none" stroke="#cbd5e1" stroke-width="4"/>')
+        if i != 1:
+            p.append(f'<path d="M450 {y} Q490 {y - 12} 504 {y + 12}" fill="none" stroke="#cbd5e1" stroke-width="4"/>')
+    p.append('<path d="M450 266 Q470 256 482 262 M482 262 L506 254 M482 262 L504 282" fill="none" stroke="#ef4444" stroke-width="4"/>')
+    p.append('<circle cx="340" cy="372" r="20" fill="#334155" stroke="#93c5fd" stroke-width="2"/><circle cx="334" cy="368" r="2.5" fill="#ef4444"/><circle cx="345" cy="366" r="2.5" fill="#ef4444"/><circle cx="341" cy="379" r="2.5" fill="#ef4444"/>')
+    p.append(_t(342, 408, "palmar pits", "#fca5a5", 9.5))
+    p.append(_t(450, 440, "Appears after 5 and before 30 years", "#fbbf24", 10.5))
+    left = [("Skull", "Frontal and temporoparietal bossing; calcified falx cerebri", "#fbbf24"), ("Eye", "Hypertelorism, dystopia canthorum, internal strabismus, blindness", "#7dd3fc"),
+            ("Jaws", "Multiple keratocysts in many quadrants; mild prognathism", "#a7f3d0"), ("Skin", "Basal cell papules; palmar pits; keratosis; dermal calcinosis", "#fca5a5")]
+    right = [("Ribs", "Bifid rib, agenesis, deformity, synostosis", "#ef4444"), ("Skeleton", "Kyphoscoliosis, vertebral fusion, polydactyly, short metacarpals", "#cbd5e1"),
+             ("Nervous system", "Mental retardation, medulloblastoma, hydrocephalus, no corpus callosum", "#a78bfa"), ("Sexual", "Hypogonadism in males, ovarian tumors", "#f59e0b")]
+    for side, x in ((left, 24), (right, 606)):
+        for i, (h, b, c) in enumerate(side):
+            y = 50 + i * 107
+            p.append(f'<rect x="{x}" y="{y}" width="270" height="96" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>')
+            p.append(_t(x + 135, y + 24, h, c, 12, weight="700"))
+            p.append(_wrap(x + 135, y + 46, [b], 42))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m10_dentigerous():
+    p = _open14(460, "DENTIGEROUS CYST: THOMA'S RADIOGRAPHIC TYPES (TOM p232-234; DMR p522-524)")
+    caps = [("CENTRAL", ["Crown enveloped symmetrically", "Tooth pushed away from its direction of eruption"]),
+            ("LATERAL", ["Follicle dilated on one aspect of the crown", "Partially erupted mandibular molar"]),
+            ("CIRCUMFERENTIAL", ["Entire tooth appears enveloped", "Tooth may erupt through the cyst"])]
+    for i, (h, ls) in enumerate(caps):
+        x = 24 + i * 289
+        c = x + 137
+        p.append(_panel(x, 50, 274, 280, h))
+        p.append(_bone(x + 14, 90, 246, 170))
+        if i == 0:
+            p.append(_cyst(c, 150, 56, 48) + _tooth(c, 186, 50, s=1.5))
+            p.append(f'<circle cx="{c - 17}" cy="186" r="4" fill="#ef4444"/><circle cx="{c + 17}" cy="186" r="4" fill="#ef4444"/>')
+            p.append(_t(c + 70, 212, "attached at CEJ", "#fecaca", 9.5))
+        elif i == 1:
+            p.append(_cyst(c + 34, 156, 42, 40) + _tooth(c, 166, 66, s=1.5))
+        else:
+            p.append(_cyst(c, 174, 62, 78) + _tooth(c, 160, 60, s=1.5))
+        p.append(_wrap(c, 284, ls, 46))
+    for i, (s, c) in enumerate([("Follicle normal: 2 to 3 mm", "#10b981"), ("Over 5 mm: suspect cyst", "#ef4444"), ("Class I: completely unerupted", "#3b82f6"), ("Class II: partially erupted", "#a78bfa")]):
+        p.append(_box(24 + i * 215, 346, 206, 36, s, c))
+    p.append(_t(450, 410, "Common sites: mandibular third molar and maxillary canine. Pseudo-multilocular look comes from bony ridges, not septa", "#e2e8f0", 10.5))
+    p.append(_t(450, 434, "Complications: ameloblastoma, mucoepidermoid carcinoma, squamous cell carcinoma, pathological fracture", "#fbbf24", 10.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m10_newborn():
+    p = _open14(440, "ERUPTION CYST AND CYSTS OF THE NEWBORN (TOM p234, p238; DMR p521, p525)")
+    p.append(_panel(24, 50, 420, 370, "ERUPTION CYST"))
+    p.append(_bone(44, 210, 380, 110))
+    p.append('<path d="M44 186 H170 Q234 104 298 186 H424 V212 H44 Z" fill="#7f1d3a" stroke="#fda4af" stroke-width="1.5"/>')
+    p.append('<path d="M184 212 Q180 146 234 142 Q288 146 284 212 Z" fill="#312e81" stroke="#a5b4fc" stroke-width="2"/>')
+    p.append(_tooth(234, 214, 70, s=1.6))
+    p.append(_t(234, 162, "fluid or blood", "#c7d2fe", 9.5))
+    p.append(_t(100, 202, "gingiva", "#fecaca", 9.5))
+    p.append(_t(100, 262, "bone", "#e2e8f0", 9.5))
+    p.append(_wrap(234, 344, ["Soft tissue only; under 10 years; first permanent molar and maxillary incisors", ("Blood filled: eruption hematoma. Treatment: excise the roof", "#fbbf24")], 62))
+    p.append(_panel(456, 50, 420, 370, "NEWBORN: UPPER ARCH"))
+    p.append('<path d="M540 320 Q530 100 666 96 Q802 100 792 320 Z" fill="#7f1d3a" stroke="#fda4af" stroke-width="2"/><path d="M566 320 Q560 132 666 126 Q772 132 766 320" fill="none" stroke="#fda4af" stroke-width="2"/><line x1="666" y1="136" x2="666" y2="250" stroke="#fda4af" stroke-dasharray="5,4"/><line x1="570" y1="258" x2="762" y2="258" stroke="#fda4af" stroke-dasharray="5,4"/>')
+    for y in (160, 190, 220):
+        p.append(f'<circle cx="666" cy="{y}" r="6" fill="#fef3c7"/>')
+    for x in (606, 640, 694, 728):
+        p.append(f'<circle cx="{x}" cy="256" r="6" fill="#7dd3fc"/>')
+    for x, y in [(556, 220), (572, 158), (626, 114), (708, 114), (760, 158), (777, 220)]:
+        p.append(f'<circle cx="{x}" cy="{y}" r="6" fill="#a7f3d0"/>')
+    p.append(_wrap(666, 344, [("Cream: Epstein's pearls, midpalatine raphe", "#fef3c7"), ("Blue: Bohn's nodules, hard and soft palate junction", "#7dd3fc"), ("Green: dental lamina cysts, ridge crest, rare after 3 months", "#a7f3d0")], 62))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m10_lateral():
+    p = _open14(440, "LATERAL PERIODONTAL, BOTRYOID AND GINGIVAL CYSTS (TOM p235-237; DMR p520-521)")
+    caps = [("LATERAL PERIODONTAL CYST", ["Vital canine and premolars; under 1 cm", "Ovoid, hyperostotic border; mucosa normal", ("Mean age 50 years", "#fbbf24")]),
+            ("BOTRYOID CYST", ["Cluster of lateral periodontal cysts (Waldron)", "Multilocular, thin fibrous septa", ("Recurs: careful excision", "#fca5a5")]),
+            ("GINGIVAL CYST OF ADULT", ["Dome shaped, bluish, soft tissue counterpart", "Faint shadow of cup shaped cortical erosion", ("Excision; does not tend to recur", "#bbf7d0")])]
+    for i, (h, ls) in enumerate(caps):
+        x = 24 + i * 289
+        c = x + 137
+        p.append(_panel(x, 50, 274, 300, h))
+        p.append(_bone(x + 14, 122, 246, 132))
+        if i < 2:
+            p.append(_tooth(c - 46, 124, 96, s=1.4) + _tooth(c + 46, 124, 96, s=1.4))
+        if i == 0:
+            p.append(_cyst(c, 176, 22, 32))
+        elif i == 1:
+            p.append(_cyst(c - 8, 158, 18, 18) + _cyst(c + 10, 182, 18, 18) + _cyst(c - 8, 208, 19, 17))
+        else:
+            p.append(f'<path d="M{x + 14} 132 Q{x + 14} 104 {x + 60} 104 H{c - 44} Q{c} 60 {c + 44} 104 H{x + 214} Q{x + 260} 104 {x + 260} 132 Z" fill="#7f1d3a" stroke="#fda4af"/>')
+            p.append(f'<path d="M{c - 34} 124 Q{c} 148 {c + 34} 124 Q{c} 78 {c - 34} 124 Z" fill="#1d4ed8" stroke="#93c5fd" stroke-width="2"/>')
+            p.append(_t(c, 170, "cup shaped depression", "#fbbf24", 9.5))
+            p.append(_t(c, 190, "of the cortical plate", "#fbbf24", 9.5))
+        p.append(_wrap(c, 280, ls, 48))
+    p.append(_box(24, 366, 852, 34, "Common origin: postfunctional rests of dental lamina - intraosseous and extraosseous manifestations of the same lesion", "#3b82f6", 11))
+    p.append(_t(450, 422, "Non-vital tooth with broken lamina dura: lateral radicular cyst. Under 1.5 cm: considered an abscess", "#fbbf24", 10.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m10_ceoc():
+    p = _open14(440, "CEOC, GLANDULAR AND ADENOMATOID ODONTOGENIC CYSTS (TOM p235-240; DMR p525-528)")
+    caps = [("CEOC (GORLIN'S CYST)", ["75 percent anterior to the first molar", "White flecks; ghost cells", ("Keratin 100-200 HU, calcification 800-1600 HU", "#fbbf24")]),
+            ("GLANDULAR ODONTOGENIC CYST", ["Smooth or scalloped, sclerotic margin", "Mucus and cylindrical cells in the lining", ("Recurrence is common", "#fca5a5")]),
+            ("ADENOMATOID ODONTOGENIC CYST", ["Anterior maxilla, young women", "Unilocular around an impacted tooth", ("Small pebbles of calcification", "#fbbf24")])]
+    for i, (h, ls) in enumerate(caps):
+        x = 24 + i * 289
+        c = x + 137
+        p.append(_panel(x, 50, 274, 290, h))
+        p.append(_bone(x + 14, 86, 246, 154))
+        if i == 0:
+            p.append(_cyst(c - 40, 162, 66, 56))
+            for a, b in [(-70, 150), (-50, 182), (-30, 140), (-14, 172), (-60, 128), (-36, 200), (-84, 172)]:
+                p.append(f'<circle cx="{c + a}" cy="{b}" r="3.5" fill="#f8fafc"/>')
+            p.append(f'<ellipse cx="{c + 78}" cy="150" rx="26" ry="22" fill="#fda4af" stroke="#fecdd3" stroke-width="2"/><circle cx="{c + 78}" cy="150" r="7" fill="none" stroke="#be123c" stroke-dasharray="2,2"/>')
+            p.append(_t(c + 78, 190, "ghost cell", "#fecdd3", 9.5))
+            p.append(_t(c + 78, 203, "no nucleus", "#fecdd3", 9.5))
+        elif i == 1:
+            p.append(f'<path d="M{c - 90} 160 Q{c - 86} 118 {c - 52} 128 Q{c - 26} 98 {c} 124 Q{c + 32} 98 {c + 52} 128 Q{c + 92} 120 {c + 88} 164 Q{c + 90} 212 {c + 44} 204 Q{c + 16} 226 {c - 12} 206 Q{c - 50} 224 {c - 66} 198 Q{c - 94} 194 {c - 90} 160 Z" fill="#0b1329" stroke="#f8fafc" stroke-width="3"/>')
+            p.append(_line(c - 12, 126, c - 12, 204, "#cbd5e1"))
+            p.append(_t(c + 40, 168, "mucin", "#7dd3fc", 10))
+        else:
+            p.append(_cyst(c, 162, 70, 66) + _tooth(c, 158, 40, True, s=1.4))
+            for a, b in [(-52, 142), (-56, 168), (-44, 194), (50, 140), (56, 168), (44, 194), (-20, 214), (22, 212)]:
+                p.append(f'<circle cx="{c + a}" cy="{b}" r="3" fill="#f8fafc"/>')
+        p.append(_wrap(c, 266, ls, 48))
+    p.append(_box(24, 356, 852, 32, "Praetorius types of CEOC: simple unicystic, odontome producing, ameloblastomatous proliferating", "#3b82f6", 11))
+    p.append(_t(450, 414, "WHO has categorized calcifying odontogenic cysts as benign tumors (DMR p525); follow up after enucleation", "#fbbf24", 10.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m10_radicular():
+    p = _open14(470, "RADICULAR CYST: APICAL, LATERAL AND RESIDUAL POSITIONS (TOM p241-243; DMR p529-532)")
+    p.append(_panel(24, 50, 420, 300, "THREE POSITIONS"))
+    p.append(_bone(44, 130, 380, 190))
+    p.append(_tooth(110, 132, 76, s=1.6) + '<path d="M96 116 q14 -14 26 2 q-10 14 -26 -2 Z" fill="#78350f"/>')
+    p.append(_cyst(110, 246, 42, 36))
+    p.append(_tooth(240, 132, 100, s=1.6) + '<path d="M226 116 q14 -14 26 2 q-10 14 -26 -2 Z" fill="#78350f"/>')
+    p.append(_cyst(272, 190, 20, 26))
+    p.append(_cyst(366, 214, 36, 26))
+    p.append(_t(110, 250, "apical", "#7dd3fc", 10) + _t(272, 194, "lateral", "#7dd3fc", 9) + _t(366, 218, "residual", "#7dd3fc", 10))
+    p.append(_t(366, 164, "tooth extracted", "#e2e8f0", 9.5))
+    p.append(_t(234, 340, "Border is continuous with the lamina dura; tooth is non-vital", "#fbbf24", 10))
+    p.append(_panel(456, 50, 420, 300, "PATHOGENESIS"))
+    st = [("Caries or trauma, pulp death", "#ef4444"), ("Inflammation stimulates rests of Malassez", "#f59e0b"), ("Epithelial mass: center loses nutrition", "#a78bfa"), ("Central necrosis: cavity forms", "#3b82f6"), ("Fluid enters, cyst enlarges", "#10b981")]
+    for i, (s, c) in enumerate(st):
+        p.append(_box(506, 84 + i * 52, 320, 34, s, c, 11))
+        if i < 4:
+            p.append(_line(666, 118 + i * 52, 666, 136 + i * 52, c))
+    for i, (s, c) in enumerate([("Under 1.5 cm: granuloma likely", "#10b981"), ("1.5 to 3 cm: radicular cyst", "#ef4444"), ("Maxillary anterior, 3rd decade", "#3b82f6"), ("Root canal treatment first", "#f59e0b")]):
+        p.append(_box(24 + i * 215, 366, 206, 36, s, c))
+    p.append(_t(450, 430, "Morse: alkaline copper tartrate; cyst fluid gives an intense albumin pattern on electrophoresis", "#e2e8f0", 10.5))
+    p.append(_t(450, 452, "Healing bone forms first at the periphery of the shrinking cyst", "#bbf7d0", 10.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m10_residual():
+    p = _open14(450, "RESIDUAL, PARADENTAL AND BUCCAL BIFURCATION CYSTS (TOM p243-245; DMR p532-534)")
+    caps = [("RESIDUAL CYST", ["Edentulous area; average 52 years; male 2:1", "5 to 10 mm, round or ovoid", ("Stafne defect lies below the canal", "#fbbf24")]),
+            ("PARADENTAL CYST (CRAIG 1976)", ["Partially erupted lower third molar", "Distal; vital tooth; pericoronitis", ("Periodontal ligament space intact", "#bbf7d0")]),
+            ("BUCCAL BIFURCATION CYST", ["Child, lower first molar, vital pulp", "Apices tipped to the lingual cortex", ("Best film: mandibular occlusal", "#fbbf24")])]
+    for i, (h, ls) in enumerate(caps):
+        x = 24 + i * 289
+        c = x + 137
+        p.append(_panel(x, 50, 274, 300, h))
+        if i < 2:
+            p.append(_bone(x + 14, 120, 246, 134))
+        if i == 0:
+            p.append(_tooth(x + 42, 122, 60, s=1.2) + _cyst(c + 8, 156, 36, 20))
+            p.append(f'<path d="M{x + 14} 206 H{x + 260} M{x + 14} 216 H{x + 260}" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="6,3"/>')
+            p.append(_cyst(c + 60, 234, 26, 12, "#a7f3d0") + _t(c + 60, 238, "Stafne", "#a7f3d0", 9) + _t(x + 52, 202, "canal", "#fde68a", 9))
+        elif i == 1:
+            p.append(_tooth(c - 74, 122, 74, s=1.5) + _cyst(c + 44, 158, 34, 40) + _tooth(c - 6, 138, 74, s=1.7))
+            p.append(_t(c + 52, 162, "distal", "#7dd3fc", 9.5))
+        else:
+            p.append(f'<path d="M{c - 52} 118 Q{c - 92} 180 {c - 48} 250 Q{c} 268 {c + 44} 250 Q{c + 62} 180 {c + 46} 118 Z" fill="#475569" stroke="#cbd5e1" stroke-width="3"/>')
+            p.append(_cyst(c - 34, 178, 34, 38))
+            p.append(f'<g transform="rotate(-22 {c} 160)">' + _tooth(c + 4, 130, 80, s=1.8) + '</g>')
+            p.append(_t(c - 100, 150, "buccal", "#fbbf24", 9.5) + _t(c + 96, 150, "lingual", "#fbbf24", 9.5))
+        p.append(_wrap(c, 284, ls, 48))
+    p.append(_box(24, 366, 420, 32, "SUPPURATING: thin cortex lost, broad granular sclerosed band", "#ef4444"))
+    p.append(_box(456, 366, 420, 32, "HEALING: cortex lost, dark shadow turns gray", "#10b981"))
+    p.append(_t(450, 424, "Collateral cysts are rare because the lateral periodontium drains through the gingival crevice", "#e2e8f0", 10.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m10_nasopalatine():
+    p = _open14(460, "NASOPALATINE CYST AND THE MIDLINE CYSTS (TOM p245-248; DMR p535-542)")
+    p.append(_panel(24, 50, 420, 330, "HEART SHAPED RADIOLUCENCY"))
+    p.append(_bone(54, 84, 360, 200))
+    p.append('<path d="M234 134 Q200 94 172 134 Q162 182 234 236 Q306 182 296 134 Q268 94 234 134 Z" fill="#0b1329" stroke="#f8fafc" stroke-width="3"/>')
+    p.append('<path d="M222 90 L234 136 L246 90 Z" fill="#e2e8f0"/>')
+    p.append(_t(234, 176, "cyst", "#7dd3fc", 10.5))
+    p.append(_t(326, 104, "anterior nasal spine", "#e2e8f0", 9.5) + _line(276, 101, 246, 101))
+    p.append(f'<g transform="rotate(-12 196 282)">{_tooth(196, 282, 96, True, s=1.7)}</g><g transform="rotate(12 272 282)">{_tooth(272, 282, 96, True, s=1.7)}</g>')
+    p.append(_wrap(234, 342, ["Vital central incisors with diverging roots", ("Under 6 mm without symptoms: normal incisive fossa", "#fbbf24")], 62))
+    p.append(_panel(456, 50, 420, 330, "WHERE EACH MIDLINE CYST LIES"))
+    p.append('<path d="M530 330 Q520 100 666 96 Q812 100 802 330 Z" fill="#475569" stroke="#cbd5e1" stroke-width="2"/>')
+    for x, y in [(646, 112), (686, 112), (606, 126), (726, 126), (572, 156), (760, 156), (552, 200), (780, 200), (542, 250), (790, 250)]:
+        p.append(f'<circle cx="{x}" cy="{y}" r="12" fill="#e2e8f0" stroke="#64748b"/>')
+    p.append(_cyst(666, 92, 13, 10, "#a7f3d0") + _cyst(666, 158, 22, 18, "#fda4af") + _cyst(666, 238, 26, 32, "#fbbf24"))
+    p.append(_wrap(666, 348, [("Green: anterior alveolar. Pink: nasopalatine. Yellow: median palatine", "#e2e8f0")], 80))
+    p.append(_t(666, 300, "hard palate", "#cbd5e1", 9.5))
+    for i, (s, c) in enumerate([("Males 3:1, 4th and 6th decades", "#3b82f6"), ("Salty taste, numb palate", "#f59e0b"), ("SLOB rule, vitality test", "#10b981"), ("Median mandibular: symphysis", "#a78bfa")]):
+        p.append(_box(24 + i * 215, 396, 206, 36, s, c))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m10_globulo():
+    p = _open14(450, "GLOBULOMAXILLARY AND NASOLABIAL CYSTS (TOM p247; DMR p538-541)")
+    p.append(_panel(24, 50, 420, 330, "GLOBULOMAXILLARY CYST"))
+    p.append(_bone(54, 84, 360, 200))
+    p.append('<path d="M234 268 Q222 236 196 196 Q168 110 234 104 Q300 110 272 196 Q246 236 234 268 Z" fill="#0b1329" stroke="#f8fafc" stroke-width="3"/>')
+    p.append(f'<g transform="rotate(-20 200 284)">{_tooth(200, 284, 110, True, s=1.4)}</g><g transform="rotate(20 270 284)">{_tooth(270, 284, 140, True, s=1.7)}</g>')
+    p.append(_t(234, 160, "inverted pear", "#7dd3fc", 10.5))
+    p.append(_t(110, 312, "lateral incisor", "#cbd5e1", 9.5) + _t(352, 312, "canine", "#cbd5e1", 9.5))
+    p.append(_wrap(234, 342, ["Vital teeth, lamina dura intact, up to 3 to 4 cm", ("Nowadays not included in cysts (WHO table, TOM p230)", "#fbbf24")], 64))
+    p.append(_panel(456, 50, 420, 330, "NASOLABIAL (KLESTADT'S) CYST"))
+    p.append('<path d="M548 84 Q540 200 590 262 Q666 320 742 262 Q792 200 784 84 Z" fill="#334155" stroke="#93c5fd" stroke-width="2"/><path d="M652 96 L640 178 Q636 194 652 196 H680 Q700 196 704 184 L680 96" fill="none" stroke="#e2e8f0" stroke-width="2"/><path d="M626 244 Q666 232 706 244 Q666 262 626 244 Z" fill="#be123c"/>')
+    p.append('<path d="M702 170 Q738 164 742 196 Q738 222 712 220 Q696 216 706 200 Q712 188 702 170 Z" fill="#fbbf24" stroke="#fde68a" stroke-width="2"/>')
+    p.append(_t(832, 180, "flared ala,", "#fde68a", 9.5) + _t(832, 194, "lost fold", "#fde68a", 9.5))
+    p.append(_wrap(666, 324, ["Soft tissue cyst; bone involved secondarily", "Women 3:1; plain film may be normal, use CT or MRI", ("Contrast, tangential view: kidney shape below nasal fossa", "#fbbf24")], 64, 10, 14, 4))
+    p.append(_box(24, 396, 420, 34, "Origin: epithelium in the globulomaxillary suture", "#10b981"))
+    p.append(_box(456, 396, 420, 34, "Origin: fissural rests or embryonic nasolacrimal duct", "#a78bfa"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m10_bone_cysts():
+    p = _open14(450, "SIMPLE BONE CYST AND ANEURYSMAL BONE CYST (TOM p248-249; DMR p544-549)")
+    p.append(_panel(24, 50, 420, 330, "SIMPLE (TRAUMATIC) BONE CYST"))
+    p.append(_bone(44, 130, 380, 140))
+    p.append('<path d="M84 214 Q92 156 118 156 Q136 158 142 192 Q150 206 160 192 Q172 150 192 152 Q210 156 218 192 Q226 206 236 192 Q248 150 270 152 Q288 156 294 192 Q302 206 312 192 Q324 156 346 160 Q376 172 380 214 Q370 254 234 256 Q96 254 84 214 Z" fill="#0b1329" stroke="#fbbf24" stroke-width="2.5"/>')
+    for x in (151, 227, 303):
+        p.append(_tooth(x, 132, 62, s=1.5))
+    p.append(_t(234, 238, "no epithelial lining, often empty", "#7dd3fc", 10))
+    p.append(_wrap(234, 296, ["Scallops up between vital roots; lamina dura spared", "6 to 20 years, males 3:2; aspiration unproductive", ("Explore, then enucleation and curettage", "#bbf7d0")], 60))
+    p.append(_panel(456, 50, 420, 330, "ANEURYSMAL BONE CYST"))
+    p.append('<path d="M476 164 H560 Q580 88 666 86 Q756 88 776 164 H856 V230 H776 Q752 284 666 284 Q580 284 560 230 H476 Z" fill="#475569" stroke="#94a3b8" stroke-width="1.5"/>')
+    p.append('<ellipse cx="666" cy="186" rx="96" ry="88" fill="#0b1329" stroke="#f8fafc" stroke-width="2"/>')
+    for a, b, r in [(-44, 156, 30), (12, 134, 28), (52, 176, 30), (-46, 212, 28), (4, 196, 32), (40, 232, 26)]:
+        p.append(f'<circle cx="{666 + a}" cy="{b}" r="{r}" fill="#450a0a" stroke="#fca5a5" stroke-width="1.8"/>')
+    p.append(_t(666, 200, "soap bubble", "#fecaca", 10))
+    p.append(_wrap(666, 304, ["Ballooning of both cortical plates; septa", "Under 30 years, females; fast, painful, tender", ("No pulsation, no bruit; curettage or cryosurgery", "#fbbf24")], 60))
+    p.append(_box(24, 396, 420, 34, "TOM: trauma and failed clot organization. DMR: no evidence for trauma", "#3b82f6", 10))
+    p.append(_box(456, 396, 420, 34, "Bruit with profuse bleeding: central hemangioma", "#ef4444"))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m10_dermoid():
+    p = _open14(450, "DERMOID AND EPIDERMOID CYSTS (TOM p249-250; DMR p542-544)")
+    for i, (h, ls) in enumerate([("SUPRAMYLOHYOID DERMOID", ["Tongue raised; breathing and speech affected", ("Intraoral approach", "#bbf7d0")]), ("INFRAMYLOHYOID DERMOID", ["Submental swelling: double chin", ("Extraoral approach", "#bbf7d0")])]):
+        x = 24 + i * 289
+        c = x + 137
+        p.append(_panel(x, 50, 274, 290, h))
+        ty = 122 if i == 0 else 146
+        p.append(f'<path d="M{c - 90} {ty + 28} Q{c - 80} {ty - 36} {c} {ty - 34} Q{c + 86} {ty - 32} {c + 92} {ty + 28} Z" fill="#be123c" stroke="#fda4af"/>')
+        p.append(_t(c, ty + 4, "tongue", "#ffe4e6", 10))
+        p.append(f'<path d="M{c - 104} 206 Q{c} {228 if i == 0 else 200} {c + 104} 206" fill="none" stroke="#fbbf24" stroke-width="5"/>')
+        p.append(_t(c + 78, 200, "mylohyoid", "#fde68a", 9.5))
+        p.append(f'<path d="M{c - 112} 226 Q{c} {256 if i == 0 else 316} {c + 112} 226" fill="none" stroke="#93c5fd" stroke-width="3"/>')
+        cy = 178 if i == 0 else 236
+        p.append(f'<ellipse cx="{c}" cy="{cy}" rx="48" ry="26" fill="#fef3c7" stroke="#f59e0b" stroke-width="2.5"/>')
+        p.append(_t(c, cy + 4, "dermoid", "#78350f", 10))
+        p.append(_wrap(c, 300, ls, 48))
+    p.append(_panel(602, 50, 274, 290, "WALL AND CONTENT"))
+    for i, (n, d, c) in enumerate([("EPIDERMOID", "Epidermis only; keratin or fluid", "#7dd3fc"), ("DERMOID", "Epidermis plus skin appendages; sebaceous material, keratin", "#fbbf24"), ("TERATOMA", "Bone, muscle, teeth or hair", "#fca5a5")]):
+        y = 90 + i * 82
+        p.append(f'<rect x="616" y="{y}" width="246" height="72" rx="8" fill="#0b1329" stroke="{c}" stroke-width="1.5"/>')
+        p.append(_t(739, y + 20, n, c, 11, weight="700"))
+        p.append(_wrap(739, y + 40, [d], 42, 9.5, 14))
+    for i, (s, c) in enumerate([("Does not move with tongue", "#ef4444"), ("Fluctuation usually positive", "#10b981"), ("Transillumination usually negative", "#f59e0b"), ("Apparent at 12 to 25 years", "#3b82f6")]):
+        p.append(_box(24 + i * 215, 356, 206, 36, s, c))
+    p.append(_t(450, 422, "Contrast study: lipiodol (iodine and poppy seed oil). Epidermoid cysts are associated with Gardner's syndrome", "#e2e8f0", 10.5))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m10_neck():
+    p = _open14(490, "CYSTS OF THE NECK (TOM p251-252)")
+    p.append(_panel(24, 50, 420, 420, "THYROGLOSSAL TRACT AND BRANCHIAL CYST"))
+    p.append('<path d="M150 96 Q234 72 318 96 Q330 160 292 186 Q234 214 176 186 Q138 160 150 96 Z" fill="#334155" stroke="#93c5fd" stroke-width="2"/>')
+    p.append('<path d="M176 186 L160 440 H308 L292 186" fill="#1e293b" stroke="#93c5fd" stroke-width="2"/>')
+    p.append('<circle cx="234" cy="128" r="6" fill="#ef4444"/><path d="M234 128 V356" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="6,4"/>')
+    p.append('<path d="M190 236 Q234 262 278 236" fill="none" stroke="#e2e8f0" stroke-width="8"/>')
+    p.append('<path d="M204 290 L234 276 L264 290 L258 326 L234 334 L210 326 Z" fill="none" stroke="#a7f3d0" stroke-width="2"/>')
+    p.append('<path d="M198 352 Q206 412 226 384 L234 352 L242 384 Q262 412 270 352 Q252 366 234 352 Q216 366 198 352 Z" fill="#b45309" stroke="#fbbf24"/>')
+    p.append('<circle cx="234" cy="264" r="17" fill="#fbbf24" stroke="#fde68a" stroke-width="2"/>')
+    p.append('<path d="M302 184 L278 436" stroke="#7f1d1d" stroke-width="13" opacity="0.8"/><ellipse cx="276" cy="212" rx="17" ry="24" fill="#7dd3fc" stroke="#bae6fd" stroke-width="2"/>')
+    for x, y, s, c in [(96, 130, "foramen cecum", "#fca5a5"), (88, 240, "hyoid", "#e2e8f0"), (92, 268, "thyroglossal cyst", "#fde68a"), (90, 308, "thyroid cartilage", "#a7f3d0"), (92, 372, "pyramidal lobe", "#fbbf24"), (370, 214, "branchial cyst", "#7dd3fc"), (374, 330, "sternocleidomastoid", "#fca5a5")]:
+        p.append(_t(x, y, s, c, 9.5))
+    for x1, y1, x2, y2 in [(134, 127, 226, 128), (108, 237, 188, 238), (134, 265, 216, 264), (134, 305, 206, 303), (130, 369, 206, 372), (332, 211, 294, 211), (320, 327, 296, 327)]:
+        p.append(_line(x1, y1, x2, y2))
+    p.append(_t(234, 460, "Duct forms in week 4 and disappears by week 10", "#fbbf24", 10))
+    p.append(_panel(456, 50, 420, 206, "MOVEMENT TEST"))
+    p.append(_t(560, 96, "SWELLING", _ACCENT_TEXT, 10, weight="700") + _t(690, 96, "SWALLOWING", _ACCENT_TEXT, 10, weight="700") + _t(806, 96, "TONGUE OUT", _ACCENT_TEXT, 10, weight="700"))
+    for i, (n, a, b) in enumerate([("Thyroglossal cyst", "moves", "moves"), ("Subhyoid bursal cyst", "moves", "still"), ("Dermoid cyst", "still", "still")]):
+        y = 112 + i * 44
+        p.append(_box(474, y, 172, 32, n))
+        p.append(_box(656, y, 92, 32, a, "#10b981" if a == "moves" else "#ef4444") + _box(760, y, 92, 32, b, "#10b981" if b == "moves" else "#ef4444"))
+    p.append(_panel(456, 270, 420, 200, "OTHER POINTS"))
+    p.append(_wrap(666, 312, [("Sistrunk: 1 cm block, pyramidal lobe to foramen cecum", "#bbf7d0"), "Branchial cyst: near angle of mandible, up to 10 cm", "Parotid lymphoepithelial cyst: HIV infection", ("Cystic hygroma: birth, compressible, transilluminates, endothelial lining", "#7dd3fc"), "Gastric or intestinal cyst: 2 to 11 years, male 3:1"], 62))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m10_parasitic():
+    p = _open14(470, "HYDATID CYST AND CYSTICERCOSIS (TOM p252-254)")
+    p.append(_panel(24, 50, 420, 400, "HYDATID CYST: ECHINOCOCCUS"))
+    for i, (s, c) in enumerate([("Dog: adult worm", "#f59e0b"), ("Ova in feces", "#a78bfa"), ("Sheep, cattle, man", "#3b82f6")]):
+        p.append(_box(40 + i * 132, 86, 122, 32, s, c, 10))
+        if i < 2:
+            p.append(_line(162 + i * 132, 102, 172 + i * 132, 102, c))
+    p.append('<circle cx="146" cy="216" r="78" fill="#7f1d3a" stroke="#fda4af" stroke-width="2"/><circle cx="146" cy="216" r="62" fill="#e2e8f0"/><circle cx="146" cy="216" r="56" fill="#cbd5e1"/><circle cx="146" cy="216" r="50" fill="#1d4ed8"/><circle cx="146" cy="216" r="45" fill="#0b1329"/>')
+    for x, y in [(130, 240), (150, 246), (166, 234), (140, 226), (158, 218)]:
+        p.append(f'<circle cx="{x}" cy="{y}" r="4" fill="#fbbf24"/>')
+    for y, s, c in [(164, "outer fibrous layer", "#fda4af"), (192, "laminated, non-nucleated layer", "#e2e8f0"), (220, "inner germinal layer", "#93c5fd"), (248, "hydatid sand", "#fbbf24")]:
+        p.append(_t(336, y, s, c, 10))
+    p.append(_wrap(234, 326, ["Liver commonest; tongue and angle of mandible", ("Stage 1: grape like cysts. Stage 2: infection, coarse septa", "#fbbf24"), ("Stage 3: abscesses. Stage 4: jumble of calcareous bubbles", "#fca5a5"), "Surgery; deworm dogs"], 64))
+    p.append(_panel(456, 50, 420, 400, "CYSTICERCOSIS: TAENIA SOLIUM"))
+    for i, (s, c) in enumerate([("Infested pork, eggs", "#f59e0b"), ("Intestinal wall", "#a78bfa"), ("Blood to tissues", "#3b82f6")]):
+        p.append(_box(472 + i * 132, 86, 122, 32, s, c, 10))
+        if i < 2:
+            p.append(_line(594 + i * 132, 102, 604 + i * 132, 102, c))
+    p.append('<ellipse cx="566" cy="214" rx="72" ry="54" fill="#0c4a6e" stroke="#fda4af" stroke-width="5"/><path d="M546 214 q0 -20 20 -20 q24 0 24 22 q0 24 -28 22 q-14 -2 -10 -16 q6 -12 18 -6" fill="none" stroke="#f8fafc" stroke-width="5"/>')
+    p.append(_t(566, 288, "coiled white larva in fluid", "#e2e8f0", 9.5))
+    p.append('<rect x="668" y="152" width="186" height="118" rx="8" fill="#334155"/><path d="M700 178 q14 -8 26 16 q-20 6 -26 -16 Z" fill="#f8fafc"/><rect x="762" y="180" width="38" height="8" rx="4" fill="#f8fafc" transform="rotate(24 780 184)"/><circle cx="724" cy="236" r="6" fill="#f8fafc"/><path d="M790 224 q16 -4 22 20 q-20 2 -22 -20 Z" fill="#f8fafc"/>')
+    p.append(_t(761, 288, "rod, drop or round shadows", "#e2e8f0", 9.5))
+    p.append(_wrap(666, 326, ["Tongue commonest oral site; then cheek and lips", ("Dead larvae calcify: 1 mm or more wide, 1.5 cm long", "#fbbf24"), "CNS involvement is serious", "Surgery; mebendazole has some value; cook pork properly"], 64))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m10_treatment():
+    p = _open14(480, "MARSUPIALIZATION AND ENUCLEATION (TOM p255-256; DMR p549-551)")
+    p.append(_panel(24, 50, 420, 344, "MARSUPIALIZATION (PARTSCH)"))
+    p.append(_bone(44, 104, 380, 130))
+    p.append('<path d="M150 98 V150 Q136 222 234 224 Q332 222 318 150 V98 Z" fill="#0b1329"/><path d="M150 100 V150 Q136 222 234 224 Q332 222 318 150 V100" fill="none" stroke="#a78bfa" stroke-width="5"/>')
+    p.append('<path d="M156 98 H312 V148 Q300 176 234 178 Q168 176 156 148 Z" fill="#fef3c7" stroke="#f59e0b" stroke-dasharray="4,3"/>')
+    p.append('<path d="M44 92 H150 V108 H44 Z M318 92 H424 V108 H318 Z" fill="#be123c"/>')
+    p.append(_t(234, 142, "pack in wide opening", "#78350f", 10) + _t(234, 206, "lining left", "#c4b5fd", 10))
+    p.append(_wrap(234, 256, [("Child; vital structure near; tooth to erupt; vital neighbours; fracture", "#bbf7d0"), "Simple, local anesthesia, no fistula, saves ridge and tooth", ("Long aftercare, irrigation, plug adjustment", "#fbbf24"), ("Slit-like cavity; new cyst may form", "#fca5a5")], 64))
+    p.append(_panel(456, 50, 420, 344, "ENUCLEATION"))
+    p.append(_bone(476, 104, 380, 130))
+    p.append('<path d="M582 102 V150 Q568 222 666 224 Q764 222 750 150 V102 Z" fill="#7f1d1d" stroke="#e2e8f0" stroke-width="2"/>')
+    p.append('<rect x="476" y="90" width="380" height="16" fill="#be123c"/><path d="M580 88 V108 M752 88 V108" stroke="#f8fafc" stroke-width="2.5"/>')
+    p.append(_t(666, 166, "blood clot, then new bone", "#fecaca", 10.5) + _t(666, 102, "mucoperiosteal flap", "#ffffff", 9.5))
+    p.append(_wrap(666, 256, [("Odontogenic keratocyst; recurrence of any cyst", "#bbf7d0"), "Primary closure, rapid healing, whole cavity examined", ("Healing cannot be observed; unerupted teeth removed", "#fbbf24"), ("Mandible weakened; adjacent structures at risk", "#fca5a5")], 64))
+    p.append(_box(24, 410, 852, 34, "Small radicular cysts, perhaps up to 1.5 cm, may regress after the canal is cleaned and effectively filled", "#3b82f6", 11))
+    p.append('</svg>')
+    return "".join(p)
+
+
+REGISTRY.update({
+    "om_m10_definitions_general_features": _svg_m10_general,
+    "om_m10_enlargement_classification": _svg_m10_enlargement,
+    "om_m10_primordial_keratocyst": _svg_m10_keratocyst,
+    "om_m10_gorlin_goltz_syndrome": _svg_m10_gorlin,
+    "om_m10_dentigerous_cyst": _svg_m10_dentigerous,
+    "om_m10_eruption_newborn_cysts": _svg_m10_newborn,
+    "om_m10_lateral_periodontal_gingival": _svg_m10_lateral,
+    "om_m10_ceoc_glandular_adenomatoid": _svg_m10_ceoc,
+    "om_m10_radicular_cyst": _svg_m10_radicular,
+    "om_m10_residual_paradental_buccal": _svg_m10_residual,
+    "om_m10_nasopalatine_median_cysts": _svg_m10_nasopalatine,
+    "om_m10_globulomaxillary_nasolabial": _svg_m10_globulo,
+    "om_m10_simple_aneurysmal_bone_cyst": _svg_m10_bone_cysts,
+    "om_m10_epidermoid_dermoid_cysts": _svg_m10_dermoid,
+    "om_m10_neck_soft_tissue_cysts": _svg_m10_neck,
+    "om_m10_parasitic_cysts": _svg_m10_parasitic,
+    "om_m10_treatment_of_cysts": _svg_m10_treatment,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m10_definitions_general_features": {"title": "A Balloon in a Plaster Wall", "analogy": "A slowly inflated balloon bulges the plaster, thins it, cracks it and finally shows through. The jaw goes through the same steps: hard swelling, elastic bone, egg shell crackling, fluctuation."},
+    "om_m10_enlargement_classification": {"title": "A Tea Bag in Water", "analogy": "Shed cells make the cyst fluid stronger than serum, so water is drawn in through the wall like water into a sealed bag of sugar. The bag swells and presses the bone away."},
+    "om_m10_primordial_keratocyst": {"title": "Water Running Along a Corridor", "analogy": "The keratocyst takes the easy path along soft cancellous bone instead of pushing the hard walls outward, so it can be long before the face shows anything."},
+    "om_m10_gorlin_goltz_syndrome": {"title": "One Faulty Brake, Many Accidents", "analogy": "PTCH is a brake on growth. When it is faulty, trouble appears in many places at once: jaws, skin, ribs, eyes and brain."},
+    "om_m10_dentigerous_cyst": {"title": "A Shower Cap on the Crown", "analogy": "The cyst fits over the crown like a shower cap held by elastic at the neck of the tooth. Fill the cap with water and the tooth is pushed backwards."},
+    "om_m10_eruption_newborn_cysts": {"title": "A Tooth Under a Thin Roof", "analogy": "In an eruption cyst the tooth has left the bone and waits under a fluid filled roof of gum. Open the roof and it comes through."},
+    "om_m10_lateral_periodontal_gingival": {"title": "The Same Seed, Indoors and Outdoors", "analogy": "The same leftover rests of dental lamina form a cyst. Inside bone it is the lateral periodontal cyst; outside, in the gum, it is the gingival cyst."},
+    "om_m10_ceoc_glandular_adenomatoid": {"title": "Snow Globes in the Jaw", "analogy": "White flecks in a dark cavity look like a snow globe: scattered flecks in the calcifying cyst, a ring of flecks near the edge in the adenomatoid lesion."},
+    "om_m10_radicular_cyst": {"title": "A Leaking Drainpipe", "analogy": "The dead root canal leaks irritants at the root tip. Fix the pipe with root canal treatment and the pool at its end often dries up."},
+    "om_m10_residual_paradental_buccal": {"title": "The Puddle Left Behind", "analogy": "Pull out the leaking pipe but leave the puddle and it stays on: that is a residual cyst. The buccal cyst instead pushes the feet of the tooth towards the tongue so that its head leans to the cheek."},
+    "om_m10_nasopalatine_median_cysts": {"title": "A Shadow That Draws a Heart", "analogy": "The cyst itself is round. The nasal spine casts a white notch at the top, and the notch turns the circle into a heart."},
+    "om_m10_globulomaxillary_nasolabial": {"title": "A Pear in the Bone, a Cushion Under the Nose", "analogy": "One hangs like an upside down pear between two roots; the other is a soft cushion under the side of the nose that lifts the nostril."},
+    "om_m10_simple_aneurysmal_bone_cyst": {"title": "An Empty Room and a Blood Soaked Sponge", "analogy": "The simple bone cyst is an empty room that reaches up between the roots. The aneurysmal bone cyst is a sponge full of blood that keeps blowing the walls out."},
+    "om_m10_epidermoid_dermoid_cysts": {"title": "Upstairs and Downstairs of the Mylohyoid", "analogy": "The mylohyoid is the floor. A cyst upstairs lifts the tongue; a cyst downstairs hangs as a double chin."},
+    "om_m10_neck_soft_tissue_cysts": {"title": "A Bead on a String", "analogy": "The thyroglossal cyst is a bead on a string tied to the tongue and hyoid. Pull the string by swallowing or putting out the tongue and the bead rises."},
+    "om_m10_parasitic_cysts": {"title": "Wrong House for the Guest", "analogy": "The larva reaches man by mistake, cannot finish its life cycle and settles in a cyst. When it dies it turns to chalk and shows up on the film."},
+    "om_m10_treatment_of_cysts": {"title": "Open the Tent or Remove It", "analogy": "Marsupialization opens the tent, lets it collapse and waits. Enucleation takes the whole tent away and closes the ground over it."},
+})
+
+FLASHCARDS.update({
+    "om_m10_definitions_general_features": [
+        {"q": "Kramer's definition?", "a": "Pathologic cavity having fluid, semifluid, or gaseous content but not always is lined by epithelium (TOM p228)."},
+        {"q": "Air on aspiration?", "a": "Needle is in the antrum (TOM p229)."},
+        {"q": "Both walls expanded?", "a": "Often a lesion other than cyst (TOM p228)."},
+        {"q": "Lip numbness in a cyst?", "a": "Acute infection with neuropraxia (TOM p228)."},
+        {"q": "CT sections?", "a": "2-5 mm axial, 4 mm coronal (DMR p512)."}
+    ],
+    "om_m10_enlargement_classification": [
+        {"q": "Osmotic difference?", "a": "Cyst fluid 10 mosmoles above serum (TOM p229)."},
+        {"q": "Resorbing prostaglandins?", "a": "PGE2 and PGE3 (TOM p229)."},
+        {"q": "Transudation in which cyst?", "a": "Follicular; exudation in periodontal (TOM p229)."},
+        {"q": "Year of Robinson and Gorlin?", "a": "1945 and 1964 (TOM p230)."},
+        {"q": "WHO 1995 excludes?", "a": "Radicular and mucus cysts (TOM p230)."}
+    ],
+    "om_m10_primordial_keratocyst": [
+        {"q": "Origin of primordial cyst?", "a": "Stellate reticulum before mineralization (DMR p513)."},
+        {"q": "OKC share of jaw cysts?", "a": "About 11 percent (DMR p515)."},
+        {"q": "OKC aspirate?", "a": "Thick, yellow, cheesy keratin (DMR p515)."},
+        {"q": "Four radiological types?", "a": "Envelopmental, replacement, extraneous, collateral (DMR p516)."},
+        {"q": "Why does it recur?", "a": "Thin lining and satellite microcysts (DMR p514)."}
+    ],
+    "om_m10_gorlin_goltz_syndrome": [
+        {"q": "Gene?", "a": "PTCH, tumor suppressor (TOM p254)."},
+        {"q": "Age window?", "a": "5 to 30 years (TOM p254)."},
+        {"q": "PA skull sign?", "a": "Calcified falx cerebri (TOM p254)."},
+        {"q": "Rib sign?", "a": "Bifid rib (TOM p254)."},
+        {"q": "Screening film?", "a": "OPG (DMR p519)."}
+    ],
+    "om_m10_dentigerous_cyst": [
+        {"q": "Attachment?", "a": "Cementoenamel junction (TOM p232)."},
+        {"q": "Normal follicle?", "a": "2 to 3 mm; over 5 mm suspicious (TOM p234)."},
+        {"q": "Three types?", "a": "Central, lateral, circumferential (TOM p232-233)."},
+        {"q": "Blue domed cyst?", "a": "Dentigerous cyst containing blood (TOM p232)."},
+        {"q": "Bilateral cysts?", "a": "Basal cell nevus syndrome, cleidocranial dysplasia, amelogenesis imperfecta (TOM p232)."}
+    ],
+    "om_m10_eruption_newborn_cysts": [
+        {"q": "Eruption hematoma?", "a": "Eruption cyst containing blood (TOM p234)."},
+        {"q": "Treatment of eruption cyst?", "a": "Excision of the roof (TOM p234)."},
+        {"q": "Epstein's pearls?", "a": "Midpalatine raphe (TOM p238)."},
+        {"q": "Bohn's nodules?", "a": "Junction of hard and soft palate (TOM p238)."},
+        {"q": "Dental lamina cyst age limit?", "a": "Rare after 3 months (TOM p238)."}
+    ],
+    "om_m10_lateral_periodontal_gingival": [
+        {"q": "Common origin?", "a": "Postfunctional dental lamina rests (TOM p236)."},
+        {"q": "Mean age of LPC?", "a": "50 years, range 22 to 85 (TOM p236)."},
+        {"q": "Botryoid coined by?", "a": "Waldron (TOM p236)."},
+        {"q": "Faint cup shaped shadow?", "a": "Gingival cyst of adult (TOM p237)."},
+        {"q": "Lateral radicular cyst differs by?", "a": "Non-vital tooth, lamina dura not intact (TOM p236)."}
+    ],
+    "om_m10_ceoc_glandular_adenomatoid": [
+        {"q": "Gorlin's cyst?", "a": "CEOC, described in 1962 (TOM p238)."},
+        {"q": "Ghost cell?", "a": "Swollen eosinophilic cell without nucleus (TOM p240)."},
+        {"q": "Keratin on CT?", "a": "100 to 200 HU (DMR p528)."},
+        {"q": "Sialo-odontogenic cyst?", "a": "Glandular odontogenic cyst (TOM p240)."},
+        {"q": "Adenomatoid odontogenic cyst site?", "a": "Anterior maxilla (TOM p235)."}
+    ],
+    "om_m10_radicular_cyst": [
+        {"q": "Source of epithelium?", "a": "Cell rests of Malassez (TOM p241)."},
+        {"q": "Size rule?", "a": "Over 1.5 cm cyst; under 1.5 cm granuloma (TOM p242)."},
+        {"q": "Commonest site?", "a": "Maxillary anterior teeth (TOM p241)."},
+        {"q": "Morse's reagent?", "a": "Alkaline copper tartrate (TOM p242)."},
+        {"q": "Treatment of choice?", "a": "Root canal treatment (TOM p243)."}
+    ],
+    "om_m10_residual_paradental_buccal": [
+        {"q": "Average age of residual cyst?", "a": "About 52 years (TOM p243)."},
+        {"q": "Craig 1976?", "a": "Paradental cyst (TOM p244)."},
+        {"q": "Best film for buccal bifurcation cyst?", "a": "Mandibular occlusal (DMR p534)."},
+        {"q": "Tooth tilt?", "a": "Apices lingual, occlusal surface buccal (DMR p534)."},
+        {"q": "First sign of healing?", "a": "Gradual loss of the cortex (TOM p245)."}
+    ],
+    "om_m10_nasopalatine_median_cysts": [
+        {"q": "Why heart shaped?", "a": "Superimposed anterior nasal spine (TOM p246)."},
+        {"q": "Normal incisive fossa?", "a": "Under 6 mm, no symptoms (TOM p246-247)."},
+        {"q": "Sex ratio?", "a": "Males three times more (TOM p246)."},
+        {"q": "Median palatine cyst site?", "a": "Behind the incisive canal, premolar-molar region (DMR p538)."},
+        {"q": "Anterior alveolar cyst?", "a": "Closer to the incisor crowns than roots (TOM p248)."}
+    ],
+    "om_m10_globulomaxillary_nasolabial": [
+        {"q": "Inverted pear?", "a": "Globulomaxillary cyst (DMR p539)."},
+        {"q": "Klestadt's cyst?", "a": "Nasolabial cyst (TOM p247)."},
+        {"q": "Kidney shape?", "a": "Nasolabial cyst with contrast, tangential view (TOM p247)."},
+        {"q": "Sex ratio of nasolabial cyst?", "a": "Women 3:1 (TOM p247)."},
+        {"q": "Vitality in globulomaxillary cyst?", "a": "Usually vital (DMR p538)."}
+    ],
+    "om_m10_simple_aneurysmal_bone_cyst": [
+        {"q": "Lining of simple bone cyst?", "a": "Connective tissue, no epithelium (DMR p544)."},
+        {"q": "Typical border?", "a": "Scalloped between the roots (TOM p249)."},
+        {"q": "Aspiration?", "a": "Usually unproductive (TOM p248)."},
+        {"q": "Soap bubble, ballooning?", "a": "Aneurysmal bone cyst (DMR p547)."},
+        {"q": "Bruit present?", "a": "Central hemangioma (DMR p547)."}
+    ],
+    "om_m10_epidermoid_dermoid_cysts": [
+        {"q": "Epidermoid or dermoid: appendages?", "a": "Present only in the dermoid (TOM p249-250)."},
+        {"q": "Double chin?", "a": "Inframylohyoid dermoid (TOM p250)."},
+        {"q": "Lipiodol?", "a": "Iodine with poppy seed oil (TOM p250)."},
+        {"q": "Transillumination in dermoid?", "a": "Usually negative (TOM p250)."},
+        {"q": "Gardner's syndrome?", "a": "Epidermoid cysts (TOM p250)."}
+    ],
+    "om_m10_neck_soft_tissue_cysts": [
+        {"q": "Moves with tongue protrusion?", "a": "Thyroglossal duct cyst (TOM p251)."},
+        {"q": "Sistrunk operation?", "a": "1 cm block of tissue with the duct to the foramen cecum (TOM p251-252)."},
+        {"q": "Parotid lymphoepithelial cyst?", "a": "HIV infection (TOM p251)."},
+        {"q": "Branchial cyst site?", "a": "Angle of mandible, anterior to sternocleidomastoid (TOM p251)."},
+        {"q": "Lining of cystic hygroma?", "a": "Endothelial cells (TOM p252)."}
+    ],
+    "om_m10_parasitic_cysts": [
+        {"q": "Hydatid parasite?", "a": "Echinococcus granulosus, E. multilocularis (TOM p252)."},
+        {"q": "Hydatid sand?", "a": "Brood capsules and scolices (TOM p253)."},
+        {"q": "Stage 4 on radiograph?", "a": "Meaningless jumble of calcareous bubbles (TOM p253)."},
+        {"q": "Cysticercosis parasite?", "a": "Taenia solium larva (TOM p253)."},
+        {"q": "Commonest oral site?", "a": "Tongue (TOM p253)."}
+    ],
+    "om_m10_treatment_of_cysts": [
+        {"q": "Partsch's operation?", "a": "Marsupialization (TOM p255)."},
+        {"q": "Indication for enucleation?", "a": "Keratocyst and recurrent cysts (TOM p255)."},
+        {"q": "Main risk of marsupialization?", "a": "Invagination and new cyst formation (TOM p255)."},
+        {"q": "What fills an enucleated cavity?", "a": "Blood clot that organizes into bone (TOM p255)."},
+        {"q": "Cyst size that may regress?", "a": "Perhaps up to 1.5 cm (TOM p255)."}
     ],
 })

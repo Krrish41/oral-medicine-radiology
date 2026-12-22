@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8 and 9.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25) and 14.
 """
 
 CHAPTERS = [
@@ -306,6 +306,33 @@ CHAPTERS = [
 | **Dermatitis herpetiformis** | Celiac; granular IgA; dapsone 100-200 mg/day | Linear IgA disease: BP 180, oral 25 percent (p403-404) |
 | **Epidermolysis bullosa** | Simplex, dystrophic, junctional (Herlitz), acquired (type VII collagen) | Mitten deformity: recessive dystrophic (p404-406) |
 | **Angina bullosa hemorrhagica** | Badham 1967; blood blister, soft palate | Antiseptic mouthwash; airway risk (p406) |"""
+            },
+            {
+                "title": "17. Oral Medicine Chapter 10: Cysts of Orofacial Region (with Radiology Chapter 25)",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Cyst (Kramer 1974)** | Fluid, semifluid or gas; not always epithelium lined | Straw fluid cyst; air antrum; nothing solid lesion (TOM p228-229) |
+| **Enlargement** | Mural, hydrostatic, bone resorbing factor (Harries) | 10 mosmoles above serum; PGE2, PGE3 (TOM p229) |
+| **Classifications** | Robinson 1945, Gorlin 1964, WHO 1995, Shear | WHO table excludes radicular and mucus cysts (TOM p230) |
+| **Keratocyst** | 11 percent of jaw cysts; over 50 percent at the angle | Little expansion; cheesy keratin; satellite cysts (DMR p514-516) |
+| **Gorlin-Goltz** | PTCH, autosomal dominant, 5 to 30 years | Bifid rib, calcified falx, palmar pits (TOM p254) |
+| **Dentigerous** | Attached at CEJ; third molar, canine | Follicle 2-3 mm normal, over 5 mm suspicious (TOM p231-234) |
+| **Eruption cyst** | Under 10 years; eruption hematoma | Excise the roof (TOM p234) |
+| **Newborn cysts** | Epstein raphe; Bohn palate junction; dental lamina ridge | No treatment (TOM p238) |
+| **Lateral periodontal** | Vital premolar region, under 1 cm, mean 50 years | Gingival cyst is the soft tissue counterpart (TOM p236-237) |
+| **CEOC (Gorlin 1962)** | 75 percent anterior to first molar; ghost cells | Keratin 100-200 HU, calcification 800-1600 HU (DMR p528) |
+| **Glandular odontogenic** | Sialo-odontogenic, mucoepidermoid | Recurs (TOM p240) |
+| **Radicular** | Non-vital, maxillary anterior, 1.5 to 3 cm | Under 1.5 cm granuloma; root canal treatment first (TOM p241-243) |
+| **Residual** | Average 52 years, male 2:1, 5-10 mm | Pre-extraction film (TOM p243) |
+| **Paradental, buccal** | Craig 1976 third molar; child first molar | Occlusal film: apices to lingual cortex (TOM p244-245; DMR p534) |
+| **Nasopalatine** | Male 3:1; heart shape; 10 percent of jaw cysts | Fossa under 6 mm normal (TOM p246; DMR p535) |
+| **Globulomaxillary, nasolabial** | Inverted pear; kidney with contrast (Klestadt) | Nasolabial is soft tissue, women 3:1 (TOM p247; DMR p539) |
+| **Simple bone cyst** | 6 to 20 years, male 3:2; scalloped; dry tap | No epithelium (TOM p248-249) |
+| **Aneurysmal bone cyst** | Under 30, female; ballooning, soap bubble | No bruit; curettage or cryosurgery (DMR p547-549) |
+| **Dermoid** | 12 to 25 years; supramylohyoid, inframylohyoid | Does not move with tongue (TOM p250) |
+| **Thyroglossal** | Midline, moves with tongue; week 4 to week 10 | Sistrunk, 1 cm block (TOM p251-252) |
+| **Parasitic** | Echinococcus; Taenia solium | Calcareous bubbles; drop shaped calcification (TOM p253) |
+| **Treatment** | Partsch marsupialization; enucleation | Enucleate keratocyst and recurrences (TOM p255) |"""
             }
         ]
     }

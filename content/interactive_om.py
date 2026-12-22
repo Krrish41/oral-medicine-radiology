@@ -218,3 +218,110 @@ PRESETS.update({
         ]
     }
 })
+
+
+# ---------------------------------------------------------------- TOM Chapter 10 with DMR Chapter 25
+def _t10(name, badge, line, summary):
+    return {"name": name, "badge": badge, "hemodynamics": line, "summary": summary}
+
+
+PRESETS.update({
+    "om_m10_definitions_general_features": {"title": "Cyst Shape on the Radiograph (DMR p512)", "types": [
+        _t10("Round or oval", "Common", "Radicular | Dentigerous", "Well defined radiolucency with a sharp radiopaque margin."),
+        _t10("Heart shaped", "Midline", "Incisive Canal Cyst", "Anterior nasal spine superimposed over the cavity."),
+        _t10("Inverted pear", "Maxilla", "Globulomaxillary Cyst", "Between maxillary lateral incisor and canine."),
+        _t10("Scalloped", "Mandible", "Traumatic Bone Cyst", "Extends up between vital roots.")]},
+    "om_m10_enlargement_classification": {"title": "Harries' Theories of Enlargement (TOM p229)", "types": [
+        _t10("Mural growth", "Lining", "Cell Division | Squames", "Keratocyst grows by accumulated mural squames (Kramer)."),
+        _t10("Hydrostatic", "Fluid", "Secretion | Transudation | Dialysis", "Cyst fluid is 10 mosmoles above serum."),
+        _t10("Bone resorbing factor", "Chemical", "PGE2 | PGE3", "Released by capsule and leukocytes.")]},
+    "om_m10_primordial_keratocyst": {"title": "Radiological Types of Keratocyst (DMR p516)", "types": [
+        _t10("Envelopmental", "Tooth Inside", "Unerupted Tooth", "Embraces an adjacent unerupted tooth."),
+        _t10("Replacement", "Tooth Missing", "In Place of Tooth", "Forms in the place of normal teeth."),
+        _t10("Extraneous", "Ramus", "Away From Teeth", "In the ascending ramus away from the teeth."),
+        _t10("Collateral", "Beside Root", "Mimics LPC", "Indistinguishable radiologically from the lateral periodontal cyst.")]},
+    "om_m10_gorlin_goltz_syndrome": {"title": "Systems in Gorlin-Goltz Syndrome (TOM p254)", "types": [
+        _t10("Jaws", "Keratocysts", "Multiple Quadrants", "Multiple odontogenic keratocysts, mild prognathism."),
+        _t10("Skin", "Basal Cell", "Palmar Pits", "Brownish papules, less aggressive than solitary carcinoma."),
+        _t10("Skeleton", "Bifid Rib", "Short Metacarpals", "Kyphoscoliosis, vertebral fusion, polydactyly."),
+        _t10("Skull and brain", "Calcified Falx", "Medulloblastoma", "Bossing, hydrocephalus, agenesis of corpus callosum."),
+        _t10("Eye", "Hypertelorism", "Strabismus", "Dystopia canthorum, congenital blindness.")]},
+    "om_m10_dentigerous_cyst": {"title": "Radiographic Types of Dentigerous Cyst (TOM p232-233)", "types": [
+        _t10("Central", "Thoma", "Symmetrical", "Crown enveloped; tooth pushed away from its direction of eruption."),
+        _t10("Lateral", "Thoma", "One Aspect", "Partially erupted mandibular molar."),
+        _t10("Circumferential", "Thoma", "Whole Tooth", "Tooth may erupt through the cyst."),
+        _t10("Class I", "Mourshed", "Completely Unerupted", "Lack of space, malposition of germ, or supernumerary tooth."),
+        _t10("Class II", "Mourshed", "Partially Erupted", "Associated with partially erupted teeth.")]},
+    "om_m10_eruption_newborn_cysts": {"title": "Cysts of Infants and Children (TOM p234, p238)", "types": [
+        _t10("Eruption cyst", "Under 10 Years", "Soft Tissue", "Over an erupting tooth; excise the roof."),
+        _t10("Epstein's pearls", "Newborn", "Midpalatine Raphe", "Keratin filled, from entrapped epithelium."),
+        _t10("Bohn's nodules", "Newborn", "Palate Junction", "From palatal salivary gland structure."),
+        _t10("Dental lamina cyst", "Under 3 Months", "Ridge Crest", "Whitish nodules that rupture by themselves.")]},
+    "om_m10_lateral_periodontal_gingival": {"title": "Dental Lamina Rest Cysts of Adults (TOM p235-237)", "types": [
+        _t10("Lateral periodontal", "Intraosseous", "Under 1 cm", "Vital mandibular canine and premolar region."),
+        _t10("Botryoid", "Multilocular", "Recurs", "Cluster of lateral periodontal cysts."),
+        _t10("Gingival of adult", "Extraosseous", "Dome | Bluish", "Faint shadow of superficial erosion or none.")]},
+    "om_m10_ceoc_glandular_adenomatoid": {"title": "Praetorius' Types of CEOC (TOM p239)", "types": [
+        _t10("Simple unicystic", "Type 1", "Cyst Only", "Simple unicystic type."),
+        _t10("Odontome producing", "Type 2", "With Odontoma", "Unicystic odontome producing type."),
+        _t10("Ameloblastomatous", "Type 3", "Proliferating", "Unicystic ameloblastomatous proliferating type.")]},
+    "om_m10_radicular_cyst": {"title": "Periodontal Cyst Positions (TOM p230, p241; DMR p513, p529)", "types": [
+        _t10("Apical", "Commonest", "Root Apex", "Non-vital tooth, border continuous with lamina dura."),
+        _t10("Lateral", "Accessory Canal", "Mesial or Distal", "At the opening of an accessory canal."),
+        _t10("Residual", "After Extraction", "Edentulous Ridge", "Remains when the tooth is removed.")]},
+    "om_m10_residual_paradental_buccal": {"title": "Inflammatory Cysts Other Than Radicular (TOM p243-245)", "types": [
+        _t10("Residual", "Average 52 Years", "5 to 10 mm", "History of extraction."),
+        _t10("Paradental", "Craig 1976", "Third Molar", "Pericoronitis; vital tooth; intact ligament space."),
+        _t10("Buccal bifurcation", "Child", "First Molar", "Apices tilt to the lingual cortex.")]},
+    "om_m10_nasopalatine_median_cysts": {"title": "Midline Cysts (TOM p245-248; DMR p535-542)", "types": [
+        _t10("Nasopalatine", "Commonest", "Heart Shape", "Incisive canal; males 3:1."),
+        _t10("Palatine papilla", "Soft Tissue", "No Bone Change", "Anterior to the incisive foramen."),
+        _t10("Median palatine", "Rare", "Behind Canal", "Premolar-molar region; vital teeth."),
+        _t10("Anterior alveolar", "Labial", "Near Crowns", "Between the two incisors."),
+        _t10("Median mandibular", "Rare", "Symphysis", "Inferior part; lamina dura intact.")]},
+    "om_m10_globulomaxillary_nasolabial": {"title": "Lateral Maxillary Cysts (TOM p247; DMR p538-541)", "types": [
+        _t10("Globulomaxillary", "Bone", "Inverted Pear", "Between lateral incisor and canine."),
+        _t10("Nasolabial", "Soft Tissue", "Kidney Shape", "Klestadt's cyst; women 3:1.")]},
+    "om_m10_simple_aneurysmal_bone_cyst": {"title": "Pseudocysts (DMR p513, p544-549)", "types": [
+        _t10("Simple bone cyst", "Empty Cavity", "Scalloped", "Vital teeth, non-productive aspiration."),
+        _t10("Aneurysmal bone cyst", "Hemorrhagic", "Soap Bubble", "Rapid painful ballooning, no bruit."),
+        _t10("Static bone cyst", "Developmental", "Below Canal", "Listed as latent; Stafne defect lies below the mandibular canal.")]},
+    "om_m10_epidermoid_dermoid_cysts": {"title": "Types of Dermoid Cyst (TOM p250)", "types": [
+        _t10("Median supramylohyoid", "Intraoral", "Tongue Raised", "Interferes with breathing, speech and eating."),
+        _t10("Median inframylohyoid", "Extraoral", "Double Chin", "Submental swelling."),
+        _t10("Lateral supramylohyoid", "Lateral", "Above Mylohyoid", "Lateral variety above the muscle."),
+        _t10("Lateral inframylohyoid", "Lateral", "Below Mylohyoid", "Lateral variety below the muscle.")]},
+    "om_m10_neck_soft_tissue_cysts": {"title": "Cysts of the Neck and Oral Floor (TOM p251-252)", "types": [
+        _t10("Thyroglossal", "Midline", "Moves With Tongue", "Sistrunk operation."),
+        _t10("Branchial cleft", "Lateral", "Angle of Mandible", "Anterior to the sternocleidomastoid."),
+        _t10("Cystic hygroma", "Birth", "Compressible", "Dilated lymphatics, endothelial lining."),
+        _t10("Oral alimentary tract", "2 to 11 Years", "Gastric Mucosa", "Anterior tongue, floor of mouth."),
+        _t10("Thymic", "Rare", "Neck to Sternal Notch", "Thymic tissue in the wall.")]},
+    "om_m10_parasitic_cysts": {"title": "Four Radiographic Stages of Hydatid Disease (TOM p253)", "types": [
+        _t10("Stage 1", "Cystic", "Grape Like", "Medulla expanded, sharply demarcated."),
+        _t10("Stage 2", "Infected", "Osteitis", "New periosteal bone, coarse septa, possible fracture."),
+        _t10("Stage 3", "Abscess", "Confluent", "Abscesses break into soft tissue."),
+        _t10("Stage 4", "Destroyed", "Calcareous Bubbles", "Meaningless jumble of calcareous bubbles.")]},
+    "om_m10_treatment_of_cysts": {"title": "Three Ways to Treat a Jaw Cyst (TOM p255-256)", "types": [
+        _t10("Root canal filling", "Conservative", "Small Radicular", "Regression seen perhaps up to 1.5 cm."),
+        _t10("Marsupialization", "Partsch", "Open and Packed", "Large cysts, children, vital structures nearby."),
+        _t10("Enucleation", "Complete Removal", "Primary Closure", "Keratocyst and recurrent lesions.")]},
+})
+
+SPOTTERS = [
+    {"id": "spot_m10_heart", "title": "Heart Shaped Radiolucency Between Upper Central Incisors", "clue": "Corticated midline radiolucency over the apices of vital central incisors, notched above by a white V, with diverging roots.",
+     "diagnosis": "Nasopalatine duct (incisive canal) cyst.", "viva_pearl": "The notch is the anterior nasal spine; under 6 mm without symptoms is a normal incisive fossa (TOM p246-247)."},
+    {"id": "spot_m10_scallop", "title": "Scalloped Radiolucency Between Vital Molar Roots", "clue": "Teenager, mandibular body, radiolucency arching up between the molar roots with lamina dura preserved; needle aspiration is dry.",
+     "diagnosis": "Simple (traumatic, solitary) bone cyst.", "viva_pearl": "It has no epithelial lining; explore, then curette (TOM p248-249; DMR p545)."},
+    {"id": "spot_m10_crown", "title": "Radiolucency Around the Crown of an Impacted Third Molar", "clue": "Unilocular corticated radiolucency attached at the cementoenamel junction of an unerupted, displaced third molar.",
+     "diagnosis": "Dentigerous cyst, central variety.", "viva_pearl": "Normal follicle is 2 to 3 mm; over 5 mm is suspicious (TOM p232-234)."},
+]
+
+PAIRS = [
+    {"id": "comp_m10_cyst_granuloma", "title": "Radicular Cyst versus Periapical Granuloma (TOM p242-243)", "table": [
+        ["Radicular cyst", "Over 1.5 cm; thin hyperostotic border more likely", "Straw colored fluid; intense albumin pattern"],
+        ["Periapical granuloma", "Under 1.5 cm", "Faint to moderate albumin pattern"]]},
+    {"id": "comp_m10_marsup_enuc", "title": "Marsupialization versus Enucleation (TOM p255-256)", "table": [
+        ["Marsupialization", "Opened and packed; deeper lining left", "Preserves teeth and nerve; long aftercare"],
+        ["Enucleation", "Whole cyst removed; primary closure", "Rapid healing; may weaken the mandible"]]},
+]

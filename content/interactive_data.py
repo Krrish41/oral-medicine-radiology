@@ -563,5 +563,7 @@ EXAM_RUBRIC_CRITERIA = [
 
 
 # ---------------------------------------------------------------- Part A: Oral Medicine (TOM Reference)
-from content.interactive_om import PRESETS as _OM_PRESETS
+from content.interactive_om import PRESETS as _OM_PRESETS, SPOTTERS as _OM_SPOTTERS, PAIRS as _OM_PAIRS
 CLASSIFICATION_PRESETS.update(_OM_PRESETS)
+SPOTTER_HOTSPOTS.extend(_OM_SPOTTERS)
+COMPARISON_PAIRS.extend(_OM_PAIRS)
