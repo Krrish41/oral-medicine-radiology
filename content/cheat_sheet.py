@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15 and 16 (with DMR Chapter 24).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24) and 17.
 """
 
 CHAPTERS = [
@@ -484,6 +484,33 @@ CHAPTERS = [
 | **Danger space** | Retropharyngeal | Children under 5; leads to the mediastinum (TOM p469) |
 | **Cavernous sinus thrombosis** | III, IV, VI; Staphylococcus aureus | Chloramphenicol 1 g IV 6 hourly (TOM p470-471) |
 | **Necrotizing fasciitis** | Meleney 1924; color change in 36 hours | Muscle spared; debridement (TOM p472-473) |"""
+            },
+            {
+                "title": "23. Oral Medicine Chapter 17: Oral Pigmentation",
+                "content": """| Item | Value | Highest-Yield Note |
+|---|---|---|
+| **Melanin** | Tyrosine to dihydroxyphenylalanine | Tyrosinase, a copper enzyme, in neural crest melanocytes (TOM p479-487) |
+| **Three melanins** | Eumelanin, pheomelanin, neuromelanin | Brown-black, yellow-red, black (TOM p480) |
+| **Petechiae; ecchymosis** | 1-2 mm; over 3 mm (p481), over 2 cm (p494) | No blanching (TOM p481, p494) |
+| **Hemangioma** | 85 percent regress after puberty | Blanches on diascopy (TOM p482) |
+| **Varix** | 1 percent sodium tetradecyl sulfate, 0.05-0.15 mL/cm3 | Seventh decade; caviar tongue (TOM p482-483) |
+| **Kaposi's sarcoma** | 1872; male 20 to 1; 25-30 Gy in 1 week | Vinblastine 0.01-0.04 mg; CD4 decides (TOM p483-484) |
+| **Blue nevus** | Cellular type 1-3 cm | Tyndall effect (TOM p485) |
+| **Melanotic macule** | Under 1 cm | Lower lip; melanocyte number normal (TOM p485) |
+| **Melanoacanthoma** | Mishima and Pinkus 1960 | Young black females, buccal mucosa, reactive (TOM p486) |
+| **Smoker's melanosis** | 25-31 percent; 3, 9, 31 percent by dose | Anterior lower labial gingiva (TOM p487-488) |
+| **Melanoma types** | 65-70, 13-15, 5-10 percent | Acral lentiginous is the commonest oral type (TOM p488) |
+| **Melanoma site and age** | 80 percent palate, maxillary gingiva; average 55 | ABCD; moth-eaten bone (TOM p488-489) |
+| **Drug pigment** | Up to 1 year after stopping | Hard palate, slate-gray (TOM p489-490) |
+| **Addison's disease** | 1 in 100000; cortisone 25-40 mg daily | High ACTH; 17-ketosteroids low (TOM p491-492) |
+| **Peutz-Jegher's syndrome** | LKB1, 19p13.3; spots 1-10 mm; cancer 50 percent | Jejunal polyps; buccal spots persist (TOM p492-493) |
+| **Hemochromatosis** | Cirrhosis, diabetes, cardiac failure, bronze skin | Tan is melanin; palate junction (TOM p495) |
+| **Hematoma** | Clots in 24 hours; observe 2 weeks | Airway in floor of mouth (TOM p495-496) |
+| **Amalgam tattoo** | 8 percent; female 1.8 to 1 | Metal on the film: no biopsy (TOM p496-497) |
+| **Bismuth, lead lines** | Blue black papillae; gray black margin | Paper test; EDTA, DMSA, DMPS (TOM p497-498) |
+| **Mercurialism** | Under 2 years; raw beef skin | Sound teeth exfoliate; bruxism (TOM p498) |
+| **Other metals** | Silver slate blue, copper bluish green, zinc bluish gray, chromium orange | Clapton line is copper (TOM p499-500) |
+| **Albinism; vitiligo** | Eye examination; PUVA | Inherited; progressive (TOM p500-501) |"""
             }
         ]
     }

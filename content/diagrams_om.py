@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, analogies and flashcards for Part A (Oral Medicine, TOM Reference).
 Merged into the registries of diagrams_data.py. Zero textbook images, radiographs or Unicode emojis.
-Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27), 14, 15 and 16 (with DMR Reference Chapter 24).
+Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27), 14, 15, 16 (with DMR Reference Chapter 24) and 17.
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -4918,4 +4918,437 @@ FLASHCARDS.update({
     "om_m16_mediastinitis_septicemia_nf": [{"q": "What is DNM?", "a": "Descending necrotizing mediastinitis, a complication of odontogenic infection (TOM p472)."}, {"q": "Which path leads infection to the mediastinum?", "a": "Lateral pharyngeal space, then the visceral space (TOM p472)."}, {"q": "How does bacteremia differ from septicemia?", "a": "Septicemia has overwhelming proliferation and toxins; bacteremia is only circulating bacteria (TOM p472)."}, {"q": "What is warm shock?", "a": "Hyperdynamic shock with dry warm skin and normal cardiac output (TOM p472)."}, {"q": "Who first recognized necrotizing fasciitis?", "a": "Meleney in 1924 (TOM p472)."}],
     "om_m16_focal_infection": [{"q": "Define focus of infection.", "a": "A circumscribed area infected with exogenous pathogens, usually near a mucous or cutaneous surface (TOM p475)."}, {"q": "Define focal infection.", "a": "Metastasis from a focus of organisms or their products capable of injuring tissue (TOM p475)."}, {"q": "Name the three oral foci.", "a": "Infected periapical lesions, infected root canals and periodontal disease (TOM p475)."}, {"q": "Which heart disease is related to oral foci?", "a": "Subacute bacterial endocarditis (TOM p476)."}, {"q": "Which organ disease has little relation to oral foci?", "a": "Renal disease (TOM p476)."}],
     "om_m16_pits_fistulae": [{"q": "What are the foveae palatini?", "a": "Two indentations formed by coalescence of mucous gland ducts near the midline of the palate (TOM p476)."}, {"q": "What are the complaints in oronasal fistula?", "a": "Food passing into the nose and nasal speech (TOM p476)."}, {"q": "Where does a patent nasopalatine duct open?", "a": "On each side of the palatine papilla (TOM p476)."}, {"q": "Where does the second branchial sinus open?", "a": "Near the anterior border of sternocleidomastoid in the lower neck (TOM p476)."}, {"q": "What is a pustule?", "a": "A small superficial elevation filled with pus (TOM p476)."}],
+})
+
+
+# ---------------------------------------------------------------- TOM Chapter 17 (oral pigmentation)
+
+_GUM, _PIG = "#f9a8d4", "#1c1917"
+
+
+def _scallop(cx, cy, n=4, tw=40):
+    """Scalloped gingival margin over n teeth, papillae between them."""
+    x0 = cx - n * tw / 2
+    d = f"M{x0:.0f} {cy - 8} "
+    for i in range(n):
+        d += f"Q{x0 + (i + 0.5) * tw:.0f} {cy + 24} {x0 + (i + 1) * tw:.0f} {cy - 8} "
+    return d
+
+
+def _gum(cx, cy, margin=None, papilla=None, spots=(), n=4, tw=40, dash="", tooth="#f1f5f9", gum=_GUM):
+    """Lower labial gingiva with crowns; optional colored margin line, papilla color and pigment spots."""
+    x0 = cx - n * tw / 2
+    s = "".join(f'<rect x="{x0 + i * tw + 2:.0f}" y="{cy - 46}" width="{tw - 4}" height="62" rx="9" fill="{tooth}" stroke="#64748b"/>' for i in range(n))
+    s += _path(_scallop(cx, cy, n, tw) + f"V{cy + 52} H{x0:.0f} Z", "#be185d", 1, gum)
+    if margin:
+        s += _path(_scallop(cx, cy, n, tw), margin, 6, dash=dash)
+    if papilla:
+        s += "".join(_path(f"M{x0 + i * tw - 11:.0f} {cy + 6} L{x0 + i * tw:.0f} {cy - 7} L{x0 + i * tw + 11:.0f} {cy + 6} Z", papilla, 1, papilla) for i in range(1, n))
+    return s + "".join(_oval(cx + a, cy + b, r, r * 0.65, c, "none", 0) for a, b, r, c in spots)
+
+
+def _palate17(cx, cy, spots=()):
+    s = _path(f"M{cx - 58} {cy + 56} Q{cx - 70} {cy - 62} {cx} {cy - 62} Q{cx + 70} {cy - 62} {cx + 58} {cy + 56} Z", "#be185d", 1.5, _GUM)
+    for a, b in [(-56, 34), (-58, 14), (-55, -6), (-47, -26), (-34, -42), (-13, -52), (13, -52), (34, -42), (47, -26), (55, -6), (58, 14), (56, 34)]:
+        s += _oval(cx + a, cy + b, 8, 8, "#f1f5f9", "#64748b", 1)
+    s += _path(f"M{cx - 48} {cy + 34} Q{cx} {cy + 22} {cx + 48} {cy + 34}", "#9d174d", 1.5, dash="4,3") + _path(f"M{cx} {cy - 40} V{cy + 24}", "#be185d", 1)
+    return s + "".join(_oval(cx + a, cy + b, r, r * 0.7, c, "none", 0) for a, b, r, c in spots)
+
+
+def _lips17(cx, cy, spots=(), s=1.0):
+    r = _path(f"M{cx - 70 * s} {cy} Q{cx - 34 * s} {cy - 34 * s} {cx - 10 * s} {cy - 26 * s} Q{cx} {cy - 20 * s} {cx + 10 * s} {cy - 26 * s} Q{cx + 34 * s} {cy - 34 * s} {cx + 70 * s} {cy} Q{cx} {cy + 8 * s} {cx - 70 * s} {cy} Z", "#881337", 1.5, "#e58aa5")
+    r += _path(f"M{cx - 70 * s} {cy} Q{cx} {cy + 8 * s} {cx + 70 * s} {cy} Q{cx + 40 * s} {cy + 44 * s} {cx} {cy + 44 * s} Q{cx - 40 * s} {cy + 44 * s} {cx - 70 * s} {cy} Z", "#881337", 1.5, "#e58aa5")
+    return r + "".join(_oval(cx + a * s, cy + b * s, q, q * 0.75, c, "none", 0) for a, b, q, c in spots)
+
+
+def _mel(x, y, s=1.0, col=_PIG):
+    """Dendritic melanocyte."""
+    return _path(f"M{x} {y} L{x - 9 * s} {y - 12 * s} M{x} {y} L{x + 9 * s} {y - 12 * s} M{x} {y} L{x} {y - 15 * s} M{x} {y} L{x - 13 * s} {y - 3 * s} M{x} {y} L{x + 13 * s} {y - 3 * s}", col, 2) + _oval(x, y, 5 * s, 4 * s, col, "none", 0)
+
+
+def _epi17(cx, cy, th=44):
+    """Epithelium with a basal layer over connective tissue."""
+    s = f'<rect x="{cx - 86}" y="{cy - 40}" width="172" height="{th}" fill="#fbcfe8"/><rect x="{cx - 86}" y="{cy - 40 + th}" width="172" height="{100 - th}" fill="#5b3a4a"/>'
+    return s + "".join(_oval(cx - 78 + i * 17, cy - 48 + th, 7, 7, "#f472b6", "#9d174d", 1) for i in range(10))
+
+
+def _svg_m17_melanin():
+    def cell(cx, cy):
+        s = _epi17(cx, cy, 50) + _mel(cx - 36, cy + 4, 1.5) + _mel(cx + 34, cy + 4, 1.5)
+        return s + _t(cx, cy + 40, "melanocytes, neural crest origin", "#fde68a", 9.5)
+
+    def path(cx, cy):
+        s = ""
+        for i, (a, c) in enumerate([("Tyrosine", "#7dd3fc"), ("Dihydroxyphenylalanine", "#a78bfa"), ("Melanin in melanosome", "#d97706")]):
+            s += _box(cx - 90, cy - 62 + i * 48, 180, 28, a, c, 11)
+            if i < 2:
+                s += _arr(cx, cy - 33 + i * 48, cx, cy - 16 + i * 48)
+        return s + _t(cx + 46, cy - 21, "tyrosinase", _YEL, 10)
+
+    def cols(cx, cy):
+        s = ""
+        for i, (a, c) in enumerate([("Eumelanin: brown-black", "#451a03"), ("Pheomelanin: yellow-red", "#ea580c"), ("Neuromelanin: black", "#020617")]):
+            s += _oval(cx - 86, cy - 40 + i * 40, 14, 9 if i == 0 else 14, c) + _t(cx - 62, cy - 36 + i * 40, a, _WHT, 11, "start")
+        return s
+    return _m12("MELANIN AND THE COLOR CLASSIFICATION OF ORAL PIGMENTATION (TOM p479-481)",
+                [("MELANOCYTE", cell, ["Dendritic cell in the basal layer of the epithelium"]), ("PATHWAY", path, ["Tyrosinase is an aerobic oxidase"]), ("THREE MELANINS", cols, ["Ellipsoid melanosomes: eumelanin. Spherical: pheomelanin"])],
+                [("Blue or purple: varix, hemangioma, Kaposi", "#a78bfa"), ("Brown: macule, nevus, Addison, melanoma", "#d97706"), ("Gray black: amalgam, graphite, metals", "#94a3b8")],
+                [("Hemoglobin gives red or blue, hemosiderin brown, melanin brown to black", _WHT), ("Constitutive color: buttock, inner upper arm. Facultative color: the tan", _YEL)])
+
+
+def _svg_m17_vascular():
+    def slide(cx, cy, y):
+        return f'<rect x="{cx - 70}" y="{y}" width="140" height="8" rx="2" fill="#bae6fd" opacity="0.85" stroke="#e0f2fe"/>' + _arr(cx, y - 30, cx, y - 3, _WHT)
+
+    def hem(cx, cy):
+        s = _muc(cx, cy + 10, d=48) + _oval(cx, cy + 34, 40, 12, "#fecdd3", "#be185d")
+        return s + _path(f"M{cx - 42} {cy + 34} H{cx - 78} M{cx + 42} {cy + 34} H{cx + 78}", "#ef4444", 5) + slide(cx, cy, cy + 1) + _t(cx, cy + 38, "emptied: pale", "#881337", 9.5)
+
+    def thr(cx, cy):
+        s = _muc(cx, cy + 24, d=36) + _dome(cx, cy + 27, 36, 26, "#6d28d9") + _oval(cx, cy + 17, 18, 8, "#2e1065", "#a78bfa")
+        return s + slide(cx, cy, cy - 8) + _t(cx, cy + 50, "clot: stays purple", "#ddd6fe", 9.5)
+
+    def cav(cx, cy):
+        s = _path(f"M{cx - 52} {cy + 56} V{cy - 10} Q{cx - 50} {cy - 60} {cx} {cy - 60} Q{cx + 50} {cy - 60} {cx + 52} {cy - 10} V{cy + 56} Z", "#be185d", 1.5, "#fb9db5") + _path(f"M{cx} {cy - 56} V{cy + 40}", "#be185d", 1.5)
+        return s + "".join(_oval(cx + a, cy + b, r, r, "#6d28d9", "#c4b5fd", 1) for a, b, r in [(-20, -26, 6), (-26, -8, 8), (-18, 8, 6), (-28, 24, 8), (-18, 40, 6), (20, -24, 7), (28, -6, 6), (19, 10, 8), (28, 28, 6), (18, 42, 7)])
+    return _m12("DIASCOPY AND CAVIAR TONGUE (TOM p481-483)",
+                [("HEMANGIOMA: BLANCHES", hem, ["Blood is within vascular spaces and is displaced by pressure"]), ("THROMBUS IN A VARIX: NO CHANGE", thr, ["Firm bluish purple nodule; lower lip and buccal mucosa"]), ("CAVIAR TONGUE", cav, ["Many sublingual veins dilated; seventh decade"])],
+                [("Hemangioma: 85 percent regress after puberty", "#ef4444"), ("Varix: 1 percent sodium tetradecyl sulfate", "#a78bfa"), ("Telangiectasia: papules under 0.5 cm", "#f59e0b")],
+                [("Hemangioma is congenital and may regress; varix follows trauma and does not regress", _WHT), ("Ranula and mucocele are fluctuant and cannot be emptied; an aneurysm has a pulse", _YEL)])
+
+
+def _svg_m17_kaposi():
+    P, Q = "#7e22ce", "#a21caf"
+
+    def pal(cx, cy):
+        return _palate17(cx, cy, [(-26, -10, 13, P), (20, -18, 10, Q), (24, 10, 14, P), (-12, 16, 9, Q), (-4, -34, 7, P)])
+
+    def gin(cx, cy):
+        return _gum(cx, cy, spots=[(-40, 18, 16, P), (-14, 30, 10, Q), (38, 14, 18, P), (56, 34, 9, Q)])
+
+    def nose(cx, cy):
+        return _face(cx, cy, 0.95) + _oval(cx, cy + 12, 9, 7, P, "#f0abfc", 1) + _oval(cx - 27, cy + 8, 5, 4, Q, "none", 0) + _oval(cx + 29, cy - 34, 6, 4, P, "none", 0)
+    return _m12("KAPOSI'S SARCOMA: SITES AND TREATMENT BY CD4 COUNT (TOM p483-484)",
+                [("PALATE", pal, ["Red to purple macules and nodules; they do not blanch"]), ("GINGIVA", gin, ["Attached mucosa; pain, bleeding, ulceration in mature lesions"]), ("AIDS: TIP OF THE NOSE", nose, ["Head and neck are common; also face, scalp, conjunctiva"])],
+                [("CD4 over 500: excise, cryotherapy", "#10b981"), ("Intermediate: interferon + zidovudine", "#f59e0b"), ("Under 200: chemotherapy + antiretroviral", "#ef4444")],
+                [("Four types: classic (legs of elderly men), endemic, iatrogenic, AIDS related", _WHT), ("Radiotherapy 25 to 30 Gy over 1 week; intralesional vinblastine 0.01 to 0.04 mg", _YEL)])
+
+
+def _svg_m17_nevi():
+    def tyn(cx, cy):
+        s = _epi17(cx, cy, 34) + _dots([(cx + a, cy + b) for a, b in [(-24, 38), (-10, 42), (4, 37), (16, 43), (28, 38)]], 5, _PIG)
+        s += _path(f"M{cx - 64} {cy - 64} L{cx - 14} {cy + 32}", "#f8fafc", 4) + _path(f"M{cx - 8} {cy + 32} L{cx + 6} {cy + 54}", "#ef4444", 3, dash="4,3")
+        return s + _arr(cx + 10, cy + 30, cx + 58, cy - 62, "#38bdf8", 3) + _t(cx - 42, cy - 50, "white", "#0f172a", 9) + _t(cx + 66, cy - 26, "blue", "#0369a1", 10) + _t(cx + 40, cy + 56, "red absorbed", "#fca5a5", 9)
+
+    def blue(cx, cy):
+        return _muc(cx, cy + 16, d=44) + _path(f"M{cx - 40} {cy + 17} Q{cx} {cy - 6} {cx + 40} {cy + 17} Z", "#93c5fd", 1.5, "#1e40af") + "".join(_path(f"M{cx - 14 + i * 14} {cy + 6} q3 -12 8 -16", "#e2e8f0", 1.2) for i in range(3))
+
+    def types(cx, cy):
+        s = _epi17(cx, cy, 44)
+        s += _dots([(cx - 64 + i * 10, cy + 6) for i in range(4)], 5, _PIG) + _dots([(cx - 16 + i * 10, cy + 6) for i in range(4)] + [(cx - 12, cy + 22), (cx + 2, cy + 26), (cx + 12, cy + 20)], 5, _PIG)
+        return s + _dots([(cx + 44, cy + 20), (cx + 56, cy + 26), (cx + 68, cy + 19), (cx + 52, cy + 38)], 5, _PIG) + _t(cx - 50, cy + 54, "junctional", _YEL, 9.5) + _t(cx + 0, cy + 54, "compound", _YEL, 9.5) + _t(cx + 57, cy + 54, "mucosal", _YEL, 9.5)
+    return _m12("BLUE NEVUS, THE TYNDALL EFFECT AND PIGMENTED NEVI (TOM p484-486)",
+                [("TYNDALL EFFECT", tyn, ["Melanin absorbs long wavelengths; collagen scatters blue back"]), ("BLUE NEVUS", blue, ["Smooth, gray-blue to bluish black, hair on the surface"]), ("LEVEL OF NEVUS CELLS", types, ["The junctional type may become melanoma in adults"])],
+                [("Common: small, flat to slightly raised", "#38bdf8"), ("Cellular: 1 to 3 cm, buttocks, sacrum", "#6366f1"), ("Treatment: excision of every nevus", "#10b981")],
+                [("Nevi do not blanch; they reach a given size and stay static", _WHT), ("Oral sites: palate, gingiva, buccal mucosa and lip", _YEL)])
+
+
+def _svg_m17_macule():
+    def mac(cx, cy):
+        s = _epi17(cx, cy, 50) + "".join(_oval(cx - 78 + i * 17, cy + 2, 7, 7, "#451a03", "#9d174d", 1) for i in range(2, 8))
+        return s + _t(cx, cy + 34, "basal layer dark", "#fde68a", 9.5)
+
+    def aca(cx, cy):
+        s = _epi17(cx, cy, 66)
+        for a, b in [(-60, 20), (-34, 2), (-8, 18), (20, 0), (46, 20), (66, 4), (-56, -10), (0, -14), (42, -12)]:
+            s += _mel(cx + a, cy + b, 0.9)
+        return s + _t(cx, cy + 46, "dendritic cells at every level", "#fde68a", 9.5)
+
+    def lip(cx, cy):
+        return _lips17(cx, cy - 6, [(26, 22, 12, "#451a03")], 1.1)
+    return _m12("MELANOTIC MACULE, MELANOACANTHOMA AND MELANOPLAKIA (TOM p485-487)",
+                [("MELANOTIC MACULE: SITE", lip, ["Lower lip vermilion, middle aged female, under 1 cm"]), ("MACULE: HISTOLOGY", mac, ["More melanin, same number of melanocytes"]), ("MELANOACANTHOMA", aca, ["Black female 20 to 40 years, buccal mucosa, fast growth"])],
+                [("Macule: excise", "#d97706"), ("Melanoacanthoma: incisional biopsy", "#a78bfa"), ("Melanoplakia: biopsy if it changes", "#ef4444")],
+                [("Biopsy a flat brown patch that is recent, elevated, larger, recolored or ulcerated", _WHT), ("Melanoacanthoma is reactive and may vanish after the biopsy", _GRN)])
+
+
+def _svg_m17_smoker():
+    def gum(cx, cy):
+        return _gum(cx, cy, spots=[(-58, 24, 12, "#57280b"), (-30, 30, 15, "#451a03"), (0, 22, 10, "#57280b"), (26, 30, 14, "#451a03"), (56, 24, 11, "#57280b")])
+
+    def bars(cx, cy):
+        s = _line(cx - 84, cy + 52, cx + 84, cy + 52)
+        for i, (v, a, c) in enumerate([(3, "none", "#94a3b8"), (9, "1 to 3", "#f59e0b"), (31, "over 15", "#ef4444")]):
+            x, h = cx - 72 + i * 54, v * 3
+            s += f'<rect x="{x}" y="{cy + 52 - h}" width="36" height="{h}" fill="{c}"/>' + _t(x + 18, cy + 46 - h, f"{v}%", _WHT, 11, weight="700") + _t(x + 18, cy + 64, a, "#cbd5e1", 10)
+        return s
+
+    def mech(cx, cy):
+        s = _epi17(cx, cy, 50) + _mel(cx - 30, cy + 6, 1.3) + _mel(cx + 30, cy + 6, 1.3)
+        return s + _path(f"M{cx - 60} {cy - 62} q10 -6 20 0 t20 0 t20 0 t20 0", "#94a3b8", 3) + _arr(cx - 30, cy - 52, cx - 30, cy - 20) + _arr(cx + 30, cy - 52, cx + 30, cy - 20) + _t(cx, cy + 40, "nicotine: more melanosomes", "#fde68a", 9.5)
+    return _m12("SMOKER'S MELANOSIS (TOM p487-488)",
+                [("SITE", gum, ["Labial attached gingiva of the lower front teeth"]), ("CIGARETTES PER DAY", bars, ["Prevalence of pigmented lesions"]), ("MECHANISM", mech, ["Nicotine and benzpyrenes stimulate melanocytes"])],
+                [("25 to 31 percent of tobacco users", "#f59e0b"), ("Females: estrogen adds to the effect", "#f472b6"), ("Benign, not precancerous", "#10b981")],
+                [("Pipe smoking: palate and buccal mucosa", _WHT), ("Stop smoking: improvement over months to a year; biopsy to rule out melanoma", _YEL)])
+
+
+def _svg_m17_melanoma():
+    def rad(cx, cy):
+        s = _epi17(cx, cy, 44) + _dots([(cx - 74 + i * 12, cy + 2 - (i % 3) * 6) for i in range(13)], 5.5, _PIG)
+        return s + _arr(cx - 20, cy + 30, cx - 76, cy + 30, _YEL) + _arr(cx + 20, cy + 30, cx + 76, cy + 30, _YEL)
+
+    def ver(cx, cy):
+        s = _epi17(cx, cy, 44) + _dome(cx, cy - 34, 40, 24, "#292524")
+        pts = [(a, b) for b in range(-26, 44, 12) for a in range(-30 + max(0, b), 31 - max(0, b), 12)]
+        return s + _dots([(cx + a, cy + b) for a, b in pts], 5.5, _PIG) + _arr(cx + 58, cy - 10, cx + 58, cy + 48, "#ef4444")
+
+    def abcd(cx, cy):
+        s = _path(f"M{cx - 50} {cy + 4} Q{cx - 60} {cy - 36} {cx - 22} {cy - 30} Q{cx - 8} {cy - 60} {cx + 20} {cy - 34} Q{cx + 62} {cy - 40} {cx + 46} {cy - 4} Q{cx + 70} {cy + 30} {cx + 26} {cy + 30} Q{cx + 4} {cy + 58} {cx - 14} {cy + 30} Q{cx - 50} {cy + 44} {cx - 50} {cy + 4} Z", "#0f172a", 1.5, "#451a03")
+        return f'<rect x="{cx - 84}" y="{cy - 62}" width="168" height="124" rx="8" fill="#fbcfe8"/>' + s + _oval(cx + 16, cy - 12, 18, 12, "#0c0a09", "none", 0) + _oval(cx - 20, cy + 12, 14, 10, "#b91c1c", "none", 0) + _oval(cx + 22, cy + 18, 9, 7, "#1d4ed8", "none", 0)
+    return _m12("MELANOMA: GROWTH PHASES AND THE ABCD SYSTEM (TOM p488-489)",
+                [("RADIAL GROWTH", rad, ["Horizontal, within the epidermis; may last many years"]), ("VERTICAL GROWTH", ver, ["Enters the connective tissue; nodular type from the start"]), ("ABCD", abcd, ["Asymmetry, Border irregular, Color varied, Diameter over 0.5 cm"])],
+                [("Superficial spreading 65-70 %", "#3b82f6"), ("Nodular 13-15 %", "#ef4444"), ("Lentigo maligna 5-10 %", "#f59e0b"), ("Acral: commonest oral", "#a78bfa")],
+                [("Palate and maxillary gingiva: 80 percent of oral lesions; 40 to 70 years, average 55, men", _WHT), ("Bone involvement is rare: moth-eaten, like osteomyelitis", _YEL)])
+
+
+def _svg_m17_drug():
+    def pal(cx, cy):
+        return _palate17(cx, cy, [(0, -8, 32, "#64748b"), (-18, 10, 16, "#64748b"), (18, 10, 16, "#64748b")])
+
+    def phy(cx, cy):
+        s = _gum(cx, cy) + _path(f"M{cx - 78} {cy + 26} Q{cx} {cy + 40} {cx + 78} {cy + 26}", "#57280b", 16)
+        return s + _dots([(cx - 70 + i * 12, cy + 24 + (i % 2) * 6) for i in range(12)], 1.3, "#f9a8d4")
+
+    def lp(cx, cy):
+        s = f'<rect x="{cx - 84}" y="{cy - 58}" width="168" height="116" rx="30" fill="#f9a8d4" stroke="#be185d"/>'
+        s += "".join(_oval(cx + a, cy + b, 15, 10, "#57280b", "none", 0) for a, b in [(-50, -30), (44, 32), (50, -26), (-44, 34)])
+        return s + _path(f"M{cx - 44} {cy} L{cx - 16} {cy - 24} L{cx + 10} {cy - 4} L{cx + 38} {cy - 20} M{cx - 16} {cy - 24} L{cx - 10} {cy + 20} L{cx + 10} {cy - 4} L{cx + 30} {cy + 18} M{cx - 44} {cy} L{cx - 10} {cy + 20}", "#f8fafc", 3)
+    return _m12("DRUG-INDUCED, PHYSIOLOGIC AND POSTINFLAMMATORY PIGMENTATION (TOM p489-491)",
+                [("DRUG: HARD PALATE", pal, ["Slate-gray after long term antimalarials"]), ("PHYSIOLOGIC: GINGIVA", phy, ["Symmetric band; stippling is preserved"]), ("POSTINFLAMMATORY", lp, ["Brown areas beside reticular lichen planus"])],
+                [("Amodiaquine: 10 percent of long term users", "#94a3b8"), ("Minocycline: bones, teeth and soft tissue", "#d97706"), ("HIV melanosis: buccal mucosa first", "#ef4444")],
+                [("Drug pigment may persist for one year after the drug is stopped", _YEL), ("Fair and dark skin have equal numbers of melanocytes; only their activity differs", _WHT)])
+
+
+def _svg_m17_addison():
+    p = _open14(490, "ADDISON'S DISEASE: THE BROKEN FEEDBACK LOOP (TOM p491-492)")
+    for x, head, bad in [(24, "NORMAL", False), (310, "ADDISON'S DISEASE", True)]:
+        cx = x + 138
+        p.append(_panel(x, 50, 276, 300, head))
+        p.append(_box(x + 68, 84, 140, 34, "Anterior pituitary", "#a78bfa", 11) + _box(x + 68, 176, 140, 34, "Adrenal cortex" if not bad else "Destroyed cortex", "#ef4444" if bad else "#10b981", 11))
+        p.append(_arr(cx, 120, cx, 172, "#fbbf24", 6 if bad else 2.5) + _t(cx + 14, 150, "ACTH high" if bad else "ACTH", _YEL, 11, "start"))
+        if bad:
+            p.append(_path(f"M{x + 66} 193 H{x + 30} V101 H{x + 62}", "#64748b", 2, dash="4,4") + _path(f"M{x + 20} 138 L{x + 40} 158 M{x + 40} 138 L{x + 20} 158", "#ef4444", 3))
+            p.append(_arr(cx, 212, cx, 250, "#94a3b8") + _box(x + 40, 252, 196, 32, "Melanocytes stimulated", "#d97706", 11) + _t(cx, 308, "Smoky tan or chestnut brown skin", _YEL, 10.5) + _t(cx, 326, "Dark cheek mucosa", _YEL, 10.5))
+        else:
+            p.append(_path(f"M{x + 66} 193 H{x + 30} V101", "#10b981", 2.5) + _arr(x + 30, 101, x + 64, 101, "#10b981") + _t(cx, 238, "Glucocorticoid stops ACTH", _GRN, 10.5) + _t(cx, 258, "Melanocytes at rest", _WHT, 10.5))
+    p.append(_panel(596, 50, 280, 300, "WHERE THE PIGMENT SHOWS") + _person(668, 180, 1.35, "#7c4a21"))
+    p.append(_wrap(790, 100, ["Light-exposed areas", "Body folds, creases of palms and soles", "Pressure and friction sites", "Nipples, armpits, genitals", ("Cheek: the commonest oral site", _YEL), ("Gingiva, tongue, lips", _YEL)], 23, 10.5, 15, 8))
+    p.append(_wrap(736, 306, [("Bluish black to pale brown or deep chocolate", _YEL)], 48, 10.5))
+    _strip(p, 364, [("1 in 100000", "#3b82f6"), ("Autoimmune; formerly tuberculosis", "#a78bfa"), ("17-ketosteroids low", "#f59e0b"), ("Cortisone 25-40 mg a day", "#10b981")])
+    p.append(_t(450, 426, "Weakness, weight loss, nausea, abdominal pain, diarrhea and mood change worsen slowly", _WHT, 11) + _t(450, 450, "Diagnosis: cortisol and aldosterone in blood and urine; changed sodium and chloride", _YEL, 11))
+    return "".join(p) + '</svg>'
+
+
+def _svg_m17_pj():
+    D = "#292524"
+
+    def face(cx, cy):
+        s = _face(cx, cy, 1.0, "#d6a77a")
+        return s + _dots([(cx + a, cy + b) for a, b in [(-24, 24), (-20, 42), (-10, 47), (4, 49), (16, 44), (25, 30), (-6, 35), (4, 37), (11, 34), (-27, 34), (22, 20), (-14, 21)]], 2, D)
+
+    def lips(cx, cy):
+        return _lips17(cx, cy - 6, [(-40, 14, 5, D), (-22, 24, 6, D), (-4, 18, 4, D), (8, 32, 6, D), (24, 20, 5, D), (42, 14, 4, D), (-12, 34, 4, D), (-18, -14, 3, D)], 1.1)
+
+    def gut(cx, cy):
+        s = _path(f"M{cx - 76} {cy - 30} H{cx + 40} Q{cx + 74} {cy - 30} {cx + 74} {cy} Q{cx + 74} {cy + 30} {cx + 40} {cy + 30} H{cx - 76}", "#f9a8d4", 30) + _path(f"M{cx - 76} {cy - 30} H{cx + 40} Q{cx + 74} {cy - 30} {cx + 74} {cy} Q{cx + 74} {cy + 30} {cx + 40} {cy + 30} H{cx - 76}", "#5b1734", 18)
+        return s + "".join(_oval(cx + a, cy + b, 8, 7, "#fb7185", "#fecdd3", 1) for a, b in [(-50, -32), (-14, -27), (22, -33), (70, -4), (30, 32), (-20, 27), (-54, 33)])
+    return _m12("PEUTZ-JEGHER'S SYNDROME (TOM p492-493)",
+                [("PERIORAL SPOTS", face, ["Freckle like, 1 to 10 mm, about mouth, nose and hands"]), ("LOWER LIP", lips, ["Lower lip and buccal mucosa; rarely the upper lip"]), ("JEJUNAL POLYPS", gut, ["Bleeding, obstruction, intussusception at 10 to 30 years"])],
+                [("Autosomal dominant; LKB1, 19p13.3", "#3b82f6"), ("Cancer in 50 percent", "#ef4444"), ("Pigment in 93 percent", "#d97706")],
+                [("Skin spots may fade; buccal spots stay", _YEL), ("Oral lesions need no treatment: refer to a gastroenterologist and screen the family", _GRN)])
+
+
+def _svg_m17_nf():
+    def nf(cx, cy):
+        s = _person(cx, cy, 1.05, "#d6a77a") + "".join(_oval(cx + a, cy + b, 6, 4, "#92400e", "none", 0) for a, b in [(-8, -22), (9, -8), (-6, 14), (10, 34)])
+        return s + _oval(cx - 24, cy - 24, 6, 6, "#f9a8d4") + _oval(cx + 14, cy + 8, 7, 7, "#f9a8d4") + _oval(cx - 11, cy + 36, 6, 8, "#f9a8d4") + _oval(cx + 10, cy - 52, 5, 5, "#f9a8d4")
+
+    def alb(cx, cy):
+        s = _person(cx, cy, 1.05, "#d6a77a") + "".join(_oval(cx + a, cy + b, 9, 6, "#92400e", "none", 0) for a, b in [(-6, -20), (6, 4)])
+        return s + _path(f"M{cx + 10} {cy + 24} Q{cx + 22} {cy + 40} {cx + 10} {cy + 58}", "#e2e8f0", 7) + _t(cx + 54, cy + 42, "bone lesion", _YEL, 9.5) + _t(cx - 58, cy - 20, "spots", _YEL, 9.5)
+
+    def chl(cx, cy):
+        return _face(cx, cy, 1.0, "#d6a77a") + _glow(cx - 22, cy + 26, 14, 9, "#78350f", 0.65) + _glow(cx + 22, cy + 26, 14, 9, "#78350f", 0.65) + _glow(cx, cy + 46, 20, 6, "#78350f", 0.65)
+    return _m12("CAFE-AU-LAIT DISEASES AND PREGNANCY PIGMENTATION (TOM p493-494)",
+                [("NEUROFIBROMATOSIS", nf, ["Pigmented areas, soft skin tumors, tumors of nerves"]), ("ALBRIGHT'S SYNDROME", alb, ["Fibrous dysplasia, pigmented spots, endocrine disturbance"]), ("CHLOASMA GRAVIDARUM", chl, ["Around the mouth and nipples in the third trimester"])],
+                [("Neurofibromatosis: autosomal dominant", "#3b82f6"), ("Oral pigment: the lips in both", "#d97706"), ("Chloasma fades after delivery", "#10b981")],
+                [("Intrinsic bone tumor: cyst like radiolucency. Extrinsic: pits, depressions, lost contour", _WHT), ("Pituitary overactivity and pregnancy darken tissue through ACTH and MSH", _YEL)])
+
+
+def _svg_m17_hematoma():
+    def tong(col, bump, txt):
+        def f(cx, cy):
+            s = _path(f"M{cx - 76} {cy + 48} Q{cx - 84} {cy - 14} {cx - 20} {cy - 22} Q{cx + 60} {cy - 26} {cx + 78} {cy + 20} Q{cx + 60} {cy + 48} {cx + 10} {cy + 48} Z", "#be185d", 1.5, "#fb9db5")
+            return s + _oval(cx - 8, cy - 14 + bump, 34, 22 - bump / 2, col, "#e2e8f0", 1.2) + _t(cx - 8, cy - 10 + bump, txt, "#f8fafc", 10)
+        return f
+    return _m12("ORAL HEMATOMA: THE COLOR AND FEEL CLOCK (TOM p494-496)",
+                [("EARLY", tong("#4338ca", 0, "fluctuant"), ["Brown or blue, rubbery, discrete; does not blanch"]), ("24 HOURS", tong("#0c0a09", 2, "hard"), ["Completely clotted: black, hard and painless"]), ("FOLLOWING DAYS", tong("#4d7c0f", 12, "flattening"), ["Black to blue to green to yellow"])],
+                [("Petechiae: pinpoint", "#ef4444"), ("Ecchymosis: over 2 cm (p494)", "#a78bfa"), ("Observe 2 weeks, then biopsy", "#f59e0b")],
+                [("Floor of mouth or tongue: watch the airway; hospitalize if respiration is affected", _RED), ("Cold packs first; aspirate and bandage if expanding; no trauma means look for a blood dyscrasia", _WHT)])
+
+
+def _svg_m17_hemochromatosis():
+    p = _open14(480, "HEMOCHROMATOSIS AND OTHER SYSTEMIC COLORS (TOM p491, p495)")
+    p.append(_panel(24, 50, 560, 290, "WHY BRONZE DIABETES IS BRONZE"))
+    p.append(_box(214, 84, 180, 34, "Excess iron deposited", "#d97706", 12))
+    for i, (o, r, c) in enumerate([("Liver", "Cirrhosis", "#f59e0b"), ("Pancreas", "Diabetes", "#38bdf8"), ("Heart", "Cardiac failure", "#ef4444"), ("Adrenal", "ACTH rises", "#a78bfa")]):
+        x = 40 + i * 134
+        p.append(_arr(304, 120, x + 62, 158, c, 2) + _box(x, 160, 124, 32, o, c, 11.5) + _arr(x + 62, 194, x + 62, 220, c, 2) + _box(x, 222, 124, 32, r, c, 11.5))
+    p.append(_arr(504, 256, 504, 284, "#a78bfa", 2) + _box(330, 286, 238, 36, "Melanin rises: bronze skin", "#d97706", 12) + _t(180, 300, "The tan is melanin,", _YEL, 11.5) + _t(180, 318, "not hemosiderin", _YEL, 11.5))
+    p.append(_panel(598, 50, 278, 290, "HARD AND SOFT PALATE JUNCTION") + _palate17(737, 164, [(0, 28, 34, "#451a03"), (-26, 30, 18, "#451a03"), (26, 30, 18, "#451a03")]) + _wrap(737, 252, ["Diffuse black brown pigmentation", "Blue gray skin of face, arms and genitals", ("80 percent are men", _YEL)], 44, 10.5, 15, 5))
+    _strip(p, 356, [("Carotenemia: orange; palms, soles, soft palate", "#f97316"), ("Jaundice: yellow; coated tongue", "#eab308"), ("Cyanosis: bluish; reduced hemoglobin", "#3b82f6")])
+    p.append(_t(450, 420, "Carotenemia follows long use of carrots, sweet potatoes and egg", _WHT, 11) + _t(450, 444, "Clubbing accompanies cyanosis of congenital heart defect; cold weather gives a blue lip", _WHT, 11))
+    return "".join(p) + '</svg>'
+
+
+def _svg_m17_amalgam():
+    def tat(cx, cy):
+        s = _gum(cx, cy, spots=[(22, 26, 20, "#1e293b"), (34, 32, 13, "#334155")])
+        return s + _path(f"M{cx + 8} {cy - 44} h26 v14 q-13 8 -26 0 Z", "#475569", 1, "#94a3b8")
+
+    def his(cx, cy):
+        s = _epi17(cx, cy, 36)
+        for i in range(16):
+            s += _oval(cx - 64 + (i * 37) % 130, cy + 12 + (i * 17) % 40, 3 + i % 3, 2.4 + i % 2, "#0c0a09", "#94a3b8", 0.8)
+        return s
+
+    def film(cx, cy):
+        s = _bone(cx - 80, cy - 14, 160, 74) + _tooth(cx - 34, cy - 10, 44, s=1.5) + _tooth(cx + 30, cy - 10, 44, s=1.5) + _oval(cx + 30, cy - 34, 12, 6, "#ffffff", "#ffffff")
+        return s + _dots([(cx - 4, cy + 4), (cx + 2, cy + 12), (cx - 8, cy + 18), (cx + 4, cy + 24)], 2.6, "#ffffff")
+    return _m12("AMALGAM TATTOO OR LOCALIZED ARGYROSIS (TOM p496-497)",
+                [("BLUE BLACK MACULE", tat, ["Gingiva near an amalgam filling; mandible more than maxilla"]), ("METAL IN CONNECTIVE TISSUE", his, ["Silver, mercury, tin, zinc and copper"]), ("RADIOGRAPH", film, ["Opaque flecks confirm the metal; biopsy not needed"])],
+                [("Incidence 8 percent", "#3b82f6"), ("Females 1.8 to 1", "#f472b6"), ("Rare under 12 years", "#f59e0b"), ("No malignant potential", "#10b981")],
+                [("Entry: filling work, removal of old fillings, extraction, retrograde filling", _WHT), ("Graphite tattoo: pencil point, palate, gray or black; the history confirms it", _YEL)])
+
+
+def _svg_m17_lines():
+    def bis(cx, cy):
+        return _gum(cx, cy, papilla="#1e1b4b")
+
+    def lead(cx, cy):
+        return _gum(cx, cy, margin="#475569") + _path(_scallop(cx, cy + 6), "#64748b", 5, dash="2,2")
+
+    def pap(cx, cy):
+        s = _gum(cx, cy, n=3, tw=52, papilla="#1e1b4b")
+        return s + _path(f"M{cx + 10} {cy + 2} L{cx + 22} {cy - 58} H{cx + 48} L{cx + 38} {cy + 6} Z", "#64748b", 1, "#ffffff") + _t(cx + 32, cy - 26, "paper", "#0f172a", 9.5)
+    return _m12("BISMUTH LINE, LEAD LINE AND THE PAPER TEST (TOM p497-498)",
+                [("BISMUTH LINE", bis, ["Blue black, sharp, on the gingival papillae"]), ("BURTONIAN LEAD LINE", lead, ["Gray black, more diffuse, along the gingival margin"]), ("PAPER TEST", pap, ["Color persists over white paper: it is in the gingiva"])],
+                [("Bismuth + hydrogen sulfide of bacteria", "#a78bfa"), ("Lead: parotid swelling, wrist drop", "#94a3b8"), ("Chelate lead: EDTA, DMSA, DMPS", "#10b981")],
+                [("Both lines need poor oral hygiene", _YEL), ("Bismuth: ulcerative gingivostomatitis, lignocaine gel. Lead: anemia, ashen face, colic", _WHT)])
+
+
+def _svg_m17_mercury():
+    p = _open14(470, "MERCURIALISM: PINK DISEASE OR ACRODYNIA (TOM p498-499)")
+    p.append(_panel(310, 50, 280, 300, "INFANT UNDER 2 YEARS") + _person(450, 205, 1.6, "#d6b59a"))
+    for a, b, r in [(-36, 20, 11), (36, 20, 11), (-15, 100, 11), (15, 100, 11), (-7, -70, 5), (7, -70, 5), (0, -76, 3)]:
+        p.append(_oval(450 + a, 205 + b, r, r * 0.8, "#f43f5e", "none", 0))
+    p.append(_t(450, 338, "Pink, cold, clammy: raw beef", _YEL, 11))
+    p.append(_panel(24, 50, 276, 300, "MOUTH") + _wrap(162, 96, ["Profuse, ropy, viscid saliva with dribbling", "Painful, ulcerated gingiva, blue gray to black", "Enlarged, trembling tongue", "Dry, cracked, swollen lips", ("Sound teeth fall out: periostitis", _YEL), "Sequestra after tooth loss", "Bruxism"], 42, 10.8, 16, 9))
+    p.append(_panel(600, 50, 276, 300, "BODY") + _wrap(738, 96, ["Severe sweating, extreme irritability", "Photophobia with lacrimation", "Alopecia; nails shed", "Itching maculopapular rash, peeling skin", "Colic, diarrhea; tremors, insomnia", "Tachycardia and hypertension", ("Kidney damage may be fatal", _RED)], 42, 10.8, 16, 9))
+    _strip(p, 364, [("Teething powder, cathartics, fumes", "#f59e0b"), ("Atropine or belladonna for saliva", "#38bdf8"), ("BAL earlier; DMSA, DMPS now", "#10b981")])
+    p.append(_t(450, 430, "Jaw radiograph: like osteomyelitis, with loss of the cortex of the tooth follicle", _WHT, 11))
+    return "".join(p) + '</svg>'
+
+
+def _svg_m17_metals():
+    p = _open14(500, "HEAVY METALS BY GINGIVAL COLOR (TOM p497-500)")
+    data = [("BISMUTH", "#1e1b4b", "Blue black, papillae", "Ulcerative gingivostomatitis"), ("LEAD: BURTONIAN", "#475569", "Gray black, margin", "Parotid hypertrophy, wrist drop"), ("SILVER: ARGYRIA", "#5b7fa6", "Slate blue, margin", "Pigmented nail-beds"),
+            ("COPPER: CLAPTON", "#0d9488", "Bluish green", "Etched enamel, anemia"), ("ZINC", "#7c93b0", "Bluish gray", "Chills, fever, suppurating gingiva"), ("CHROMIUM", None, "Deep orange teeth", "Perforated nasal septum")]
+    for i, (h, c, a, b) in enumerate(data):
+        x, y = 24 + (i % 3) * 287, 50 + (i // 3) * 190
+        p.append(_panel(x, y, 278, 180, h))
+        p.append(_gum(x + 139, y + 80, papilla=c) if h == "BISMUTH" else _gum(x + 139, y + 80, margin=c, tooth="#f1f5f9" if c else "#f97316"))
+        p.append(_t(x + 139, y + 150, a, _YEL, 11) + _t(x + 139, y + 168, b, _WHT, 10))
+    p.append(_t(450, 452, "Arsenic: deep red tissue, arsenical keratosis (premalignant). Gold: chrysiasis, slate blue skin; auric stomatitis", _WHT, 11))
+    p.append(_t(450, 478, "Remove the source; chelate arsenic with DMSA or DMPS; alkaline mouthwash for auric stomatitis", _GRN, 11))
+    return "".join(p) + '</svg>'
+
+
+def _svg_m17_eval():
+    p = _open14(480, "EVALUATING A PIGMENTED LESION; HYPOPIGMENTATION (TOM p500-501)")
+    p.append(_box(24, 56, 560, 34, "History (onset, drugs, smoking, malaise, weight loss), then extraoral and intraoral examination", "#e2e8f0", 11))
+    steps = [("Does it blanch?", "Diascopy", "Vascular lesion", "#ef4444"), ("Metal on the film?", "Radiograph", "Amalgam tattoo", "#94a3b8"), ("Diffuse, systemic signs?", "Blood tests", "Addison, metals, drugs", "#d97706"), ("Focal and unexplained?", "Early melanoma possible", "BIOPSY", "#a78bfa")]
+    for i, (q, t, r, c) in enumerate(steps):
+        y = 108 + i * 62
+        p.append(_box(24, y, 190, 42, q, c, 11.5) + _arr(216, y + 21, 246, y + 21, c) + _box(248, y, 150, 42, t, "#64748b", 11) + _arr(400, y + 21, 430, y + 21, c) + _box(432, y, 152, 42, r, c, 11.5))
+        if i < 3:
+            p.append(_arr(119, y + 43, 119, y + 61, "#64748b", 2))
+    p.append(_panel(598, 50, 278, 142, "ALBINISM") + _wrap(737, 94, ["Little or no melanin in eyes, skin, hair", "Low vision defines the diagnosis", ("Test: eye examination", _YEL), "Protect from the sun: skin cancer"], 44, 10.5, 15, 6))
+    p.append(_panel(598, 202, 278, 146, "VITILIGO") + _oval(680, 284, 46, 46, "#8b5e3c") + _oval(680, 304, 24, 15, "#fdf6ec", "none", 0) + _path("M668 304 Q680 298 692 304 Q680 311 668 304 Z", "#881337", 1, "#c08497") + _wrap(800, 256, ["Chalk white", "Mouth, lip, nose, nipples, anus", ("Steroid, PUVA", _YEL)], 20, 10.5, 15, 6))
+    _strip(p, 364, [("Benign: regular, small, symmetric, uniform", "#10b981"), ("Suspect: irregular, varied color, ulcerated", "#ef4444")])
+    p.append(_t(450, 430, "Most oral pigmentation is physiologic, but it can be the first sign of a severe disease", _WHT, 11))
+    return "".join(p) + '</svg>'
+
+
+REGISTRY.update({
+    "om_m17_definitions_classification": _svg_m17_melanin,
+    "om_m17_vascular_lesions": _svg_m17_vascular,
+    "om_m17_kaposi_sarcoma": _svg_m17_kaposi,
+    "om_m17_nevi": _svg_m17_nevi,
+    "om_m17_macule_melanoacanthoma": _svg_m17_macule,
+    "om_m17_smokers_melanosis": _svg_m17_smoker,
+    "om_m17_melanoma": _svg_m17_melanoma,
+    "om_m17_drug_physiologic": _svg_m17_drug,
+    "om_m17_addisons_disease": _svg_m17_addison,
+    "om_m17_peutz_jegher": _svg_m17_pj,
+    "om_m17_neurofibromatosis_albright": _svg_m17_nf,
+    "om_m17_ecchymosis_hematoma": _svg_m17_hematoma,
+    "om_m17_hemochromatosis": _svg_m17_hemochromatosis,
+    "om_m17_amalgam_tattoo": _svg_m17_amalgam,
+    "om_m17_bismuth_lead": _svg_m17_lines,
+    "om_m17_mercurialism": _svg_m17_mercury,
+    "om_m17_silver_arsenic_gold": _svg_m17_metals,
+    "om_m17_hypopigmentation_evaluation": _svg_m17_eval,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m17_definitions_classification": {"title": "Three Paints", "analogy": "Hemoglobin is wet paint still in the pipe (blue or red), hemosiderin is paint that leaked and rusted (brown), and melanin is ink made by the wall itself. Ask which paint you are looking at before naming the lesion."},
+    "om_m17_vascular_lesions": {"title": "A Wet Sponge", "analogy": "Press a wet sponge and it goes pale; let go and it fills. A hemangioma is the sponge. A thrombosed varix is a sponge full of set jelly: press as hard as you like, the color stays."},
+    "om_m17_kaposi_sarcoma": {"title": "Weeds When the Gardener Leaves", "analogy": "The immune system is the gardener. When it leaves, purple weeds appear in many beds at once. With the gardener half present, pull single weeds; with none, treat the whole garden."},
+    "om_m17_nevi": {"title": "Why the Sky Is Blue", "analogy": "Brown pigment lying deep looks blue for the same reason that the sky does: short blue wavelengths are scattered back to the eye and long ones are lost."},
+    "om_m17_macule_melanoacanthoma": {"title": "More Ink, Same Pens", "analogy": "In a melanotic macule the number of pens is unchanged but each writes with more ink. In melanoacanthoma the pens themselves wander through the whole page."},
+    "om_m17_smokers_melanosis": {"title": "A Curtain Against Smoke", "analogy": "The gingiva draws a dark curtain to trap the toxins of smoke. Stop the smoke and the curtain is slowly taken down."},
+    "om_m17_melanoma": {"title": "Oil Spill, Then Drill", "analogy": "In the radial phase melanoma spreads like an oil film on the surface. In the vertical phase it becomes a drill. The drill, not the film, kills."},
+    "om_m17_drug_physiologic": {"title": "Birthmark or Spill", "analogy": "Physiologic pigment is woven into the cloth: even, symmetric, texture intact. Drug pigment is a spill that needs a year to wash out after the bottle is closed."},
+    "om_m17_addisons_disease": {"title": "A Shouting Manager", "analogy": "The pituitary manager shouts louder (ACTH) because the adrenal worker does not answer. The melanocytes next door hear the shouting and start working overtime."},
+    "om_m17_peutz_jegher": {"title": "Dots on the Door", "analogy": "Small dots painted on the front door (the lips) warn that there are growths deep inside the house (the jejunum)."},
+    "om_m17_neurofibromatosis_albright": {"title": "Same Coffee, Different Cafe", "analogy": "Both serve coffee-with-milk spots. One cafe also serves soft lumps on nerves; the other serves weak bones and hormone trouble."},
+    "om_m17_ecchymosis_hematoma": {"title": "A Ripening Fruit in Reverse", "analogy": "A bruise goes black, blue, green, then yellow, like a fruit ripening backwards. If it refuses to change in two weeks, it was never a bruise."},
+    "om_m17_hemochromatosis": {"title": "Rust in Every Room", "analogy": "Iron is stored in every room until each rusts and fails: liver, pancreas, heart. The brown outside wall is not rust, it is paint ordered by a panicking pituitary."},
+    "om_m17_amalgam_tattoo": {"title": "Ink Under the Skin", "analogy": "A skin tattoo is ink pushed under the surface; an amalgam tattoo is silver filling dust pushed under the gingiva by the dentist's bur."},
+    "om_m17_bismuth_lead": {"title": "Tarnished Silver", "analogy": "Silverware turns black where sulfur touches it. Bacteria in plaque make the sulfur, so the metal in the blood tarnishes only where the mouth is dirty."},
+    "om_m17_mercurialism": {"title": "The Pink, Wet Baby", "analogy": "Think of a baby who is pink, wet with sweat and saliva, cannot bear light, cannot sleep and leaves teeth on the pillow."},
+    "om_m17_silver_arsenic_gold": {"title": "A Paint Shade Card", "analogy": "Read the gingiva like a shade card: slate blue is silver, bluish green is copper, bluish gray is zinc, and orange teeth are chromium."},
+    "om_m17_hypopigmentation_evaluation": {"title": "No Ink or Erased Ink", "analogy": "In albinism the printer never had ink. In vitiligo the page was printed and patches have been erased."},
+})
+
+FLASHCARDS.update({
+    "om_m17_definitions_classification": [{"q": "Name the endogenous pigments.", "a": "Melanin, hemoglobin, hemosiderin and carotene (TOM p479)."}, {"q": "Where are melanocytes found?", "a": "Skin, mucous membrane and uveal tract (TOM p480)."}, {"q": "Define constitutive skin color.", "a": "The genetically determined color of healthy unexposed skin (TOM p480)."}, {"q": "Define amelanosis.", "a": "Total lack of melanin (TOM p481)."}, {"q": "Size of petechiae?", "a": "1 to 2 mm in diameter (TOM p481)."}],
+    "om_m17_vascular_lesions": [{"q": "Define hemangioma.", "a": "A benign proliferation of the endothelial cells that line vascular channels (TOM p481)."}, {"q": "Who gave the simple classification of hemangioma?", "a": "Watson and McCarthy (TOM p481)."}, {"q": "How many childhood hemangiomas regress?", "a": "About 85 percent, after puberty (TOM p482)."}, {"q": "What is caviar tongue?", "a": "Varices of many sublingual veins (TOM p482)."}, {"q": "Which varix does not blanch?", "a": "One that contains a thrombus (TOM p483)."}],
+    "om_m17_kaposi_sarcoma": [{"q": "Who described Kaposi's sarcoma and when?", "a": "Moritz Kaposi in 1872 (TOM p483)."}, {"q": "Name the four clinical presentations.", "a": "Classic, endemic, iatrogenic and AIDS related (TOM p484)."}, {"q": "Who gets the lymphadenopathic type?", "a": "Primarily young black children (TOM p484)."}, {"q": "Does the lesion blanch?", "a": "No, which separates it from hemangioma (TOM p484)."}, {"q": "Commonest chemotherapy regimen?", "a": "Alternating weekly vinblastine and vincristine (TOM p484)."}],
+    "om_m17_nevi": [{"q": "Define nevus.", "a": "A congenital, developmental tumor-like malformation of the skin or mucous membrane (TOM p484)."}, {"q": "Name its two variants.", "a": "Common and cellular (TOM p484-485)."}, {"q": "Sex predilection of blue nevus?", "a": "Twice more common in women (TOM p485)."}, {"q": "Differential diagnosis of blue nevus?", "a": "Traumatic tattoo, pigmented basal cell carcinoma and melanoma (TOM p485)."}, {"q": "Do nevi blanch?", "a": "No (TOM p486)."}],
+    "om_m17_macule_melanoacanthoma": [{"q": "What is the most common oral pigmentation in light skinned people?", "a": "The melanotic macule (TOM p485)."}, {"q": "Give synonyms of melanotic macule.", "a": "Ephelis, melanosis, lentigo, solitary labial lentigo (TOM p485)."}, {"q": "What is a melanotic macule in a child usually?", "a": "Racial or physiologic pigmentation, needing no treatment (TOM p485)."}, {"q": "What is alarming about it?", "a": "Rapid increase to several centimeters within a few weeks (TOM p486)."}, {"q": "Which metal does tyrosinase contain?", "a": "Copper (TOM p487)."}],
+    "om_m17_smokers_melanosis": [{"q": "How common is smoker's melanosis?", "a": "25 to 31 percent of tobacco users (TOM p487)."}, {"q": "Which sites are linked to pipe smoking?", "a": "Palate and buccal mucosa (TOM p487)."}, {"q": "Which sex is affected more?", "a": "Females, from the additive effect of estrogen (TOM p487)."}, {"q": "Prevalence in non-smokers?", "a": "3 percent (TOM p488)."}, {"q": "Is it precancerous?", "a": "No, it is benign (TOM p488)."}],
+    "om_m17_melanoma": [{"q": "Define melanoma.", "a": "A malignant neoplasm of melanocytic origin arising from a benign melanocytic lesion or de novo from melanocytes (TOM p488)."}, {"q": "What is the radial growth phase?", "a": "The initial phase, with the neoplasm confined to the epidermis and spreading horizontally (TOM p488)."}, {"q": "Commonest oral melanoma?", "a": "Acral lentiginous (TOM p488)."}, {"q": "Most frequent oral sites?", "a": "Palate and maxillary gingiva, 80 percent (TOM p488)."}, {"q": "Which disease does it mimic on a radiograph?", "a": "Osteomyelitis, by moth-eaten destruction (TOM p489)."}],
+    "om_m17_drug_physiologic": [{"q": "Which antimalarials cause oral pigmentation?", "a": "Quinacrine, chloroquine and hydroxychloroquine (TOM p489)."}, {"q": "How often does amodiaquine pigment the mouth?", "a": "10 percent of long term users (TOM p489)."}, {"q": "How long can drug pigment persist?", "a": "As long as one year after stopping the drug (TOM p490)."}, {"q": "What did Dummett suggest?", "a": "The degree is partly related to mechanical, chemical and physical stimulation (TOM p490)."}, {"q": "Advantages of cryotherapy?", "a": "Quick, simple, no bleeding and no scar (TOM p490)."}],
+    "om_m17_addisons_disease": [{"q": "Define Addison's disease.", "a": "A hormonal disorder from severe or total deficiency of the hormones made in the adrenal cortex (TOM p491)."}, {"q": "Leading cause before antibiotics?", "a": "Tuberculosis (TOM p491)."}, {"q": "Which hormone resembles ACTH in structure?", "a": "Melanocyte stimulating hormone (TOM p491)."}, {"q": "Color of oral pigment?", "a": "Bluish black to pale brown or deep chocolate (TOM p492)."}, {"q": "Which tests give a definitive diagnosis?", "a": "Cortisol and aldosterone levels in blood and urine (TOM p492)."}],
+    "om_m17_peutz_jegher": [{"q": "Inheritance of Peutz-Jegher's syndrome?", "a": "Autosomal dominant (TOM p492)."}, {"q": "Which gene and chromosome?", "a": "LKB1 (STK11) on chromosome 19p13.3 (TOM p492)."}, {"q": "Commonest site of the polyps?", "a": "Small bowel, especially the jejunum (TOM p492)."}, {"q": "Name three intestinal complications.", "a": "Bleeding, obstruction and intussusception (TOM p492)."}, {"q": "Which oral sites are typical?", "a": "Lower lip and buccal mucosa (TOM p493)."}],
+    "om_m17_neurofibromatosis_albright": [{"q": "Other name of neurofibromatosis?", "a": "Von Recklinghausen's disease (TOM p493)."}, {"q": "Give the clinical triad.", "a": "Pigmentation, tumors of skin and mucous membrane, and tumors of nerves (TOM p493)."}, {"q": "Radiographic picture of an intrinsic bone tumor?", "a": "Central cyst like radiolucency, subperiosteal bone blister, irregular destruction (TOM p493)."}, {"q": "How does basal cell syndrome differ?", "a": "No pigmentation; tumors on face, neck and chest (TOM p494)."}, {"q": "Which hormone causes it?", "a": "Raised ACTH (TOM p494)."}],
+    "om_m17_ecchymosis_hematoma": [{"q": "Define hematoma.", "a": "A localized collection of blood, usually clotted, in a tissue or organ (TOM p495)."}, {"q": "Why does an ecchymosis turn brown?", "a": "Hemoglobin is degraded to hemosiderin (TOM p494)."}, {"q": "Name causes of lingual hematoma.", "a": "Trauma, extraction, severe hypertension, anticoagulants, implant surgery (TOM p495)."}, {"q": "Danger of a sublingual hematoma?", "a": "Airway obstruction (TOM p495)."}, {"q": "How long do you observe?", "a": "2 weeks, then biopsy if unresolved (TOM p496)."}],
+    "om_m17_hemochromatosis": [{"q": "Give the tetrad of hemochromatosis.", "a": "Liver cirrhosis, diabetes, cardiac failure and bronze skin (TOM p495)."}, {"q": "Why does ACTH rise?", "a": "Heavy iron deposits destroy the adrenal cortex (TOM p495)."}, {"q": "Where is the oral pigment?", "a": "At the junction of hard and soft palate (TOM p495)."}, {"q": "Where is its color most intense?", "a": "Palms, soles and soft palate (TOM p495)."}, {"q": "Which pigment stains in jaundice?", "a": "Bile pigments (TOM p495)."}],
+    "om_m17_amalgam_tattoo": [{"q": "Define exogenous pigmentation.", "a": "Pigmentation arising from introduction of metal or drugs via mucous membrane, intestinal tract and skin (TOM p496)."}, {"q": "Usual site of a graphite tattoo?", "a": "Palate (TOM p496)."}, {"q": "Estimated incidence?", "a": "8 percent (TOM p496)."}, {"q": "Why is it rare below 12 years?", "a": "Amalgam restorations are not used before that age, according to the book (TOM p496)."}, {"q": "Why may the tattoo enlarge?", "a": "Amalgam-laden histiocytes try to move the material out (TOM p496)."}],
+    "om_m17_bismuth_lead": [{"q": "Define bismuthism.", "a": "Systemic metallic intoxication due to bismuth compound (TOM p497)."}, {"q": "Where is the bismuth line?", "a": "On the gingival papillae (TOM p497)."}, {"q": "What was bismuth used for?", "a": "Venereal disease (TOM p497)."}, {"q": "To which group does lead bind?", "a": "Reactive sulfhydryl groups of proteins (TOM p497)."}, {"q": "Which salivary gland enlarges in plumbism?", "a": "The parotid, bilaterally (TOM p498)."}],
+    "om_m17_mercurialism": [{"q": "Give synonyms of mercurialism.", "a": "Pink disease, Swift's disease, dermatopolyneuritis and acrodynia (TOM p498)."}, {"q": "Name medicinal sources of mercury.", "a": "Teething powder, cathartics and anthelmintics (TOM p498)."}, {"q": "Why do sound teeth exfoliate?", "a": "Marked periostitis loosens them (TOM p498)."}, {"q": "What happens to nails and hair?", "a": "Nails are shed and there is alopecia (TOM p498)."}, {"q": "What reduces salivary flow?", "a": "Atropine or belladonna (TOM p499)."}],
+    "om_m17_silver_arsenic_gold": [{"q": "What is argyria?", "a": "Pigmentation from chronic exposure to silver compounds (TOM p499)."}, {"q": "Which nails sign occurs in argyria?", "a": "Deeply pigmented nail-beds (TOM p499)."}, {"q": "Tongue change after arsenic for syphilis?", "a": "Dorsal hyperkeratosis (TOM p499)."}, {"q": "Commonest complaint in gold poisoning?", "a": "Dermatitis on the skin and stomatitis in the mouth (TOM p499-500)."}, {"q": "What does chromic acid do to the nose?", "a": "Ulcerates and perforates the septum (TOM p500)."}],
+    "om_m17_hypopigmentation_evaluation": [{"q": "What is albinism?", "a": "A group of inherited conditions with little or no pigment in eyes, skin or hair (TOM p500)."}, {"q": "Main test for albinism?", "a": "An eye examination (TOM p500)."}, {"q": "Define vitiligo.", "a": "Progressive symmetric areas of complete pigment loss (TOM p501)."}, {"q": "Treatment of vitiligo?", "a": "Topical glucocorticoids and PUVA therapy (TOM p501)."}, {"q": "Which three tests help in a pigmented lesion?", "a": "Diascopy, radiography and blood tests (TOM p500)."}],
 })

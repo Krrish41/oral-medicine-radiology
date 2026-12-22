@@ -873,3 +873,59 @@ PAIRS.extend([
     {"id": "comp_m16_seq_inv", "title": "Sequestrum versus Involucrum (TOM p453, p458)", "table": [["Sequestrum", "Dead avascular bone, harbors organisms", "Remove it"], ["Involucrum", "New bone around dead bone", "If inadequate, resection is considered"]]},
     {"id": "comp_m16_garre_ewing", "title": "Garre's Osteomyelitis versus Ewing's Sarcoma (TOM p460-461)", "table": [["Garre's osteomyelitis", "Carious molar, onion skin", "Endodontics or extraction"], ["Ewing's sarcoma", "Rapid growth, sun ray, lip paresthesia", "Refer for biopsy (extra, not in the source)"]]},
 ])
+
+# ---- TOM Chapter 17 (oral pigmentation)
+PRESETS.update({
+    "om_m17_definitions_classification": {"title": "Oral Pigmentation by Color (Table 17.1, TOM p481)", "types": [
+        {"name": "Blue or purple", "badge": "Hemoglobin", "hemodynamics": "Focal | Diffuse | Multifocal", "summary": "Varix and hemangioma; Kaposi's sarcoma and hereditary telangiectasia when multifocal."},
+        {"name": "Brown", "badge": "Melanin or hemosiderin", "hemodynamics": "Focal | Diffuse | Multifocal", "summary": "Macule, nevus, melanoma; ecchymosis, drugs; physiologic, Addison's, Peutz-Jegher's."},
+        {"name": "Gray black", "badge": "Metal", "hemodynamics": "Focal | Diffuse | Multifocal", "summary": "Amalgam and graphite tattoo, hairy tongue; metal ingestion when multifocal."},
+    ]},
+    "om_m17_kaposi_sarcoma": {"title": "Four Presentations of Kaposi's Sarcoma (TOM p484)", "types": [
+        {"name": "Classic", "badge": "Elderly men", "hemodynamics": "Skin of the legs", "summary": "Italian, Jewish or Slavic ancestry; about 90 percent in men."},
+        {"name": "Endemic", "badge": "Africa", "hemodynamics": "Four subtypes", "summary": "Benign nodular, aggressive, florid and lymphadenopathic."},
+        {"name": "Iatrogenic", "badge": "Transplant", "hemodynamics": "Immunosuppression", "summary": "0.4 percent of renal transplant patients, months to a few years later."},
+        {"name": "AIDS related", "badge": "Head and neck", "hemodynamics": "CD4 decides treatment", "summary": "Palate, gingiva, dorsum of tongue, tip of the nose."},
+    ]},
+    "om_m17_nevi": {"title": "Types of Oral Nevi (TOM p484-486)", "types": [
+        {"name": "Junctional", "badge": "Watch in adults", "hemodynamics": "Epithelium junction", "summary": "May evolve into malignant melanoma, so all nevi are excised."},
+        {"name": "Compound", "badge": "Two levels", "hemodynamics": "Junction and submucosa", "summary": "One of the four types listed for the oral cavity."},
+        {"name": "Intramucosal", "badge": "Deep", "hemodynamics": "Submucosa", "summary": "One of the four oral types; the intradermal nevus is in the Chapter 12 topic."},
+        {"name": "Blue", "badge": "Tyndall effect", "hemodynamics": "Dermal melanocytes", "summary": "Common and cellular variants; simple excision."},
+    ]},
+    "om_m17_melanoma": {"title": "Clinicopathologic Types of Melanoma (TOM p488-489)", "types": [
+        {"name": "Superficial spreading", "badge": "65-70 percent", "hemodynamics": "Radial growth", "summary": "Commonest cutaneous type; sharply outlined, slightly elevated patch."},
+        {"name": "Nodular", "badge": "13-15 percent", "hemodynamics": "Vertical growth", "summary": "Invasive from the start, may be amelanotic, poor prognosis."},
+        {"name": "Lentigo-maligna", "badge": "5-10 percent", "hemodynamics": "Radial up to 25 years", "summary": "Sun exposed skin of the elderly; a nodule signals invasion."},
+        {"name": "Acral lentiginous", "badge": "Commonest oral", "hemodynamics": "Radial, then nodular", "summary": "Palms, soles, subungual area and mucous membrane."},
+    ]},
+    "om_m17_amalgam_tattoo": {"title": "Exogenous Pigmentation (TOM p496)", "types": [
+        {"name": "Accidental", "badge": "Implantation", "hemodynamics": "Road dust | Charcoal | Graphite", "summary": "Pencil point in the palate; history gives the diagnosis."},
+        {"name": "Iatrogenic", "badge": "Dental procedure", "hemodynamics": "Amalgam tattoo", "summary": "Blue black macule near a filling; metal on the radiograph."},
+        {"name": "Heavy metal", "badge": "Ingestion", "hemodynamics": "Lead | Bismuth | Mercury | Silver", "summary": "Systemic poisoning with a colored gingival line."},
+    ]},
+    "om_m17_silver_arsenic_gold": {"title": "Metals and Their Colors (TOM p499-500)", "types": [
+        {"name": "Silver", "badge": "Slate blue line", "hemodynamics": "Argyria", "summary": "Slate gray skin and pigmented nail-beds."},
+        {"name": "Arsenic", "badge": "Deep red tissue", "hemodynamics": "Arsenism", "summary": "Arsenical keratosis is premalignant."},
+        {"name": "Gold", "badge": "Slate blue skin", "hemodynamics": "Chrysiasis", "summary": "Dermatitis and auric stomatitis."},
+        {"name": "Copper", "badge": "Bluish green", "hemodynamics": "Clapton line", "summary": "Permanent tooth discoloration from etched enamel."},
+        {"name": "Chromium", "badge": "Deep orange", "hemodynamics": "Chrome platers", "summary": "Etched teeth and nasal septum perforation."},
+        {"name": "Zinc", "badge": "Bluish gray", "hemodynamics": "Brass and arc workers", "summary": "Chills, fever and suppurating gingiva."},
+    ]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m17_amalgam", "title": "Blue Black Spot Beside a Filling", "clue": "Flat blue black macule on the mandibular gingiva near a restored molar; radiopaque flecks on the film.", "diagnosis": "Amalgam tattoo (localized argyrosis).", "viva_pearl": "Lesions visible on a radiograph are usually not biopsied (TOM p497)."},
+    {"id": "spot_m17_pj", "title": "Spots on the Lower Lip of a Child", "clue": "Dark macules around the mouth and on the lower lip, with recurrent abdominal pain and anemia.", "diagnosis": "Peutz-Jegher's syndrome.", "viva_pearl": "Refer to a gastroenterologist; polyps favor the jejunum (TOM p492-493)."},
+    {"id": "spot_m17_addison", "title": "Tan on a Very Ill Person", "clue": "Weakness, weight loss, dark palm creases and a chocolate brown patch on the cheek mucosa.", "diagnosis": "Addison's disease.", "viva_pearl": "Urinary 17-ketosteroids are decreased (TOM p492)."},
+    {"id": "spot_m17_lead", "title": "Gray Black Gingival Line", "clue": "Diffuse gray black line along the gingival margin, ashen face, wrist drop and swollen parotids.", "diagnosis": "Plumbism with a Burtonian line.", "viva_pearl": "DMSA and DMPS are the current chelating agents (TOM p498)."},
+    {"id": "spot_m17_mercury", "title": "Teeth on the Pillow", "clue": "Pink, sweating, irritable infant with dribbling saliva, photophobia and sound teeth falling out.", "diagnosis": "Mercurialism (acrodynia).", "viva_pearl": "Skin looks like raw beef (TOM p498)."},
+    {"id": "spot_m17_kaposi", "title": "Purple Patches That Do Not Blanch", "clue": "HIV positive man with several red purple macules and nodules of the palate and one on the tip of the nose.", "diagnosis": "Kaposi's sarcoma.", "viva_pearl": "Under a CD4 count of 200, use systemic chemotherapy with antiretroviral treatment (TOM p484)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m17_hem_varix", "title": "Hemangioma versus Varix (TOM p482-483)", "table": [["Hemangioma", "Congenital, may regress, blanches", "Sclerosing agent, cryosurgery"], ["Varix", "Older patient, trauma, does not regress", "Excision or 1 percent sodium tetradecyl sulfate"]]},
+    {"id": "comp_m17_bis_lead", "title": "Bismuth Line versus Lead Line (TOM p497-498)", "table": [["Bismuth line", "Blue black, sharp, on the papillae", "Stop bismuth, clean the mouth"], ["Lead line", "Gray black, diffuse, along the margin", "Chelating agents"]]},
+    {"id": "comp_m17_acanth_melanoma", "title": "Melanoacanthoma versus Melanoma (TOM p486-489)", "table": [["Melanoacanthoma", "Young black female, buccal mucosa, reactive", "Incisional biopsy; may resolve"], ["Melanoma", "Men 40 to 70 years, palate, ABCD signs", "Surgical excision"]]},
+    {"id": "comp_m17_addison_pj", "title": "Addison's Disease versus Peutz-Jegher's Syndrome (TOM p492-493)", "table": [["Addison's disease", "Diffuse tan, cheek, systemic weakness", "Cortisone 25 to 40 mg daily"], ["Peutz-Jegher's syndrome", "Small macules, lower lip, polyps", "Refer to a gastroenterologist"]]},
+])
