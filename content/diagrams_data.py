@@ -1157,7 +1157,7 @@ def _svg_r08_projection():
                 f'<text x="{x + 104}" y="332" fill="#e2e8f0" font-size="9.5" text-anchor="middle">{note1}</text>'
                 f'<text x="{x + 104}" y="348" fill="#cbd5e1" font-size="9.5" text-anchor="middle">{note2}</text>')
     tooth = lambda x, y, h: f'<rect x="{x}" y="{y}" width="22" height="{h}" fill="#e2e8f0" rx="8"/>'
-    return (_SVG_OPEN.format(w=900, h=420) + _title(900, "PROJECTION ERRORS (DMR p109-112)")
+    return (_SVG_OPEN.format(w=936, h=420) + _title(936, "PROJECTION ERRORS (DMR p109-112)")
             + panel(24, "APICES CUT OFF", "Film too close / flat angle", "Film edge max 1/8 inch beyond crown",
                     f'<rect x="60" y="150" width="130" height="90" fill="#13223e" stroke="#94a3b8"/>{tooth(100, 112, 90)}<text x="125" y="258" fill="#f472b6" font-size="9.5" text-anchor="middle">roots beyond the film</text>')
             + panel(250, "OVERLAPPED CONTACTS", "Horizontal angle not through", "interproximal spaces",
@@ -1166,7 +1166,7 @@ def _svg_r08_projection():
                     f'<line x1="500" y1="250" x2="660" y2="250" stroke="#e2e8f0" stroke-width="5"/><rect x="570" y="190" width="22" height="60" fill="#e2e8f0" rx="8"/>{_arrow(580, 100, 580, 188, "#f472b6")}<text x="580" y="276" fill="#f472b6" font-size="9.5" text-anchor="middle">short image</text>')
             + panel(702, "ELONGATION", "Vertical angle too flat", "or film not parallel to long axis",
                     f'<line x1="726" y1="250" x2="886" y2="250" stroke="#e2e8f0" stroke-width="5"/><rect x="796" y="150" width="22" height="100" fill="#e2e8f0" rx="8"/>{_arrow(740, 110, 800, 190, "#f472b6")}<text x="806" y="276" fill="#f472b6" font-size="9.5" text-anchor="middle">long image</text>')
-            + f'''<text x="450" y="402" fill="#fbbf24" font-size="10" text-anchor="middle">Bite wing: +10 degrees; front edge at midline of mandibular canine (distal canine) or second premolar (third molar)</text>
+            + f'''<text x="468" y="402" fill="#fbbf24" font-size="10" text-anchor="middle">Bite wing: +10 degrees; front edge at midline of mandibular canine (distal canine) or second premolar (third molar)</text>
         </svg>''')
 
 
@@ -1199,23 +1199,24 @@ def _svg_r08_artifacts():
     def cell(x, title, cause, body):
         return (f'<rect x="{x}" y="56" width="168" height="260" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.4" rx="8"/>'
                 f'<text x="{x + 84}" y="78" fill="{_ACCENT_TEXT}" font-size="10.5" font-weight="700" text-anchor="middle">{title}</text>'
-                f'<rect x="{x + 24}" y="92" width="120" height="110" fill="#13223e" stroke="#94a3b8"/>' + body +
+                f'<rect x="{x + 24}" y="92" width="120" height="110" fill="#cbd5e1" stroke="#94a3b8"/>'
+                f'<g transform="translate({x - 24} 0)">' + body + '</g>' +
                 f'<text x="{x + 84}" y="226" fill="#e2e8f0" font-size="9" text-anchor="middle">{cause[0]}</text>'
                 f'<text x="{x + 84}" y="240" fill="#cbd5e1" font-size="9" text-anchor="middle">{cause[1]}</text>'
                 f'<text x="{x + 84}" y="254" fill="#cbd5e1" font-size="9" text-anchor="middle">{cause[2]}</text>')
-    return (_SVG_OPEN.format(w=900, h=400) + _title(900, "MANUAL PROCESSING ARTIFACTS (DMR p118-123)")
+    return (_SVG_OPEN.format(w=936, h=400) + _title(936, "MANUAL PROCESSING ARTIFACTS (DMR p118-123)")
             + cell(24, "STATIC (NAKED TREE)", ("Electrical discharge;", "low humidity; rapid film", "removal; humidify 50-75%"),
                    '<path d="M84 100 L84 150 M84 120 L64 140 M84 128 L108 146 M84 150 L74 190 M84 150 L102 188" stroke="#0b1329" stroke-width="2.4" fill="none" stroke-linecap="round" transform="translate(12 0)"/>')
             + cell(204, "BLACK CRESCENT", ("Rough handling;", "handle by the edges", "only"),
                    '<path d="M70 120 Q110 100 120 150" stroke="#0b1329" stroke-width="6" fill="none"/>')
             + cell(384, "AIR BELLS", ("Air trapped on film;", "agitate on immersion", "in developer"),
-                   '<circle cx="86" cy="130" r="7" fill="#e2e8f0"/><circle cx="118" cy="160" r="5" fill="#e2e8f0"/><circle cx="104" cy="115" r="4" fill="#e2e8f0"/>')
+                   '<circle cx="86" cy="130" r="7" fill="#f8fafc" stroke="#64748b"/><circle cx="118" cy="160" r="5" fill="#f8fafc" stroke="#64748b"/><circle cx="104" cy="115" r="4" fill="#f8fafc" stroke="#64748b"/>')
             + cell(564, "RETICULATION", ("Sudden temperature", "change or weak fixer;", "orange peel crazing"),
                    '<path d="M70 110 L96 124 L88 150 L116 160 L100 186 M96 124 L124 120 M116 160 L138 150" stroke="#0b1329" stroke-width="1.5" fill="none"/>')
             + cell(744, "DARK FLOW MARKS", ("Alkali bromide drains;", "weak or hot developer;", "vertical agitation"),
                    '<path d="M80 100 L80 190 M100 100 L100 190 M120 100 L120 190" stroke="#0b1329" stroke-width="5" stroke-opacity="0.7" fill="none"/>')
-            + f'''<text x="450" y="344" fill="#fbbf24" font-size="10" text-anchor="middle">Fixing time = twice developing; rinse 15-20 seconds; final wash at least 15-20 minutes</text>
-            <text x="450" y="364" fill="#cbd5e1" font-size="10" text-anchor="middle">Fluoride on fingers: soap and water or vinegar; vertical white line on OPG = exposure switch released</text>
+            + f'''<text x="468" y="344" fill="#fbbf24" font-size="10" text-anchor="middle">Fixing time = twice developing; rinse 15-20 seconds; final wash at least 15-20 minutes</text>
+            <text x="468" y="364" fill="#cbd5e1" font-size="10" text-anchor="middle">Fluoride on fingers: soap and water or vinegar; vertical white line on OPG = exposure switch released</text>
         </svg>''')
 
 
@@ -1226,7 +1227,7 @@ def _svg_r08_automatic():
         w = 100 if name != "CROSSOVER" else 90
         parts.append(_box(x, 100, w, 90, name, "#60a5fa", 10))
         parts.append(f'<circle cx="{x + 25}" cy="176" r="8" fill="none" stroke="#94a3b8"/><circle cx="{x + w - 25}" cy="176" r="8" fill="none" stroke="#94a3b8"/>')
-    parts.append('<line x1="20" y1="150" x2="840" y2="150" stroke="#fbbf24" stroke-dasharray="5,4" stroke-width="2"/><text x="440" y="90" fill="#fbbf24" font-size="10.5" text-anchor="middle">film path (rollers driven by a constant speed motor)</text>')
+    parts.append('<line x1="20" y1="176" x2="840" y2="176" stroke="#fbbf24" stroke-dasharray="5,4" stroke-width="2"/><text x="440" y="90" fill="#fbbf24" font-size="10.5" text-anchor="middle">film path (rollers driven by a constant speed motor)</text>')
     notes = [(220, "Fixer splashed in = light or fogged films", "#f472b6"), (440, "Weak or depleted fixer = films not dry, smudges", "#f472b6"),
              (620, "Dirty rollers = scratches, pressure marks, dark spots", "#f472b6"), (750, "Hot dryer = drying pattern; cold = wet", "#f472b6")]
     for i, (x, t, c) in enumerate(notes):
@@ -1276,7 +1277,7 @@ def _svg_r09_packet():
             <rect x="500" y="150" width="14" height="100" fill="#1d4ed8" stroke="#e2e8f0"/><text x="506" y="140" fill="#93c5fd" font-size="9.5" text-anchor="middle">film</text>
             <line x1="610" y1="243" x2="810" y2="243" stroke="#94a3b8" stroke-width="6"/><text x="710" y="268" fill="#cbd5e1" font-size="9.5" text-anchor="middle">indicator rod (stainless steel)</text>
             <rect x="760" y="210" width="40" height="66" fill="none" stroke="#fbbf24" stroke-width="2.5"/><text x="780" y="300" fill="#fde68a" font-size="9.5" text-anchor="middle">locator ring (rectangular)</text>
-            <rect x="820" y="200" width="40" height="86" fill="#13223e" stroke="#a78bfa"/><text x="840" y="190" fill="#c4b5fd" font-size="9.5" text-anchor="middle">cone</text>
+            <rect x="820" y="200" width="40" height="86" fill="#13223e" stroke="#a78bfa"/><text x="866" y="246" fill="#c4b5fd" font-size="9.5">cone</text>
             {_arrow(842, 160, 842, 198, "#f472b6")}
             <text x="672" y="340" fill="#e2e8f0" font-size="10" text-anchor="middle">Designed by Updegrave, Temple University</text>
             <text x="672" y="358" fill="#cbd5e1" font-size="10" text-anchor="middle">Locator ring prevents cone cutting; reduces exposure</text>
@@ -1347,7 +1348,7 @@ def _svg_r10_latent():
         return (f'<rect x="{x}" y="60" width="200" height="270" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.4" rx="8"/>'
                 f'<text x="{x + 100}" y="84" fill="{_ACCENT_TEXT}" font-size="11" font-weight="700" text-anchor="middle">{title}</text>'
                 f'<polygon points="{x + 100},110 {x + 160},150 {x + 140},215 {x + 60},215 {x + 40},150" fill="{fill}" stroke="#e2e8f0" stroke-width="1.6"/>'
-                f'{dot}<text x="{x + 100}" y="250" fill="#e2e8f0" font-size="9.5" text-anchor="middle">{note[0]}</text>'
+                f'<g transform="translate({x - 24} 0)">{dot}</g><text x="{x + 100}" y="250" fill="#e2e8f0" font-size="9.5" text-anchor="middle">{note[0]}</text>'
                 f'<text x="{x + 100}" y="266" fill="#cbd5e1" font-size="9.5" text-anchor="middle">{note[1]}</text>'
                 f'<text x="{x + 100}" y="282" fill="#cbd5e1" font-size="9.5" text-anchor="middle">{note[2]}</text>')
     return (_SVG_OPEN.format(w=900, h=420) + _title(900, "LATENT IMAGE, DEVELOPMENT AND FIXATION OF A SILVER HALIDE GRAIN (DMR p145-146)")
@@ -1419,7 +1420,7 @@ def _svg_r10_other():
     return (_SVG_OPEN.format(w=900, h=440) + _title(900, "AUTOMATIC PROCESSING, CR AND DR WORKFLOWS (DMR p155-160)")
             + _box(40, 60, 100, 44, "feed", "#60a5fa", 10) + _box(160, 60, 110, 44, "developer", "#60a5fa", 10) + _box(290, 60, 100, 44, "crossover", "#60a5fa", 10)
             + _box(410, 60, 100, 44, "fixer", "#60a5fa", 10) + _box(530, 60, 100, 44, "wash", "#60a5fa", 10) + _box(650, 60, 100, 44, "dryer", "#60a5fa", 10)
-            + '<line x1="30" y1="82" x2="770" y2="82" stroke="#fbbf24" stroke-dasharray="5,4"/>'
+            + '<line x1="30" y1="114" x2="770" y2="114" stroke="#fbbf24" stroke-dasharray="5,4"/>'
             + '<text x="450" y="130" fill="#e2e8f0" font-size="10.5" text-anchor="middle">Automatic: 4-7 minutes, uniform, dry film, more grain; developer 81-83 F; replenish 8 oz per gallon per day</text>'
             + f'''<rect x="24" y="156" width="420" height="250" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
             <text x="234" y="178" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">CR (COMPUTED RADIOGRAPHY)</text>
