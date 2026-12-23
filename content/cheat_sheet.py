@@ -1402,6 +1402,16 @@ CHAPTERS = [
 | **Opioid** | Miosis, slow breathing, constipation | Not in head injury, asthma (TOM p954-955) |
 | **WHO ladder** | NSAID; codeine combination; morphine | Oral; by the clock (TOM p955) |
 | **Meperidine** | 48 hours, 600 mg a day | Morphine IV first after surgery (TOM p956) |"""
+            },
+            {
+                "title": "TOM Chapter 39: Banned Drugs Used in Dentistry",
+                "content": """| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Adverse drug reaction** | Noxious, unintended, at normal dose | Found by pharmacovigilance (TOM p959) |
+| **Authority** | Drug Controller General of India | Issues the ban order (TOM p959) |
+| **Analgin; nimesulide** | Marrow depression; liver damage | Painkillers (TOM p960) |
+| **Phenylpropanolamine; droperidol** | Brain hemorrhage; irregular heart beat | Human placenta extract: infection (TOM p960) |
+| **2005 Commission** | 10 of 25 top brands irrational, non-essential or hazardous | Becosules first (TOM p959-960) |"""
             }
         ]
     }

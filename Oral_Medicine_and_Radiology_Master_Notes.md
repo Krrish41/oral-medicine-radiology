@@ -755,133 +755,135 @@
 750. [Paracetamol (Acetaminophen)](#om_m38_paracetamol) - *Oral Medicine: Drugs*
 751. [Opioid Analgesics](#om_m38_opioids) - *Oral Medicine: Drugs*
 752. [Prescribing Analgesics: WHO Ladder and Postoperative Analgesia](#om_m38_prescribing) - *Oral Medicine: Drugs*
-753. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-754. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-755. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-756. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-757. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-758. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-759. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-760. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-761. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-762. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-763. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-764. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-765. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-766. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-767. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-768. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-769. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-770. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-771. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-772. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-773. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-774. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-775. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-776. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-777. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-778. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-779. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-780. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-781. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-782. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-783. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-784. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-785. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-786. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-787. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-788. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-789. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-790. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-791. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-792. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-793. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-794. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-795. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-796. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-797. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-798. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-799. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-800. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-801. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
-802. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
-803. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
-804. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
-805. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
-806. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
-807. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
-808. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
-809. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
-810. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
-811. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
-812. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
-813. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
-814. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
-815. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
-816. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
-817. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
-818. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
-819. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
-820. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
-821. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
-822. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
-823. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
-824. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
-825. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
-826. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
-827. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
-828. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
-829. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
-830. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
-831. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
-832. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
-833. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
-834. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
-835. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
-836. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
-837. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
-838. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
-839. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
-840. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
-841. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
-842. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
-843. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
-844. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
-845. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
-846. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
-847. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
-848. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
-849. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
-850. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
-851. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
-852. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
-853. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
-854. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
-855. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
-856. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
-857. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
-858. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
-859. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
-860. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
-861. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
-862. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
-863. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
-864. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
-865. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
-866. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
-867. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
-868. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
-869. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
-870. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
-871. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
-872. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
-873. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
-874. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
-875. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
-876. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
-877. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
-878. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
-879. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+753. [Banned Drugs: Definitions, Pharmacovigilance and Reasons for Banning](#om_m39_reasons) - *Oral Medicine: Drugs*
+754. [Globally Banned and Irrational Drugs Available in India](#om_m39_lists) - *Oral Medicine: Drugs*
+755. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+756. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+757. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+758. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+759. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+760. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+761. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+762. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+763. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+764. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+765. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+766. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+767. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+768. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+769. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+770. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+771. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+772. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+773. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+774. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+775. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+776. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+777. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+778. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+779. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+780. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+781. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+782. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+783. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+784. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+785. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+786. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+787. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+788. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+789. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+790. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+791. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+792. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+793. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+794. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+795. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+796. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+797. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+798. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+799. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+800. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+801. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+802. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+803. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
+804. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
+805. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
+806. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
+807. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
+808. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
+809. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
+810. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
+811. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
+812. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
+813. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
+814. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
+815. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
+816. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
+817. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
+818. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
+819. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
+820. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
+821. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
+822. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
+823. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
+824. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
+825. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
+826. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
+827. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
+828. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
+829. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
+830. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
+831. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
+832. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
+833. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
+834. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
+835. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
+836. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
+837. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
+838. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
+839. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
+840. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
+841. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
+842. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
+843. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
+844. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
+845. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
+846. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
+847. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
+848. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
+849. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
+850. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
+851. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
+852. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
+853. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
+854. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
+855. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
+856. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
+857. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
+858. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
+859. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
+860. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
+861. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
+862. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
+863. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
+864. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
+865. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
+866. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
+867. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
+868. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
+869. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
+870. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
+871. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
+872. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
+873. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
+874. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
+875. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
+876. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
+877. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
+878. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
+879. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
+880. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
+881. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -100025,6 +100027,239 @@ Severe pain (traumatic, visceral, ischemic, postoperative, burns, cancer); prean
 
 ---
 
+<a id='om_m39_reasons'></a>
+## Banned Drugs: Definitions, Pharmacovigilance and Reasons for Banning
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Some adverse effects appear only after a drug reaches the general population (TOM p959).
+- Pharmacovigilance: detection, assessment, understanding and prevention of adverse effects (TOM p959).
+- Drug Controller General of India approves or bans (TOM p959).
+- A ban order stops manufacturers and wholesalers from stocking the drug (TOM p959).
+- Medicines: up to 90 percent of household health spending in many developing countries (TOM p959).
+
+> [!TIP]
+> **Clinical Pearl:** If doctors stop prescribing a harmful drug, chemists stop selling it and makers stop making it (TOM p959).
+
+> [!NOTE]
+> **Layman's Intuition — Recall of a Car:**
+> The car passed every test, but the fault showed on the road. Reports are collected and the model is called back.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p960, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** What is banned drug? What is reason for banning the drugs? Enumerate some of the banned drugs. (TB)
+* **Short Notes (5 Marks each):** (a) Reason for banning the drugs (TB); (b) Pharmacovigilance; (c) Adverse drug reaction.
+* **Brief Answers (2 Marks each):** (1) Legal definition of a drug; (2) Authority that bans drugs in India; (3) Ban order; (4) Why banned drugs are still sold; (5) CDSCO.
+
+### Say It Word for Word
+* **Drug:** "any substance that, when absorbed into the body of a living organism, alters normal bodily function." *(TOM p959)*
+* **Drug (legal terms):** "a chemical substance used in the treatment, cure, prevention, or diagnosis of disease or used to otherwise enhance physical or mental well-being." *(TOM p959)*
+* **Adverse drug reaction:** "A response to a drug which is noxious and unintended, and which occurs at doses normally used for the prophylaxis, diagnosis or therapy of disease, or for the modification of physiological function." *(TOM p959)*
+* **Pharmacovigilance:** "Pharmacovigilance is the Pharmacological science relating to the detection, assessment, understanding and prevention of adverse effects, particularly long-term and short-term side effects of medicines." *(TOM p959)*
+
+
+#### 2. Why Drugs Are Banned
+
+### From Test to Ban *(TOM p959)*
+1. A drug is rigorously tested for **efficacy and safety** before it is marketed.
+2. Some adverse effects still appear only after use in the **general population**.
+3. They are found by regular monitoring after release: **pharmacovigilance**.
+4. If harmful side effects are found, the government issues a **ban order**; manufacturers and wholesalers are asked not to stock the medicine.
+
+**Authority:** the **Drug Controller General of India** is the highest authority to approve or ban a drug.
+
+There is no single precise definition of a drug: drug control law, government regulations, medicine and colloquial use differ. (The chapter does not give a definition of "banned drug" itself; the working meaning is a drug withdrawn by such an order.)
+
+
+#### 3. Why They Are Still Sold
+
+### Reasons for Sale and Purchase in India *(TOM p959)*
+* **Cost** decides access: in many developing countries medicines take up to **90 percent** of household expenditure on health.
+* Many drugs banned in developed countries are **easily available in India**; reports also name it among the exporters of fake drugs.
+* Many users do not know that a drug is banned.
+* In **2005** the Indian National Commission on Macroeconomics and Health labelled **10 of the 25** top selling brands "irrational or non-essential or hazardous".
+
+
+#### 4. What Should Be Done
+
+### Conclusion of the Chapter *(TOM p959)*
+* Stringent laws, and direction to manufacturers not to produce such drugs.
+* **Prescribers should stop writing them.**
+* The **Central Drugs Standard Control Organisation** should make strict guidelines on drugs banned by the European Union and the USA.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Adverse reaction occurs at normal doses**; it is not an overdose *(TOM p959)*.
+
+**Must-draw:** Flow: testing, marketing, monitoring, harmful effect found, Drug Controller General, ban order, shelf cleared. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Clinical Trial versus Pharmacovigilance (TOM p959)
+
+| Point | Before marketing | After release |
+| --- | --- | --- |
+| Subjects | Test groups | General population |
+| Finds | Efficacy, common effects | Late or rare effects |
+
+
+##### Adverse Reaction versus Overdose (TOM p959; overdose column added)
+
+| Point | Adverse reaction | Overdose |
+| --- | --- | --- |
+| Dose | Normal | Excess |
+| Intention | Unintended | Accidental or deliberate |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Flow: testing, marketing, monitoring, harmful effect found, Drug Controller General, ban order, shelf cleared.
+
+
+### High-Yield Viva Voce Pearls
+- Define a drug? (Answer: Any substance that when absorbed into a living body alters normal function [TOM p959].)
+- Define adverse drug reaction? (Answer: A noxious and unintended response at doses normally used [TOM p959].)
+- What is pharmacovigilance? (Answer: Detection, assessment, understanding and prevention of adverse effects [TOM p959].)
+- Why are some effects found late? (Answer: They appear only after use in the general population [TOM p959].)
+- Highest authority to approve or ban a drug in India? (Answer: The Drug Controller General of India [TOM p959].)
+- What follows a ban order? (Answer: Manufacturers and wholesalers must not stock the drug [TOM p959].)
+- Which organization is run by the Government of India for drug standards? (Answer: The Central Drugs Standard Control Organisation [TOM p959].)
+- Share of household health spending on medicines? (Answer: Up to 90 percent in many developing countries [TOM p959].)
+- Which commission reported in 2005? (Answer: The Indian National Commission on Macroeconomics and Health [TOM p959].)
+- How many top brands did it label? (Answer: 10 out of 25 [TOM p959].)
+- What were they called? (Answer: Irrational, non-essential or hazardous [TOM p959].)
+- Legal definition of a drug? (Answer: A chemical substance used in treatment, cure, prevention or diagnosis of disease or to enhance well-being [TOM p959].)
+- Is there one precise definition of a drug? (Answer: No, law, regulation, medicine and common use differ [TOM p959].)
+- What two things are tested before marketing? (Answer: Efficacy and safety [TOM p959].)
+- At what dose does an adverse drug reaction occur? (Answer: At doses normally used [TOM p959].)
+- Main reason why banned drugs are bought? (Answer: Cost and easy availability [TOM p959].)
+- Whose banned lists should guide India? (Answer: Those of the European Union and the USA [TOM p959].)
+- Who should be directed not to produce banned drugs? (Answer: The drug manufacturers [TOM p959].)
+- Whom does the ban order reach? (Answer: All manufacturers and wholesalers [TOM p959].)
+- Best way for doctors to help? (Answer: Stop prescribing harmful drugs [TOM p959].)
+
+
+---
+
+<a id='om_m39_lists'></a>
+## Globally Banned and Irrational Drugs Available in India
+**Category:** Oral Medicine: Drugs | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Analgin: bone marrow depression (TOM p960).
+- Nimesulide: liver damage (TOM p960).
+- Phenylpropanolamine: brain hemorrhage (TOM p960).
+- Droperidol: irregular heart beat (TOM p960).
+- Human placenta extract: infection from the placenta (TOM p960).
+
+> [!TIP]
+> **Clinical Pearl:** Two of the five are painkillers a dentist may be asked for: analgin and nimesulide (TOM p960).
+
+> [!NOTE]
+> **Layman's Intuition — Five Red Flags on the Body:**
+> Marrow, liver, brain, heart and blood-borne infection: one flag for each drug.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p960, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) Globally banned drugs available in India (TB); (b) Top selling irrational, non-essential or hazardous drugs in India (TB).
+* **Long Essay (15 Marks):** Enumerate the globally banned drugs available in India with their use and the reason for the ban.
+* **Brief Answers (2 Marks each):** (1) Reason for banning analgin; (2) Reason for banning nimesulide; (3) Phenylpropanolamine; (4) Droperidol; (5) First three brands in the 2005 list.
+
+
+#### 2. Banned Drugs
+
+### Table 39.1: Globally Banned, Available in India *(TOM p960)*
+
+| Drug | Use | Reason for ban | Brand (company) |
+| :--- | :--- | :--- | :--- |
+| **Analgin** | Painkiller | **Bone marrow depression** | Novalgin, Baralgan (Aventis) |
+| **Nimesulide** | Pain, fever | **Liver damage** | Nise (Dr. Reddy's), Nimulid (Panacea) |
+| **Phenylpropanolamine** | Antihistaminic (as printed) | **Brain hemorrhage** | D'Cold, Vicks Action 500 |
+| **Droperidol** | Antidepressant (as printed) | **Irregular heart beat** | Droperol (Troikka) |
+| **Human placenta extract** | Vitiligo | **Infection from placenta** | Placentrex (Albert David) |
+
+
+#### 3. Irrational Brands
+
+### Table 39.2: Top Selling Irrational, Non-essential or Hazardous, 2005 *(TOM p960)*
+
+| Rank | Brand | Producer | Headquarters |
+| :--- | :--- | :--- | :--- |
+| 1 | Becosules | Pfizer | USA |
+| 2 | Corex | Pfizer | USA |
+| 3 | Liv-52 | Himalaya | India |
+| 4 | Dexorange | Franco-Indian | India, France |
+| 5 | Digene | Abbott | USA |
+| 6 | Combiflam | Aventis | France |
+| 7 | Polybion | E. Merck | Germany |
+| 8 | Glucon-D | Heinz | USA |
+| 9 | Evion | E. Merck | Germany |
+| 10 | Revital | Ranbaxy | India |
+
+The table does not say which label applies to which brand, and does not say that they are banned.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Dated lists:** the book's sources are of 2005 and 2008; check the current national list before quoting it to a patient *(the advice is extra)*.
+
+**Must-draw:** Body outline with five labels: marrow, liver, brain, heart and an infection drop, each with its drug. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Analgin versus Nimesulide (TOM p960)
+
+| Point | Analgin | Nimesulide |
+| --- | --- | --- |
+| Organ harmed | Bone marrow | Liver |
+| Brand | Novalgin | Nise |
+
+
+##### Banned versus Irrational (TOM p959-960)
+
+| Point | Banned | Irrational or non-essential |
+| --- | --- | --- |
+| Reason | Harmful side effect | Not needed or not rational |
+| Example | Phenylpropanolamine | Becosules |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Body outline with five labels: marrow, liver, brain, heart and an infection drop, each with its drug.
+
+
+### High-Yield Viva Voce Pearls
+- Why was analgin banned? (Answer: Bone marrow depression [TOM p960].)
+- Why was nimesulide banned? (Answer: Liver damage [TOM p960].)
+- Why was phenylpropanolamine banned? (Answer: Brain hemorrhage [TOM p960].)
+- Why was droperidol banned? (Answer: Irregular heart beat [TOM p960].)
+- Why was human placenta extract banned? (Answer: Risk of infection from the placenta [TOM p960].)
+- Use of human placenta extract? (Answer: Vitiligo [TOM p960].)
+- Brand names of analgin? (Answer: Novalgin and Baralgan [TOM p960].)
+- Brand names of nimesulide? (Answer: Nise and Nimulid [TOM p960].)
+- Products with phenylpropanolamine? (Answer: D'Cold and Vicks Action 500 [TOM p960].)
+- First brand in the 2005 list? (Answer: Becosules [TOM p960].)
+- Which painkiller is in the 2005 list? (Answer: Combiflam, sixth [TOM p960].)
+- Brand of human placenta extract? (Answer: Placentrex [TOM p960].)
+- Brand of droperidol? (Answer: Droperol [TOM p960].)
+- How many drugs are in the banned table? (Answer: Five [TOM p960].)
+- Which banned drug harms the brain? (Answer: Phenylpropanolamine [TOM p960].)
+- Which banned drug harms the heart? (Answer: Droperidol [TOM p960].)
+- Brand ranked tenth in 2005? (Answer: Revital, Ranbaxy [TOM p960].)
+- Second brand in the 2005 list? (Answer: Corex [TOM p960].)
+- Third brand and its maker? (Answer: Liv-52, Himalaya [TOM p960].)
+- Two vitamin brands of E. Merck in the list? (Answer: Polybion and Evion [TOM p960].)
+
+
+---
+
 <a id='rad_r01_discovery_and_pioneers'></a>
 ## Discovery of X-rays and the Pioneers of Dental Radiology
 **Category:** Radiology: Physics and Biology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
@@ -123025,6 +123260,17 @@ The radiologist should be **closely involved** in office implant imaging, and th
 | **Opioid** | Miosis, slow breathing, constipation | Not in head injury, asthma (TOM p954-955) |
 | **WHO ladder** | NSAID; codeine combination; morphine | Oral; by the clock (TOM p955) |
 | **Meperidine** | 48 hours, 600 mg a day | Morphine IV first after surgery (TOM p956) |
+
+
+#### TOM Chapter 39: Banned Drugs Used in Dentistry
+
+| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Adverse drug reaction** | Noxious, unintended, at normal dose | Found by pharmacovigilance (TOM p959) |
+| **Authority** | Drug Controller General of India | Issues the ban order (TOM p959) |
+| **Analgin; nimesulide** | Marrow depression; liver damage | Painkillers (TOM p960) |
+| **Phenylpropanolamine; droperidol** | Brain hemorrhage; irregular heart beat | Human placenta extract: infection (TOM p960) |
+| **2005 Commission** | 10 of 25 top brands irrational, non-essential or hazardous | Becosules first (TOM p959-960) |
 
 
 ### High-Yield Viva Voce Pearls

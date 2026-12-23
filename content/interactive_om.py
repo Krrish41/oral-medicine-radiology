@@ -1998,3 +1998,16 @@ PAIRS.extend([
     {'id': 'comp_m38_ac', 'title': 'A Delta versus C Fibers (TOM p950)', 'table': [['A delta', 'Fast, acute'], ['C', 'Slow, chronic']]},
 ])
 # ---- END TOM Chapter 38
+
+
+# ---- BEGIN TOM Chapter 39
+PRESETS.update({
+    'om_m39_lists': {'title': 'Globally Banned Drugs in India (TOM p960)', 'types': [{'name': 'Analgin', 'badge': 'Marrow', 'hemodynamics': 'Painkiller', 'summary': 'Bone marrow depression.'}, {'name': 'Nimesulide', 'badge': 'Liver', 'hemodynamics': 'Pain | Fever', 'summary': 'Liver damage.'}, {'name': 'Phenylpropanolamine', 'badge': 'Brain', 'hemodynamics': 'Cold remedy brands', 'summary': 'Brain hemorrhage.'}, {'name': 'Droperidol', 'badge': 'Heart', 'hemodynamics': 'Droperol', 'summary': 'Irregular heart beat.'}, {'name': 'Placenta extract', 'badge': 'Infection', 'hemodynamics': 'Vitiligo', 'summary': 'Infection from the placenta.'}]},
+})
+SPOTTERS.extend([
+    {'id': 'spot_m39_marrow', 'title': 'Falling Blood Count', 'clue': 'A patient taking a painkiller sold as Novalgin has marrow depression.', 'diagnosis': 'Analgin toxicity.', 'viva_pearl': 'Globally banned for this reason (TOM p960).'},
+])
+PAIRS.extend([
+    {'id': 'comp_m39_an', 'title': 'Analgin versus Nimesulide (TOM p960)', 'table': [['Analgin', 'Bone marrow depression'], ['Nimesulide', 'Liver damage']]},
+])
+# ---- END TOM Chapter 39

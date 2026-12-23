@@ -14725,3 +14725,30 @@ LAYMAN_ANALOGIES.update({"om_m38_" + k: {"title": t, "analogy": a} for k, t, a i
 )})
 FLASHCARDS.update(_cards25(_chapters_of("om_analgesics")))
 # ---- END TOM Chapter 38
+
+
+# ---- BEGIN TOM Chapter 39
+# ---------------------------------------------------------------- TOM Chapter 39 (banned drugs)
+
+def _svg_m39_reasons():
+    return _flow16("FROM LABORATORY TO BAN ORDER (TOM p959)", [("TESTING", "Efficacy and safety are tested before marketing", "#38bdf8"), ("MARKET", "General population uses the drug", "#34d399"), ("PHARMACOVIGILANCE", "Regular monitoring after release", "#fbbf24"),
+        ("HARM FOUND", "Noxious, unintended response at normal doses", "#f87171"), ("DRUG CONTROLLER GENERAL", "Highest authority in India to approve or ban", "#a78bfa"), ("BAN ORDER", "Makers and wholesalers must not stock it", "#f87171")],
+        [("Still sold because of cost, lack of awareness and continued prescribing", _YEL), ("Stop prescribing, and the chemist stops selling", _GRN)])
+
+
+def _svg_m39_lists():
+    p = _open14(430, "GLOBALLY BANNED DRUGS AVAILABLE IN INDIA (TOM p960)")
+    p.append(_person(450, 210, 2.2) + _brain38(450, 104, 0.4) + _heart30(462, 178, 0.35) + _liver35(438, 212, 0.4) + f'<rect x="466" y="268" width="9" height="60" rx="4" fill="#fde68a" stroke="#92400e"/>')
+    for x, y, x2, y2, a, b, c in ((160, 96, 428, 104, "PHENYLPROPANOLAMINE", "Brain hemorrhage", "#f472b6"), (740, 150, 480, 176, "DROPERIDOL", "Irregular heart beat", "#f87171"), (160, 206, 416, 212, "NIMESULIDE", "Liver damage", "#fb923c"), (740, 292, 478, 296, "ANALGIN", "Bone marrow depression", "#fde68a"), (160, 312, 418, 260, "HUMAN PLACENTA EXTRACT", "Infection from the placenta", "#a78bfa")):
+        p.append(f'<rect x="{x - 118}" y="{y - 26}" width="236" height="52" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(x, y - 4, a, c, 12, weight="700") + _t(x, y + 15, b, _WHT, 12) + _arr(x + (120 if x < 450 else -120), y, x2, y2, c, 2))
+    p.append(_t(450, 404, "Brands: Novalgin, Nise, D'Cold and Vicks Action 500, Droperol, Placentrex", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+REGISTRY.update({"om_m39_" + k: v for k, v in {"reasons": _svg_m39_reasons, "lists": _svg_m39_lists}.items()})
+LAYMAN_ANALOGIES.update({"om_m39_" + k: {"title": t, "analogy": a} for k, t, a in (
+    ('reasons', 'Recall of a Car', 'The car passed every test, but the fault showed on the road. Reports are collected and the model is called back.'),
+    ('lists', 'Five Red Flags on the Body', 'Marrow, liver, brain, heart and blood-borne infection: one flag for each drug.'),
+)})
+FLASHCARDS.update(_cards25(_chapters_of("om_banned_drugs")))
+# ---- END TOM Chapter 39
