@@ -12919,3 +12919,357 @@ LAYMAN_ANALOGIES.update({
 })
 
 FLASHCARDS.update(_cards25(_chapters_of("om_infection_control")))
+
+
+# ---------------------------------------------------------------- TOM Chapter 4 (case history)
+
+def _hand04(x, y, s=1.0, ang=0):
+    """Two pointing fingers, tips at (x, y), coming from above and turned by ang."""
+    return f'<g transform="translate({x} {y}) rotate({ang}) scale({s})">' + "".join(f'<rect x="{a}" y="-58" width="13" height="58" rx="6.5" fill="{_SKN}" stroke="#7c2d12"/>' for a in (-14, 1)) + _path("M-18 -48 h36 v-34 h-36 Z", "#7c2d12", 1.2, _SKN) + '</g>'
+
+
+def _wave04(x, y, d, col=_RED):
+    """Pulse tracing: list of (dx, dy) joined by smooth steps."""
+    return f'<rect x="{x - 72}" y="{y - 44}" width="144" height="88" rx="6" fill="#020617" stroke="#334155"/>' + _path("M" + f"{x - 68} {y + 30} " + " ".join(f"L{x + a} {y + b}" for a, b in d), col, 2.5)
+
+
+def _mound04(x, y, w=52, h=44, fill="#f9a8d4", skin="#7f1d4e"):
+    """Swelling in section on a strip of tissue; surface at y."""
+    return f'<rect x="{x - 78}" y="{y}" width="156" height="40" fill="{skin}"/>' + _path(f"M{x - w} {y} Q{x - w} {y - h * 1.3:.0f} {x} {y - h * 1.3:.0f} Q{x + w} {y - h * 1.3:.0f} {x + w} {y} Z", "#fbcfe8", 2, fill)
+
+
+def _torch04(x, y):
+    return f'<rect x="{x - 46}" y="{y - 8}" width="32" height="16" rx="3" fill="#475569" stroke="#cbd5e1"/>' + _path(f"M{x - 14} {y - 12} h12 v24 h-12 Z", "#cbd5e1", 1.5, "#fde047")
+
+
+def _bub04(x, y, ls, w=150):
+    h = 22 + 17 * len(ls)
+    return f'<rect x="{x - w / 2}" y="{y - h / 2}" width="{w}" height="{h}" rx="12" fill="#13223e" stroke="#93c5fd" stroke-width="2"/>' + "".join(_t(x, y - h / 2 + 24 + 17 * i, s, _WHT, 11.5) for i, s in enumerate(ls))
+
+
+def _svg_m04_def():
+    return _flow16("SEVEN STEPS OF DIAGNOSIS (TOM p48)", [("PERSONAL INFORMATION", "Name, age, sex, address, occupation, religion", None), ("HISTORY", "In the patient's own words", None), ("EXAMINATION", "Observe, listen, touch, smell", None),
+        ("PROVISIONAL DIAGNOSIS", "Working diagnosis from history and examination", _YEL), ("INVESTIGATION", "Chosen to prove or disprove it", None), ("FINAL DIAGNOSIS", "After all results are studied", _GRN), ("TREATMENT PLAN", "With medical risk assessment", _GRN)],
+        [("Ex juvantibus: proved by response to treatment.   Provocative: condition is induced.   Exclusion: all others ruled out", _WHT)])
+
+
+def _svg_m04_age():
+    f = lambda a, b, c: (lambda x, y: f'<rect x="{x - 92}" y="{y - 46}" width="184" height="92" rx="10" fill="#13223e" stroke="{c}" stroke-width="2"/>' + _t(x, y - 12, a, c, 14, weight="700") + _line(x - 74, y, x + 74, y, _WHT) + _t(x, y + 24, b, c, 14, weight="700"))
+    return _m12("CHILD DOSE AND LIFE LINE (TOM p49-50)", [("YOUNG", f("age", "age + 12", _GRN), [("times adult dose", _WHT)]), ("CLARK (as printed)", f("age at next birthday", "24", _YEL), [("times adult dose", _WHT)]), ("DILING (as printed)", f("age", "20", "#93c5fd"), [("times adult dose", _WHT)])],
+        [("Birth: cleft lip, epulis", _WHT), ("Child: primary herpes, caries", _YEL), ("Adult: lichen planus", _WHT), ("Old: attrition, zoster", _RED)],
+        [("No teeth at 4 to 5 years: hereditary ectodermal dysplasia.   Child is managed 1:2, adult 1:1", _GRN)], cap=36, art=120)
+
+
+def _svg_m04_job():
+    def tooth(over): return lambda x, y: _tooth(x, y - 2, 46, s=2.2) + over(x, y)
+    notch = tooth(lambda x, y: _path(f"M{x - 7} {y - 54} L{x} {y - 34} L{x + 7} {y - 54} Z", "#13223e", 1, "#13223e") + _path(f"M{x - 46} {y - 58} L{x + 40} {y - 34}", "#94a3b8", 3))
+    ero = tooth(lambda x, y: _path(f"M{x - 25} {y - 34} Q{x} {y - 22} {x + 25} {y - 34} V{y - 58} H{x - 25} Z", "none", 0, "#13223e") + _dots([(x - 50 + 11 * i, y - 52 + (i * 17) % 26) for i in range(10)], 2.2, "#fde68a"))
+    line = lambda x, y: _gum21(x, y, tw=34) + _path(f"M{x - 66} {y + 14} q17 14 34 0 q17 14 34 0 q17 14 34 0 q17 14 32 0", "#1e3a8a", 5)
+    lip = lambda x, y: _lip20(x, y, 0.85, _oval(x + 26, y + 16, 12, 8, "#7f1d1d", "#fca5a5", 2))
+    return _m12("THE JOB LEAVES ITS MARK (TOM p51-52)", [("TAILOR, CARPENTER", notch, [("Notch, abrasion", _YEL)]), ("SANDBLASTER", ero, [("Erosion; check the lungs", _RED)]), ("LEAD, BISMUTH", line, [("Stained marginal gingiva", "#93c5fd")]), ("OUTDOOR WORKER", lip, [("Countryman's lip", _RED)])],
+        [("Mumbai: tongue", _WHT), ("Chennai: buccal mucosa", _WHT), ("Kashmir: kangri cancer", _WHT), ("Aniline dye: bladder", _WHT)],
+        [("Females: anemia, Sjogren, thyroid.   Males: leukoplakia, attrition, Hodgkin", _GRN)], cap=36, art=145)
+
+
+def _svg_m04_chief():
+    talk = lambda x, y: _face(x - 120, y, 0.9) + _bub04(x + 30, y - 24, ["My lower left tooth", "has been paining", "for three days"], 170) + _path(f"M{x - 58} {y - 12} L{x - 78} {y + 14} L{x - 54} {y + 2}", "#93c5fd", 2, "#13223e") + _t(x + 30, y + 52, "own words, no interruption", _YEL, 12)
+    six = lambda x, y: "".join(_box(x - 180 + 125 * (i % 3), y - 52 + 56 * (i // 3), 112, 40, s, c, 12) for i, (s, c) in enumerate((("Onset", _YEL), ("Cause", _YEL), ("Duration", _YEL), ("Progress", "#93c5fd"), ("Relapse", "#93c5fd"), ("Treatment", _GRN))))
+    return _m12("CHIEF COMPLAINT TO PRESENT ILLNESS (TOM p52-53)", [("THE COMPLAINT", talk, []), ("ITS STORY", six, [])],
+        [("Several complaints: by date", _WHT), ("Same day: by severity", _WHT), ("Negative history counts", _YEL)],
+        [("Sinus on the cheek without watery discharge at meals: not a parotid fistula", _GRN)], cap=12, art=165)
+
+
+def _svg_m04_pain():
+    pain = lambda x, y: _face(x - 60, y, 1.0) + _oval(x - 30, y + 26, 8, 8, "#ef4444", "#fecaca", 2) + _arr(x - 28, y + 18, x - 18, y - 34, _RED) + _lb30(x - 60, y, [(30, 26, "site", _RED, 1), (44, -30, "radiation", _YEL, 1), (22, -58, "nature, time", _WHT, 1)], 84)
+    def gr(x, y):
+        r = _path(f"M{x - 100} {y - 60} V{y + 56} H{x + 100}", "#cbd5e1", 2)
+        for d, c, n, yy in (("l34 -100", _RED, "abscess, hematoma", -52), ("l90 -84", _YEL, "infection, malignancy", -24), ("l180 -56", _GRN, "cyst, benign tumor", 12)):
+            r += _path(f"M{x - 98} {y + 54} {d}", c, 3)
+        return r + _t(x - 58, y - 50, "abscess, hematoma", _RED, 11.5, "start") + _t(x - 2, y - 30, "infection, malignancy", _YEL, 11.5, "start") + _t(x + 30, y + 34, "cyst, benign tumor", _GRN, 11.5, "start") + _t(x, y + 74, "time", _WHT, 11)
+    ul = lambda x, y: _ulc27(x, y - 40, "punched") + _t(x, y + 22, "inflammatory: painful", _YEL, 12) + _t(x, y + 46, "carcinoma: painless", _RED, 12, weight="700")
+    return _m12("HISTORY OF PAIN, SWELLING, ULCER (TOM p53-54)", [("PAIN", pain, []), ("SWELLING: RATE OF GROWTH", gr, []), ("ULCER", ul, [])],
+        [("Bigger before meals: salivary", _WHT), ("With fever: infection, lymphoma", _YEL), ("Recurs: think malignancy", _RED)],
+        [("Momentary pain lasts seconds; protracted pain runs from one day to the next", _GRN)], cap=12, art=180)
+
+
+def _svg_m04_med():
+    def body(x, y):
+        return _person(x, y + 8, 1.35) + _heart30(x + 6, y - 18, 0.2) + _lb30(x, y, [(8, -58, "seizure, blackout", _WHT, 1), (8, -18, "chest pain, ankle edema", _RED, 1), (6, 8, "ulcer, jaundice", _YEL, 1), (-12, -26, "wheeze, dyspnea", "#93c5fd", -1), (-30, 14, "easy bruising", _RED, -1), (-6, 34, "frequency, dysuria", _WHT, -1)], 60)
+    def let(x, y):
+        return f'<rect x="{x - 100}" y="{y - 80}" width="200" height="164" rx="4" fill="#f8fafc" stroke="#94a3b8"/>' + "".join(_t(x - 88, y - 60 + 21 * i, s, "#1e293b", 11.5, "start", w) for i, (s, w) in enumerate((("Place, date, name", None), ("To: Dr X", None), ("Procedure under local anesthesia", None), ("Please advise on:", "700"), ("1. Fitness", "700"), ("2. Type of anesthesia", "700"), ("3. Precautions", "700"))))
+    return _m12("PAST MEDICAL HISTORY AND CONSULTATION (TOM p54-56)", [("ASK BY SYSTEM", body, []), ("CONSULTATION LETTER", let, [])],
+        [("Known problem", _WHT), ("Unknown, now found", _WHT), ("High risk patient", _RED), ("More information needed", _WHT)],
+        [("Allergy: aspirin, sulfur drugs, penicillin, codeine, dental anesthetic", _YEL)], cap=12, art=190)
+
+
+def _svg_m04_habit():
+    def inc(ua, la, extra):
+        return lambda x, y: f'<g transform="translate({x} {y - 14}) rotate({ua})">' + _tooth(0, -8, 34, True, s=1.3) + '</g>' + f'<g transform="translate({x + 4} {y + 24}) rotate({la})">' + _tooth(0, 8, 34, s=1.2) + '</g>' + extra(x, y)
+    thumb = inc(24, 0, lambda x, y: _path(f"M{x - 78} {y + 8} h60 q12 0 12 9 q0 9 -12 9 h-60 Z", "#7c2d12", 1.2, _SKN))
+    tg = inc(18, -10, lambda x, y: _path(f"M{x + 70} {y - 10} Q{x + 10} {y - 8} {x - 22} {y + 8} Q{x + 10} {y + 26} {x + 70} {y + 26} Z", "#881337", 1.5, "#f472b6"))
+    lip = inc(20, 18, lambda x, y: _path(f"M{x - 54} {y + 62} Q{x - 50} {y + 16} {x - 14} {y + 10} Q{x - 4} {y + 20} {x - 26} {y + 30} L{x - 30} {y + 62} Z", "#7c2d12", 1.5, "#fb7185"))
+    pin = lambda x, y: _tooth(x, y - 2, 46, s=2.2) + _path(f"M{x - 7} {y - 54} L{x} {y - 36} L{x + 7} {y - 54} Z", "#13223e", 1, "#13223e") + _path(f"M{x - 50} {y - 60} L{x + 40} {y - 44} M{x - 50} {y - 54} L{x + 40} {y - 38}", "#94a3b8", 2)
+    return _m12("HABITS SEEN ON THE TEETH (TOM p56)", [("THUMB SUCKING", thumb, [("Upper proclination", _YEL)]), ("TONGUE THRUST", tg, [("Open bite", _YEL)]), ("LIP BITING", lip, [("Upper out, lower in", _YEL)]), ("BOBBY PIN", pin, [("Notched incisor", _YEL)])],
+        [("Mouth breathing: gingivitis", _WHT), ("Horizontal brushing: abrasion", _WHT), ("Bruxism: attrition", _WHT), ("Soft diet: caries", _RED)],
+        [("Tobacco: write the frequency per day and the number of years", _GRN)], cap=36, art=160)
+
+
+def _svg_m04_pulse():
+    w = lambda d: (lambda x, y: _wave04(x, y, d))
+    return _m12("PULSE: SITE AND CHARACTER (TOM p58-59)", [
+        ("NORMAL", w([(-50, 30), (-38, -30), (-22, 6), (-14, 0), (0, 30), (14, 30), (26, -30), (42, 6), (50, 0), (66, 30)]), [("60 to 100 per minute", _WHT)]),
+        ("ANACROTIC", w([(-50, 30), (-34, -2), (-26, -2), (-6, -24), (30, 30), (66, 30)]), [("Slow rise: aortic stenosis", _YEL)]),
+        ("BISFERIENS", w([(-50, 30), (-42, -32), (-30, -6), (-16, -30), (14, 30), (66, 30)]), [("Fast, twice in systole", _YEL)]),
+        ("DICROTIC", w([(-50, 30), (-36, -30), (-14, 20), (4, -8), (28, 30), (66, 30)]), [("Second beat in diastole", _YEL)]),
+        ("WATER HAMMER", w([(-54, 30), (-48, -38), (-34, 26), (-14, 30), (0, 30), (6, -38), (20, 26), (40, 30), (66, 30)]), [("Aortic regurgitation", _YEL)])],
+        [("Radial: ventral wrist", _WHT), ("Brachial: antecubital fossa", _WHT), ("Carotid: medial to sternomastoid", _WHT)],
+        [("Use index and middle finger, never the thumb.   Irregularly irregular: atrial fibrillation.   Curves are schematic", _GRN)], cap=36, art=110)
+
+
+def _svg_m04_vital():
+    def arm(x, y):
+        r = _path(f"M{x - 130} {y - 26} H{x + 20} L{x + 130} {y - 10} V{y + 22} L{x + 20} {y + 30} H{x - 130} Z", "#7c2d12", 1.5, _SKN) + _line(x + 20, y - 26, x + 20, y + 30, "#7c2d12", True) + _path(f"M{x - 126} {y + 4} H{x + 20} L{x + 126} {y + 6}", "#dc2626", 3)
+        r += f'<rect x="{x - 104}" y="{y - 34}" width="84" height="72" rx="8" fill="#1e40af" stroke="#93c5fd" stroke-width="2"/>' + _oval(x + 38, y + 4, 12, 12, "#e2e8f0", "#475569", 3) + _path(f"M{x + 38} {y - 8} Q{x + 40} {y - 60} {x + 80} {y - 62}", "#94a3b8", 3)
+        return r + _t(x - 62, y + 6, "CUFF", _WHT, 13, weight="700") + _arr(x - 18, y + 52, x + 20, y + 52, _YEL) + _t(x, y + 72, "1 to 2 inches above the crease", _YEL, 12)
+    def fev(x, y):
+        r = ""
+        for i, (n, c, ps) in enumerate((("continuous", _RED, (4, 2, 5, 3, 4, 2, 4)), ("remittent", _YEL, (4, 18, 6, 20, 5, 18, 6)), ("intermittent", "#93c5fd", (4, 34, 34, 2, 34, 34, 4)))):
+            yy = y - 78 + 56 * i
+            r += _line(x - 100, yy + 36, x + 30, yy + 36, _GRN, True) + _path("M" + " L".join(f"{x - 100 + 21 * j} {yy + p}" for j, p in enumerate(ps)), c, 2.5) + _t(x + 42, yy + 22, n, c, 12, "start")
+        return r + _t(x - 34, y + 86, "green line: normal", _GRN, 11)
+    return _m12("BLOOD PRESSURE AND FEVER (TOM p59-60)", [("RECORDING", arm, []), ("FEVER CHARTS", fev, [])],
+        [("BP 120/80 mm Hg", _WHT), ("Oral 37 C", _WHT), ("Respiration 14 to 18", _WHT), ("Pulse 60 to 100", _WHT)],
+        [("Pump 20 to 30 mm above the point where the radial pulse goes: avoids the silent gap.   Small or loose cuff reads high", _GRN)], cap=12, art=195)
+
+
+def _svg_m04_club():
+    def fin(club):
+        def d(x, y):
+            t = f"Q{x + 74} {y - 30} {x + 74} {y + 6} Q{x + 72} {y + 42} {x + 26} {y + 30}" if club else f"Q{x + 60} {y - 12} {x + 62} {y + 6} Q{x + 58} {y + 26} {x + 26} {y + 24}"
+            n = f"M{x + 24} {y - 24} Q{x + 58} {y - 32} {x + 74} {y - 2}" if club else f"M{x + 26} {y - 14} Q{x + 48} {y - 12} {x + 62} {y - 2}"
+            return _path(f"M{x - 70} {y - 18} H{x + 22} {t} H{x - 70} Z", "#7c2d12", 1.5, _SKN) + _path(n, "#f8fafc", 5)
+        return d
+    def fc(ton, nose):
+        return lambda x, y: _face(x, y - 4, 0.95) + _oval(x, y + 8, 9, 7, nose, "#1e293b", 1) + _path(f"M{x - 10} {y + 28} h20 v14 q-10 14 -20 0 Z", "#1e293b", 1, ton)
+    return _m12("CLUBBING, CYANOSIS, ICTERUS (TOM p60-61)", [("NORMAL FINGER", fin(False), [("Angle at the nail base", _WHT)]), ("CLUBBED", fin(True), [("Bulbous, angle lost", _YEL)]), ("CENTRAL", fc("#3b82f6", "#3b82f6"), [("Tongue is blue", _RED)]), ("PERIPHERAL", fc("#f472b6", "#3b82f6"), [("Tongue is pink", _GRN)])],
+        [("Lung: carcinoma, abscess", _WHT), ("Heart: endocarditis", _WHT), ("Gut: ulcerative colitis", _WHT), ("Icterus: look at sclera", _YEL)],
+        [("Yellow palms with white sclera: hypercarotenemia, not jaundice.   Nail angle: extra label", _GRN)], cap=36, art=150)
+
+
+def _svg_m04_tmj():
+    p1 = lambda x, y: _prof(x - 10, y, 1.15) + _oval(x - 6, y + 4, 9, 9, "none", _YEL, 3) + _hand04(x - 8, y - 2, 0.7, 24)
+    p2 = lambda x, y: _face(x, y - 4, 1.0) + _oval(x, y + 36, 16, 22, "#1e293b", "#c08497", 2) + _line(x + 26, y + 16, x + 26, y + 56, _YEL) + _line(x + 20, y + 16, x + 32, y + 16, _YEL) + _line(x + 20, y + 56, x + 32, y + 56, _YEL) + _t(x + 52, y + 40, "35-50 mm", _YEL, 12, "start")
+    def p3(x, y):
+        return _jaw16(x + 6, y + 14, 0.95) + _path(f"M{x + 36} {y - 62} L{x + 72} {y - 62} L{x + 72} {y + 50} L{x + 38} {y + 52} Z", "#7f1d1d", 1.5, "#ef444488") + _path(f"M{x + 48} {y - 34} L{x + 6} {y - 58}", "#f59e0b", 9) + _t(x + 54, y + 74, "masseter", _RED, 12) + _t(x + 0, y - 66, "temporalis to coronoid", _YEL, 11.5)
+    return _m12("TMJ AND MASTICATORY MUSCLES (TOM p62, p81)", [("PRETRAGUS PALPATION", p1, [("Both sides, open and close", _WHT)]), ("OPENING", p2, [("Lateral slide 8 to 10 mm", _WHT)]), ("MUSCLES", p3, [("3 lb pressure, both sides", _WHT)])],
+        [("Intra-auricular: press forward", _WHT), ("Lateral pterygoid: behind tuberosity", _WHT), ("Medial: block injection site", _WHT)],
+        [("Exclude trigeminal neuralgia, temporal arteritis, angina, otitis and pulp disease", _GRN)], cap=36, art=175)
+
+
+def _svg_m04_node():
+    def d(x, y):
+        r = _prof(x, y - 20, 1.25) + _path(f"M{x - 8} {y + 58} L{x - 14} {y + 96} M{x + 48} {y + 56} L{x + 66} {y + 96}", "#cbd5e1", 1.5) + _path(f"M{x + 24} {y} L{x + 6} {y + 94} L{x + 20} {y + 94} L{x + 36} {y + 2} Z", "#7f1d1d", 1.2, "#b91c1c88")
+        ns = ((-42, 44, "submental", -1, 44), (-12, 40, "submandibular", -1, 66), (-8, -16, "preauricular", -1, -30), (4, 14, "parotid", -1, -4), (38, -14, "postauricular", 1, -30), (58, -4, "occipital", 1, -6), (8, 62, "deep cervical", -1, 88), (46, 50, "posterior cervical", 1, 44), (34, 88, "supraclavicular", 1, 88))
+        for a, b, n, s, ly in ns:
+            r += _line(x + a, y + b, x + 106 * s, y + ly, "#94a3b8") + _node27(x + a, y + b, 7, "#4ade80") + _t(x + 110 * s, y + ly + 4, n, _WHT, 12, "start" if s > 0 else "end")
+        return r
+    def how(x, y):
+        return _prof(x - 10, y - 14, 0.95) + _hand04(x + 12, y + 44, 0.8, 58) + _t(x, y + 82, "stand behind, neck flexed", _YEL, 12.5) + _t(x, y + 100, "palmar side of fingers, roll", _WHT, 12)
+    return _m12("LYMPH NODES OF HEAD AND NECK (TOM p62-63)", [("GROUPS", d, []), ("PALPATION", how, [])],
+        [("Tender: infection", _YEL), ("Painless, growing: systemic", _RED), ("Then axilla, groin, spleen", _WHT)],
+        [("Deep cervical: turn the head to relax sternomastoid, thumb and finger under its borders", _GRN)], cap=12, art=215)
+
+
+def _svg_m04_oral():
+    def tg(x, y):
+        r = _tng(x, y, 1.15)
+        r += _oval(x + 46, y + 14, 9, 12, "#7f1d1d", "#fca5a5", 2) + _oval(x, y - 6, 10, 8, "#fde68a", "#b45309", 2) + _oval(x - 48, y + 10, 7, 9, "#fef9c3", "#dc2626", 2)
+        return r + _lb30(x, y, [(46, 14, "carcinoma", _RED, 1), (0, -6, "gumma", _YEL, 1), (-48, 10, "dental", _WHT, -1)], 70)
+    def fl(x, y):
+        r = _path(f"M{x - 92} {y - 40} Q{x} {y - 96} {x + 92} {y - 40} L{x + 78} {y + 52} Q{x} {y + 84} {x - 78} {y + 52} Z", "#be185d", 1.5, "#9f1239") + _path(f"M{x - 44} {y - 50} Q{x} {y - 20} {x + 44} {y - 50} Q{x} {y - 84} {x - 44} {y - 50} Z", "#881337", 1, "#f472b6") + _line(x, y - 34, x, y + 10, "#fbcfe8")
+        r += _oval(x - 40, y + 14, 28, 22, "#93c5fd", "#e0f2fe", 2) + _oval(x + 14, y + 38, 24, 18, "#fcd9b6", "#b45309", 2)
+        return r + _lb30(x, y, [(-46, 14, "ranula: shines", "#93c5fd", -1), (18, 38, "dermoid: dull", "#fcd9b6", 1)], 98)
+    return _m12("TONGUE ULCERS AND FLOOR OF MOUTH (TOM p65-67)", [("SITE TELLS THE ULCER", tg, []), ("LIFT THE TONGUE", fl, [])],
+        [("Congenital fissure: transverse", _WHT), ("Syphilitic: longitudinal", _WHT), ("Chancre: rubbery", _YEL), ("Carcinoma: stony", _RED)],
+        [("Operator at 10 or 11 o'clock.   Ranula lies to one side, dermoid in the midline.   Palate perforation: gumma", _GRN)], cap=12, art=190)
+
+
+def _svg_m04_saliv():
+    def bi(x, y):
+        r = _path(f"M{x - 100} {y - 50} Q{x - 20} {y - 80} {x + 34} {y - 30} L{x + 40} {y + 4} L{x - 100} {y + 4} Z", "#881337", 1.5, "#f472b6") + _path(f"M{x + 50} {y - 30} H{x + 80} V{y + 36} Q{x + 64} {y + 50} {x + 50} {y + 30} Z", "#94a3b8", 1.5, _BON) + _tooth(x + 65, y - 30, 26, s=1.2)
+        r += _oval(x + 12, y + 28, 32, 19, "#fbbf24", "#92400e", 2) + _hand04(x + 44, y + 4, 0.85, 8) + _hand04(x + 8, y + 50, 0.45, 176)
+        return r + _t(x + 12, y + 32, "gland", "#451a03", 12, weight="700") + _t(x - 60, y - 24, "tongue", "#4c0519", 12) + _t(x + 96, y + 10, "jaw", _WHT, 12)
+    def sw(x, y):
+        r = _path(f"M{x - 86} {y - 30} Q{x} {y - 90} {x + 86} {y - 30} L{x + 74} {y + 46} Q{x} {y + 74} {x - 74} {y + 46} Z", "#be185d", 1.5, "#9f1239") + _line(x, y - 56, x, y + 40, "#fbcfe8")
+        r += f'<rect x="{x - 48}" y="{y - 12}" width="26" height="26" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><rect x="{x + 22}" y="{y - 12}" width="26" height="26" rx="4" fill="#fde68a" stroke="#38bdf8" stroke-width="3"/>' + _drop03(x + 35, y + 28) + _drop03(x + 50, y + 22, 0.8)
+        return r + _t(x - 40, y + 38, "dry: stone", _YEL, 12.5, weight="700") + _t(x + 40, y + 54, "wet: open", "#bae6fd", 12.5)
+    def pa(x, y):
+        return _prof(x - 6, y - 4, 1.1) + _path(f"M{x + 2} {y + 2} Q{x - 18} {y + 16} {x - 2} {y + 38} Q{x + 18} {y + 52} {x + 30} {y + 30} Q{x + 34} {y + 12} {x + 22} {y + 12} Q{x + 12} {y + 20} {x + 2} {y + 2} Z", "#92400e", 1.5, "#fbbf24") + _path(f"M{x - 8} {y + 14} H{x - 34}", "#fbbf24", 3)
+    return _m12("EXAMINING THE SALIVARY GLANDS (TOM p67-68)", [("PAROTID", pa, [("Hollow below the lobule is lost", _YEL)]), ("BIMANUAL: SUBMANDIBULAR", bi, [("Separates gland from nodes", _WHT)]), ("SWEET ON EACH DUCT", sw, [("Lemon juice, wait 2 minutes", _WHT)])],
+        [("Stensen: upper second molar", _WHT), ("Pus: infection", _YEL), ("Blood: malignancy", _RED), ("Facial nerve lost: malignant", _RED)],
+        [("Colicky pain and swelling at meals: duct obstruction.   Fluctuation in parotid abscess is late", _GRN)], cap=36, art=175)
+
+
+def _svg_m04_teeth():
+    def ch(x, y):
+        r = _line(x - 92, y - 8, x + 92, y - 8, _WHT) + _line(x, y - 58, x, y + 42, _WHT)
+        for a, b, p, d in ((-50, -34, "18 to 11", "55 to 51"), (50, -34, "21 to 28", "61 to 65"), (-50, 18, "48 to 41", "85 to 81"), (50, 18, "31 to 38", "71 to 75")):
+            r += _t(x + a, y + b, p, _YEL, 15, weight="700") + _t(x + a, y + b + 17, d, "#93c5fd", 12)
+        return r + _t(x, y + 66, "yellow permanent, blue deciduous", _WHT, 11)
+    per = lambda o: (lambda x, y: _perio21(x, y, over=o(x, y)))
+    v = per(lambda x, y: _arr(x, y - 82, x, y - 54, _YEL, 4) + _oval(x, y + 52, 13, 10, "#ef4444", "#fecaca", 2))
+    h = per(lambda x, y: _arr(x - 74, y - 36, x - 26, y - 36, _YEL, 4) + _path(f"M{x + 20} {y - 6} L{x + 9} {y + 40}", "#ef4444", 5))
+    m = per(lambda x, y: _path(f"M{x - 60} {y - 40} H{x - 26} M{x + 26} {y - 40} H{x + 60}", "#cbd5e1", 6) + _arr(x, y - 66, x + 24, y - 66, _RED, 2.5) + _arr(x, y - 66, x - 24, y - 66, _RED, 2.5))
+    return _m12("NUMBERING, PERCUSSION, MOBILITY (TOM p69-70)", [("FDI", ch, [("55: say five-five", _WHT)]), ("VERTICAL TAP", v, [("Periapical disease", _RED)]), ("HORIZONTAL TAP", h, [("Periodontal disease", _RED)]), ("MOBILITY", m, [("Two handles, lateral push", _WHT)])],
+        [("Millar 1: more than normal", _WHT), ("2: up to 1 mm", _YEL), ("3: over 1 mm, depressible", _RED)],
+        [("Tap the neighbor first and watch for the blink.   Calculus: + cervical, ++ to middle third, +++ whole surface", _GRN)], cap=36, art=175)
+
+
+def _svg_m04_occ():
+    def an(dx):
+        return lambda x, y: _path(f"M{x + dx - 30} {y - 2} Q{x + dx - 34} {y - 34} {x + dx - 28} {y - 44} H{x + dx + 28} Q{x + dx + 34} {y - 34} {x + dx + 30} {y - 2} L{x + dx + 14} {y + 8} L{x + dx} {y - 4} L{x + dx - 14} {y + 8} Z", "#64748b", 2, "#fde68a") + _path(f"M{x - 34} {y + 14} L{x - 16} {y + 6} L{x} {y + 16} L{x + 16} {y + 6} L{x + 34} {y + 14} Q{x + 38} {y + 42} {x + 30} {y + 56} H{x - 30} Q{x - 38} {y + 42} {x - 34} {y + 14} Z", "#64748b", 2, "#e2e8f0") + _line(x, y + 16, x, y + 36, "#dc2626") + _t(x - 58, y + 6, "front", "#94a3b8", 10)
+    def fu(n):
+        def d(x, y):
+            r = _molar21(x, y - 4)
+            bone = {1: 6, 2: 16, 3: 26, 4: 30}[n]; gum = {1: -12, 2: -10, 3: -8, 4: 24}[n]
+            r += _path(f"M{x - 40} {y + bone} H{x + 40} V{y + 60} H{x - 40} Z", "#cbd5e1", 1, "#d6b98cbb") + _path(f"M{x - 40} {y + gum} Q{x} {y + gum + 8} {x + 40} {y + gum} V{y + bone + 2} H{x - 40} Z", "#be185d", 1, "#f9a8d4aa")
+            return r
+        return d
+    a = _m12("ANGLE'S CLASSES AND FURCATION (TOM p71-72)", [("CLASS I", an(14), [("Mesiobuccal in groove", _WHT)]), ("CLASS II", an(-14), [("Distobuccal in groove", _YEL)]), ("CLASS III", an(42), [("Lower arch forward", _RED)]), ("FURCATION III", fu(3), [("Through, still covered", _YEL)]), ("FURCATION IV", fu(4), [("Through and exposed", _RED)])],
+        [("Furcation I: slight catch", _WHT), ("II: to the middle", _WHT), ("Naber's probe, warm air", _GRN)],
+        [("Dewey: 1 crowding, 2 proclined, 3 anterior cross bite, 4 posterior cross bite, 5 molar drifted mesially", _WHT), ("Red line: buccal groove of the lower first molar", _RED)], cap=36, art=150)
+    return a
+
+
+def _svg_m04_pulp():
+    base = lambda o: (lambda x, y: _tooth(x, y + 4, 50, s=2.2) + _path(f"M{x} {y - 18} L{x - 5} {y + 4} L{x} {y + 46} L{x + 5} {y + 4} Z", "#991b1b", 1, "#ef4444") + o(x, y))
+    e = base(lambda x, y: _path(f"M{x - 76} {y - 46} L{x - 30} {y - 24}", "#94a3b8", 6) + _oval(x - 27, y - 22, 6, 6, "#f8fafc", "#38bdf8", 2) + _path(f"M{x - 60} {y - 62} l8 8 h-10 l8 10", _YEL, 2.5))
+    h = base(lambda x, y: _path(f"M{x - 70} {y - 50} L{x - 32} {y - 26}", "#94a3b8", 5) + _oval(x - 30, y - 22, 9, 8, "#fb7185", "#ef4444", 2) + _path(f"M{x - 46} {y - 48} q6 -7 0 -14 M{x - 32} {y - 44} q6 -7 0 -14", "#ef4444", 2.5))
+    c = base(lambda x, y: _oval(x - 32, y - 20, 13, 11, "#e0f2fe", "#38bdf8", 2) + _path(f"M{x - 70} {y - 48} L{x - 40} {y - 26}", "#94a3b8", 4) + _path(f"M{x + 50} {y - 50} v22 M{x + 40} {y - 45} l20 12 M{x + 60} {y - 45} l-20 12", "#7dd3fc", 2.5))
+    an = base(lambda x, y: _path(f"M{x - 58} {y + 22} L{x - 24} {y + 44}", "#cbd5e1", 2.5) + f'<rect x="{x - 68}" y="{y - 1}" width="16" height="34" rx="3" fill="#bae6fd" stroke="#38bdf8" transform="rotate(-57 {x - 60} {y + 17})"/>' + _oval(x - 18, y + 48, 9, 8, "#38bdf8", "none", 0))
+    b = base(lambda x, y: _path(f"M{x} {y - 78} V{y - 38}", "#cbd5e1", 5) + _path(f"M{x - 7} {y - 42} h14 l-3 18 h-8 Z", "#475569", 1, "#94a3b8"))
+    return _m12("TESTING THE PULP (TOM p72-73)", [("ELECTRIC", e, [("Dry tooth, toothpaste", _WHT)]), ("HEAT", h, [("Burnisher, gutta percha", _WHT)]), ("COLD", c, [("Ethyl chloride pellet, ice", _WHT)]), ("ANESTHETIC", an, [("From the last tooth", _WHT)]), ("TEST CAVITY", b, [("Slow, dry, no injection", _WHT)])],
+        [("Cold felt: pulp vital", _GRN), ("Abnormal to heat: treat", _RED), ("Electrode off restorations", _YEL)],
+        [("Test cavity is the last resort: pain means vital, so place a sedative cement", _WHT)], cap=36, art=165)
+
+
+def _svg_m04_ging():
+    ok = lambda x, y: _gum21(x, y, n=4, tw=38) + _dots([(x - 66 + 12 * i, y + 34 + 8 * (i % 2)) for i in range(12)], 1.6, "#be185d")
+    red = lambda x, y: _gum21(x, y, 10, "#dc2626", 4, 38) + _dots([(x - 38, y + 6), (x, y + 8), (x + 38, y + 6)], 4, "#7f1d1d")
+    per = lambda x, y: _perio21(x, y, 30, 4, -4, -22, over=_path(f"M{x - 19} {y - 50} L{x - 17} {y + 24}", "#94a3b8", 3.5))
+    lead = lambda x, y: _gum21(x, y, 0, n=4, tw=38) + _path(f"M{x - 74} {y + 16} q19 14 38 0 q19 14 38 0 q19 14 38 0 q17 14 34 0", "#1e3a8a", 5)
+    return _m12("GINGIVA (TOM p73)", [("NORMAL", ok, [("Coral pink, stippled, firm", _GRN)]), ("GINGIVITIS", red, [("Red, spongy, bleeds", _RED)]), ("PERIODONTITIS", per, [("Pocket and bone loss", _RED)]), ("LEAD", lead, [("Blue line, swollen", "#93c5fd")])],
+        [("Earliest: deep red line at the margin", _YEL), ("Scurvy: spongy, bleeding", _WHT), ("Uremia: bleeds, less spongy", _WHT)],
+        [("Record color, size, contour, shape, consistency, surface, position", _GRN)], cap=36, art=155)
+
+
+def _svg_m04_inspect():
+    cau = lambda x, y: _mound04(x, y, 50, 30, "#fda4af") + "".join(_oval(x + a, y + b, 13, 11, "#fda4af", "#9f1239", 1.5) for a, b in ((-40, -22), (-22, -38), (0, -46), (22, -40), (40, -22), (-10, -26), (14, -24)))
+    pap = lambda x, y: _mound04(x, y, 40, 16, "#fbcfe8") + "".join(_path(f"M{x + a - 6} {y - 14} L{x + a} {y - 56 + abs(a) // 3} L{x + a + 6} {y - 14} Z", "#9f1239", 1.2, "#fce7f3") for a in (-30, -18, -6, 6, 18, 30))
+    ulc = lambda x, y: _mound04(x, y) + _path(f"M{x - 20} {y - 54} L{x - 10} {y - 38} H{x + 12} L{x + 20} {y - 54} Z", "#7f1d1d", 2, "#991b1b")
+    def nk(x, y):
+        r = _prof(x + 4, y - 14, 0.95) + _oval(x - 2, y + 54, 10, 9, "#fbbf24", "#92400e", 2)
+        return r + _arr(x - 24, y + 64, x - 24, y + 36, _YEL, 3) + _t(x - 8, y + 76, "swallow, tongue out", _YEL, 11)
+    return _m12("INSPECTION OF A SWELLING (TOM p73-74)", [("SMOOTH", _mound04, [("Arises below epithelium", _WHT)]), ("ULCERATED", ulc, [("Trauma; malignant growth", _RED)]), ("CAULIFLOWER", cau, [("Squamous cell carcinoma", _RED)]), ("PAPILLOMATOUS", pap, [("Arises in epithelium", _WHT)]), ("NECK MIDLINE", nk, [("Thyroglossal cyst: both", _YEL)])],
+        [("Say spherical, not circular", _WHT), ("Black punctum: sebaceous", _YEL), ("Peau d'orange: lymph block", _WHT)],
+        [("Thyroid moves on swallowing only.   Pulsation: expansible from the vessel wall, transmitted from a neighbor", _GRN)], cap=36, art=165)
+
+
+def _svg_m04_palp():
+    fl = lambda x, y: _mound04(x, y + 16) + _hand04(x - 34, y - 20, 0.62, -22) + _hand04(x + 34, y - 20, 0.62, 22) + _path(f"M{x - 18} {y - 8} q9 -8 18 0 t18 0", "#0ea5e9", 2.5)
+    pg = lambda x, y: _mound04(x, y + 16, 34, 26) + _hand04(x, y - 12, 0.7) + _t(x, y + 8, "soft?", "#7f1d4e", 12, weight="700")
+    tr = lambda x, y: _mound04(x, y + 16, 40, 40, "#fef08a") + _torch04(x - 38, y - 2) + _path(f"M{x + 32} {y - 34} l30 -18 l12 18 l-30 18 Z", "#94a3b8", 1.5, "#f8fafc") + _t(x + 50, y - 64, "eye", _WHT, 11)
+    rd = lambda x, y: _mound04(x, y + 16, 46, 22) + _path(f"M{x - 46} {y + 16} Q{x - 46} {y - 44} {x} {y - 44} Q{x + 46} {y - 44} {x + 46} {y + 16}", "#fbcfe8", 1.8, "none", "5,4") + _arr(x, y - 78, x, y - 20, _YEL, 3.5)
+    ps = lambda x, y: _mound04(x, y + 16, 48, 40, "#f87171") + _arr(x - 22, y - 20, x - 50, y - 56, _RED, 3) + _arr(x + 22, y - 20, x + 50, y - 56, _RED, 3)
+    return _m12("SPECIAL TESTS FOR A SWELLING (TOM p75-77)", [("FLUCTUATION", fl, [("Two planes at right angles", _WHT)]), ("PAGET'S TEST", pg, [("Soft center: fluid", _YEL)]), ("TRANSLUCENCY", tr, [("Torch on the side", _WHT)]), ("PRESSURE", rd, [("Returns at once: hemangioma", _WHT)]), ("PULSATILITY", ps, [("Fingers part: expansile", _RED)])],
+        [("Cheesy: sebaceous cyst", _WHT), ("Rubbery: lymphoma", _WHT), ("Firm: carcinoma", _WHT), ("Bony hard: osteoma", _WHT)],
+        [("Aspirate first: straw with cholesterol, odontogenic cyst; yellowish white, keratocyst; bright red blood, aneurysm", _GRN)], cap=36, art=165)
+
+
+def _svg_m04_ulcer():
+    def sec(d, base, col="#7f1d4e", ec="#f9a8d4", ex=None):
+        return lambda x, y: _path(" ".join([f"M{x - 76} {y - 10}"] + [f"L{x + a} {y - 10 + b}" for a, b in d] + [f"L{x + 76} {y - 10} V{y + 50} H{x - 76} Z"]), ec, 2.5, col) + _path("M" + " L".join(f"{x + a} {y - 10 + b}" for a, b in base), "#fbbf24", 5) + (ex(x, y) if ex else "")
+    und = sec([(-18, 0), (-20, 5), (-44, 16), (-36, 30), (36, 30), (44, 16), (20, 5), (18, 0)], [(-34, 29), (34, 29)])
+    pun = sec([(-32, 0), (-32, 34), (32, 34), (32, 0)], [(-30, 33), (30, 33)])
+    slo = sec([(-52, 0), (-18, 22), (18, 22), (52, 0)], [(-17, 21), (17, 21)], ec="#c4b5fd")
+    bead = sec([(-40, 0), (-24, 22), (24, 22), (40, 0)], [(-23, 21), (23, 21)], ex=lambda x, y: "".join(_oval(x + k * a, y - 12, 8, 7, "#f8fafc", "#cbd5e1", 1.5) for k in (-1, 1) for a in (42, 56)))
+    rol = lambda x, y: _ulc27(x, y - 2, "rolled")
+    return _m12("EDGES OF AN ULCER (TOM p77-78)", [("UNDERMINED", und, [("Tuberculosis", _YEL)]), ("PUNCHED OUT", pun, [("Gumma, trophic", _YEL)]), ("SLOPING", slo, [("Healing", _GRN)]), ("BEADED", bead, [("Rodent ulcer", _RED)]), ("ROLLED", rol, [("Squamous cell carcinoma", _RED)])],
+        [("Floor is seen", _WHT), ("Base is felt", _WHT), ("Wash leather slough: gumma", _YEL), ("Neoplastic: never tender", _RED)],
+        [("Healing edge from the center outward: red granulation, blue thin epithelium, white scar", _GRN)], cap=36, art=130)
+
+
+def _svg_m04_sinus():
+    tis = lambda x, y: f'<rect x="{x - 100}" y="{y - 40}" width="200" height="100" rx="6" fill="#7f1d4e" stroke="#f9a8d4" stroke-width="2"/>'
+    si = lambda x, y: tis(x, y) + _path(f"M{x - 6} {y - 40} Q{x - 16} {y} {x + 14} {y + 34}", "#fecaca", 11) + _path(f"M{x - 6} {y - 40} Q{x - 16} {y} {x + 14} {y + 34}", "#1e1b4b", 6) + _t(x + 34, y + 44, "blind end", _WHT, 12, "start")
+    fi = lambda x, y: tis(x, y) + _path(f"M{x - 6} {y - 42} Q{x - 24} {y} {x + 12} {y + 62}", "#fecaca", 11) + _path(f"M{x - 6} {y - 42} Q{x - 24} {y} {x + 12} {y + 62}", "#1e1b4b", 6) + _t(x + 14, y - 48, "skin", _WHT, 12, "start") + _t(x + 26, y + 76, "mucosa", _WHT, 12, "start")
+    gp = lambda x, y: _film21(x, y, [(-84, -4), (0, -2), (84, -4)], _oval(x + 40, y + 46, 16, 12, "#020617", "#475569", 1.5) + _path(f"M{x + 2} {y + 74} Q{x + 10} {y + 54} {x + 38} {y + 45}", "#f8fafc", 4))
+    return _m12("SINUS AND FISTULA (TOM p79)", [("SINUS", si, [("One opening", _YEL)]), ("FISTULA", fi, [("Joins two epithelial surfaces", _YEL)]), ("TRACE IT", gp, [("Gutta percha point on the film", _WHT)])],
+        [("Osteomyelitis: single, fixed", _WHT), ("Actinomycosis: many", _RED), ("Sprouting: foreign body", _YEL)],
+        [("Preauricular: root of helix or tragus.   Branchial: lower third of neck, in front of sternomastoid", _GRN)], cap=36, art=165)
+
+
+def _svg_m04_nerve():
+    v = lambda x, y: _face(x, y - 4) + _path(f"M{x - 40} {y + 14} q10 18 16 26 M{x + 40} {y + 14} q-10 18 -16 26", "#ef4444", 9) + _t(x, y + 80, "clench, jaw jerk", _WHT, 12)
+    vii = lambda x, y: _face(x, y - 4) + _path(f"M{x - 26} {y - 42} h22 M{x - 26} {y - 36} h22", "#1e293b", 2) + _oval(x + 18, y - 18, 10, 7, "#f8fafc", _RED, 2) + _path(f"M{x - 14} {y + 28} Q{x + 6} {y + 34} {x + 22} {y + 44}", _RED, 3) + _t(x, y + 80, "wrinkle, close, whistle", _WHT, 12)
+    def ten(x, y):
+        return _oval(x, y, 62, 58, "#4c0519", "#c08497", 4) + _path(f"M{x - 50} {y - 14} Q{x - 24} {y - 48} {x - 4} {y - 18} L{x - 4} {y + 2} Q{x} {y + 8} {x + 4} {y + 2} L{x + 4} {y - 18} Q{x + 24} {y - 48} {x + 50} {y - 14}", "#f9a8d4", 5) + _arr(x - 26, y - 2, x - 26, y - 26, _GRN, 3) + _arr(x + 26, y - 2, x + 26, y - 26, _GRN, 3) + _oval(x, y + 40, 34, 16, "#f472b6", "#881337", 1.5) + _t(x, y + 80, "say ah; gag reflex", _WHT, 12)
+    xii = lambda x, y: _lip20(x, y - 34, 0.8, skin=False) + f'<g transform="rotate(-24 {x} {y - 30})">' + _path(f"M{x - 24} {y - 30} Q{x - 28} {y + 48} {x} {y + 52} Q{x + 28} {y + 48} {x + 24} {y - 30} Z", "#881337", 1.5, "#f472b6") + '</g>' + _t(x, y + 80, "tongue deviates", _WHT, 12)
+    return _m12("CRANIAL NERVES AT THE CHAIR (TOM p79-80)", [("V TRIGEMINAL", v, []), ("VII FACIAL", vii, []), ("X VAGUS", ten, []), ("XII HYPOGLOSSAL", xii, [])],
+        [("I: coffee, lemon extract", _WHT), ("II: wall chart, fundus", _WHT), ("V: von Frey hairs", _WHT), ("IX: no accurate test", _RED)],
+        [("Chorda tympani: lemon juice should raise the saliva on that side", _GRN)], cap=12, art=185)
+
+
+def _svg_m04_asa():
+    def rx(x, y):
+        r = f'<rect x="{x - 170}" y="{y - 92}" width="340" height="188" rx="4" fill="#f8fafc" stroke="#94a3b8"/>'
+        for i, (a, b, c) in enumerate((("Dentist and patient: name, address, age, date", "SUPERSCRIPTION", "#b91c1c"), ("Rx  Drug and dosage", "INSCRIPTION", "#1d4ed8"), ("Dispense: fifteen (in words)", "SUBSCRIPTION", "#7e22ce"), ("Label: one, three times a day", "TRANSCRIPTION", "#15803d"), ("Signature, degree", "", "#1e293b"))):
+            r += _t(x - 158, y - 72 + 37 * i, a, "#1e293b", 12, "start") + _t(x - 158, y - 57 + 37 * i, b, c, 11, "start", "700")
+        return r
+    def lad(x, y):
+        r = ""
+        for i, (a, c) in enumerate((("PS1 healthy: routine", "#4ade80"), ("PS2 mild disease: consult first", "#a3e635"), ("PS3 severe: some limitation", "#facc15"), ("PS4 threat to life: emergency only", "#fb923c"), ("PS5 moribund: not advisable", "#ef4444"), ("PS6 brain-dead: organ donor", "#94a3b8"))):
+            r += f'<rect x="{x - 150 + 8 * i}" y="{y - 92 + 32 * i}" width="{300 - 8 * i}" height="26" rx="6" fill="#13223e" stroke="{c}" stroke-width="2"/>' + _t(x + 4 * i, y - 74 + 32 * i, a, c, 12.5, weight="700")
+        return r
+    return _m12("ASA STATUS AND PRESCRIPTION (TOM p81-82)", [("PHYSICAL STATUS", lad, []), ("PARTS OF A PRESCRIPTION", rx, [])],
+        [("Pregnancy: PS2", _WHT), ("Stable angina: PS3", _WHT), ("Unstable angina: PS4", _RED), ("Never presign", _YEL)],
+        [("Subscription speaks to the pharmacist, transcription to the patient.   HS: at bedtime.   SOS: when required", _GRN)], cap=12, art=215)
+
+
+REGISTRY.update({
+    "om_m04_definition_diagnosis_types": _svg_m04_def, "om_m04_age_diseases_child_dose": _svg_m04_age, "om_m04_sex_address_occupation_religion": _svg_m04_job, "om_m04_chief_complaint_present_illness": _svg_m04_chief,
+    "om_m04_history_pain_swelling_ulcer": _svg_m04_pain, "om_m04_past_dental_medical_history": _svg_m04_med, "om_m04_personal_family_history": _svg_m04_habit, "om_m04_examination_steps_build_pulse": _svg_m04_pulse,
+    "om_m04_bp_temperature_respiration": _svg_m04_vital, "om_m04_clubbing_cyanosis_icterus": _svg_m04_club, "om_m04_skin_head_jaws_tmj": _svg_m04_tmj, "om_m04_lymph_nodes_neck": _svg_m04_node,
+    "om_m04_intraoral_soft_tissue": _svg_m04_oral, "om_m04_salivary_gland_examination": _svg_m04_saliv, "om_m04_teeth_nomenclature_percussion_mobility": _svg_m04_teeth, "om_m04_arch_occlusion_furcation": _svg_m04_occ,
+    "om_m04_pulp_vitality_testing": _svg_m04_pulp, "om_m04_gingiva_examination": _svg_m04_ging, "om_m04_swelling_inspection": _svg_m04_inspect, "om_m04_swelling_palpation_aspiration": _svg_m04_palp,
+    "om_m04_ulcer_examination": _svg_m04_ulcer, "om_m04_sinus_fistula_examination": _svg_m04_sinus, "om_m04_cranial_nerve_examination": _svg_m04_nerve, "om_m04_diagnosis_asa_prescription": _svg_m04_asa,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m04_definition_diagnosis_types": {"title": "Detective at Work", "analogy": "First the statement, then the scene, then a suspect, then the proof. The provisional diagnosis is the suspect."},
+    "om_m04_age_diseases_child_dose": {"title": "Fruit by Season", "analogy": "Mangoes in winter make you suspicious. Each disease has its season of life too."},
+    "om_m04_sex_address_occupation_religion": {"title": "Shoes Tell the Trade", "analogy": "A cobbler guesses your work from the worn heel. The dentist guesses it from the worn tooth."},
+    "om_m04_chief_complaint_present_illness": {"title": "Let the Caller Speak", "analogy": "A help line that interrupts misses the real fault. Let the patient finish the first sentence."},
+    "om_m04_history_pain_swelling_ulcer": {"title": "Weather Report", "analogy": "Where, since when, how strong, moving which way: ask about pain as you would about a storm."},
+    "om_m04_past_dental_medical_history": {"title": "Service Record of a Car", "analogy": "You read the service book before opening the engine. The old faults decide how you work today."},
+    "om_m04_personal_family_history": {"title": "Footpath on the Grass", "analogy": "One walk leaves nothing. The same small path every day leaves a bare line. Habits mark teeth this way."},
+    "om_m04_examination_steps_build_pulse": {"title": "Buying a Melon", "analogy": "Look, press, knock and listen. You already use the steps of clinical examination in the market."},
+    "om_m04_bp_temperature_respiration": {"title": "Dashboard Lights", "analogy": "Pressure, temperature and rate are the lights on the dashboard. Read them before you drive."},
+    "om_m04_clubbing_cyanosis_icterus": {"title": "Water at the Tap or the Tank", "analogy": "If only the last tap is dirty, the pipe is at fault. If the tank is dirty, every tap is. Blue tongue means the tank."},
+    "om_m04_skin_head_jaws_tmj": {"title": "Door Hinge", "analogy": "Feel the hinge while the door swings: does it click, stick, or swing to one side?"},
+    "om_m04_lymph_nodes_neck": {"title": "Check Posts on a Road", "analogy": "Each area sends its traffic through its own check post. A crowded post tells you which road to search."},
+    "om_m04_intraoral_soft_tissue": {"title": "Room by Room", "analogy": "A good guard checks every room in the same order each night, so that none is forgotten."},
+    "om_m04_salivary_gland_examination": {"title": "Blocked Garden Hose", "analogy": "Open the tap with lemon juice. The blocked hose swells and its end stays dry."},
+    "om_m04_teeth_nomenclature_percussion_mobility": {"title": "Fence Post", "analogy": "Tap it from above to test the ground below, push it sideways to test the soil around."},
+    "om_m04_arch_occlusion_furcation": {"title": "Zip Fastener", "analogy": "One tooth of the zip shifted, and the whole row meets wrongly. That is Class II and Class III."},
+    "om_m04_pulp_vitality_testing": {"title": "Is Anyone at Home", "analogy": "Ring the bell, knock, call out. Break the door only at the end: that is the test cavity."},
+    "om_m04_gingiva_examination": {"title": "Orange Peel", "analogy": "Healthy gum is firm and dotted like orange peel. When it swells, the dots vanish."},
+    "om_m04_swelling_inspection": {"title": "Bump Under the Carpet", "analogy": "A ball under the carpet leaves it smooth. Damage to the carpet itself is rough."},
+    "om_m04_swelling_palpation_aspiration": {"title": "Water Balloon or Potato", "analogy": "Press one end of a balloon and the other rises. A potato does not care."},
+    "om_m04_ulcer_examination": {"title": "River Banks", "analogy": "A bank eaten from below, cut straight, gently sloping or piled up tells you what the river did."},
+    "om_m04_sinus_fistula_examination": {"title": "Cave and Tunnel", "analogy": "A cave has one mouth, a tunnel has two. Send in a thread to find how deep it goes."},
+    "om_m04_cranial_nerve_examination": {"title": "Checking the Switches", "analogy": "Twelve switches, one for each room. Flick each one and see which light fails."},
+    "om_m04_diagnosis_asa_prescription": {"title": "Cheque Book", "analogy": "Amount in words, one cheque at a time, never signed blank. Treat the prescription pad the same way."},
+})
+
+FLASHCARDS.update(_cards25(_chapters_of("om_case_history")))

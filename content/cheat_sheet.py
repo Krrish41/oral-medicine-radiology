@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4.
 """
 
 CHAPTERS = [
@@ -1107,6 +1107,29 @@ CHAPTERS = [
 | **Waste bags** | Red, yellow, blue, black | Recycle, incinerate, sharps, domestic (TOM p44-45) |
 | **Waterlines** | 2 minutes; 30 seconds | Start of day; between patients (TOM p45) |
 | **Radiography** | Cover surfaces | Diluted sodium hypochlorite (TOM p45) |"""
+            },
+            {
+                "title": "46. Oral Medicine Chapter 4: Case History",
+                "content": """| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Child dose** | Young: age / (age + 12); Clark as printed: next birthday / 24; Diling: age / 20 | Times adult dose (TOM p50) |
+| **Approach ratio** | Child 1:2, adult 1:1 | Manage the parent too (TOM p49) |
+| **Pulse** | 60 to 100 per minute | Pulse pressure 40 to 60 mm Hg as printed (TOM p58) |
+| **Blood pressure** | 120/80 mm Hg | Cuff 1 to 2 inches above the crease; pump 20 to 30 above (TOM p59) |
+| **Temperature** | Oral 37 C; range 36 to 37.5 | Axilla about 1 degree lower (TOM p59) |
+| **Respiration** | 14 to 18 per minute | Slow and deep in cerebral compression (TOM p60) |
+| **Mouth opening** | 35 to 50 mm | Lateral 8 to 10 mm (TOM p62) |
+| **Muscle palpation** | 3 lb | Both sides together (TOM p81) |
+| **Jugular distension** | Over 2 cm at 45 degrees | Severe right heart failure (TOM p64) |
+| **Operator** | 10 or 11 o'clock | Head at elbow level (TOM p65) |
+| **Tooth numbers** | FDI 11 to 48; deciduous 51 to 85 | Universal 1 to 32, A to T (TOM p68-69) |
+| **Millar mobility** | 1 above normal; 2 up to 1 mm; 3 over 1 mm, depressible | 0 physiologic (TOM p70) |
+| **Furcation** | I catch; II middle; III through; IV exposed | Naber's probe (TOM p71-72) |
+| **Pulp tests** | Electric, heat, cold, anesthetic, cavity | Cold felt: vital; abnormal heat: treat (TOM p72-73) |
+| **Swelling feel** | Soft lipoma, cheesy sebaceous cyst, rubbery lymphoma, firm carcinoma, bony osteoma | Tables 4.10 and 4.11 (TOM p75-76) |
+| **Ulcer edge** | Undermined TB; punched gumma; sloping healing; beaded rodent; rolled carcinoma | (TOM p77-78) |
+| **ASA** | PS1 healthy to PS6 brain-dead | PS2 consult; PS4 emergency only (TOM p82) |
+| **Prescription** | Superscription, inscription, subscription, transcription | Numbers in words; never presign (TOM p82) |"""
             }
         ]
     }
