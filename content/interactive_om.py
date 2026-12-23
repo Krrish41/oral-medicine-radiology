@@ -1927,3 +1927,33 @@ PAIRS.extend([
     {"id": "comp_m06_re", "title": "Internal versus External Resorption (TOM p140-141, DMR p476-479)", "table": [["Internal", "Canal balloons, sharp outline"], ["External", "Canal keeps its course through the defect"]]},
     {"id": "comp_m06_sp", "title": "Pulp Stone versus Enamel Pearl (DMR p462, p480)", "table": [["Pulp stone", "Inside the chamber"], ["Enamel pearl", "On the root at the furcation"]]},
 ])
+
+# TOM Chapter 7 with DMR Chapter 34 (developmental defects of the face and jaws)
+PRESETS.update({
+    "om_m07_genetics": {"title": "Patterns of Inheritance (TOM p148-149)", "types": [{"name": "Autosomal dominant", "badge": "No skipping", "hemodynamics": "Both sexes", "summary": "At least one parent is affected."}, {"name": "Autosomal recessive", "badge": "One-fourth", "hemodynamics": "Both sexes", "summary": "Seen in siblings only."}, {"name": "X-linked dominant", "badge": "Half", "hemodynamics": "Females more", "summary": "Affected female passes the gene to half of her offspring."}, {"name": "X-linked recessive", "badge": "Carrier daughters", "hemodynamics": "Males more", "summary": "Never from father to son."}]},
+    "om_m07_micrognathia": {"title": "Types of Micrognathia (TOM p149)", "types": [{"name": "Apparent", "badge": "Position", "hemodynamics": "Jaw size normal", "summary": "Illusion from abnormal relation of the jaws."}, {"name": "True congenital", "badge": "At birth", "hemodynamics": "Pierre Robin", "summary": "Cleft palate, small jaw, glossoptosis."}, {"name": "True acquired", "badge": "After birth", "hemodynamics": "Ankylosis", "summary": "Disturbance of the TMJ."}]},
+    "om_m07_hemihypertrophy": {"title": "Terminology (TOM p150-151)", "types": [{"name": "Complex hemihyperplasia", "badge": "Whole side", "hemodynamics": "Body", "summary": "One whole side of the body."}, {"name": "Simple hemihyperplasia", "badge": "One limb", "hemodynamics": "Body", "summary": "Limited to one limb."}, {"name": "Hemifacial hyperplasia", "badge": "Face", "hemodynamics": "One side", "summary": "Large teeth, bone and half of the tongue."}]},
+    "om_m07_crouzon": {"title": "Shape of the Head (TOM p155)", "types": [{"name": "Brachycephaly", "badge": "Short", "hemodynamics": "Coronal suture", "summary": "Short head."}, {"name": "Scaphocephaly", "badge": "Boat", "hemodynamics": "Long and narrow", "summary": "Boat-shaped head."}, {"name": "Trigonocephaly", "badge": "Triangle", "hemodynamics": "Pointed forehead", "summary": "Triangle-shaped head."}, {"name": "Clover leaf", "badge": "Extreme", "hemodynamics": "Kleeblattschadel", "summary": "Clover leaf skull."}]},
+    "om_m07_lingual_depression": {"title": "Three Variants (DMR p863)", "types": [{"name": "Lingual posterior", "badge": "Submandibular gland", "hemodynamics": "Below the canal", "summary": "In front of the angle, 1 to 3 cm."}, {"name": "Lingual anterior", "badge": "Sublingual gland", "hemodynamics": "Premolar apices", "summary": "May mimic an odontogenic lesion."}, {"name": "Medial ramus", "badge": "Parotid gland", "hemodynamics": "Very rare", "summary": "Medial surface of the ramus."}]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m07_shoulder", "title": "Shoulders That Meet", "clue": "A short young adult folds the shoulders until they touch and has many unerupted teeth.", "diagnosis": "Cleidocranial dysplasia.", "viva_pearl": "The clavicles are absent or small (TOM p153)."},
+    {"id": "spot_m07_silver", "title": "Beaten Silver", "clue": "Skull film with many thumb-like depressions in a child with protruding eyes and normal hands.", "diagnosis": "Crouzon syndrome.", "viva_pearl": "Raised intracranial pressure from early closure of the sutures (TOM p155)."},
+    {"id": "spot_m07_mitten", "title": "Mitten Hand", "clue": "Tower skull and fusion of the second, third and fourth digits.", "diagnosis": "Apert syndrome.", "viva_pearl": "Hands separate it from Crouzon (TOM p163, DMR p856)."},
+    {"id": "spot_m07_bird", "title": "Eyes That Slant Down", "clue": "Flat cheeks, notch in the lower lids, small ears and a wide mouth.", "diagnosis": "Treacher Collins syndrome.", "viva_pearl": "Deafness is conductive (TOM p156)."},
+    {"id": "spot_m07_sabre", "title": "Scar Without a Wound", "clue": "A line near the midline of the forehead and slow wasting of the left half of the face.", "diagnosis": "Parry-Romberg syndrome with coup de sabre.", "viva_pearl": "It stops after 3 to 5 years (TOM p152)."},
+    {"id": "spot_m07_six", "title": "Six Fingers", "clue": "Extra finger beside the fifth, upper lip bound to the gum, heart murmur.", "diagnosis": "Ellis-van Creveld syndrome.", "viva_pearl": "Teeth may be present at birth (TOM p158)."},
+    {"id": "spot_m07_prow", "title": "Prow of a Boat", "clue": "Close-set eyes, flat nose, pointed forehead and a median cleft.", "diagnosis": "Arhinencephaly.", "viva_pearl": "The metopic suture fused early (TOM p159)."},
+    {"id": "spot_m07_colon", "title": "Lump at the Angle", "clue": "Bony lump at the angle of the jaw with several unerupted extra teeth.", "diagnosis": "Gardner's syndrome.", "viva_pearl": "Examine the colon for polyps (TOM p162)."},
+    {"id": "spot_m07_below", "title": "Dark Oval Below the Canal", "clue": "Symptomless well-defined radiolucency below the inferior alveolar canal, in front of the angle.", "diagnosis": "Lingual mandibular bone depression.", "viva_pearl": "Not a cyst; no treatment (DMR p863-865)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m07_ca", "title": "Crouzon versus Apert (TOM p155, p163)", "table": [["Crouzon", "Normal hands"], ["Apert", "Second to fourth digits fused"]]},
+    {"id": "comp_m07_hh", "title": "Hemihypertrophy versus Hemiatrophy (TOM p150-152)", "table": [["Hemihypertrophy", "Large half, large early teeth"], ["Hemiatrophy", "Wasted half, delayed teeth"]]},
+    {"id": "comp_m07_rm", "title": "Parry-Romberg versus Hemifacial Microsomia (DMR p853)", "table": [["Parry-Romberg", "Comes later, progressive"], ["Microsomia", "Present at birth, small ear"]]},
+    {"id": "comp_m07_tele", "title": "Hypotelorism versus Hypertelorism (TOM p155, p159)", "table": [["Hypotelorism", "Arhinencephaly"], ["Hypertelorism", "Crouzon, Apert"]]},
+    {"id": "comp_m07_th", "title": "Treacher Collins versus Hallermann-Streiff (TOM p156, p166)", "table": [["Treacher Collins", "Coloboma, deafness, large mouth"], ["Hallermann-Streiff", "Small eyes, cataract, small mouth"]]},
+    {"id": "comp_m07_cg", "title": "Cleidocranial Dysplasia versus Gardner (TOM p154, p162)", "table": [["Cleidocranial", "Absent clavicles"], ["Gardner", "Osteomas and polyps"]]},
+])

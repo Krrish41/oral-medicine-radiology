@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5, 6 (with DMR Chapter 23).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5, 6 (with DMR Chapter 23), 7 (with DMR Chapter 34).
 """
 
 CHAPTERS = [
@@ -1181,6 +1181,31 @@ CHAPTERS = [
 | **Tetracycline** | 21 mg per kg; avoid until 8 years | Golden fluorescence (TOM p131, p143) |
 | **Fluoride stain bleach** | Ether 0.2, HCl 30% 1, H2O2 30% 1 mL | Black bacterial stain is ferric sulfide (TOM p144-145) |
 | **Pulpal sclerosis** | 66 percent at 10 to 20, 90 percent at 50 to 70 years | Pulp stones seen in 15 to 25 percent (DMR p480) |"""
+            },
+            {
+                "title": "49. Oral Medicine Chapter 7: Developmental Defects of Craniofacial Structures",
+                "content": """| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Autosomal recessive** | One-fourth of siblings | X-linked recessive: never father to son (TOM p148-149) |
+| **Agnathia; agenesis** | Whole jaw; a part, most often the condyle | Chin deviates to the affected side (TOM p149, DMR p843) |
+| **Pierre Robin triad** | Cleft palate, micrognathia, glossoptosis | Tongue blocks the airway (TOM p149-150) |
+| **Upper incisor show** | 3 to 4 mm on smiling | Aim in surgery of a short maxilla (TOM p150) |
+| **Cleft lip; cleft palate** | Medial nasal with maxillary process; palatal shelves | Males; females (DMR p847) |
+| **Hemihypertrophy** | Right side; Friedreich's disease | Large early teeth (TOM p150-151) |
+| **Hemiatrophy** | Left side; 3 to 5 years | Parry 1825, Romberg 1846; coup de sabre (TOM p151-152) |
+| **Hemifacial microsomia** | First and second arches | Second after cleft lip and palate (DMR p850-851) |
+| **Cleidocranial dysplasia** | CBFA1; RUNX2, chromosome 6 | Extra teeth form about 4 years late (TOM p153, DMR p854-856) |
+| **Crouzon syndrome** | FGF receptor II, chromosome 10 | Beaten silver skull; coronal suture first (TOM p155, DMR p856) |
+| **Apert syndrome** | Second to fourth digits fused | Trapezoid lip, bifid uvula (TOM p163) |
+| **Treacher Collins** | First and second arches; 50 mm stage in DMR | Coloboma, antegonial notch (TOM p156-157, DMR p859) |
+| **Marrow defect** | Middle-aged women, lower molar region | Lamina dura intact; no treatment (TOM p157, DMR p861-862) |
+| **Ellis-van Creveld** | Tetrad with extra finger and heart defect | Crenate deciduous molars (TOM p158, DMR p862) |
+| **Phlebectasia** | Gerwig, 1928; male 2 : female 1 | Swelling on clenching (TOM p159-160) |
+| **Ectodermal dysplasia** | X-linked; implants after 5 years | Fingertip impression counts sweat glands (TOM p160) |
+| **Gardner's syndrome** | Chromosome 5 | Colonic polyps, osteoma, extra teeth (TOM p161-162) |
+| **Hallermann-Streiff** | Francois 1958: 7 criteria | Bird face, cataract, ghost teeth (TOM p166-167) |
+| **Russell-Silver** | 1953 and 1954: 5 criteria | Triangular face, shark mouth (TOM p167-169) |
+| **Lingual bone depression** | 1 to 3 cm, below the canal | No epithelial lining (DMR p863-865) |"""
             }
         ]
     }

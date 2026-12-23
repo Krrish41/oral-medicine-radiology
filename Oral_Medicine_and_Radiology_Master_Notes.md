@@ -104,661 +104,688 @@
 99. [Tetracycline Staining and Hypoplasia](#om_m06_tetracycline) - *Oral Medicine: Developmental Disorders*
 100. [Discoloring Agents, Stains by Color and Management](#om_m06_stains_management) - *Oral Medicine: Developmental Disorders*
 101. [Dentinal Sclerosis, Secondary Dentin, Pulp Stones and Pulpal Sclerosis](#om_m06_pulp_calcification) - *Oral Medicine: Developmental Disorders*
-102. [White Lesions of the Oral Mucosa: Classification and Normal Variations (Leukoedema, Fordyce's Granules, Linea Alba)](#om_m08_normal_variations_white_lesions) - *Oral Medicine: Mucosal Lesions*
-103. [Chronic Cheek and Lip Biting and Oral Burns: Thermal, Electrical and Chemical Burns](#om_m08_cheek_biting_burns) - *Oral Medicine: Mucosal Lesions*
-104. [Radiation Mucositis and Uremic Stomatitis](#om_m08_radiation_mucositis_uremic_stomatitis) - *Oral Medicine: Mucosal Lesions*
-105. [Oral Candidiasis: Definition, Classifications, Causative Organisms and Predisposing Factors](#om_m08_candidiasis_classification_etiology) - *Oral Medicine: Mucosal Lesions*
-106. [Clinical Forms of Oral Candidiasis: Thrush, Acute Atrophic, Chronic Hyperplastic, Id Reaction and Denture Stomatitis](#om_m08_candidiasis_clinical_forms) - *Oral Medicine: Mucosal Lesions*
-107. [Management of Oral Candidiasis; Chronic Mucocutaneous, Systemic and Extraoral Candidiasis](#om_m08_candidiasis_management_extraoral) - *Oral Medicine: Mucosal Lesions*
-108. [Keratotic White Lesions with No Definite Precancerous Potential: Traumatic Keratosis, Psoriasis and Focal Epithelial Hyperplasia](#om_m08_keratotic_lesions_no_precancer) - *Oral Medicine: Mucosal Lesions*
-109. [Oral Genodermatoses: White Sponge Nevus, Hereditary Benign Intraepithelial Dyskeratosis, Pachyonychia Congenita, Porokeratosis, Keratosis Follicularis, Warty Dyskeratoma, Pseudoxanthoma Elasticum and Hyalinosis Cutis et Mucosa Oris](#om_m08_oral_genodermatoses) - *Oral Medicine: Mucosal Lesions*
-110. [Concept of Precancer; Leukoplakia: Definition, Classification and Etiopathogenesis](#om_m09_precancer_leukoplakia_etiology) - *Oral Medicine: Mucosal Lesions*
-111. [Leukoplakia: Clinical Features, Clinical Types, Staging, Diagnosis and Malignant Potential](#om_m09_leukoplakia_clinical_staging) - *Oral Medicine: Mucosal Lesions*
-112. [Leukoplakia: Differential Diagnosis and Management (Medical, Surgical, Cryosurgery, Laser)](#om_m09_leukoplakia_dd_management) - *Oral Medicine: Mucosal Lesions*
-113. [Erythroplakia, Carcinoma In Situ and Actinic Keratosis](#om_m09_erythroplakia_cis_actinic) - *Oral Medicine: Mucosal Lesions*
-114. [Oral Lesions Associated with Tobacco: Stomatitis Nicotina, Snuff Dipper Lesion and Cigarette Smoker's Lip Lesion](#om_m09_tobacco_associated_lesions) - *Oral Medicine: Mucosal Lesions*
-115. [Lichen Planus: Etiology, Types and Clinical Features (Skin and Oral)](#om_m09_lichen_planus_etiology_clinical) - *Oral Medicine: Mucosal Lesions*
-116. [Lichen Planus: Diagnosis, Differential Diagnosis and Management; Erosive Lichen Planus](#om_m09_lichen_planus_diagnosis_management) - *Oral Medicine: Mucosal Lesions*
-117. [Graft-versus-Host Disease and Lichenoid Reaction](#om_m09_gvhd_lichenoid_reaction) - *Oral Medicine: Mucosal Lesions*
-118. [Oral Submucous Fibrosis: Definition, Etiopathogenesis, Clinical Features, Staging, Grading and Malignant Potential](#om_m09_oral_submucous_fibrosis_clinical) - *Oral Medicine: Mucosal Lesions*
-119. [Oral Submucous Fibrosis: Management (Habit, Medical, Surgical, Laser, Physiotherapy)](#om_m09_oral_submucous_fibrosis_management) - *Oral Medicine: Mucosal Lesions*
-120. [Dyskeratosis Congenita and Lupus Erythematosus (Discoid and Systemic)](#om_m09_dyskeratosis_congenita_lupus) - *Oral Medicine: Mucosal Lesions*
-121. [Cysts of the Orofacial Region: Definitions and General Diagnostic Features](#om_m10_definitions_general_features) - *Oral Medicine: Cysts and Tumors*
-122. [Theories of Cyst Enlargement and Classification of Cysts](#om_m10_enlargement_classification) - *Oral Medicine: Cysts and Tumors*
-123. [Primordial Cyst and Odontogenic Keratocyst](#om_m10_primordial_keratocyst) - *Oral Medicine: Cysts and Tumors*
-124. [Jaw Cyst-Basal Cell Nevus-Bifid Rib Syndrome (Gorlin-Goltz Syndrome)](#om_m10_gorlin_goltz_syndrome) - *Oral Medicine: Cysts and Tumors*
-125. [Dentigerous Cyst (Follicular or Pericoronal Cyst)](#om_m10_dentigerous_cyst) - *Oral Medicine: Cysts and Tumors*
-126. [Eruption Cyst, Palatal Cyst of Newborn and Dental Lamina Cyst](#om_m10_eruption_newborn_cysts) - *Oral Medicine: Cysts and Tumors*
-127. [Lateral Periodontal Cyst, Botryoid Odontogenic Cyst and Gingival Cyst of Adult](#om_m10_lateral_periodontal_gingival) - *Oral Medicine: Cysts and Tumors*
-128. [Calcifying Epithelial Odontogenic Cyst, Glandular Odontogenic Cyst and Adenomatoid Odontogenic Cyst](#om_m10_ceoc_glandular_adenomatoid) - *Oral Medicine: Cysts and Tumors*
-129. [Radicular Cyst (Apical Periodontal Cyst)](#om_m10_radicular_cyst) - *Oral Medicine: Cysts and Tumors*
-130. [Residual, Paradental and Buccal Bifurcation Cysts; Suppurating and Healing Cysts](#om_m10_residual_paradental_buccal) - *Oral Medicine: Cysts and Tumors*
-131. [Nasopalatine Duct Cyst, Median Palatine, Anterior Alveolar and Median Mandibular Cysts](#om_m10_nasopalatine_median_cysts) - *Oral Medicine: Cysts and Tumors*
-132. [Globulomaxillary Cyst and Nasolabial (Klestadt's) Cyst](#om_m10_globulomaxillary_nasolabial) - *Oral Medicine: Cysts and Tumors*
-133. [Simple (Traumatic) Bone Cyst and Aneurysmal Bone Cyst](#om_m10_simple_aneurysmal_bone_cyst) - *Oral Medicine: Cysts and Tumors*
-134. [Epidermoid Cyst and Dermoid Cyst](#om_m10_epidermoid_dermoid_cysts) - *Oral Medicine: Cysts and Tumors*
-135. [Lymphoepithelial, Thyroglossal and Other Soft Tissue Cysts of the Mouth and Neck](#om_m10_neck_soft_tissue_cysts) - *Oral Medicine: Cysts and Tumors*
-136. [Parasitic Cysts: Hydatid Cyst and Cysticercosis Cellulosae](#om_m10_parasitic_cysts) - *Oral Medicine: Cysts and Tumors*
-137. [Treatment of Cysts: Conservative Regression, Marsupialization and Enucleation](#om_m10_treatment_of_cysts) - *Oral Medicine: Cysts and Tumors*
-138. [Benign Tumors of the Jaws: Definitions, General Features and Classification of Odontogenic Tumors](#om_m11_general_classification) - *Oral Medicine: Cysts and Tumors*
-139. [Ameloblastoma](#om_m11_ameloblastoma) - *Oral Medicine: Cysts and Tumors*
-140. [Types of Ameloblastoma: Peripheral, Mural, Unicystic, Desmoplastic, Pituitary and Long Bone](#om_m11_types_of_ameloblastoma) - *Oral Medicine: Cysts and Tumors*
-141. [Calcifying Epithelial Odontogenic Tumor (Pindborg's Tumor)](#om_m11_ceot_pindborg) - *Oral Medicine: Cysts and Tumors*
-142. [Adenomatoid Odontogenic Tumor and Squamous Odontogenic Tumor](#om_m11_aot_squamous) - *Oral Medicine: Cysts and Tumors*
-143. [Ameloblastic Fibroma, Ameloblastic Fibro-odontoma and Ameloblastic Odontoma](#om_m11_ameloblastic_mixed_tumors) - *Oral Medicine: Cysts and Tumors*
-144. [Odontoma: Complex, Compound and Cystic Odontome](#om_m11_odontoma) - *Oral Medicine: Cysts and Tumors*
-145. [Enameloma (Enamel Pearl) and Dentinoma](#om_m11_enameloma_dentinoma) - *Oral Medicine: Cysts and Tumors*
-146. [Odontogenic Myxoma](#om_m11_odontogenic_myxoma) - *Oral Medicine: Cysts and Tumors*
-147. [Central and Peripheral Odontogenic Fibroma, Granular Cell Odontogenic Tumor](#om_m11_odontogenic_fibromas) - *Oral Medicine: Cysts and Tumors*
-148. [Keratocystic Odontogenic Tumor (Odontogenic Keratocyst)](#om_m11_keratocystic_odontogenic_tumor) - *Oral Medicine: Cysts and Tumors*
-149. [Periapical Cemental Dysplasia (Cementoma) and Florid Osseous Dysplasia](#om_m11_cemental_dysplasia) - *Oral Medicine: Cysts and Tumors*
-150. [Benign Cementoblastoma and Cemento-ossifying Fibroma](#om_m11_cementoblastoma_ossifying_fibroma) - *Oral Medicine: Cysts and Tumors*
-151. [Malignant Ameloblastoma, Odontogenic Sarcomas and Clear Cell Odontogenic Carcinoma](#om_m11_malignant_ameloblastoma_sarcomas) - *Oral Medicine: Cysts and Tumors*
-152. [Primary Intraosseous Carcinoma and Malignant Change in Odontogenic Cyst](#om_m11_primary_intraosseous_carcinoma) - *Oral Medicine: Cysts and Tumors*
-153. [Benign Tumors of the Orofacial Region: Characteristics and Classification](#om_m12_characteristics_classification) - *Oral Medicine: Cysts and Tumors*
-154. [Papilloma, Verruciform Xanthoma and Keratoacanthoma](#om_m12_papilloma_keratoacanthoma) - *Oral Medicine: Cysts and Tumors*
-155. [Benign Melanocytic Nevus (Pigmented Mole)](#om_m12_melanocytic_nevus) - *Oral Medicine: Cysts and Tumors*
-156. [Fibroma, Fibrous Hyperplasia (Epulis Fissuratum), Fibrous Epulis and Giant Cell Fibroma](#om_m12_fibroma_epulis) - *Oral Medicine: Cysts and Tumors*
-157. [Desmoplastic Fibroma, Fibrous Histiocytoma, Myofibroma, Focal Mucinosis, Myxofibroma and Myxoma](#om_m12_desmoplastic_other_fibrous) - *Oral Medicine: Cysts and Tumors*
-158. [Chondroma, Chondroblastoma, Chondromyxoid Fibroma and Osteochondroma](#om_m12_cartilage_tumors) - *Oral Medicine: Cysts and Tumors*
-159. [Lipoma](#om_m12_lipoma) - *Oral Medicine: Cysts and Tumors*
-160. [Osteoma and Gardner's Syndrome](#om_m12_osteoma_gardner) - *Oral Medicine: Cysts and Tumors*
-161. [Osteoid Osteoma and Osteoblastoma](#om_m12_osteoid_osteoma_osteoblastoma) - *Oral Medicine: Cysts and Tumors*
-162. [Torus Palatinus, Torus Mandibularis, Exostosis and Enostosis](#om_m12_tori_exostosis_enostosis) - *Oral Medicine: Cysts and Tumors*
-163. [Hemangioma: Types, Radiology and Management](#om_m12_hemangioma) - *Oral Medicine: Cysts and Tumors*
-164. [Sturge-Weber Syndrome and Hereditary Hemorrhagic Telangiectasia](#om_m12_sturge_weber_telangiectasia) - *Oral Medicine: Cysts and Tumors*
-165. [Lymphangioma and Arteriovenous Fistula](#om_m12_lymphangioma_av_fistula) - *Oral Medicine: Cysts and Tumors*
-166. [Glomus Tumor, Hemangiopericytoma, Nasopharyngeal Angiofibroma and Olfactory Neuroblastoma](#om_m12_glomus_angiofibroma_neuroblastoma) - *Oral Medicine: Cysts and Tumors*
-167. [Neurofibroma and Neurofibromatosis](#om_m12_neurofibroma_neurofibromatosis) - *Oral Medicine: Cysts and Tumors*
-168. [Schwannoma, Traumatic Neuroma, Palisaded Neuroma, Ganglioneuroma and Melanotic Neuroectodermal Tumor](#om_m12_schwannoma_neuroma_mnti) - *Oral Medicine: Cysts and Tumors*
-169. [Leiomyoma, Rhabdomyoma, Granular Cell Tumor and Teratoma](#om_m12_muscle_granular_teratoma) - *Oral Medicine: Cysts and Tumors*
-170. [Giant Cell Tumor, Central and Peripheral Giant Cell Granuloma](#om_m12_giant_cell_lesions) - *Oral Medicine: Cysts and Tumors*
-171. [Pyogenic Granuloma, Pregnancy Tumor, Parulis, Papillary Hyperplasia, Epulis Granulomatosa and Nodular Fasciitis](#om_m12_inflammatory_hyperplasias) - *Oral Medicine: Cysts and Tumors*
-172. [Malignant Tumors of the Orofacial Region: Characteristics, Classification and General Imaging](#om_m13_characteristics_classification) - *Oral Medicine: Cysts and Tumors*
-173. [Etiology and Risk Factors for Oral Cancer](#om_m13_etiology_risk_factors) - *Oral Medicine: Cysts and Tumors*
-174. [Oral Squamous Cell Carcinoma: Clinical Features by Site](#om_m13_oscc_clinical) - *Oral Medicine: Cysts and Tumors*
-175. [Oral Squamous Cell Carcinoma: Radiology, Differential Diagnosis and Management](#om_m13_oscc_radiology_management) - *Oral Medicine: Cysts and Tumors*
-176. [Diagnostic Aids in Early Detection of Oral Cancer](#om_m13_early_detection_aids) - *Oral Medicine: Cysts and Tumors*
-177. [Malignant Odontogenic and Central Carcinomas of the Jaws](#om_m13_odontogenic_central_carcinomas) - *Oral Medicine: Cysts and Tumors*
-178. [Metastatic Carcinoma of the Jaws](#om_m13_metastatic_carcinoma) - *Oral Medicine: Cysts and Tumors*
-179. [Basal Cell Carcinoma (Rodent Ulcer)](#om_m13_basal_cell_carcinoma) - *Oral Medicine: Cysts and Tumors*
-180. [Malignant Melanoma](#om_m13_malignant_melanoma) - *Oral Medicine: Cysts and Tumors*
-181. [Verrucous Carcinoma and Spindle Cell Carcinoma](#om_m13_verrucous_spindle_carcinoma) - *Oral Medicine: Cysts and Tumors*
-182. [Adenoid Squamous, Transitional Cell, Nasopharyngeal and Multicentric Carcinoma](#om_m13_adenoid_transitional_nasopharyngeal) - *Oral Medicine: Cysts and Tumors*
-183. [Fibrosarcoma, Malignant Fibrous Histiocytoma, Synovial Sarcoma and Liposarcoma](#om_m13_fibrosarcoma_soft_tissue) - *Oral Medicine: Cysts and Tumors*
-184. [Chondrosarcoma and Mesenchymal Chondrosarcoma](#om_m13_chondrosarcoma) - *Oral Medicine: Cysts and Tumors*
-185. [Osteosarcoma (Osteogenic Sarcoma)](#om_m13_osteosarcoma) - *Oral Medicine: Cysts and Tumors*
-186. [Ewing's Sarcoma](#om_m13_ewings_sarcoma) - *Oral Medicine: Cysts and Tumors*
-187. [Vascular and Neural Malignancies](#om_m13_vascular_neural_malignancies) - *Oral Medicine: Cysts and Tumors*
-188. [Leiomyosarcoma, Rhabdomyosarcoma and Alveolar Soft Part Sarcoma](#om_m13_muscle_alveolar_sarcomas) - *Oral Medicine: Cysts and Tumors*
-189. [Hodgkin's Lymphoma](#om_m13_hodgkins_lymphoma) - *Oral Medicine: Cysts and Tumors*
-190. [Non-Hodgkin's Lymphoma, Primary Lymphoma of Bone and Mycosis Fungoides](#om_m13_non_hodgkins_mycosis) - *Oral Medicine: Cysts and Tumors*
-191. [Burkitt's Lymphoma (African Jaw Lymphoma)](#om_m13_burkitts_lymphoma) - *Oral Medicine: Cysts and Tumors*
-192. [Leukemia: Classification, Etiology and Acute Leukemia](#om_m13_leukemia_acute) - *Oral Medicine: Cysts and Tumors*
-193. [Chronic Leukemia, Radiographic Features and Dental Care in Leukemia](#om_m13_chronic_leukemia_dental) - *Oral Medicine: Cysts and Tumors*
-194. [Multiple Myeloma, Solitary Myeloma and Plasmacytoma](#om_m13_multiple_myeloma_plasmacytoma) - *Oral Medicine: Cysts and Tumors*
-195. [Radiotherapy of Oral Cancer I: Beams, Teletherapy, Brachytherapy and Isotopes](#om_m13_radiotherapy_equipment) - *Oral Medicine: Cysts and Tumors*
-196. [Radiotherapy of Oral Cancer II: Planning, Dose Strategy and Complications](#om_m13_radiotherapy_planning) - *Oral Medicine: Cysts and Tumors*
-197. [Surgery, Reconstruction and Newer Therapies for Oral Cancer](#om_m13_surgery_new_therapies) - *Oral Medicine: Cysts and Tumors*
-198. [Oral Ulcers: Definitions and Classification of Vesicular, Bullous and Erosive Lesions](#om_m14_ulcer_definitions_classification) - *Oral Medicine: Mucosal Lesions*
-199. [Ulcers Associated with Trauma: Traumatic Ulcer, Anesthetic Necrosis and Oral Trauma from Sexual Practice](#om_m14_traumatic_ulcers) - *Oral Medicine: Mucosal Lesions*
-200. [Aphthous Stomatitis: Definition, Etiology, Classification and Clinical Features](#om_m14_aphthous_stomatitis_clinical) - *Oral Medicine: Mucosal Lesions*
-201. [Aphthous Stomatitis: Diagnosis, Differential Diagnosis and Management; Behcet's Disease](#om_m14_aphthous_management_behcet) - *Oral Medicine: Mucosal Lesions*
-202. [Ulcers Associated with Allergic Reactions: Drug Allergy, Contact Allergy and Angioedema](#om_m14_allergic_ulcers_angioedema) - *Oral Medicine: Mucosal Lesions*
-203. [Erythema Multiforme: Etiology, Types, Clinical Features, Differential Diagnosis and Management](#om_m14_erythema_multiforme) - *Oral Medicine: Mucosal Lesions*
-204. [Stevens-Johnson Syndrome (SJS) and Toxic Epidermal Necrolysis (TEN, Lyell's Disease)](#om_m14_sjs_ten) - *Oral Medicine: Mucosal Lesions*
-205. [Pemphigus Vulgaris: Epidemiology, Pathogenesis, Clinical Features, Histopathology and Diagnosis](#om_m14_pemphigus_vulgaris) - *Oral Medicine: Mucosal Lesions*
-206. [Variants of Pemphigus (Vegetans, Erythematosus, Foliaceous, Paraneoplastic, IgA, Drug-induced) and Familial Benign Chronic Pemphigus](#om_m14_pemphigus_variants) - *Oral Medicine: Mucosal Lesions*
-207. [Pemphigus: Differential Diagnosis and Management](#om_m14_pemphigus_dd_management) - *Oral Medicine: Mucosal Lesions*
-208. [Bullous Pemphigoid and Benign Mucous Membrane (Cicatricial) Pemphigoid](#om_m14_pemphigoid) - *Oral Medicine: Mucosal Lesions*
-209. [Dermatitis Herpetiformis (Duhring-Brocq Disease) and Linear IgA Disease](#om_m14_dermatitis_herpetiformis_liga) - *Oral Medicine: Mucosal Lesions*
-210. [Epidermolysis Bullosa and Angina Bullosa Hemorrhagica](#om_m14_epidermolysis_bullosa_abh) - *Oral Medicine: Mucosal Lesions*
-211. [Orofacial Pain: Definitions, Types and Nature of Pain](#om_m15_definitions_types) - *Oral Medicine: Pain and Infections*
-212. [Neurophysiology of Pain: Nerve Structure, Sensory Receptors and Pain Conduction](#om_m15_neurophysiology) - *Oral Medicine: Pain and Infections*
-213. [Theories of Pain and Measurement of Pain Intensity](#om_m15_theories_measurement) - *Oral Medicine: Pain and Infections*
-214. [Classification of Orofacial Pain; Acute and Chronic Pain](#om_m15_classification_acute_chronic) - *Oral Medicine: Pain and Infections*
-215. [Superficial Pain, Deep Pain and Pains of Dental Origin](#om_m15_superficial_deep_dental) - *Oral Medicine: Pain and Infections*
-216. [Musculoskeletal Pain and Temporomandibular Joint Pain](#om_m15_musculoskeletal_tmj) - *Oral Medicine: Pain and Infections*
-217. [Vascular Pain: Migraine and Cluster Headache](#om_m15_vascular_migraine_cluster) - *Oral Medicine: Pain and Infections*
-218. [Temporal Arteritis, Tension Headache, Chronic Paroxysmal Hemicrania and Carotidynia](#om_m15_arteritis_tension_cph) - *Oral Medicine: Pain and Infections*
-219. [Atypical Facial Pain and Psychogenic Pain](#om_m15_atypical_psychogenic) - *Oral Medicine: Pain and Infections*
-220. [Trigeminal Neuralgia (Tic Douloureux)](#om_m15_trigeminal_neuralgia) - *Oral Medicine: Pain and Infections*
-221. [Glossopharyngeal, Geniculate and Occipital Neuralgia](#om_m15_glossopharyngeal_geniculate) - *Oral Medicine: Pain and Infections*
-222. [Eagle's Syndrome and Other Causes of Symptomatic Neuralgia](#om_m15_eagle_symptomatic) - *Oral Medicine: Pain and Infections*
-223. [Burning Mouth Syndrome](#om_m15_burning_mouth) - *Oral Medicine: Pain and Infections*
-224. [Therapeutic Modalities of Orofacial Pain Control](#om_m15_therapeutic_modalities) - *Oral Medicine: Pain and Infections*
-225. [Infection: Host Defense Mechanism, Microbial Factors and Oral Microflora](#om_m16_host_defense) - *Oral Medicine: Pain and Infections*
-226. [Anatomic Considerations and Spread of Odontogenic Infection](#om_m16_spread_anatomy) - *Oral Medicine: Pain and Infections*
-227. [Diagnosis, Pathophysiology and Principles of Management of Odontogenic Infection](#om_m16_diagnosis_principles) - *Oral Medicine: Pain and Infections*
-228. [Sequelae of Pulpitis and Imaging of Jaw Infection](#om_m16_sequelae_imaging) - *Oral Medicine: Pain and Infections*
-229. [Acute and Chronic Apical Periodontitis; Phoenix Abscess](#om_m16_apical_periodontitis) - *Oral Medicine: Pain and Infections*
-230. [Periapical (Dentoalveolar) Abscess: Acute and Chronic](#om_m16_periapical_abscess) - *Oral Medicine: Pain and Infections*
-231. [Periapical Granuloma](#om_m16_granuloma) - *Oral Medicine: Pain and Infections*
-232. [Periapical Scar and Periapical (Radicular) Cyst as Sequelae of Pulp Death](#om_m16_scar_periapical_cyst) - *Oral Medicine: Pain and Infections*
-233. [Pericoronal Abscess (Pericoronitis) and Folliculitis](#om_m16_pericoronitis) - *Oral Medicine: Pain and Infections*
-234. [Superficial Abscess and Cellulitis (Phlegmon)](#om_m16_cellulitis) - *Oral Medicine: Pain and Infections*
-235. [Ludwig's Angina](#om_m16_ludwigs_angina) - *Oral Medicine: Pain and Infections*
-236. [Impetigo and Erysipelas](#om_m16_impetigo_erysipelas) - *Oral Medicine: Pain and Infections*
-237. [Pyostomatitis Vegetans](#om_m16_pyostomatitis) - *Oral Medicine: Pain and Infections*
-238. [Chronic Hyperplastic Pulpitis (Pulp Polyp) and Necrosis of Pulp](#om_m16_pulp_polyp_necrosis) - *Oral Medicine: Pain and Infections*
-239. [Pulp Calcifications (Denticles and Diffuse Calcification)](#om_m16_pulp_calcifications) - *Oral Medicine: Pain and Infections*
-240. [Osteomyelitis: Definition, Etiology, Pathogenesis, Microbiology and Classification](#om_m16_osteomyelitis_pathogenesis) - *Oral Medicine: Pain and Infections*
-241. [Osteomyelitis: Clinical Features, Radiographic Features and Differential Diagnosis](#om_m16_osteomyelitis_clinical) - *Oral Medicine: Pain and Infections*
-242. [Management of Osteomyelitis and Hyperbaric Oxygen Therapy](#om_m16_osteomyelitis_management) - *Oral Medicine: Pain and Infections*
-243. [Condensing Osteitis, Diffuse Sclerosing Osteomyelitis and Osteosclerosis](#om_m16_sclerosing_osteomyelitis) - *Oral Medicine: Pain and Infections*
-244. [Garre's Osteomyelitis (Proliferative Periostitis) and Infantile Osteomyelitis](#om_m16_garre_infantile) - *Oral Medicine: Pain and Infections*
-245. [Specific and Radiation Osteomyelitis, Chronic Tendoperiostitis and SAPHO Syndrome](#om_m16_specific_osteomyelitis) - *Oral Medicine: Pain and Infections*
-246. [Fascial Space Infections I: Classification; Canine, Buccal, Parotid and Infratemporal Spaces](#om_m16_spaces_maxillary) - *Oral Medicine: Pain and Infections*
-247. [Fascial Space Infections II: Body of Mandible, Submental, Submandibular and Sublingual Spaces](#om_m16_spaces_mandibular) - *Oral Medicine: Pain and Infections*
-248. [Fascial Space Infections III: Submasseteric, Temporal, Pterygomandibular and Pharyngeal Spaces](#om_m16_spaces_masticator_pharyngeal) - *Oral Medicine: Pain and Infections*
-249. [Management of Fascial Space Infection: Incision and Drainage](#om_m16_space_management) - *Oral Medicine: Pain and Infections*
-250. [Bacterial Meningitis, Brain Abscess, Cavernous Sinus Thrombosis and Infection of Orbit](#om_m16_intracranial_orbit) - *Oral Medicine: Pain and Infections*
-251. [Mediastinitis, Septicemia, Septic Shock and Necrotizing Fasciitis](#om_m16_mediastinitis_septicemia_nf) - *Oral Medicine: Pain and Infections*
-252. [Focal Infection and Oral Foci of Infection](#om_m16_focal_infection) - *Oral Medicine: Pain and Infections*
-253. [Pits, Fistulae and Draining Sinuses of the Oral Cavity](#om_m16_pits_fistulae) - *Oral Medicine: Pain and Infections*
-254. [Oral Pigmentation: Pigments, Melanin, Terminology and Classification](#om_m17_definitions_classification) - *Oral Medicine: Mucosal Lesions*
-255. [Blue and Purple Vascular Lesions: Hemangioma, Varix, Thrombus and Telangiectasia](#om_m17_vascular_lesions) - *Oral Medicine: Mucosal Lesions*
-256. [Kaposi's Sarcoma: Types, Oral Manifestations and Management](#om_m17_kaposi_sarcoma) - *Oral Medicine: Mucosal Lesions*
-257. [Blue Nevus and Pigmented Nevus](#om_m17_nevi) - *Oral Medicine: Mucosal Lesions*
-258. [Melanotic Macule, Melanoacanthoma and Melanoplakia](#om_m17_macule_melanoacanthoma) - *Oral Medicine: Mucosal Lesions*
-259. [Smoker's Melanosis](#om_m17_smokers_melanosis) - *Oral Medicine: Mucosal Lesions*
-260. [Melanoma of the Oral Mucosa](#om_m17_melanoma) - *Oral Medicine: Mucosal Lesions*
-261. [Drug-induced, Physiologic, Postinflammatory and HIV Pigmentation](#om_m17_drug_physiologic) - *Oral Medicine: Mucosal Lesions*
-262. [Addison's Disease: Oral Pigmentation of Adrenal Insufficiency](#om_m17_addisons_disease) - *Oral Medicine: Mucosal Lesions*
-263. [Peutz-Jegher's Syndrome](#om_m17_peutz_jegher) - *Oral Medicine: Mucosal Lesions*
-264. [Neurofibromatosis, Albright's Syndrome and Hormonal Pigmentation](#om_m17_neurofibromatosis_albright) - *Oral Medicine: Mucosal Lesions*
-265. [Brown Heme Associated Lesions: Petechiae, Ecchymosis and Hematoma](#om_m17_ecchymosis_hematoma) - *Oral Medicine: Mucosal Lesions*
-266. [Hemochromatosis, Carotenemia, Jaundice and Cyanosis](#om_m17_hemochromatosis) - *Oral Medicine: Mucosal Lesions*
-267. [Exogenous Pigmentation: Graphite and Amalgam Tattoo](#om_m17_amalgam_tattoo) - *Oral Medicine: Mucosal Lesions*
-268. [Bismuthism and Plumbism](#om_m17_bismuth_lead) - *Oral Medicine: Mucosal Lesions*
-269. [Mercurialism: Pink Disease or Acrodynia](#om_m17_mercurialism) - *Oral Medicine: Mucosal Lesions*
-270. [Argyria, Arsenism, Gold, Copper, Chromium and Zinc Pigmentation](#om_m17_silver_arsenic_gold) - *Oral Medicine: Mucosal Lesions*
-271. [Hypopigmentation and Clinical Evaluation of a Pigmented Lesion](#om_m17_hypopigmentation_evaluation) - *Oral Medicine: Mucosal Lesions*
-272. [Dental Caries: Definition, Etiology and Pathogenesis](#om_m18_definition_pathogenesis) - *Oral Medicine: Teeth and Periodontium*
-273. [Theories of Cariogenesis](#om_m18_theories) - *Oral Medicine: Teeth and Periodontium*
-274. [Secondary Factors in Dental Caries and Classification](#om_m18_classification) - *Oral Medicine: Teeth and Periodontium*
-275. [Clinical Diagnosis of Caries: Visual, Tactile, Tooth Separation, FOTI and DIFOTI](#om_m18_clinical_diagnosis) - *Oral Medicine: Teeth and Periodontium*
-276. [Other Diagnostic Aids for Caries: Electrical, Fluorescence, Dyes, Ultrasound and Newer Methods](#om_m18_other_aids) - *Oral Medicine: Teeth and Periodontium*
-277. [Radiographic Diagnosis of Caries: Projections, Xeroradiography and Limitations](#om_m18_radiographic_methods) - *Oral Medicine: Teeth and Periodontium*
-278. [Interproximal Caries: Clinical and Radiographic Stages](#om_m18_interproximal) - *Oral Medicine: Teeth and Periodontium*
-279. [Pit and Fissure Caries and Buccal, Lingual and Cervical Caries](#om_m18_occlusal_cervical) - *Oral Medicine: Teeth and Periodontium*
-280. [Root Caries, Recurrent Caries and the Radiopaque Zone Beneath Amalgam](#om_m18_root_recurrent) - *Oral Medicine: Teeth and Periodontium*
-281. [Nursing Bottle Caries, Radiation Caries and Rampant Caries](#om_m18_nursing_radiation_rampant) - *Oral Medicine: Teeth and Periodontium*
-282. [Arrested, Pre-eruptive, Linear Enamel, Acute and Chronic Caries](#om_m18_arrested_other) - *Oral Medicine: Teeth and Periodontium*
-283. [Radiographic Differential Diagnosis of Caries and Cervical Burnout](#om_m18_radiographic_dd_burnout) - *Oral Medicine: Teeth and Periodontium*
-284. [Control of Dental Caries: Nutritional, Mechanical and Chemical Measures](#om_m18_control) - *Oral Medicine: Teeth and Periodontium*
-285. [Development, Surface Anatomy and Papillae of the Tongue](#om_m19_development_anatomy) - *Oral Medicine: Tongue, Lip and TMJ*
-286. [Muscles, Blood Supply, Nerves and Lymphatics of the Tongue](#om_m19_muscles_supply) - *Oral Medicine: Tongue, Lip and TMJ*
-287. [Functions and Specialized Examination of the Tongue](#om_m19_functions_examination) - *Oral Medicine: Tongue, Lip and TMJ*
-288. [Classification of Tongue Disorders](#om_m19_classification) - *Oral Medicine: Tongue, Lip and TMJ*
-289. [Aglossia, Microglossia and Macroglossia](#om_m19_macroglossia) - *Oral Medicine: Tongue, Lip and TMJ*
-290. [Ankyloglossia, Cleft Tongue and Ankyloglossum Superius Syndrome](#om_m19_ankyloglossia_cleft) - *Oral Medicine: Tongue, Lip and TMJ*
-291. [Lingual Thyroid Nodule and Thyroglossal Duct Cyst](#om_m19_lingual_thyroid) - *Oral Medicine: Tongue, Lip and TMJ*
-292. [Lingual Varices, Tongue Movement Variations, Thrusting, Lymphoid Aggregate and Lingual Cyst](#om_m19_minor_developmental) - *Oral Medicine: Tongue, Lip and TMJ*
-293. [Fissured Tongue](#om_m19_fissured_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
-294. [Median Rhomboid Glossitis](#om_m19_median_rhomboid) - *Oral Medicine: Tongue, Lip and TMJ*
-295. [Benign Migratory Glossitis (Geographic Tongue)](#om_m19_geographic_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
-296. [Hairy Tongue](#om_m19_hairy_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
-297. [Crenated Tongue, Foliate Papillitis and Leukokeratosis Nicotina Glossi](#om_m19_crenated_foliate) - *Oral Medicine: Tongue, Lip and TMJ*
-298. [Depapillation of the Tongue: Local Causes](#om_m19_depapillation_local) - *Oral Medicine: Tongue, Lip and TMJ*
-299. [Depapillation of the Tongue: Systemic Causes](#om_m19_depapillation_systemic) - *Oral Medicine: Tongue, Lip and TMJ*
-300. [Glossodynia](#om_m19_glossodynia) - *Oral Medicine: Tongue, Lip and TMJ*
-301. [Dyskinesia of the Tongue](#om_m19_dyskinesia) - *Oral Medicine: Tongue, Lip and TMJ*
-302. [Paralysis of the Tongue, Oropharyngeal Dysphagia and Taste Disorders](#om_m19_paralysis_taste) - *Oral Medicine: Tongue, Lip and TMJ*
-303. [Leukoplakia of the Tongue (Chronic Superficial Glossitis)](#om_m19_leukoplakia_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
-304. [Squamous Cell Carcinoma and Pigmentation of the Tongue](#om_m19_carcinoma_pigmentation) - *Oral Medicine: Tongue, Lip and TMJ*
-305. [Development and Anatomy of the Lip; Classification of Lip Disorders](#om_m20_lip_anatomy) - *Oral Medicine: Tongue, Lip and TMJ*
-306. [Congenital Lip Pits, Commissural Pits and Double Lip](#om_m20_lip_pits_double_lip) - *Oral Medicine: Tongue, Lip and TMJ*
-307. [Cleft Lip and Cleft Palate: Development and Etiology](#om_m20_cleft_development) - *Oral Medicine: Tongue, Lip and TMJ*
-308. [Cleft Lip and Cleft Palate: Classification and Clinical Features](#om_m20_cleft_classification) - *Oral Medicine: Tongue, Lip and TMJ*
-309. [Cleft Lip and Cleft Palate: Radiographic Features and Management](#om_m20_cleft_management) - *Oral Medicine: Tongue, Lip and TMJ*
-310. [Glandular Cheilitis (Cheilitis Glandularis)](#om_m20_glandular_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
-311. [Granulomatous Cheilitis (Orofacial Granulomatosis)](#om_m20_granulomatous_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
-312. [Angular Cheilitis (Perleche)](#om_m20_angular_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
-313. [Contact, Eczematous and Drug-induced Cheilitis](#om_m20_contact_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
-314. [Actinic Cheilitis (Farmer's Lip, Sailor's Lip)](#om_m20_actinic_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
-315. [Exfoliative Cheilitis and Plasma Cell Cheilitis](#om_m20_exfoliative_plasma) - *Oral Medicine: Tongue, Lip and TMJ*
-316. [Carcinoma of the Lip](#om_m20_carcinoma_lip) - *Oral Medicine: Tongue, Lip and TMJ*
-317. [Chapping of the Lips, Actinic Elastosis and Caliber Persistent Artery](#om_m20_chapping_artery) - *Oral Medicine: Tongue, Lip and TMJ*
-318. [Normal Periodontium: Gingiva, Periodontal Ligament and Alveolar Process](#om_m21_normal_periodontium) - *Oral Medicine: Teeth and Periodontium*
-319. [Epidemiology and Classification of Periodontal Diseases](#om_m21_classification) - *Oral Medicine: Teeth and Periodontium*
-320. [Hereditary Gingival Fibromatosis (Elephantiasis Gingivae)](#om_m21_fibromatosis) - *Oral Medicine: Teeth and Periodontium*
-321. [Gingivitis: Pathogenesis, Stages, Clinical Features and Management](#om_m21_gingivitis) - *Oral Medicine: Teeth and Periodontium*
-322. [Gingivitis with Local and Systemic Factors; Plasma Cell Gingivitis](#om_m21_systemic_gingivitis) - *Oral Medicine: Teeth and Periodontium*
-323. [Gingival Enlargement: Classification, Gingival Abscess and Chronic Inflammatory Enlargement](#om_m21_inflammatory_enlargement) - *Oral Medicine: Teeth and Periodontium*
-324. [Drug-influenced Gingival Enlargement: Dilantin, Cyclosporine and Nifedipine](#om_m21_drug_enlargement) - *Oral Medicine: Teeth and Periodontium*
-325. [Pregnancy-induced and Puberty-induced Gingival Enlargement](#om_m21_pregnancy_puberty) - *Oral Medicine: Teeth and Periodontium*
-326. [Necrotizing Ulcerative Gingivitis (Trench Mouth, Vincent's Infection)](#om_m21_nug) - *Oral Medicine: Teeth and Periodontium*
-327. [Non-plaque-induced Gingival Diseases: Bacterial, Viral, Fungal and Systemic](#om_m21_nonplaque) - *Oral Medicine: Teeth and Periodontium*
-328. [Gingival Recession, Traumatic Lesions and Foreign Body Reaction](#om_m21_recession_trauma) - *Oral Medicine: Teeth and Periodontium*
-329. [Carcinoma of the Gingiva](#om_m21_carcinoma_gingiva) - *Oral Medicine: Teeth and Periodontium*
-330. [Periodontitis: Etiology, Pathogenesis and Periodontal Pockets](#om_m21_pocket) - *Oral Medicine: Teeth and Periodontium*
-331. [Periodontal Abscess](#om_m21_periodontal_abscess) - *Oral Medicine: Teeth and Periodontium*
-332. [Chronic Periodontitis](#om_m21_chronic_periodontitis) - *Oral Medicine: Teeth and Periodontium*
-333. [Aggressive Periodontitis](#om_m21_aggressive_periodontitis) - *Oral Medicine: Teeth and Periodontium*
-334. [Prepubertal Periodontitis, Necrotizing Ulcerative Periodontitis and Papillon-Lefevre Syndrome](#om_m21_papillon_prepubertal) - *Oral Medicine: Teeth and Periodontium*
-335. [Tooth Mobility, Occlusal Trauma, Open Contacts and Local Irritants](#om_m21_mobility_occlusal) - *Oral Medicine: Teeth and Periodontium*
-336. [Radiographic Assessment of the Periodontium: Uses, Limitations and Healthy Features](#om_m21_radiographic_assessment) - *Oral Medicine: Teeth and Periodontium*
-337. [Radiographic Types of Periodontitis: Bone Loss, Osseous Defects, Furcation and Follow-up](#om_m21_bone_loss_patterns) - *Oral Medicine: Teeth and Periodontium*
-338. [Anatomy of the TMJ: Glenoid Fossa, Condyle and Articular Disc](#om_m22_joint_anatomy) - *Oral Medicine: Tongue, Lip and TMJ*
-339. [TMJ Ligaments, Synovial Fluid, Supply and Functional Movements](#om_m22_ligaments_movements) - *Oral Medicine: Tongue, Lip and TMJ*
-340. [Classification of TMJ Disorders and Diagnostic Studies](#om_m22_classification) - *Oral Medicine: Tongue, Lip and TMJ*
-341. [Diagnostic Criteria for Temporomandibular Disorders (DMR Table 30.5)](#om_m22_diagnostic_criteria) - *Oral Medicine: Tongue, Lip and TMJ*
-342. [Imaging of the TMJ and Its Normal Radiographic Appearance](#om_m22_imaging) - *Oral Medicine: Tongue, Lip and TMJ*
-343. [Hypoplasia and Agenesis of the Condyle](#om_m22_condylar_hypoplasia) - *Oral Medicine: Tongue, Lip and TMJ*
-344. [Hyperplasia of the Condyle](#om_m22_condylar_hyperplasia) - *Oral Medicine: Tongue, Lip and TMJ*
-345. [Bifid Condyle and Coronoid Hyperplasia](#om_m22_bifid_coronoid) - *Oral Medicine: Tongue, Lip and TMJ*
-346. [Juvenile Arthrosis (Boering's Arthrosis) and Remodeling of the TMJ](#om_m22_juvenile_arthrosis_remodeling) - *Oral Medicine: Tongue, Lip and TMJ*
-347. [Osteoarthritis of the TMJ](#om_m22_osteoarthritis) - *Oral Medicine: Tongue, Lip and TMJ*
-348. [Rheumatoid and Juvenile Rheumatoid Arthritis of the TMJ](#om_m22_rheumatoid_arthritis) - *Oral Medicine: Tongue, Lip and TMJ*
-349. [Psoriatic Arthritis and Ankylosing Spondylitis](#om_m22_psoriatic_ankylosing) - *Oral Medicine: Tongue, Lip and TMJ*
-350. [Infective (Septic) Arthritis of the TMJ](#om_m22_infective_arthritis) - *Oral Medicine: Tongue, Lip and TMJ*
-351. [Condylar Fracture](#om_m22_condylar_fracture) - *Oral Medicine: Tongue, Lip and TMJ*
-352. [Ankylosis of the TMJ](#om_m22_ankylosis) - *Oral Medicine: Tongue, Lip and TMJ*
-353. [Dislocation of the TMJ](#om_m22_dislocation) - *Oral Medicine: Tongue, Lip and TMJ*
-354. [Subluxation (Hypermobility) of the TMJ](#om_m22_subluxation) - *Oral Medicine: Tongue, Lip and TMJ*
-355. [Internal Derangement (Disc Displacement) and Adhesions](#om_m22_internal_derangement) - *Oral Medicine: Tongue, Lip and TMJ*
-356. [Gout and Steroid-induced Disorder of the TMJ](#om_m22_gout_steroid) - *Oral Medicine: Tongue, Lip and TMJ*
-357. [Benign and Malignant Tumors of the TMJ](#om_m22_tumors) - *Oral Medicine: Tongue, Lip and TMJ*
-358. [Synovial Chondromatosis](#om_m22_synovial_chondromatosis) - *Oral Medicine: Tongue, Lip and TMJ*
-359. [Articular Loose Bodies, Chondrocalcinosis (Pseudogout) and Joint Effusion](#om_m22_loose_bodies_effusion) - *Oral Medicine: Tongue, Lip and TMJ*
-360. [Myofascial Pain Dysfunction Syndrome: Etiology, Pathogenesis, Features and Laskin's Criteria](#om_m22_mpds_features) - *Oral Medicine: Tongue, Lip and TMJ*
-361. [Management of Myofascial Pain Dysfunction Syndrome](#om_m22_mpds_management) - *Oral Medicine: Tongue, Lip and TMJ*
-362. [TMJ Disorders: Drug Doses, Physiotherapy, Splints and Arthrocentesis (DMR)](#om_m22_drugs_splints_arthrocentesis) - *Oral Medicine: Tongue, Lip and TMJ*
-363. [TMJ Pain and Trismus](#om_m22_pain_trismus) - *Oral Medicine: Tongue, Lip and TMJ*
-364. [Development and Anatomy of the Major Salivary Glands](#om_m23_gland_anatomy) - *Oral Medicine: Salivary Glands and Sinus*
-365. [Minor Salivary Glands](#om_m23_minor_glands) - *Oral Medicine: Salivary Glands and Sinus*
-366. [Saliva: Composition, Collection and Functions](#om_m23_saliva) - *Oral Medicine: Salivary Glands and Sinus*
-367. [Examination of the Salivary Glands and Differential Diagnosis of Enlargement](#om_m23_examination_enlargement) - *Oral Medicine: Salivary Glands and Sinus*
-368. [Classification of Salivary Gland Disorders and Choice of Diagnostic Test](#om_m23_classification_tests) - *Oral Medicine: Salivary Glands and Sinus*
-369. [Plain Films and Sialography](#om_m23_plain_film_sialography) - *Oral Medicine: Salivary Glands and Sinus*
-370. [Pathological Sialographic Appearances and Interventional Sialography](#om_m23_sialographic_signs) - *Oral Medicine: Salivary Glands and Sinus*
-371. [Ultrasonography, Scintigraphy and Flow-rate Studies](#om_m23_ultrasound_scintigraphy) - *Oral Medicine: Salivary Glands and Sinus*
-372. [CT and MRI of the Salivary Glands](#om_m23_ct_mri) - *Oral Medicine: Salivary Glands and Sinus*
-373. [Developmental Disorders of the Salivary Glands](#om_m23_developmental) - *Oral Medicine: Salivary Glands and Sinus*
-374. [Developmental Salivary Gland Defect (Stafne's Cyst, Static Bone Cavity)](#om_m23_stafne) - *Oral Medicine: Salivary Glands and Sinus*
-375. [Sialorrhea (Ptyalism)](#om_m23_sialorrhea) - *Oral Medicine: Salivary Glands and Sinus*
-376. [Xerostomia: Etiology and Clinical Features](#om_m23_xerostomia_features) - *Oral Medicine: Salivary Glands and Sinus*
-377. [Xerostomia: Management](#om_m23_xerostomia_management) - *Oral Medicine: Salivary Glands and Sinus*
-378. [Sialolithiasis: Composition, Causes and Clinical Features](#om_m23_sialolithiasis_features) - *Oral Medicine: Salivary Glands and Sinus*
-379. [Sialolithiasis: Radiology, Differential Diagnosis and Management](#om_m23_sialolithiasis_radiology) - *Oral Medicine: Salivary Glands and Sinus*
-380. [Mucus Plug, Stricture, Sialodochitis and Parotid Fistula](#om_m23_other_obstruction) - *Oral Medicine: Salivary Glands and Sinus*
-381. [Mucocele, Salivary Duct Cyst and Imaging of Salivary Cysts](#om_m23_mucocele_duct_cyst) - *Oral Medicine: Salivary Glands and Sinus*
-382. [Ranula](#om_m23_ranula) - *Oral Medicine: Salivary Glands and Sinus*
-383. [Sialosis, Allergic Sialadenitis and Nutritional Enlargement](#om_m23_sialosis_allergic) - *Oral Medicine: Salivary Glands and Sinus*
-384. [Viral Infection: Mumps and Cytomegalovirus Inclusion Disease](#om_m23_mumps_cmv) - *Oral Medicine: Salivary Glands and Sinus*
-385. [Acute Bacterial Sialadenitis](#om_m23_acute_bacterial) - *Oral Medicine: Salivary Glands and Sinus*
-386. [Chronic Bacterial and Chronic Sclerosing Sialadenitis](#om_m23_chronic_sialadenitis) - *Oral Medicine: Salivary Glands and Sinus*
-387. [Sjogren's Syndrome: Types, Pathogenesis and Clinical Features](#om_m23_sjogren_features) - *Oral Medicine: Salivary Glands and Sinus*
-388. [Sjogren's Syndrome: Radiology, Investigations and Management](#om_m23_sjogren_diagnosis) - *Oral Medicine: Salivary Glands and Sinus*
-389. [Mikulicz's Disease, Uveoparotid Fever and Recurrent Nonspecific Parotitis](#om_m23_mikulicz_uveoparotid) - *Oral Medicine: Salivary Glands and Sinus*
-390. [Classification, Firmness and Staging of Salivary Gland Tumors](#om_m23_tumor_classification) - *Oral Medicine: Salivary Glands and Sinus*
-391. [Pleomorphic Adenoma (Benign Mixed Tumor)](#om_m23_pleomorphic_adenoma) - *Oral Medicine: Salivary Glands and Sinus*
-392. [Warthin's Tumor and Oncocytoma](#om_m23_warthin_oncocytoma) - *Oral Medicine: Salivary Glands and Sinus*
-393. [Basal Cell and Canalicular Adenoma, Myoepithelioma and Ductal Papilloma](#om_m23_other_benign) - *Oral Medicine: Salivary Glands and Sinus*
-394. [Hemangioma and Other Connective Tissue Tumors of the Salivary Glands](#om_m23_hemangioma) - *Oral Medicine: Salivary Glands and Sinus*
-395. [Mucoepidermoid Carcinoma: Peripheral and Central](#om_m23_mucoepidermoid) - *Oral Medicine: Salivary Glands and Sinus*
-396. [Acinic Cell Tumor, Adenoid Cystic Carcinoma and Adenocarcinoma](#om_m23_acinic_adenoid_adenocarcinoma) - *Oral Medicine: Salivary Glands and Sinus*
-397. [Malignant Pleomorphic Adenoma, Other Carcinomas and Metastatic Tumors](#om_m23_malignant_mixed_metastatic) - *Oral Medicine: Salivary Glands and Sinus*
-398. [Necrotizing Sialometaplasia and Minor Salivary Gland Tumors](#om_m23_necrotizing_sialometaplasia) - *Oral Medicine: Salivary Glands and Sinus*
-399. [Development of the Maxillary Sinus and Other Paranasal Sinuses](#om_m24_development) - *Oral Medicine: Salivary Glands and Sinus*
-400. [Anatomy and Functions of the Maxillary Sinus](#om_m24_anatomy_functions) - *Oral Medicine: Salivary Glands and Sinus*
-401. [Clinical Examination, Transillumination, Antral Puncture and Antroscopy](#om_m24_examination) - *Oral Medicine: Salivary Glands and Sinus*
-402. [Imaging of the Maxillary Sinus](#om_m24_imaging) - *Oral Medicine: Salivary Glands and Sinus*
-403. [Classification, General Clinical Features and Developmental Disorders of the Sinus](#om_m24_classification) - *Oral Medicine: Salivary Glands and Sinus*
-404. [Mucositis, Dental Inflammation of the Sinus Lining and Periostitis](#om_m24_mucositis) - *Oral Medicine: Salivary Glands and Sinus*
-405. [Maxillary Sinusitis: Types, Etiology and Clinical Features](#om_m24_sinusitis_features) - *Oral Medicine: Salivary Glands and Sinus*
-406. [Maxillary Sinusitis: Radiology and Diagnosis, with Empyema](#om_m24_sinusitis_radiology) - *Oral Medicine: Salivary Glands and Sinus*
-407. [Maxillary Sinusitis: Management](#om_m24_sinusitis_management) - *Oral Medicine: Salivary Glands and Sinus*
-408. [Antral Pseudocyst (Benign Mucosal Cyst, Retention Pseudocyst)](#om_m24_pseudocyst) - *Oral Medicine: Salivary Glands and Sinus*
-409. [Sinus Mucocele (Pyocele, Mucopyocele)](#om_m24_mucocele) - *Oral Medicine: Salivary Glands and Sinus*
-410. [Postoperative Maxillary Cyst (Surgical Ciliated Cyst of the Maxilla)](#om_m24_postoperative_cyst) - *Oral Medicine: Salivary Glands and Sinus*
-411. [Odontogenic Cysts and Tumors that Encroach on the Sinus](#om_m24_odontogenic_invasion) - *Oral Medicine: Salivary Glands and Sinus*
-412. [Antral Polyp](#om_m24_polyp) - *Oral Medicine: Salivary Glands and Sinus*
-413. [Antral Papilloma and Osteoma](#om_m24_papilloma_osteoma) - *Oral Medicine: Salivary Glands and Sinus*
-414. [Squamous Cell Carcinoma of the Maxillary Sinus: Etiology and Clinical Features](#om_m24_carcinoma_features) - *Oral Medicine: Salivary Glands and Sinus*
-415. [Carcinoma of the Maxillary Sinus: Radiology, Management, Local Invasion and Metastasis](#om_m24_carcinoma_radiology) - *Oral Medicine: Salivary Glands and Sinus*
-416. [Fungal Pseudotumor and Craniofacial Fibrous Dysplasia](#om_m24_pseudotumor_fibrous) - *Oral Medicine: Salivary Glands and Sinus*
-417. [Root in the Antrum and Foreign Bodies](#om_m24_root_foreign_body) - *Oral Medicine: Salivary Glands and Sinus*
-418. [Sinus Contusion and Blow-out Fracture](#om_m24_contusion_blowout) - *Oral Medicine: Salivary Glands and Sinus*
-419. [Isolated, Zygomatic Complex and Tuberosity Fractures of the Sinus](#om_m24_other_fractures) - *Oral Medicine: Salivary Glands and Sinus*
-420. [Oroantral Fistula: Definition, Causes and Clinical Features](#om_m24_oaf_features) - *Oral Medicine: Salivary Glands and Sinus*
-421. [Oroantral Fistula: Diagnosis and Management](#om_m24_oaf_management) - *Oral Medicine: Salivary Glands and Sinus*
-422. [Antroliths](#om_m24_antrolith) - *Oral Medicine: Salivary Glands and Sinus*
-423. [Traumatic Injuries of the Oral Soft Tissues](#om_m25_soft_tissue) - *Oral Medicine: Trauma and Calcifications*
-424. [Cervicofacial Emphysema and Pneumoparotid](#om_m25_emphysema) - *Oral Medicine: Trauma and Calcifications*
-425. [Injuries to Teeth: Causes, Factors and Classification](#om_m25_tooth_classification) - *Oral Medicine: Trauma and Calcifications*
-426. [Radiographic Investigation of Injured Teeth](#om_m25_tooth_radiography) - *Oral Medicine: Trauma and Calcifications*
-427. [Concussion of a Tooth](#om_m25_concussion) - *Oral Medicine: Trauma and Calcifications*
-428. [Luxation of Teeth](#om_m25_luxation) - *Oral Medicine: Trauma and Calcifications*
-429. [Avulsion, Replantation and Transplantation of Teeth](#om_m25_avulsion) - *Oral Medicine: Trauma and Calcifications*
-430. [Bruxism](#om_m25_bruxism) - *Oral Medicine: Trauma and Calcifications*
-431. [Dental Crown Fracture](#om_m25_crown_fracture) - *Oral Medicine: Trauma and Calcifications*
-432. [Dental Root Fracture](#om_m25_root_fracture) - *Oral Medicine: Trauma and Calcifications*
-433. [Crown-Root Fracture and Vertical Root Fracture](#om_m25_crown_root_vertical) - *Oral Medicine: Trauma and Calcifications*
-434. [Perforation of the Root and Tooth Ankylosis](#om_m25_perforation_ankylosis) - *Oral Medicine: Trauma and Calcifications*
-435. [Radiographic Signs of Jaw Fracture and Teeth in the Fracture Line](#om_m25_fracture_signs) - *Oral Medicine: Trauma and Calcifications*
-436. [Dentoalveolar Fractures](#om_m25_dentoalveolar) - *Oral Medicine: Trauma and Calcifications*
-437. [Mandibular Fractures: Classification](#om_m25_mandible_classification) - *Oral Medicine: Trauma and Calcifications*
-438. [Mandibular Fractures: Clinical Features](#om_m25_mandible_clinical) - *Oral Medicine: Trauma and Calcifications*
-439. [Mandibular Fractures: Radiology and Differential Diagnosis](#om_m25_mandible_radiology) - *Oral Medicine: Trauma and Calcifications*
-440. [Mandibular Fractures: Management](#om_m25_mandible_management) - *Oral Medicine: Trauma and Calcifications*
-441. [Fractures of the Mandibular Condyle](#om_m25_condyle) - *Oral Medicine: Trauma and Calcifications*
-442. [Fractures of the Coronoid, Ramus, Angle and Symphysis](#om_m25_other_mandible) - *Oral Medicine: Trauma and Calcifications*
-443. [Middle Third Fractures: Classification](#om_m25_midface_classification) - *Oral Medicine: Trauma and Calcifications*
-444. [Middle Third Fractures: Reading the Radiographs](#om_m25_midface_radiology) - *Oral Medicine: Trauma and Calcifications*
-445. [Le Fort I Fracture](#om_m25_lefort1) - *Oral Medicine: Trauma and Calcifications*
-446. [Le Fort II Fracture](#om_m25_lefort2) - *Oral Medicine: Trauma and Calcifications*
-447. [Le Fort III Fracture (Craniofacial Disjunction)](#om_m25_lefort3) - *Oral Medicine: Trauma and Calcifications*
-448. [Zygomaticomaxillary Complex Fracture](#om_m25_zmc) - *Oral Medicine: Trauma and Calcifications*
-449. [Nasoethmoidal Injuries, Orbital Blow-out and Associated Skull Injuries](#om_m25_nasoethmoidal) - *Oral Medicine: Trauma and Calcifications*
-450. [Healing of Fractures: Monitoring and Complications](#om_m25_fracture_healing) - *Oral Medicine: Trauma and Calcifications*
-451. [Dry Socket and Fibrous Healing of an Extraction Wound](#om_m25_dry_socket) - *Oral Medicine: Trauma and Calcifications*
-452. [Soft Tissue Calcification: Definition, Classification and General Features](#om_m26_classification) - *Oral Medicine: Trauma and Calcifications*
-453. [General Dystrophic Calcification of the Oral Region](#om_m26_general_dystrophic) - *Oral Medicine: Trauma and Calcifications*
-454. [Calcified Lymph Nodes](#om_m26_lymph_nodes) - *Oral Medicine: Trauma and Calcifications*
-455. [Tonsillolithiasis (Tonsillar Calculi)](#om_m26_tonsilloliths) - *Oral Medicine: Trauma and Calcifications*
-456. [Cysticercosis](#om_m26_cysticercosis) - *Oral Medicine: Trauma and Calcifications*
-457. [Arterial Calcification: Carotid Artery, Monckeberg's Calcinosis and Plaque](#om_m26_arterial) - *Oral Medicine: Trauma and Calcifications*
-458. [Sialoliths as Soft Tissue Calcifications](#om_m26_sialoliths) - *Oral Medicine: Trauma and Calcifications*
-459. [Phleboliths](#om_m26_phleboliths) - *Oral Medicine: Trauma and Calcifications*
-460. [Laryngeal Cartilage Calcification](#om_m26_laryngeal) - *Oral Medicine: Trauma and Calcifications*
-461. [Rhinoliths and Antroliths](#om_m26_rhinolith) - *Oral Medicine: Trauma and Calcifications*
-462. [Ossification of the Stylohyoid Ligament, Eagle's and Stylohyoid Syndromes](#om_m26_stylohyoid) - *Oral Medicine: Trauma and Calcifications*
-463. [Osteoma Cutis](#om_m26_osteoma_cutis) - *Oral Medicine: Trauma and Calcifications*
-464. [Localized (Traumatic) Myositis Ossificans](#om_m26_myositis_localized) - *Oral Medicine: Trauma and Calcifications*
-465. [Progressive (Generalized) Myositis Ossificans](#om_m26_myositis_progressive) - *Oral Medicine: Trauma and Calcifications*
-466. [Syphilis: Etiology, Classification, Diagnosis and Management](#om_m27_syphilis_overview) - *Oral Medicine: Systemic Diseases*
-467. [Primary and Secondary Syphilis](#om_m27_syphilis_primary_secondary) - *Oral Medicine: Systemic Diseases*
-468. [Tertiary Syphilis: Gumma, Neurosyphilis and Cardiovascular Syphilis](#om_m27_syphilis_tertiary) - *Oral Medicine: Systemic Diseases*
-469. [Radiographic Features of Syphilis](#om_m27_syphilis_radiographic) - *Oral Medicine: Systemic Diseases*
-470. [Congenital Syphilis](#om_m27_syphilis_congenital) - *Oral Medicine: Systemic Diseases*
-471. [Non-venereal Treponematoses: Endemic Syphilis, Pinta and Yaws](#om_m27_nonvenereal_treponematoses) - *Oral Medicine: Systemic Diseases*
-472. [Gonorrhea](#om_m27_gonorrhea) - *Oral Medicine: Systemic Diseases*
-473. [Streptococcal Tonsillitis and Pharyngitis](#om_m27_strep_tonsillitis) - *Oral Medicine: Systemic Diseases*
-474. [Leprosy (Hansen Disease): Pathogenesis, Types and Clinical Features](#om_m27_leprosy_types) - *Oral Medicine: Systemic Diseases*
-475. [Leprosy: Facial and Oral Manifestations, Lepromin Test and Management](#om_m27_leprosy_oral) - *Oral Medicine: Systemic Diseases*
-476. [Tuberculosis: Etiology, Types, Classification and Clinical Features](#om_m27_tb_general) - *Oral Medicine: Systemic Diseases*
-477. [Oral Tuberculosis: Lesions, Radiographs, Diagnosis and Management](#om_m27_tb_oral) - *Oral Medicine: Systemic Diseases*
-478. [Actinomycosis](#om_m27_actinomycosis) - *Oral Medicine: Systemic Diseases*
-479. [Noma (Cancrum Oris)](#om_m27_noma) - *Oral Medicine: Systemic Diseases*
-480. [Scarlet Fever](#om_m27_scarlet_fever) - *Oral Medicine: Systemic Diseases*
-481. [Diphtheria](#om_m27_diphtheria) - *Oral Medicine: Systemic Diseases*
-482. [Cat Scratch Disease](#om_m27_cat_scratch) - *Oral Medicine: Systemic Diseases*
-483. [Tularemia](#om_m27_tularemia) - *Oral Medicine: Systemic Diseases*
-484. [Tetanus (Lock Jaw)](#om_m27_tetanus) - *Oral Medicine: Systemic Diseases*
-485. [Rhinoscleroma](#om_m27_rhinoscleroma) - *Oral Medicine: Systemic Diseases*
-486. [Granuloma Inguinale (Donovanosis)](#om_m27_granuloma_inguinale) - *Oral Medicine: Systemic Diseases*
-487. [Lymphogranuloma Venereum](#om_m27_lymphogranuloma_venereum) - *Oral Medicine: Systemic Diseases*
-488. [Myiasis](#om_m27_myiasis) - *Oral Medicine: Systemic Diseases*
-489. [Viruses: Definition, Classification and the Herpes Group](#om_m28_classification) - *Oral Medicine: Systemic Diseases*
-490. [Herpes Simplex: Etiopathogenesis and Extraoral Forms](#om_m28_hsv_general) - *Oral Medicine: Systemic Diseases*
-491. [Primary Herpetic Gingivostomatitis](#om_m28_primary_herpetic) - *Oral Medicine: Systemic Diseases*
-492. [Recurrent Herpes: Labialis, Intraoral and in the Immunocompromised](#om_m28_recurrent_herpes) - *Oral Medicine: Systemic Diseases*
-493. [Herpes Simplex: Differential Diagnosis, Laboratory Diagnosis and Management](#om_m28_hsv_diagnosis) - *Oral Medicine: Systemic Diseases*
-494. [Chickenpox (Primary Varicella Zoster Infection)](#om_m28_chickenpox) - *Oral Medicine: Systemic Diseases*
-495. [Herpes Zoster (Shingles)](#om_m28_herpes_zoster) - *Oral Medicine: Systemic Diseases*
-496. [Postherpetic Neuralgia and James Ramsay Hunt Syndrome](#om_m28_postherpetic_neuralgia) - *Oral Medicine: Systemic Diseases*
-497. [Measles (Rubeola)](#om_m28_measles) - *Oral Medicine: Systemic Diseases*
-498. [Rubella (German Measles)](#om_m28_rubella) - *Oral Medicine: Systemic Diseases*
-499. [Coxsackievirus Infection and Herpangina](#om_m28_herpangina) - *Oral Medicine: Systemic Diseases*
-500. [Hand, Foot and Mouth Disease](#om_m28_hand_foot_mouth) - *Oral Medicine: Systemic Diseases*
-501. [Acute Lymphonodular Pharyngitis](#om_m28_lymphonodular_pharyngitis) - *Oral Medicine: Systemic Diseases*
-502. [Cytomegalovirus Infection](#om_m28_cytomegalovirus) - *Oral Medicine: Systemic Diseases*
-503. [Foot and Mouth Disease](#om_m28_foot_and_mouth) - *Oral Medicine: Systemic Diseases*
-504. [Condyloma Acuminatum (Venereal Wart)](#om_m28_condyloma_acuminatum) - *Oral Medicine: Systemic Diseases*
-505. [Verruca Vulgaris (Common Wart)](#om_m28_verruca_vulgaris) - *Oral Medicine: Systemic Diseases*
-506. [Molluscum Contagiosum](#om_m28_molluscum_contagiosum) - *Oral Medicine: Systemic Diseases*
-507. [Epstein-Barr Virus and Infectious Mononucleosis](#om_m28_infectious_mononucleosis) - *Oral Medicine: Systemic Diseases*
-508. [Smallpox (Variola)](#om_m28_smallpox) - *Oral Medicine: Systemic Diseases*
-509. [Chikungunya](#om_m28_chikungunya) - *Oral Medicine: Systemic Diseases*
-510. [Fungal Infections: Introduction, Diagnosis and Antifungal Drugs](#om_m29_fungal_overview) - *Oral Medicine: Systemic Diseases*
-511. [Histoplasmosis](#om_m29_histoplasmosis) - *Oral Medicine: Systemic Diseases*
-512. [African Histoplasmosis](#om_m29_african_histoplasmosis) - *Oral Medicine: Systemic Diseases*
-513. [Blastomycosis](#om_m29_blastomycosis) - *Oral Medicine: Systemic Diseases*
-514. [Mucormycosis](#om_m29_mucormycosis) - *Oral Medicine: Systemic Diseases*
-515. [Cryptococcosis](#om_m29_cryptococcosis) - *Oral Medicine: Systemic Diseases*
-516. [Coccidioidomycosis](#om_m29_coccidioidomycosis) - *Oral Medicine: Systemic Diseases*
-517. [Paracoccidioidomycosis (South American Blastomycosis)](#om_m29_paracoccidioidomycosis) - *Oral Medicine: Systemic Diseases*
-518. [Geotrichosis](#om_m29_geotrichosis) - *Oral Medicine: Systemic Diseases*
-519. [Sporotrichosis](#om_m29_sporotrichosis) - *Oral Medicine: Systemic Diseases*
-520. [Rhinosporidiosis](#om_m29_rhinosporidiosis) - *Oral Medicine: Systemic Diseases*
-521. [Aspergillosis](#om_m29_aspergillosis) - *Oral Medicine: Systemic Diseases*
-522. [Leishmaniasis](#om_m29_leishmaniasis) - *Oral Medicine: Systemic Diseases*
-523. [Trichinosis](#om_m29_trichinosis) - *Oral Medicine: Systemic Diseases*
-524. [Basic Life Support in the Dental Office](#om_m30_basic_life_support) - *Oral Medicine: Systemic Diseases*
-525. [Cardiovascular Disease: Symptoms, Signs and Examination of the Heart](#om_m30_cardiac_examination) - *Oral Medicine: Systemic Diseases*
-526. [Antibiotic Prophylaxis in Cardiac Patients and Cardiac Transplantation](#om_m30_cardiac_prophylaxis) - *Oral Medicine: Systemic Diseases*
-527. [Angina Pectoris](#om_m30_angina_pectoris) - *Oral Medicine: Systemic Diseases*
-528. [Myocardial Infarction](#om_m30_myocardial_infarction) - *Oral Medicine: Systemic Diseases*
-529. [Rheumatic Fever and Rheumatic Heart Disease](#om_m30_rheumatic_fever) - *Oral Medicine: Systemic Diseases*
-530. [Hypertension](#om_m30_hypertension) - *Oral Medicine: Systemic Diseases*
-531. [Infective Bacterial Endocarditis](#om_m30_infective_endocarditis) - *Oral Medicine: Systemic Diseases*
-532. [Congestive Cardiac Failure](#om_m30_cardiac_failure) - *Oral Medicine: Systemic Diseases*
-533. [Congenital Heart Disease and Coarctation of the Aorta](#om_m30_congenital_heart) - *Oral Medicine: Systemic Diseases*
-534. [Bronchial Asthma](#om_m30_bronchial_asthma) - *Oral Medicine: Systemic Diseases*
-535. [Chronic Obstructive Pulmonary Disease and Pulmonary Foreign Bodies](#om_m30_copd_foreign_bodies) - *Oral Medicine: Systemic Diseases*
-536. [Renal Failure and Uremia](#om_m30_renal_failure) - *Oral Medicine: Systemic Diseases*
-537. [Renal Osteodystrophy (Renal Rickets)](#om_m30_renal_osteodystrophy) - *Oral Medicine: Systemic Diseases*
-538. [Kidney Transplantation: Oral Manifestations and Dental Care](#om_m30_kidney_transplantation) - *Oral Medicine: Systemic Diseases*
-539. [Viral Hepatitis](#om_m30_hepatitis) - *Oral Medicine: Systemic Diseases*
-540. [Inflammatory Bowel Disease](#om_m30_inflammatory_bowel_disease) - *Oral Medicine: Systemic Diseases*
-541. [Gastroesophageal Reflux Disease and Diseases of the Esophagus](#om_m30_gerd_esophagus) - *Oral Medicine: Systemic Diseases*
-542. [Jaundice](#om_m30_jaundice) - *Oral Medicine: Systemic Diseases*
-543. [Peptic Ulceration](#om_m30_peptic_ulcer) - *Oral Medicine: Systemic Diseases*
-544. [Auriculotemporal (Frey's) Syndrome](#om_m30_freys_syndrome) - *Oral Medicine: Systemic Diseases*
-545. [Bell's Palsy](#om_m30_bells_palsy) - *Oral Medicine: Systemic Diseases*
-546. [Motor System Disease](#om_m30_motor_system_disease) - *Oral Medicine: Systemic Diseases*
-547. [Multiple Sclerosis](#om_m30_multiple_sclerosis) - *Oral Medicine: Systemic Diseases*
-548. [Cerebral Palsy](#om_m30_cerebral_palsy) - *Oral Medicine: Systemic Diseases*
-549. [Epilepsy](#om_m30_epilepsy) - *Oral Medicine: Systemic Diseases*
-550. [Parkinson's Disease and Orofacial Dyskinesia](#om_m30_parkinsons_dyskinesia) - *Oral Medicine: Systemic Diseases*
-551. [Wegener's Granulomatosis](#om_m30_wegeners_granulomatosis) - *Oral Medicine: Systemic Diseases*
-552. [Sarcoidosis](#om_m30_sarcoidosis) - *Oral Medicine: Systemic Diseases*
-553. [Midline Lethal Granuloma and Chronic Granulomatous Disease](#om_m30_midline_granuloma_cgd) - *Oral Medicine: Systemic Diseases*
-554. [Scleroderma (Systemic Sclerosis)](#om_m30_scleroderma) - *Oral Medicine: Systemic Diseases*
-555. [Kawasaki Disease](#om_m30_kawasaki) - *Oral Medicine: Systemic Diseases*
-556. [Pityriasis Rosea and Incontinentia Pigmenti](#om_m30_pityriasis_incontinentia) - *Oral Medicine: Systemic Diseases*
-557. [Acanthosis Nigricans](#om_m30_acanthosis_nigricans) - *Oral Medicine: Systemic Diseases*
-558. [Ehlers-Danlos Syndrome](#om_m30_ehlers_danlos) - *Oral Medicine: Systemic Diseases*
-559. [Tuberous Sclerosis](#om_m30_tuberous_sclerosis) - *Oral Medicine: Systemic Diseases*
-560. [Seborrheic Keratosis, Sebaceous Hyperplasia, Actinic Lentigo and Melasma](#om_m30_skin_spots_growths) - *Oral Medicine: Systemic Diseases*
-561. [Xeroderma Pigmentosum and Clouston Syndrome](#om_m30_xeroderma_clouston) - *Oral Medicine: Systemic Diseases*
-562. [Muscular Dystrophy](#om_m30_muscular_dystrophy) - *Oral Medicine: Systemic Diseases*
-563. [Myotonias and Paramyotonia](#om_m30_myotonias) - *Oral Medicine: Systemic Diseases*
-564. [Hemifacial Spasm and Meige's Syndrome (Oromandibular Dystonia)](#om_m30_hemifacial_spasm_meige) - *Oral Medicine: Systemic Diseases*
-565. [Myasthenia Gravis](#om_m30_myasthenia_gravis) - *Oral Medicine: Systemic Diseases*
-566. [Dermatomyositis](#om_m30_dermatomyositis) - *Oral Medicine: Systemic Diseases*
-567. [Moebius Syndrome](#om_m30_moebius_syndrome) - *Oral Medicine: Systemic Diseases*
-568. [Primary Immune Deficiency](#om_m30_primary_immunodeficiency) - *Oral Medicine: Systemic Diseases*
-569. [Drug Allergy and Anaphylaxis](#om_m30_drug_allergy) - *Oral Medicine: Systemic Diseases*
-570. [Syncope and Shock](#om_m30_syncope_shock) - *Oral Medicine: Systemic Diseases*
-571. [Fibro-osseous Lesions: Definition and Classification](#om_m31_fol_classification) - *Oral Medicine: Systemic Diseases*
-572. [Fibrous Dysplasia: Etiology and Types](#om_m31_fd_overview) - *Oral Medicine: Systemic Diseases*
-573. [Fibrous Dysplasia: Clinical Features and McCune-Albright's Syndrome](#om_m31_fd_clinical) - *Oral Medicine: Systemic Diseases*
-574. [Fibrous Dysplasia: Radiographic Features](#om_m31_fd_radiographic) - *Oral Medicine: Systemic Diseases*
-575. [Fibrous Dysplasia: Diagnosis, Differential Diagnosis and Management](#om_m31_fd_differential) - *Oral Medicine: Systemic Diseases*
-576. [Juvenile Ossifying Fibroma](#om_m31_juvenile_ossifying_fibroma) - *Oral Medicine: Systemic Diseases*
-577. [Cherubism](#om_m31_cherubism) - *Oral Medicine: Systemic Diseases*
-578. [Central Giant Cell Granuloma](#om_m31_cgcg) - *Oral Medicine: Systemic Diseases*
-579. [Paget's Disease: Etiology and Clinical Features](#om_m31_paget_clinical) - *Oral Medicine: Systemic Diseases*
-580. [Paget's Disease: Radiographic Features, Diagnosis and Management](#om_m31_paget_radiographic) - *Oral Medicine: Systemic Diseases*
-581. [Florid Osseous Dysplasia](#om_m31_florid_osseous_dysplasia) - *Oral Medicine: Systemic Diseases*
-582. [Cemento-ossifying Fibroma](#om_m31_cemento_ossifying_fibroma) - *Oral Medicine: Systemic Diseases*
-583. [Peripheral Ossifying Fibroma](#om_m31_peripheral_ossifying_fibroma) - *Oral Medicine: Systemic Diseases*
-584. [Osteoporosis](#om_m31_osteoporosis) - *Oral Medicine: Systemic Diseases*
-585. [Infantile Cortical Hyperostosis (Caffey's Disease)](#om_m31_infantile_cortical_hyperostosis) - *Oral Medicine: Systemic Diseases*
-586. [Osteopetrosis](#om_m31_osteopetrosis) - *Oral Medicine: Systemic Diseases*
-587. [Osteogenesis Imperfecta](#om_m31_osteogenesis_imperfecta) - *Oral Medicine: Systemic Diseases*
-588. [Leontiasis Ossea](#om_m31_leontiasis_ossea) - *Oral Medicine: Systemic Diseases*
-589. [Progressive Systemic Sclerosis (Scleroderma): Jaw Changes](#om_m31_scleroderma) - *Oral Medicine: Systemic Diseases*
-590. [Pierre Robin Syndrome](#om_m31_pierre_robin) - *Oral Medicine: Systemic Diseases*
-591. [Marfan's Syndrome](#om_m31_marfan) - *Oral Medicine: Systemic Diseases*
-592. [Down's Syndrome](#om_m31_down_syndrome) - *Oral Medicine: Systemic Diseases*
-593. [Achondroplasia](#om_m31_achondroplasia) - *Oral Medicine: Systemic Diseases*
-594. [Skeletal Fluorosis (Fluoride Toxicity)](#om_m31_skeletal_fluorosis) - *Oral Medicine: Systemic Diseases*
-595. [Generalized Cortical Hyperostosis (Van Buchem Disease)](#om_m31_generalized_cortical_hyperostosis) - *Oral Medicine: Systemic Diseases*
-596. [Massive Osteolysis (Gorham Syndrome)](#om_m31_massive_osteolysis) - *Oral Medicine: Systemic Diseases*
-597. [AIDS: Definition, Epidemiology and Transmission](#om_m32_aids_introduction) - *Oral Medicine: Systemic Diseases*
-598. [The Human Immunodeficiency Virus](#om_m32_hiv_virus) - *Oral Medicine: Systemic Diseases*
-599. [Mechanism of Action of HIV and the Window Period](#om_m32_hiv_pathogenesis) - *Oral Medicine: Systemic Diseases*
-600. [1993 Revised CDC Classification of HIV Infection](#om_m32_hiv_cdc_classification) - *Oral Medicine: Systemic Diseases*
-601. [WHO Clinical Staging and Other Classifications of HIV](#om_m32_hiv_who_staging) - *Oral Medicine: Systemic Diseases*
-602. [AIDS-Related Complex and Clinical Features of AIDS](#om_m32_arc_clinical_features) - *Oral Medicine: Systemic Diseases*
-603. [Oral Manifestations of HIV: Overview and EC-Clearinghouse Classification](#om_m32_hiv_oral_overview) - *Oral Medicine: Systemic Diseases*
-604. [Candidiasis in HIV Infection](#om_m32_hiv_candidiasis) - *Oral Medicine: Systemic Diseases*
-605. [Atypical Periodontal Disease in HIV](#om_m32_hiv_periodontal) - *Oral Medicine: Systemic Diseases*
-606. [Herpes Simplex and Herpes Zoster in HIV](#om_m32_hiv_herpes) - *Oral Medicine: Systemic Diseases*
-607. [Hairy Leukoplakia](#om_m32_hairy_leukoplakia) - *Oral Medicine: Systemic Diseases*
-608. [Kaposi's Sarcoma](#om_m32_kaposi_sarcoma) - *Oral Medicine: Systemic Diseases*
-609. [Uncommon Oral Manifestations of AIDS](#om_m32_hiv_uncommon_oral) - *Oral Medicine: Systemic Diseases*
-610. [Diagnostic Tests for AIDS](#om_m32_hiv_diagnostic_tests) - *Oral Medicine: Systemic Diseases*
-611. [Management of AIDS and HAART](#om_m32_hiv_management) - *Oral Medicine: Systemic Diseases*
-612. [Preventing HIV in the Dental Clinic and Post-Exposure Prophylaxis](#om_m32_hiv_dental_safety) - *Oral Medicine: Systemic Diseases*
-613. [Endocrine System: Glands, Hormones and Classification of Disorders](#om_m33_endocrine_overview) - *Oral Medicine: Systemic Diseases*
-614. [Systemic Disease in the Jaws: General Radiographic Features](#om_m33_systemic_radiographic_principles) - *Oral Medicine: Systemic Diseases*
-615. [Anatomy and Physiology of the Pituitary, Thyroid, Parathyroid and Adrenal Glands](#om_m33_endocrine_physiology) - *Oral Medicine: Systemic Diseases*
-616. [Hyperpituitarism: Gigantism and Acromegaly](#om_m33_hyperpituitarism) - *Oral Medicine: Systemic Diseases*
-617. [Hypopituitarism: Pituitary Dwarfism, Simmond's Disease and Sheehan's Syndrome](#om_m33_hypopituitarism) - *Oral Medicine: Systemic Diseases*
-618. [Progeria](#om_m33_progeria) - *Oral Medicine: Systemic Diseases*
-619. [Hyperthyroidism (Thyrotoxicosis)](#om_m33_hyperthyroidism) - *Oral Medicine: Systemic Diseases*
-620. [Hypothyroidism: Cretinism, Juvenile Myxedema and Myxedema](#om_m33_hypothyroidism) - *Oral Medicine: Systemic Diseases*
-621. [Hyperparathyroidism: Types, Clinical and Oral Features](#om_m33_hyperparathyroidism) - *Oral Medicine: Systemic Diseases*
-622. [Hyperparathyroidism: Radiographic Features and Differential Diagnosis](#om_m33_hyperparathyroidism_radiology) - *Oral Medicine: Systemic Diseases*
-623. [Hypoparathyroidism](#om_m33_hypoparathyroidism) - *Oral Medicine: Systemic Diseases*
-624. [Pseudohypoparathyroidism (Albright Hereditary Osteodystrophy)](#om_m33_pseudohypoparathyroidism) - *Oral Medicine: Systemic Diseases*
-625. [Diabetes Mellitus: Definition, Types, Etiology and Pathogenesis](#om_m33_diabetes_types_pathogenesis) - *Oral Medicine: Systemic Diseases*
-626. [Diabetes Mellitus: Clinical, Oral and Radiographic Features and Complications](#om_m33_diabetes_oral_features) - *Oral Medicine: Systemic Diseases*
-627. [Diabetes Mellitus: Diagnosis and Medical Management](#om_m33_diabetes_diagnosis_management) - *Oral Medicine: Systemic Diseases*
-628. [Diabetes Mellitus: Dental Considerations](#om_m33_diabetes_dental_considerations) - *Oral Medicine: Systemic Diseases*
-629. [Diabetes Insipidus](#om_m33_diabetes_insipidus) - *Oral Medicine: Systemic Diseases*
-630. [Addison's Disease (Chronic Adrenal Insufficiency)](#om_m33_addisons_disease) - *Oral Medicine: Systemic Diseases*
-631. [Adrenogenital Syndrome](#om_m33_adrenogenital_syndrome) - *Oral Medicine: Systemic Diseases*
-632. [Cushing's Syndrome](#om_m33_cushings_syndrome) - *Oral Medicine: Systemic Diseases*
-633. [Acute Adrenal Insufficiency and Steroid Cover](#om_m33_adrenal_insufficiency) - *Oral Medicine: Systemic Diseases*
-634. [Hypergonadism and Hypogonadism](#om_m33_gonadal_disorders) - *Oral Medicine: Systemic Diseases*
-635. [Pregnancy: Oral Changes and Dental Management](#om_m33_pregnancy) - *Oral Medicine: Systemic Diseases*
-636. [Menopause](#om_m33_menopause) - *Oral Medicine: Systemic Diseases*
-637. [Blood: Composition, Plasma Proteins and Basic Facts](#om_m34_blood_composition) - *Oral Medicine: Systemic Diseases*
-638. [Red Blood Cells and Hemoglobin](#om_m34_rbc_hemoglobin) - *Oral Medicine: Systemic Diseases*
-639. [White Blood Cells and Platelets](#om_m34_wbc_platelets) - *Oral Medicine: Systemic Diseases*
-640. [Blood Coagulation, Clotting Factors and Blood Groups](#om_m34_coagulation_blood_groups) - *Oral Medicine: Systemic Diseases*
-641. [Anemia: Definition, Symptoms and Classifications](#om_m34_anemia_classification) - *Oral Medicine: Systemic Diseases*
-642. [Posthemorrhagic Anemia](#om_m34_posthemorrhagic_anemia) - *Oral Medicine: Systemic Diseases*
-643. [Iron Deficiency Anemia](#om_m34_iron_deficiency_anemia) - *Oral Medicine: Systemic Diseases*
-644. [Plummer-Vinson Syndrome](#om_m34_plummer_vinson) - *Oral Medicine: Systemic Diseases*
-645. [Erythroblastosis Fetalis (Hemolytic Disease of the Newborn)](#om_m34_erythroblastosis_fetalis) - *Oral Medicine: Systemic Diseases*
-646. [Sickle Cell Anemia: Pathogenesis, Clinical and Oral Features](#om_m34_sickle_cell_features) - *Oral Medicine: Systemic Diseases*
-647. [Sickle Cell Anemia: Radiographic Features, Management and Dental Considerations](#om_m34_sickle_cell_radiology) - *Oral Medicine: Systemic Diseases*
-648. [Thalassemia: Types, Clinical and Oral Features](#om_m34_thalassemia_features) - *Oral Medicine: Systemic Diseases*
-649. [Thalassemia: Radiographic Features, Diagnosis and Management](#om_m34_thalassemia_radiology) - *Oral Medicine: Systemic Diseases*
-650. [Erythropoietic Porphyria](#om_m34_erythropoietic_porphyria) - *Oral Medicine: Systemic Diseases*
-651. [Megaloblastic Anemia](#om_m34_megaloblastic_anemia) - *Oral Medicine: Systemic Diseases*
-652. [Pernicious Anemia](#om_m34_pernicious_anemia) - *Oral Medicine: Systemic Diseases*
-653. [Aplastic Anemia](#om_m34_aplastic_anemia) - *Oral Medicine: Systemic Diseases*
-654. [Fanconi's Anemia](#om_m34_fanconi_anemia) - *Oral Medicine: Systemic Diseases*
-655. [Uncommon Anemias, Hereditary Spherocytosis and Enzyme Deficiencies](#om_m34_uncommon_anemias) - *Oral Medicine: Systemic Diseases*
-656. [Dental Considerations in Anemia](#om_m34_anemia_dental_considerations) - *Oral Medicine: Systemic Diseases*
-657. [Polycythemia](#om_m34_polycythemia) - *Oral Medicine: Systemic Diseases*
-658. [White Cell Disorders: Classification and Raised Counts](#om_m34_wbc_disorders_classification) - *Oral Medicine: Systemic Diseases*
-659. [Agranulocytosis and Neutropenia](#om_m34_agranulocytosis) - *Oral Medicine: Systemic Diseases*
-660. [Cyclic Neutropenia](#om_m34_cyclic_neutropenia) - *Oral Medicine: Systemic Diseases*
-661. [Chronic Idiopathic Neutropenia and Other Variants](#om_m34_neutropenia_variants) - *Oral Medicine: Systemic Diseases*
-662. [Lazy Leukocyte Syndrome and Chediak-Higashi Syndrome](#om_m34_lazy_leukocyte_chediak) - *Oral Medicine: Systemic Diseases*
-663. [Platelet Disorders and Thrombocytopenic Purpura](#om_m34_thrombocytopenic_purpura) - *Oral Medicine: Systemic Diseases*
-664. [Von Willebrand Disease](#om_m34_von_willebrand_disease) - *Oral Medicine: Systemic Diseases*
-665. [Wiskott-Aldrich Syndrome and Familial Thrombasthenia (Glanzmann's Disease)](#om_m34_platelet_function_disorders) - *Oral Medicine: Systemic Diseases*
-666. [Onyalai and Thrombocytosis](#om_m34_onyalai_thrombocytosis) - *Oral Medicine: Systemic Diseases*
-667. [Hemophilia A and B](#om_m34_hemophilia) - *Oral Medicine: Systemic Diseases*
-668. [Dental Management of Hemophilia](#om_m34_hemophilia_dental) - *Oral Medicine: Systemic Diseases*
-669. [Parahemophilia (Factor V Deficiency) and Hypofibrinogenemia](#om_m34_factor_v_fibrinogen) - *Oral Medicine: Systemic Diseases*
-670. [Macroglobulinemia of Waldenstrom](#om_m34_macroglobulinemia) - *Oral Medicine: Systemic Diseases*
-671. [Hereditary Hemorrhagic Telangiectasia (Osler-Rendu-Weber Syndrome)](#om_m34_hereditary_hemorrhagic_telangiectasia) - *Oral Medicine: Systemic Diseases*
-672. [Rare Hemorrhagic Disorders, DIC and Anticoagulant Bleeding](#om_m34_rare_hemorrhagic_disorders) - *Oral Medicine: Systemic Diseases*
-673. [Vitamins: Definition, Classification and Causes of Deficiency](#om_m35_vitamins_overview) - *Oral Medicine: Systemic Diseases*
-674. [Thiamine (Vitamin B1)](#om_m35_thiamine_b1) - *Oral Medicine: Systemic Diseases*
-675. [Beriberi, Wernicke's Encephalopathy and Korsakoff's Psychosis](#om_m35_beriberi) - *Oral Medicine: Systemic Diseases*
-676. [Riboflavin (Vitamin B2)](#om_m35_riboflavin_b2) - *Oral Medicine: Systemic Diseases*
-677. [Niacin (Vitamin B3) and Pellagra](#om_m35_niacin_pellagra) - *Oral Medicine: Systemic Diseases*
-678. [Pantothenic Acid (Vitamin B5)](#om_m35_pantothenic_acid_b5) - *Oral Medicine: Systemic Diseases*
-679. [Pyridoxine (Vitamin B6) and Biotin (Vitamin B8)](#om_m35_pyridoxine_biotin) - *Oral Medicine: Systemic Diseases*
-680. [Folic Acid (Vitamin B9)](#om_m35_folic_acid_b9) - *Oral Medicine: Systemic Diseases*
-681. [Cyanocobalamin (Vitamin B12)](#om_m35_cyanocobalamin_b12) - *Oral Medicine: Systemic Diseases*
-682. [Choline and Inositol](#om_m35_choline_inositol) - *Oral Medicine: Systemic Diseases*
-683. [Vitamin C (Ascorbic Acid)](#om_m35_vitamin_c) - *Oral Medicine: Systemic Diseases*
-684. [Scurvy](#om_m35_scurvy) - *Oral Medicine: Systemic Diseases*
-685. [Vitamin A (Retinol) and Its Deficiency](#om_m35_vitamin_a) - *Oral Medicine: Systemic Diseases*
-686. [Hypervitaminosis A and Carotenemia](#om_m35_hypervitaminosis_a) - *Oral Medicine: Systemic Diseases*
-687. [Vitamin D: Forms, Metabolism and Functions](#om_m35_vitamin_d) - *Oral Medicine: Systemic Diseases*
-688. [Rickets (Vitamin D Deficient)](#om_m35_rickets) - *Oral Medicine: Systemic Diseases*
-689. [Vitamin D Resistant Rickets (Familial Hypophosphatemia)](#om_m35_vitamin_d_resistant_rickets) - *Oral Medicine: Systemic Diseases*
-690. [Osteomalacia (Adult Rickets)](#om_m35_osteomalacia) - *Oral Medicine: Systemic Diseases*
-691. [Vitamin E (Tocopherol)](#om_m35_vitamin_e) - *Oral Medicine: Systemic Diseases*
-692. [Vitamin K (Phylloquinone)](#om_m35_vitamin_k) - *Oral Medicine: Systemic Diseases*
-693. [Metabolism and Nutritional Disturbances: Definitions and Classification](#om_m36_metabolism_overview) - *Oral Medicine: Systemic Diseases*
-694. [Protein Energy Malnutrition: Marasmus and Kwashiorkor](#om_m36_protein_energy_malnutrition) - *Oral Medicine: Systemic Diseases*
-695. [Amyloidosis](#om_m36_amyloidosis) - *Oral Medicine: Systemic Diseases*
-696. [Porphyria](#om_m36_porphyria) - *Oral Medicine: Systemic Diseases*
-697. [Langerhans Cell Histiocytosis: Names, Variants and Clinical Features](#om_m36_lch_clinical) - *Oral Medicine: Systemic Diseases*
-698. [Langerhans Cell Histiocytosis: Radiographic Features, Diagnosis and Management](#om_m36_lch_radiology) - *Oral Medicine: Systemic Diseases*
-699. [Gaucher's Disease](#om_m36_gaucher_disease) - *Oral Medicine: Systemic Diseases*
-700. [Niemann-Pick Disease and Tay-Sachs Disease](#om_m36_niemann_pick_tay_sachs) - *Oral Medicine: Systemic Diseases*
-701. [Hurler's Syndrome](#om_m36_hurler_syndrome) - *Oral Medicine: Systemic Diseases*
-702. [Hereditary Fructose Intolerance, Lipoid Proteinosis and Hypoglycemia](#om_m36_fructose_intolerance_hypoglycemia) - *Oral Medicine: Systemic Diseases*
-703. [Acrodermatitis Enteropathica (Zinc Deficiency)](#om_m36_acrodermatitis_enteropathica) - *Oral Medicine: Systemic Diseases*
-704. [Phosphorus and Hypophosphatasia](#om_m36_hypophosphatasia) - *Oral Medicine: Systemic Diseases*
-705. [Calcium and Magnesium](#om_m36_calcium_magnesium) - *Oral Medicine: Systemic Diseases*
-706. [Sodium and Potassium](#om_m36_sodium_potassium) - *Oral Medicine: Systemic Diseases*
-707. [Malabsorption Syndrome (Sprue, Celiac Disease)](#om_m36_malabsorption_syndrome) - *Oral Medicine: Systemic Diseases*
-708. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-709. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-710. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-711. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-712. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-713. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-714. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-715. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-716. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-717. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-718. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-719. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-720. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-721. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-722. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-723. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-724. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-725. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-726. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-727. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-728. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-729. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-730. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-731. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-732. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-733. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-734. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-735. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-736. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-737. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-738. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-739. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-740. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-741. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-742. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-743. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-744. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-745. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-746. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-747. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-748. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-749. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-750. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-751. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-752. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-753. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-754. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-755. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-756. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+102. [Developmental Disturbances of the Face and Jaws: Terms, Inheritance and Classification](#om_m07_genetics) - *Oral Medicine: Developmental Disorders*
+103. [Agnathia and Agenesis of the Jaws](#om_m07_agnathia) - *Oral Medicine: Developmental Disorders*
+104. [Micrognathia](#om_m07_micrognathia) - *Oral Medicine: Developmental Disorders*
+105. [Macrognathia](#om_m07_macrognathia) - *Oral Medicine: Developmental Disorders*
+106. [Facial Clefts (Oral Fissures): Origin, Features and Radiology](#om_m07_facial_clefts) - *Oral Medicine: Developmental Disorders*
+107. [Facial Hemihypertrophy (Hemihyperplasia, Friedreich's Disease)](#om_m07_hemihypertrophy) - *Oral Medicine: Developmental Disorders*
+108. [Facial Hemiatrophy (Parry-Romberg Syndrome)](#om_m07_hemiatrophy) - *Oral Medicine: Developmental Disorders*
+109. [Hemifacial Microsomia and Goldenhar Syndrome](#om_m07_hemifacial_microsomia) - *Oral Medicine: Developmental Disorders*
+110. [Hemi-maxillofacial Dysplasia (Segmental Odontomaxillary Dysplasia)](#om_m07_hemimaxillofacial_dysplasia) - *Oral Medicine: Developmental Disorders*
+111. [Cleidocranial Dysplasia (Marie and Sainton Disease)](#om_m07_cleidocranial) - *Oral Medicine: Developmental Disorders*
+112. [Craniofacial Dysostosis (Crouzon Syndrome)](#om_m07_crouzon) - *Oral Medicine: Developmental Disorders*
+113. [Apert Syndrome (Acrocephalosyndactyly)](#om_m07_apert) - *Oral Medicine: Developmental Disorders*
+114. [Mandibulofacial Dysostosis (Treacher Collins Syndrome)](#om_m07_treacher_collins) - *Oral Medicine: Developmental Disorders*
+115. [Hyperplasia of the Maxillary Tuberosity and of the Coronoid Process](#om_m07_tuberosity_coronoid) - *Oral Medicine: Developmental Disorders*
+116. [Focal Osteoporotic Bone Marrow Defect](#om_m07_marrow_defect) - *Oral Medicine: Developmental Disorders*
+117. [Chondroectodermal Dysplasia (Ellis-van Creveld Syndrome)](#om_m07_ellis_van_creveld) - *Oral Medicine: Developmental Disorders*
+118. [Arhinencephaly](#om_m07_arhinencephaly) - *Oral Medicine: Developmental Disorders*
+119. [Phlebectasia (Venous Ectasia)](#om_m07_phlebectasia) - *Oral Medicine: Developmental Disorders*
+120. [Ectodermal Dysplasia: Hypohidrotic Type, Diagnosis and Rehabilitation](#om_m07_ectodermal_dysplasia) - *Oral Medicine: Developmental Disorders*
+121. [Gardner's Syndrome: Familial Multiple Polyposis](#om_m07_gardner) - *Oral Medicine: Developmental Disorders*
+122. [Turner Syndrome (XO Syndrome)](#om_m07_turner_syndrome) - *Oral Medicine: Developmental Disorders*
+123. [Kallmann Syndrome](#om_m07_kallmann) - *Oral Medicine: Developmental Disorders*
+124. [Johanson-Blizzard Syndrome](#om_m07_johanson_blizzard) - *Oral Medicine: Developmental Disorders*
+125. [Hallermann-Streiff Syndrome](#om_m07_hallermann_streiff) - *Oral Medicine: Developmental Disorders*
+126. [Russell-Silver Syndrome](#om_m07_russell_silver) - *Oral Medicine: Developmental Disorders*
+127. [Distal Arthrogryposis Syndrome](#om_m07_distal_arthrogryposis) - *Oral Medicine: Developmental Disorders*
+128. [Lingual Mandibular Bone Depression: Three Variants (Stafne Bone Cavity)](#om_m07_lingual_depression) - *Oral Medicine: Developmental Disorders*
+129. [White Lesions of the Oral Mucosa: Classification and Normal Variations (Leukoedema, Fordyce's Granules, Linea Alba)](#om_m08_normal_variations_white_lesions) - *Oral Medicine: Mucosal Lesions*
+130. [Chronic Cheek and Lip Biting and Oral Burns: Thermal, Electrical and Chemical Burns](#om_m08_cheek_biting_burns) - *Oral Medicine: Mucosal Lesions*
+131. [Radiation Mucositis and Uremic Stomatitis](#om_m08_radiation_mucositis_uremic_stomatitis) - *Oral Medicine: Mucosal Lesions*
+132. [Oral Candidiasis: Definition, Classifications, Causative Organisms and Predisposing Factors](#om_m08_candidiasis_classification_etiology) - *Oral Medicine: Mucosal Lesions*
+133. [Clinical Forms of Oral Candidiasis: Thrush, Acute Atrophic, Chronic Hyperplastic, Id Reaction and Denture Stomatitis](#om_m08_candidiasis_clinical_forms) - *Oral Medicine: Mucosal Lesions*
+134. [Management of Oral Candidiasis; Chronic Mucocutaneous, Systemic and Extraoral Candidiasis](#om_m08_candidiasis_management_extraoral) - *Oral Medicine: Mucosal Lesions*
+135. [Keratotic White Lesions with No Definite Precancerous Potential: Traumatic Keratosis, Psoriasis and Focal Epithelial Hyperplasia](#om_m08_keratotic_lesions_no_precancer) - *Oral Medicine: Mucosal Lesions*
+136. [Oral Genodermatoses: White Sponge Nevus, Hereditary Benign Intraepithelial Dyskeratosis, Pachyonychia Congenita, Porokeratosis, Keratosis Follicularis, Warty Dyskeratoma, Pseudoxanthoma Elasticum and Hyalinosis Cutis et Mucosa Oris](#om_m08_oral_genodermatoses) - *Oral Medicine: Mucosal Lesions*
+137. [Concept of Precancer; Leukoplakia: Definition, Classification and Etiopathogenesis](#om_m09_precancer_leukoplakia_etiology) - *Oral Medicine: Mucosal Lesions*
+138. [Leukoplakia: Clinical Features, Clinical Types, Staging, Diagnosis and Malignant Potential](#om_m09_leukoplakia_clinical_staging) - *Oral Medicine: Mucosal Lesions*
+139. [Leukoplakia: Differential Diagnosis and Management (Medical, Surgical, Cryosurgery, Laser)](#om_m09_leukoplakia_dd_management) - *Oral Medicine: Mucosal Lesions*
+140. [Erythroplakia, Carcinoma In Situ and Actinic Keratosis](#om_m09_erythroplakia_cis_actinic) - *Oral Medicine: Mucosal Lesions*
+141. [Oral Lesions Associated with Tobacco: Stomatitis Nicotina, Snuff Dipper Lesion and Cigarette Smoker's Lip Lesion](#om_m09_tobacco_associated_lesions) - *Oral Medicine: Mucosal Lesions*
+142. [Lichen Planus: Etiology, Types and Clinical Features (Skin and Oral)](#om_m09_lichen_planus_etiology_clinical) - *Oral Medicine: Mucosal Lesions*
+143. [Lichen Planus: Diagnosis, Differential Diagnosis and Management; Erosive Lichen Planus](#om_m09_lichen_planus_diagnosis_management) - *Oral Medicine: Mucosal Lesions*
+144. [Graft-versus-Host Disease and Lichenoid Reaction](#om_m09_gvhd_lichenoid_reaction) - *Oral Medicine: Mucosal Lesions*
+145. [Oral Submucous Fibrosis: Definition, Etiopathogenesis, Clinical Features, Staging, Grading and Malignant Potential](#om_m09_oral_submucous_fibrosis_clinical) - *Oral Medicine: Mucosal Lesions*
+146. [Oral Submucous Fibrosis: Management (Habit, Medical, Surgical, Laser, Physiotherapy)](#om_m09_oral_submucous_fibrosis_management) - *Oral Medicine: Mucosal Lesions*
+147. [Dyskeratosis Congenita and Lupus Erythematosus (Discoid and Systemic)](#om_m09_dyskeratosis_congenita_lupus) - *Oral Medicine: Mucosal Lesions*
+148. [Cysts of the Orofacial Region: Definitions and General Diagnostic Features](#om_m10_definitions_general_features) - *Oral Medicine: Cysts and Tumors*
+149. [Theories of Cyst Enlargement and Classification of Cysts](#om_m10_enlargement_classification) - *Oral Medicine: Cysts and Tumors*
+150. [Primordial Cyst and Odontogenic Keratocyst](#om_m10_primordial_keratocyst) - *Oral Medicine: Cysts and Tumors*
+151. [Jaw Cyst-Basal Cell Nevus-Bifid Rib Syndrome (Gorlin-Goltz Syndrome)](#om_m10_gorlin_goltz_syndrome) - *Oral Medicine: Cysts and Tumors*
+152. [Dentigerous Cyst (Follicular or Pericoronal Cyst)](#om_m10_dentigerous_cyst) - *Oral Medicine: Cysts and Tumors*
+153. [Eruption Cyst, Palatal Cyst of Newborn and Dental Lamina Cyst](#om_m10_eruption_newborn_cysts) - *Oral Medicine: Cysts and Tumors*
+154. [Lateral Periodontal Cyst, Botryoid Odontogenic Cyst and Gingival Cyst of Adult](#om_m10_lateral_periodontal_gingival) - *Oral Medicine: Cysts and Tumors*
+155. [Calcifying Epithelial Odontogenic Cyst, Glandular Odontogenic Cyst and Adenomatoid Odontogenic Cyst](#om_m10_ceoc_glandular_adenomatoid) - *Oral Medicine: Cysts and Tumors*
+156. [Radicular Cyst (Apical Periodontal Cyst)](#om_m10_radicular_cyst) - *Oral Medicine: Cysts and Tumors*
+157. [Residual, Paradental and Buccal Bifurcation Cysts; Suppurating and Healing Cysts](#om_m10_residual_paradental_buccal) - *Oral Medicine: Cysts and Tumors*
+158. [Nasopalatine Duct Cyst, Median Palatine, Anterior Alveolar and Median Mandibular Cysts](#om_m10_nasopalatine_median_cysts) - *Oral Medicine: Cysts and Tumors*
+159. [Globulomaxillary Cyst and Nasolabial (Klestadt's) Cyst](#om_m10_globulomaxillary_nasolabial) - *Oral Medicine: Cysts and Tumors*
+160. [Simple (Traumatic) Bone Cyst and Aneurysmal Bone Cyst](#om_m10_simple_aneurysmal_bone_cyst) - *Oral Medicine: Cysts and Tumors*
+161. [Epidermoid Cyst and Dermoid Cyst](#om_m10_epidermoid_dermoid_cysts) - *Oral Medicine: Cysts and Tumors*
+162. [Lymphoepithelial, Thyroglossal and Other Soft Tissue Cysts of the Mouth and Neck](#om_m10_neck_soft_tissue_cysts) - *Oral Medicine: Cysts and Tumors*
+163. [Parasitic Cysts: Hydatid Cyst and Cysticercosis Cellulosae](#om_m10_parasitic_cysts) - *Oral Medicine: Cysts and Tumors*
+164. [Treatment of Cysts: Conservative Regression, Marsupialization and Enucleation](#om_m10_treatment_of_cysts) - *Oral Medicine: Cysts and Tumors*
+165. [Benign Tumors of the Jaws: Definitions, General Features and Classification of Odontogenic Tumors](#om_m11_general_classification) - *Oral Medicine: Cysts and Tumors*
+166. [Ameloblastoma](#om_m11_ameloblastoma) - *Oral Medicine: Cysts and Tumors*
+167. [Types of Ameloblastoma: Peripheral, Mural, Unicystic, Desmoplastic, Pituitary and Long Bone](#om_m11_types_of_ameloblastoma) - *Oral Medicine: Cysts and Tumors*
+168. [Calcifying Epithelial Odontogenic Tumor (Pindborg's Tumor)](#om_m11_ceot_pindborg) - *Oral Medicine: Cysts and Tumors*
+169. [Adenomatoid Odontogenic Tumor and Squamous Odontogenic Tumor](#om_m11_aot_squamous) - *Oral Medicine: Cysts and Tumors*
+170. [Ameloblastic Fibroma, Ameloblastic Fibro-odontoma and Ameloblastic Odontoma](#om_m11_ameloblastic_mixed_tumors) - *Oral Medicine: Cysts and Tumors*
+171. [Odontoma: Complex, Compound and Cystic Odontome](#om_m11_odontoma) - *Oral Medicine: Cysts and Tumors*
+172. [Enameloma (Enamel Pearl) and Dentinoma](#om_m11_enameloma_dentinoma) - *Oral Medicine: Cysts and Tumors*
+173. [Odontogenic Myxoma](#om_m11_odontogenic_myxoma) - *Oral Medicine: Cysts and Tumors*
+174. [Central and Peripheral Odontogenic Fibroma, Granular Cell Odontogenic Tumor](#om_m11_odontogenic_fibromas) - *Oral Medicine: Cysts and Tumors*
+175. [Keratocystic Odontogenic Tumor (Odontogenic Keratocyst)](#om_m11_keratocystic_odontogenic_tumor) - *Oral Medicine: Cysts and Tumors*
+176. [Periapical Cemental Dysplasia (Cementoma) and Florid Osseous Dysplasia](#om_m11_cemental_dysplasia) - *Oral Medicine: Cysts and Tumors*
+177. [Benign Cementoblastoma and Cemento-ossifying Fibroma](#om_m11_cementoblastoma_ossifying_fibroma) - *Oral Medicine: Cysts and Tumors*
+178. [Malignant Ameloblastoma, Odontogenic Sarcomas and Clear Cell Odontogenic Carcinoma](#om_m11_malignant_ameloblastoma_sarcomas) - *Oral Medicine: Cysts and Tumors*
+179. [Primary Intraosseous Carcinoma and Malignant Change in Odontogenic Cyst](#om_m11_primary_intraosseous_carcinoma) - *Oral Medicine: Cysts and Tumors*
+180. [Benign Tumors of the Orofacial Region: Characteristics and Classification](#om_m12_characteristics_classification) - *Oral Medicine: Cysts and Tumors*
+181. [Papilloma, Verruciform Xanthoma and Keratoacanthoma](#om_m12_papilloma_keratoacanthoma) - *Oral Medicine: Cysts and Tumors*
+182. [Benign Melanocytic Nevus (Pigmented Mole)](#om_m12_melanocytic_nevus) - *Oral Medicine: Cysts and Tumors*
+183. [Fibroma, Fibrous Hyperplasia (Epulis Fissuratum), Fibrous Epulis and Giant Cell Fibroma](#om_m12_fibroma_epulis) - *Oral Medicine: Cysts and Tumors*
+184. [Desmoplastic Fibroma, Fibrous Histiocytoma, Myofibroma, Focal Mucinosis, Myxofibroma and Myxoma](#om_m12_desmoplastic_other_fibrous) - *Oral Medicine: Cysts and Tumors*
+185. [Chondroma, Chondroblastoma, Chondromyxoid Fibroma and Osteochondroma](#om_m12_cartilage_tumors) - *Oral Medicine: Cysts and Tumors*
+186. [Lipoma](#om_m12_lipoma) - *Oral Medicine: Cysts and Tumors*
+187. [Osteoma and Gardner's Syndrome](#om_m12_osteoma_gardner) - *Oral Medicine: Cysts and Tumors*
+188. [Osteoid Osteoma and Osteoblastoma](#om_m12_osteoid_osteoma_osteoblastoma) - *Oral Medicine: Cysts and Tumors*
+189. [Torus Palatinus, Torus Mandibularis, Exostosis and Enostosis](#om_m12_tori_exostosis_enostosis) - *Oral Medicine: Cysts and Tumors*
+190. [Hemangioma: Types, Radiology and Management](#om_m12_hemangioma) - *Oral Medicine: Cysts and Tumors*
+191. [Sturge-Weber Syndrome and Hereditary Hemorrhagic Telangiectasia](#om_m12_sturge_weber_telangiectasia) - *Oral Medicine: Cysts and Tumors*
+192. [Lymphangioma and Arteriovenous Fistula](#om_m12_lymphangioma_av_fistula) - *Oral Medicine: Cysts and Tumors*
+193. [Glomus Tumor, Hemangiopericytoma, Nasopharyngeal Angiofibroma and Olfactory Neuroblastoma](#om_m12_glomus_angiofibroma_neuroblastoma) - *Oral Medicine: Cysts and Tumors*
+194. [Neurofibroma and Neurofibromatosis](#om_m12_neurofibroma_neurofibromatosis) - *Oral Medicine: Cysts and Tumors*
+195. [Schwannoma, Traumatic Neuroma, Palisaded Neuroma, Ganglioneuroma and Melanotic Neuroectodermal Tumor](#om_m12_schwannoma_neuroma_mnti) - *Oral Medicine: Cysts and Tumors*
+196. [Leiomyoma, Rhabdomyoma, Granular Cell Tumor and Teratoma](#om_m12_muscle_granular_teratoma) - *Oral Medicine: Cysts and Tumors*
+197. [Giant Cell Tumor, Central and Peripheral Giant Cell Granuloma](#om_m12_giant_cell_lesions) - *Oral Medicine: Cysts and Tumors*
+198. [Pyogenic Granuloma, Pregnancy Tumor, Parulis, Papillary Hyperplasia, Epulis Granulomatosa and Nodular Fasciitis](#om_m12_inflammatory_hyperplasias) - *Oral Medicine: Cysts and Tumors*
+199. [Malignant Tumors of the Orofacial Region: Characteristics, Classification and General Imaging](#om_m13_characteristics_classification) - *Oral Medicine: Cysts and Tumors*
+200. [Etiology and Risk Factors for Oral Cancer](#om_m13_etiology_risk_factors) - *Oral Medicine: Cysts and Tumors*
+201. [Oral Squamous Cell Carcinoma: Clinical Features by Site](#om_m13_oscc_clinical) - *Oral Medicine: Cysts and Tumors*
+202. [Oral Squamous Cell Carcinoma: Radiology, Differential Diagnosis and Management](#om_m13_oscc_radiology_management) - *Oral Medicine: Cysts and Tumors*
+203. [Diagnostic Aids in Early Detection of Oral Cancer](#om_m13_early_detection_aids) - *Oral Medicine: Cysts and Tumors*
+204. [Malignant Odontogenic and Central Carcinomas of the Jaws](#om_m13_odontogenic_central_carcinomas) - *Oral Medicine: Cysts and Tumors*
+205. [Metastatic Carcinoma of the Jaws](#om_m13_metastatic_carcinoma) - *Oral Medicine: Cysts and Tumors*
+206. [Basal Cell Carcinoma (Rodent Ulcer)](#om_m13_basal_cell_carcinoma) - *Oral Medicine: Cysts and Tumors*
+207. [Malignant Melanoma](#om_m13_malignant_melanoma) - *Oral Medicine: Cysts and Tumors*
+208. [Verrucous Carcinoma and Spindle Cell Carcinoma](#om_m13_verrucous_spindle_carcinoma) - *Oral Medicine: Cysts and Tumors*
+209. [Adenoid Squamous, Transitional Cell, Nasopharyngeal and Multicentric Carcinoma](#om_m13_adenoid_transitional_nasopharyngeal) - *Oral Medicine: Cysts and Tumors*
+210. [Fibrosarcoma, Malignant Fibrous Histiocytoma, Synovial Sarcoma and Liposarcoma](#om_m13_fibrosarcoma_soft_tissue) - *Oral Medicine: Cysts and Tumors*
+211. [Chondrosarcoma and Mesenchymal Chondrosarcoma](#om_m13_chondrosarcoma) - *Oral Medicine: Cysts and Tumors*
+212. [Osteosarcoma (Osteogenic Sarcoma)](#om_m13_osteosarcoma) - *Oral Medicine: Cysts and Tumors*
+213. [Ewing's Sarcoma](#om_m13_ewings_sarcoma) - *Oral Medicine: Cysts and Tumors*
+214. [Vascular and Neural Malignancies](#om_m13_vascular_neural_malignancies) - *Oral Medicine: Cysts and Tumors*
+215. [Leiomyosarcoma, Rhabdomyosarcoma and Alveolar Soft Part Sarcoma](#om_m13_muscle_alveolar_sarcomas) - *Oral Medicine: Cysts and Tumors*
+216. [Hodgkin's Lymphoma](#om_m13_hodgkins_lymphoma) - *Oral Medicine: Cysts and Tumors*
+217. [Non-Hodgkin's Lymphoma, Primary Lymphoma of Bone and Mycosis Fungoides](#om_m13_non_hodgkins_mycosis) - *Oral Medicine: Cysts and Tumors*
+218. [Burkitt's Lymphoma (African Jaw Lymphoma)](#om_m13_burkitts_lymphoma) - *Oral Medicine: Cysts and Tumors*
+219. [Leukemia: Classification, Etiology and Acute Leukemia](#om_m13_leukemia_acute) - *Oral Medicine: Cysts and Tumors*
+220. [Chronic Leukemia, Radiographic Features and Dental Care in Leukemia](#om_m13_chronic_leukemia_dental) - *Oral Medicine: Cysts and Tumors*
+221. [Multiple Myeloma, Solitary Myeloma and Plasmacytoma](#om_m13_multiple_myeloma_plasmacytoma) - *Oral Medicine: Cysts and Tumors*
+222. [Radiotherapy of Oral Cancer I: Beams, Teletherapy, Brachytherapy and Isotopes](#om_m13_radiotherapy_equipment) - *Oral Medicine: Cysts and Tumors*
+223. [Radiotherapy of Oral Cancer II: Planning, Dose Strategy and Complications](#om_m13_radiotherapy_planning) - *Oral Medicine: Cysts and Tumors*
+224. [Surgery, Reconstruction and Newer Therapies for Oral Cancer](#om_m13_surgery_new_therapies) - *Oral Medicine: Cysts and Tumors*
+225. [Oral Ulcers: Definitions and Classification of Vesicular, Bullous and Erosive Lesions](#om_m14_ulcer_definitions_classification) - *Oral Medicine: Mucosal Lesions*
+226. [Ulcers Associated with Trauma: Traumatic Ulcer, Anesthetic Necrosis and Oral Trauma from Sexual Practice](#om_m14_traumatic_ulcers) - *Oral Medicine: Mucosal Lesions*
+227. [Aphthous Stomatitis: Definition, Etiology, Classification and Clinical Features](#om_m14_aphthous_stomatitis_clinical) - *Oral Medicine: Mucosal Lesions*
+228. [Aphthous Stomatitis: Diagnosis, Differential Diagnosis and Management; Behcet's Disease](#om_m14_aphthous_management_behcet) - *Oral Medicine: Mucosal Lesions*
+229. [Ulcers Associated with Allergic Reactions: Drug Allergy, Contact Allergy and Angioedema](#om_m14_allergic_ulcers_angioedema) - *Oral Medicine: Mucosal Lesions*
+230. [Erythema Multiforme: Etiology, Types, Clinical Features, Differential Diagnosis and Management](#om_m14_erythema_multiforme) - *Oral Medicine: Mucosal Lesions*
+231. [Stevens-Johnson Syndrome (SJS) and Toxic Epidermal Necrolysis (TEN, Lyell's Disease)](#om_m14_sjs_ten) - *Oral Medicine: Mucosal Lesions*
+232. [Pemphigus Vulgaris: Epidemiology, Pathogenesis, Clinical Features, Histopathology and Diagnosis](#om_m14_pemphigus_vulgaris) - *Oral Medicine: Mucosal Lesions*
+233. [Variants of Pemphigus (Vegetans, Erythematosus, Foliaceous, Paraneoplastic, IgA, Drug-induced) and Familial Benign Chronic Pemphigus](#om_m14_pemphigus_variants) - *Oral Medicine: Mucosal Lesions*
+234. [Pemphigus: Differential Diagnosis and Management](#om_m14_pemphigus_dd_management) - *Oral Medicine: Mucosal Lesions*
+235. [Bullous Pemphigoid and Benign Mucous Membrane (Cicatricial) Pemphigoid](#om_m14_pemphigoid) - *Oral Medicine: Mucosal Lesions*
+236. [Dermatitis Herpetiformis (Duhring-Brocq Disease) and Linear IgA Disease](#om_m14_dermatitis_herpetiformis_liga) - *Oral Medicine: Mucosal Lesions*
+237. [Epidermolysis Bullosa and Angina Bullosa Hemorrhagica](#om_m14_epidermolysis_bullosa_abh) - *Oral Medicine: Mucosal Lesions*
+238. [Orofacial Pain: Definitions, Types and Nature of Pain](#om_m15_definitions_types) - *Oral Medicine: Pain and Infections*
+239. [Neurophysiology of Pain: Nerve Structure, Sensory Receptors and Pain Conduction](#om_m15_neurophysiology) - *Oral Medicine: Pain and Infections*
+240. [Theories of Pain and Measurement of Pain Intensity](#om_m15_theories_measurement) - *Oral Medicine: Pain and Infections*
+241. [Classification of Orofacial Pain; Acute and Chronic Pain](#om_m15_classification_acute_chronic) - *Oral Medicine: Pain and Infections*
+242. [Superficial Pain, Deep Pain and Pains of Dental Origin](#om_m15_superficial_deep_dental) - *Oral Medicine: Pain and Infections*
+243. [Musculoskeletal Pain and Temporomandibular Joint Pain](#om_m15_musculoskeletal_tmj) - *Oral Medicine: Pain and Infections*
+244. [Vascular Pain: Migraine and Cluster Headache](#om_m15_vascular_migraine_cluster) - *Oral Medicine: Pain and Infections*
+245. [Temporal Arteritis, Tension Headache, Chronic Paroxysmal Hemicrania and Carotidynia](#om_m15_arteritis_tension_cph) - *Oral Medicine: Pain and Infections*
+246. [Atypical Facial Pain and Psychogenic Pain](#om_m15_atypical_psychogenic) - *Oral Medicine: Pain and Infections*
+247. [Trigeminal Neuralgia (Tic Douloureux)](#om_m15_trigeminal_neuralgia) - *Oral Medicine: Pain and Infections*
+248. [Glossopharyngeal, Geniculate and Occipital Neuralgia](#om_m15_glossopharyngeal_geniculate) - *Oral Medicine: Pain and Infections*
+249. [Eagle's Syndrome and Other Causes of Symptomatic Neuralgia](#om_m15_eagle_symptomatic) - *Oral Medicine: Pain and Infections*
+250. [Burning Mouth Syndrome](#om_m15_burning_mouth) - *Oral Medicine: Pain and Infections*
+251. [Therapeutic Modalities of Orofacial Pain Control](#om_m15_therapeutic_modalities) - *Oral Medicine: Pain and Infections*
+252. [Infection: Host Defense Mechanism, Microbial Factors and Oral Microflora](#om_m16_host_defense) - *Oral Medicine: Pain and Infections*
+253. [Anatomic Considerations and Spread of Odontogenic Infection](#om_m16_spread_anatomy) - *Oral Medicine: Pain and Infections*
+254. [Diagnosis, Pathophysiology and Principles of Management of Odontogenic Infection](#om_m16_diagnosis_principles) - *Oral Medicine: Pain and Infections*
+255. [Sequelae of Pulpitis and Imaging of Jaw Infection](#om_m16_sequelae_imaging) - *Oral Medicine: Pain and Infections*
+256. [Acute and Chronic Apical Periodontitis; Phoenix Abscess](#om_m16_apical_periodontitis) - *Oral Medicine: Pain and Infections*
+257. [Periapical (Dentoalveolar) Abscess: Acute and Chronic](#om_m16_periapical_abscess) - *Oral Medicine: Pain and Infections*
+258. [Periapical Granuloma](#om_m16_granuloma) - *Oral Medicine: Pain and Infections*
+259. [Periapical Scar and Periapical (Radicular) Cyst as Sequelae of Pulp Death](#om_m16_scar_periapical_cyst) - *Oral Medicine: Pain and Infections*
+260. [Pericoronal Abscess (Pericoronitis) and Folliculitis](#om_m16_pericoronitis) - *Oral Medicine: Pain and Infections*
+261. [Superficial Abscess and Cellulitis (Phlegmon)](#om_m16_cellulitis) - *Oral Medicine: Pain and Infections*
+262. [Ludwig's Angina](#om_m16_ludwigs_angina) - *Oral Medicine: Pain and Infections*
+263. [Impetigo and Erysipelas](#om_m16_impetigo_erysipelas) - *Oral Medicine: Pain and Infections*
+264. [Pyostomatitis Vegetans](#om_m16_pyostomatitis) - *Oral Medicine: Pain and Infections*
+265. [Chronic Hyperplastic Pulpitis (Pulp Polyp) and Necrosis of Pulp](#om_m16_pulp_polyp_necrosis) - *Oral Medicine: Pain and Infections*
+266. [Pulp Calcifications (Denticles and Diffuse Calcification)](#om_m16_pulp_calcifications) - *Oral Medicine: Pain and Infections*
+267. [Osteomyelitis: Definition, Etiology, Pathogenesis, Microbiology and Classification](#om_m16_osteomyelitis_pathogenesis) - *Oral Medicine: Pain and Infections*
+268. [Osteomyelitis: Clinical Features, Radiographic Features and Differential Diagnosis](#om_m16_osteomyelitis_clinical) - *Oral Medicine: Pain and Infections*
+269. [Management of Osteomyelitis and Hyperbaric Oxygen Therapy](#om_m16_osteomyelitis_management) - *Oral Medicine: Pain and Infections*
+270. [Condensing Osteitis, Diffuse Sclerosing Osteomyelitis and Osteosclerosis](#om_m16_sclerosing_osteomyelitis) - *Oral Medicine: Pain and Infections*
+271. [Garre's Osteomyelitis (Proliferative Periostitis) and Infantile Osteomyelitis](#om_m16_garre_infantile) - *Oral Medicine: Pain and Infections*
+272. [Specific and Radiation Osteomyelitis, Chronic Tendoperiostitis and SAPHO Syndrome](#om_m16_specific_osteomyelitis) - *Oral Medicine: Pain and Infections*
+273. [Fascial Space Infections I: Classification; Canine, Buccal, Parotid and Infratemporal Spaces](#om_m16_spaces_maxillary) - *Oral Medicine: Pain and Infections*
+274. [Fascial Space Infections II: Body of Mandible, Submental, Submandibular and Sublingual Spaces](#om_m16_spaces_mandibular) - *Oral Medicine: Pain and Infections*
+275. [Fascial Space Infections III: Submasseteric, Temporal, Pterygomandibular and Pharyngeal Spaces](#om_m16_spaces_masticator_pharyngeal) - *Oral Medicine: Pain and Infections*
+276. [Management of Fascial Space Infection: Incision and Drainage](#om_m16_space_management) - *Oral Medicine: Pain and Infections*
+277. [Bacterial Meningitis, Brain Abscess, Cavernous Sinus Thrombosis and Infection of Orbit](#om_m16_intracranial_orbit) - *Oral Medicine: Pain and Infections*
+278. [Mediastinitis, Septicemia, Septic Shock and Necrotizing Fasciitis](#om_m16_mediastinitis_septicemia_nf) - *Oral Medicine: Pain and Infections*
+279. [Focal Infection and Oral Foci of Infection](#om_m16_focal_infection) - *Oral Medicine: Pain and Infections*
+280. [Pits, Fistulae and Draining Sinuses of the Oral Cavity](#om_m16_pits_fistulae) - *Oral Medicine: Pain and Infections*
+281. [Oral Pigmentation: Pigments, Melanin, Terminology and Classification](#om_m17_definitions_classification) - *Oral Medicine: Mucosal Lesions*
+282. [Blue and Purple Vascular Lesions: Hemangioma, Varix, Thrombus and Telangiectasia](#om_m17_vascular_lesions) - *Oral Medicine: Mucosal Lesions*
+283. [Kaposi's Sarcoma: Types, Oral Manifestations and Management](#om_m17_kaposi_sarcoma) - *Oral Medicine: Mucosal Lesions*
+284. [Blue Nevus and Pigmented Nevus](#om_m17_nevi) - *Oral Medicine: Mucosal Lesions*
+285. [Melanotic Macule, Melanoacanthoma and Melanoplakia](#om_m17_macule_melanoacanthoma) - *Oral Medicine: Mucosal Lesions*
+286. [Smoker's Melanosis](#om_m17_smokers_melanosis) - *Oral Medicine: Mucosal Lesions*
+287. [Melanoma of the Oral Mucosa](#om_m17_melanoma) - *Oral Medicine: Mucosal Lesions*
+288. [Drug-induced, Physiologic, Postinflammatory and HIV Pigmentation](#om_m17_drug_physiologic) - *Oral Medicine: Mucosal Lesions*
+289. [Addison's Disease: Oral Pigmentation of Adrenal Insufficiency](#om_m17_addisons_disease) - *Oral Medicine: Mucosal Lesions*
+290. [Peutz-Jegher's Syndrome](#om_m17_peutz_jegher) - *Oral Medicine: Mucosal Lesions*
+291. [Neurofibromatosis, Albright's Syndrome and Hormonal Pigmentation](#om_m17_neurofibromatosis_albright) - *Oral Medicine: Mucosal Lesions*
+292. [Brown Heme Associated Lesions: Petechiae, Ecchymosis and Hematoma](#om_m17_ecchymosis_hematoma) - *Oral Medicine: Mucosal Lesions*
+293. [Hemochromatosis, Carotenemia, Jaundice and Cyanosis](#om_m17_hemochromatosis) - *Oral Medicine: Mucosal Lesions*
+294. [Exogenous Pigmentation: Graphite and Amalgam Tattoo](#om_m17_amalgam_tattoo) - *Oral Medicine: Mucosal Lesions*
+295. [Bismuthism and Plumbism](#om_m17_bismuth_lead) - *Oral Medicine: Mucosal Lesions*
+296. [Mercurialism: Pink Disease or Acrodynia](#om_m17_mercurialism) - *Oral Medicine: Mucosal Lesions*
+297. [Argyria, Arsenism, Gold, Copper, Chromium and Zinc Pigmentation](#om_m17_silver_arsenic_gold) - *Oral Medicine: Mucosal Lesions*
+298. [Hypopigmentation and Clinical Evaluation of a Pigmented Lesion](#om_m17_hypopigmentation_evaluation) - *Oral Medicine: Mucosal Lesions*
+299. [Dental Caries: Definition, Etiology and Pathogenesis](#om_m18_definition_pathogenesis) - *Oral Medicine: Teeth and Periodontium*
+300. [Theories of Cariogenesis](#om_m18_theories) - *Oral Medicine: Teeth and Periodontium*
+301. [Secondary Factors in Dental Caries and Classification](#om_m18_classification) - *Oral Medicine: Teeth and Periodontium*
+302. [Clinical Diagnosis of Caries: Visual, Tactile, Tooth Separation, FOTI and DIFOTI](#om_m18_clinical_diagnosis) - *Oral Medicine: Teeth and Periodontium*
+303. [Other Diagnostic Aids for Caries: Electrical, Fluorescence, Dyes, Ultrasound and Newer Methods](#om_m18_other_aids) - *Oral Medicine: Teeth and Periodontium*
+304. [Radiographic Diagnosis of Caries: Projections, Xeroradiography and Limitations](#om_m18_radiographic_methods) - *Oral Medicine: Teeth and Periodontium*
+305. [Interproximal Caries: Clinical and Radiographic Stages](#om_m18_interproximal) - *Oral Medicine: Teeth and Periodontium*
+306. [Pit and Fissure Caries and Buccal, Lingual and Cervical Caries](#om_m18_occlusal_cervical) - *Oral Medicine: Teeth and Periodontium*
+307. [Root Caries, Recurrent Caries and the Radiopaque Zone Beneath Amalgam](#om_m18_root_recurrent) - *Oral Medicine: Teeth and Periodontium*
+308. [Nursing Bottle Caries, Radiation Caries and Rampant Caries](#om_m18_nursing_radiation_rampant) - *Oral Medicine: Teeth and Periodontium*
+309. [Arrested, Pre-eruptive, Linear Enamel, Acute and Chronic Caries](#om_m18_arrested_other) - *Oral Medicine: Teeth and Periodontium*
+310. [Radiographic Differential Diagnosis of Caries and Cervical Burnout](#om_m18_radiographic_dd_burnout) - *Oral Medicine: Teeth and Periodontium*
+311. [Control of Dental Caries: Nutritional, Mechanical and Chemical Measures](#om_m18_control) - *Oral Medicine: Teeth and Periodontium*
+312. [Development, Surface Anatomy and Papillae of the Tongue](#om_m19_development_anatomy) - *Oral Medicine: Tongue, Lip and TMJ*
+313. [Muscles, Blood Supply, Nerves and Lymphatics of the Tongue](#om_m19_muscles_supply) - *Oral Medicine: Tongue, Lip and TMJ*
+314. [Functions and Specialized Examination of the Tongue](#om_m19_functions_examination) - *Oral Medicine: Tongue, Lip and TMJ*
+315. [Classification of Tongue Disorders](#om_m19_classification) - *Oral Medicine: Tongue, Lip and TMJ*
+316. [Aglossia, Microglossia and Macroglossia](#om_m19_macroglossia) - *Oral Medicine: Tongue, Lip and TMJ*
+317. [Ankyloglossia, Cleft Tongue and Ankyloglossum Superius Syndrome](#om_m19_ankyloglossia_cleft) - *Oral Medicine: Tongue, Lip and TMJ*
+318. [Lingual Thyroid Nodule and Thyroglossal Duct Cyst](#om_m19_lingual_thyroid) - *Oral Medicine: Tongue, Lip and TMJ*
+319. [Lingual Varices, Tongue Movement Variations, Thrusting, Lymphoid Aggregate and Lingual Cyst](#om_m19_minor_developmental) - *Oral Medicine: Tongue, Lip and TMJ*
+320. [Fissured Tongue](#om_m19_fissured_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
+321. [Median Rhomboid Glossitis](#om_m19_median_rhomboid) - *Oral Medicine: Tongue, Lip and TMJ*
+322. [Benign Migratory Glossitis (Geographic Tongue)](#om_m19_geographic_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
+323. [Hairy Tongue](#om_m19_hairy_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
+324. [Crenated Tongue, Foliate Papillitis and Leukokeratosis Nicotina Glossi](#om_m19_crenated_foliate) - *Oral Medicine: Tongue, Lip and TMJ*
+325. [Depapillation of the Tongue: Local Causes](#om_m19_depapillation_local) - *Oral Medicine: Tongue, Lip and TMJ*
+326. [Depapillation of the Tongue: Systemic Causes](#om_m19_depapillation_systemic) - *Oral Medicine: Tongue, Lip and TMJ*
+327. [Glossodynia](#om_m19_glossodynia) - *Oral Medicine: Tongue, Lip and TMJ*
+328. [Dyskinesia of the Tongue](#om_m19_dyskinesia) - *Oral Medicine: Tongue, Lip and TMJ*
+329. [Paralysis of the Tongue, Oropharyngeal Dysphagia and Taste Disorders](#om_m19_paralysis_taste) - *Oral Medicine: Tongue, Lip and TMJ*
+330. [Leukoplakia of the Tongue (Chronic Superficial Glossitis)](#om_m19_leukoplakia_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
+331. [Squamous Cell Carcinoma and Pigmentation of the Tongue](#om_m19_carcinoma_pigmentation) - *Oral Medicine: Tongue, Lip and TMJ*
+332. [Development and Anatomy of the Lip; Classification of Lip Disorders](#om_m20_lip_anatomy) - *Oral Medicine: Tongue, Lip and TMJ*
+333. [Congenital Lip Pits, Commissural Pits and Double Lip](#om_m20_lip_pits_double_lip) - *Oral Medicine: Tongue, Lip and TMJ*
+334. [Cleft Lip and Cleft Palate: Development and Etiology](#om_m20_cleft_development) - *Oral Medicine: Tongue, Lip and TMJ*
+335. [Cleft Lip and Cleft Palate: Classification and Clinical Features](#om_m20_cleft_classification) - *Oral Medicine: Tongue, Lip and TMJ*
+336. [Cleft Lip and Cleft Palate: Radiographic Features and Management](#om_m20_cleft_management) - *Oral Medicine: Tongue, Lip and TMJ*
+337. [Glandular Cheilitis (Cheilitis Glandularis)](#om_m20_glandular_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
+338. [Granulomatous Cheilitis (Orofacial Granulomatosis)](#om_m20_granulomatous_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
+339. [Angular Cheilitis (Perleche)](#om_m20_angular_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
+340. [Contact, Eczematous and Drug-induced Cheilitis](#om_m20_contact_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
+341. [Actinic Cheilitis (Farmer's Lip, Sailor's Lip)](#om_m20_actinic_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
+342. [Exfoliative Cheilitis and Plasma Cell Cheilitis](#om_m20_exfoliative_plasma) - *Oral Medicine: Tongue, Lip and TMJ*
+343. [Carcinoma of the Lip](#om_m20_carcinoma_lip) - *Oral Medicine: Tongue, Lip and TMJ*
+344. [Chapping of the Lips, Actinic Elastosis and Caliber Persistent Artery](#om_m20_chapping_artery) - *Oral Medicine: Tongue, Lip and TMJ*
+345. [Normal Periodontium: Gingiva, Periodontal Ligament and Alveolar Process](#om_m21_normal_periodontium) - *Oral Medicine: Teeth and Periodontium*
+346. [Epidemiology and Classification of Periodontal Diseases](#om_m21_classification) - *Oral Medicine: Teeth and Periodontium*
+347. [Hereditary Gingival Fibromatosis (Elephantiasis Gingivae)](#om_m21_fibromatosis) - *Oral Medicine: Teeth and Periodontium*
+348. [Gingivitis: Pathogenesis, Stages, Clinical Features and Management](#om_m21_gingivitis) - *Oral Medicine: Teeth and Periodontium*
+349. [Gingivitis with Local and Systemic Factors; Plasma Cell Gingivitis](#om_m21_systemic_gingivitis) - *Oral Medicine: Teeth and Periodontium*
+350. [Gingival Enlargement: Classification, Gingival Abscess and Chronic Inflammatory Enlargement](#om_m21_inflammatory_enlargement) - *Oral Medicine: Teeth and Periodontium*
+351. [Drug-influenced Gingival Enlargement: Dilantin, Cyclosporine and Nifedipine](#om_m21_drug_enlargement) - *Oral Medicine: Teeth and Periodontium*
+352. [Pregnancy-induced and Puberty-induced Gingival Enlargement](#om_m21_pregnancy_puberty) - *Oral Medicine: Teeth and Periodontium*
+353. [Necrotizing Ulcerative Gingivitis (Trench Mouth, Vincent's Infection)](#om_m21_nug) - *Oral Medicine: Teeth and Periodontium*
+354. [Non-plaque-induced Gingival Diseases: Bacterial, Viral, Fungal and Systemic](#om_m21_nonplaque) - *Oral Medicine: Teeth and Periodontium*
+355. [Gingival Recession, Traumatic Lesions and Foreign Body Reaction](#om_m21_recession_trauma) - *Oral Medicine: Teeth and Periodontium*
+356. [Carcinoma of the Gingiva](#om_m21_carcinoma_gingiva) - *Oral Medicine: Teeth and Periodontium*
+357. [Periodontitis: Etiology, Pathogenesis and Periodontal Pockets](#om_m21_pocket) - *Oral Medicine: Teeth and Periodontium*
+358. [Periodontal Abscess](#om_m21_periodontal_abscess) - *Oral Medicine: Teeth and Periodontium*
+359. [Chronic Periodontitis](#om_m21_chronic_periodontitis) - *Oral Medicine: Teeth and Periodontium*
+360. [Aggressive Periodontitis](#om_m21_aggressive_periodontitis) - *Oral Medicine: Teeth and Periodontium*
+361. [Prepubertal Periodontitis, Necrotizing Ulcerative Periodontitis and Papillon-Lefevre Syndrome](#om_m21_papillon_prepubertal) - *Oral Medicine: Teeth and Periodontium*
+362. [Tooth Mobility, Occlusal Trauma, Open Contacts and Local Irritants](#om_m21_mobility_occlusal) - *Oral Medicine: Teeth and Periodontium*
+363. [Radiographic Assessment of the Periodontium: Uses, Limitations and Healthy Features](#om_m21_radiographic_assessment) - *Oral Medicine: Teeth and Periodontium*
+364. [Radiographic Types of Periodontitis: Bone Loss, Osseous Defects, Furcation and Follow-up](#om_m21_bone_loss_patterns) - *Oral Medicine: Teeth and Periodontium*
+365. [Anatomy of the TMJ: Glenoid Fossa, Condyle and Articular Disc](#om_m22_joint_anatomy) - *Oral Medicine: Tongue, Lip and TMJ*
+366. [TMJ Ligaments, Synovial Fluid, Supply and Functional Movements](#om_m22_ligaments_movements) - *Oral Medicine: Tongue, Lip and TMJ*
+367. [Classification of TMJ Disorders and Diagnostic Studies](#om_m22_classification) - *Oral Medicine: Tongue, Lip and TMJ*
+368. [Diagnostic Criteria for Temporomandibular Disorders (DMR Table 30.5)](#om_m22_diagnostic_criteria) - *Oral Medicine: Tongue, Lip and TMJ*
+369. [Imaging of the TMJ and Its Normal Radiographic Appearance](#om_m22_imaging) - *Oral Medicine: Tongue, Lip and TMJ*
+370. [Hypoplasia and Agenesis of the Condyle](#om_m22_condylar_hypoplasia) - *Oral Medicine: Tongue, Lip and TMJ*
+371. [Hyperplasia of the Condyle](#om_m22_condylar_hyperplasia) - *Oral Medicine: Tongue, Lip and TMJ*
+372. [Bifid Condyle and Coronoid Hyperplasia](#om_m22_bifid_coronoid) - *Oral Medicine: Tongue, Lip and TMJ*
+373. [Juvenile Arthrosis (Boering's Arthrosis) and Remodeling of the TMJ](#om_m22_juvenile_arthrosis_remodeling) - *Oral Medicine: Tongue, Lip and TMJ*
+374. [Osteoarthritis of the TMJ](#om_m22_osteoarthritis) - *Oral Medicine: Tongue, Lip and TMJ*
+375. [Rheumatoid and Juvenile Rheumatoid Arthritis of the TMJ](#om_m22_rheumatoid_arthritis) - *Oral Medicine: Tongue, Lip and TMJ*
+376. [Psoriatic Arthritis and Ankylosing Spondylitis](#om_m22_psoriatic_ankylosing) - *Oral Medicine: Tongue, Lip and TMJ*
+377. [Infective (Septic) Arthritis of the TMJ](#om_m22_infective_arthritis) - *Oral Medicine: Tongue, Lip and TMJ*
+378. [Condylar Fracture](#om_m22_condylar_fracture) - *Oral Medicine: Tongue, Lip and TMJ*
+379. [Ankylosis of the TMJ](#om_m22_ankylosis) - *Oral Medicine: Tongue, Lip and TMJ*
+380. [Dislocation of the TMJ](#om_m22_dislocation) - *Oral Medicine: Tongue, Lip and TMJ*
+381. [Subluxation (Hypermobility) of the TMJ](#om_m22_subluxation) - *Oral Medicine: Tongue, Lip and TMJ*
+382. [Internal Derangement (Disc Displacement) and Adhesions](#om_m22_internal_derangement) - *Oral Medicine: Tongue, Lip and TMJ*
+383. [Gout and Steroid-induced Disorder of the TMJ](#om_m22_gout_steroid) - *Oral Medicine: Tongue, Lip and TMJ*
+384. [Benign and Malignant Tumors of the TMJ](#om_m22_tumors) - *Oral Medicine: Tongue, Lip and TMJ*
+385. [Synovial Chondromatosis](#om_m22_synovial_chondromatosis) - *Oral Medicine: Tongue, Lip and TMJ*
+386. [Articular Loose Bodies, Chondrocalcinosis (Pseudogout) and Joint Effusion](#om_m22_loose_bodies_effusion) - *Oral Medicine: Tongue, Lip and TMJ*
+387. [Myofascial Pain Dysfunction Syndrome: Etiology, Pathogenesis, Features and Laskin's Criteria](#om_m22_mpds_features) - *Oral Medicine: Tongue, Lip and TMJ*
+388. [Management of Myofascial Pain Dysfunction Syndrome](#om_m22_mpds_management) - *Oral Medicine: Tongue, Lip and TMJ*
+389. [TMJ Disorders: Drug Doses, Physiotherapy, Splints and Arthrocentesis (DMR)](#om_m22_drugs_splints_arthrocentesis) - *Oral Medicine: Tongue, Lip and TMJ*
+390. [TMJ Pain and Trismus](#om_m22_pain_trismus) - *Oral Medicine: Tongue, Lip and TMJ*
+391. [Development and Anatomy of the Major Salivary Glands](#om_m23_gland_anatomy) - *Oral Medicine: Salivary Glands and Sinus*
+392. [Minor Salivary Glands](#om_m23_minor_glands) - *Oral Medicine: Salivary Glands and Sinus*
+393. [Saliva: Composition, Collection and Functions](#om_m23_saliva) - *Oral Medicine: Salivary Glands and Sinus*
+394. [Examination of the Salivary Glands and Differential Diagnosis of Enlargement](#om_m23_examination_enlargement) - *Oral Medicine: Salivary Glands and Sinus*
+395. [Classification of Salivary Gland Disorders and Choice of Diagnostic Test](#om_m23_classification_tests) - *Oral Medicine: Salivary Glands and Sinus*
+396. [Plain Films and Sialography](#om_m23_plain_film_sialography) - *Oral Medicine: Salivary Glands and Sinus*
+397. [Pathological Sialographic Appearances and Interventional Sialography](#om_m23_sialographic_signs) - *Oral Medicine: Salivary Glands and Sinus*
+398. [Ultrasonography, Scintigraphy and Flow-rate Studies](#om_m23_ultrasound_scintigraphy) - *Oral Medicine: Salivary Glands and Sinus*
+399. [CT and MRI of the Salivary Glands](#om_m23_ct_mri) - *Oral Medicine: Salivary Glands and Sinus*
+400. [Developmental Disorders of the Salivary Glands](#om_m23_developmental) - *Oral Medicine: Salivary Glands and Sinus*
+401. [Developmental Salivary Gland Defect (Stafne's Cyst, Static Bone Cavity)](#om_m23_stafne) - *Oral Medicine: Salivary Glands and Sinus*
+402. [Sialorrhea (Ptyalism)](#om_m23_sialorrhea) - *Oral Medicine: Salivary Glands and Sinus*
+403. [Xerostomia: Etiology and Clinical Features](#om_m23_xerostomia_features) - *Oral Medicine: Salivary Glands and Sinus*
+404. [Xerostomia: Management](#om_m23_xerostomia_management) - *Oral Medicine: Salivary Glands and Sinus*
+405. [Sialolithiasis: Composition, Causes and Clinical Features](#om_m23_sialolithiasis_features) - *Oral Medicine: Salivary Glands and Sinus*
+406. [Sialolithiasis: Radiology, Differential Diagnosis and Management](#om_m23_sialolithiasis_radiology) - *Oral Medicine: Salivary Glands and Sinus*
+407. [Mucus Plug, Stricture, Sialodochitis and Parotid Fistula](#om_m23_other_obstruction) - *Oral Medicine: Salivary Glands and Sinus*
+408. [Mucocele, Salivary Duct Cyst and Imaging of Salivary Cysts](#om_m23_mucocele_duct_cyst) - *Oral Medicine: Salivary Glands and Sinus*
+409. [Ranula](#om_m23_ranula) - *Oral Medicine: Salivary Glands and Sinus*
+410. [Sialosis, Allergic Sialadenitis and Nutritional Enlargement](#om_m23_sialosis_allergic) - *Oral Medicine: Salivary Glands and Sinus*
+411. [Viral Infection: Mumps and Cytomegalovirus Inclusion Disease](#om_m23_mumps_cmv) - *Oral Medicine: Salivary Glands and Sinus*
+412. [Acute Bacterial Sialadenitis](#om_m23_acute_bacterial) - *Oral Medicine: Salivary Glands and Sinus*
+413. [Chronic Bacterial and Chronic Sclerosing Sialadenitis](#om_m23_chronic_sialadenitis) - *Oral Medicine: Salivary Glands and Sinus*
+414. [Sjogren's Syndrome: Types, Pathogenesis and Clinical Features](#om_m23_sjogren_features) - *Oral Medicine: Salivary Glands and Sinus*
+415. [Sjogren's Syndrome: Radiology, Investigations and Management](#om_m23_sjogren_diagnosis) - *Oral Medicine: Salivary Glands and Sinus*
+416. [Mikulicz's Disease, Uveoparotid Fever and Recurrent Nonspecific Parotitis](#om_m23_mikulicz_uveoparotid) - *Oral Medicine: Salivary Glands and Sinus*
+417. [Classification, Firmness and Staging of Salivary Gland Tumors](#om_m23_tumor_classification) - *Oral Medicine: Salivary Glands and Sinus*
+418. [Pleomorphic Adenoma (Benign Mixed Tumor)](#om_m23_pleomorphic_adenoma) - *Oral Medicine: Salivary Glands and Sinus*
+419. [Warthin's Tumor and Oncocytoma](#om_m23_warthin_oncocytoma) - *Oral Medicine: Salivary Glands and Sinus*
+420. [Basal Cell and Canalicular Adenoma, Myoepithelioma and Ductal Papilloma](#om_m23_other_benign) - *Oral Medicine: Salivary Glands and Sinus*
+421. [Hemangioma and Other Connective Tissue Tumors of the Salivary Glands](#om_m23_hemangioma) - *Oral Medicine: Salivary Glands and Sinus*
+422. [Mucoepidermoid Carcinoma: Peripheral and Central](#om_m23_mucoepidermoid) - *Oral Medicine: Salivary Glands and Sinus*
+423. [Acinic Cell Tumor, Adenoid Cystic Carcinoma and Adenocarcinoma](#om_m23_acinic_adenoid_adenocarcinoma) - *Oral Medicine: Salivary Glands and Sinus*
+424. [Malignant Pleomorphic Adenoma, Other Carcinomas and Metastatic Tumors](#om_m23_malignant_mixed_metastatic) - *Oral Medicine: Salivary Glands and Sinus*
+425. [Necrotizing Sialometaplasia and Minor Salivary Gland Tumors](#om_m23_necrotizing_sialometaplasia) - *Oral Medicine: Salivary Glands and Sinus*
+426. [Development of the Maxillary Sinus and Other Paranasal Sinuses](#om_m24_development) - *Oral Medicine: Salivary Glands and Sinus*
+427. [Anatomy and Functions of the Maxillary Sinus](#om_m24_anatomy_functions) - *Oral Medicine: Salivary Glands and Sinus*
+428. [Clinical Examination, Transillumination, Antral Puncture and Antroscopy](#om_m24_examination) - *Oral Medicine: Salivary Glands and Sinus*
+429. [Imaging of the Maxillary Sinus](#om_m24_imaging) - *Oral Medicine: Salivary Glands and Sinus*
+430. [Classification, General Clinical Features and Developmental Disorders of the Sinus](#om_m24_classification) - *Oral Medicine: Salivary Glands and Sinus*
+431. [Mucositis, Dental Inflammation of the Sinus Lining and Periostitis](#om_m24_mucositis) - *Oral Medicine: Salivary Glands and Sinus*
+432. [Maxillary Sinusitis: Types, Etiology and Clinical Features](#om_m24_sinusitis_features) - *Oral Medicine: Salivary Glands and Sinus*
+433. [Maxillary Sinusitis: Radiology and Diagnosis, with Empyema](#om_m24_sinusitis_radiology) - *Oral Medicine: Salivary Glands and Sinus*
+434. [Maxillary Sinusitis: Management](#om_m24_sinusitis_management) - *Oral Medicine: Salivary Glands and Sinus*
+435. [Antral Pseudocyst (Benign Mucosal Cyst, Retention Pseudocyst)](#om_m24_pseudocyst) - *Oral Medicine: Salivary Glands and Sinus*
+436. [Sinus Mucocele (Pyocele, Mucopyocele)](#om_m24_mucocele) - *Oral Medicine: Salivary Glands and Sinus*
+437. [Postoperative Maxillary Cyst (Surgical Ciliated Cyst of the Maxilla)](#om_m24_postoperative_cyst) - *Oral Medicine: Salivary Glands and Sinus*
+438. [Odontogenic Cysts and Tumors that Encroach on the Sinus](#om_m24_odontogenic_invasion) - *Oral Medicine: Salivary Glands and Sinus*
+439. [Antral Polyp](#om_m24_polyp) - *Oral Medicine: Salivary Glands and Sinus*
+440. [Antral Papilloma and Osteoma](#om_m24_papilloma_osteoma) - *Oral Medicine: Salivary Glands and Sinus*
+441. [Squamous Cell Carcinoma of the Maxillary Sinus: Etiology and Clinical Features](#om_m24_carcinoma_features) - *Oral Medicine: Salivary Glands and Sinus*
+442. [Carcinoma of the Maxillary Sinus: Radiology, Management, Local Invasion and Metastasis](#om_m24_carcinoma_radiology) - *Oral Medicine: Salivary Glands and Sinus*
+443. [Fungal Pseudotumor and Craniofacial Fibrous Dysplasia](#om_m24_pseudotumor_fibrous) - *Oral Medicine: Salivary Glands and Sinus*
+444. [Root in the Antrum and Foreign Bodies](#om_m24_root_foreign_body) - *Oral Medicine: Salivary Glands and Sinus*
+445. [Sinus Contusion and Blow-out Fracture](#om_m24_contusion_blowout) - *Oral Medicine: Salivary Glands and Sinus*
+446. [Isolated, Zygomatic Complex and Tuberosity Fractures of the Sinus](#om_m24_other_fractures) - *Oral Medicine: Salivary Glands and Sinus*
+447. [Oroantral Fistula: Definition, Causes and Clinical Features](#om_m24_oaf_features) - *Oral Medicine: Salivary Glands and Sinus*
+448. [Oroantral Fistula: Diagnosis and Management](#om_m24_oaf_management) - *Oral Medicine: Salivary Glands and Sinus*
+449. [Antroliths](#om_m24_antrolith) - *Oral Medicine: Salivary Glands and Sinus*
+450. [Traumatic Injuries of the Oral Soft Tissues](#om_m25_soft_tissue) - *Oral Medicine: Trauma and Calcifications*
+451. [Cervicofacial Emphysema and Pneumoparotid](#om_m25_emphysema) - *Oral Medicine: Trauma and Calcifications*
+452. [Injuries to Teeth: Causes, Factors and Classification](#om_m25_tooth_classification) - *Oral Medicine: Trauma and Calcifications*
+453. [Radiographic Investigation of Injured Teeth](#om_m25_tooth_radiography) - *Oral Medicine: Trauma and Calcifications*
+454. [Concussion of a Tooth](#om_m25_concussion) - *Oral Medicine: Trauma and Calcifications*
+455. [Luxation of Teeth](#om_m25_luxation) - *Oral Medicine: Trauma and Calcifications*
+456. [Avulsion, Replantation and Transplantation of Teeth](#om_m25_avulsion) - *Oral Medicine: Trauma and Calcifications*
+457. [Bruxism](#om_m25_bruxism) - *Oral Medicine: Trauma and Calcifications*
+458. [Dental Crown Fracture](#om_m25_crown_fracture) - *Oral Medicine: Trauma and Calcifications*
+459. [Dental Root Fracture](#om_m25_root_fracture) - *Oral Medicine: Trauma and Calcifications*
+460. [Crown-Root Fracture and Vertical Root Fracture](#om_m25_crown_root_vertical) - *Oral Medicine: Trauma and Calcifications*
+461. [Perforation of the Root and Tooth Ankylosis](#om_m25_perforation_ankylosis) - *Oral Medicine: Trauma and Calcifications*
+462. [Radiographic Signs of Jaw Fracture and Teeth in the Fracture Line](#om_m25_fracture_signs) - *Oral Medicine: Trauma and Calcifications*
+463. [Dentoalveolar Fractures](#om_m25_dentoalveolar) - *Oral Medicine: Trauma and Calcifications*
+464. [Mandibular Fractures: Classification](#om_m25_mandible_classification) - *Oral Medicine: Trauma and Calcifications*
+465. [Mandibular Fractures: Clinical Features](#om_m25_mandible_clinical) - *Oral Medicine: Trauma and Calcifications*
+466. [Mandibular Fractures: Radiology and Differential Diagnosis](#om_m25_mandible_radiology) - *Oral Medicine: Trauma and Calcifications*
+467. [Mandibular Fractures: Management](#om_m25_mandible_management) - *Oral Medicine: Trauma and Calcifications*
+468. [Fractures of the Mandibular Condyle](#om_m25_condyle) - *Oral Medicine: Trauma and Calcifications*
+469. [Fractures of the Coronoid, Ramus, Angle and Symphysis](#om_m25_other_mandible) - *Oral Medicine: Trauma and Calcifications*
+470. [Middle Third Fractures: Classification](#om_m25_midface_classification) - *Oral Medicine: Trauma and Calcifications*
+471. [Middle Third Fractures: Reading the Radiographs](#om_m25_midface_radiology) - *Oral Medicine: Trauma and Calcifications*
+472. [Le Fort I Fracture](#om_m25_lefort1) - *Oral Medicine: Trauma and Calcifications*
+473. [Le Fort II Fracture](#om_m25_lefort2) - *Oral Medicine: Trauma and Calcifications*
+474. [Le Fort III Fracture (Craniofacial Disjunction)](#om_m25_lefort3) - *Oral Medicine: Trauma and Calcifications*
+475. [Zygomaticomaxillary Complex Fracture](#om_m25_zmc) - *Oral Medicine: Trauma and Calcifications*
+476. [Nasoethmoidal Injuries, Orbital Blow-out and Associated Skull Injuries](#om_m25_nasoethmoidal) - *Oral Medicine: Trauma and Calcifications*
+477. [Healing of Fractures: Monitoring and Complications](#om_m25_fracture_healing) - *Oral Medicine: Trauma and Calcifications*
+478. [Dry Socket and Fibrous Healing of an Extraction Wound](#om_m25_dry_socket) - *Oral Medicine: Trauma and Calcifications*
+479. [Soft Tissue Calcification: Definition, Classification and General Features](#om_m26_classification) - *Oral Medicine: Trauma and Calcifications*
+480. [General Dystrophic Calcification of the Oral Region](#om_m26_general_dystrophic) - *Oral Medicine: Trauma and Calcifications*
+481. [Calcified Lymph Nodes](#om_m26_lymph_nodes) - *Oral Medicine: Trauma and Calcifications*
+482. [Tonsillolithiasis (Tonsillar Calculi)](#om_m26_tonsilloliths) - *Oral Medicine: Trauma and Calcifications*
+483. [Cysticercosis](#om_m26_cysticercosis) - *Oral Medicine: Trauma and Calcifications*
+484. [Arterial Calcification: Carotid Artery, Monckeberg's Calcinosis and Plaque](#om_m26_arterial) - *Oral Medicine: Trauma and Calcifications*
+485. [Sialoliths as Soft Tissue Calcifications](#om_m26_sialoliths) - *Oral Medicine: Trauma and Calcifications*
+486. [Phleboliths](#om_m26_phleboliths) - *Oral Medicine: Trauma and Calcifications*
+487. [Laryngeal Cartilage Calcification](#om_m26_laryngeal) - *Oral Medicine: Trauma and Calcifications*
+488. [Rhinoliths and Antroliths](#om_m26_rhinolith) - *Oral Medicine: Trauma and Calcifications*
+489. [Ossification of the Stylohyoid Ligament, Eagle's and Stylohyoid Syndromes](#om_m26_stylohyoid) - *Oral Medicine: Trauma and Calcifications*
+490. [Osteoma Cutis](#om_m26_osteoma_cutis) - *Oral Medicine: Trauma and Calcifications*
+491. [Localized (Traumatic) Myositis Ossificans](#om_m26_myositis_localized) - *Oral Medicine: Trauma and Calcifications*
+492. [Progressive (Generalized) Myositis Ossificans](#om_m26_myositis_progressive) - *Oral Medicine: Trauma and Calcifications*
+493. [Syphilis: Etiology, Classification, Diagnosis and Management](#om_m27_syphilis_overview) - *Oral Medicine: Systemic Diseases*
+494. [Primary and Secondary Syphilis](#om_m27_syphilis_primary_secondary) - *Oral Medicine: Systemic Diseases*
+495. [Tertiary Syphilis: Gumma, Neurosyphilis and Cardiovascular Syphilis](#om_m27_syphilis_tertiary) - *Oral Medicine: Systemic Diseases*
+496. [Radiographic Features of Syphilis](#om_m27_syphilis_radiographic) - *Oral Medicine: Systemic Diseases*
+497. [Congenital Syphilis](#om_m27_syphilis_congenital) - *Oral Medicine: Systemic Diseases*
+498. [Non-venereal Treponematoses: Endemic Syphilis, Pinta and Yaws](#om_m27_nonvenereal_treponematoses) - *Oral Medicine: Systemic Diseases*
+499. [Gonorrhea](#om_m27_gonorrhea) - *Oral Medicine: Systemic Diseases*
+500. [Streptococcal Tonsillitis and Pharyngitis](#om_m27_strep_tonsillitis) - *Oral Medicine: Systemic Diseases*
+501. [Leprosy (Hansen Disease): Pathogenesis, Types and Clinical Features](#om_m27_leprosy_types) - *Oral Medicine: Systemic Diseases*
+502. [Leprosy: Facial and Oral Manifestations, Lepromin Test and Management](#om_m27_leprosy_oral) - *Oral Medicine: Systemic Diseases*
+503. [Tuberculosis: Etiology, Types, Classification and Clinical Features](#om_m27_tb_general) - *Oral Medicine: Systemic Diseases*
+504. [Oral Tuberculosis: Lesions, Radiographs, Diagnosis and Management](#om_m27_tb_oral) - *Oral Medicine: Systemic Diseases*
+505. [Actinomycosis](#om_m27_actinomycosis) - *Oral Medicine: Systemic Diseases*
+506. [Noma (Cancrum Oris)](#om_m27_noma) - *Oral Medicine: Systemic Diseases*
+507. [Scarlet Fever](#om_m27_scarlet_fever) - *Oral Medicine: Systemic Diseases*
+508. [Diphtheria](#om_m27_diphtheria) - *Oral Medicine: Systemic Diseases*
+509. [Cat Scratch Disease](#om_m27_cat_scratch) - *Oral Medicine: Systemic Diseases*
+510. [Tularemia](#om_m27_tularemia) - *Oral Medicine: Systemic Diseases*
+511. [Tetanus (Lock Jaw)](#om_m27_tetanus) - *Oral Medicine: Systemic Diseases*
+512. [Rhinoscleroma](#om_m27_rhinoscleroma) - *Oral Medicine: Systemic Diseases*
+513. [Granuloma Inguinale (Donovanosis)](#om_m27_granuloma_inguinale) - *Oral Medicine: Systemic Diseases*
+514. [Lymphogranuloma Venereum](#om_m27_lymphogranuloma_venereum) - *Oral Medicine: Systemic Diseases*
+515. [Myiasis](#om_m27_myiasis) - *Oral Medicine: Systemic Diseases*
+516. [Viruses: Definition, Classification and the Herpes Group](#om_m28_classification) - *Oral Medicine: Systemic Diseases*
+517. [Herpes Simplex: Etiopathogenesis and Extraoral Forms](#om_m28_hsv_general) - *Oral Medicine: Systemic Diseases*
+518. [Primary Herpetic Gingivostomatitis](#om_m28_primary_herpetic) - *Oral Medicine: Systemic Diseases*
+519. [Recurrent Herpes: Labialis, Intraoral and in the Immunocompromised](#om_m28_recurrent_herpes) - *Oral Medicine: Systemic Diseases*
+520. [Herpes Simplex: Differential Diagnosis, Laboratory Diagnosis and Management](#om_m28_hsv_diagnosis) - *Oral Medicine: Systemic Diseases*
+521. [Chickenpox (Primary Varicella Zoster Infection)](#om_m28_chickenpox) - *Oral Medicine: Systemic Diseases*
+522. [Herpes Zoster (Shingles)](#om_m28_herpes_zoster) - *Oral Medicine: Systemic Diseases*
+523. [Postherpetic Neuralgia and James Ramsay Hunt Syndrome](#om_m28_postherpetic_neuralgia) - *Oral Medicine: Systemic Diseases*
+524. [Measles (Rubeola)](#om_m28_measles) - *Oral Medicine: Systemic Diseases*
+525. [Rubella (German Measles)](#om_m28_rubella) - *Oral Medicine: Systemic Diseases*
+526. [Coxsackievirus Infection and Herpangina](#om_m28_herpangina) - *Oral Medicine: Systemic Diseases*
+527. [Hand, Foot and Mouth Disease](#om_m28_hand_foot_mouth) - *Oral Medicine: Systemic Diseases*
+528. [Acute Lymphonodular Pharyngitis](#om_m28_lymphonodular_pharyngitis) - *Oral Medicine: Systemic Diseases*
+529. [Cytomegalovirus Infection](#om_m28_cytomegalovirus) - *Oral Medicine: Systemic Diseases*
+530. [Foot and Mouth Disease](#om_m28_foot_and_mouth) - *Oral Medicine: Systemic Diseases*
+531. [Condyloma Acuminatum (Venereal Wart)](#om_m28_condyloma_acuminatum) - *Oral Medicine: Systemic Diseases*
+532. [Verruca Vulgaris (Common Wart)](#om_m28_verruca_vulgaris) - *Oral Medicine: Systemic Diseases*
+533. [Molluscum Contagiosum](#om_m28_molluscum_contagiosum) - *Oral Medicine: Systemic Diseases*
+534. [Epstein-Barr Virus and Infectious Mononucleosis](#om_m28_infectious_mononucleosis) - *Oral Medicine: Systemic Diseases*
+535. [Smallpox (Variola)](#om_m28_smallpox) - *Oral Medicine: Systemic Diseases*
+536. [Chikungunya](#om_m28_chikungunya) - *Oral Medicine: Systemic Diseases*
+537. [Fungal Infections: Introduction, Diagnosis and Antifungal Drugs](#om_m29_fungal_overview) - *Oral Medicine: Systemic Diseases*
+538. [Histoplasmosis](#om_m29_histoplasmosis) - *Oral Medicine: Systemic Diseases*
+539. [African Histoplasmosis](#om_m29_african_histoplasmosis) - *Oral Medicine: Systemic Diseases*
+540. [Blastomycosis](#om_m29_blastomycosis) - *Oral Medicine: Systemic Diseases*
+541. [Mucormycosis](#om_m29_mucormycosis) - *Oral Medicine: Systemic Diseases*
+542. [Cryptococcosis](#om_m29_cryptococcosis) - *Oral Medicine: Systemic Diseases*
+543. [Coccidioidomycosis](#om_m29_coccidioidomycosis) - *Oral Medicine: Systemic Diseases*
+544. [Paracoccidioidomycosis (South American Blastomycosis)](#om_m29_paracoccidioidomycosis) - *Oral Medicine: Systemic Diseases*
+545. [Geotrichosis](#om_m29_geotrichosis) - *Oral Medicine: Systemic Diseases*
+546. [Sporotrichosis](#om_m29_sporotrichosis) - *Oral Medicine: Systemic Diseases*
+547. [Rhinosporidiosis](#om_m29_rhinosporidiosis) - *Oral Medicine: Systemic Diseases*
+548. [Aspergillosis](#om_m29_aspergillosis) - *Oral Medicine: Systemic Diseases*
+549. [Leishmaniasis](#om_m29_leishmaniasis) - *Oral Medicine: Systemic Diseases*
+550. [Trichinosis](#om_m29_trichinosis) - *Oral Medicine: Systemic Diseases*
+551. [Basic Life Support in the Dental Office](#om_m30_basic_life_support) - *Oral Medicine: Systemic Diseases*
+552. [Cardiovascular Disease: Symptoms, Signs and Examination of the Heart](#om_m30_cardiac_examination) - *Oral Medicine: Systemic Diseases*
+553. [Antibiotic Prophylaxis in Cardiac Patients and Cardiac Transplantation](#om_m30_cardiac_prophylaxis) - *Oral Medicine: Systemic Diseases*
+554. [Angina Pectoris](#om_m30_angina_pectoris) - *Oral Medicine: Systemic Diseases*
+555. [Myocardial Infarction](#om_m30_myocardial_infarction) - *Oral Medicine: Systemic Diseases*
+556. [Rheumatic Fever and Rheumatic Heart Disease](#om_m30_rheumatic_fever) - *Oral Medicine: Systemic Diseases*
+557. [Hypertension](#om_m30_hypertension) - *Oral Medicine: Systemic Diseases*
+558. [Infective Bacterial Endocarditis](#om_m30_infective_endocarditis) - *Oral Medicine: Systemic Diseases*
+559. [Congestive Cardiac Failure](#om_m30_cardiac_failure) - *Oral Medicine: Systemic Diseases*
+560. [Congenital Heart Disease and Coarctation of the Aorta](#om_m30_congenital_heart) - *Oral Medicine: Systemic Diseases*
+561. [Bronchial Asthma](#om_m30_bronchial_asthma) - *Oral Medicine: Systemic Diseases*
+562. [Chronic Obstructive Pulmonary Disease and Pulmonary Foreign Bodies](#om_m30_copd_foreign_bodies) - *Oral Medicine: Systemic Diseases*
+563. [Renal Failure and Uremia](#om_m30_renal_failure) - *Oral Medicine: Systemic Diseases*
+564. [Renal Osteodystrophy (Renal Rickets)](#om_m30_renal_osteodystrophy) - *Oral Medicine: Systemic Diseases*
+565. [Kidney Transplantation: Oral Manifestations and Dental Care](#om_m30_kidney_transplantation) - *Oral Medicine: Systemic Diseases*
+566. [Viral Hepatitis](#om_m30_hepatitis) - *Oral Medicine: Systemic Diseases*
+567. [Inflammatory Bowel Disease](#om_m30_inflammatory_bowel_disease) - *Oral Medicine: Systemic Diseases*
+568. [Gastroesophageal Reflux Disease and Diseases of the Esophagus](#om_m30_gerd_esophagus) - *Oral Medicine: Systemic Diseases*
+569. [Jaundice](#om_m30_jaundice) - *Oral Medicine: Systemic Diseases*
+570. [Peptic Ulceration](#om_m30_peptic_ulcer) - *Oral Medicine: Systemic Diseases*
+571. [Auriculotemporal (Frey's) Syndrome](#om_m30_freys_syndrome) - *Oral Medicine: Systemic Diseases*
+572. [Bell's Palsy](#om_m30_bells_palsy) - *Oral Medicine: Systemic Diseases*
+573. [Motor System Disease](#om_m30_motor_system_disease) - *Oral Medicine: Systemic Diseases*
+574. [Multiple Sclerosis](#om_m30_multiple_sclerosis) - *Oral Medicine: Systemic Diseases*
+575. [Cerebral Palsy](#om_m30_cerebral_palsy) - *Oral Medicine: Systemic Diseases*
+576. [Epilepsy](#om_m30_epilepsy) - *Oral Medicine: Systemic Diseases*
+577. [Parkinson's Disease and Orofacial Dyskinesia](#om_m30_parkinsons_dyskinesia) - *Oral Medicine: Systemic Diseases*
+578. [Wegener's Granulomatosis](#om_m30_wegeners_granulomatosis) - *Oral Medicine: Systemic Diseases*
+579. [Sarcoidosis](#om_m30_sarcoidosis) - *Oral Medicine: Systemic Diseases*
+580. [Midline Lethal Granuloma and Chronic Granulomatous Disease](#om_m30_midline_granuloma_cgd) - *Oral Medicine: Systemic Diseases*
+581. [Scleroderma (Systemic Sclerosis)](#om_m30_scleroderma) - *Oral Medicine: Systemic Diseases*
+582. [Kawasaki Disease](#om_m30_kawasaki) - *Oral Medicine: Systemic Diseases*
+583. [Pityriasis Rosea and Incontinentia Pigmenti](#om_m30_pityriasis_incontinentia) - *Oral Medicine: Systemic Diseases*
+584. [Acanthosis Nigricans](#om_m30_acanthosis_nigricans) - *Oral Medicine: Systemic Diseases*
+585. [Ehlers-Danlos Syndrome](#om_m30_ehlers_danlos) - *Oral Medicine: Systemic Diseases*
+586. [Tuberous Sclerosis](#om_m30_tuberous_sclerosis) - *Oral Medicine: Systemic Diseases*
+587. [Seborrheic Keratosis, Sebaceous Hyperplasia, Actinic Lentigo and Melasma](#om_m30_skin_spots_growths) - *Oral Medicine: Systemic Diseases*
+588. [Xeroderma Pigmentosum and Clouston Syndrome](#om_m30_xeroderma_clouston) - *Oral Medicine: Systemic Diseases*
+589. [Muscular Dystrophy](#om_m30_muscular_dystrophy) - *Oral Medicine: Systemic Diseases*
+590. [Myotonias and Paramyotonia](#om_m30_myotonias) - *Oral Medicine: Systemic Diseases*
+591. [Hemifacial Spasm and Meige's Syndrome (Oromandibular Dystonia)](#om_m30_hemifacial_spasm_meige) - *Oral Medicine: Systemic Diseases*
+592. [Myasthenia Gravis](#om_m30_myasthenia_gravis) - *Oral Medicine: Systemic Diseases*
+593. [Dermatomyositis](#om_m30_dermatomyositis) - *Oral Medicine: Systemic Diseases*
+594. [Moebius Syndrome](#om_m30_moebius_syndrome) - *Oral Medicine: Systemic Diseases*
+595. [Primary Immune Deficiency](#om_m30_primary_immunodeficiency) - *Oral Medicine: Systemic Diseases*
+596. [Drug Allergy and Anaphylaxis](#om_m30_drug_allergy) - *Oral Medicine: Systemic Diseases*
+597. [Syncope and Shock](#om_m30_syncope_shock) - *Oral Medicine: Systemic Diseases*
+598. [Fibro-osseous Lesions: Definition and Classification](#om_m31_fol_classification) - *Oral Medicine: Systemic Diseases*
+599. [Fibrous Dysplasia: Etiology and Types](#om_m31_fd_overview) - *Oral Medicine: Systemic Diseases*
+600. [Fibrous Dysplasia: Clinical Features and McCune-Albright's Syndrome](#om_m31_fd_clinical) - *Oral Medicine: Systemic Diseases*
+601. [Fibrous Dysplasia: Radiographic Features](#om_m31_fd_radiographic) - *Oral Medicine: Systemic Diseases*
+602. [Fibrous Dysplasia: Diagnosis, Differential Diagnosis and Management](#om_m31_fd_differential) - *Oral Medicine: Systemic Diseases*
+603. [Juvenile Ossifying Fibroma](#om_m31_juvenile_ossifying_fibroma) - *Oral Medicine: Systemic Diseases*
+604. [Cherubism](#om_m31_cherubism) - *Oral Medicine: Systemic Diseases*
+605. [Central Giant Cell Granuloma](#om_m31_cgcg) - *Oral Medicine: Systemic Diseases*
+606. [Paget's Disease: Etiology and Clinical Features](#om_m31_paget_clinical) - *Oral Medicine: Systemic Diseases*
+607. [Paget's Disease: Radiographic Features, Diagnosis and Management](#om_m31_paget_radiographic) - *Oral Medicine: Systemic Diseases*
+608. [Florid Osseous Dysplasia](#om_m31_florid_osseous_dysplasia) - *Oral Medicine: Systemic Diseases*
+609. [Cemento-ossifying Fibroma](#om_m31_cemento_ossifying_fibroma) - *Oral Medicine: Systemic Diseases*
+610. [Peripheral Ossifying Fibroma](#om_m31_peripheral_ossifying_fibroma) - *Oral Medicine: Systemic Diseases*
+611. [Osteoporosis](#om_m31_osteoporosis) - *Oral Medicine: Systemic Diseases*
+612. [Infantile Cortical Hyperostosis (Caffey's Disease)](#om_m31_infantile_cortical_hyperostosis) - *Oral Medicine: Systemic Diseases*
+613. [Osteopetrosis](#om_m31_osteopetrosis) - *Oral Medicine: Systemic Diseases*
+614. [Osteogenesis Imperfecta](#om_m31_osteogenesis_imperfecta) - *Oral Medicine: Systemic Diseases*
+615. [Leontiasis Ossea](#om_m31_leontiasis_ossea) - *Oral Medicine: Systemic Diseases*
+616. [Progressive Systemic Sclerosis (Scleroderma): Jaw Changes](#om_m31_scleroderma) - *Oral Medicine: Systemic Diseases*
+617. [Pierre Robin Syndrome](#om_m31_pierre_robin) - *Oral Medicine: Systemic Diseases*
+618. [Marfan's Syndrome](#om_m31_marfan) - *Oral Medicine: Systemic Diseases*
+619. [Down's Syndrome](#om_m31_down_syndrome) - *Oral Medicine: Systemic Diseases*
+620. [Achondroplasia](#om_m31_achondroplasia) - *Oral Medicine: Systemic Diseases*
+621. [Skeletal Fluorosis (Fluoride Toxicity)](#om_m31_skeletal_fluorosis) - *Oral Medicine: Systemic Diseases*
+622. [Generalized Cortical Hyperostosis (Van Buchem Disease)](#om_m31_generalized_cortical_hyperostosis) - *Oral Medicine: Systemic Diseases*
+623. [Massive Osteolysis (Gorham Syndrome)](#om_m31_massive_osteolysis) - *Oral Medicine: Systemic Diseases*
+624. [AIDS: Definition, Epidemiology and Transmission](#om_m32_aids_introduction) - *Oral Medicine: Systemic Diseases*
+625. [The Human Immunodeficiency Virus](#om_m32_hiv_virus) - *Oral Medicine: Systemic Diseases*
+626. [Mechanism of Action of HIV and the Window Period](#om_m32_hiv_pathogenesis) - *Oral Medicine: Systemic Diseases*
+627. [1993 Revised CDC Classification of HIV Infection](#om_m32_hiv_cdc_classification) - *Oral Medicine: Systemic Diseases*
+628. [WHO Clinical Staging and Other Classifications of HIV](#om_m32_hiv_who_staging) - *Oral Medicine: Systemic Diseases*
+629. [AIDS-Related Complex and Clinical Features of AIDS](#om_m32_arc_clinical_features) - *Oral Medicine: Systemic Diseases*
+630. [Oral Manifestations of HIV: Overview and EC-Clearinghouse Classification](#om_m32_hiv_oral_overview) - *Oral Medicine: Systemic Diseases*
+631. [Candidiasis in HIV Infection](#om_m32_hiv_candidiasis) - *Oral Medicine: Systemic Diseases*
+632. [Atypical Periodontal Disease in HIV](#om_m32_hiv_periodontal) - *Oral Medicine: Systemic Diseases*
+633. [Herpes Simplex and Herpes Zoster in HIV](#om_m32_hiv_herpes) - *Oral Medicine: Systemic Diseases*
+634. [Hairy Leukoplakia](#om_m32_hairy_leukoplakia) - *Oral Medicine: Systemic Diseases*
+635. [Kaposi's Sarcoma](#om_m32_kaposi_sarcoma) - *Oral Medicine: Systemic Diseases*
+636. [Uncommon Oral Manifestations of AIDS](#om_m32_hiv_uncommon_oral) - *Oral Medicine: Systemic Diseases*
+637. [Diagnostic Tests for AIDS](#om_m32_hiv_diagnostic_tests) - *Oral Medicine: Systemic Diseases*
+638. [Management of AIDS and HAART](#om_m32_hiv_management) - *Oral Medicine: Systemic Diseases*
+639. [Preventing HIV in the Dental Clinic and Post-Exposure Prophylaxis](#om_m32_hiv_dental_safety) - *Oral Medicine: Systemic Diseases*
+640. [Endocrine System: Glands, Hormones and Classification of Disorders](#om_m33_endocrine_overview) - *Oral Medicine: Systemic Diseases*
+641. [Systemic Disease in the Jaws: General Radiographic Features](#om_m33_systemic_radiographic_principles) - *Oral Medicine: Systemic Diseases*
+642. [Anatomy and Physiology of the Pituitary, Thyroid, Parathyroid and Adrenal Glands](#om_m33_endocrine_physiology) - *Oral Medicine: Systemic Diseases*
+643. [Hyperpituitarism: Gigantism and Acromegaly](#om_m33_hyperpituitarism) - *Oral Medicine: Systemic Diseases*
+644. [Hypopituitarism: Pituitary Dwarfism, Simmond's Disease and Sheehan's Syndrome](#om_m33_hypopituitarism) - *Oral Medicine: Systemic Diseases*
+645. [Progeria](#om_m33_progeria) - *Oral Medicine: Systemic Diseases*
+646. [Hyperthyroidism (Thyrotoxicosis)](#om_m33_hyperthyroidism) - *Oral Medicine: Systemic Diseases*
+647. [Hypothyroidism: Cretinism, Juvenile Myxedema and Myxedema](#om_m33_hypothyroidism) - *Oral Medicine: Systemic Diseases*
+648. [Hyperparathyroidism: Types, Clinical and Oral Features](#om_m33_hyperparathyroidism) - *Oral Medicine: Systemic Diseases*
+649. [Hyperparathyroidism: Radiographic Features and Differential Diagnosis](#om_m33_hyperparathyroidism_radiology) - *Oral Medicine: Systemic Diseases*
+650. [Hypoparathyroidism](#om_m33_hypoparathyroidism) - *Oral Medicine: Systemic Diseases*
+651. [Pseudohypoparathyroidism (Albright Hereditary Osteodystrophy)](#om_m33_pseudohypoparathyroidism) - *Oral Medicine: Systemic Diseases*
+652. [Diabetes Mellitus: Definition, Types, Etiology and Pathogenesis](#om_m33_diabetes_types_pathogenesis) - *Oral Medicine: Systemic Diseases*
+653. [Diabetes Mellitus: Clinical, Oral and Radiographic Features and Complications](#om_m33_diabetes_oral_features) - *Oral Medicine: Systemic Diseases*
+654. [Diabetes Mellitus: Diagnosis and Medical Management](#om_m33_diabetes_diagnosis_management) - *Oral Medicine: Systemic Diseases*
+655. [Diabetes Mellitus: Dental Considerations](#om_m33_diabetes_dental_considerations) - *Oral Medicine: Systemic Diseases*
+656. [Diabetes Insipidus](#om_m33_diabetes_insipidus) - *Oral Medicine: Systemic Diseases*
+657. [Addison's Disease (Chronic Adrenal Insufficiency)](#om_m33_addisons_disease) - *Oral Medicine: Systemic Diseases*
+658. [Adrenogenital Syndrome](#om_m33_adrenogenital_syndrome) - *Oral Medicine: Systemic Diseases*
+659. [Cushing's Syndrome](#om_m33_cushings_syndrome) - *Oral Medicine: Systemic Diseases*
+660. [Acute Adrenal Insufficiency and Steroid Cover](#om_m33_adrenal_insufficiency) - *Oral Medicine: Systemic Diseases*
+661. [Hypergonadism and Hypogonadism](#om_m33_gonadal_disorders) - *Oral Medicine: Systemic Diseases*
+662. [Pregnancy: Oral Changes and Dental Management](#om_m33_pregnancy) - *Oral Medicine: Systemic Diseases*
+663. [Menopause](#om_m33_menopause) - *Oral Medicine: Systemic Diseases*
+664. [Blood: Composition, Plasma Proteins and Basic Facts](#om_m34_blood_composition) - *Oral Medicine: Systemic Diseases*
+665. [Red Blood Cells and Hemoglobin](#om_m34_rbc_hemoglobin) - *Oral Medicine: Systemic Diseases*
+666. [White Blood Cells and Platelets](#om_m34_wbc_platelets) - *Oral Medicine: Systemic Diseases*
+667. [Blood Coagulation, Clotting Factors and Blood Groups](#om_m34_coagulation_blood_groups) - *Oral Medicine: Systemic Diseases*
+668. [Anemia: Definition, Symptoms and Classifications](#om_m34_anemia_classification) - *Oral Medicine: Systemic Diseases*
+669. [Posthemorrhagic Anemia](#om_m34_posthemorrhagic_anemia) - *Oral Medicine: Systemic Diseases*
+670. [Iron Deficiency Anemia](#om_m34_iron_deficiency_anemia) - *Oral Medicine: Systemic Diseases*
+671. [Plummer-Vinson Syndrome](#om_m34_plummer_vinson) - *Oral Medicine: Systemic Diseases*
+672. [Erythroblastosis Fetalis (Hemolytic Disease of the Newborn)](#om_m34_erythroblastosis_fetalis) - *Oral Medicine: Systemic Diseases*
+673. [Sickle Cell Anemia: Pathogenesis, Clinical and Oral Features](#om_m34_sickle_cell_features) - *Oral Medicine: Systemic Diseases*
+674. [Sickle Cell Anemia: Radiographic Features, Management and Dental Considerations](#om_m34_sickle_cell_radiology) - *Oral Medicine: Systemic Diseases*
+675. [Thalassemia: Types, Clinical and Oral Features](#om_m34_thalassemia_features) - *Oral Medicine: Systemic Diseases*
+676. [Thalassemia: Radiographic Features, Diagnosis and Management](#om_m34_thalassemia_radiology) - *Oral Medicine: Systemic Diseases*
+677. [Erythropoietic Porphyria](#om_m34_erythropoietic_porphyria) - *Oral Medicine: Systemic Diseases*
+678. [Megaloblastic Anemia](#om_m34_megaloblastic_anemia) - *Oral Medicine: Systemic Diseases*
+679. [Pernicious Anemia](#om_m34_pernicious_anemia) - *Oral Medicine: Systemic Diseases*
+680. [Aplastic Anemia](#om_m34_aplastic_anemia) - *Oral Medicine: Systemic Diseases*
+681. [Fanconi's Anemia](#om_m34_fanconi_anemia) - *Oral Medicine: Systemic Diseases*
+682. [Uncommon Anemias, Hereditary Spherocytosis and Enzyme Deficiencies](#om_m34_uncommon_anemias) - *Oral Medicine: Systemic Diseases*
+683. [Dental Considerations in Anemia](#om_m34_anemia_dental_considerations) - *Oral Medicine: Systemic Diseases*
+684. [Polycythemia](#om_m34_polycythemia) - *Oral Medicine: Systemic Diseases*
+685. [White Cell Disorders: Classification and Raised Counts](#om_m34_wbc_disorders_classification) - *Oral Medicine: Systemic Diseases*
+686. [Agranulocytosis and Neutropenia](#om_m34_agranulocytosis) - *Oral Medicine: Systemic Diseases*
+687. [Cyclic Neutropenia](#om_m34_cyclic_neutropenia) - *Oral Medicine: Systemic Diseases*
+688. [Chronic Idiopathic Neutropenia and Other Variants](#om_m34_neutropenia_variants) - *Oral Medicine: Systemic Diseases*
+689. [Lazy Leukocyte Syndrome and Chediak-Higashi Syndrome](#om_m34_lazy_leukocyte_chediak) - *Oral Medicine: Systemic Diseases*
+690. [Platelet Disorders and Thrombocytopenic Purpura](#om_m34_thrombocytopenic_purpura) - *Oral Medicine: Systemic Diseases*
+691. [Von Willebrand Disease](#om_m34_von_willebrand_disease) - *Oral Medicine: Systemic Diseases*
+692. [Wiskott-Aldrich Syndrome and Familial Thrombasthenia (Glanzmann's Disease)](#om_m34_platelet_function_disorders) - *Oral Medicine: Systemic Diseases*
+693. [Onyalai and Thrombocytosis](#om_m34_onyalai_thrombocytosis) - *Oral Medicine: Systemic Diseases*
+694. [Hemophilia A and B](#om_m34_hemophilia) - *Oral Medicine: Systemic Diseases*
+695. [Dental Management of Hemophilia](#om_m34_hemophilia_dental) - *Oral Medicine: Systemic Diseases*
+696. [Parahemophilia (Factor V Deficiency) and Hypofibrinogenemia](#om_m34_factor_v_fibrinogen) - *Oral Medicine: Systemic Diseases*
+697. [Macroglobulinemia of Waldenstrom](#om_m34_macroglobulinemia) - *Oral Medicine: Systemic Diseases*
+698. [Hereditary Hemorrhagic Telangiectasia (Osler-Rendu-Weber Syndrome)](#om_m34_hereditary_hemorrhagic_telangiectasia) - *Oral Medicine: Systemic Diseases*
+699. [Rare Hemorrhagic Disorders, DIC and Anticoagulant Bleeding](#om_m34_rare_hemorrhagic_disorders) - *Oral Medicine: Systemic Diseases*
+700. [Vitamins: Definition, Classification and Causes of Deficiency](#om_m35_vitamins_overview) - *Oral Medicine: Systemic Diseases*
+701. [Thiamine (Vitamin B1)](#om_m35_thiamine_b1) - *Oral Medicine: Systemic Diseases*
+702. [Beriberi, Wernicke's Encephalopathy and Korsakoff's Psychosis](#om_m35_beriberi) - *Oral Medicine: Systemic Diseases*
+703. [Riboflavin (Vitamin B2)](#om_m35_riboflavin_b2) - *Oral Medicine: Systemic Diseases*
+704. [Niacin (Vitamin B3) and Pellagra](#om_m35_niacin_pellagra) - *Oral Medicine: Systemic Diseases*
+705. [Pantothenic Acid (Vitamin B5)](#om_m35_pantothenic_acid_b5) - *Oral Medicine: Systemic Diseases*
+706. [Pyridoxine (Vitamin B6) and Biotin (Vitamin B8)](#om_m35_pyridoxine_biotin) - *Oral Medicine: Systemic Diseases*
+707. [Folic Acid (Vitamin B9)](#om_m35_folic_acid_b9) - *Oral Medicine: Systemic Diseases*
+708. [Cyanocobalamin (Vitamin B12)](#om_m35_cyanocobalamin_b12) - *Oral Medicine: Systemic Diseases*
+709. [Choline and Inositol](#om_m35_choline_inositol) - *Oral Medicine: Systemic Diseases*
+710. [Vitamin C (Ascorbic Acid)](#om_m35_vitamin_c) - *Oral Medicine: Systemic Diseases*
+711. [Scurvy](#om_m35_scurvy) - *Oral Medicine: Systemic Diseases*
+712. [Vitamin A (Retinol) and Its Deficiency](#om_m35_vitamin_a) - *Oral Medicine: Systemic Diseases*
+713. [Hypervitaminosis A and Carotenemia](#om_m35_hypervitaminosis_a) - *Oral Medicine: Systemic Diseases*
+714. [Vitamin D: Forms, Metabolism and Functions](#om_m35_vitamin_d) - *Oral Medicine: Systemic Diseases*
+715. [Rickets (Vitamin D Deficient)](#om_m35_rickets) - *Oral Medicine: Systemic Diseases*
+716. [Vitamin D Resistant Rickets (Familial Hypophosphatemia)](#om_m35_vitamin_d_resistant_rickets) - *Oral Medicine: Systemic Diseases*
+717. [Osteomalacia (Adult Rickets)](#om_m35_osteomalacia) - *Oral Medicine: Systemic Diseases*
+718. [Vitamin E (Tocopherol)](#om_m35_vitamin_e) - *Oral Medicine: Systemic Diseases*
+719. [Vitamin K (Phylloquinone)](#om_m35_vitamin_k) - *Oral Medicine: Systemic Diseases*
+720. [Metabolism and Nutritional Disturbances: Definitions and Classification](#om_m36_metabolism_overview) - *Oral Medicine: Systemic Diseases*
+721. [Protein Energy Malnutrition: Marasmus and Kwashiorkor](#om_m36_protein_energy_malnutrition) - *Oral Medicine: Systemic Diseases*
+722. [Amyloidosis](#om_m36_amyloidosis) - *Oral Medicine: Systemic Diseases*
+723. [Porphyria](#om_m36_porphyria) - *Oral Medicine: Systemic Diseases*
+724. [Langerhans Cell Histiocytosis: Names, Variants and Clinical Features](#om_m36_lch_clinical) - *Oral Medicine: Systemic Diseases*
+725. [Langerhans Cell Histiocytosis: Radiographic Features, Diagnosis and Management](#om_m36_lch_radiology) - *Oral Medicine: Systemic Diseases*
+726. [Gaucher's Disease](#om_m36_gaucher_disease) - *Oral Medicine: Systemic Diseases*
+727. [Niemann-Pick Disease and Tay-Sachs Disease](#om_m36_niemann_pick_tay_sachs) - *Oral Medicine: Systemic Diseases*
+728. [Hurler's Syndrome](#om_m36_hurler_syndrome) - *Oral Medicine: Systemic Diseases*
+729. [Hereditary Fructose Intolerance, Lipoid Proteinosis and Hypoglycemia](#om_m36_fructose_intolerance_hypoglycemia) - *Oral Medicine: Systemic Diseases*
+730. [Acrodermatitis Enteropathica (Zinc Deficiency)](#om_m36_acrodermatitis_enteropathica) - *Oral Medicine: Systemic Diseases*
+731. [Phosphorus and Hypophosphatasia](#om_m36_hypophosphatasia) - *Oral Medicine: Systemic Diseases*
+732. [Calcium and Magnesium](#om_m36_calcium_magnesium) - *Oral Medicine: Systemic Diseases*
+733. [Sodium and Potassium](#om_m36_sodium_potassium) - *Oral Medicine: Systemic Diseases*
+734. [Malabsorption Syndrome (Sprue, Celiac Disease)](#om_m36_malabsorption_syndrome) - *Oral Medicine: Systemic Diseases*
+735. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+736. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+737. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+738. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+739. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+740. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+741. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+742. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+743. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+744. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+745. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+746. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+747. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+748. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+749. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+750. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+751. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+752. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+753. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+754. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+755. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+756. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+757. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+758. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+759. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+760. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+761. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+762. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+763. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+764. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+765. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+766. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+767. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+768. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+769. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+770. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+771. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+772. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+773. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+774. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+775. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+776. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+777. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+778. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+779. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+780. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+781. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+782. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+783. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -13581,6 +13608,2868 @@ Occlusal wear should reduce occlusal face height and increase the freeway space,
 - And at 50 to 70 years? (Answer: 90 percent [DMR p480].)
 - Radiographic look of pulpal sclerosis? (Answer: Ill-defined collection of fine radiopacities [DMR p480].)
 - Clinical importance? (Answer: Difficult endodontic treatment [DMR p480].)
+
+
+---
+
+<a id='om_m07_genetics'></a>
+## Developmental Disturbances of the Face and Jaws: Terms, Inheritance and Classification
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Congenital: present at or before birth but not necessarily inherited (TOM p148, DMR p842).
+- Hereditary: passed on by genes; may show only after years (TOM p148, DMR p842).
+- Each somatic cell has 23 pairs of chromosomes, 22 of them autosomes (TOM p148, DMR p842).
+- Four patterns: autosomal dominant, autosomal recessive, X-linked dominant, X-linked recessive (TOM p148-149, DMR p842).
+- Defects arise in the branchial system or from failed migration of neural crest cells (TOM p149).
+
+> [!TIP]
+> **Clinical Pearl:** Congenital answers when, hereditary answers how. A disease can be one, the other, or both (TOM p148).
+
+> [!NOTE]
+> **Layman's Intuition — Family Recipe:**
+> A dominant recipe is cooked in every generation. A recessive one appears only when both parents hand over the same hidden page.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p171, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Enumerate the developmental disturbances of the jaws. Write in detail about facial hemiatrophy (TB).
+* **Short Notes (5 Marks each):** (a) Patterns of inheritance; (b) Congenital versus hereditary; (c) Developmental abnormalities of the soft tissues of the face.
+* **Brief Answers (2 Marks each):** (1) Define congenital; (2) What is an allele; (3) Homozygous and heterozygous; (4) Autosome; (5) Four syndromes with gingival hyperplasia.
+
+### Say It Word for Word
+* **Congenital:** "Present at or before birth but not necessarily inherited, i.e. transmitted through the genes." *(TOM p148)*
+* **Hereditary:** "They are apparent at birth but some may not become evident for years." *(TOM p148)*
+* **Gene:** "Gene is the determinant of hereditary characteristics and is a portion of DNA coded for the synthesis of specific protein or polypeptide chain." *(DMR p842)*
+* **Locus:** "Locus is the site occupied by the gene on chromosome." *(TOM p148)*
+
+
+#### 2. The Cell and the Gene
+
+*(TOM p148, DMR p842)*
+
+| Term | Meaning |
+| :--- | :--- |
+| **Chromosome** | Nuclear structure made of DNA; contains the units called genes |
+| **Autosomes** | The 22 pairs other than the one pair of sex chromosomes |
+| **Gene** | Portion of DNA coded for one protein or polypeptide chain; determines hereditary characters |
+| **Locus** | Site of the gene on the chromosome |
+| **Allele** | One of the alternative forms that a gene may take |
+| **Homozygous** | Both alleles at a locus are identical |
+| **Heterozygous** | The two alleles are different |
+| **Dominant gene** | Shows its trait in the heterozygous state |
+
+DMR adds **genetic mutations** from altered environmental factors as a third cause; for most disturbances the cause is unknown *(DMR p842)*.
+
+
+#### 3. Patterns of Inheritance
+
+*(TOM p148-149, DMR p842)*
+
+| Pattern | Who is affected | How it passes |
+| :--- | :--- | :--- |
+| **Autosomal dominant** | Males and females equally; at least one parent affected | No skipping of a generation; affected person usually passes the trait to the offspring |
+| **Autosomal recessive** | Males and females equally | Appears only in siblings, not in offspring, parents or other relatives; **one-fourth** of siblings affected |
+| **X-linked dominant** | Females more, as they have twice as many X chromosomes | Affected female passes the gene to **half** of her offspring |
+| **X-linked recessive** | Males much more | Affected man passes it to his daughters, who are carriers; **never from father to son** |
+
+### Embryology *(TOM p149)*
+Head and neck anomalies originate while the **branchial system** changes into its adult derivatives. They can also follow failure of migration of **neural crest cells**.
+
+
+#### 4. Developmental Abnormalities of the Jaw Bones
+
+### TOM Outline *(TOM p148)*
+Agnathia, micrognathia, macrognathia, facial hemihypertrophy, facial hemiatrophy, hemi-maxillofacial dysplasia, cleidocranial dysplasia, craniofacial dysostosis, mandibulofacial dysostosis, hyperplasia of the maxillary tuberosity, hyperplasia of the coronoid process, focal osteoporotic bone marrow defect, chondroectodermal dysplasia, arhinencephaly, phlebectasia, ectodermal dysplasia, and the Gardner, Turner, Apert, Kallmann, Johanson-Blizzard, Hallermann-Streiff, Russell-Silver and distal arthrogryposis syndromes.
+
+### DMR Table 34.2 *(DMR p845)*
+
+| Group | Members |
+| :--- | :--- |
+| **Size and absence** | Agnathia, agenesis, micrognathia, macrognathia, accessory maxilla (distomus) |
+| **One side of the face** | Congenital unilateral hyperplasia; congenital unilateral hypoplasia (craniofacial microsomia, Goldenhar syndrome); progressive facial hemiatrophy; facial hemihypertrophy; segmental odontomaxillary dysplasia |
+| **Disturbance of growth** | Torticollis (wry neck), Klippel Feil syndrome (cervical spine), congenital elevation of the scapula, pterygium colli (web neck), Turner's syndrome, Bonneric-Vilnick syndrome, burns |
+| **Facial clefts** | Cleft lip, double lip, cleft palate, mandibular clefts |
+| **Bone texture** | Osteogenesis imperfecta, osteopetrosis, idiopathic hypercalcemia, pyknodysostosis, melorheostosis, progressive diaphyseal dysplasia (Engelmann), familial metaphyseal dysplasia (Pyle) |
+| **Cartilage and storage** | Chondroectodermal dysplasia, achondroplasia, lipochondrodystrophy (gargoylism, Hurler), Morquio's disease, chondrodystrophia calcificans congenita |
+| **Skull and face** | Cleidocranial dysostosis, congenital craniostenosis (oxycephaly, acrocephaly), "anhidrocephaly", ocular hypertelorism, ocular hypotelorism, craniofacial dysostosis, Apert's syndrome, mandibulofacial dysostosis, microcephaly, macrocephaly, Pierre Robin syndrome, arhinencephaly |
+| **Whole body** | Marfan's syndrome, Laurence Moon-Biedl syndrome, Leri's pleonostenosis, inverted Marfan's syndrome (dysmorphodystrophica mesodermalis congenita), mental defectives |
+| **Local** | Hyperplasia of the maxillary tuberosity and of the coronoid process, focal osteoporotic bone marrow defects, developmental lingual mandibular gland depression, abnormalities of the dental arches |
+
+*The grouping in the first column is added for learning (extra); DMR prints one numbered list of 46.*
+
+
+#### 5. Developmental Abnormalities of the Soft Tissues
+
+### DMR Table 34.1 *(DMR p843)*
+
+| Part | Conditions |
+| :--- | :--- |
+| **Lips** | Cleft lip, double lip, congenital lip pits and fissures, cheilitis granulomatosa, cheilitis glandularis |
+| **Oral mucosa** | Fordyce's granules, melanosis, Sturge-Weber syndrome |
+| **Tongue** | Microglossia, macroglossia, fissured or scrotal tongue, ankyloglossia, cleft tongue, median rhomboid glossitis, geographic tongue, lingual thyroid nodule, lingual varicosities |
+| **Gingiva** | Hereditary and developmental gingival fibromatosis |
+| **Lymphoid tissue** | Reactive lymphoid hyperplasia, lymphoepithelial cyst, angiolymphoid hyperplasia with eosinophils (Kimura's disease), lymphoid hemangioma |
+| **Salivary glands** | Agenesis, aplasia, hyperplasia, diverticuli, ectopic gland, accessory duct, atresia, static bone cavities |
+
+**Syndromes with gingival hyperplasia** *(DMR p843)*: Rutherford, Cannon, Cross, Murray Puretic Drescher, Zimmerman or Labaud, Papillon Lefevre, Cowden's, tuberous sclerosis, Sturge-Weber, Melkersson Rosenthal.
+
+**Must-draw:** Four small family trees: autosomal dominant, autosomal recessive, X-linked dominant and X-linked recessive. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Congenital versus Hereditary (TOM p148, DMR p842)
+
+| Point | Congenital | Hereditary |
+| --- | --- | --- |
+| Present at birth | Yes | Yes, but may become evident only after years |
+| Through genes | Not necessarily | Yes |
+| Example | Facial cleft from folate deficiency | Cleidocranial dysplasia |
+
+
+##### Four Patterns of Inheritance (TOM p148-149)
+
+| Pattern | Sex | Rule |
+| --- | --- | --- |
+| Autosomal dominant | Equal | No skipped generation |
+| Autosomal recessive | Equal | One-fourth of siblings |
+| X-linked dominant | Females more | Half of a mother's offspring |
+| X-linked recessive | Males more | No father to son transmission |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four small family trees: autosomal dominant, autosomal recessive, X-linked dominant and X-linked recessive.
+
+
+### High-Yield Viva Voce Pearls
+- Define congenital. (Answer: Present at or before birth but not necessarily inherited [TOM p148, DMR p842].)
+- Define hereditary. (Answer: Transmitted by genes; apparent at birth, though some become evident only after years [TOM p148, DMR p842].)
+- How many pairs of chromosomes and autosomes? (Answer: 23 pairs, of which 22 are autosomes and one is the pair of sex chromosomes [TOM p148].)
+- What is a locus? (Answer: Site occupied by the gene on the chromosome [TOM p148].)
+- What is an allele? (Answer: An alternative form that a gene may take [TOM p148].)
+- Homozygous versus heterozygous? (Answer: Identical alleles at a locus versus different alleles [TOM p148].)
+- When is a gene dominant? (Answer: When it shows its trait in the heterozygous state [TOM p148].)
+- Two rules of autosomal dominant inheritance? (Answer: At least one affected parent and no skipped generation [TOM p148].)
+- What fraction of siblings is affected in autosomal recessive inheritance? (Answer: One-fourth [TOM p148].)
+- Why are females more affected in X-linked dominant traits? (Answer: They have twice as many X chromosomes [TOM p148].)
+- To whom does a man with an X-linked recessive trait pass it? (Answer: To his daughters, who become carriers; never to his son [TOM p149].)
+- Embryological basis of head and neck anomalies? (Answer: Faulty change of the branchial system or failed migration of neural crest cells [TOM p149].)
+- Name four syndromes with gingival hyperplasia. (Answer: Rutherford, Cannon, Cross and Cowden's [DMR p843].)
+- What is Kimura's disease? (Answer: Angiolymphoid hyperplasia with eosinophils [DMR p843].)
+- What is distomus? (Answer: Accessory maxilla [DMR p845].)
+
+
+---
+
+<a id='om_m07_agnathia'></a>
+## Agnathia and Agenesis of the Jaws
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Agnathia (hypognathous): total absence of one or both jaws; very rare (TOM p149).
+- Agenesis: failure of development of some part of the maxilla or mandible (DMR p843).
+- A vertical slit may take the place of the mouth (TOM p149, DMR p843).
+- The ear is often deformed or absent on the affected side (TOM p149, DMR p843).
+- Most common part missing in agenesis: the condyle (DMR p843).
+
+> [!TIP]
+> **Clinical Pearl:** Look at the ear when the jaw is missing. Both come from the same region, so a missing ramus often goes with a deformed ear (TOM p149).
+
+> [!NOTE]
+> **Layman's Intuition — House Without a Ground Floor:**
+> The upper floor looks fine, but the floor below was never built. In agenesis only one room is missing.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Agnathia; (b) Agenesis of the condyle.
+* **Brief Answers (2 Marks each):** (1) Define agnathia; (2) Synonym of agnathia; (3) Agnathia versus agenesis; (4) Four abnormalities seen with agnathia; (5) To which side does the chin deviate in agenesis.
+
+### Say It Word for Word
+* **Agnathia:** "Agnathia, derived from gnathus meaning the jaws, is total absence of either one or both the jawbones." *(TOM p149)*
+* **Agnathia (DMR):** "This is a rare congenital defect characterized by the absence of the maxilla or mandible." *(DMR p843)*
+* **Agenesis:** "This is the failure of development of some part of the maxilla or mandible." *(DMR p843)*
+
+
+#### 2. Clinical Features of Agnathia
+
+*(TOM p149, DMR p843)*
+* **Absent mandible:** the upper face may be normal; the skin of the lower face is continuous with the **suprasternal integument**.
+* **Hyoid bone** may be absent, although a rudimentary tongue is present.
+* **Vertical slit** in place of the buccal orifice.
+* **Ear** deformed or absent when one ramus is absent.
+* **Associated:** absent or dysplastic ears, absent or hypoplastic tongue, cleft palate, hypertelorism, microstomia, narrow auditory canal, palpebral fissures slanting down.
+
+
+#### 3. Agenesis of a Part of the Jaw
+
+*(DMR p843)*
+* The **mandible** is affected more than the maxilla.
+* It may involve the condyle, the ramus or the entire mandible on one side. **Absence of the condyle** is the most common; there is no articular fossa and the articular eminence is rudimentary or absent.
+* The **chin deviates to the affected side**.
+* The anteroposterior diameter of the ramus is reduced and the coronoid may be absent.
+* In the maxilla it may involve one maxillary process, the premaxilla, or both.
+
+
+#### 4. Management
+
+* **Surgical reconstruction:** difficult, but it should be carried out *(TOM p149)*.
+* DMR gives no treatment for either condition *(DMR p843)*.
+
+**Must-draw:** Face with an absent mandible: normal upper face, vertical slit for a mouth, deformed ear, skin running into the neck. Beside it a mandible without one condyle. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Agnathia versus Agenesis versus Micrognathia (TOM p149, DMR p843)
+
+| Term | Meaning | Example |
+| --- | --- | --- |
+| Agnathia | Whole jaw absent | No mandible, slit for a mouth |
+| Agenesis | Part of a jaw absent | No condyle |
+| Micrognathia | Jaw present but small | Pierre Robin syndrome |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Face with an absent mandible: normal upper face, vertical slit for a mouth, deformed ear, skin running into the neck. Beside it a mandible without one condyle.
+
+
+### High-Yield Viva Voce Pearls
+- Define agnathia. (Answer: Total absence of one or both jawbones [TOM p149].)
+- Another name for agnathia? (Answer: Hypognathous [TOM p149, DMR p843].)
+- What does gnathus mean? (Answer: Jaw [TOM p149].)
+- Define agenesis of the jaw. (Answer: Failure of development of some part of the maxilla or mandible [DMR p843].)
+- With what is the skin of the lower face continuous when the mandible is absent? (Answer: The suprasternal integument [TOM p149].)
+- What may replace the mouth opening? (Answer: A vertical slit [TOM p149, DMR p843].)
+- Which neck bone may be missing? (Answer: The hyoid bone [TOM p149].)
+- Why look at the ear? (Answer: It is often deformed or absent when the ramus is absent [TOM p149].)
+- Three other abnormalities with agnathia? (Answer: Cleft palate, hypertelorism and microstomia [TOM p149].)
+- Which jaw is affected more by agenesis? (Answer: The mandible [DMR p843].)
+- Most common part missing? (Answer: The condyle [DMR p843].)
+- What happens to the joint when the condyle is absent? (Answer: No articular fossa; the eminence is rudimentary or absent [DMR p843].)
+- To which side does the chin move? (Answer: To the affected side [DMR p843].)
+- Treatment of agnathia? (Answer: Surgical reconstruction [TOM p149].)
+
+
+---
+
+<a id='om_m07_micrognathia'></a>
+## Micrognathia
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- A severely deficient, small jaw, most often the mandible (TOM p149, DMR p843).
+- Apparent: abnormal position of the jaw. True: small jaw, congenital or acquired (TOM p149, DMR p844).
+- Acquired type follows ankylosis of the TMJ (TOM p149, DMR p844).
+- Pierre Robin syndrome: cleft palate, micrognathia, glossoptosis (TOM p149, DMR p844).
+- In infants it hinders breathing and feeding (TOM p150, DMR p844).
+
+> [!TIP]
+> **Clinical Pearl:** Protect the airway first. In a small jaw the tongue falls back and blocks the oropharynx (TOM p150).
+
+> [!NOTE]
+> **Layman's Intuition — Big Tongue, Small Room:**
+> Furniture for a hall pushed into a small room blocks the door. The tongue blocks the airway.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define micrognathia. Describe its types, etiology, clinical features and management.
+* **Short Notes (5 Marks each):** (a) True micrognathia; (b) Acquired micrognathia; (c) Syndromes associated with micrognathia.
+* **Brief Answers (2 Marks each):** (1) Apparent micrognathia; (2) Pierre Robin triad; (3) Two causes of acquired micrognathia; (4) Look of maxillary micrognathia; (5) Chin button in micrognathia.
+
+### Say It Word for Word
+* **Micrognathia:** "Micrognathia is a severely deficient jaw, most commonly affects the mandible." *(TOM p149)*
+* **Micrognathia (DMR):** "This means small jaws, either the maxilla or the mandible may be affected." *(DMR p843)*
+* **Apparent micrognathia:** "This is not due to abnormality of small jaw, in terms of size but rather due to an abnormal positioning or abnormal relation of one jaw to another, which produces illusion of micrognathia" *(TOM p149)*
+
+
+#### 2. Types and Etiology
+
+| Type | Cause |
+| :--- | :--- |
+| **Apparent** | Abnormal position or relation of one jaw to the other; posterior position of the mandible or a **steep mandibular angle** gives an apparent retrusion *(TOM p149, DMR p844)* |
+| **True, congenital** | Exact cause not known *(DMR p844)*; often with congenital heart disease and Pierre Robin syndrome *(TOM p149, DMR p844)*. **Forceps delivery** that bruises the temporomandibular joint *(TOM p149)* |
+| **True, acquired** | Disturbance of the TMJ, **ankylosis** *(TOM p149, DMR p844)*; mouth breathing for the maxilla; agenesis of the condyle *(TOM p149)* |
+
+**Pierre Robin syndrome:** cleft palate, micrognathia and glossoptosis *(TOM p149, DMR p844)*.
+
+**Syndromes with micrognathia** *(TOM p150, DMR p844)*: Pierre Robin, Hallermann-Streiff, trisomy 13, trisomy 18, Turner, Treacher Collins and Marfan's.
+
+
+#### 3. Clinical Features
+
+* **Maxilla:** deficient premaxillary area; the **middle third of the face looks retracted** *(TOM p150, DMR p844)*.
+* **Mandible, true type:** uncommon; severe retrusion of the chin, **steep mandibular angle** and **deficient chin button** *(TOM p150, DMR p844)*.
+* **Teeth:** not enough room, abnormal alignment and occlusion *(TOM p150, DMR p844)*.
+* **Infant:** difficulty in feeding, special nipples may be needed; the tongue is forced back into the oropharynx and blocks the air passage *(TOM p150)*.
+
+
+#### 4. Management
+
+* **Orthognathic surgery**, followed by an orthodontic appliance *(TOM p150, DMR p844)*.
+* **Small maxilla:** align the teeth, then move and elongate the maxilla so that **3 to 4 mm** of the upper central incisors show on smiling *(TOM p150)*.
+* **Small mandible:** surgical advancement of the mandible and chin according to the degree of deformity *(TOM p150)*.
+
+**Must-draw:** Three profiles: normal, micrognathia with a retruded chin, macrognathia with a prominent chin, and the tongue blocking the airway in the small jaw. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Apparent versus True Micrognathia (TOM p149, DMR p844)
+
+| Point | Apparent | True |
+| --- | --- | --- |
+| Size of jaw | Normal | Small |
+| Reason | Position or relation | Congenital or acquired defect |
+| Example | Steep mandibular angle | Ankylosis of the TMJ |
+
+
+##### Micrognathia versus Macrognathia (TOM p150, DMR p844-846)
+
+| Point | Micrognathia | Macrognathia |
+| --- | --- | --- |
+| Chin button | Deficient | Prominent |
+| Skeletal class | Class II | Class III |
+| Typical cause | Ankylosis, Pierre Robin | Acromegaly, pituitary gigantism |
+| Surgery | Advancement | Resection, osteotomy |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three profiles: normal, micrognathia with a retruded chin, macrognathia with a prominent chin, and the tongue blocking the airway in the small jaw.
+
+
+### High-Yield Viva Voce Pearls
+- Define micrognathia. (Answer: A severely deficient jaw, most commonly the mandible [TOM p149].)
+- Two main types? (Answer: Apparent and true [TOM p149, DMR p844].)
+- What is apparent micrognathia? (Answer: Illusion of a small jaw from its abnormal position [TOM p149, DMR p844].)
+- Two types of true micrognathia? (Answer: Congenital and acquired [TOM p149, DMR p844].)
+- Main cause of the acquired type? (Answer: Ankylosis of the TMJ [TOM p149, DMR p844].)
+- How can forceps delivery cause it? (Answer: It bruises the TMJ and the mandible does not develop [TOM p149].)
+- Triad of Pierre Robin syndrome? (Answer: Cleft palate, micrognathia and glossoptosis [TOM p149, DMR p844].)
+- Which habit may cause maxillary micrognathia? (Answer: Mouth breathing [TOM p149].)
+- Two trisomies with micrognathia? (Answer: Trisomy 13 and trisomy 18 [TOM p150].)
+- Look of maxillary micrognathia? (Answer: Middle third of the face appears retracted [TOM p150].)
+- Three signs of true mandibular micrognathia? (Answer: Retruded chin, steep mandibular angle and deficient chin button [TOM p150].)
+- Why is breathing difficult? (Answer: The tongue is forced back into the oropharynx [TOM p150].)
+- Main treatment? (Answer: Orthognathic surgery followed by orthodontics [TOM p150].)
+- How much upper incisor should show on smiling after correction? (Answer: 3 to 4 mm [TOM p150].)
+- Skeletal class on the cephalogram? (Answer: Class II [DMR p844].)
+
+
+---
+
+<a id='om_m07_macrognathia'></a>
+## Macrognathia
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Abnormally large jaws; megagnathia (TOM p150, DMR p844).
+- Pituitary gigantism, Paget's disease, acromegaly (TOM p150, DMR p844).
+- Prognathism with a prominent chin button (TOM p150, DMR p846).
+- Long maxilla gives a gummy smile (TOM p150, DMR p846).
+- Treatment: osteotomy, then orthodontics (TOM p150, DMR p846).
+
+> [!TIP]
+> **Clinical Pearl:** A jaw that grows in an adult is acromegaly until proved otherwise: ask about rings and shoes (extra). The books list acromegaly as a cause (TOM p150).
+
+> [!NOTE]
+> **Layman's Intuition — Drawer Pulled Out Too Far:**
+> The lower drawer is longer than the cupboard and sticks out in front.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Macrognathia; (b) Mandibular prognathism.
+* **Brief Answers (2 Marks each):** (1) Define macrognathia; (2) Synonym; (3) Three causes; (4) Gummy smile; (5) Treatment.
+
+### Say It Word for Word
+* **Macrognathia:** "It refers to the condition of abnormally large jaws." *(TOM p150)*
+* **Macrognathia (DMR):** "This refers to a condition of abnormally large jaws." *(DMR p844)*
+
+
+#### 2. Etiology
+
+* **Pituitary gigantism:** the entire skeleton is enlarged *(TOM p150, DMR p844)*.
+* **Paget's disease:** overgrowth of the cranium and maxilla *(TOM p150, DMR p844)*.
+* **Acromegaly:** progressive enlargement of the mandible from hyperpituitarism in adults *(TOM p150, DMR p844)*.
+* **Hereditary** and **leontiasis ossea** *(DMR p844)*.
+
+
+#### 3. Clinical Features
+
+* **Prognathism** is common. Reasons: disparity in size of the jaws; maxilla placed posteriorly in relation to the cranium *(TOM p150, DMR p846)*; excessive condylar growth and anterior position of the glenoid fossa *(DMR p846)*.
+* **Mandible:** larger than normal, body length increased *(TOM p150, DMR p846)*.
+* **Ramus:** large, forming a **less steep** angle with the body in TOM *(p150)*; a **steep** angle in DMR *(p846)*.
+* **Chin button** prominent *(TOM p150, DMR p846)*.
+* **Gummy smile:** when the maxilla is too long *(TOM p150, DMR p846)*.
+* **Cephalogram:** skeletal Class III *(DMR p845)*.
+
+
+#### 4. Management
+
+**Osteotomy:** resection of a portion of the mandible to decrease its length, followed by orthodontic treatment *(TOM p150, DMR p846)*.
+
+**Must-draw:** Profile with a long mandible, prominent chin button and Class III incisors, and the segment removed in osteotomy. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Angle of the Ramus in the Two Books (TOM p150, DMR p846)
+
+| Book | Statement |
+| --- | --- |
+| TOM | Large ramus which forms a less steep angle with the body |
+| DMR | Ramus forms a steep angle with the body |
+
+
+##### Three Diseases with Large Jaws (TOM p150)
+
+| Disease | What grows |
+| --- | --- |
+| Pituitary gigantism | Whole skeleton |
+| Paget's disease | Cranium and maxilla |
+| Acromegaly | Mandible, in an adult |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Profile with a long mandible, prominent chin button and Class III incisors, and the segment removed in osteotomy.
+
+
+### High-Yield Viva Voce Pearls
+- Define macrognathia. (Answer: Abnormally large jaws [TOM p150, DMR p844].)
+- Another name? (Answer: Megagnathia [TOM p150, DMR p844].)
+- Which jaw is most often affected? (Answer: The mandible [TOM p150].)
+- Three causes? (Answer: Pituitary gigantism, Paget's disease and acromegaly [TOM p150].)
+- What grows in Paget's disease? (Answer: Cranium and maxilla [TOM p150].)
+- What is acromegaly? (Answer: Hyperpituitarism in adults with progressive enlargement of the mandible [TOM p150].)
+- Which extra cause does DMR list? (Answer: Leontiasis ossea [DMR p844].)
+- Two reasons for mandibular prognathism besides jaw size? (Answer: Posterior position of the maxilla and anterior position of the glenoid fossa [TOM p150, DMR p846].)
+- Describe the chin. (Answer: Prominent chin button [TOM p150, DMR p846].)
+- What is a gummy smile due to? (Answer: An upper jaw that is too long [TOM p150].)
+- Skeletal class? (Answer: Class III [DMR p845].)
+- Treatment? (Answer: Osteotomy with resection of a part of the mandible, then orthodontics [TOM p150, DMR p846].)
+- How do the books differ on the ramus? (Answer: Less steep angle in TOM, steep angle in DMR [TOM p150, DMR p846].)
+
+
+---
+
+<a id='om_m07_facial_clefts'></a>
+## Facial Clefts (Oral Fissures): Origin, Features and Radiology
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Failure of fusion of the developmental processes of the face (DMR p846).
+- Cleft lip: medial nasal and maxillary processes fail to fuse (DMR p847).
+- Cleft palate: lateral palatal shelves fail to fuse (DMR p847).
+- Cleft lip with or without palate: males more. Cleft palate alone: females more (DMR p847).
+- Film: vertical radiolucent defect, missing lateral incisor, supernumerary teeth (DMR p848).
+
+> [!TIP]
+> **Clinical Pearl:** Look at the uvula. A bifid uvula may be the only sign of a submucous cleft (DMR p847).
+
+> [!NOTE]
+> **Layman's Intuition — Zip That Did Not Close:**
+> The two sides of the zip met, but the slider stopped halfway. The least fault is a gap at the very end, the uvula.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Classify facial clefts. Describe the development, clinical and radiographic features of cleft lip and palate.
+* **Short Notes (5 Marks each):** (a) Radiographic features of cleft palate; (b) Submucous cleft; (c) Causes of cleft lip and palate.
+* **Brief Answers (2 Marks each):** (1) Define facial cleft; (2) Four oral fissures; (3) Van der Woude syndrome; (4) Dental anomalies in a cleft; (5) Sex distribution.
+
+### Say It Word for Word
+* **Facial clefts:** "A failure of fusion of the developmental process of the face during fetal development may result in a variety of facial clefts." *(DMR p846)*
+
+
+#### 2. Types and Development
+
+*(DMR p846-847)*
+* **Oral fissures:** cleft lip, double lip, cleft palate, mandibular clefts. Cleft of the **lower lip** is very rare.
+* **Cleft lip with or without cleft palate (CL/P)** and **cleft palate (CP)** are two different conditions with different etiologies.
+
+| Cleft | What fails to fuse | Range |
+| :--- | :--- | :--- |
+| **Cleft lip** | Medial nasal process and maxillary process | Unilateral cleft lip to bilateral complete cleft of lip, alveolus, hard and soft palate |
+| **Cleft palate** | Lateral palatal shelves | Bifid uvula to complete cleft of hard and soft palate |
+
+### Etiology *(DMR p847)*
+Not completely understood.
+* **Syndromes:** velocardiofacial (del 22q.11: cleft palate, facial and cardiac abnormalities); **Van der Woude** (cleft lip or palate with lip pits).
+* **Nutrition:** prenatal **folate** deficiency.
+* Teratogens, stress, defects of vascular supply.
+* **Mechanical interference** with closure: cleft palate in Pierre Robin syndrome.
+
+
+#### 3. Clinical Features
+
+*(DMR p847-848)*
+* **Sex:** CL/P more in males, CP more in females.
+* **Cleft lip:** from a notch in the upper lip to extension into the nostril with a deformed ala of the nose. As severity increases, the alveolar process and palate are included. **Bilateral** cleft lip goes with cleft palate more often.
+* **Cleft palate, least form:** **submucous cleft**; the palate looks intact, but there is a bifid uvula or a notch in the posterior border of the hard palate.
+* **Most severe:** complete cleft of the hard and soft palate, through the alveolus at the **lateral incisor** on one or both sides.
+* **Teeth:** missing, hypoplastic and supernumerary teeth near the cleft.
+* **Function:** speech and swallowing are disturbed; **ear infections** from abnormal anatomy of the Eustachian tube.
+
+
+#### 4. Radiographic Features and Management
+
+*(DMR p846-848)*
+* **Well-defined vertical radiolucent defect** in the alveolar bone; it may extend to the floor of the nasal cavity.
+* Absent maxillary lateral incisor, supernumerary, malformed and poorly placed teeth.
+* Delayed development of teeth and more hypodontia in both arches.
+* **Repaired cleft:** no clear defect, only a **vertically short alveolar process**.
+* **CT:** defect in the hard or soft palate; the nasal septum may be deviated and the sinus mucosa thickened *(DMR p846)*.
+* **Bilateral cleft, cephalogram:** narrow maxillary arch and malposed premaxilla; the collapsed upper lip gives a relative Class III look *(DMR p847)*.
+
+**Management:** under the guidance of the **Cleft Palate Team** *(DMR p848)*. The surgical steps are in the cleft lip and cleft palate topics of the lip and palate chapters.
+
+**Must-draw:** Palate from below with a unilateral cleft through the lateral incisor region, and the film showing a vertical dark defect with a missing lateral incisor. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Cleft Lip with or without Palate versus Cleft Palate Alone (DMR p847)
+
+| Point | CL/P | CP |
+| --- | --- | --- |
+| Failure of fusion | Medial nasal with maxillary process | Lateral palatal shelves |
+| Sex | Males | Females |
+| Least form | Notch in the upper lip | Submucous cleft, bifid uvula |
+
+
+##### Unrepaired versus Repaired Cleft on the Film (DMR p848)
+
+| Point | Unrepaired | Repaired |
+| --- | --- | --- |
+| Alveolar bone | Well-defined vertical defect | No clear defect |
+| Clue | Missing lateral incisor | Vertically short alveolar process |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Palate from below with a unilateral cleft through the lateral incisor region, and the film showing a vertical dark defect with a missing lateral incisor.
+
+
+### High-Yield Viva Voce Pearls
+- Define facial cleft. (Answer: Failure of fusion of the developmental processes of the face during fetal life [DMR p846].)
+- Name four oral fissures. (Answer: Cleft lip, double lip, cleft palate and mandibular clefts [DMR p846].)
+- Which processes fail to fuse in cleft lip? (Answer: Medial nasal process and maxillary process [DMR p847].)
+- What fails to fuse in cleft palate? (Answer: The lateral palatal shelves [DMR p847].)
+- Which cleft is very rare? (Answer: Cleft of the lower lip [DMR p847].)
+- Sex distribution? (Answer: Cleft lip with or without palate in males, cleft palate alone in females [DMR p847].)
+- What is Van der Woude syndrome? (Answer: Cleft lip or palate with lip pits [DMR p847].)
+- Which vitamin deficiency is linked with clefts? (Answer: Prenatal folate deficiency [DMR p847].)
+- Mechanism of cleft in Pierre Robin syndrome? (Answer: Mechanical interference with closure of the embryonic processes [DMR p847].)
+- What is a submucous cleft? (Answer: Palate looks intact except for a bifid uvula or a notch in the hard palate [DMR p847].)
+- Through which tooth region does the alveolar cleft pass? (Answer: The lateral incisor [DMR p847].)
+- Why are ear infections common? (Answer: Abnormal anatomy of the Eustachian tube [DMR p848].)
+- Radiographic picture of a cleft? (Answer: Well-defined vertical radiolucent defect in the alveolar bone [DMR p848].)
+- How does a repaired cleft look? (Answer: Vertically short alveolar process at the site [DMR p848].)
+- Who should guide the treatment? (Answer: The Cleft Palate Team [DMR p848].)
+
+
+---
+
+<a id='om_m07_hemihypertrophy'></a>
+## Facial Hemihypertrophy (Hemihyperplasia, Friedreich's Disease)
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Enlargement of half of the face, by hyperplasia rather than hypertrophy (TOM p150, DMR p848).
+- Synonyms: Friedreich's disease, hemihyperplasia (TOM p150, DMR p848).
+- Teeth on that side: large crowns and roots, early eruption, early loss of primary teeth (TOM p151, DMR p848).
+- One half of the tongue is large; cheek mucosa hangs in velvety folds (TOM p151, DMR p848).
+- Beckwith-Wiedemann syndrome brings Wilms' tumor (DMR p848).
+
+> [!TIP]
+> **Clinical Pearl:** Look at the teeth. Large teeth and early eruption separate it from condylar hyperplasia (DMR p849).
+
+> [!NOTE]
+> **Layman's Intuition — One Side of the Dough Rises More:**
+> Both halves rise together, but one half had more yeast from the start.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe facial hemihypertrophy under etiology, clinical features, oral manifestations, radiology, differential diagnosis and management.
+* **Short Notes (5 Marks each):** (a) Dentition in facial hemihypertrophy; (b) Hemihypertrophy versus condylar hyperplasia; (c) Terminology of hemihyperplasia.
+* **Brief Answers (2 Marks each):** (1) Synonyms; (2) Two associated syndromes; (3) Simple and complex hemihyperplasia; (4) Tongue changes; (5) Treatment.
+
+### Say It Word for Word
+* **Facial hemihypertrophy:** "This is a condition in which half of the face- the maxilla alone, the maxilla and the mandible, or half of the face with other parts of the body grow to unusual proportions." *(DMR p848)*
+* **Nature of the change:** "It represents the hyperplasia of the tissue rather than hypertrophy of the tissue." *(TOM p150)*
+
+
+#### 2. Etiology and Terminology
+
+### Etiology
+* Cause unknown *(DMR p848)*. Suggested *(TOM p150)*: **endocrine** dysfunction; **genetic** (incomplete twinning, chromosomal abnormality, altered intrauterine development); **vascular** and lymphatic abnormality; **neurogenic** malformation.
+* May go with **Beckwith-Wiedemann** syndrome *(DMR p848)*, **Proteus** and **Klippel-Trenaunay-Weber** syndromes *(TOM p151)*.
+
+### Terminology *(TOM p150-151)*
+
+| Term | Extent |
+| :--- | :--- |
+| **Complex hemihyperplasia** | One whole side of the body |
+| **Simple hemihyperplasia** | One limb only |
+| **Hemifacial hyperplasia** | One side of the face |
+
+
+#### 3. Clinical Features
+
+* **Onset:** vague, in childhood, adolescence or early adult life, yet enlargement of half of the head is also said to be present since birth *(TOM p151)*; begins at birth and continues through the growing years *(DMR p848)*. The large side grows in proportion to the other side *(TOM p151)*.
+* **Sex:** females more *(TOM p151)*; equal *(DMR p848)*.
+* **Side:** right more *(TOM p151)*.
+* **Parts:** eyelids, cheeks, lips, facial bones, tongue, ears, tonsils *(TOM p151)*.
+* **Symptoms:** occasional vague pain in the muscles *(TOM p151)*.
+* **Skin:** pigmentation, hypertrichosis, telangiectasia, hemangioma *(TOM p151)*.
+* **Associated:** mental deficiency, skin abnormalities, compensatory scoliosis *(TOM p151, DMR p848)*; hemi-megalencephaly *(TOM p151)*; genitourinary anomalies, **Wilms' tumor**, adrenocortical tumor, hepatoblastoma *(DMR p848)*.
+
+
+#### 4. Oral Manifestations
+
+* **Teeth, three changes** *(TOM p151, DMR p848)*: large **crown and root**; **faster development** and early eruption on the affected side; **early shedding** of primary teeth.
+* **Bone** of the maxilla or mandible is enlarged *(TOM p151)*.
+* **Tongue:** unilateral enlargement with bizarre enlargement of the papillae *(TOM p151)*.
+* **Buccal mucosa:** velvety, may hang in soft pendulous folds *(TOM p151, DMR p848)*.
+
+
+#### 5. Radiographic Features and Differential Diagnosis
+
+* Enlarged **mandible, maxilla, zygoma, frontal and temporal bones** of that side *(TOM p151, DMR p848)*.
+* **Alveolar process** enlarged in some cases *(TOM p151, DMR p849)*.
+* **Mandibular canal** increased *(TOM p151)*; it may lie extremely low *(DMR p849)*.
+* Crowns of the teeth enlarged *(TOM p151)*.
+
+### Differential Diagnosis *(DMR p849-850)*
+
+| Condition | Difference |
+| :--- | :--- |
+| **Hemifacial hypoplasia of the other side** | The small side is the abnormal one |
+| **Arteriovenous aneurysm, hemangioma, congenital lymphedema** | Soft tissue or vascular swelling |
+| **Severe condylar hyperplasia** | No large teeth and no rapid eruption |
+| **Monostotic fibrous dysplasia, segmental odontomaxillary dysplasia** | Characteristic change in the alveolar bone pattern |
+
+
+#### 6. Management
+
+**Cosmetic repair** *(TOM p151, DMR p850)*: soft tissue debulking, face lift and orthognathic surgery *(TOM p151)*.
+
+**Must-draw:** Face with one large half: large ear, cheek and lip, half of the tongue enlarged, and larger, earlier teeth on that side. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Facial Hemihypertrophy versus Hemiatrophy (TOM p150-153, DMR p848-850)
+
+| Point | Hemihypertrophy | Hemiatrophy |
+| --- | --- | --- |
+| Eponym | Friedreich's disease | Parry-Romberg syndrome |
+| Side | Right | Left |
+| Course | Grows with the patient | Wastes for 3 to 5 years, then stops |
+| Teeth | Large, early | Delayed, wasted roots |
+| Mark | Velvety pendulous cheek | Coup de sabre |
+
+
+##### Where the Books Differ (TOM p151, DMR p848)
+
+| Point | TOM | DMR |
+| --- | --- | --- |
+| Sex | Females more | Equal |
+| Onset | Vague, childhood to early adult life | Begins at birth |
+| Syndromes | Proteus, Klippel-Trenaunay-Weber | Beckwith-Wiedemann |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Face with one large half: large ear, cheek and lip, half of the tongue enlarged, and larger, earlier teeth on that side.
+
+
+### High-Yield Viva Voce Pearls
+- Define facial hemihypertrophy. (Answer: Half of the face, with or without other parts of the body, grows to unusual proportions [DMR p848].)
+- Two synonyms? (Answer: Friedreich's disease and hemihyperplasia [TOM p150].)
+- Is it hypertrophy or hyperplasia? (Answer: Hyperplasia of the tissue [TOM p150].)
+- What is complex hemihyperplasia? (Answer: One whole side of the body is affected [TOM p150].)
+- What is simple hemihyperplasia? (Answer: Limited to one limb [TOM p150].)
+- Which side is more affected? (Answer: The right [TOM p151].)
+- Three changes in the dentition? (Answer: Large crowns and roots, rapid development with early eruption, and early shedding of primary teeth [TOM p151, DMR p848].)
+- Look of the buccal mucosa? (Answer: Velvety, hanging in soft pendulous folds [TOM p151, DMR p848].)
+- Changes in the tongue? (Answer: Unilateral enlargement with bizarre enlargement of papillae [TOM p151].)
+- Syndrome with Wilms' tumor? (Answer: Beckwith-Wiedemann syndrome [DMR p848].)
+- Two syndromes in TOM? (Answer: Proteus and Klippel-Trenaunay-Weber [TOM p151].)
+- What is hemi-megalencephaly? (Answer: Enlargement of one cerebral hemisphere with ventricular dilatation on the same side [TOM p151].)
+- How is condylar hyperplasia different? (Answer: No enlarged teeth and no rapid eruption [DMR p849].)
+- What happens to the mandibular canal? (Answer: It is increased on the affected side [TOM p151].)
+- Treatment? (Answer: Cosmetic repair: debulking, face lift and orthognathic surgery [TOM p151].)
+
+
+---
+
+<a id='om_m07_hemiatrophy'></a>
+## Facial Hemiatrophy (Parry-Romberg Syndrome)
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Slowly progressive wasting of the soft tissues of half of the face (TOM p151, DMR p850).
+- Starts in the first or second decade, usually on the left (TOM p152, DMR p850).
+- Progresses for 3 to 5 years and then stops (TOM p152, DMR p850).
+- Coup de sabre: line like a large linear scar (TOM p152).
+- Surgery waits until the disease has burned out (TOM p153).
+
+> [!TIP]
+> **Clinical Pearl:** Do not operate on a moving target. Augment only after the wasting has stopped (TOM p153).
+
+> [!NOTE]
+> **Layman's Intuition — Tire Losing Air:**
+> One tire goes flat slowly for a few years, then stops. Repair it when the leak has stopped.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p171, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Enumerate the developmental disturbances of the jaws. Write in detail about facial hemiatrophy (TB).
+* **Short Notes (5 Marks each):** (a) Coup de sabre; (b) Oral manifestations of hemifacial atrophy; (c) Differential diagnosis of facial hemiatrophy.
+* **Brief Answers (2 Marks each):** (1) Synonyms; (2) Neurological features; (3) Four suggested causes; (4) Age and side; (5) When to operate.
+
+### Say It Word for Word
+* **Facial hemiatrophy:** "Parry-Romberg syndrome is a rare disorder characterized by slowly progressive wasting (atrophy) of the soft tissues of half of the face (hemifacial atrophy)." *(TOM p151)*
+* **Coup de sabre:** "Some patients may show sharp line of demarcation resembling large linear scar between normal and abnormal skin." *(TOM p152)*
+
+
+#### 2. Names and Etiopathogenesis
+
+* **Synonyms:** Parry-Romberg syndrome, Romberg hemifacial atrophy, hemifacial microstomia, progressive facial hemiatrophy *(TOM p151, DMR p850)*. Described by **Parry in 1825** and well documented by **Romberg in 1846** *(TOM p151)*.
+* Wasting involves skin, cartilage, connective tissue, muscle and bone *(TOM p151)*.
+
+### Suggested Causes *(TOM p151-152)*
+1. **Idiopathic,** sporadic: most cases.
+2. **Familial** occurrence in some studies.
+3. **Localized scleroderma:** constriction of tissue.
+4. **Malfunction of the cervical sympathetic system:** neurotrophic change.
+5. **Trigeminal neuralgia,** peripheral.
+6. **Loss of adipose tissue.**
+
+
+#### 3. Clinical Features
+
+* **Onset:** first or second decade, normal at birth; rarely apparent at birth *(TOM p152)*.
+* **First sign:** a **white line, furrow or mark** on one side of the face or brow near the midline *(TOM p152, DMR p850)*. First changes lie over the maxilla between the nose and the upper corner of the lip, then spread to the angle of the mouth, eye, brow, ear and neck *(DMR p850)*.
+* **Side:** usually the **left** *(TOM p152, DMR p850)*.
+* **Course:** 3 to 5 years, then ceases *(TOM p152, DMR p850)*.
+* **Coup de sabre:** sharp line like a large linear scar *(TOM p152)*.
+* **Skin:** dark, or white patches (vitiligo); hollow cheek; eye sunken in the orbit *(TOM p152, DMR p850)*. Skeletal look when the disease is not limited *(TOM p152)*.
+* **Hair:** graying, bald patches, loss of eyelashes and of the middle part of the eyebrow *(TOM p152, DMR p850)*.
+* **Nerves:** severe headache, migraine with visual disturbance, nausea and vomiting; facial pain of trigeminal neuralgia; **contralateral Jacksonian epilepsy** *(TOM p152, DMR p850)*.
+* **Skull:** base underdeveloped. A small malar bone makes the face flat; an absent one leaves a depression below the orbit *(TOM p152, DMR p850)*.
+* **Ear:** aplasia or hypoplasia of the external ear, canal missing *(TOM p152)*.
+
+
+#### 4. Oral and Radiographic Features
+
+### Oral
+* Atrophy of half of the **upper lip and tongue** *(TOM p152, DMR p850)*.
+* **Teeth:** delayed eruption or wasted roots, malocclusion *(TOM p152, DMR p850)*.
+* **Jaw deviates to the affected side** on opening; ramus short, delayed development of the angle, short body *(TOM p152)*.
+* **Unilateral posterior open bite** *(TOM p152)*.
+
+### Radiographic *(TOM p152-153, DMR p850)*
+Reduced size of the bone on the affected side: condyle, coronoid process, body and ramus. The affected side is smaller in all dimensions.
+
+
+#### 5. Differential Diagnosis
+
+| Condition | Difference |
+| :--- | :--- |
+| **Mandibulofacial dysostosis** | Hereditary pattern, cleft palate *(TOM p153, DMR p850)* |
+| **Hemifacial microsomia** (printed microstomia) | Congenital, not progressive *(TOM p153)* |
+| **Goldenhar syndrome** | Congenital, not progressive *(TOM p153)* |
+| **Post-traumatic atrophy** | History *(TOM p153)* |
+| **Partial lipodystrophy** | Usually bilateral *(TOM p153)* |
+
+
+#### 6. Management
+
+* **Surgical reconstruction:** augmentation of the affected area, deferred until the disease is **burned out** *(TOM p153)*.
+* **Orthodontic treatment** for malocclusion *(TOM p153, DMR p850)*, with plastic surgery *(DMR p850)*.
+* **Others:** injection of silicones and bovine collagen, inorganic implants, autologous tissue transfer *(TOM p153)*.
+
+**Must-draw:** Face with one wasted half: line near the midline, hollow cheek, sunken eye, thin half lip, and a short ramus on that side. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Hemiatrophy versus Hemifacial Microsomia (TOM p152-153, DMR p850-853)
+
+| Point | Hemiatrophy | Hemifacial microsomia |
+| --- | --- | --- |
+| Time | First or second decade | Apparent at birth |
+| Course | Progressive for 3 to 5 years | Congenital growth failure |
+| Side | Left | Right |
+| Ears | Normal in the DMR comparison; aplasia mentioned in TOM | Microtia |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Face with one wasted half: line near the midline, hollow cheek, sunken eye, thin half lip, and a short ramus on that side.
+
+
+### High-Yield Viva Voce Pearls
+- Define facial hemiatrophy. (Answer: Slowly progressive wasting of the soft tissues of half of the face [TOM p151, DMR p850].)
+- Eponym? (Answer: Parry-Romberg syndrome [TOM p151].)
+- Who described it and when? (Answer: Parry in 1825 and Romberg in 1846 [TOM p151].)
+- Which connective tissue disease is linked? (Answer: Localized scleroderma [TOM p151].)
+- Which nervous system is blamed? (Answer: The cervical sympathetic system [TOM p151].)
+- Age of onset? (Answer: First or second decade [TOM p152, DMR p850].)
+- Which side? (Answer: Usually the left [TOM p152, DMR p850].)
+- First sign? (Answer: White line or furrow near the midline of the face or brow [TOM p152, DMR p850].)
+- What is coup de sabre? (Answer: Sharp line like a large linear scar between normal and abnormal skin [TOM p152].)
+- For how long does it progress? (Answer: 3 to 5 years [TOM p152, DMR p850].)
+- Which epilepsy may occur? (Answer: Contralateral Jacksonian epilepsy [TOM p152].)
+- Oral changes? (Answer: Atrophy of half of the upper lip and tongue, delayed eruption, wasted roots [TOM p152, DMR p850].)
+- Which bite may develop? (Answer: Unilateral posterior open bite [TOM p152].)
+- How does partial lipodystrophy differ? (Answer: It is usually bilateral [TOM p153].)
+- When is surgery done? (Answer: After the disease has burned out [TOM p153].)
+- Name three augmentation materials. (Answer: Silicones, bovine collagen and autologous tissue [TOM p153].)
+
+
+---
+
+<a id='om_m07_hemifacial_microsomia'></a>
+## Hemifacial Microsomia and Goldenhar Syndrome
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Second most common developmental craniofacial anomaly after cleft lip and palate (DMR p850).
+- Abnormal development of the first and second facial arches (DMR p850-851).
+- Usually unilateral; males and right side more; seen at birth (DMR p851).
+- Microtia, missing condyle or ramus, chin and midline toward the affected side (DMR p851).
+- Goldenhar: with vertebral abnormalities and epibulbar dermoids (DMR p851).
+
+> [!TIP]
+> **Clinical Pearl:** Small jaw plus small ear at birth means microsomia. A small jaw with a normal ear that came later does not (DMR p853).
+
+> [!NOTE]
+> **Layman's Intuition — Half-Built Wing:**
+> One wing of the building was planned small from the first day: jaw, ear and nerves together.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe hemifacial microsomia under etiology, clinical features, radiology, differential diagnosis and management.
+* **Short Notes (5 Marks each):** (a) Goldenhar syndrome; (b) Radiographic features of hemifacial microsomia.
+* **Brief Answers (2 Marks each):** (1) Synonyms of hemifacial microsomia; (2) Arches involved; (3) What is microtia; (4) Cranial nerves involved; (5) Boering's arthrosis.
+
+### Say It Word for Word
+* **Hemifacial microsomia:** "HFM is the second most common developmental craniofacial anomaly after CL/P." *(DMR p850)*
+* **Goldenhar syndrome:** "Cases with vertebral abnormalities and epibulbular dermoids have been considered to form a separate category within this condition called Goldenhar syndrome oculoauricular vertebral dysplasia." *(DMR p851)*
+
+
+#### 2. Names and Etiology
+
+* **Synonyms:** hemifacial hypoplasia, craniofacial microsomia, lateral facial dysplasia, Goldenhar syndrome, oculo-auricular vertebral dysplasia *(DMR p850)*.
+* **Defect:** reduced growth of half of the face from abnormal development of the **first and second facial arches** *(DMR p850-851)*.
+* Usually unilateral, occasionally both sides (craniofacial microsomia). Most cases arise spontaneously; familial cases are reported *(DMR p851)*.
+* **Structures that may be small or absent:** mandible, maxilla, zygoma, external and middle ear, hyoid bone, parotid gland, **fifth and seventh cranial nerves**, muscles and other soft tissues *(DMR p851)*.
+
+
+#### 3. Clinical Features
+
+*(DMR p851)*
+* **Male** and **right side** predominance; usually apparent **at birth**.
+* Progressive failure of the affected side to grow gives a small half of the face.
+* **Microtia:** aplasia or hypoplasia of the external ear; the canal may be missing.
+* The skull may be small. The **midsagittal plane of the face curves toward the affected side**.
+* Malocclusion on the affected side.
+* Also: canted occlusal plane, flattened mandibular body on the other side, limited protrusive and lateral movements *(DMR p852)*.
+* **Goldenhar variant:** the orbit may be altered in size and height; anophthalmia is the severest form *(DMR p852)*.
+
+
+#### 4. Radiographic Features
+
+*(DMR p851)*
+* Bones on the affected side are small. The **mandible** is the most severely affected: no condyle, coronoid or ramus in some cases, and a small body.
+* Fewer or smaller teeth on that side.
+* **CT:** small muscles of mastication and facial expression; hypoplasia or atresia of the auditory canal and ossicles; **abnormal course of the facial nerve** in the temporal bone.
+
+
+#### 5. Differential Diagnosis and Management
+
+### Differential Diagnosis *(DMR p853)*
+
+| Condition | Difference |
+| :--- | :--- |
+| **Fracture at birth, juvenile arthrosis (Boering's arthrosis)** | Similar look but no ear changes |
+| **Radiation therapy in childhood** | History of radiation to the face |
+| **Progressive hemifacial atrophy** | Not present at birth, becomes more severe, ears normal |
+
+### Management *(DMR p853)*
+Orthognathic surgery, orthodontics, plastic surgery and maxillofacial prosthesis.
+
+**Must-draw:** Front view with one small side: microtia, short or absent ramus, chin and midline curved toward the small side. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Hemifacial Microsomia versus Treacher Collins Syndrome (DMR p850-859)
+
+| Point | Hemifacial microsomia | Treacher Collins |
+| --- | --- | --- |
+| Sides | Usually one | Both |
+| Inheritance | Mostly spontaneous | Autosomal dominant |
+| Eyes | Epibulbar dermoid in Goldenhar | Downward slant, coloboma (TOM p156) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Front view with one small side: microtia, short or absent ramus, chin and midline curved toward the small side.
+
+
+### High-Yield Viva Voce Pearls
+- Define hemifacial microsomia. (Answer: Reduced growth of half of the face from abnormal development of the first and second facial arches [DMR p850-851].)
+- How common is it? (Answer: Second most common craniofacial anomaly after cleft lip and palate [DMR p850].)
+- Two synonyms? (Answer: Craniofacial microsomia and lateral facial dysplasia [DMR p850].)
+- Which arches are involved? (Answer: First and second [DMR p851].)
+- Which cranial nerves may be small? (Answer: Fifth and seventh [DMR p851].)
+- Sex and side? (Answer: Males, right side [DMR p851].)
+- When is it seen? (Answer: At birth [DMR p851].)
+- What is microtia? (Answer: Aplasia or hypoplasia of the external ear [DMR p851].)
+- To which side does the midline curve? (Answer: Toward the affected side [DMR p851].)
+- Which bone is most severely affected? (Answer: The mandible [DMR p851].)
+- What makes it Goldenhar syndrome? (Answer: Vertebral abnormalities and epibulbar dermoids [DMR p851].)
+- What does CT of the temporal bone show? (Answer: Abnormal course of the facial nerve [DMR p851].)
+- How does Boering's arthrosis differ? (Answer: No ear changes [DMR p853].)
+- How does Parry-Romberg syndrome differ? (Answer: Not present at birth, gets worse, ears normal [DMR p853].)
+- Management? (Answer: Orthognathic surgery, orthodontics, plastic surgery and maxillofacial prosthesis [DMR p853].)
+
+
+---
+
+<a id='om_m07_hemimaxillofacial_dysplasia'></a>
+## Hemi-maxillofacial Dysplasia (Segmental Odontomaxillary Dysplasia)
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Unknown cause; affects the posterior alveolar process of one side of the maxilla (DMR p853).
+- Painless unilateral enlargement of the maxilla in a young patient (TOM p153).
+- Missing premolars and fibrous hyperplasia of the gingiva (TOM p153, DMR p853).
+- Thick, vertically oriented trabeculae; small sinus (TOM p153, DMR p853).
+- Remains stable, unlike fibrous dysplasia (TOM p153, DMR p853).
+
+> [!TIP]
+> **Clinical Pearl:** Vertical trabeculae plus missing premolars on one side of the maxilla: think of this before fibrous dysplasia (DMR p853).
+
+> [!NOTE]
+> **Layman's Intuition — Curtain of Vertical Threads:**
+> The bone hangs like a curtain of thick vertical threads, with two hooks, the premolars, missing.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Segmental odontomaxillary dysplasia; (b) Segmental odontomaxillary dysplasia versus fibrous dysplasia.
+* **Brief Answers (2 Marks each):** (1) Define; (2) Becker's nevus; (3) Teeth that are missing; (4) Trabecular pattern; (5) Maxillary sinus.
+
+### Say It Word for Word
+* **Segmental odontomaxillary dysplasia:** "This is a developmental abnormality of unknown etiology that affects the posterior alveolar process of one side of the maxilla, including the teeth and attached gingiva." *(DMR p853)*
+
+
+#### 2. Clinical Features
+
+* **Age:** young patients *(TOM p153)*; detected in childhood *(DMR p853)*.
+* **Painless unilateral enlargement** of the maxilla *(TOM p153)*; alveolar process, gingiva and teeth *(DMR p853)*.
+* **Gingiva:** fibrous hyperplasia in most patients *(TOM p153)*.
+* **Teeth:** maxillary premolars missing *(TOM p153, DMR p853)* or unerupted *(DMR p853)*; enamel defects of primary teeth *(TOM p153)*.
+* **Becker's nevus:** hypertrichosis and hyperpigmentation *(TOM p153)*. Unilateral hypertrichosis and mild facial enlargement *(DMR p853)*.
+* The condition **remains stable**; it is often mistaken for craniofacial fibrous dysplasia or hemifacial hyperplasia *(TOM p153)*.
+
+
+#### 3. Radiographic Features
+
+* **Trabeculae:** thick, vertically oriented, granular look *(TOM p153)*; increased density of the alveolar process *(DMR p853)*.
+* **Maxillary sinus:** small, as it does not pneumatize the alveolar process *(TOM p153, DMR p853)*.
+* **Deciduous teeth:** large, splayed roots, enlarged pulp chambers, irregular root resorption *(DMR p853)*.
+* Crowns of both dentitions may be enlarged; first and second permanent molars may erupt late *(DMR p853)*.
+
+
+#### 4. Differential Diagnosis and Management
+
+| Condition | Difference *(DMR p853)* |
+| :--- | :--- |
+| **Segmental hemifacial hyperplasia** | No coarse vertical trabeculae |
+| **Monostotic fibrous dysplasia** | Teeth usually not missing; keeps growing out of proportion |
+| **Regional odontodysplasia** | Ghost teeth; no expansion and no change of bone pattern |
+
+**Management:** orthodontic therapy in some; orthognathic surgery is rarely recommended *(TOM p153)*.
+
+**Must-draw:** Posterior maxilla of both sides: normal side, and the affected side with vertical thick trabeculae, missing premolars, splayed deciduous roots and a small sinus. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Segmental Odontomaxillary Dysplasia versus Fibrous Dysplasia (DMR p853)
+
+| Point | Segmental dysplasia | Monostotic fibrous dysplasia |
+| --- | --- | --- |
+| Teeth | Premolars missing | Usually not missing |
+| Growth | Stable (TOM p153) | Continues |
+| Trabeculae | Thick and vertical | Altered bone pattern |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Posterior maxilla of both sides: normal side, and the affected side with vertical thick trabeculae, missing premolars, splayed deciduous roots and a small sinus.
+
+
+### High-Yield Viva Voce Pearls
+- Another name for hemi-maxillofacial dysplasia? (Answer: Segmental odontomaxillary dysplasia [TOM p153, DMR p853].)
+- Cause? (Answer: Unknown [TOM p153, DMR p853].)
+- Which region is affected? (Answer: Posterior alveolar process of one side of the maxilla [DMR p853].)
+- Main complaint? (Answer: Painless unilateral enlargement of the maxilla [TOM p153].)
+- Which teeth are missing? (Answer: Maxillary premolars [TOM p153, DMR p853].)
+- Gingival change? (Answer: Fibrous hyperplasia [TOM p153].)
+- What is Becker's nevus here? (Answer: Hypertrichosis with hyperpigmentation [TOM p153].)
+- Trabecular pattern? (Answer: Thick and vertically oriented [TOM p153, DMR p853].)
+- Why is the sinus small? (Answer: It does not pneumatize the alveolar process [DMR p853].)
+- Roots of the deciduous teeth? (Answer: Large and splayed, with irregular resorption [DMR p853].)
+- For which two conditions is it mistaken? (Answer: Craniofacial fibrous dysplasia and hemifacial hyperplasia [TOM p153].)
+- How does fibrous dysplasia differ? (Answer: Teeth are usually not missing and growth continues [DMR p853].)
+- How does regional odontodysplasia differ? (Answer: Ghost teeth without expansion or change of the bone pattern [DMR p853].)
+- Treatment? (Answer: Orthodontic therapy in some; orthognathic surgery is rarely recommended [TOM p153].)
+
+
+---
+
+<a id='om_m07_cleidocranial'></a>
+## Cleidocranial Dysplasia (Marie and Sainton Disease)
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Autosomal dominant defect of skull, clavicles and teeth (TOM p153, DMR p854).
+- Gene: CBFA1 in TOM (p153); RUNX2 on chromosome 6 in DMR (p854).
+- Shoulders can meet in the midline, as the clavicles are absent or small (TOM p153, DMR p854).
+- Retained primary teeth, many unerupted supernumerary teeth (TOM p153-154, DMR p854).
+- Skull: brachycephalic, open sutures and fontanelles, wormian bones (TOM p153, DMR p855).
+
+> [!TIP]
+> **Clinical Pearl:** Pulling out the milk teeth will not bring the permanent teeth down (DMR p854).
+
+> [!NOTE]
+> **Layman's Intuition — Coat Without a Hanger:**
+> The clavicle is the hanger that keeps the shoulders apart. Without it the two ends fold together.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p171, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Describe cleidocranial dysplasia under etiology, clinical features, oral manifestations, radiology and management.
+* **Short Notes (5 Marks each):** (a) Cleidocranial dysplasia (TB); (b) Dental features of cleidocranial dysplasia; (c) Skull film in cleidocranial dysplasia.
+* **Brief Answers (2 Marks each):** (1) Synonyms; (2) Gene defect; (3) Wormian bones; (4) Why shoulders meet; (5) Two conditions in the differential diagnosis.
+
+### Say It Word for Word
+* **Cleidocranial dysostosis:** "This is an autosomal dominant malformation syndrome affecting bones and teeth." *(DMR p854)*
+* **Wormian bones:** "small, irregular bones in the sutures of the skull that are formed by secondary centers of ossification in the suture lines" *(DMR p855)*
+
+
+#### 2. Names and Etiology
+
+* **Synonyms:** cleidocranial dysostosis, Marie and Sainton disease, craniocleido-dysostosis *(TOM p153, DMR p854)*.
+* **Inheritance:** true dominant Mendelian character with incomplete penetration *(TOM p153)*; autosomal dominant *(DMR p854)*.
+* **Gene:** defect in **CBFA 1** *(TOM p153)*; mutation of **RUNX2 on chromosome 6** *(DMR p854)*. *CBFA1 is the older name of RUNX2 (extra).*
+
+
+#### 3. Clinical Features
+
+* **Sex:** equal *(TOM p153, DMR p854)*. Short stature *(DMR p854)*.
+* **Clavicles:** absent or small; the shoulders are unusually mobile and can be brought forward until they **meet in the midline** *(TOM p153, DMR p854)*.
+* **Head:** **brachycephalic**, short from front to back and wide *(TOM p153, DMR p854)*. The face looks small, with frontal and parietal bossing *(DMR p854)*.
+* **Skull:** fontanelles stay open or close late; open sutures; **wormian bones**. The sagittal suture is sunken, giving a flat look *(TOM p153)*.
+* **Face:** lacrimal and zygomatic bones underdeveloped *(TOM p153)*; hypertelorism *(DMR p854)*; nasal bridge depressed with a broad base *(TOM p153, DMR p854)*.
+
+
+#### 4. Oral Manifestations
+
+* **Maxilla** and paranasal sinuses underdeveloped; the mandible is usually normal, so there is an appearance of **prognathism** *(TOM p153, DMR p854-856)*.
+* **Teeth:** prolonged retention of the primary dentition and delayed eruption of the permanent *(TOM p153, DMR p854)*.
+* **Unerupted teeth:** most in the mandibular premolar and incisor area *(TOM p153)*; anterior maxilla and bicuspid region *(DMR p856)*.
+* **Palate:** high, narrow, arched; cleft palate may be common *(TOM p153)*.
+* **Enamel hypoplasia** with pitted crowns *(TOM p153)*.
+* Little or no **cellular cementum** on erupted and unerupted teeth *(DMR p854)*.
+
+
+#### 5. Radiographic Features
+
+* **Skull:** open sutures, wormian bones, wide cranium, late ossification of the fontanelles, frontal and occipital bossing, basilar invagination *(TOM p153, DMR p855)*. Very little formation of the frontal and parietal bones *(DMR p855)*.
+* **Chest:** malformed or absent clavicles *(TOM p154, DMR p855)*. Long bones, vertebrae, pelvis, hands and feet may be affected *(DMR p855)*.
+* **Jaws:** flattened mandibular angle, **pointed coronoid process** *(TOM p154)*; dense alveolar bone with coarse trabeculae over unerupted teeth *(DMR p856)*.
+* **Teeth:** supernumerary teeth, usually anterior, with distorted roots; displaced unerupted teeth, oblique or horizontal; roots short and thin *(TOM p154)*. **Dentigerous cysts** sometimes *(DMR p856)*.
+* Supernumerary teeth form about **four years later** than the normal teeth, so they may represent a **third dentition** *(DMR p856)*.
+
+
+#### 6. Differential Diagnosis and Management
+
+* **Differential diagnosis:** Gardner's syndrome and pyknodysostosis *(DMR p856)*.
+* **Skull and clavicle:** no treatment; the patient can live a normal life *(TOM p154)*.
+* **Teeth:** extract supernumerary teeth, prosthetic replacement, orthodontic extrusion of unerupted teeth *(TOM p154)*; removal of unwanted teeth to improve the occlusion *(DMR p856)*.
+
+**Must-draw:** Three pictures: shoulders meeting in front, skull with open fontanelle and wormian bones, and a jaw with retained and many unerupted teeth. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Cleidocranial Dysplasia versus Gardner's Syndrome (TOM p153-154, p162)
+
+| Point | Cleidocranial dysplasia | Gardner's syndrome |
+| --- | --- | --- |
+| Supernumerary teeth | Yes | Yes |
+| Clavicles | Absent or small | Normal |
+| Jaw | Flattened angle | Osteoma at the angle |
+| Danger | None | Colonic polyps turn malignant |
+
+
+##### Where the Books Differ (TOM p153, DMR p854-856)
+
+| Point | TOM | DMR |
+| --- | --- | --- |
+| Gene | CBFA1 | RUNX2, chromosome 6 |
+| Unerupted teeth | Mandibular premolar and incisor area | Anterior maxilla and bicuspid region |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three pictures: shoulders meeting in front, skull with open fontanelle and wormian bones, and a jaw with retained and many unerupted teeth.
+
+
+### High-Yield Viva Voce Pearls
+- Synonym of cleidocranial dysplasia? (Answer: Marie and Sainton disease [TOM p153, DMR p854].)
+- Inheritance? (Answer: Autosomal dominant [TOM p153, DMR p854].)
+- Which gene? (Answer: CBFA1 in TOM; RUNX2 on chromosome 6 in DMR [TOM p153, DMR p854].)
+- Three parts mainly affected? (Answer: Skull, clavicle and dentition [TOM p153].)
+- Why can the shoulders meet? (Answer: The clavicles are absent or small [TOM p153, DMR p854].)
+- Shape of the head? (Answer: Brachycephalic: short from front to back and wide [TOM p153, DMR p854].)
+- What are wormian bones? (Answer: Small irregular bones in the sutures from secondary centers of ossification [DMR p855].)
+- Why does the patient look prognathic? (Answer: The maxilla is small and the mandible normal [TOM p153].)
+- Main dental findings? (Answer: Retained primary teeth, delayed permanent teeth and many supernumerary teeth [TOM p153-154, DMR p854].)
+- Which tissue is missing on the roots? (Answer: Cellular cementum [DMR p854].)
+- Does extraction of primary teeth help eruption? (Answer: No [DMR p854].)
+- Shape of the coronoid process? (Answer: Pointed [TOM p154].)
+- What is the third dentition theory? (Answer: Supernumerary teeth form about four years later than the normal teeth [DMR p856].)
+- Which cyst may form? (Answer: Dentigerous cyst [DMR p856].)
+- Differential diagnosis? (Answer: Gardner's syndrome and pyknodysostosis [DMR p856].)
+- Treatment of the clavicle? (Answer: None is required [TOM p154].)
+
+
+---
+
+<a id='om_m07_crouzon'></a>
+## Craniofacial Dysostosis (Crouzon Syndrome)
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Autosomal dominant; premature closure of the cranial sutures (TOM p155, DMR p856).
+- Fibroblast growth factor receptor II on chromosome 10 (DMR p856).
+- Brachycephaly, hypertelorism, proptosis, parrot beak nose (TOM p155, DMR p856).
+- Small maxilla with a high palate and relative prognathism (TOM p155, DMR p856).
+- Film: beaten silver or beaten metal skull (TOM p155, DMR p856).
+
+> [!TIP]
+> **Clinical Pearl:** Look at the hands. Same face with normal hands is Crouzon; with fused fingers it is Apert (DMR p856).
+
+> [!NOTE]
+> **Layman's Intuition — Helmet Too Tight:**
+> The brain grows inside a helmet that locked early. It presses its pattern on the inside, the beaten silver look.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p171, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Describe Crouzon syndrome under etiology, clinical features, oral manifestations, radiology and management.
+* **Short Notes (5 Marks each):** (a) Crouzon's syndrome (TB); (b) Beaten silver appearance; (c) Craniosynostosis.
+* **Brief Answers (2 Marks each):** (1) Synonym; (2) Gene; (3) Parrot beak; (4) Triangular frontal defect; (5) Why blindness occurs.
+
+### Say It Word for Word
+* **Crouzon syndrome:** "This is an autosomal-dominant skeletal dysplasia, characterized by premature closure of the cranial sutures." *(DMR p856)*
+* **Craniosynostosis:** "the fibrous joints between certain bones of the skull (cranial sutures) close prematurely (craniosynostosis)" *(TOM p155)*
+
+
+#### 2. Etiology
+
+* **Autosomal dominant** in some; others have no family history *(TOM p155)*.
+* Mutation of **fibroblast growth factor receptor II on chromosome 10**. Mutations at this site also cause other craniosynostosis syndromes with a similar face but with limb abnormalities *(DMR p856)*.
+* The **coronal suture** usually closes first, then all sutures. Early fusion of the synchondroses and coronal suture gives the skull shape and face *(DMR p856)*.
+* **Synonyms:** Crouzon's disease; syndromic or premature craniostenosis *(TOM p155, DMR p856)*.
+
+
+#### 3. Clinical Features
+
+* **Age:** at birth or in infancy *(TOM p155)*.
+* **Eyes:** proptosis from shallow orbits; hypertelorism *(TOM p155, DMR p856)*; divergent strabismus *(TOM p155)*. **Blindness** may follow raised intracranial pressure *(DMR p856)*.
+* **Skull:** brachycephaly *(TOM p155, DMR p856)*, scaphocephaly (boat shape), trigonocephaly (triangle shape); **clover leaf skull** (Kleeblattschadel) in extreme cases *(TOM p155)*.
+* **Forehead:** bulge in the midline over the nose with a ridge to the root of the nose, the **triangular frontal defect** *(TOM p155)*.
+* **Nose:** prominent and pointed, **parrot beak** *(TOM p155, DMR p856)*. The anterior nasal spine is small and retruded *(DMR p856)*.
+
+
+#### 4. Oral Manifestations
+
+* **Maxillary hypoplasia**, short arch, high palate *(TOM p155, DMR p856)*.
+* Crossbite on one or both sides, open bite, crowding *(TOM p155)*; crowding *(DMR p856)*.
+* **Shovel-shaped** maxillary incisors, cleft lip and palate *(TOM p155)*.
+* Small antra *(TOM p155)*.
+* **Prognathism:** the mandible is large compared with the maxilla *(TOM p155)*; it is **smaller than normal** and only appears prognathic *(DMR p856)*.
+
+
+#### 5. Radiographic Features and Differential Diagnosis
+
+* **Earliest sign:** sclerosis and overlapping edges of the sutures; later the sutures are not detectable *(DMR p856)*.
+* **Digital impressions** from raised intracranial pressure: **beaten silver** *(TOM p155)*, beaten metal *(DMR p856)* or copper beaten *(DMR p857)* appearance of thin cranial walls.
+* Malformed calvarium, flattened mandibular angle, conical teeth, partial anodontia *(TOM p156)*.
+* Maxillary hypoplasia with Class III malocclusion *(DMR p856)*.
+
+**Differential diagnosis** *(DMR p856)*: nonsyndromic coronal craniosynostosis (no typical face); **Apert's syndrome** (anomalies of the extremities).
+
+
+#### 6. Management
+
+* Aim: normal growth of the brain by preventing raised intracranial pressure *(DMR p856)*.
+* **Craniectomy** to release the pressure *(TOM p156)*.
+* **Fronto-orbital advancement** for the eye defect *(TOM p156)*.
+* **Midfacial advancement** for midfacial hypoplasia *(TOM p156)*.
+
+**Must-draw:** Profile with proptosis, beaked nose and small maxilla, and a skull film with beaten silver markings. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Crouzon versus Apert Syndrome (TOM p155-156, p163, DMR p856)
+
+| Point | Crouzon | Apert |
+| --- | --- | --- |
+| Hands | Normal | Syndactyly of second, third and fourth digits |
+| Skull | Brachycephaly | Acrobrachycephaly, tower skull |
+| Skull film | Beaten silver | Beaten metal |
+| Malocclusion | Class III (DMR) | Class II (TOM) |
+
+
+##### Mandible in Crouzon Syndrome (TOM p155, DMR p856)
+
+| Book | Statement |
+| --- | --- |
+| TOM | Large as compared to the maxilla, so there is prognathism |
+| DMR | Smaller than normal but appears prognathic |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Profile with proptosis, beaked nose and small maxilla, and a skull film with beaten silver markings.
+
+
+### High-Yield Viva Voce Pearls
+- Another name for craniofacial dysostosis? (Answer: Crouzon's disease or syndrome [TOM p155].)
+- Define it. (Answer: Autosomal dominant skeletal dysplasia with premature closure of the cranial sutures [DMR p856].)
+- Which gene? (Answer: Fibroblast growth factor receptor II on chromosome 10 [DMR p856].)
+- Which suture closes first? (Answer: The coronal suture [DMR p856].)
+- Why is there proptosis? (Answer: The orbits are shallow [TOM p155].)
+- What is scaphocephaly? (Answer: Boat-shaped head [TOM p155].)
+- What is trigonocephaly? (Answer: Triangle-shaped head [TOM p155].)
+- What is Kleeblattschadel? (Answer: Clover leaf skull [TOM p155].)
+- Which nose is typical? (Answer: Parrot beak [TOM p155].)
+- What is the triangular frontal defect? (Answer: Ridge from the bulging forehead to the root of the nose [TOM p155].)
+- Which incisors may be seen? (Answer: Shovel-shaped maxillary incisors [TOM p155].)
+- Cause of the beaten silver look? (Answer: Raised intracranial pressure from early closure of the sutures [TOM p155].)
+- Earliest radiographic sign? (Answer: Sclerosis and overlapping edges of the sutures [DMR p856].)
+- How is Apert's syndrome different? (Answer: It also has anomalies of the extremities [DMR p856].)
+- Three operations? (Answer: Craniectomy, fronto-orbital advancement and midfacial advancement [TOM p156].)
+
+
+---
+
+<a id='om_m07_apert'></a>
+## Apert Syndrome (Acrocephalosyndactyly)
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Acrocephalosyndactyly: tower skull with fused digits (TOM p163).
+- Syndactyly of the second, third and fourth digits of the hand (TOM p163).
+- Middle third of the face undeveloped; hypertelorism and exophthalmos (TOM p163).
+- Trapezoid lip, V-shaped maxilla, posterior cleft and bifid uvula (TOM p163).
+- Skull like Crouzon, but the limbs are affected (DMR p856).
+
+> [!TIP]
+> **Clinical Pearl:** Shake hands with the patient: the diagnosis is in the fingers (TOM p163).
+
+> [!NOTE]
+> **Layman's Intuition — Same Helmet, Plus Mittens:**
+> The tight helmet of Crouzon together with fingers joined as in a mitten.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Apert syndrome; (b) Crouzon versus Apert syndrome.
+* **Brief Answers (2 Marks each):** (1) Synonym; (2) Digits fused; (3) Shape of the lip; (4) Skull film; (5) Palatal features.
+
+### Say It Word for Word
+* **Syndactyly in Apert syndrome:** "There is syndactyly (fusion of finger) of second, third and fourth digits of hand" *(TOM p163)*
+* **Apert's syndrome:** "The cranial features of Apert's Syndrome are quite similar to those of Crouzon's disease, but in addition to these are anomalies of the extremities" *(DMR p856)*
+
+
+#### 2. Clinical Features
+
+*(TOM p163)*
+* **Hands:** syndactyly of the second, third and fourth digits.
+* **Skull:** acrobrachycephaly (tower skull); cloverleaf skull in some; ovoid, brachycephalic, often with a **horizontal supraorbital groove**.
+* **Face:** middle third undeveloped; hypertelorism, exophthalmos, strabismus, steep forehead.
+
+
+#### 3. Oral Features
+
+*(TOM p163)*
+* High palatal vault and **V-shaped maxillary alveolar ridge**.
+* **Trapezoid-shaped lip** when relaxed.
+* Posterior palatal cleft and **bifid uvula**.
+* Retarded eruption and malocclusion; **Class II**.
+
+
+#### 4. Radiographic Features and Management
+
+* **Hand wrist film:** synostosis of the digits *(TOM p163)*.
+* **Beaten metal** appearance from depressions of the inner surface of the cranial vault *(TOM p163)*; seen in both Crouzon's and Apert's syndromes *(DMR p857)*.
+* **Cephalogram:** midface retrusion, extremely steep forehead, short cranium; hypertelorism, constricted maxilla *(DMR p858)*.
+* **Management:** early surgical intervention, so that development is normal *(TOM p163)*.
+
+**Must-draw:** Hand with the second, third and fourth digits fused, tower skull in profile, and a trapezoid lip. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Signs that Point to Apert Syndrome (TOM p163)
+
+| Site | Sign |
+| --- | --- |
+| Hand | Fused second, third and fourth digits |
+| Skull | Tower shape, supraorbital groove |
+| Lip | Trapezoid |
+| Palate | High vault, bifid uvula |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Hand with the second, third and fourth digits fused, tower skull in profile, and a trapezoid lip.
+
+
+### High-Yield Viva Voce Pearls
+- Synonym of Apert syndrome? (Answer: Acrocephalosyndactyly [TOM p163].)
+- Which digits are fused? (Answer: Second, third and fourth of the hand [TOM p163].)
+- What is syndactyly? (Answer: Fusion of fingers [TOM p163].)
+- Name of the tower skull? (Answer: Acrobrachycephaly [TOM p163].)
+- Which groove is seen on the skull? (Answer: A horizontal supraorbital groove [TOM p163].)
+- Which third of the face is undeveloped? (Answer: The middle third [TOM p163].)
+- Two eye signs? (Answer: Exophthalmos and strabismus [TOM p163].)
+- Shape of the relaxed lip? (Answer: Trapezoid [TOM p163].)
+- Shape of the maxillary ridge? (Answer: V-shaped [TOM p163].)
+- Uvula? (Answer: Bifid, with a posterior palatal cleft [TOM p163].)
+- Malocclusion in TOM? (Answer: Class II [TOM p163].)
+- Hand wrist film? (Answer: Synostosis of the digits [TOM p163].)
+- Skull film? (Answer: Beaten metal appearance [TOM p163, DMR p857].)
+- One point that separates it from Crouzon? (Answer: Anomalies of the extremities [DMR p856].)
+
+
+---
+
+<a id='om_m07_treacher_collins'></a>
+## Mandibulofacial Dysostosis (Treacher Collins Syndrome)
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Autosomal dominant; more than half are new mutations (TOM p156, DMR p859).
+- First and second branchial arches; neural crest cells fail to migrate (TOM p156).
+- Fish or bird face: small malar bones and mandible (TOM p156, DMR p859).
+- Downward slant of the palpebral fissures and coloboma of the lower lid (TOM p156).
+- Deformed ears with conductive deafness (TOM p156, DMR p859).
+
+> [!TIP]
+> **Clinical Pearl:** The mind is usually judged wrongly because the child cannot hear: test the hearing early (extra). Deafness here is conductive (TOM p156).
+
+> [!NOTE]
+> **Layman's Intuition — Tent With the Side Poles Missing:**
+> Without the cheek bones the cloth of the face slides down at the sides.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p171, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Describe Treacher Collins syndrome under etiology, clinical features, oral manifestations, radiology and management.
+* **Short Notes (5 Marks each):** (a) Treacher Collins syndrome (TB); (b) Radiographic features of mandibulofacial dysostosis.
+* **Brief Answers (2 Marks each):** (1) Synonyms; (2) Coloboma; (3) Bird face; (4) Antegonial notch; (5) Arches involved.
+
+### Say It Word for Word
+* **Mandibulofacial dysostosis:** "This is an autosomal dominant disorder of craniofacial development." *(DMR p859)*
+* **Origin:** "It results from failure or incomplete migration of neural crest cells to the facial region." *(TOM p156)*
+
+
+#### 2. Names and Etiology
+
+* **Synonyms:** Treacher Collins syndrome, Franceschetti syndrome *(TOM p156, DMR p859)*.
+* **Autosomal dominant** *(TOM p156, DMR p859)*; more than half are sporadic mutations *(DMR p859)*.
+* **TOM:** derived from the first and second branchial arch; failed or incomplete migration of **neural crest cells** *(TOM p156)*.
+* **DMR:** retarded or failed differentiation of **maxillary mesoderm at and after the 50 mm stage** of the embryo *(DMR p859)*.
+
+
+#### 3. Clinical Features
+
+* **Zygomatic and malar bones:** small or absent; narrow face, no prominence of the cheek *(TOM p156, DMR p859)*.
+* **Eyes:** palpebral fissures slant down *(TOM p156, DMR p859)*; few eyelashes; **coloboma** (notch) of the outer third of the lower lid; some visual loss *(TOM p156)*.
+* **Ears:** small or malformed, canal blind or absent, ossicles defective; partial or complete **deafness** *(TOM p156, DMR p859)*.
+* **Blind fistulae** between the angle of the ear and the angle of the mouth *(TOM p156)*. Occasional facial clefts *(DMR p859)*.
+* **Associated:** anal atresia or stenosis, congenital heart anomaly, rectovaginal and tracheo-esophageal fistula, secondary mental deficiency *(TOM p156)*.
+
+
+#### 4. Oral Manifestations
+
+* **Mandible** small with a steep angle; anterior open bite *(TOM p156, DMR p859)*; Class II *(DMR p859)*.
+* **Fish or bird appearance** *(TOM p156, DMR p859)*.
+* **Macrostomia** *(TOM p156)*; downturned wide mouth *(DMR p859)*.
+* **Palate:** high, arched or cleft *(TOM p156, DMR p859)*.
+
+
+#### 5. Radiographic Features
+
+* Small or missing **zygomatic bones** *(TOM p156, DMR p859)*; small lateral part of the orbits *(DMR p859)*.
+* **Maxillary sinus** underdeveloped or absent *(TOM p156, DMR p859)*.
+* **Articular eminence** shallow or absent; **mastoid air cells** reduced or absent *(TOM p157, DMR p859)*.
+* **Mandible:** accentuated **antegonial notch** and steep angle; the body seems to **bend downward and backward** *(TOM p157, DMR p859)*. Short ramus, condyles placed posteriorly and inferiorly *(DMR p859)*.
+* Partial anodontia and malformed teeth *(TOM p157, DMR p859)*.
+
+
+#### 6. Differential Diagnosis and Management
+
+* **Differential diagnosis** *(DMR p859)*: condylar agenesis, Hallermann-Streiff, Nager and Pierre Robin syndromes.
+* **Management:** cosmetic and other surgery for the bone and ear defects *(TOM p157)*; care by a multidisciplinary **Craniofacial Team** *(DMR p859)*.
+
+**Must-draw:** Front face with slanting eyes, notch in the lower lid, flat cheeks and small ears, and a mandible with a deep antegonial notch. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Treacher Collins versus Crouzon Syndrome (TOM p155-157, DMR p856-859)
+
+| Point | Treacher Collins | Crouzon |
+| --- | --- | --- |
+| Small bone | Zygoma and mandible | Maxilla |
+| Eyes | Slant down, coloboma | Proptosis, hypertelorism |
+| Ears | Malformed, deaf | Not described |
+| Malocclusion | Class II, open bite | Class III |
+
+
+##### Origin in the Two Books (TOM p156, DMR p859)
+
+| Book | Statement |
+| --- | --- |
+| TOM | Failed migration of neural crest cells; first and second arches |
+| DMR | Failed differentiation of maxillary mesoderm at and after the 50 mm stage |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Front face with slanting eyes, notch in the lower lid, flat cheeks and small ears, and a mandible with a deep antegonial notch.
+
+
+### High-Yield Viva Voce Pearls
+- Two synonyms of mandibulofacial dysostosis? (Answer: Treacher Collins and Franceschetti syndrome [TOM p156, DMR p859].)
+- Inheritance? (Answer: Autosomal dominant [TOM p156, DMR p859].)
+- What fraction are new mutations? (Answer: More than half [DMR p859].)
+- Which arches? (Answer: First and second branchial arches [TOM p156].)
+- Which cells fail to migrate? (Answer: Neural crest cells [TOM p156].)
+- What is the DMR theory? (Answer: Failed differentiation of maxillary mesoderm at and after the 50 mm stage [DMR p859].)
+- What is coloboma here? (Answer: Notch in the outer third of the lower eyelid [TOM p156].)
+- Direction of the palpebral fissures? (Answer: Downward [TOM p156, DMR p859].)
+- Type of deafness? (Answer: Conductive [TOM p156].)
+- Which face is typical? (Answer: Fish or bird face [TOM p156, DMR p859].)
+- Which bone of the cheek is small? (Answer: The zygomatic or malar bone [TOM p156, DMR p859].)
+- Which notch is prominent on the film? (Answer: The antegonial notch [TOM p157, DMR p859].)
+- What happens to the mastoid air cells? (Answer: Reduced or absent [TOM p157, DMR p859].)
+- Two gut anomalies? (Answer: Anal atresia and tracheo-esophageal fistula [TOM p156].)
+- Two syndromes in the differential diagnosis? (Answer: Nager and Pierre Robin [DMR p859].)
+- Who should treat? (Answer: A multidisciplinary Craniofacial Team [DMR p859].)
+
+
+---
+
+<a id='om_m07_tuberosity_coronoid'></a>
+## Hyperplasia of the Maxillary Tuberosity and of the Coronoid Process
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Tuberosity: bilateral enlargement in adults (TOM p157, DMR p853).
+- It hinders dentures and mastication (TOM p157, DMR p853).
+- The bone is more opaque than normal (TOM p157, DMR p853).
+- Coronoid: onset at puberty with limited opening, on one or both sides (TOM p157).
+- Both are treated by surgical removal (TOM p157).
+
+> [!TIP]
+> **Clinical Pearl:** Limited opening without pain in a young person: look at the coronoid as well as the joint (extra). TOM gives limited opening as its main sign (p157).
+
+> [!NOTE]
+> **Layman's Intuition — Door Stopper:**
+> A stopper that is too long stops the door halfway: the coronoid does this to the jaw.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Hyperplasia of the maxillary tuberosity; (b) Hyperplasia of the coronoid process.
+* **Brief Answers (2 Marks each):** (1) Effect on dentures; (2) Radiographic density of the tuberosity; (3) Onset of coronoid hyperplasia; (4) Main sign of coronoid hyperplasia.
+
+### Say It Word for Word
+* **Hyperplasia of the maxillary tuberosity:** "There is bilateral enlargement of maxillary tuberosity." *(TOM p157)*
+
+
+#### 2. Maxillary Tuberosity
+
+* **Bilateral** enlargement *(TOM p157, DMR p853)*, usually in **adults**.
+* Difficulty in wearing dentures and in mastication *(TOM p157, DMR p853)*.
+* **Film:** bone more opaque than normal *(TOM p157, DMR p853)*.
+* **Treatment:** surgical removal *(TOM p157)*; surgical remodeling *(DMR p853)*.
+
+
+#### 3. Coronoid Process
+
+*(TOM p157)*
+* Seen in **adults, with onset at puberty**.
+* **Limited opening**; unilateral or bilateral.
+* **Film:** enlargement of the process.
+* **Treatment:** surgical removal.
+
+DMR refers to its TMJ chapter *(DMR p853)*; see the topic Bifid Condyle and Coronoid Hyperplasia.
+
+**Must-draw:** Two drawings: enlarged tuberosities on both sides of the maxilla, and a long coronoid process striking behind the zygoma on opening. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Tuberosity versus Coronoid Hyperplasia (TOM p157)
+
+| Point | Tuberosity | Coronoid |
+| --- | --- | --- |
+| Onset | Adults | Puberty |
+| Sides | Bilateral | One or both |
+| Problem | Denture and chewing | Limited opening |
+| Treatment | Surgical removal | Surgical removal |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two drawings: enlarged tuberosities on both sides of the maxilla, and a long coronoid process striking behind the zygoma on opening.
+
+
+### High-Yield Viva Voce Pearls
+- Is tuberosity hyperplasia one-sided? (Answer: No, it is bilateral [TOM p157].)
+- Age group for tuberosity hyperplasia? (Answer: Adults [TOM p157, DMR p853].)
+- Two complaints? (Answer: Difficulty in wearing dentures and in mastication [TOM p157, DMR p853].)
+- Radiographic density of the bone? (Answer: More opaque than normal [TOM p157, DMR p853].)
+- Treatment of the tuberosity? (Answer: Surgical removal or remodeling [TOM p157, DMR p853].)
+- When does coronoid hyperplasia begin? (Answer: At puberty [TOM p157].)
+- Main sign of coronoid hyperplasia? (Answer: Limited opening [TOM p157].)
+- Is coronoid hyperplasia bilateral? (Answer: It may be unilateral or bilateral [TOM p157].)
+- How is it confirmed? (Answer: Enlargement is seen on the radiograph [TOM p157].)
+- Treatment of coronoid hyperplasia? (Answer: Surgical removal [TOM p157].)
+- In which DMR chapter is the coronoid described? (Answer: Chapter 30, temporomandibular joint disorders [DMR p853].)
+- Which of the two disturbs a denture? (Answer: The maxillary tuberosity [TOM p157].)
+
+
+---
+
+<a id='om_m07_marrow_defect'></a>
+## Focal Osteoporotic Bone Marrow Defect
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Hematopoietic marrow large enough to look like a radiolucent lesion (TOM p157).
+- Persistent fetal marrow, abnormal healing after extraction, demand for erythrocytes (TOM p157, DMR p861).
+- Middle-aged women; mandibular molar-premolar region (TOM p157, DMR p861).
+- Radiolucency with fine trabeculae and spotty flecks; no bone reaction (TOM p157, DMR p862).
+- No treatment (TOM p157, DMR p862).
+
+> [!TIP]
+> **Clinical Pearl:** A dark area at an old extraction site in a middle-aged woman may be normal marrow. If the lamina dura is intact, leave it (DMR p862).
+
+> [!NOTE]
+> **Layman's Intuition — Thin Patch in a Curtain:**
+> Light comes through because the cloth is thin there, not because it is torn.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Focal osteoporotic bone marrow defect; (b) Differential diagnosis of a radiolucency at an old extraction site.
+* **Brief Answers (2 Marks each):** (1) Define; (2) Three theories of origin; (3) Common site; (4) Lamina dura; (5) Treatment.
+
+### Say It Word for Word
+* **Focal osteoporotic bone marrow defect:** "It is an area of hematopoietic marrow which is large in size to confuse with intraosseous radiolucency." *(TOM p157)*
+* **DMR wording:** "This is a radiological term indicating the presence of radiolucent defects within the cancellous portion of the jaws." *(DMR p861)*
+
+
+#### 2. Etiopathogenesis
+
+1. **Persistence of fetal marrow:** hyperplasia of embryonic marrow remnants *(TOM p157, DMR p861)*.
+2. **After extraction:** aberrant bone regeneration *(TOM p157)*; abnormal healing *(DMR p861)*.
+3. **Increased demand for erythrocytes** *(TOM p157)*.
+4. Trauma and local inflammation *(TOM p157, DMR p861)*.
+
+
+#### 3. Clinical Features
+
+* **Women**, middle-aged *(TOM p157, DMR p861)*.
+* **Site:** mandibular molar and premolar region *(TOM p157, DMR p861)*; then maxillary tuberosity, retromolar area, edentulous areas, furcation of mandibular molars and rarely near an apex *(DMR p861-862)*.
+* **Asymptomatic**, an incidental finding *(DMR p861)*. TOM prints "asymptomatic with history of pain in that region" *(p157)*.
+
+
+#### 4. Radiographic Features
+
+* **Radiolucent** with internal trabeculae, sometimes spotty radiopaque flecks *(TOM p157)*; fewer trabeculae than the bone around *(DMR p862)*.
+* **Margin:** well or poorly defined, corticated or not *(TOM p157, DMR p862)*.
+* Surrounding bone is normal, with **no bone reaction** *(DMR p862)*.
+
+
+#### 5. Differential Diagnosis and Management
+
+Diagnosis is made **by exclusion** *(TOM p157)*.
+
+| Condition | Difference |
+| :--- | :--- |
+| **Simple bone cyst** | May look the same, also without bone reaction *(DMR p862)* |
+| **Residual infection, inflammatory lesion** | Signs of infection *(TOM p157)*; lamina dura lost, while it is intact over normal marrow *(DMR p862)* |
+| **Central neoplasm** | Margins not corticated *(TOM p157, DMR p862)* |
+
+**Management:** none required *(TOM p157, DMR p862)*.
+
+**Must-draw:** Edentulous lower molar region with a dark area holding fine trabeculae and flecks, beside a molar with an intact lamina dura. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Marrow Defect versus Inflammatory Lesion (TOM p157, DMR p862)
+
+| Point | Marrow defect | Inflammatory lesion |
+| --- | --- | --- |
+| Lamina dura | Intact | Lost |
+| Bone around | Normal | Reaction, except very early |
+| Infection | No sign | Present |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Edentulous lower molar region with a dark area holding fine trabeculae and flecks, beside a molar with an intact lamina dura.
+
+
+### High-Yield Viva Voce Pearls
+- Define focal osteoporotic bone marrow defect. (Answer: Hematopoietic marrow large enough to be confused with an intraosseous radiolucency [TOM p157].)
+- Is it a disease or a radiological term? (Answer: A radiological term [DMR p861].)
+- Three theories of origin? (Answer: Persistent fetal marrow, aberrant healing after extraction and increased demand for erythrocytes [TOM p157].)
+- Who gets it? (Answer: Middle-aged women [DMR p861].)
+- Most common site? (Answer: Mandibular molar-premolar region [TOM p157, DMR p861].)
+- Second site in DMR? (Answer: Maxillary tuberosity [DMR p861].)
+- Symptoms? (Answer: None; an incidental finding [DMR p861].)
+- Internal structure? (Answer: Radiolucent with trabeculae and spotty radiopaque flecks [TOM p157].)
+- Margins? (Answer: Well or ill-defined, corticated or not [TOM p157, DMR p862].)
+- State of the surrounding bone? (Answer: Normal, no reaction [DMR p862].)
+- How does the lamina dura help? (Answer: It is intact over normal marrow [DMR p862].)
+- Which cyst looks alike? (Answer: Simple bone cyst [DMR p862].)
+- How is the diagnosis made? (Answer: By exclusion [TOM p157].)
+- Treatment? (Answer: None [TOM p157, DMR p862].)
+
+
+---
+
+<a id='om_m07_ellis_van_creveld'></a>
+## Chondroectodermal Dysplasia (Ellis-van Creveld Syndrome)
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Four parts: chondrodysplasia, ectodermal dysplasia, polydactyly, congenital morbus cordis (TOM p158, DMR p862).
+- Extra finger beside the fifth; rare in the feet (TOM p158, DMR p862).
+- Short distal and middle segments: acromesomelia (TOM p158, DMR p862).
+- Heart: septal defects, single atrium (TOM p158, DMR p862).
+- Mouth: lip bound to the gum, natal teeth, conical teeth (TOM p158, DMR p862-863).
+
+> [!TIP]
+> **Clinical Pearl:** Count the fingers, listen to the heart, lift the lip (TOM p158).
+
+> [!NOTE]
+> **Layman's Intuition — Extra Finger on Short Gloves:**
+> Gloves with short tips and one finger too many; check the heart of the wearer.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe Ellis-van Creveld syndrome under clinical features, oral manifestations, radiology and differential diagnosis.
+* **Short Notes (5 Marks each):** (a) Oral manifestations of chondroectodermal dysplasia; (b) Ellis-van Creveld versus asphyxiating thoracic dystrophy.
+* **Brief Answers (2 Marks each):** (1) Tetrad; (2) Acromesomelia; (3) Partial harelip; (4) Shape of deciduous molars; (5) Bardet-Biedl syndrome.
+
+### Say It Word for Word
+* **Chondroectodermal dysplasia:** "This is a congenital disease with evidence of chondrodysplasia, ectodermal dysplasia, polydactylism and congenital morbus cordis." *(DMR p862)*
+* **Partial harelip:** "results from an abnormally short upper lip, which may also be sunken secondary to hypoplasia of maxilla" *(TOM p158)*
+
+
+#### 2. Clinical Features
+
+First described by **Ellis of Edinburgh** and **van Creveld of Amsterdam** *(TOM p158)*.
+* **Hands:** **post-axial polydactyly**, an extra finger lateral to the fifth; rare in the feet *(TOM p158, DMR p862)*.
+* **Bone:** **acromesomelia**, short distal (acromelic) and middle (mesomelic) segments; the patient cannot make a tight fist *(TOM p158, DMR p862)*.
+* **Dwarfism:** long bones short, trunk of normal length *(TOM p158, DMR p862)*.
+* **Knees:** progressive deformity *(TOM p158, DMR p862)*; genu valgum later *(DMR p863)*.
+* **Nails** dysplastic or absent; **hair** fine and sparse *(TOM p158, DMR p862)*.
+* **Heart:** hypoplasia of the aorta, atrial and ventricular septal defects, single atrium *(TOM p158, DMR p862)*.
+
+
+#### 3. Oral Manifestations
+
+* **Teeth:** few, small, rudimentary, conical, spaced, irregular *(TOM p158, DMR p862)*. They may erupt **at birth** or shortly after *(TOM p158, DMR p862)*; natal and neonatal teeth are lost by themselves *(DMR p863)*.
+* **Deciduous molars:** **crenate occlusal surface** *(TOM p158, DMR p862)*.
+* **Permanent teeth:** more defective than the deciduous; eruption delayed *(TOM p158, DMR p862)*.
+* **Partial harelip** *(TOM p158, DMR p862)*.
+* **Labio-mucosal adherence** *(TOM p158)*; broad labial frenum that obliterates the maxillary vestibule and abnormal frena in the lower vestibule *(DMR p863)*.
+* **Also in DMR** *(p862-863)*: missing incisors, malocclusion, enamel defects, mesiodens, **taurodontism**, premolar invagination, pulp stones, high caries rate, notching of alveolar bone at the lateral incisors.
+
+
+#### 4. Radiographic Features
+
+* Distal and middle phalanges shorter than the proximal *(TOM p158, DMR p863)*.
+* Typical shape of the deciduous molars *(TOM p158, DMR p863)*.
+
+
+#### 5. Differential Diagnosis and Management
+
+### Differential Diagnosis *(DMR p863)*
+
+| Condition | How to tell |
+| :--- | :--- |
+| **Asphyxiating thoracic dystrophy** | Same hands, pelvis and long bones. Ellis-van Creveld has heart anomaly, small nails, lip fused to gingiva, neonatal teeth and later genu valgum; the other has **renal failure with hypertension** |
+| **Other chondrodystrophies** | Achondroplasia, chondrodysplasia punctata, Morquio syndrome, cartilage-hair hypoplasia: different films |
+| **Acrofacial dysostosis of Weyers, trisomy 13** | Also polydactyly and hypodontia |
+| **Bardet-Biedl syndrome** | Polydactyly with obesity, retinitis pigmentosa and genital hypoplasia |
+
+**Management:** surgical repair of the lip for cosmetic reasons *(TOM p159)*.
+
+**Must-draw:** Hand with a sixth finger and short end segments, and an upper lip bound to the gum over conical teeth. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Ellis-van Creveld versus Asphyxiating Thoracic Dystrophy (DMR p863)
+
+| Point | Ellis-van Creveld | Asphyxiating thoracic dystrophy |
+| --- | --- | --- |
+| Heart | Anomaly | Not a feature |
+| Later life | Genu valgum | Renal failure with hypertension |
+| Mouth | Lip fused to gingiva, neonatal teeth | Not described |
+
+
+##### Ellis-van Creveld versus Hypohidrotic Ectodermal Dysplasia (TOM p158-160)
+
+| Point | Ellis-van Creveld | Ectodermal dysplasia |
+| --- | --- | --- |
+| Fingers | Six | Five |
+| Sweat | Not described | Absent or reduced |
+| Teeth | Conical, may be present at birth | Conical, few or none |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Hand with a sixth finger and short end segments, and an upper lip bound to the gum over conical teeth.
+
+
+### High-Yield Viva Voce Pearls
+- Another name for chondroectodermal dysplasia? (Answer: Ellis-van Creveld disease [TOM p158].)
+- Four components? (Answer: Chondrodysplasia, ectodermal dysplasia, polydactyly and congenital morbus cordis [TOM p158, DMR p862].)
+- Where is the extra finger? (Answer: Lateral to the fifth finger, post-axial [TOM p158, DMR p862].)
+- What is acromesomelia? (Answer: Shortening of the distal and middle segments of the limb [TOM p158, DMR p862].)
+- Why can the patient not make a fist? (Answer: The segments of the digits are short [TOM p158, DMR p862].)
+- Heart defects? (Answer: Septal defects, single atrium and hypoplasia of the aorta [TOM p158, DMR p862].)
+- Which part of the body has normal length? (Answer: The trunk [TOM p158, DMR p862].)
+- Shape of the teeth? (Answer: Small and conical [TOM p158, DMR p862].)
+- Occlusal surface of deciduous molars? (Answer: Crenate [TOM p158, DMR p862].)
+- What is the partial harelip? (Answer: An abnormally short upper lip [TOM p158].)
+- What binds the lip? (Answer: Labio-mucosal adherence; broad frenum obliterates the vestibule [TOM p158, DMR p863].)
+- Which root anomaly is seen? (Answer: Taurodontism [DMR p862].)
+- What separates asphyxiating thoracic dystrophy? (Answer: Renal failure with hypertension [DMR p863].)
+- Features of Bardet-Biedl syndrome? (Answer: Polydactyly, obesity, retinitis pigmentosa and genital hypoplasia [DMR p863].)
+- Films of the hand? (Answer: Distal and middle phalanges shorter than the proximal [TOM p158, DMR p863].)
+
+
+---
+
+<a id='om_m07_arhinencephaly'></a>
+## Arhinencephaly
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Olfactory part of the brain is absent or deficient (TOM p159, DMR p863).
+- Hypotelorism: orbits set close, as parts of the ethmoid are missing (TOM p159, DMR p863).
+- No nasal bones or septum: flat nose (TOM p159, DMR p863).
+- Forehead like the prow of a boat (TOM p159, DMR p863).
+- Wide median cleft of lip and palate (TOM p159, DMR p863).
+
+> [!TIP]
+> **Clinical Pearl:** Close-set eyes with a midline cleft point to the brain behind the face (TOM p159).
+
+> [!NOTE]
+> **Layman's Intuition — Boat Without a Center Beam:**
+> The middle beam is missing, so both sides move together and the front comes to a point.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Arhinencephaly; (b) Hypotelorism versus hypertelorism.
+* **Brief Answers (2 Marks each):** (1) Define; (2) Prow of a boat; (3) Cause of hypotelorism; (4) Type of cleft; (5) Metopic suture.
+
+### Say It Word for Word
+* **Arhinencephaly:** "It is a developmental abnormality of the skull and face in which there is absence or deficiency of the olfactory portion of brain." *(TOM p159)*
+
+
+#### 2. Clinical Features
+
+*(TOM p159, DMR p863)*
+* **Hypotelorism:** the vertical and cribriform plates of the ethmoid and the crista galli are absent, so the orbits lie closer.
+* **Nose:** depressed, no bridge, as the nasal bones and septum are lacking.
+* **Prow of a boat:** angular frontal region, from premature fusion of the **metopic suture**.
+
+
+#### 3. Oral Manifestation, Diagnosis and Management
+
+* **Cleft:** wide, in the **central** part of the lip. The philtrum is absent and the premaxilla does not develop, so the cleft runs through the palate *(TOM p159, DMR p863)*.
+* **Diagnosis:** hypotelorism, cleft lip and depressed nasal bridge *(TOM p159)*.
+* **Management:** surgery of the cleft lip for cosmetic and functional reasons *(TOM p159)*.
+
+**Must-draw:** Face with close-set eyes, flat nose and wide median cleft, beside a skull seen from above with a pointed forehead. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Hypotelorism versus Hypertelorism (TOM p155, p159, DMR p854, p863)
+
+| Point | Hypotelorism | Hypertelorism |
+| --- | --- | --- |
+| Orbits | Close together | Wide apart |
+| Example | Arhinencephaly | Crouzon, Apert, cleidocranial dysplasia |
+
+
+##### Median versus Usual Cleft Lip (TOM p159, DMR p847)
+
+| Point | Arhinencephaly | Usual cleft lip |
+| --- | --- | --- |
+| Position | Central, no philtrum | Lateral, one or both sides |
+| Missing part | Premaxilla | Fusion of medial nasal and maxillary processes |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Face with close-set eyes, flat nose and wide median cleft, beside a skull seen from above with a pointed forehead.
+
+
+### High-Yield Viva Voce Pearls
+- Define arhinencephaly. (Answer: Absence or deficiency of the olfactory part of the brain with skull and face defects [TOM p159, DMR p863].)
+- What is hypotelorism? (Answer: Orbits set more closely than normal [TOM p159].)
+- Which bony parts are missing? (Answer: Vertical and cribriform plates of the ethmoid and the crista galli [TOM p159, DMR p863].)
+- Why is the nose depressed? (Answer: Nasal bones and septum are lacking [TOM p159, DMR p863].)
+- Which appearance has the forehead? (Answer: Prow of a boat [TOM p159, DMR p863].)
+- Which suture fuses early? (Answer: The metopic suture [TOM p159, DMR p863].)
+- Position of the cleft? (Answer: Central part of the lip [TOM p159, DMR p863].)
+- Which part of the lip is absent? (Answer: The philtrum [TOM p159, DMR p863].)
+- Which bone fails to develop? (Answer: The premaxilla [TOM p159, DMR p863].)
+- How far does the cleft go? (Answer: Through the palate [TOM p159, DMR p863].)
+- Three signs for diagnosis? (Answer: Hypotelorism, cleft lip and depressed nasal bridge [TOM p159].)
+- Treatment? (Answer: Surgery of the cleft lip for appearance and function [TOM p159].)
+
+
+---
+
+<a id='om_m07_phlebectasia'></a>
+## Phlebectasia (Venous Ectasia)
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Isolated fusiform or saccular dilatation of a vein (TOM p159).
+- Term first used by Gerwig in 1928 (TOM p159).
+- Swelling appears only on compression or clenching (TOM p159).
+- Children and young adults, left side, male to female 2:1 (TOM p160).
+- Jugular veins; seen on ultrasonography, contrast CT and venography (TOM p160).
+
+> [!TIP]
+> **Clinical Pearl:** Ask the patient to clench or strain. A neck swelling that comes and goes with it is a vein (TOM p159).
+
+> [!NOTE]
+> **Layman's Intuition — Weak Spot in a Garden Hose:**
+> Close the tap at the end and the weak part bulges. Open it and the bulge is gone.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Phlebectasia; (b) Imaging of venous ectasia.
+* **Brief Answers (2 Marks each):** (1) Define; (2) Synonyms; (3) Veins affected; (4) Phleboliths; (5) Treatment.
+
+### Say It Word for Word
+* **Phlebectasia:** "It is an isolated, abnormal, fusiform or saccular dilatation of veins." *(TOM p159)*
+
+
+#### 2. Names and Etiology
+
+*(TOM p159)*
+* **Synonyms:** venous congenital cyst, venous aneurysm, venous ectasia, essential venous dilatation.
+* **Mechanical compression** of the **left innominate vein** by a high tortuous aorta in hypertension, or of veins between the sternum and the left innominate artery in **pectus excavatum**.
+
+
+#### 3. Clinical Features
+
+* **Isolated swelling**, not visible before compression; seen when the patient clenches the jaws *(TOM p159)*.
+* **Children and young adults**, left side, male to female **2:1** *(TOM p160)*.
+* **Veins:** internal, external and anterior jugular and superficial communicating veins *(TOM p160)*.
+* Rarely arteriovenous fistula or cardiac anomaly *(TOM p160)*.
+
+
+#### 4. Imaging and Treatment
+
+*(TOM p160)*
+
+| Study | Finding |
+| :--- | :--- |
+| **Ultrasonography** | Dilated blood vessels |
+| **Contrast CT** | Soft tissue mass; **phleboliths** as radiopacities |
+| **Venography** | Dilated venous channels |
+
+**Treatment:** surgery, embolization or injection of sclerosing agents.
+
+**Must-draw:** Neck without swelling at rest and with a swelling below the left ear on clenching, beside a vein with a fusiform and a saccular dilatation. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three Studies in Phlebectasia (TOM p160)
+
+| Study | Shows |
+| --- | --- |
+| Ultrasonography | Dilated vessels |
+| Contrast CT | Mass and phleboliths |
+| Venography | Dilated channels |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Neck without swelling at rest and with a swelling below the left ear on clenching, beside a vein with a fusiform and a saccular dilatation.
+
+
+### High-Yield Viva Voce Pearls
+- Define phlebectasia. (Answer: Isolated abnormal fusiform or saccular dilatation of a vein [TOM p159].)
+- Who used the term first? (Answer: Gerwig in 1928 [TOM p159].)
+- Two synonyms? (Answer: Venous ectasia and venous aneurysm [TOM p159].)
+- Which vein may be compressed? (Answer: The left innominate vein [TOM p159].)
+- What compresses it in hypertension? (Answer: A high tortuous aorta [TOM p159].)
+- Which chest deformity is a cause? (Answer: Pectus excavatum [TOM p159].)
+- When is the swelling visible? (Answer: On compression, when the patient clenches the jaws [TOM p159].)
+- Age, side and sex? (Answer: Children and young adults, left side, male to female 2:1 [TOM p160].)
+- Which vein is commonly affected? (Answer: The internal jugular; also the external and anterior jugular [TOM p160].)
+- What are phleboliths on contrast CT? (Answer: Radiopacities in the dilated vein [TOM p160].)
+- Finding on venography? (Answer: Dilated venous channels [TOM p160].)
+- Three treatments? (Answer: Surgery, embolization and sclerosing injection [TOM p160].)
+
+
+---
+
+<a id='om_m07_ectodermal_dysplasia'></a>
+## Ectodermal Dysplasia: Hypohidrotic Type, Diagnosis and Rehabilitation
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Inherited; two or more ectodermal structures do not develop (TOM p160).
+- Commonest: hypohidrotic (anhidrotic) type, X-linked, males more (TOM p160).
+- Scanty blond hair, no sweat, saddle nose, frontal bossing (TOM p160).
+- Oligodontia or anodontia with cone-shaped teeth (TOM p160).
+- Dentures; implants from the age of 5 years (TOM p160).
+
+> [!TIP]
+> **Clinical Pearl:** A child with fever in every summer and no teeth: think of sweat glands (TOM p160).
+
+> [!NOTE]
+> **Layman's Intuition — House Without Windows:**
+> No sweat glands means no window to let the heat out.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p171, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Describe hereditary ectodermal dysplasia under clinical features, oral manifestations, radiology, diagnosis and management.
+* **Short Notes (5 Marks each):** (a) Ectodermal dysplasia (TB); (b) Dental management of ectodermal dysplasia.
+* **Brief Answers (2 Marks each):** (1) Define; (2) Inheritance; (3) Heat intolerance; (4) Fingertip impression; (5) Why the lips protrude.
+
+### Say It Word for Word
+* **Ectodermal dysplasia:** "It represents a group of inherited diseases in which two or more ectodermally derived structures do not develop." *(TOM p160)*
+
+
+#### 2. Inheritance and Clinical Features
+
+*(TOM p160)*
+* Autosomal dominant, autosomal recessive or X-linked; many rare types. The commonest, **hereditary hypohidrotic (anhidrotic)** dysplasia, is **X-linked**.
+* **Males** more than females.
+* **Hypotrichosis, hypohidrosis, anhidrosis, saddle nose.**
+* **Hair** of scalp and eyebrows fine, scanty and blond.
+* Pronounced supraorbital and frontal bosses.
+* **Heat intolerance:** few or no sweat glands; dry, soft, smooth, scaly skin; **hyperpyrexia**.
+* **Sibling appearance:** patients look enough alike to be mistaken for siblings.
+
+
+#### 3. Oral Manifestations
+
+*(TOM p160)*
+* **Oligodontia or anodontia** in both dentitions; teeth present are malformed, truncated or **cone shaped**.
+* High palatal arch; cleft palate may be present.
+* Hypoplastic salivary glands: **xerostomia**, dry cracked lips, fissures at the corners.
+* Midfacial hypoplasia and reduced vertical dimension give **protuberant lips**.
+
+
+#### 4. Radiology and Diagnosis
+
+* Alveolar process thin and low, as it does not develop without teeth; absent teeth *(TOM p160)*.
+* **Clinical diagnosis:** absent teeth with dry skin *(TOM p160)*.
+* **Fingertip impression** in childhood, to count the density of sweat glands *(TOM p160)*.
+
+
+#### 5. Management
+
+* **Partial and complete dentures** for function and appearance *(TOM p160)*.
+* **Implants** (printed "endogenous dental implant") at a proper site in patients **older than 5 years** *(TOM p160)*.
+
+DMR describes the same disease in its chapter on dental anomalies *(DMR p453-454)*; see the topic Hereditary Ectodermal Dysplasia in Chapter 6.
+
+**Must-draw:** Skin section without sweat glands beside normal skin, and a thin low mandible with two conical teeth. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Ectodermal Dysplasia versus Cleidocranial Dysplasia (TOM p153-154, p160)
+
+| Point | Ectodermal dysplasia | Cleidocranial dysplasia |
+| --- | --- | --- |
+| Teeth | Too few | Too many, unerupted |
+| Skin and hair | Dry, scanty hair | Normal |
+| Clavicle | Normal | Absent or small |
+| Inheritance | X-linked | Autosomal dominant |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Skin section without sweat glands beside normal skin, and a thin low mandible with two conical teeth.
+
+
+### High-Yield Viva Voce Pearls
+- Define ectodermal dysplasia. (Answer: Inherited diseases in which two or more ectodermally derived structures do not develop [TOM p160].)
+- Commonest type? (Answer: Hereditary hypohidrotic (anhidrotic) ectodermal dysplasia [TOM p160].)
+- Its inheritance? (Answer: X-linked [TOM p160].)
+- Sex? (Answer: Males more [TOM p160].)
+- Why heat intolerance? (Answer: Sweat glands are partly or completely absent [TOM p160].)
+- Describe the hair. (Answer: Fine, scanty and blond [TOM p160].)
+- Shape of the nose? (Answer: Saddle nose [TOM p160].)
+- What is the sibling appearance? (Answer: Patients look so alike that they are mistaken for siblings [TOM p160].)
+- Dental findings? (Answer: Oligodontia or anodontia with cone-shaped teeth [TOM p160].)
+- Why is the mouth dry? (Answer: Salivary glands are hypoplastic [TOM p160].)
+- Why is the alveolar bone thin? (Answer: It does not develop in the absence of teeth [TOM p160].)
+- Why take a fingertip impression? (Answer: To count the density of sweat glands [TOM p160].)
+- Prosthetic treatment? (Answer: Partial and complete dentures [TOM p160].)
+- From what age can implants be considered? (Answer: Older than 5 years [TOM p160].)
+
+
+---
+
+<a id='om_m07_gardner'></a>
+## Gardner's Syndrome: Familial Multiple Polyposis
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Familial multiple polyposis; hereditary; chromosome 5 (TOM p161).
+- Second decade, male predilection (TOM p162).
+- Colonic polyps turn into adenocarcinoma (TOM p162).
+- Osteomas of the frontal bone, mandible, maxilla and sphenoid (TOM p162).
+- Unerupted supernumerary teeth (TOM p162).
+
+> [!TIP]
+> **Clinical Pearl:** The dentist may see it first. Osteomas plus extra teeth call for an examination of the colon (TOM p162).
+
+> [!NOTE]
+> **Layman's Intuition — Smoke Alarm in the Mouth:**
+> The extra teeth and bony lumps are the alarm. The fire is in the colon.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p171, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Describe Gardner's syndrome and its importance to the dental surgeon.
+* **Short Notes (5 Marks each):** (a) Gardner's syndrome (TB); (b) Oral and radiographic features of Gardner's syndrome.
+* **Brief Answers (2 Marks each):** (1) Synonym; (2) Chromosome; (3) Sites of osteoma; (4) Risk of polyps; (5) Prophylactic colectomy.
+
+### Say It Word for Word
+* **Gardner's syndrome:** "It is also called as familial multiple polyposis." *(TOM p161)*
+
+
+#### 2. Clinical Features
+
+* **Hereditary;** gene on **chromosome 5** *(TOM p161)*.
+* **Age and sex:** second decade, males *(TOM p162)*.
+* **Colonic polyps:** high rate of change into **adenocarcinoma** *(TOM p162)*.
+* **Osteomas:** frontal bone, mandible, maxilla, sphenoid; in the mandible at the **angle**. They may deform the face and, when large, limit opening *(TOM p162)*.
+* **Others:** epidermoid cysts, thyroid carcinoma, **desmoid tumor** *(TOM p162)*.
+
+
+#### 3. Radiographic Features and Diagnosis
+
+*(TOM p162)*
+* Unerupted **supernumerary teeth**.
+* **Osteoma:** radiopaque area, small to large.
+* **Diagnosis:** supernumerary teeth with osteoma of the jaw or another part of the body.
+
+
+#### 4. Management
+
+*(TOM p162)*
+* **Prophylactic colectomy**, as malignant change is frequent.
+* Removal of a jaw osteoma for cosmetic reasons.
+
+See also the topic Osteoma and Gardner's Syndrome.
+
+**Must-draw:** Jaw film with osteomas at the angle and unerupted extra teeth, and a colon with polyps. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Two Syndromes with Extra Teeth (TOM p153-154, p162)
+
+| Point | Gardner | Cleidocranial dysplasia |
+| --- | --- | --- |
+| Bone sign | Osteoma | Absent clavicle |
+| Gut | Polyps, malignant change | None |
+| Treatment | Colectomy | None for the skeleton |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Jaw film with osteomas at the angle and unerupted extra teeth, and a colon with polyps.
+
+
+### High-Yield Viva Voce Pearls
+- Synonym of Gardner's syndrome? (Answer: Familial multiple polyposis [TOM p161].)
+- Which chromosome? (Answer: Chromosome 5 [TOM p161].)
+- Age and sex? (Answer: Second decade, males [TOM p162].)
+- Where are the polyps? (Answer: In the colon [TOM p162].)
+- Why are they dangerous? (Answer: High rate of change into adenocarcinoma [TOM p162].)
+- Four bones with osteoma? (Answer: Frontal, mandible, maxilla and sphenoid [TOM p162].)
+- Site of the mandibular osteoma? (Answer: Near the angle [TOM p162].)
+- Effect of a large osteoma? (Answer: Facial deformity and limited opening [TOM p162].)
+- Dental finding? (Answer: Unerupted supernumerary teeth [TOM p162].)
+- Which soft tissue tumor? (Answer: Desmoid tumor [TOM p162].)
+- Which gland may have carcinoma? (Answer: The thyroid [TOM p162].)
+- Skin finding? (Answer: Epidermoid cyst [TOM p162].)
+- Main treatment? (Answer: Prophylactic colectomy [TOM p162].)
+- Why remove a jaw osteoma? (Answer: For cosmetic reasons [TOM p162].)
+
+
+---
+
+<a id='om_m07_turner_syndrome'></a>
+## Turner Syndrome (XO Syndrome)
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- XO chromosomal condition of females (TOM p162).
+- Short stature with no growth spurt at puberty (TOM p162).
+- Webbed neck, lymphedema, infertility, osteoporosis (TOM p162).
+- High arched palate, early eruption, downturned corners of the mouth (TOM p162).
+- Growth hormone, and estrogen from the time of puberty (TOM p163).
+
+> [!TIP]
+> **Clinical Pearl:** A short girl with a webbed neck needs a chromosome test, not a tonic (extra). TOM bases the diagnosis on webbed neck, broad chest and short stature (p163).
+
+> [!NOTE]
+> **Layman's Intuition — One Page Missing:**
+> The book of instructions has one page fewer, and the chapter on growth and puberty is short.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Turner syndrome; (b) Oral manifestations of Turner syndrome.
+* **Brief Answers (2 Marks each):** (1) Synonym; (2) Webbed neck; (3) Why osteoporosis; (4) Palate; (5) Treatment.
+
+### Say It Word for Word
+* **Turner syndrome:** "Turner syndrome is a chromosomal condition that alters development in females." *(TOM p162)*
+
+
+#### 2. Clinical Features
+
+*(TOM p162)*
+* **Short stature:** often normal height for the first three years, then slow growth and no spurt at puberty.
+* **Webbed neck:** extra skin on the neck.
+* **Lymphedema** of the hands and feet.
+* Skeletal abnormalities, heart defects, kidney problems; **infertility** from absent ovarian function.
+* **Middle ear infections** in childhood, with hearing loss in some.
+* **Osteoporosis** from lack of estrogen.
+
+
+#### 3. Oral Manifestations, Diagnosis and Management
+
+* **Palate** high arched; teeth erupt **prematurely**; **corner of the mouth pulled down** *(TOM p162)*.
+* **Diagnosis:** webbed neck, broad chest, short stature, with the oral signs *(TOM p163)*.
+* **Management:** **growth hormone** injections help some; **estrogen** replacement from the time of normal puberty *(TOM p163)*.
+
+**Must-draw:** Girl of short stature with webbed neck, broad chest and downturned mouth, beside the XO sign. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Turner Syndrome versus Kallmann Syndrome (TOM p162-164)
+
+| Point | Turner | Kallmann |
+| --- | --- | --- |
+| Sex | Females | Mainly males |
+| Basis | XO chromosome | X-linked recessive |
+| Clue | Webbed neck, short stature | Loss of smell |
+| Hormone | Growth hormone, estrogen | GnRH, testosterone or estrogen |
+
+
+##### Turner Syndrome versus Turner's Tooth (TOM p129, p162)
+
+| Point | Turner syndrome | Turner's tooth |
+| --- | --- | --- |
+| Nature | Chromosomal, whole body | Local enamel hypoplasia |
+| Cause | XO | Infection or trauma of the deciduous tooth |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Girl of short stature with webbed neck, broad chest and downturned mouth, beside the XO sign.
+
+
+### High-Yield Viva Voce Pearls
+- Another name for Turner syndrome? (Answer: XO syndrome [TOM p162].)
+- Which sex? (Answer: Females [TOM p162].)
+- Growth pattern? (Answer: Normal for the first three years, then slow, with no spurt at puberty [TOM p162].)
+- What is a webbed neck? (Answer: Extra skin on the neck [TOM p162].)
+- Swelling of hands and feet is due to? (Answer: Lymphedema [TOM p162].)
+- Why is the patient infertile? (Answer: Ovarian function is absent [TOM p162].)
+- Why osteoporosis? (Answer: Lack of estrogen [TOM p162].)
+- Which infection is frequent in childhood? (Answer: Middle ear infection [TOM p162].)
+- Palate? (Answer: High arched [TOM p162].)
+- Eruption of teeth? (Answer: Premature [TOM p162].)
+- Corner of the mouth? (Answer: Pulled down [TOM p162].)
+- Shape of the chest? (Answer: Broad [TOM p163].)
+- Two hormones used? (Answer: Growth hormone and estrogen [TOM p163].)
+
+
+---
+
+<a id='om_m07_kallmann'></a>
+## Kallmann Syndrome
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Rare X-linked recessive disease, mainly of males (TOM p164).
+- Anosmia, underdeveloped genitalia and sterile gonads (TOM p164).
+- Olfactory bulbs absent; low GnRH from the hypothalamus (TOM p164).
+- Missing teeth, cleft lip, steep mandible (TOM p164).
+- Treat with hormones (TOM p164).
+
+> [!TIP]
+> **Clinical Pearl:** Late puberty plus no sense of smell is the clue (TOM p164).
+
+> [!NOTE]
+> **Layman's Intuition — Switchboard Is Off:**
+> The bulbs, the gonads, are sound but no current comes from the switchboard above.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Kallmann syndrome; (b) Oral manifestations of Kallmann syndrome.
+* **Brief Answers (2 Marks each):** (1) Define; (2) Cause of anosmia; (3) Hormone reduced; (4) Dental finding; (5) Treatment.
+
+### Say It Word for Word
+* **Kallmann syndrome:** "Kallman syndrome is a rare X-linked recessive disease characterized by anosmia, underdeveloped genitalia and sterile gonads." *(TOM p164)*
+
+
+#### 2. Clinical Features
+
+*(TOM p164)*
+* **Primarily males.**
+* **Anosmia:** reduced or absent smell, as the **olfactory bulbs** are absent.
+* **Underdeveloped genitalia:** puberty does not begin and secondary sexual characters do not develop. The hypothalamus produces little **GnRH**, so little **LH**, the hormone that stimulates gonadal and genital development.
+* **Osteoporosis** in some.
+
+
+#### 3. Oral Manifestations and Management
+
+*(TOM p164)*
+* **Tooth agenesis** is more frequent.
+* Increased **mandibular inclination** and angulation.
+* **Cleft lip.** With a cleft there is extreme retrognathism of both jaws, which worsens during growth.
+* **Management:** estrogen or testosterone replacement and pulsatile **GnRH** injections.
+
+**Must-draw:** Chain from the hypothalamus (low GnRH) to the pituitary (low LH) to the gonads, with absent olfactory bulbs above the nose. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Kallmann Syndrome versus Arhinencephaly (TOM p159, p164)
+
+| Point | Kallmann | Arhinencephaly |
+| --- | --- | --- |
+| Olfactory defect | Bulbs absent, loss of smell | Olfactory part of the brain absent |
+| Main effect | No puberty | Hypotelorism, median cleft |
+| Treatment | Hormones | Surgery of the cleft |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Chain from the hypothalamus (low GnRH) to the pituitary (low LH) to the gonads, with absent olfactory bulbs above the nose.
+
+
+### High-Yield Viva Voce Pearls
+- Define Kallmann syndrome. (Answer: X-linked recessive disease with anosmia, underdeveloped genitalia and sterile gonads [TOM p164].)
+- Which sex? (Answer: Primarily males [TOM p164].)
+- What is anosmia? (Answer: Reduced or absent sense of smell [TOM p164].)
+- Why is smell lost? (Answer: The olfactory bulbs are absent [TOM p164].)
+- Which part of the brain makes less hormone? (Answer: The hypothalamus [TOM p164].)
+- Which hormone is low? (Answer: GnRH, and so LH [TOM p164].)
+- What does LH do? (Answer: Stimulates gonadal and genital development [TOM p164].)
+- When is it noticed? (Answer: When puberty fails to begin [TOM p164].)
+- Bone disease in some? (Answer: Osteoporosis [TOM p164].)
+- Dental finding? (Answer: Tooth agenesis [TOM p164].)
+- Mandible? (Answer: Increased inclination and angulation [TOM p164].)
+- What happens to the jaws when there is a cleft? (Answer: Extreme retrognathism of both, worse with growth [TOM p164].)
+- Treatment? (Answer: Estrogen or testosterone and pulsatile GnRH [TOM p164].)
+
+
+---
+
+<a id='om_m07_johanson_blizzard'></a>
+## Johanson-Blizzard Syndrome
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Autosomal recessive; reported in 1971 in three unrelated girls (TOM p164-165).
+- Most prominent effect: exocrine pancreatic insufficiency (TOM p164-165).
+- Torpedo-shaped nose from absent alae (TOM p165).
+- Deafness, hypothyroidism, midline scalp defects (TOM p164-165).
+- Oligodontia and patchy loss of tongue papillae (TOM p165).
+
+> [!TIP]
+> **Clinical Pearl:** No alae, no hearing, no digestion: nose, ear and pancreas together make the diagnosis (TOM p165).
+
+> [!NOTE]
+> **Layman's Intuition — Nose Like a Torpedo:**
+> Take away the side wings of a plane and only the narrow body is left.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Johanson-Blizzard syndrome.
+* **Brief Answers (2 Marks each):** (1) Inheritance; (2) Shape of the nose; (3) Pancreas; (4) Scalp defect; (5) Oral features.
+
+### Say It Word for Word
+* **Johanson-Blizzard syndrome:** "It is an autosomal recessive condition characterized by typical facies, exocrine pancreatic insufficiency, hypothyroidism and group of other features." *(TOM p164)*
+
+
+#### 2. Clinical Features
+
+* **First report, 1971:** absent alae nasi, deafness, hypothyroidism, dwarfism, absent permanent teeth, malabsorption *(TOM p164-165)*.
+* **Growth** retardation; developmental delay *(TOM p165)*.
+* **Nose:** severe aplasia of the alae; thin, **torpedo-shaped** nose with large nostrils *(TOM p165)*.
+* **Skull:** microcephaly, wide open fontanelles, midline scalp defects *(TOM p165)*.
+* **Ear:** bilateral **sensorineural** deafness from abnormal cochlea and petrous temporal bone *(TOM p165)*.
+* **Skin:** **cafe-au-lait** spots; it is not known whether this is chance or a link with neurofibromatosis. Aplasia cutis congenita in the midline and occiput; hair swept up in front and patchy *(TOM p165)*.
+
+
+#### 3. Oral, Radiographic Features and Management
+
+*(TOM p165)*
+* **Oral:** oligodontia, thin upper lip, angular cheilitis, patchy loss of papillae on the anterior two-thirds of the tongue.
+* **Film:** missing teeth; open anterior and posterior fontanelles.
+* **Management:** **pancreatin** for a month for malabsorption; regular follow-up.
+
+**Must-draw:** Face with a thin torpedo-shaped nose and large nostrils, upswept hair and midline scalp defect, and a tongue with bald patches. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Nose in Four Syndromes (TOM p155, p160, p165-166)
+
+| Syndrome | Nose |
+| --- | --- |
+| Johanson-Blizzard | Torpedo-shaped, no alae |
+| Crouzon | Parrot beak |
+| Ectodermal dysplasia | Saddle |
+| Hallermann-Streiff | Beak-shaped |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Face with a thin torpedo-shaped nose and large nostrils, upswept hair and midline scalp defect, and a tongue with bald patches.
+
+
+### High-Yield Viva Voce Pearls
+- Inheritance of Johanson-Blizzard syndrome? (Answer: Autosomal recessive [TOM p164].)
+- Year of the first report? (Answer: 1971 [TOM p164].)
+- Most prominent effect? (Answer: Pancreatic exocrine insufficiency [TOM p165].)
+- Which endocrine gland is underactive? (Answer: The thyroid [TOM p164].)
+- Shape of the nose? (Answer: Thin and torpedo-shaped with large nostrils [TOM p165].)
+- Why that shape? (Answer: Aplasia of the alae nasi [TOM p165].)
+- Type of deafness? (Answer: Sensorineural, bilateral [TOM p165].)
+- Name the scalp defect. (Answer: Aplasia cutis congenita in the midline [TOM p165].)
+- Which skin spots are seen? (Answer: Cafe-au-lait spots [TOM p165].)
+- State of the fontanelles? (Answer: Wide and open [TOM p165].)
+- Oral features? (Answer: Oligodontia, thin upper lip and angular cheilitis [TOM p165].)
+- Tongue? (Answer: Patchy loss of papillae on the anterior two-thirds [TOM p165].)
+- Drug used? (Answer: Pancreatin [TOM p165].)
+
+
+---
+
+<a id='om_m07_hallermann_streiff'></a>
+## Hallermann-Streiff Syndrome
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Rare congenital disorder; most cases occur at random (TOM p165-166).
+- Francois, 1958: seven diagnostic criteria (TOM p166).
+- Bird face, small eyes, cataract, sparse hair, proportionate dwarfism (TOM p166).
+- Natal teeth, partial anodontia, high V-shaped palate (TOM p167).
+- Film: ghost teeth, no antegonial notch (TOM p167).
+
+> [!TIP]
+> **Clinical Pearl:** Bird face with small eyes and cataract is Hallermann-Streiff; bird face with deaf ears is Treacher Collins (TOM p156, p166).
+
+> [!NOTE]
+> **Layman's Intuition — Little Bird:**
+> Beak nose, small chin, few feathers and small cloudy eyes.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe Hallermann-Streiff syndrome with its diagnostic criteria, oral manifestations and radiographic features.
+* **Short Notes (5 Marks each):** (a) Diagnostic criteria of Hallermann-Streiff syndrome; (b) Oral manifestations of Hallermann-Streiff syndrome.
+* **Brief Answers (2 Marks each):** (1) Synonym; (2) Who gave the criteria; (3) Eye findings; (4) Ghost teeth; (5) Embryological defect.
+
+### Say It Word for Word
+* **Hallermann-Streiff syndrome:** "The Hallermann-Streiff syndrome (HSS) is a rare congenital disorder characterized by distinctive craniofacial malformations and significant orodental abnormalities." *(TOM p165)*
+
+
+#### 2. History and Etiology
+
+* First incompletely described by **Aubry, 1893**. Hallermann (1948) and Streiff (1950) separated it from progeria and mandibulofacial dysostosis *(TOM p166)*.
+* **Synonyms:** oculomandibulo-dyscephaly, Francois dyscephalic syndrome *(TOM p166)*.
+* Mostly random, perhaps by mutation *(TOM p165-166)*. Seems to be an asymmetric **second arch** defect of the **fifth or sixth week** *(TOM p166)*.
+
+
+#### 3. Diagnostic Criteria (Francois, 1958)
+
+From 22 published cases *(TOM p166)*:
+1. **Dyscephalia and bird face**
+2. **Dental anomalies**
+3. **Proportionate nanism**
+4. **Hypotrichosis**
+5. **Atrophy of the skin**
+6. **Bilateral microphthalmia**
+7. **Congenital cataract**
+
+
+#### 4. Clinical Features
+
+*(TOM p166)*
+* **No sex predilection.**
+* **Face:** small and thin, frontal bossing, slanting palpebral fissures, **beak-shaped nose**, microstomia, retrognathia.
+* **Skin:** dry and thin; little hair on scalp and lashes. Mental retardation in the case described.
+* **Eyes:** bluish sclera, nystagmus, microphthalmos, refractive errors, sluggish irregular pupil, glaucoma, microcornea.
+* **ENT:** small nares, glossoptosis, tracheomalacia, narrow airway, abnormal closure of the glottis.
+
+
+#### 5. Oral and Radiographic Features
+
+### Oral *(TOM p167)*
+* Partial anodontia; natal and neonatal teeth, premature eruption. **Severe agenesis of permanent teeth** and delayed eruption of existing teeth are frequent.
+* Enamel hypoplasia, grayish yellow teeth, altered crowns, crowding, open bite.
+* Gingival recession, most in the upper first quadrant.
+* Palate high arched and **V-shaped**.
+
+### Radiographic *(TOM p167)*
+* Many permanent teeth absent, a retained deciduous tooth.
+* **Ghost teeth:** thin enamel and dentin, large pulps, stunted roots.
+* **Mandible:** small body, **no antegonial notch**, hypoplastic rami; dense trabeculae.
+* **Skull:** thick calvarium, frontal bossing, midfacial hypoplasia with concave profile.
+
+**Management:** oral prophylaxis is advised *(TOM p167)*.
+
+**Must-draw:** Bird face in profile with a beak nose, small eye and small chin, with the seven criteria beside it. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Hallermann-Streiff versus Treacher Collins Syndrome (TOM p156-157, p166-167)
+
+| Point | Hallermann-Streiff | Treacher Collins |
+| --- | --- | --- |
+| Eyes | Small, cataract | Coloboma of the lower lid |
+| Hair | Sparse | Few eyelashes |
+| Ears | Not described | Malformed, deaf |
+| Antegonial notch | Absent | Accentuated |
+| Mouth | Small | Large |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Bird face in profile with a beak nose, small eye and small chin, with the seven criteria beside it.
+
+
+### High-Yield Viva Voce Pearls
+- Synonym of Hallermann-Streiff syndrome? (Answer: Oculomandibulo-dyscephaly or Francois dyscephalic syndrome [TOM p166].)
+- Who first described it? (Answer: Aubry in 1893 [TOM p166].)
+- Who gave the diagnostic criteria? (Answer: Francois in 1958 [TOM p166].)
+- How many criteria? (Answer: Seven [TOM p166].)
+- Two eye criteria? (Answer: Bilateral microphthalmia and congenital cataract [TOM p166].)
+- Which arch and week? (Answer: Second arch, fifth or sixth week [TOM p166].)
+- What is proportionate nanism? (Answer: Dwarfism with normal body proportions [TOM p166].)
+- Shape of the nose? (Answer: Beak-shaped [TOM p166].)
+- Sclera? (Answer: Bluish [TOM p166].)
+- Airway findings? (Answer: Small nares, glossoptosis, tracheomalacia and a narrow airway [TOM p166].)
+- Teeth at birth? (Answer: Natal and neonatal teeth [TOM p167].)
+- Palate? (Answer: High arched and V-shaped [TOM p167].)
+- What are ghost teeth here? (Answer: Thin enamel and dentin with large pulps and stunted roots [TOM p167].)
+- Antegonial notch? (Answer: Absent [TOM p167].)
+- Dental advice? (Answer: Oral prophylaxis [TOM p167].)
+
+
+---
+
+<a id='om_m07_russell_silver'></a>
+## Russell-Silver Syndrome
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Congenital; Silver 1953, two cases; Russell 1954, seven cases (TOM p167).
+- Five criteria: small before birth, small after, normal head, typical face, asymmetry (TOM p167, p169).
+- Triangular face with frontal bossing (TOM p169).
+- Bent and webbed fifth finger; hypoglycemia (TOM p169).
+- Shark mouth: corners turned down (TOM p169).
+
+> [!TIP]
+> **Clinical Pearl:** The head only seems large: its circumference is preserved while the body is small (TOM p169).
+
+> [!NOTE]
+> **Layman's Intuition — Normal Hat on a Small Coat:**
+> The hat size is normal, the coat is two sizes small, and one sleeve is shorter.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Russell-Silver syndrome; (b) Diagnostic criteria of Russell-Silver syndrome.
+* **Brief Answers (2 Marks each):** (1) Shape of the face; (2) Shark mouth; (3) Clinodactyly; (4) Blood sugar; (5) Treatment.
+
+### Say It Word for Word
+* **Russell-Silver syndrome:** "Russell-Silver syndrome is a pattern of malformation first described by Silver et al." *(TOM p167)*
+* **Shark mouth:** "downward curvature of the corners of the mouth (shark mouth)" *(TOM p169)*
+
+
+#### 2. Diagnostic Criteria
+
+Five core criteria *(TOM p167, p169)*:
+1. **Intrauterine** growth retardation
+2. **Poor postnatal growth**
+3. **Preserved occipitofrontal circumference**
+4. **Classic facial phenotype**
+5. **Asymmetry,** especially of the extremities
+
+
+#### 3. Clinical Features
+
+*(TOM p169)*
+* Sporadic, all races, male and female **equal**.
+* **Face:** short stature with a **triangular face**, frontal bossing, hypertelorism, downslanting eyes, low set ears, light brown stains; pseudo-hydrocephalus.
+* Low birth weight; **normal intelligence**; delayed early motor development and skeletal maturation.
+* **Hands:** webbed fingers, **clinodactyly of the fifth finger**; syndactyly of the feet; short arms.
+* Episodes of **hypoglycemia**.
+
+
+#### 4. Oral Manifestations and Management
+
+*(TOM p169)*
+* Micrognathia, crowded upper and lower anterior teeth, crossbite.
+* Deep palatal vault.
+* **Shark mouth.**
+* **Management:** growth hormone, high calorie diet, limb lengthening or shoe lift. Little has been published on treatment.
+
+**Must-draw:** Triangular face with frontal bossing and shark mouth, and a hand with an inward-curved fifth finger. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three Syndromes with Short Stature (TOM p162, p166, p169)
+
+| Syndrome | Clue |
+| --- | --- |
+| Turner | Female, webbed neck |
+| Hallermann-Streiff | Bird face, cataract |
+| Russell-Silver | Triangular face, body asymmetry |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Triangular face with frontal bossing and shark mouth, and a hand with an inward-curved fifth finger.
+
+
+### High-Yield Viva Voce Pearls
+- Who described Russell-Silver syndrome? (Answer: Silver in 1953 and Russell in 1954 [TOM p167].)
+- How many core criteria? (Answer: Five [TOM p167].)
+- Name them. (Answer: Growth retardation in the uterus, poor postnatal growth, preserved head circumference, typical face and asymmetry [TOM p167, p169].)
+- Shape of the face? (Answer: Triangular with frontal bossing [TOM p169].)
+- Sex ratio? (Answer: Equal [TOM p169].)
+- Intelligence? (Answer: Normal [TOM p169].)
+- What is clinodactyly? (Answer: Curving of a finger, here the fifth [TOM p169].)
+- Which metabolic problem helps the diagnosis? (Answer: Hypoglycemia [TOM p169].)
+- What is shark mouth? (Answer: Corners of the mouth curve downward [TOM p169].)
+- Occlusion? (Answer: Crowding of anterior teeth and crossbite [TOM p169].)
+- Palate? (Answer: Deep palatal vault [TOM p169].)
+- Which measurement of the head is preserved? (Answer: The occipitofrontal circumference [TOM p169].)
+- Treatment? (Answer: Growth hormone, high calorie diet and limb lengthening or shoe lift [TOM p169].)
+
+
+---
+
+<a id='om_m07_distal_arthrogryposis'></a>
+## Distal Arthrogryposis Syndrome
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Arthrogryposis: congenital contractures in two or more parts of the body (TOM p169).
+- Distal type: autosomal dominant, distal limbs, no primary nerve or muscle disease (TOM p169).
+- Stiff thumbs and fingers, bowed legs, varus heel (TOM p169).
+- Whistling face: small mouth with puckered lips (TOM p169).
+- Skull film: beaten silver appearance (TOM p169).
+
+> [!TIP]
+> **Clinical Pearl:** Plan for a small mouth and stiff hands: access and home care are both difficult (extra). The whistling face is the oral sign to know (TOM p169).
+
+> [!NOTE]
+> **Layman's Intuition — Gloves Washed Too Hot:**
+> The gloves shrank and the fingers no longer bend; the mouth shrank to a whistle.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Distal arthrogryposis syndrome; (b) Whistling face.
+* **Brief Answers (2 Marks each):** (1) Define arthrogryposis; (2) Inheritance; (3) Joints affected; (4) Skull film; (5) Treatment.
+
+### Say It Word for Word
+* **Arthrogryposis:** "used to describe multiple congenital contracture that affects two or more different parts of the body" *(TOM p169)*
+* **Distal arthrogryposis:** "Distal arthrogryposis is a group of autosomal dominant disorders which involve distal part of limb without a primary neurological and/or muscle disorder." *(TOM p169)*
+
+
+#### 2. Pathogenesis and Clinical Features
+
+*(TOM p169)*
+* **Pathogenesis:** fibrosis of the affected muscles; thick, short periarticular capsule and ligaments.
+* **Joints:** many contracted at birth; stiff metacarpophalangeal and interphalangeal joints of the thumb and all four fingers of both hands; forefoot adduction, mild **varus of the heel**, bowed legs.
+* **Face:** pinched nose, squint, hypertelorism, tight skin.
+* **Muscle** replaced by fibrous tissue; sutures closed.
+
+
+#### 3. Oral, Radiographic Features and Management
+
+*(TOM p169)*
+* **Whistling face:** small mouth, puckered lips.
+* Micrognathia, hypoplastic mandible.
+* **Microdontia** of all deciduous teeth; carious root stumps in the case described.
+* **Skull:** frontal bossing, **beaten silver** appearance.
+* **Chest:** hypoplastic second, third and fourth ribs; bowed humerus.
+* **Greenstick (torus) fracture:** cortical break.
+* **Management:** physiotherapy.
+
+**Must-draw:** Whistling face with puckered lips, and a hand with fixed bent fingers. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Beaten Silver or Beaten Metal Skull (TOM p155, p163, p169)
+
+| Syndrome | Clue beside the skull |
+| --- | --- |
+| Crouzon | Proptosis, normal hands |
+| Apert | Fused fingers |
+| Distal arthrogryposis | Stiff fingers, whistling face |
+
+
+##### Mouth Signs of Syndromes (TOM p156, p163, p169)
+
+| Syndrome | Mouth |
+| --- | --- |
+| Distal arthrogryposis | Whistling, puckered |
+| Russell-Silver | Shark mouth |
+| Apert | Trapezoid lip |
+| Treacher Collins | Macrostomia |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Whistling face with puckered lips, and a hand with fixed bent fingers.
+
+
+### High-Yield Viva Voce Pearls
+- Define arthrogryposis. (Answer: Multiple congenital contractures in two or more parts of the body [TOM p169].)
+- Full term AMC? (Answer: Arthrogryposis multiplex congenita [TOM p169].)
+- Inheritance of the distal type? (Answer: Autosomal dominant [TOM p169].)
+- Which part of the limb? (Answer: The distal part [TOM p169].)
+- Is there a primary nerve or muscle disease? (Answer: No [TOM p169].)
+- Two changes that stiffen the joint? (Answer: Fibrosis of muscle and short thick capsule and ligaments [TOM p169].)
+- Which hand joints are stiff? (Answer: Metacarpophalangeal and interphalangeal [TOM p169].)
+- What is the whistling face? (Answer: Small mouth with puckered lips [TOM p169].)
+- Size of the deciduous teeth? (Answer: Small: generalized microdontia [TOM p169].)
+- Jaw finding? (Answer: Micrognathia with a hypoplastic mandible [TOM p169].)
+- Skull film? (Answer: Beaten silver appearance [TOM p169].)
+- Which ribs are hypoplastic? (Answer: Second, third and fourth [TOM p169].)
+- What is a greenstick fracture here? (Answer: Cortical break of an old torus fracture [TOM p169].)
+- Treatment? (Answer: Physiotherapy [TOM p169].)
+
+
+---
+
+<a id='om_m07_lingual_depression'></a>
+## Lingual Mandibular Bone Depression: Three Variants (Stafne Bone Cavity)
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Concavity of the lingual surface of the mandible with an intact cortex; not a true cyst (DMR p863).
+- Variants: lingual posterior, lingual anterior, medial ramus (DMR p863).
+- Lies below the canal and in front of the angle; 1 to 3 cm (DMR p865).
+- Males; no symptoms; found by chance (DMR p863, p865).
+- No treatment (DMR p865).
+
+> [!TIP]
+> **Clinical Pearl:** Read the canal. A dark area below it is a gland depression; one above it is likely an odontogenic cyst (DMR p865).
+
+> [!NOTE]
+> **Layman's Intuition — Thumbprint in Clay:**
+> The gland left its thumbprint on the inner side of the jaw. A dent is not a hole.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe lingual salivary gland depression of the mandible and its differential diagnosis.
+* **Short Notes (5 Marks each):** (a) Stafne bone cyst; (b) Variants of lingual mandibular bone depression; (c) Radiographic features of static bone cavity.
+* **Brief Answers (2 Marks each):** (1) Synonyms; (2) Why it is not a cyst; (3) Size; (4) Relation to the canal; (5) Glands responsible.
+
+### Say It Word for Word
+* **Lingual mandibular bone depression:** "Lingual mandibular bone depressions represent a group of concavities in the lingual surface of the mandible, where the depression is lined with an intact outer cortex." *(DMR p863)*
+* **Why not a cyst:** "It is not a true cyst because there is no epithelial lining present." *(DMR p863)*
+
+
+#### 2. Names and Variants
+
+**Synonyms** *(DMR p863)*: lingual mandibular bone depression, developmental salivary gland defect, Stafne bone cyst, static bone cavity, latent bone cyst.
+
+| Variant | Site | Gland |
+| :--- | :--- | :--- |
+| **Lingual posterior (LP)** | Submandibular gland fossa, near the lower border | Submandibular |
+| **Lingual anterior (LA)** | Near the apices of the bicuspids or cuspids, above the mylohyoid | Sublingual |
+| **Medial ramus (MR)** | Medial surface of the ascending ramus; very rare | Parotid |
+
+*(DMR p863, p865)*
+
+
+#### 3. Clinical Features
+
+*(DMR p863, p865)*
+* **Males** more often.
+* Asymptomatic and almost impossible to palpate.
+* Found by chance on a radiograph.
+
+
+#### 4. Radiographic Features
+
+*(DMR p865)*
+* **Round, ovoid or lobulated radiolucency, 1 to 3 cm.**
+* **LP:** **below the inferior alveolar canal** and anterior to the angle, at the antegonial notch; may involve the lower border.
+* **Margin:** dense sclerotic line of variable width, thicker **above**, because the rays pass tangentially through the thick walls. Less distinct in the LA variant.
+* **CT:** tissue of fat density without gland, or tissue continuous with the salivary gland.
+
+
+#### 5. Differential Diagnosis and Management
+
+* **Odontogenic cysts:** center **above** the canal *(DMR p865)*.
+* **LA variant** lies above the canal, so odontogenic lesions must be considered *(DMR p865)*.
+* A closed cavity must be told from ossifying fibroma, an angular process or a peripheral osteoma *(DMR p864, figure legend)*.
+* **Management:** no treatment *(DMR p865)*.
+
+See also the salivary gland topic Developmental Salivary Gland Defect.
+
+**Must-draw:** Mandible with the inferior alveolar canal, the posterior depression below it near the angle, the anterior one at the premolar apices, the ramus one, and a cross-section with the gland in the hollow. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Stafne Cavity versus Odontogenic Cyst (DMR p863-865)
+
+| Point | Stafne cavity | Odontogenic cyst |
+| --- | --- | --- |
+| Relation to canal | Below | Above |
+| Lining | None | Epithelium |
+| Treatment | None | Surgery (extra) |
+
+
+##### Three Variants (DMR p863)
+
+| Variant | Gland |
+| --- | --- |
+| Lingual posterior | Submandibular |
+| Lingual anterior | Sublingual |
+| Medial ramus | Parotid |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Mandible with the inferior alveolar canal, the posterior depression below it near the angle, the anterior one at the premolar apices, the ramus one, and a cross-section with the gland in the hollow.
+
+
+### High-Yield Viva Voce Pearls
+- Define lingual mandibular bone depression. (Answer: Concavity in the lingual surface of the mandible lined by an intact outer cortex [DMR p863].)
+- Three other names? (Answer: Stafne bone cyst, static bone cavity and latent bone cyst [DMR p863].)
+- Why is it not a true cyst? (Answer: It has no epithelial lining [DMR p863].)
+- Three variants? (Answer: Lingual posterior, lingual anterior and medial ramus [DMR p863].)
+- Which gland with each? (Answer: Submandibular, sublingual and parotid [DMR p863].)
+- Sex? (Answer: Males more [DMR p863].)
+- Symptoms? (Answer: None [DMR p863].)
+- Relation to the canal? (Answer: Below it, anterior to the angle [DMR p865].)
+- Size? (Answer: 1 to 3 cm [DMR p865].)
+- Where is the margin thicker? (Answer: On the superior aspect [DMR p865].)
+- Why is the margin so dense? (Answer: Rays pass tangentially through the thick walls [DMR p865].)
+- What does CT show? (Answer: Fat density or tissue continuous with the salivary gland [DMR p865].)
+- How is an odontogenic cyst told apart? (Answer: Its center lies above the canal [DMR p865].)
+- Which variant can mimic an odontogenic lesion? (Answer: The lingual anterior variant [DMR p865].)
+- Treatment? (Answer: None [DMR p865].)
 
 
 ---
@@ -105184,6 +108073,32 @@ Head not centred - ramus and posterior teeth **unequally magnified**: the side *
 | **Tetracycline** | 21 mg per kg; avoid until 8 years | Golden fluorescence (TOM p131, p143) |
 | **Fluoride stain bleach** | Ether 0.2, HCl 30% 1, H2O2 30% 1 mL | Black bacterial stain is ferric sulfide (TOM p144-145) |
 | **Pulpal sclerosis** | 66 percent at 10 to 20, 90 percent at 50 to 70 years | Pulp stones seen in 15 to 25 percent (DMR p480) |
+
+
+#### 49. Oral Medicine Chapter 7: Developmental Defects of Craniofacial Structures
+
+| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Autosomal recessive** | One-fourth of siblings | X-linked recessive: never father to son (TOM p148-149) |
+| **Agnathia; agenesis** | Whole jaw; a part, most often the condyle | Chin deviates to the affected side (TOM p149, DMR p843) |
+| **Pierre Robin triad** | Cleft palate, micrognathia, glossoptosis | Tongue blocks the airway (TOM p149-150) |
+| **Upper incisor show** | 3 to 4 mm on smiling | Aim in surgery of a short maxilla (TOM p150) |
+| **Cleft lip; cleft palate** | Medial nasal with maxillary process; palatal shelves | Males; females (DMR p847) |
+| **Hemihypertrophy** | Right side; Friedreich's disease | Large early teeth (TOM p150-151) |
+| **Hemiatrophy** | Left side; 3 to 5 years | Parry 1825, Romberg 1846; coup de sabre (TOM p151-152) |
+| **Hemifacial microsomia** | First and second arches | Second after cleft lip and palate (DMR p850-851) |
+| **Cleidocranial dysplasia** | CBFA1; RUNX2, chromosome 6 | Extra teeth form about 4 years late (TOM p153, DMR p854-856) |
+| **Crouzon syndrome** | FGF receptor II, chromosome 10 | Beaten silver skull; coronal suture first (TOM p155, DMR p856) |
+| **Apert syndrome** | Second to fourth digits fused | Trapezoid lip, bifid uvula (TOM p163) |
+| **Treacher Collins** | First and second arches; 50 mm stage in DMR | Coloboma, antegonial notch (TOM p156-157, DMR p859) |
+| **Marrow defect** | Middle-aged women, lower molar region | Lamina dura intact; no treatment (TOM p157, DMR p861-862) |
+| **Ellis-van Creveld** | Tetrad with extra finger and heart defect | Crenate deciduous molars (TOM p158, DMR p862) |
+| **Phlebectasia** | Gerwig, 1928; male 2 : female 1 | Swelling on clenching (TOM p159-160) |
+| **Ectodermal dysplasia** | X-linked; implants after 5 years | Fingertip impression counts sweat glands (TOM p160) |
+| **Gardner's syndrome** | Chromosome 5 | Colonic polyps, osteoma, extra teeth (TOM p161-162) |
+| **Hallermann-Streiff** | Francois 1958: 7 criteria | Bird face, cataract, ghost teeth (TOM p166-167) |
+| **Russell-Silver** | 1953 and 1954: 5 criteria | Triangular face, shark mouth (TOM p167-169) |
+| **Lingual bone depression** | 1 to 3 cm, below the canal | No epithelial lining (DMR p863-865) |
 
 
 ### High-Yield Viva Voce Pearls
