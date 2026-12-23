@@ -15003,3 +15003,130 @@ LAYMAN_ANALOGIES.update({"om_m41_" + k: {"title": t, "analogy": a} for k, t, a i
 )})
 FLASHCARDS.update(_cards25(_chapters_of("om_antiviral_drugs")))
 # ---- END TOM Chapter 41
+
+
+# ---- BEGIN TOM Chapter 42
+# ---------------------------------------------------------------- TOM Chapter 42 (corticosteroids)
+
+def _syr42(x, y, a=0, s=1.0, col="#93c5fd"):
+    """Syringe with its needle tip at (x, y), body up and to the right before turning."""
+    return f'<g transform="translate({x} {y}) rotate({a}) scale({s})"><line x1="0" y1="0" x2="0" y2="-34" stroke="#e2e8f0" stroke-width="2"/><rect x="-9" y="-88" width="18" height="54" rx="3" fill="#0b1329" stroke="{col}" stroke-width="2"/><rect x="-7" y="-66" width="14" height="30" fill="{col}"/><line x1="0" y1="-66" x2="0" y2="-104" stroke="#e2e8f0" stroke-width="3"/><line x1="-10" y1="-104" x2="10" y2="-104" stroke="#e2e8f0" stroke-width="3"/></g>'
+
+
+def _cheek42(x, y, over="", col="#e58aa5"):
+    """Block of cheek mucosa in section, surface at y."""
+    return f'<rect x="{x - 100}" y="{y}" width="200" height="70" rx="6" fill="#9f4a68"/><rect x="{x - 100}" y="{y}" width="200" height="16" rx="6" fill="{col}"/>' + over
+
+
+def _cush42(x, y, s=1.0):
+    """Front figure with moon face, broad trunk and thin limbs."""
+    q = lambda a, b: f"{x + a * s:.0f} {y + b * s:.0f}"
+    r = _path(f"M{q(-30, -34)} Q{q(-48, 0)} {q(-40, 30)} Q{q(0, 46)} {q(40, 30)} Q{q(48, 0)} {q(30, -34)} Q{q(0, -42)} {q(-30, -34)} Z", "#94a3b8", 1.5, "#c9a58c")
+    r += "".join(_path(f"M{q(a, -30)} Q{q(a * 1.8, 0)} {q(a * 1.9, 28)}", "#c9a58c", 7 * s) + _path(f"M{q(a * .5, 32)} L{q(a * .5, 82)}", "#c9a58c", 9 * s) for a in (-32, 32))
+    r += _oval(x, y - 60 * s, 27 * s, 25 * s, "#c9a58c", "#94a3b8") + _oval(x - 14 * s, y - 54 * s, 6 * s, 4 * s, "#ef4444", "none", 0) + _oval(x + 14 * s, y - 54 * s, 6 * s, 4 * s, "#ef4444", "none", 0)
+    return r + _dots([(x - 9 * s, y - 64 * s), (x + 9 * s, y - 64 * s)], 2.4, "#1e293b") + _path(f"M{q(-7, -46)} q{7 * s} {4 * s} {14 * s} 0", "#1e293b", 1.5)
+
+
+def _svg_m42_regulation():
+    p = _open14(470, "CORTISOL: CONTROL, ZONES AND POTENCY (TOM p975-976)")
+    p.append(_panel(24, 50, 280, 330, "HPA AXIS"))
+    for i, (n, c) in enumerate((("Hypothalamus", "#a78bfa"), ("Anterior pituitary", "#38bdf8"), ("Adrenal cortex", "#fbbf24"))):
+        p.append(_box(64, 90 + 90 * i, 150, 38, n, c, 12))
+        if i < 2:
+            p.append(_arr(139, 130 + 90 * i, 139, 176 + 90 * i) + _t(156, 158 + 90 * i, ("CRH", "ACTH")[i], _WHT, 12, "start", "700"))
+    p.append(_arr(139, 310, 139, 342) + _t(139, 362, "CORTISOL", _YEL, 13, weight="700") + _path("M184 358 H262 V109 H220 M262 199 H220", "#ef4444", 2.5) + _path("M228 103 l-9 6 l9 6 M228 193 l-9 6 l9 6", "#ef4444", 2.5) + _stop41(262, 260) + _t(280, 230, "", _RED))
+    p.append(_panel(316, 50, 250, 330, "ZONES OF THE CORTEX"))
+    for i, (n, d, c, h) in enumerate((("Glomerulosa", "aldosterone", "#38bdf8", 52), ("Fasciculata", "cortisol", "#fbbf24", 110), ("Reticularis", "androgens", "#f472b6", 60), ("Medulla", "", "#64748b", 40))):
+        y = 90 + sum((52, 110, 60, 40)[:i])
+        p.append(f'<rect x="336" y="{y}" width="210" height="{h}" fill="{c}" opacity="0.85" stroke="#0b1329"/>' + _t(441, y + h // 2 + (0 if d else 4), n, "#0b1329", 13, weight="700") + _t(441, y + h // 2 + 16, d, "#0b1329", 12))
+    p.append(_panel(578, 50, 298, 330, "ANTI-INFLAMMATORY POTENCY"))
+    for i, (n, v, w, c) in enumerate((("Cortisone", "0.8", 6, "#94a3b8"), ("Hydrocortisone", "1", 8, "#38bdf8"), ("Prednisolone", "4", 28, "#34d399"), ("Methylprednisolone", "5", 34, "#34d399"), ("Dexamethasone", "25", 150, "#ef4444"))):
+        y = 100 + 44 * i
+        p.append(_t(594, y, n, _WHT, 12, "start") + f'<rect x="594" y="{y + 6}" width="{w * 1.4:.0f}" height="12" rx="3" fill="{c}"/>' + _t(600 + w * 1.4, y + 17, v, _YEL, 12, "start", "700"))
+    p.append(_t(727, 340, "Salt: fludrocortisone 125, dexamethasone 0", _WHT, 11) + _t(727, 362, "Growth: dexamethasone 80", _RED, 11))
+    p.append(_t(450, 410, "Peak at about 6 AM: give the dose early in the morning", _GRN, 12) + _t(450, 436, "Red loop: cortisol, or a steroid tablet, switches off CRH and ACTH", _RED, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m42_actions():
+    p = _open14(450, "HOW A GLUCOCORTICOID WORKS (TOM p976-977)")
+    p.append(f'<rect x="24" y="56" width="420" height="250" rx="50" fill="{_PANEL}" stroke="#94a3b8" stroke-width="3"/>' + _oval(320, 180, 96, 82, "#1e293b", "#a78bfa", 2) + _t(320, 118, "NUCLEUS", "#c4b5fd", 11, weight="700"))
+    p.append(_dots([(52, 130), (110, 150)], 7, "#fbbf24") + _arr(64, 134, 98, 146) + _path("M122 138 h34 v26 h-34 v-6 a8 8 0 0 0 0 -14 Z", "#38bdf8", 2, "#0c4a6e") + _t(140, 188, "receptor", "#7dd3fc", 11) + _arr(162, 152, 232, 170))
+    p.append(_dna40(320, 176, 6, "", 14, 18) + _t(320, 214, "mRNA", _WHT, 11) + _path("M292 226 q8 -8 16 0 t16 0 t16 0", "#f472b6", 2.5) + _arr(262, 226, 200, 256) + _t(140, 268, "new protein", _GRN, 13, weight="700") + _t(234, 330, "30 to 60 minutes before it acts, then it lasts", _YEL, 12))
+    p.append(_panel(456, 56, 420, 250, "RESULT IN THE BODY") + _kv37(666, 190, [("Glucose", "up: diabetic-like state", _RED), ("Protein", "muscle wasting, thin skin", _RED), ("Fat", "face and neck, not limbs", _YEL), ("Bone", "vitamin D opposed", _RED), ("Salt", "sodium kept, potassium lost", _YEL), ("Stomach", "acid and pepsin up", _RED), ("Fetal lung", "surfactant made", _GRN)], 370, 28, 12))
+    p.append(f'<rect x="80" y="348" width="430" height="34" rx="17" fill="#7f1d1d" stroke="#fca5a5"/>' + "".join(_oval(x, 365, 10, 10, "#fde68a", "#a16207") for x in (120, 160, 200, 240, 280, 320, 360, 400, 440, 480)) + _t(690, 362, "Neutrophils stay in the vessel: count rises", _WHT, 12) + _t(690, 382, "Lymphocytes, eosinophils fall", _WHT, 12))
+    p.append(_t(450, 414, "Less prostaglandin, leukotriene, histamine and TNF; vessels constrict", _GRN, 12) + _t(450, 438, "Blood changes peak at 6 hours and end by 24 hours", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m42_uses_precautions():
+    p = _open14(450, "STEROIDS IN ORAL MEDICINE (TOM p977-979)")
+    p.append(_panel(24, 50, 500, 290, "ORAL USES") + _lips17(274, 186, ((-26, 14, 9, "#fef3c7"), (20, 20, 7, "#fef3c7")), 1.1))
+    for x, y, a, b in ((110, 100, "Aphthae", "Orabase, 25 mg/mL"), (440, 100, "Lichen planus", "1 percent twice a day"), (106, 190, "Pemphigus", "systemic: life saving"), (440, 190, "Erythema multiforme", "30 mg/day"), (120, 290, "OSMF", "into the fibrosis"), (430, 290, "Desquamative gingivitis", "0.25-0.5 percent")):
+        p.append(_t(x, y, a, _YEL, 13, weight="700") + _t(x, y + 18, b, _WHT, 11))
+    p.append(_panel(536, 50, 340, 290, "SIX PRECAUTIONS"))
+    for i, (s, c) in enumerate((("Ask about peptic ulcer", _WHT), ("Check urine sugar", _WHT), ("Record weight and blood pressure", _WHT), ("NEVER STOP SUDDENLY", _RED), ("Raise the dose in infection, stress", _WHT), ("Infection: only with an antibiotic", _RED))):
+        p.append(f'<circle cx="566" cy="{102 + 38 * i}" r="11" fill="#1d4ed8"/>' + _t(566, 106 + 38 * i, str(i + 1), "#ffffff", 11, weight="700") + _t(588, 107 + 38 * i, s, c, 12, "start", "700" if c == _RED and i == 3 else None))
+    p.append(_t(450, 370, "Replacement: Addison.   Emergency: anaphylaxis, status asthmaticus.   Test: dexamethasone suppression", _WHT, 12) + _t(450, 396, "Long therapy shrinks the adrenal cortex; recovery may take months", _RED, 12) + _t(450, 422, "Saliva dilutes a paste: use Orabase or inject", _GRN, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m42_short_intermediate():
+    inj = lambda x, y: _cheek42(x, y, "".join(_path(f"M{x - 90} {y + 26 + 9 * i} Q{x} {y + 20 + 9 * i} {x + 90} {y + 26 + 9 * i}", "#fde8d0", 3) for i in range(5)) + _oval(x, y + 40, 18, 10, "#93c5fd", "none", 0)) + _syr42(x, y + 40, 30, 0.9)
+    day = lambda x, y: _line(x - 100, y + 40, x + 100, y + 40, "#e2e8f0") + f'<rect x="{x - 70}" y="{y - 40}" width="50" height="80" fill="#fbbf24"/><rect x="{x + 24}" y="{y}" width="50" height="40" fill="#fb923c"/>' + _t(x - 45, y + 4, "20 mg", "#0b1329", 12, weight="700") + _t(x + 49, y + 24, "10 mg", "#0b1329", 12, weight="700") + _t(x - 45, y + 58, "morning", _WHT, 11) + _t(x + 49, y + 58, "afternoon", _WHT, 11)
+    pre = lambda x, y: _kv37(x, y, [("Rheumatoid", "10 mg", _WHT), ("Erythema multif.", "30 mg", _YEL), ("Malignancy", "30 mg", _WHT), ("Asthma", "40-60 mg", _YEL), ("Neuralgia", "40-60 mg", _YEL), ("Collagen dis.", "1 mg/kg", _WHT)], 220, 26, 12)
+    return _m12("HYDROCORTISONE AND PREDNISOLONE (TOM p978-979)", [("OSMF: INTO THE BANDS", inj, [("Hydrocortisone 25-50 mg/mL, fortnightly", _YEL)]), ("ADDISON: COPY THE RHYTHM", day, [("Hydrocortisone 20-30 mg a day", _YEL)]), ("PREDNISOLONE A DAY", pre, [("4 times as potent; Wysolone", _GRN)])],
+        [("Shock: 100 mg IV + 100 mg 8 hourly", _RED), ("Succinate: vein. Acetate: lesion", _WHT), ("Methylprednisolone: pulse", _WHT), ("Cortisone: rarely used", _WHT)], [("Severe pemphigus and erythema multiforme: systemic prednisolone saves life", _GRN)], cap=30, art=170)
+
+
+def _svg_m42_long_topical():
+    inj = lambda x, y: _cheek42(x, y, _path(f"M{x - 60} {y + 6} l16 -5 l12 8 l16 -8 l14 8 l16 -8 l14 8 l18 -6", "#f8fafc", 3) + _oval(x, y + 30, 20, 9, "#93c5fd", "none", 0)) + _syr42(x, y + 30, -30, 0.9)
+    bars = lambda x, y: _kv37(x, y, [("Hydrocortisone", "1 percent", _WHT), ("Triamcinolone", "0.1 percent", _YEL), ("Betamethasone", "0.12 percent", _WHT), ("Clobetasol", "0.05 percent", _WHT), ("Fluocinolone", "0.025 percent", _WHT)], 220, 30, 12)
+    vir = lambda x, y: _lips17(x, y, ((-30, 10, 7, "#fde68a"), (-18, 18, 7, "#fde68a"), (-34, 22, 6, "#fde68a")), 1.0) + _path(f"M{x - 70} {y - 50} L{x + 70} {y + 62}", "#ef4444", 6)
+    return _m12("TOPICAL AND INTRALESIONAL STEROIDS (TOM p979-981)", [("UNDER THE LESION", inj, [("Triamcinolone 10-20 mg/mL, 0.5-1 mL", _YEL)]), ("STRENGTH ON THE SURFACE", bars, [("3 to 4 times a day", _WHT)]), ("NOT ON A VIRAL LESION", vir, [("Herpes spreads under steroid", _RED)])],
+        [("Kenacort: triamcinolone", _WHT), ("Decadron: dexamethasone", _WHT), ("Betnovate: betamethasone", _WHT), ("Inhaled: budesonide, fluticasone", _WHT)], [("Local harm: atrophy, secondary infection, slow healing", _RED), ("Cerebral edema and shock: betamethasone, dexamethasone", _GRN)], cap=30, art=170)
+
+
+def _svg_m42_adverse():
+    p = _open14(450, "THE COST OF LONG STEROID THERAPY (TOM p980)")
+    p.append(_panel(24, 50, 480, 310, "CUSHINGOID PATIENT") + _cush42(264, 214, 1.4))
+    it = [(12, -92, "cataract, glaucoma", _RED, 1), (34, -76, "moon face", _YEL, 1), (20, -10, "peptic ulcer", _RED, 1), (24, 26, "thin skin, acne", _YEL, 1), (24, 80, "osteoporosis", _RED, 1), (-30, -48, "buffalo hump", _YEL, -1), (-60, 10, "muscle wasting", _RED, -1), (-30, 34, "sugar in urine", _RED, -1)]
+    p.append(_lb30(264, 208, it, 96, 12))
+    p.append(_panel(516, 50, 360, 310, "DO NOT GIVE IN") + _kv37(696, 214, [("Cushing syndrome", "absolute", _RED), ("Herpes simplex", "spreads", _RED), ("Peptic ulcer", "silent perforation", _RED), ("Diabetes", "sugar rises", _WHT), ("Glaucoma", "pressure rises", _WHT), ("Heart failure", "sodium kept", _WHT), ("First trimester", "cleft palate", _RED), ("Osteoporosis", "bone loss", _WHT)], 310, 30, 12))
+    p.append(_t(450, 390, "100 mg hydrocortisone daily for more than 2 weeks produces Cushing syndrome", _YEL, 12) + _t(450, 416, "Caution: tuberculosis, epilepsy, pregnancy.   Adrenal axis suppressed; infections spread", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m42_mineralo():
+    p = _open14(400, "MINERALOCORTICOIDS HOLD SALT (TOM p980-981)")
+    p.append(f'<rect x="24" y="60" width="130" height="230" fill="#7f1d1d" opacity="0.7"/><rect x="154" y="60" width="200" height="230" rx="10" fill="{_PANEL}" stroke="#f472b6" stroke-width="2"/><rect x="354" y="60" width="130" height="230" fill="#a16207" opacity="0.6"/>')
+    p.append(_t(89, 80, "BLOOD", _WHT, 12, weight="700") + _t(254, 80, "PRINCIPAL CELL", "#fbcfe8", 12, weight="700") + _t(419, 80, "URINE", _WHT, 12, weight="700") + _oval(254, 140, 58, 24, "#1e293b", "#fbbf24", 2) + _t(254, 144, "aldosterone", _YEL, 12))
+    p.append(_arr(440, 200, 70, 200, "#38bdf8", 4) + _t(254, 192, "sodium back", "#7dd3fc", 12, weight="700") + _arr(70, 250, 440, 250, "#a78bfa", 4) + _t(254, 242, "potassium out", "#c4b5fd", 12, weight="700"))
+    p.append(_panel(500, 60, 376, 230, "TWO DRUGS") + _kv37(688, 184, [("DOCA (Percorten)", "aldosterone precursor", _YEL), ("Addison", "2-5 mg sublingual", _WHT), ("Fludrocortisone", "Florinef 0.1 mg", _YEL), ("Addison", "0.1-0.2 mg daily", _WHT), ("Autonomic neuropathy", "0.5-1 mg/day", _GRN)], 330, 34, 12))
+    p.append(_t(450, 324, "Harm: edema, low potassium, rising blood pressure, weight gain", _RED, 12) + _t(450, 350, "Avoid: hypertension, heart disease, osteoporosis, Cushing syndrome", _WHT, 12) + _t(450, 376, "Salt potency: fludrocortisone 125, hydrocortisone 1", _YEL, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m42_dental():
+    p = _open14(440, "STEROID COVER RISES WITH STRESS (TOM p981)")
+    for i, (h, a, b, d, c) in enumerate(((90, "MINOR", "Scaling, small filling, denture adjustment", "Usual dose, no change", "#34d399"), (150, "MODERATE", "Impaction, extraction, drainage", "DOUBLE the dose 8 hours before", "#fbbf24"), (220, "MAJOR", "General anesthesia, trauma, orthognathic", "100 mg IM 8 h before + 300 mg IV", "#ef4444"))):
+        x, y = 40 + 276 * i, 330 - h
+        p.append(f'<rect x="{x}" y="{y}" width="268" height="{h}" fill="{c}" opacity="0.22" stroke="{c}" stroke-width="2"/>' + _t(x + 134, y + 28, a, c, 15, weight="700") + _t(x + 134, y + 50, b, _WHT, 12) + _t(x + 134, y + 74, d, _WHT, 12, weight="700"))
+    p.append(_tooth(130, 150, 44, False, "#e2e8f0", 1.4) + _syr42(726, 306, 0, 0.9) + _path("M56 70 H250 M250 70 l-10 -6 M250 70 l-10 6", "#94a3b8", 2) + _t(153, 62, "stress", "#94a3b8", 11))
+    p.append(_t(450, 360, "Consult the physician. Look for osteoporotic jaw and periodontal change", _WHT, 12) + _t(450, 386, "Taper back when pain and fever are gone", _GRN, 12) + _t(450, 412, "Collapse, vomiting, low pressure: adrenal insufficiency. Hydrocortisone and hospital", _RED, 12) + '</svg>')
+    return "".join(p)
+
+
+REGISTRY.update({"om_m42_" + k: v for k, v in {"regulation": _svg_m42_regulation, "actions": _svg_m42_actions, "uses_precautions": _svg_m42_uses_precautions, "short_intermediate": _svg_m42_short_intermediate, "long_topical": _svg_m42_long_topical, "adverse": _svg_m42_adverse, "mineralo": _svg_m42_mineralo, "dental": _svg_m42_dental}.items()})
+LAYMAN_ANALOGIES.update({"om_m42_" + k: {"title": t, "analogy": a} for k, t, a in (
+    ('regulation', 'Room Heater With a Thermostat', "When the room is warm the thermostat sleeps. Bring in an outside heater for months and the room's own heater rusts."),
+    ('actions', 'A Letter to the Factory', 'The drug does not do the job; it carries an order to the nucleus. The goods arrive an hour later.'),
+    ('uses_precautions', 'Fire Blanket', 'It smothers the flames but does not remove the fuel. Pull it off suddenly and the fire returns.'),
+    ('short_intermediate', 'Sprinter and Middle-Distance Runner', 'Hydrocortisone is fast and soon tired; prednisolone keeps the pace all day.'),
+    ('long_topical', 'Paint in the Rain', 'Paste on a wet cheek washes off. An injection puts the paint under the surface.'),
+    ('adverse', 'Loan at High Interest', 'Relief today, and bone, sugar and skin pay it back over months.'),
+    ('mineralo', 'Salt Guard at the Gate', 'Lets no sodium out and pushes potassium through the door.'),
+    ('dental', 'Generator During a Power Cut', "The house's own supply has been switched off for months; before a heavy load, start the generator."),
+)})
+FLASHCARDS.update(_cards25(_chapters_of("om_corticosteroids")))
+# ---- END TOM Chapter 42

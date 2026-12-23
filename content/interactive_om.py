@@ -2051,3 +2051,23 @@ PAIRS.extend([
     {'id': 'comp_m41_nn', 'title': 'NRTI versus NNRTI (TOM p971-972)', 'table': [['NRTI', 'Competes at the active site'], ['NNRTI', 'Binds an allosteric site']]},
 ])
 # ---- END TOM Chapter 41
+
+
+# ---- BEGIN TOM Chapter 42
+PRESETS.update({
+    'om_m42_regulation': {'title': 'Glucocorticoids by Duration (TOM p976)', 'types': [{'name': 'Short', 'badge': '8-12 h', 'hemodynamics': 'Hydrocortisone | Cortisone', 'summary': 'Potency 1 and 0.8.'}, {'name': 'Intermediate', 'badge': '12-36 h', 'hemodynamics': 'Prednisolone | Triamcinolone', 'summary': 'Prednisolone 4 times.'}, {'name': 'Long', 'badge': '36-72 h', 'hemodynamics': 'Dexamethasone | Betamethasone', 'summary': 'Dexamethasone 25 times, no salt effect.'}, {'name': 'Mineralocorticoid', 'badge': 'Salt', 'hemodynamics': 'Fludrocortisone', 'summary': '125 times hydrocortisone.'}]},
+    'om_m42_long_topical': {'title': 'Steroid for the Mucosa (TOM p978-981)', 'types': [{'name': 'Triamcinolone paste', 'badge': '0.1 percent', 'hemodynamics': '2 to 3 times a day', 'summary': 'Lichen planus, aphthae.'}, {'name': 'Triamcinolone injection', 'badge': '10-20 mg/mL', 'hemodynamics': '0.5 to 1 mL', 'summary': 'OSMF, resistant lesions.'}, {'name': 'Hydrocortisone', 'badge': '1 percent', 'hemodynamics': 'Twice a day', 'summary': 'In Orabase.'}, {'name': 'Betamethasone', 'badge': '0.12 percent', 'hemodynamics': '3 to 4 times a day', 'summary': 'Betnovate.'}, {'name': 'Clobetasol', 'badge': '0.05 percent', 'hemodynamics': '2 to 4 times a day', 'summary': 'Skin lesions.'}]},
+    'om_m42_dental': {'title': 'Cover by Stress (TOM p981)', 'types': [{'name': 'Minor', 'badge': 'No change', 'hemodynamics': 'Scaling | Restoration', 'summary': 'Keep stress low.'}, {'name': 'Moderate', 'badge': 'Double', 'hemodynamics': 'Impaction | Drainage', 'summary': '8 hours before, then taper.'}, {'name': 'Major', 'badge': 'Injection', 'hemodynamics': 'General anesthesia', 'summary': '100 mg IM, then 300 mg IV.'}]},
+})
+SPOTTERS.extend([
+    {'id': 'spot_m42_cush', 'title': 'Round Face, Thin Limbs', 'clue': 'A patient on tablets for pemphigus for months has a round face, a hump on the neck and thin arms.', 'diagnosis': 'Iatrogenic Cushing syndrome.', 'viva_pearl': 'Do not stop the drug suddenly (TOM p978, p980).'},
+    {'id': 'spot_m42_crisis', 'title': 'Collapse During Extraction', 'clue': 'A patient who took prednisolone for a year collapses with low blood pressure and vomiting.', 'diagnosis': 'Acute adrenal insufficiency.', 'viva_pearl': 'Hydrocortisone and hospital (TOM p981, p995).'},
+    {'id': 'spot_m42_herp', 'title': 'Ulcers That Spread', 'clue': 'Clustered lip ulcers become larger after a week of steroid cream.', 'diagnosis': 'Herpes simplex worsened by steroid.', 'viva_pearl': 'Viral infection is a contraindication (TOM p980-981).'},
+    {'id': 'spot_m42_eye', 'title': 'Cloudy Vision', 'clue': 'Long steroid therapy, now haloes round lights and a cloudy lens.', 'diagnosis': 'Subcapsular cataract and glaucoma.', 'viva_pearl': 'Common ocular effects (TOM p980).'},
+])
+PAIRS.extend([
+    {'id': 'comp_m42_gm', 'title': 'Glucocorticoid versus Mineralocorticoid (TOM p975-976)', 'table': [['Glucocorticoid', 'Sugar and inflammation'], ['Mineralocorticoid', 'Salt and water']]},
+    {'id': 'comp_m42_ac', 'title': 'Addison versus Cushing (TOM p976)', 'table': [['Addison', 'Too little steroid'], ['Cushing', 'Too much steroid']]},
+    {'id': 'comp_m42_hd', 'title': 'Hydrocortisone versus Dexamethasone (TOM p976)', 'table': [['Hydrocortisone', 'Short, potency 1'], ['Dexamethasone', 'Long, potency 25']]},
+])
+# ---- END TOM Chapter 42

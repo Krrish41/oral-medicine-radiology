@@ -1441,6 +1441,20 @@ CHAPTERS = [
 | **HAART** | 2 NRTI + NNRTI or PI | EFV not in pregnancy (TOM p972-973) |
 | **NRTI toxicity** | AZT marrow; ddI pancreas; d4T nerve | Zalcitabine: oral ulcers; abacavir: HLA B-5701 (TOM p972) |
 | **PEP** | AZT + 3TC within 48 hours, 4 weeks | Useless after 72 hours; no nevirapine (TOM p972) |"""
+            },
+            {
+                "title": "TOM Chapter 42: Corticosteroids",
+                "content": """| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Zones** | Glomerulosa aldosterone, fasciculata cortisol, reticularis androgens | CRH, ACTH, cortisol (TOM p975) |
+| **Potency** | Cortisone 0.8, prednisolone 4, methylprednisolone 5, dexamethasone 25 | Fludrocortisone 125 for salt (TOM p976) |
+| **Half-life** | 8-12, 12-36, 36-72 hours | Short, intermediate, long (TOM p976) |
+| **OSMF** | Hydrocortisone 25-50 mg/mL fortnightly | Triamcinolone 10-20 mg/mL, 0.5-1 mL (TOM p978-979) |
+| **Emergency** | Hydrocortisone 100 mg IV + 100 mg every 8 hours | Shock, status asthmaticus (TOM p978) |
+| **Prednisolone** | 5 to 60 mg/day | Erythema multiforme 30; neuralgia 40-60 (TOM p978-981) |
+| **Adverse** | Moon face, osteoporosis, sugar, ulcer, cataract | HPA suppression, infection (TOM p980) |
+| **Avoid** | Herpes, TB, peptic ulcer, diabetes, first trimester | Cushing: absolute (TOM p980-981) |
+| **Dental cover** | Minor none; moderate double 8 hours before | Major 100 mg IM + 300 mg IV (TOM p981) |"""
             }
         ]
     }
