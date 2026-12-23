@@ -411,55 +411,69 @@
 406. [Epstein-Barr Virus and Infectious Mononucleosis](#om_m28_infectious_mononucleosis) - *Oral Medicine: Systemic Diseases*
 407. [Smallpox (Variola)](#om_m28_smallpox) - *Oral Medicine: Systemic Diseases*
 408. [Chikungunya](#om_m28_chikungunya) - *Oral Medicine: Systemic Diseases*
-409. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-410. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-411. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-412. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-413. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-414. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-415. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-416. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-417. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-418. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-419. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-420. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-421. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-422. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-423. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-424. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-425. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-426. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-427. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-428. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-429. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-430. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-431. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-432. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-433. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-434. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-435. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-436. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-437. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-438. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-439. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-440. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-441. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-442. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-443. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-444. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-445. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-446. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-447. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-448. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-449. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-450. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-451. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-452. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-453. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-454. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-455. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-456. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-457. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+409. [Fungal Infections: Introduction, Diagnosis and Antifungal Drugs](#om_m29_fungal_overview) - *Oral Medicine: Systemic Diseases*
+410. [Histoplasmosis](#om_m29_histoplasmosis) - *Oral Medicine: Systemic Diseases*
+411. [African Histoplasmosis](#om_m29_african_histoplasmosis) - *Oral Medicine: Systemic Diseases*
+412. [Blastomycosis](#om_m29_blastomycosis) - *Oral Medicine: Systemic Diseases*
+413. [Mucormycosis](#om_m29_mucormycosis) - *Oral Medicine: Systemic Diseases*
+414. [Cryptococcosis](#om_m29_cryptococcosis) - *Oral Medicine: Systemic Diseases*
+415. [Coccidioidomycosis](#om_m29_coccidioidomycosis) - *Oral Medicine: Systemic Diseases*
+416. [Paracoccidioidomycosis (South American Blastomycosis)](#om_m29_paracoccidioidomycosis) - *Oral Medicine: Systemic Diseases*
+417. [Geotrichosis](#om_m29_geotrichosis) - *Oral Medicine: Systemic Diseases*
+418. [Sporotrichosis](#om_m29_sporotrichosis) - *Oral Medicine: Systemic Diseases*
+419. [Rhinosporidiosis](#om_m29_rhinosporidiosis) - *Oral Medicine: Systemic Diseases*
+420. [Aspergillosis](#om_m29_aspergillosis) - *Oral Medicine: Systemic Diseases*
+421. [Leishmaniasis](#om_m29_leishmaniasis) - *Oral Medicine: Systemic Diseases*
+422. [Trichinosis](#om_m29_trichinosis) - *Oral Medicine: Systemic Diseases*
+423. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+424. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+425. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+426. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+427. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+428. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+429. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+430. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+431. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+432. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+433. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+434. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+435. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+436. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+437. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+438. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+439. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+440. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+441. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+442. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+443. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+444. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+445. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+446. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+447. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+448. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+449. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+450. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+451. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+452. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+453. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+454. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+455. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+456. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+457. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+458. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+459. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+460. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+461. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+462. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+463. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+464. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+465. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+466. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+467. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+468. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+469. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+470. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+471. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -57927,6 +57941,1617 @@ No treatment is available. Analgesics for symptoms.
 
 ---
 
+<a id='om_m29_fungal_overview'></a>
+## Fungal Infections: Introduction, Diagnosis and Antifungal Drugs
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Broad spectrum antibiotics, radiation, cytotoxic and immunosuppressive drugs have raised fungal disease (TOM p755).
+- Three forms: yeasts, yeast-like and filamentous organisms (TOM p755).
+- Eukaryotic, no chlorophyll, chemotropic, obligate or facultative aerobes (TOM p755).
+- Tests: direct microscopy, KOH, KOH with calcofluor white, Gram stain, India ink (TOM p755).
+- Slow chronic infection as a rule; life-threatening in HIV (TOM p755).
+
+> [!TIP]
+> **Clinical Pearl:** A chronic ulcer or a black palate in a diabetic or immunosuppressed patient is fungal until the biopsy says otherwise (TOM p757-758).
+
+> [!NOTE]
+> **Layman's Intuition — Mold on Old Bread:**
+> Mold spores are everywhere, but they grow on bread left out. A weakened body is the bread left out.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Enumerate the deep fungal infections and discuss their oral manifestations and drug treatment.
+* **Short Notes (5 Marks each):** (a) General characters of fungi; (b) Laboratory diagnosis of fungal infection; (c) Antifungal drugs.
+* **Brief Answers (2 Marks each):** (1) Mycology; (2) Aflatoxin; (3) Three forms of pathogenic fungi; (4) Uses of amphotericin B.
+
+### Say It Word for Word
+* **Mycology:** "Study of fungi is called Mycology, and the name is derived from “Mykos” meaning ‘mushroom’." *(TOM p755)*
+
+
+#### 2. General Characters of Fungi
+
+### Facts *(TOM p755)*
+* Placed in the **plant kingdom**; **non-photosynthetic**, as chlorophyll is absent.
+* **Three forms:** yeasts, yeast-like and filamentous.
+* **Eukaryotic.** Natural habitats: water, soil and decaying organic debris.
+* **Obligate or facultative aerobes. Chemotropic:** nutrients come from chemicals in nature.
+* **No exotoxin or endotoxin**, except **aflatoxin** of *Aspergillus*.
+* They cause **slowly progressive chronic infections**, not the acute disease of bacteria and viruses. In immunocompromised patients (HIV) they may be acute and life-threatening.
+
+
+#### 3. Why They Are Increasing
+
+### Causes *(TOM p755)*
+Broad spectrum antibiotics, radiation, cytotoxic and immunosuppressive drugs. Many cases are missed because diagnostic facilities are lacking.
+
+
+#### 4. Diagnosis
+
+### Laboratory Methods *(TOM p755)*
+1. Direct microscopy
+2. **Potassium hydroxide (KOH)** preparation
+3. KOH with **calcofluor white**
+4. **Gram** staining
+5. **India ink** preparation
+
+**Sabouraud's glucose agar** is the culture medium named for Cryptococcus *(TOM p759)* and Sporotrichum *(TOM p761)*.
+
+
+#### 5. Infections in This Chapter
+
+### List *(TOM p755)*
+There is **no satisfactory classification** of fungal disease.
+
+| Fungal | Protozoal and parasitic |
+| :--- | :--- |
+| Histoplasmosis, African histoplasmosis, blastomycosis, mucormycosis, cryptococcosis, coccidioidomycosis, paracoccidioidomycosis, geotrichosis, sporotrichosis, rhinosporidiosis, aspergillosis | Leishmaniasis, trichinosis |
+
+**Candidiasis** is not described in this chapter; it is named only in the drug table and as the commonest opportunistic infection *(TOM p761-762)*.
+
+
+#### 6. Antifungal Drugs
+
+### Table 29.1 *(TOM p762)*
+
+| Drug | Used in |
+| :--- | :--- |
+| **Amphotericin B** | Aspergillosis, cryptococcosis, systemic candidiasis |
+| **Nystatin** | Oral and cutaneous candidiasis |
+| **Clotrimazole** | Oral and cutaneous candidiasis |
+| **Miconazole** | Histoplasmosis, blastomycosis, cutaneous candidiasis |
+| **Ketoconazole** | Histoplasmosis, blastomycosis, oropharyngeal, chronic mucocutaneous and cutaneous candidiasis |
+| **Fluconazole** | Cryptococcosis, mucosal candidiasis |
+| **Itraconazole** | Blastomycosis, histoplasmosis, aspergillosis, candidiasis |
+
+**The text adds** amphotericin B for severe histoplasmosis, African histoplasmosis, blastomycosis, mucormycosis, coccidioidomycosis, severe paracoccidioidomycosis, geotrichosis and visceral leishmaniasis *(TOM p756-762)*.
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **Amphotericin B is the common answer for severe deep fungal disease** *(TOM p756-762)*.
+* **Two exceptions: sporotrichosis takes potassium iodide, rhinosporidiosis takes the knife** *(TOM p761)*.
+
+**Must-draw:** Five round microscope fields: yeasts in a macrophage, wide hyphae with obtuse branches, a capsulated yeast, budding ovoid cells and a sporangium with endospores. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three Fungi by Shape (TOM p756-761)
+
+| Fungus | What the laboratory sees |
+| --- | --- |
+| Histoplasma | Tiny yeasts inside macrophages |
+| Zygomycetes | Non-septate hyphae branching at obtuse angles |
+| Cryptococcus | Budding yeast with a thick gelatinous capsule |
+| Sporotrichum | Small ovoid budding cells, septate hyphae |
+| Rhinosporidium | Sporangia full of endospores |
+
+
+##### Fungal versus Bacterial Infection (TOM p755)
+
+| Feature | Fungal | Bacterial |
+| --- | --- | --- |
+| Course | Slow, chronic | Often acute |
+| Toxins | None, except aflatoxin | Exotoxins and endotoxins |
+| Patient | Often immunocompromised | Any |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Five round microscope fields: yeasts in a macrophage, wide hyphae with obtuse branches, a capsulated yeast, budding ovoid cells and a sporangium with endospores.
+
+
+### High-Yield Viva Voce Pearls
+- What is mycology? (Answer: The study of fungi [TOM p755].)
+- What does mykos mean? (Answer: Mushroom [TOM p755].)
+- Three forms of pathogenic fungi? (Answer: Yeasts, yeast-like and filamentous organisms [TOM p755].)
+- Why are fungi non-photosynthetic? (Answer: They have no chlorophyll [TOM p755].)
+- Are fungi eukaryotic? (Answer: Yes, all of them [TOM p755].)
+- What does chemotropic mean? (Answer: They obtain nutrients from chemicals in nature [TOM p755].)
+- Which fungal exotoxin is named? (Answer: Aflatoxin of Aspergillus [TOM p755].)
+- Name four laboratory methods. (Answer: Direct microscopy, KOH, Gram stain and India ink [TOM p755].)
+- What may be added to KOH? (Answer: Calcofluor white [TOM p755].)
+- Why is fungal disease increasing? (Answer: Antibiotics, radiation, cytotoxic and immunosuppressive drugs [TOM p755].)
+- Which drugs in Table 29.1 are only for candidiasis? (Answer: Nystatin and clotrimazole [TOM p762].)
+- Uses of fluconazole in the table? (Answer: Cryptococcosis and mucosal candidiasis [TOM p762].)
+- Uses of amphotericin B in the table? (Answer: Aspergillosis, cryptococcosis and systemic candidiasis [TOM p762].)
+- Which culture medium is used for fungi? (Answer: Sabouraud's glucose agar [TOM p759, p761].)
+
+
+---
+
+<a id='om_m29_histoplasmosis'></a>
+## Histoplasmosis
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Darling's disease; Histoplasma capsulatum, a dimorphic fungus (TOM p755).
+- Dust with bird droppings is inhaled (TOM p755).
+- Three types: acute primary, progressive disseminated, chronic cavitary (TOM p755).
+- Mouth: nodular, ulcerative or vegetative lesion with gray membrane, indurated (TOM p756).
+- Ketoconazole 6 months, itraconazole, amphotericin B if severe (TOM p756).
+
+> [!TIP]
+> **Clinical Pearl:** An indurated ulcer with a large liver and spleen is not always cancer. Look for yeasts inside macrophages (TOM p756).
+
+> [!NOTE]
+> **Layman's Intuition — Thief in the Police Van:**
+> The macrophage arrests the yeast and puts it in the van. The yeast lives there and rides to every town.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p763, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Describe the types, clinical features, oral manifestations, diagnosis and management of histoplasmosis.
+* **Short Notes (5 Marks each):** (a) Histoplasmosis (TB); (b) Oral lesions of histoplasmosis; (c) Histoplasmin skin test.
+* **Brief Answers (2 Marks each):** (1) Darling's disease; (2) Dimorphic fungus; (3) Source of infection.
+
+
+#### 2. Etiology
+
+### Organism *(TOM p755)*
+* Also **Darling's disease**. ***Histoplasma capsulatum*,** a **dimorphic** fungus that grows as a **yeast** in infected tissue.
+* Inhalation of dust contaminated with **droppings**, particularly of infected **birds**.
+
+
+#### 3. Types and Clinical Features
+
+### Three Types *(TOM p755)*
+
+| Type | Features |
+| :--- | :--- |
+| **Acute primary** | Mild, self-limited lung disease; heals with **fibrosis and calcification**. Chronic low-grade fever, malaise, headache, productive cough, pleuritic pain. Patchy infiltrate on the chest film |
+| **Progressive disseminated** | Children and elders. **Hepatosplenomegaly, lymphadenopathy;** marrow: anemia, leukopenia. Kidney; gastrointestinal and **oropharyngeal ulcers** |
+| **Chronic cavitary** | Mimics cavitary tuberculosis. **Bilateral, upper lung fields.** Cough, dyspnea, weight loss |
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p756)*
+* Common in the **progressive disseminated** form.
+* **Sites:** buccal mucosa, gingiva, tongue, palate, lip.
+* **Symptoms:** sore throat, painful chewing, hoarseness, dysphagia.
+* **Look:** nodular, ulcerative or vegetative. Untreated: firm papules or nodules that ulcerate and slowly enlarge. **Resembles malignancy.**
+* **Surface:** nonspecific **gray membrane; indurated**.
+
+
+#### 5. Diagnosis and Differential Diagnosis
+
+### Diagnosis *(TOM p756)*
+* **Clinical:** hepatomegaly, splenomegaly and an oral ulcer.
+* **Laboratory:** many tiny intracellular bodies, a little over **1 micron**. Biopsy: small oval **yeasts in macrophages** and reticuloendothelial cells, chronic granuloma, epithelial cells, **giant cells with caseation necrosis**.
+* **Histoplasmin skin test:** delayed hypersensitivity, like the tuberculin test. Positive means **past or present** infection; it cannot tell them apart.
+
+### Differential Diagnosis *(TOM p756)*
+
+| Disease | Test |
+| :--- | :--- |
+| **Tuberculosis** | Sputum, tuberculin test |
+| **Blastomycosis** | Biopsy and culture |
+| **Mucormycosis** | Biopsy |
+| **Cryptococcosis** | Culture on Sabouraud's glucose agar |
+
+
+#### 6. Management
+
+### Treatment *(TOM p756)*
+* **Supportive:** analgesic, antipyretic.
+* **Ketoconazole** for **6 months** in patients who are not immunosuppressed.
+* **Itraconazole:** more effective and less toxic than ketoconazole.
+* **Intravenous amphotericin B** in chronic and severe forms.
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **Yeast inside the macrophage is the key** *(TOM p756)*.
+* **Darling: histoplasmosis. Gilchrist: blastomycosis. Lutz: paracoccidioidomycosis** *(TOM p755-756, p759)*.
+
+**Must-draw:** A macrophage packed with tiny oval yeasts, and a chart from bird droppings to lung to the three types. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Histoplasmosis versus African Histoplasmosis (TOM p755-756)
+
+| Feature | Histoplasmosis | African |
+| --- | --- | --- |
+| Organism | H. capsulatum | H. duboisii, larger |
+| Main site | Lung | Skin, lymph nodes, bone |
+| Mouth | Ulcers with gray membrane | Bone resorption, loose teeth |
+| Drug | Ketoconazole, itraconazole | Amphotericin B |
+
+
+##### Histoplasmosis versus Tuberculosis (TOM p755-756)
+
+| Feature | Histoplasmosis | Tuberculosis |
+| --- | --- | --- |
+| Source | Bird droppings | Infected droplets |
+| Skin test | Histoplasmin | Tuberculin |
+| Cavities | Bilateral, upper lung | Similar picture |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A macrophage packed with tiny oval yeasts, and a chart from bird droppings to lung to the three types.
+
+
+### High-Yield Viva Voce Pearls
+- Another name for histoplasmosis? (Answer: Darling's disease [TOM p755].)
+- Causative fungus? (Answer: Histoplasma capsulatum [TOM p755].)
+- What is a dimorphic fungus here? (Answer: One that grows in the yeast form in infected tissue [TOM p755].)
+- How is it acquired? (Answer: By inhaling dust contaminated with bird droppings [TOM p755].)
+- Three types? (Answer: Acute primary, progressive disseminated and chronic cavitary [TOM p755].)
+- How does the acute form heal? (Answer: With fibrosis and calcification [TOM p755].)
+- Which form has oral lesions? (Answer: The progressive disseminated form [TOM p756].)
+- Blood changes in the disseminated form? (Answer: Anemia and leukopenia from marrow involvement [TOM p755].)
+- Which disease does the cavitary form mimic? (Answer: Chronic cavitary tuberculosis [TOM p755].)
+- Appearance of oral lesions? (Answer: Nodular, ulcerative or vegetative, with a gray membrane [TOM p756].)
+- What do they resemble? (Answer: Malignancy [TOM p756].)
+- Where are the yeasts found? (Answer: Inside macrophages and reticuloendothelial cells [TOM p756].)
+- What does a positive histoplasmin test show? (Answer: Past or present infection, without separating them [TOM p756].)
+- Course of ketoconazole? (Answer: 6 months [TOM p756].)
+- Drug for severe disease? (Answer: Intravenous amphotericin B [TOM p756].)
+
+
+---
+
+<a id='om_m29_african_histoplasmosis'></a>
+## African Histoplasmosis
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Histoplasma duboisii, larger than H. capsulatum (TOM p756).
+- Localized: skin, lymph nodes, bone with cyst-like lesions (TOM p756).
+- Disseminated: many skin lesions, liver and spleen; fatal (TOM p756).
+- Jaws: bone resorption and loose teeth (TOM p756).
+- Amphotericin B, with surgery if needed (TOM p756).
+
+> [!TIP]
+> **Clinical Pearl:** Many skin lesions together with loose teeth is the clue the book gives (TOM p756).
+
+> [!NOTE]
+> **Layman's Intuition — Bigger Brother:**
+> Same family, larger build, different habits: it prefers skin and bone to the lung.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Not usually set as a long essay.
+* **Short Notes (5 Marks each):** (a) African histoplasmosis.
+* **Brief Answers (2 Marks each):** (1) Histoplasma duboisii; (2) Jaw involvement in African histoplasmosis.
+
+
+#### 2. Etiology
+
+### Organism *(TOM p756)*
+***Histoplasma duboisii*,** larger than *H. capsulatum*. Named for its distinct clinical form and geographical distribution.
+
+
+#### 3. Clinical Features
+
+### Two Forms *(TOM p756)*
+
+| Localized | Disseminated |
+| :--- | :--- |
+| Skin, lymph nodes or localized bone; **cyst-like** bone lesions | Many skin lesions; viscera, especially **liver and spleen**; progressive and **fatal** |
+
+
+#### 4. Oral Manifestations
+
+### Jaws *(TOM p756)*
+Mucosa and jaw bones. **Bone resorption of mandible and maxilla loosens the teeth.**
+
+
+#### 5. Diagnosis and Management
+
+### Diagnosis *(TOM p756)*
+Multiple skin lesions with loose teeth.
+
+### Management *(TOM p756)*
+**Amphotericin B** is the drug of choice. The lesion may need surgery.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **H. capsulatum loves the lung; H. duboisii loves skin and bone** *(TOM p755-756)*.
+
+**Must-draw:** A mandible with cyst-like dark areas and tilted loose teeth, next to a large and a small yeast. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Localized versus Disseminated Form (TOM p756)
+
+| Feature | Localized | Disseminated |
+| --- | --- | --- |
+| Skin | Confined | Multiple lesions |
+| Viscera | Spared | Liver, spleen |
+| Outcome | Not stated | Fatal |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A mandible with cyst-like dark areas and tilted loose teeth, next to a large and a small yeast.
+
+
+### High-Yield Viva Voce Pearls
+- Cause of African histoplasmosis? (Answer: Histoplasma duboisii [TOM p756].)
+- How does it differ in size? (Answer: It is larger than Histoplasma capsulatum [TOM p756].)
+- Why is it called African? (Answer: Distinct clinical form and geographical distribution [TOM p756].)
+- Two forms? (Answer: Localized and disseminated [TOM p756].)
+- Sites of the localized form? (Answer: Skin, lymph nodes and localized bone [TOM p756].)
+- Appearance in bone? (Answer: Cyst-like lesions [TOM p756].)
+- Viscera in the disseminated form? (Answer: Liver and spleen especially [TOM p756].)
+- Course of the disseminated form? (Answer: Progressive and fatal [TOM p756].)
+- Oral tissues involved? (Answer: Mucosa and jaw bones [TOM p756].)
+- Dental sign? (Answer: Loosening of teeth from bone resorption [TOM p756].)
+- Drug of choice? (Answer: Amphotericin B [TOM p756].)
+- What else may be needed? (Answer: Surgical intervention [TOM p756].)
+
+
+---
+
+<a id='om_m29_blastomycosis'></a>
+## Blastomycosis
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Gilchrist disease; Blastomyces dermatitidis, a soil organism of farm workers (TOM p756).
+- Primary pulmonary, cutaneous and disseminated types (TOM p757).
+- Skin: verrucous, crusted, serpiginous border, healing center, pus under the crust (TOM p757).
+- Mouth: painless verrucous ulcer with indurated border, mistaken for carcinoma (TOM p757).
+- Itraconazole; amphotericin B for 8 to 10 weeks in chronic cases (TOM p757).
+
+> [!TIP]
+> **Clinical Pearl:** Pseudoepitheliomatous hyperplasia can fool the pathologist and the ulcer can fool the dentist. Ask for culture before calling it carcinoma (TOM p757).
+
+> [!NOTE]
+> **Layman's Intuition — Wolf's Mask on a Sheep:**
+> It wears the mask of carcinoma. Culture takes off the mask.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the clinical features, oral manifestations, radiographic features and management of blastomycosis.
+* **Short Notes (5 Marks each):** (a) Blastomycosis; (b) Blastomycosis versus squamous cell carcinoma.
+* **Brief Answers (2 Marks each):** (1) Gilchrist disease; (2) Pseudoepitheliomatous hyperplasia; (3) Skin lesion of blastomycosis.
+
+### Say It Word for Word
+* **Pseudoepitheliomatous hyperplasia:** "It may often induce a benign reaction of overlying epithelium in mucosal or skin lesions called “pseudoepitheliomatous hyperplasia.”" *(TOM p757)*
+
+
+#### 2. Etiology
+
+### Organism *(TOM p756)*
+* ***Blastomyces dermatitidis***; also **Gilchrist disease**.
+* A normal inhabitant of **soil**, so common in **agricultural work**.
+* Mostly by **inhalation**.
+* Oral lesion: **primary** (local inoculation) or **secondary** (spread from elsewhere).
+
+
+#### 3. Types and Clinical Features
+
+### Primary Pulmonary *(TOM p757)*
+Middle age, men more than women. Chronic: malaise, high-grade fever, mild cough. Untreated: breathlessness, weight loss, blood-tinged sputum; sometimes adult respiratory distress syndrome.
+
+### Cutaneous *(TOM p757)*
+* By metastatic spread through the **lymphatics** to skin, mucosa and bone.
+* **Subcutaneous nodule**, then a well circumscribed indurated ulcer.
+* Elevated, **verrucous, crusted**; single or many; **hands and face**.
+* **Slanted serpiginous border**, healing in the center. **Pus exudes when the crust is lifted.**
+
+### Disseminated or Systemic *(TOM p757)*
+From the lung. **Bones** in many cases; liver, kidney, spleen, gut; **cerebral abscesses**.
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p757)*
+* Oropharyngeal pain; enlarged **cervical nodes**.
+* Non-specific, **painless verrucous ulcer with indurated borders**. **Often mistaken for squamous cell carcinoma.**
+* Some are hard nodules or sessile, granulomatous-appearing plaques.
+* **Pseudoepitheliomatous hyperplasia** of the epithelium above.
+
+
+#### 5. Radiographic Features and Diagnosis
+
+### Radiograph *(TOM p757)*
+* **Periostitis and subperiosteal new bone**; osteoblastic reaction in later stages.
+* Chest film: lung involvement in most.
+
+### Diagnosis *(TOM p757)*
+Chronic painless oral ulcer in a farm worker, or with lung symptoms. **Biopsy and culture.**
+
+### Differential Diagnosis *(TOM p757)*
+
+| Disease | Clue |
+| :--- | :--- |
+| **Squamous cell carcinoma** | Weeks or months, induration, older patients |
+| **Tuberculosis** | Undermined flabby borders, usually painless; sputum, Mantoux |
+| **Histoplasmosis** | Culture, biopsy |
+| **Mucormycosis** | Biopsy |
+| **Cryptococcosis** | Culture |
+
+
+#### 6. Management
+
+### Treatment *(TOM p757)*
+* **Itraconazole** for chronic blastomycosis.
+* **Amphotericin B** in chronic cases, intravenously for **8 to 10 weeks**.
+* **Acute** blastomycosis needs no treatment.
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **Farmer, lung, wart-like ulcer** *(TOM p756-757)*.
+
+**Must-draw:** A skin plaque with a raised winding border, healed center and pus under a lifted crust, and a warty indurated lip ulcer. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Blastomycosis versus Squamous Cell Carcinoma (TOM p757)
+
+| Feature | Blastomycosis | Carcinoma |
+| --- | --- | --- |
+| Patient | Middle-aged farm worker | Older patient |
+| Chest | Usually involved | Not a feature here |
+| Epithelium | Benign hyperplasia | Malignant |
+| Proof | Culture and biopsy | Biopsy |
+
+
+##### North versus South American Blastomycosis (TOM p756-757, p759-760)
+
+| Feature | North American | South American |
+| --- | --- | --- |
+| Organism | Blastomyces dermatitidis | Paracoccidioides brasiliensis, larger |
+| Oral ulcer | Verrucous, indurated | Mulberry-like |
+| Other name | Gilchrist disease | Lutz disease |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A skin plaque with a raised winding border, healed center and pus under a lifted crust, and a warty indurated lip ulcer.
+
+
+### High-Yield Viva Voce Pearls
+- Cause of blastomycosis? (Answer: Blastomyces dermatitidis [TOM p756].)
+- Another name? (Answer: Gilchrist disease [TOM p756].)
+- Why are farm workers affected? (Answer: The organism normally lives in soil [TOM p756].)
+- Usual route of infection? (Answer: Inhalation [TOM p756].)
+- Three types? (Answer: Primary pulmonary, cutaneous and disseminated [TOM p757].)
+- Who gets the pulmonary form? (Answer: Middle-aged people, men more than women [TOM p757].)
+- Border of the skin lesion? (Answer: Slanted and serpiginous, with healing in the center [TOM p757].)
+- What happens when the crust is lifted? (Answer: Pus exudes [TOM p757].)
+- Brain lesion in the disseminated type? (Answer: Cerebral abscess [TOM p757].)
+- Describe the oral ulcer. (Answer: Painless and verrucous with indurated borders [TOM p757].)
+- What is it mistaken for? (Answer: Squamous cell carcinoma [TOM p757].)
+- What is pseudoepitheliomatous hyperplasia? (Answer: A benign reaction of the overlying epithelium [TOM p757].)
+- Radiographic sign? (Answer: Periostitis with subperiosteal new bone [TOM p757].)
+- Drug for chronic disease? (Answer: Itraconazole [TOM p757].)
+- Course of intravenous amphotericin B? (Answer: 8 to 10 weeks [TOM p757].)
+
+
+---
+
+<a id='om_m29_mucormycosis'></a>
+## Mucormycosis
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Phycomycosis or zygomycosis; saprobic Zygomycetes (TOM p757).
+- Diabetes, tuberculosis, renal failure, leukemia, cirrhosis, severe burns (TOM p757).
+- Rhinomaxillary form: nose and sinus, then orbit, palate, cavernous sinus, brain (TOM p757).
+- Invades arteries: black necrotic palatal ulcer with bare bone (TOM p758).
+- Non-septate hyphae at obtuse angles; debridement, amphotericin B, control diabetes (TOM p758).
+
+> [!TIP]
+> **Clinical Pearl:** Black palate with a swollen cheek in a diabetic is an emergency. Send for CT and biopsy the same day: the fungus travels in arteries to the brain (TOM p757-758; urgency is an extra).
+
+> [!NOTE]
+> **Layman's Intuition — Blocked Water Main:**
+> The fungus grows inside the pipe. Everything the pipe supplied dries, dies and turns black.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p763, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Describe the etiology, clinical features, oral manifestations, radiographic features and management of mucormycosis.
+* **Short Notes (5 Marks each):** (a) Mucormycosis (TB); (b) Rhinomaxillary mucormycosis; (c) Black necrotic ulcer of the palate.
+* **Brief Answers (2 Marks each):** (1) Predisposing factors; (2) Hyphae of mucormycosis; (3) Cause of ischemia.
+
+
+#### 2. Etiology
+
+### Organism *(TOM p757)*
+* Also **phycomycosis** or **zygomycosis**; saprobic organisms of class **Zygomycetes**.
+* **Low resistance:** **diabetes**, tuberculosis, renal failure, leukemia, cirrhosis, severe burns.
+* Begins with inhalation.
+
+
+#### 3. Types
+
+### Classification *(TOM p757)*
+1. **Superficial:** external ear, fingernails, skin.
+2. **Visceral:** pulmonary; gastrointestinal; **rhinocerebral or rhinomaxillary**, the one of dental importance.
+
+
+#### 4. Clinical Features
+
+### Spread *(TOM p757-758)*
+* Starts in the **lateral wall of the nose and maxillary sinus**. **Arterial invasion** carries it to orbit, palate, maxillary alveolus, then **cavernous sinus and brain**; may kill.
+* **Artery:** fibrosis and **ischemia** of the area supplied.
+* **Symptoms:** ptosis, **proptosis**, nasal obstruction, fever, swelling of the cheek, **paresthesia of the face**.
+* **Nose:** **reddish black** turbinate and septum; discharge from necrosis.
+* **Brain:** trigeminal and facial neuropathy, lethargy, neurologic deficit, death.
+
+
+#### 5. Oral Manifestations
+
+### Mouth *(TOM p758)*
+* **Commonest site: maxillary sinus.** Also palate, lip, alveolar bone, gingiva.
+* **Palate:** large deep ulcer from necrosis of palatal vessels, **black and necrotic**, with **denuded bone**.
+* **Massive destruction** if treatment is late.
+
+
+#### 6. Radiographic Features and Diagnosis
+
+### Imaging *(TOM p758)*
+* **Mucoperiosteal thickening** of the sinus; later nodular soft tissue that **mimics a tumor**.
+* **CT:** best for bone destruction and spread to orbit and brain.
+
+### Diagnosis *(TOM p758)*
+Nose, palate and neurological signs together. Microscopy: **non-septate hyphae branching at obtuse angles**.
+
+### Differential Diagnosis *(TOM p758)*
+
+| Disease | Clue |
+| :--- | :--- |
+| **Squamous cell carcinoma** | Indurated, longer history, firm borders, older patient |
+| **Necrotizing sialometaplasia** | Rare; hard and soft palate only; usually painless |
+| **Aphthous ulcer** | Short, painful, heals in 1 to 3 weeks |
+
+
+#### 7. Management
+
+### Treatment *(TOM p758)*
+1. **Radical surgical debridement.**
+2. **High dose systemic amphotericin B.**
+3. **Control the underlying disease,** such as diabetes.
+4. **Obturator** for the palatal defect.
+5. Symptomatic: secondary infection, pain.
+
+
+#### 8. Viva Pearls & Must-Draw
+
+* **Cut, amphotericin, control sugar, close the hole** *(TOM p758)*.
+* **Obtuse and non-septate** *(TOM p758)*. Aspergillus is septate with acute branching (extra, not in this chapter).
+
+**Must-draw:** A coronal head section with arrows from the lateral nasal wall to sinus, orbit, palate and brain, and a palate with a black ulcer showing bone. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Mucormycosis versus Aspergillosis (TOM p757-758, p761)
+
+| Feature | Mucormycosis | Aspergillosis |
+| --- | --- | --- |
+| Host | Diabetes, renal failure, leukemia, burns | Immunocompromised, diabetes |
+| Sinus | Mucoperiosteal thickening, bone destruction | Aspergilloma, antrolith |
+| Palate | Deep black necrotic ulcer | Painful ulcer with a black ring |
+| Drug | High dose amphotericin B | Amphotericin B |
+
+
+##### Black Palate: Mucormycosis versus Gumma (TOM p717, p758)
+
+| Feature | Mucormycosis | Gumma |
+| --- | --- | --- |
+| Color | Black, necrotic | Dull red granulomatous base |
+| Course | Fast | Slow |
+| Cause | Vessel invasion by fungus | Tertiary syphilis |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A coronal head section with arrows from the lateral nasal wall to sinus, orbit, palate and brain, and a palate with a black ulcer showing bone.
+
+
+### High-Yield Viva Voce Pearls
+- Other names for mucormycosis? (Answer: Phycomycosis and zygomycosis [TOM p757].)
+- Class of the organism? (Answer: Zygomycetes [TOM p757].)
+- Name four predisposing diseases. (Answer: Diabetes, renal failure, leukemia and tuberculosis [TOM p757].)
+- Which form matters to the dentist? (Answer: Rhinocerebral or rhinomaxillary [TOM p757].)
+- Where does it start? (Answer: Lateral wall of the nose and maxillary sinus [TOM p757].)
+- How does it spread? (Answer: By arterial invasion [TOM p757].)
+- Why does tissue die? (Answer: Arterial fibrosis and ischemia [TOM p758].)
+- Eye signs? (Answer: Ptosis and proptosis [TOM p758].)
+- Which cranial nerves suffer most? (Answer: Trigeminal and facial [TOM p758].)
+- Color of the nasal turbinate? (Answer: Reddish black [TOM p758].)
+- Palatal lesion? (Answer: Large deep black necrotic ulcer with bare bone [TOM p758].)
+- Early sinus sign on the film? (Answer: Mucoperiosteal thickening [TOM p758].)
+- Best imaging? (Answer: CT [TOM p758].)
+- Hyphae? (Answer: Non-septate, branching at obtuse angles [TOM p758].)
+- Main treatment? (Answer: Radical debridement with high dose amphotericin B [TOM p758].)
+- How is the palatal defect managed? (Answer: Prosthetic obturator [TOM p758].)
+
+
+---
+
+<a id='om_m29_cryptococcosis'></a>
+## Cryptococcosis
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Torulosis; Cryptococcus neoformans and C. bacillispora (TOM p758).
+- Gram positive budding yeast, thick gelatinous capsule, 5 to 20 microns (TOM p758).
+- Lung, skin and meninges; commonest in HIV (TOM p758).
+- Coin lesion on the chest film (TOM p759).
+- Ketoconazole 6 to 12 weeks; amphotericin B up to 10 weeks (TOM p759).
+
+> [!TIP]
+> **Clinical Pearl:** Headache with raised intracranial pressure and brown skin papules in an HIV patient with a mouth ulcer: think of Cryptococcus (TOM p758-759).
+
+> [!NOTE]
+> **Layman's Intuition — Seed in Jelly:**
+> A small seed in a thick coat of jelly. The jelly is what you see and what protects it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Not usually set as a long essay.
+* **Short Notes (5 Marks each):** (a) Cryptococcosis and its oral manifestations.
+* **Brief Answers (2 Marks each):** (1) Torulosis; (2) Coin lesion; (3) Capsule of Cryptococcus.
+
+
+#### 2. Etiology
+
+### Organism *(TOM p758)*
+* Also **torulosis**. ***Cryptococcus neoformans*** and ***C. bacillispora*.**
+* **Gram positive, budding, yeast-like**, with an extremely thick **gelatinous capsule**; **5 to 20 microns**.
+* Inhaled. More in immunosuppression, mostly **HIV positive** patients.
+
+
+#### 3. Clinical Features
+
+### General *(TOM p758-759)*
+* Slightly more in **middle-aged males**.
+* **Lung:** silent, or cough with mucoid sputum; pleuritic pain, hemoptysis.
+* **Skin:** multiple **brown papules** that ulcerate.
+* **Brain:** **meningoencephalic** lesions with raised intracranial pressure.
+* **Chest film:** infiltrates, sometimes a **coin lesion**.
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p759)*
+* Hard and soft palate, gingiva, **extraction socket**, tongue, tonsillar pillar.
+* Simple non-specific ulcers, single or multiple; nodular and granulomatous, may ulcerate.
+
+
+#### 5. Diagnosis
+
+### Tests *(TOM p758-759)*
+Brown skin lesions, neurological signs and an oral ulcer. Gram positive capsulated yeast. Culture on **Sabouraud's glucose agar**.
+
+
+#### 6. Management
+
+### Treatment *(TOM p759)*
+* **Mild to moderate:** ketoconazole, **6 to 12 weeks**.
+* **Severe:** intravenous amphotericin B, up to **10 weeks**.
+* **Combinations:** amphotericin B with **flucytosine**; fluconazole with itraconazole.
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **Capsule, coin, cranium** *(TOM p758-759)*.
+
+**Must-draw:** A budding yeast with a dark round body and a wide clear capsule, and a chest outline with a coin lesion. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Cryptococcus versus Histoplasma (TOM p755-756, p758)
+
+| Feature | Cryptococcus | Histoplasma |
+| --- | --- | --- |
+| Size | 5 to 20 microns | A little over 1 micron |
+| Place | Thick capsule, in tissue | Inside macrophages |
+| Organ hit | Meninges | Liver, spleen, marrow |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A budding yeast with a dark round body and a wide clear capsule, and a chest outline with a coin lesion.
+
+
+### High-Yield Viva Voce Pearls
+- Another name for cryptococcosis? (Answer: Torulosis [TOM p758].)
+- Two causative species? (Answer: Cryptococcus neoformans and Cryptococcus bacillispora [TOM p758].)
+- Special structure of the organism? (Answer: Extremely thick gelatinous capsule [TOM p758].)
+- Size of the organism? (Answer: 5 to 20 microns [TOM p758].)
+- Commonest host? (Answer: HIV positive patients [TOM p758].)
+- Usual organ infected? (Answer: The lung [TOM p758].)
+- Skin lesion? (Answer: Multiple brown papules that ulcerate [TOM p758].)
+- Neurological effect? (Answer: Meningoencephalic lesions with raised intracranial pressure [TOM p758].)
+- Chest film sign? (Answer: Coin lesion [TOM p759].)
+- Dental site of note? (Answer: Extraction socket [TOM p759].)
+- Culture medium? (Answer: Sabouraud's glucose agar [TOM p759].)
+- Drug in mild disease? (Answer: Ketoconazole for 6 to 12 weeks [TOM p759].)
+- Partner of amphotericin B? (Answer: Flucytosine [TOM p759].)
+
+
+---
+
+<a id='om_m29_coccidioidomycosis'></a>
+## Coccidioidomycosis
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Valley fever, desert fever, coccidioidal granuloma (TOM p759).
+- Coccidioides immitis in dust; summer, after dust storms (TOM p759).
+- Symptoms 14 days after inhalation; runs 10 to 14 days (TOM p759).
+- Skin: erythema nodosum or erythema multiforme (TOM p759).
+- Mouth: proliferative granulomatous ulcers that heal with a scar; lytic jaw lesions (TOM p759).
+
+> [!TIP]
+> **Clinical Pearl:** Fever, cough and joint pain two weeks after a dust storm is the history to ask for (TOM p759).
+
+> [!NOTE]
+> **Layman's Intuition — Bill After the Storm:**
+> The dust storm passes today. The bill comes two weeks later as cough and joint pain.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Not usually set as a long essay.
+* **Short Notes (5 Marks each):** (a) Coccidioidomycosis.
+* **Brief Answers (2 Marks each):** (1) Valley fever; (2) Skin signs of coccidioidomycosis; (3) Cause of death.
+
+
+#### 2. Etiology
+
+### Organism *(TOM p759)*
+* ***Coccidioides immitis*,** in dust carrying its **spores**; inhaled by man and animals.
+* **Summer**, after dust storms. Symptoms about **14 days** after inhalation. Self-limiting in **10 to 14 days**.
+
+
+#### 3. Types and Clinical Features
+
+### Types *(TOM p759)*
+Primary non-disseminated; progressive disseminated. All ages, mostly males.
+
+| Form | Features |
+| :--- | :--- |
+| **Primary pulmonary** | Cough, pleural pain, headache, anorexia, low-grade fever, joint pain |
+| **Primary cutaneous** | Like **erythema nodosum** or **erythema multiforme**; granulomatous, verrucous or necrotic ulcers with thick pus; regional nodes |
+| **Progressive disseminated** | Rapid; lungs to viscera, bones, joints, skin, nervous system. **Meningitis is the commonest cause of death** |
+
+
+#### 4. Oral Manifestations
+
+### Mouth and Jaw *(TOM p759)*
+* Head and neck lesions occur "with some frequency".
+* Proliferative, granulomatous, ulcerated; **non-specific**.
+* Heal by **hyalinization and scar**.
+* **Lytic lesions** of the jaw may develop.
+
+
+#### 5. Diagnosis and Management
+
+### Diagnosis *(TOM p759)*
+Respiratory symptoms with an oral ulcer. Biopsy: mononuclear cells, lymphocytes, plasma cells and foci of **coagulation necrosis**.
+
+### Management *(TOM p759)*
+* **Amphotericin B:** immunosuppressed, disseminated or severe lung disease; long course.
+* **Fluconazole:** high dose, long.
+* **Ketoconazole:** alternative.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Dust, two weeks, desert fever** *(TOM p759)*.
+
+**Must-draw:** A time line from dust storm to symptoms at 14 days and recovery in 10 to 14 days, with a second track to meningitis. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Coccidioidomycosis versus Histoplasmosis (TOM p755-756, p759)
+
+| Feature | Coccidioidomycosis | Histoplasmosis |
+| --- | --- | --- |
+| Source | Desert dust with spores | Dust with bird droppings |
+| Skin | Erythema nodosum or multiforme | Not described |
+| Death from | Meningitis | Not stated |
+| Necrosis | Coagulation | Caseation |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A time line from dust storm to symptoms at 14 days and recovery in 10 to 14 days, with a second track to meningitis.
+
+
+### High-Yield Viva Voce Pearls
+- Other names for coccidioidomycosis? (Answer: Valley fever, desert fever and coccidioidal granuloma [TOM p759].)
+- Causative organism? (Answer: Coccidioides immitis [TOM p759].)
+- How is it acquired? (Answer: Inhaling dust with spores [TOM p759].)
+- When do symptoms start? (Answer: About 14 days after inhalation [TOM p759].)
+- Which season? (Answer: Summer, after dust storms [TOM p759].)
+- How long does it last? (Answer: 10 to 14 days [TOM p759].)
+- Two types? (Answer: Primary non-disseminated and progressive disseminated [TOM p759].)
+- Skin reactions? (Answer: Erythema nodosum or erythema multiforme [TOM p759].)
+- Commonest cause of death? (Answer: Meningitis [TOM p759].)
+- How do oral lesions heal? (Answer: By hyalinization and scar formation [TOM p759].)
+- Jaw lesion? (Answer: Lytic lesion [TOM p759].)
+- Biopsy finding? (Answer: Mononuclear cells with foci of coagulation necrosis [TOM p759].)
+- Alternative to amphotericin B? (Answer: Ketoconazole [TOM p759].)
+
+
+---
+
+<a id='om_m29_paracoccidioidomycosis'></a>
+## Paracoccidioidomycosis (South American Blastomycosis)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- South American blastomycosis, Lutz disease; Paracoccidioides brasiliensis (TOM p759).
+- Farmers, middle age, males (TOM p759).
+- Lung signs; adrenal involvement with hypoadrenocorticism (TOM p759).
+- Mulberry-like ulcers of alveolar mucosa, gingiva and palate (TOM p760).
+- Sulfonamide if mild to moderate; intravenous amphotericin B if severe (TOM p760).
+
+> [!TIP]
+> **Clinical Pearl:** The fungus may enter through the periodontal tissues, so the first sign may be a mulberry-like gingival ulcer (TOM p759-760).
+
+> [!NOTE]
+> **Layman's Intuition — Mulberry on the Gum:**
+> Many small red beads pressed together, like the fruit, sitting on the gingiva.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Not usually set as a long essay.
+* **Short Notes (5 Marks each):** (a) Paracoccidioidomycosis.
+* **Brief Answers (2 Marks each):** (1) Lutz disease; (2) Mulberry-like ulceration; (3) Endocrine effect.
+
+
+#### 2. Etiology
+
+### Organism *(TOM p759)*
+***Paracoccidioides brasiliensis*.** Also **South American blastomycosis** and **Lutz disease**. Commoner in **farmers**.
+
+
+#### 3. Clinical Features
+
+### General *(TOM p759)*
+* South America; middle age.
+* "Exclusively found in males as compared to females" (as printed; the summary box says males more than females, *TOM p760*).
+* Lung infection. **Adrenal** involvement in some: **hypoadrenocorticism**.
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p759-760)*
+* **Sites:** alveolar mucosa, gingiva, palate; also lips.
+* May enter through the **periodontal tissues**.
+* **Papillary lesions**; extensive **mulberry-like ulceration**.
+* Severe regional **lymphadenopathy**.
+
+
+#### 5. Diagnosis and Management
+
+### Diagnosis *(TOM p760)*
+Lung signs with mulberry-like ulcers. The organism is **larger than the North American form**.
+
+### Management *(TOM p760)*
+* **Mild to moderate:** sulfonamide.
+* **Severe:** intravenous amphotericin B.
+* **Not life-threatening:** itraconazole, ketoconazole in some.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **The deep mycosis treated with a sulfonamide** *(TOM p760)*.
+
+**Must-draw:** A gingiva and alveolar mucosa with a knobbed red mulberry-like ulcer, and arrows to node, lung and adrenal. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Mulberry in Two Diseases (TOM p718, p760)
+
+| Feature | Mulberry-like ulcer | Mulberry molar |
+| --- | --- | --- |
+| Disease | Paracoccidioidomycosis | Congenital syphilis |
+| Tissue | Mucosa | First permanent molar |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A gingiva and alveolar mucosa with a knobbed red mulberry-like ulcer, and arrows to node, lung and adrenal.
+
+
+### High-Yield Viva Voce Pearls
+- Other names for paracoccidioidomycosis? (Answer: South American blastomycosis and Lutz disease [TOM p759].)
+- Causative organism? (Answer: Paracoccidioides brasiliensis [TOM p759].)
+- Which occupation is at risk? (Answer: Farmers [TOM p759].)
+- Sex and age? (Answer: Males, middle age [TOM p759].)
+- Endocrine complication? (Answer: Hypoadrenocorticism from adrenal involvement [TOM p759].)
+- Possible oral portal of entry? (Answer: The periodontal tissues [TOM p759].)
+- Typical oral ulcer? (Answer: Mulberry-like [TOM p760].)
+- Oral sites? (Answer: Alveolar mucosa, gingiva and palate [TOM p759].)
+- Node change? (Answer: Severe regional lymphadenopathy [TOM p759].)
+- Size of the organism? (Answer: Larger than the North American form [TOM p760].)
+- Drug in mild to moderate cases? (Answer: Sulfonamide [TOM p760].)
+- Drug in severe cases? (Answer: Intravenous amphotericin B [TOM p760].)
+
+
+---
+
+<a id='om_m29_geotrichosis'></a>
+## Geotrichosis
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Geotrichum candidum in debilitated patients (TOM p760).
+- Lung and oral mucosa (TOM p760).
+- White velvety patches like thrush; tonsils too (TOM p760).
+- Rectangular spores, 4 to 8 microns, often with rounded ends (TOM p760).
+- Nystatin and amphotericin B (TOM p760).
+
+> [!TIP]
+> **Clinical Pearl:** Thrush that does not show Candida on the smear may be Geotrichum: look for rectangular spores (TOM p760).
+
+> [!NOTE]
+> **Layman's Intuition — Bricks, Not Beads:**
+> Both make a white carpet. Look closer: thrush is made of beads, this one of little bricks.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Not usually set as a long essay.
+* **Short Notes (5 Marks each):** (a) Geotrichosis.
+* **Brief Answers (2 Marks each):** (1) Shape of Geotrichum; (2) Geotrichosis versus candidiasis.
+
+
+#### 2. Etiology
+
+### Organism *(TOM p760)*
+***Geotrichum candidum*,** in patients with **debilitating** disease.
+
+
+#### 3. Clinical Features
+
+### Lung *(TOM p760)*
+Pneumonitis or bronchitis; sputum often **tinted with blood**.
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p760)*
+**White, velvety, patch-like** covering, isolated or diffuse, like **candidiasis**. **Tonsillar** lesions are common.
+
+
+#### 5. Diagnosis and Management
+
+### Diagnosis *(TOM p760)*
+Lung involvement with a thrush-like lesion. Small **rectangular** organism; spores **4 to 8 microns**, often with rounded ends. Tissue: non-specific acute inflammation.
+
+### Management *(TOM p760)*
+Topical and systemic **nystatin and amphotericin B**.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Rectangle, not oval** *(TOM p760)*.
+
+**Must-draw:** A tongue with a white velvety patch and a chain of rectangular spores with rounded ends. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Geotrichosis versus Candidiasis (TOM p760, p762)
+
+| Feature | Geotrichosis | Candidiasis |
+| --- | --- | --- |
+| Look | White velvety patch | White patch of thrush |
+| Spore | Rectangular | Oval yeast (extra) |
+| Drug | Nystatin, amphotericin B | Nystatin, clotrimazole and others |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A tongue with a white velvety patch and a chain of rectangular spores with rounded ends.
+
+
+### High-Yield Viva Voce Pearls
+- Cause of geotrichosis? (Answer: Geotrichum candidum [TOM p760].)
+- Who gets it? (Answer: Patients with debilitating diseases [TOM p760].)
+- Common sites? (Answer: Lung and oral mucosa [TOM p760].)
+- Lung symptoms? (Answer: Pneumonitis or bronchitis with blood-tinted sputum [TOM p760].)
+- What does the oral lesion resemble? (Answer: Candidiasis or thrush [TOM p760].)
+- Texture of the patch? (Answer: White and velvety [TOM p760].)
+- Which other oral area is often involved? (Answer: The tonsils [TOM p760].)
+- Shape of the organism? (Answer: Rectangular, often with rounded ends [TOM p760].)
+- Size of the spores? (Answer: About 4 to 8 microns [TOM p760].)
+- Tissue reaction? (Answer: Non-specific acute inflammation [TOM p760].)
+- Treatment? (Answer: Nystatin and amphotericin B, topical and systemic [TOM p760].)
+- Distribution of the patches? (Answer: Isolated or diffuse [TOM p760].)
+
+
+---
+
+<a id='om_m29_sporotrichosis'></a>
+## Sporotrichosis
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Sporotrichum schenckii; thorns, animals, laboratory accident (TOM p760).
+- Incubation a week to 3 weeks (TOM p760).
+- Sporotrichotic chancre: firm red to purple nodule that ulcerates (TOM p760).
+- Jaw: large loculated lesion of molar region and ramus, inferior expansion (TOM p760).
+- Potassium iodide by mouth (TOM p761).
+
+> [!TIP]
+> **Clinical Pearl:** A gardener with a nodule at the site of a thorn prick and nodes along the arm: sporotrichosis, and the drug is potassium iodide (TOM p760-761; gardener is an extra).
+
+> [!NOTE]
+> **Layman's Intuition — Stops on a Railway Line:**
+> The thorn is the first station. The nodes light up one after another along the track.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Not usually set as a long essay.
+* **Short Notes (5 Marks each):** (a) Sporotrichosis; (b) Jaw lesion of sporotrichosis.
+* **Brief Answers (2 Marks each):** (1) Sporotrichotic chancre; (2) Drug for sporotrichosis; (3) Causes of sporotrichosis.
+
+
+#### 2. Etiology
+
+### Causes *(TOM p760)*
+* ***Sporotrichum schenckii*.** Predominantly a **skin** disease.
+* Contact with **animals**, domestic and wild.
+* **Thorns** of plants or bushes.
+* Laboratory or clinical accident in hospital workers.
+
+
+#### 3. Clinical Features
+
+### Course *(TOM p760)*
+* **Incubation:** one week to 3 weeks.
+* **Skin, subcutaneous tissue;** oral, nasal and pharyngeal mucosa.
+* **Sporotrichotic chancre:** firm **red to purple nodule** at the site of inoculation; soon ulcerates.
+* **Nodes:** enlarge, may ulcerate and drain.
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p760)*
+* Non-specific ulcers of oral, nasal and pharyngeal mucosa.
+* Old lesions: **granulomatous, vegetative or papillomatous**.
+* **Pain;** cervical nodes are **always** enlarged.
+
+
+#### 5. Radiographic Features
+
+### Jaw *(TOM p760)*
+* Rarely in bone; resembles tuberculosis.
+* **Mandible:** large destructive lesion of the **molar region and ramus**, **loculated and cystic**, with marked expansion of the **inferior** aspect.
+* **Periosteal reaction:** in long bones; "confined to jaws of children" (as printed).
+
+
+#### 6. Diagnosis and Management
+
+### Diagnosis *(TOM p760-761)*
+Nodes with a non-specific oral ulcer. Small ovoid branching organism with **septate hyphae**, budding; **3 to 5 microns**. Culture on **Sabouraud's glucose agar**. Granulomatous tissue reaction.
+
+### Management *(TOM p761)*
+Oral **potassium iodide** in suitable doses.
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **Thorn, chancre, iodide** *(TOM p760-761)*.
+
+**Must-draw:** A hand with a thorn, a purple nodule and nodes in a line up the arm, and a mandible with a loculated lesion expanding the lower border. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Sporotrichotic Chancre versus Syphilitic Chancre (TOM p716, p760)
+
+| Feature | Sporotrichotic | Syphilitic |
+| --- | --- | --- |
+| Cause | Fungus, thorn or animal | Treponema pallidum, sexual contact |
+| Look | Red to purple nodule, then ulcer | Indurated ulcer with rolled edge |
+| Drug | Potassium iodide | Penicillin |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A hand with a thorn, a purple nodule and nodes in a line up the arm, and a mandible with a loculated lesion expanding the lower border.
+
+
+### High-Yield Viva Voce Pearls
+- Cause of sporotrichosis? (Answer: Sporotrichum schenckii [TOM p760].)
+- Tissue mainly affected? (Answer: Skin [TOM p760].)
+- Three ways of infection? (Answer: Animals, thorns and laboratory accidents [TOM p760].)
+- Incubation period? (Answer: A week to 3 weeks [TOM p760].)
+- What is the sporotrichotic chancre? (Answer: A firm red to purple nodule at the inoculation site that ulcerates [TOM p760].)
+- Behavior of the nodes? (Answer: They enlarge and may ulcerate and drain [TOM p760].)
+- Old oral lesions look like what? (Answer: Granulomatous, vegetative or papillomatous [TOM p760].)
+- Jaw region affected? (Answer: Molar region and ramus of the mandible [TOM p760].)
+- Radiographic pattern? (Answer: Loculated cystic with inferior expansion [TOM p760].)
+- Size of the fungus? (Answer: 3 to 5 microns [TOM p761].)
+- Culture medium? (Answer: Sabouraud's glucose agar [TOM p761].)
+- Drug? (Answer: Potassium iodide by mouth [TOM p761].)
+
+
+---
+
+<a id='om_m29_rhinosporidiosis'></a>
+## Rhinosporidiosis
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Rhinosporidium seeberi; nose, nasopharynx, oropharynx (TOM p761).
+- Nasal irritation with mucoid discharge (TOM p761).
+- Soft, friable, vascular polyps; soft palate is the main oral site (TOM p761).
+- Sporangia with endospores of 5 to 7 microns (TOM p761).
+- Surgical removal with cautery (TOM p761).
+
+> [!TIP]
+> **Clinical Pearl:** A soft pink polyp hanging behind the soft palate that bleeds on touch: do not biopsy without cautery at hand (bleeding, TOM p761; advice is an extra).
+
+> [!NOTE]
+> **Layman's Intuition — Bag of Marbles:**
+> Each sporangium is a bag full of marbles. When it bursts, every marble can start a new bag.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Not usually set as a long essay.
+* **Short Notes (5 Marks each):** (a) Rhinosporidiosis.
+* **Brief Answers (2 Marks each):** (1) Oral site of rhinosporidiosis; (2) Sporangium; (3) Treatment.
+
+
+#### 2. Etiology
+
+### Organism *(TOM p761)*
+***Rhinosporidium seeberi*.** Oropharynx and nasopharynx; also larynx, skin, eyes and genital mucosa.
+
+
+#### 3. Clinical Features
+
+### General *(TOM p761)*
+* Nasal irritation, then **mucoid discharge**.
+* **Skin:** small verrucae or warts that become **pedunculated**.
+* **Polypoid masses** reach the pharynx: soft, **friable, highly vascular**.
+* **Genital** lesions resemble **condylomas**.
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p761)*
+**Soft palate** most often. Mucoid discharge; soft, **reddish pink, tumor-like polyp** that spreads to pharynx and larynx. Vascular; **bleeds readily**.
+
+
+#### 5. Diagnosis and Management
+
+### Diagnosis *(TOM p761)*
+Pedunculated wart, nasal polyp and a soft palatal growth. **Sporangia** with many round or ovoid **endospores, 5 to 7 microns**.
+
+### Management *(TOM p761)*
+**Surgical removal and cautery.** The source names no drug.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **A bag full of balls: the sporangium** *(TOM p761)*.
+
+**Must-draw:** A profile section with a polyp from the nose hanging behind the soft palate, and a sporangium packed with endospores. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Rhinosporidiosis versus Rhinoscleroma (TOM p732-733, p761)
+
+| Feature | Rhinosporidiosis | Rhinoscleroma |
+| --- | --- | --- |
+| Cause | Rhinosporidium seeberi | Klebsiella rhinoscleromatis |
+| Mass | Soft, vascular polyp | Firm nodular nose (Hebra nose) |
+| Soft palate | Polyp that bleeds | Numbness |
+| Care | Surgery, cautery | Antibiotics |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A profile section with a polyp from the nose hanging behind the soft palate, and a sporangium packed with endospores.
+
+
+### High-Yield Viva Voce Pearls
+- Cause of rhinosporidiosis? (Answer: Rhinosporidium seeberi [TOM p761].)
+- Main regions? (Answer: Oropharynx and nasopharynx [TOM p761].)
+- First symptoms? (Answer: Nasal irritation with mucoid discharge [TOM p761].)
+- Skin lesion? (Answer: Small warts that become pedunculated [TOM p761].)
+- Consistency of the polyp? (Answer: Soft, friable and highly vascular [TOM p761].)
+- What do genital lesions resemble? (Answer: Condylomas [TOM p761].)
+- Commonest oral site? (Answer: Soft palate [TOM p761].)
+- Color of the oral growth? (Answer: Reddish pink [TOM p761].)
+- Microscopic finding? (Answer: Sporangia with many endospores [TOM p761].)
+- Size of endospores? (Answer: 5 to 7 microns [TOM p761].)
+- Treatment? (Answer: Surgical removal with cautery [TOM p761].)
+- Where may the growth spread? (Answer: To the pharynx and larynx [TOM p761].)
+
+
+---
+
+<a id='om_m29_aspergillosis'></a>
+## Aspergillosis
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Second to candidiasis among opportunistic infections; A. fumigatus causes 90 percent (TOM p761).
+- Diabetes and immunocompromise; spores inhaled from soil and debris (TOM p761).
+- Forms: nasal, allergic fungal sinusitis, aspergilloma, disseminated (TOM p761).
+- Palate: painful ulcer with a ring of black necrotic tissue; gray or violaceous gingival ulcer; antroliths (TOM p761).
+- Intravenous amphotericin B; debridement; itraconazole (TOM p761).
+
+> [!TIP]
+> **Clinical Pearl:** An antrolith or a fungus ball in one maxillary sinus should make you ask for Aspergillus (TOM p761).
+
+> [!NOTE]
+> **Layman's Intuition — Ball of Wool in an Empty Room:**
+> In a quiet sinus the threads roll into a ball and stay. If the walls are weak, the threads go through them.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the clinical forms, oral manifestations and management of aspergillosis.
+* **Short Notes (5 Marks each):** (a) Aspergillosis; (b) Aspergilloma; (c) Oral aspergillosis in hematological malignancy.
+* **Brief Answers (2 Marks each):** (1) Common species; (2) Antrolith; (3) Allergic fungal sinusitis.
+
+### Say It Word for Word
+* **Aspergillosis:** "It is a fungal infection caused either by sensitization to parasitic colonization, or tissue invasion by species of genus Aspergillus." *(TOM p761)*
+* **Aspergilloma:** "It is mass of fungal hyphae seen in maxillary sinus" *(TOM p761)*
+
+
+#### 2. Etiology
+
+### Organism *(TOM p761)*
+* Saprobe of soil, water and decaying debris; **resistant spores** are inhaled.
+* ***A. flavus* and *A. fumigatus***; *A. fumigatus* causes **90 percent**.
+* **Second only to candidiasis** as an opportunist. Commoner in **diabetes mellitus**.
+
+
+#### 3. Clinical Features
+
+### Sites and Forms *(TOM p761)*
+* **Sites:** respiratory tract, external auditory canal, nasopharynx, cornea, gut, skin.
+* **Asthmatic episodes** in sensitive persons.
+
+| Form | Features |
+| :--- | :--- |
+| **Nasal** | Swelling, ulceration, crusting, necrosis of anterior turbinates, septum, nasal wall |
+| **Allergic fungal sinusitis** | Allergic picture in the sinus |
+| **Aspergilloma** | Mass of hyphae in the maxillary sinus |
+| **Disseminated** | Immunocompromised; chest pain, cough, fever; **poor prognosis** |
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p761)*
+* **Palate and tongue.** Soft palate more in upper respiratory involvement.
+* **Palate:** **painful ulcer surrounded by a ring of black necrotic tissue**.
+* **Gingiva:** ulcer of **gray or violaceous** hue.
+* **Antroliths.**
+* **Hematological malignancy:** **yellowish-black** ulcer of soft palate and posterior tongue; intense local pain, bleeding, dysphagia.
+
+
+#### 5. Diagnosis
+
+### Clues *(TOM p761)*
+Gray oral ulcer with nasal infection and chest pain. The organism is seen on **biopsy**.
+
+
+#### 6. Management
+
+### Treatment *(TOM p761)*
+* **Amphotericin B,** intravenous: treatment of choice.
+* **Surgical debridement;** individual plan in the immunocompromised.
+* **Itraconazole** with local debridement (the sentence is incomplete in the book).
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **Aspergillus also makes aflatoxin** *(TOM p755)*.
+* **Order of opportunists: Candida, then Aspergillus** *(TOM p761)*.
+
+**Must-draw:** A maxillary sinus holding a fungus ball and an antrolith, and a palate with a painful ulcer ringed in black. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Four Forms of Aspergillosis (TOM p761)
+
+| Form | Host | Hallmark |
+| --- | --- | --- |
+| Nasal | Not stated | Crusting and necrosis |
+| Allergic sinusitis | Sensitive person | Allergic sinus picture |
+| Aspergilloma | Not stated | Ball of hyphae in the sinus |
+| Disseminated | Immunocompromised | Chest pain, poor prognosis |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A maxillary sinus holding a fungus ball and an antrolith, and a palate with a painful ulcer ringed in black.
+
+
+### High-Yield Viva Voce Pearls
+- Rank of aspergillosis among opportunistic infections? (Answer: Second to candidiasis [TOM p761].)
+- Two common species? (Answer: Aspergillus flavus and Aspergillus fumigatus [TOM p761].)
+- Which species causes 90 percent? (Answer: Aspergillus fumigatus [TOM p761].)
+- Which systemic disease predisposes? (Answer: Diabetes mellitus [TOM p761].)
+- Natural habitat? (Answer: Soil, water and decaying organic debris [TOM p761].)
+- What is an aspergilloma? (Answer: A mass of fungal hyphae in the maxillary sinus [TOM p761].)
+- Nasal form? (Answer: Swelling, ulceration, crusting and necrosis of the turbinates and septum [TOM p761].)
+- Prognosis of the disseminated form? (Answer: Poor [TOM p761].)
+- Palatal lesion? (Answer: Painful ulcer with a ring of black necrotic tissue [TOM p761].)
+- Color of gingival ulcers? (Answer: Gray or violaceous [TOM p761].)
+- What stone may form in the sinus? (Answer: An antrolith [TOM p761].)
+- Oral picture in hematological malignancy? (Answer: Yellowish-black ulcer of the soft palate and posterior tongue [TOM p761].)
+- Treatment of choice? (Answer: Amphotericin B, intravenously [TOM p761].)
+- How is it confirmed? (Answer: By biopsy [TOM p761].)
+
+
+---
+
+<a id='om_m29_leishmaniasis'></a>
+## Leishmaniasis
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Flagellate protozoa carried by the sandfly (TOM p762).
+- Visceral (kala azar): L. donovani; cutaneous: L. braziliensis (TOM p762).
+- Visceral: fever, massive spleen, dark face, bleeding gingiva, loose teeth (TOM p762).
+- Mucocutaneous: mucosal ulcers 1 to 2 years after the skin ulcer; mutilation (TOM p762).
+- Amphotericin B; small lesions frozen, curetted or infiltrated (TOM p762).
+
+> [!TIP]
+> **Clinical Pearl:** A depressed scar on the skin and a destroyed nose two years later: mucocutaneous leishmaniasis (TOM p762).
+
+> [!NOTE]
+> **Layman's Intuition — Small Bite, Late Damage:**
+> The sandfly's bite heals and is forgotten. A year or two later the nose pays for it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Not usually set as a long essay.
+* **Short Notes (5 Marks each):** (a) Leishmaniasis and its oral manifestations; (b) Kala azar.
+* **Brief Answers (2 Marks each):** (1) Vector; (2) Incubation of visceral leishmaniasis; (3) Drug of choice.
+
+
+#### 2. Etiology and Types
+
+### Protozoa *(TOM p762)*
+Genus **Leishmania**, three flagellate protozoa; **sandfly** bite.
+
+| Type | Species |
+| :--- | :--- |
+| **Visceral (kala azar)** | *Leishmania donovani* |
+| **Cutaneous** | *Leishmania braziliensis* |
+
+
+#### 3. Clinical Features
+
+### Visceral *(TOM p762)*
+* **Incubation:** 2 weeks to 2 years.
+* Low-grade fever of slow onset, or sudden sweating and high intermittent fever. Cough, diarrhea.
+* **Spleen massively enlarged.** Untreated: anemia, wasting.
+
+### Mucocutaneous *(TOM p762)*
+* **Incubation:** 1 week to 1 month. **Young men.**
+* Old skin ulcer from the bite, healed with a **depressed scar**.
+* **Nose:** congestion, ulcer, later loss of all its soft tissues.
+
+
+#### 4. Oral Manifestations
+
+### Visceral *(TOM p762)*
+Increased **pigmentation of the face**; spontaneous bleeding, edematous gingiva, loose teeth.
+
+### Mucocutaneous *(TOM p762)*
+* **1 to 2 years** after the skin lesion.
+* Lips, soft palate, larynx.
+* Long standing, destructive **granulating ulcers**; severe mutilation. Regional nodes.
+
+
+#### 5. Diagnosis and Management
+
+### Diagnosis *(TOM p762)*
+Facial pigmentation with edematous gingiva. The organism is isolated from the lesion.
+
+### Management *(TOM p762)*
+* **Amphotericin B:** drug of choice for visceral; parenteral when lesions are multiple.
+* **Small mucocutaneous lesion:** freezing with liquid carbon dioxide, curettage, or infiltration with 1 to 2 mL of a drug printed "sodium of weeks gluconate" (garbled in the book).
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Spleen and dark face: visceral. Scar and nose: mucocutaneous** *(TOM p762)*.
+
+**Must-draw:** A sandfly between two figures: one with a huge spleen and dark face, one with a skin scar and destroyed nose and lip. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Visceral versus Mucocutaneous Leishmaniasis (TOM p762)
+
+| Feature | Visceral | Mucocutaneous |
+| --- | --- | --- |
+| Species | L. donovani | L. braziliensis |
+| Incubation | 2 weeks to 2 years | 1 week to 1 month |
+| Main sign | Massive spleen | Destroyed nose and lip |
+| Mouth | Bleeding edematous gingiva | Granulating mutilating ulcers |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A sandfly between two figures: one with a huge spleen and dark face, one with a skin scar and destroyed nose and lip.
+
+
+### High-Yield Viva Voce Pearls
+- Vector of leishmaniasis? (Answer: Sandfly [TOM p762].)
+- Another name for visceral leishmaniasis? (Answer: Kala azar [TOM p762].)
+- Species in kala azar? (Answer: Leishmania donovani [TOM p762].)
+- Species in the cutaneous type? (Answer: Leishmania braziliensis [TOM p762].)
+- Incubation of the visceral type? (Answer: 2 weeks to 2 years [TOM p762].)
+- Main sign of the visceral type? (Answer: Massive enlargement of the spleen [TOM p762].)
+- Facial sign? (Answer: Increased pigmentation [TOM p762].)
+- Gingival signs? (Answer: Spontaneous bleeding and edema with loose teeth [TOM p762].)
+- When do mucosal lesions appear? (Answer: 1 to 2 years after the skin lesion [TOM p762].)
+- Oral sites in the mucocutaneous type? (Answer: Lips, soft palate and larynx [TOM p762].)
+- Scar of the first bite? (Answer: Depressed [TOM p762].)
+- Drug of choice? (Answer: Amphotericin B [TOM p762].)
+- Care of a small lesion? (Answer: Freezing with liquid carbon dioxide, curettage or infiltration [TOM p762].)
+
+
+---
+
+<a id='om_m29_trichinosis'></a>
+## Trichinosis
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Trichinella spiralis from undercooked pork (TOM p762).
+- Striated muscle: masseter, neck, diaphragm (TOM p762).
+- Fever, periorbital edema, muscle pain, eosinophilia (TOM p762).
+- Mouth: tongue first; trismus, cramps, monotonous speech, petechiae (TOM p762).
+- No specific treatment; poor prognosis if severe (TOM p762).
+
+> [!TIP]
+> **Clinical Pearl:** Trismus with puffy eyes and eosinophilia after a pork meal is not an infected tooth (TOM p762).
+
+> [!NOTE]
+> **Layman's Intuition — Springs in the Meat:**
+> Tiny springs hidden in raw pork end up in your own muscles, and every chew hurts.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Not usually set as a long essay.
+* **Short Notes (5 Marks each):** (a) Trichinosis.
+* **Brief Answers (2 Marks each):** (1) Source of trichinosis; (2) Trismus in trichinosis; (3) Blood finding.
+
+
+#### 2. Etiology
+
+### Organism *(TOM p762)*
+***Trichinella spiralis*,** a small spiral thread-like organism (a worm, though the book files it under protozoal infections). From parasitized food, usually **pork not completely cooked**.
+
+
+#### 3. Clinical Features
+
+### General *(TOM p762)*
+* **Sites:** striated muscle, masseter, neck muscles, diaphragm.
+* Fever, **facial and periorbital edema**, muscle pain, **eosinophilia**.
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p762)*
+* **Tongue** most often; also muscles attached to the mandible, mandibular alveolar process, gingiva.
+* **Trismus**, cramps of face, jaw and tongue; **monotony of speech**.
+* **Petechiae** of buccal mucosa, palate and floor of the mouth; bleeding from gingiva, lips and nose.
+
+
+#### 5. Diagnosis and Management
+
+### Diagnosis *(TOM p762)*
+Trismus, monotonous speech and petechiae.
+
+### Management *(TOM p762)*
+**No specific treatment.** Severe cases have a poor prognosis.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Muscle worm, muscle signs** *(TOM p762)*.
+
+**Must-draw:** A muscle fiber with a coiled larva, and a face with puffy eyes and shaded masseter and tongue. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Trismus: Trichinosis versus Tetanus (TOM p732, p762)
+
+| Feature | Trichinosis | Tetanus |
+| --- | --- | --- |
+| Source | Undercooked pork | Wound |
+| Face | Periorbital edema | Risus sardonicus |
+| Blood | Eosinophilia | Not a feature |
+| Care | No specific treatment | Antitoxin, penicillin, diazepam |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A muscle fiber with a coiled larva, and a face with puffy eyes and shaded masseter and tongue.
+
+
+### High-Yield Viva Voce Pearls
+- Cause of trichinosis? (Answer: Trichinella spiralis [TOM p762].)
+- Usual source? (Answer: Pork that is not completely cooked [TOM p762].)
+- Tissue invaded? (Answer: Striated muscle [TOM p762].)
+- Which jaw muscle is named? (Answer: Masseter [TOM p762].)
+- Facial sign? (Answer: Facial and periorbital edema [TOM p762].)
+- Blood finding? (Answer: Eosinophilia [TOM p762].)
+- Commonest oral site? (Answer: Tongue [TOM p762].)
+- Effect on jaw opening? (Answer: Trismus [TOM p762].)
+- Effect on speech? (Answer: Monotony of speech [TOM p762].)
+- Mucosal sign? (Answer: Petechiae of buccal mucosa, palate and floor of mouth [TOM p762].)
+- Specific treatment? (Answer: None [TOM p762].)
+- Prognosis in severe cases? (Answer: Poor [TOM p762].)
+
+
+---
+
 <a id='rad_r01_discovery_and_pioneers'></a>
 ## Discovery of X-rays and the Pioneers of Dental Radiology
 **Category:** Radiology: Physics and Biology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
@@ -68196,6 +69821,27 @@ Head not centred - ramus and posterior teeth **unequally magnified**: the side *
 | **Infectious mononucleosis** | EBV; Paul Bunnell, monospot | Palatal petechiae; no sport (TOM p751-752) |
 | **Smallpox** | Eradicated December 9, 1979 | Monoform rash (TOM p747, p752) |
 | **Chikungunya** | Aedes aegypti; alpha virus | Aphthae, joint pain (TOM p752-753) |
+
+
+#### 35. Oral Medicine Chapter 29: Fungal and Protozoal Infections
+
+| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Fungal tests** | KOH, calcofluor white, Gram, India ink | Three forms: yeast, yeast-like, filamentous (TOM p755) |
+| **Histoplasmosis** | Darling's disease; yeasts in macrophages | Indurated ulcer, gray membrane (TOM p755-756) |
+| **African histoplasmosis** | H. duboisii, larger | Jaw resorption, loose teeth (TOM p756) |
+| **Blastomycosis** | Gilchrist disease; farm workers | Verrucous ulcer like carcinoma (TOM p756-757) |
+| **Mucormycosis** | Non-septate hyphae, obtuse angles | Black palate, diabetes, CT (TOM p757-758) |
+| **Mucormycosis treatment** | Debridement, high dose amphotericin B | Control diabetes; obturator (TOM p758) |
+| **Cryptococcosis** | Capsule; 5 to 20 microns | Coin lesion, meninges, HIV (TOM p758-759) |
+| **Coccidioidomycosis** | Valley fever; 14 days | Meningitis kills (TOM p759) |
+| **Paracoccidioidomycosis** | Lutz disease; mulberry-like ulcer | Sulfonamide (TOM p759-760) |
+| **Geotrichosis** | Rectangular spores, 4 to 8 microns | Like thrush (TOM p760) |
+| **Sporotrichosis** | Chancre after a thorn prick | Potassium iodide (TOM p760-761) |
+| **Rhinosporidiosis** | Sporangia; vascular polyp | Surgery with cautery (TOM p761) |
+| **Aspergillosis** | A. fumigatus 90 percent | Fungus ball, antrolith, black ring (TOM p761) |
+| **Leishmaniasis** | Sandfly; kala azar | Amphotericin B (TOM p762) |
+| **Trichinosis** | Undercooked pork | Trismus, eosinophilia; no specific drug (TOM p762) |
 
 
 ### High-Yield Viva Voce Pearls

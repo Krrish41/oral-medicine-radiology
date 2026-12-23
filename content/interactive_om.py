@@ -1486,3 +1486,48 @@ PAIRS.extend([
     {"id": "comp_m28_rash", "title": "Chickenpox versus Smallpox (TOM p742, p747)", "table": [["Chickenpox", "Crops, all stages", "Low fever"], ["Smallpox", "Monoform", "High fever"]]},
     {"id": "comp_m28_bodies", "title": "Herpes versus Molluscum Inclusions (TOM p741-742, p751)", "table": [["Herpes simplex", "Lipschutz bodies", "Nucleus"], ["Molluscum", "Henderson-Paterson bodies", "Cytoplasm"]]},
 ])
+
+
+# ---- TOM Chapter 29 (fungal and protozoal infections)
+PRESETS.update({
+    "om_m29_histoplasmosis": {"title": "Types of Histoplasmosis (TOM p755)", "types": [
+        {"name": "Acute primary", "badge": "Mild", "hemodynamics": "Lung | Self-limited", "summary": "Heals with fibrosis and calcification."},
+        {"name": "Progressive disseminated", "badge": "Children and elders", "hemodynamics": "Liver | Spleen | Marrow", "summary": "The form with oral ulcers."},
+        {"name": "Chronic cavitary", "badge": "Like tuberculosis", "hemodynamics": "Bilateral upper lung", "summary": "Cough, dyspnea and weight loss."},
+    ]},
+    "om_m29_blastomycosis": {"title": "Types of Blastomycosis (TOM p757)", "types": [
+        {"name": "Primary pulmonary", "badge": "Lung", "hemodynamics": "Middle-aged men", "summary": "High-grade fever, mild cough and later blood-tinged sputum."},
+        {"name": "Cutaneous", "badge": "Hands and face", "hemodynamics": "Lymphatic spread", "summary": "Verrucous crusted lesion with a serpiginous border."},
+        {"name": "Disseminated", "badge": "Bone and brain", "hemodynamics": "From the lung", "summary": "Bones in many cases; cerebral abscess."},
+    ]},
+    "om_m29_mucormycosis": {"title": "Types of Mucormycosis (TOM p757)", "types": [
+        {"name": "Superficial", "badge": "Outer surfaces", "hemodynamics": "Ear | Nails | Skin", "summary": "External ear, fingernails and skin."},
+        {"name": "Pulmonary", "badge": "Visceral", "hemodynamics": "Lung", "summary": "Visceral form."},
+        {"name": "Gastrointestinal", "badge": "Visceral", "hemodynamics": "Gut", "summary": "Visceral form."},
+        {"name": "Rhinomaxillary", "badge": "Dental importance", "hemodynamics": "Nose | Sinus | Palate | Brain", "summary": "Black necrotic palate with arterial spread."},
+    ]},
+    "om_m29_aspergillosis": {"title": "Forms of Aspergillosis (TOM p761)", "types": [
+        {"name": "Nasal", "badge": "Necrosis", "hemodynamics": "Turbinates | Septum", "summary": "Swelling, ulceration and crusting."},
+        {"name": "Allergic fungal sinusitis", "badge": "Allergy", "hemodynamics": "Sinus", "summary": "Allergic picture in the sinus."},
+        {"name": "Aspergilloma", "badge": "Fungus ball", "hemodynamics": "Maxillary sinus", "summary": "Mass of hyphae."},
+        {"name": "Disseminated", "badge": "Poor prognosis", "hemodynamics": "Low immunity", "summary": "Chest pain, cough and fever."},
+    ]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m29_black", "title": "Black Palate in a Diabetic", "clue": "Deep black ulcer with bare bone, swollen cheek, proptosis and numb face.", "diagnosis": "Rhinomaxillary mucormycosis.", "viva_pearl": "Non-septate hyphae branching at obtuse angles (TOM p758)."},
+    {"id": "spot_m29_mac", "title": "Dots Inside a Macrophage", "clue": "Indurated oral ulcer with large liver and spleen; tiny oval yeasts in phagocytic cells.", "diagnosis": "Histoplasmosis.", "viva_pearl": "Also called Darling's disease (TOM p755-756)."},
+    {"id": "spot_m29_farm", "title": "Farmer With a Warty Ulcer", "clue": "Painless verrucous ulcer with indurated border, cough, enlarged nodes.", "diagnosis": "Blastomycosis.", "viva_pearl": "Pseudoepitheliomatous hyperplasia imitates carcinoma (TOM p757)."},
+    {"id": "spot_m29_capsule", "title": "Yeast in a Halo", "clue": "HIV patient with headache, brown papules, palatal ulcer and a coin lesion in the chest.", "diagnosis": "Cryptococcosis.", "viva_pearl": "Thick gelatinous capsule (TOM p758-759)."},
+    {"id": "spot_m29_mulberry", "title": "Mulberry on the Gingiva", "clue": "South American farmer with knobbed red gingival ulcers and large nodes.", "diagnosis": "Paracoccidioidomycosis.", "viva_pearl": "Sulfonamide treats mild to moderate cases (TOM p760)."},
+    {"id": "spot_m29_thorn", "title": "Nodule After a Thorn Prick", "clue": "Red to purple nodule on the hand that ulcerates, with draining nodes.", "diagnosis": "Sporotrichosis.", "viva_pearl": "Potassium iodide by mouth (TOM p761)."},
+    {"id": "spot_m29_polyp", "title": "Bleeding Polyp Behind the Soft Palate", "clue": "Soft reddish pink polyp with mucoid discharge; sporangia full of endospores.", "diagnosis": "Rhinosporidiosis.", "viva_pearl": "Surgical removal with cautery (TOM p761)."},
+    {"id": "spot_m29_pork", "title": "Trismus and Puffy Eyes", "clue": "Muscle pain, periorbital edema, eosinophilia and petechiae after eating pork.", "diagnosis": "Trichinosis.", "viva_pearl": "The tongue is the commonest oral site (TOM p762)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m29_names", "title": "Eponyms of the Deep Mycoses (TOM p755-759)", "table": [["Darling", "Histoplasmosis", "H. capsulatum"], ["Gilchrist", "Blastomycosis", "B. dermatitidis"], ["Lutz", "Paracoccidioidomycosis", "P. brasiliensis"]]},
+    {"id": "comp_m29_sinus", "title": "Mucormycosis versus Aspergillosis (TOM p757-758, p761)", "table": [["Mucormycosis", "Arterial invasion", "Black deep ulcer"], ["Aspergillosis", "Fungus ball, antrolith", "Ulcer with black ring"]]},
+    {"id": "comp_m29_rhino", "title": "Rhinosporidiosis versus Rhinoscleroma (TOM p732, p761)", "table": [["Rhinosporidiosis", "Soft vascular polyp", "Surgery"], ["Rhinoscleroma", "Hebra nose", "Antibiotics"]]},
+    {"id": "comp_m29_leish", "title": "Visceral versus Mucocutaneous Leishmaniasis (TOM p762)", "table": [["Visceral", "L. donovani", "Massive spleen"], ["Mucocutaneous", "L. braziliensis", "Nose and lip destroyed"]]},
+])

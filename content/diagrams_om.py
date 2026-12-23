@@ -9865,3 +9865,233 @@ LAYMAN_ANALOGIES.update({
 })
 
 FLASHCARDS.update(_cards25(_chapters_of("om_viral_infections")))
+
+
+# ---------------------------------------------------------------- TOM Chapter 29 (fungal and protozoal infections)
+
+def _field29(x, y, r=46, col="#fce7f3"):
+    return _oval(x, y, r, r, col, "#94a3b8", 3)
+
+
+def _yeast29(x, y, n=0):
+    pts = ((-16, -12), (-4, -18), (8, -12), (-20, 0), (-8, -4), (4, -2), (16, 0), (-14, 12), (-2, 12), (10, 12))
+    return _oval(x, y, 32, 28, "#c4b5fd", "#6d28d9") + _oval(x + 18, y - 12, 9, 7, "#6d28d9", "none", 0) + "".join(_oval(x + a, y + b, 3.4, 2.6, "#4c0519", "#fdf2f8", 0.8) for a, b in pts)
+
+
+def _hyph29(x, y, s=1.0):
+    q = lambda a, b: f"{x + a * s:.0f} {y + b * s:.0f}"
+    return _path(f"M{q(-34, 18)} Q{q(-10, 8)} {q(4, 2)} T{q(34, -2)} M{q(2, 3)} L{q(-6, -30)} M{q(2, 3)} L{q(14, 30)}", "#7c3aed", 9 * s) + _path(f"M{q(-34, 18)} Q{q(-10, 8)} {q(4, 2)} T{q(34, -2)} M{q(2, 3)} L{q(-6, -30)} M{q(2, 3)} L{q(14, 30)}", "#ddd6fe", 5 * s)
+
+
+def _spor29(x, y, r=32):
+    return _oval(x, y, r, r, "#fde68a", "#92400e", 4) + "".join(_oval(x + a * r / 32, y + b * r / 32, 5 * r / 32, 5 * r / 32, "#b45309", "#fff7ed", 1) for a, b in ((0, 0), (-12, -4), (12, -4), (-6, -15), (7, -16), (-18, 8), (18, 8), (-7, 12), (7, 13), (0, 24), (-19, -13), (19, -13)))
+
+
+def _lungs29(x, y, over=""):
+    r = _path(f"M{x} {y - 50} V{y - 18} M{x} {y - 18} L{x - 14} {y - 6} M{x} {y - 18} L{x + 14} {y - 6}", "#cbd5e1", 5)
+    r += _path(f"M{x - 10} {y - 30} Q{x - 56} {y - 40} {x - 58} {y + 34} Q{x - 56} {y + 50} {x - 32} {y + 42} Q{x - 8} {y + 34} {x - 10} {y - 30} Z", "#cbd5e1", 1.5, "#334155")
+    return r + _path(f"M{x + 10} {y - 30} Q{x + 56} {y - 40} {x + 58} {y + 34} Q{x + 56} {y + 50} {x + 32} {y + 42} Q{x + 8} {y + 34} {x + 10} {y - 30} Z", "#cbd5e1", 1.5, "#334155") + over
+
+
+def _svg_m29_overview():
+    def row(x, y):
+        r = ""
+        for i, (n, s) in enumerate((("HISTOPLASMA", "yeasts in a macrophage"), ("ZYGOMYCETES", "non-septate, obtuse"), ("CRYPTOCOCCUS", "thick capsule"), ("GEOTRICHUM", "rectangular spores"), ("RHINOSPORIDIUM", "sporangium"))):
+            cx = x - 328 + 164 * i
+            r += _field29(cx, y - 8) + _t(cx, y + 58, n, _YEL, 11, weight="700") + _t(cx, y + 74, s, _WHT, 10.5)
+            if i == 0: r += _yeast29(cx, y - 8)
+            if i == 1: r += _hyph29(cx, y - 8, 0.95)
+            if i == 2: r += _oval(cx - 4, y - 6, 26, 26, "#ffffff", "#94a3b8", 1) + _oval(cx - 4, y - 6, 13, 13, "#9d174d", "none", 0) + _oval(cx + 22, y - 26, 12, 12, "#ffffff", "#94a3b8", 1) + _oval(cx + 21, y - 25, 6, 6, "#9d174d", "none", 0)
+            if i == 3: r += "".join(f'<rect x="{cx - 36 + 19 * k}" y="{y - 14}" width="16" height="10" rx="4" fill="#9d174d"/>' for k in range(4)) + "".join(f'<rect x="{cx - 24 + 19 * k}" y="{y + 6}" width="16" height="10" rx="4" fill="#9d174d"/>' for k in range(3))
+            if i == 4: r += _spor29(cx, y - 8, 30)
+        return r
+    return _m12("FUNGI UNDER THE MICROSCOPE (TOM p755-761)", [("FIVE FIELDS TO RECOGNIZE", row, [("KOH, KOH with calcofluor white, Gram stain, India ink, Sabouraud's agar", _YEL)])],
+        [("Yeast, yeast-like, filamentous", _WHT), ("No chlorophyll; eukaryotic", _WHT), ("Severe disease: amphotericin B", _GRN)],
+        [("Exceptions: potassium iodide for sporotrichosis, surgery with cautery for rhinosporidiosis", _RED)], cap=40, art=170)
+
+
+def _svg_m29_histo():
+    mac = lambda x, y: _oval(x, y, 78, 58, "#c4b5fd", "#6d28d9", 2) + _oval(x + 46, y - 26, 20, 15, "#6d28d9", "none", 0) + "".join(_oval(x + a, y + b, 7, 5.5, "#4c0519", "#fdf2f8", 2) for a, b in ((-48, -14), (-28, -30), (-6, -36), (-32, -6), (-10, -12), (14, -14), (-52, 10), (-24, 16), (-2, 10), (22, 8), (44, 8), (-36, 34), (-10, 34), (16, 32), (38, 28)))
+    def path(x, y):
+        r = _box(x - 160, y - 72, 110, 30, "bird droppings", "#a3a3a3", 11) + _arr(x - 48, y - 57, x - 16, y - 57) + _box(x - 12, y - 72, 70, 30, "lung", "#60a5fa", 11)
+        for i, (n, s, c) in enumerate((("ACUTE PRIMARY", "heals, calcifies", _GRN), ("DISSEMINATED", "liver, spleen, MOUTH", _RED), ("CHRONIC CAVITARY", "like tuberculosis", _YEL))):
+            yy = y - 14 + 34 * i
+            r += _path(f"M{x + 22} {y - 40} V{yy} H{x - 14}", "#94a3b8", 1.5) + _t(x - 20, yy + 4, n, c, 11, "end", "700") + _t(x + 32, yy + 4, s, _WHT, 11, "start")
+        return r
+    return _m12("HISTOPLASMOSIS: DARLING'S DISEASE (TOM p755-756)", [
+        ("YEASTS INSIDE A MACROPHAGE", mac, [("Little more than 1 micron each", _YEL), "Granuloma, giant cells, caseation"]), ("THREE TYPES", path, ["Mouth: indurated ulcer with gray membrane", ("Looks like malignancy", _RED)])],
+        [("Histoplasma capsulatum", _WHT), ("Skin test: past or present", _WHT), ("Anemia, leukopenia", _WHT)],
+        [("Ketoconazole for 6 months; itraconazole is less toxic; amphotericin B if chronic and severe", _GRN)], cap=54, art=160)
+
+
+def _svg_m29_african():
+    jaw = lambda x, y: _jaw16(x, y, 1.15) + _glow(x - 50, y + 18, 24, 13, "#0b1329", 0.9) + _glow(x - 4, y + 22, 18, 12, "#0b1329", 0.85) + _glow(x + 46, y + 14, 12, 16, "#0b1329", 0.8) + "".join(f'<g transform="rotate({t} {x + a} {y - 6})">' + _tooth(x + a, y - 8, 20, s=0.8) + '</g>' for a, t in ((-76, -14), (-54, 10), (-30, -9), (-6, 15), (18, -12)))
+    siz = lambda x, y: _oval(x - 56, y, 12, 9, "#9d174d", "#fdf2f8", 2) + _oval(x + 36, y, 38, 28, "#9d174d", "#fdf2f8", 3) + _t(x - 56, y + 46, "H. capsulatum", _WHT, 11) + _t(x + 36, y + 46, "H. duboisii", _YEL, 11, weight="700")
+    return _m12("AFRICAN HISTOPLASMOSIS (TOM p756)", [
+        ("JAW", jaw, [("Bone resorption loosens the teeth", _YEL), "Cyst-like lesions in bone"]), ("SIZE OF THE YEAST", siz, ["The African species is the larger one"])],
+        [("Localized: skin, node, bone", _WHT), ("Disseminated: liver, spleen; fatal", _RED), ("Amphotericin B", _GRN)],
+        [("Many skin lesions with loose teeth give the clue. Surgery may be needed", _WHT)], cap=50, art=140)
+
+
+def _svg_m29_blasto():
+    def skin(x, y):
+        pts = ((-84, -20), (-50, -52), (-10, -36), (24, -56), (66, -38), (86, 4), (54, 30), (28, 52), (-14, 36), (-52, 50), (-88, 24))
+        r = f'<rect x="{x - 130}" y="{y - 66}" width="260" height="130" rx="14" fill="{_SKN}"/>' + _pat(x, y, pts, "#b45309", "#7c2d12", 3) + _pat(x, y, tuple((round(a * 0.6), round(b * 0.58)) for a, b in pts), "#f3d5c0")
+        r += "".join(_oval(x + a, y + b, 6, 5, "#78350f", "#fbbf24", 1) for a, b in ((-70, 0), (-62, -28), (-34, -38), (0, -38), (34, -42), (62, -22), (72, 8), (42, 32), (-30, 38), (-62, 26)))
+        return r + _oval(x + 12, y + 38, 13, 6, "#fde047", "none", 0) + _t(x, y + 4, "healing center", "#451a03", 11)
+    lip = lambda x, y: _lip20(x, y, 1.05, _blob(x + 20, y + 20, 21, "#7c2d12", "#fca5a5", 2) + _dots([(x + 12, y + 14), (x + 22, y + 12), (x + 30, y + 20), (x + 18, y + 24), (x + 26, y + 28), (x + 10, y + 24)], 3, "#b91c1c"))
+    return _m12("BLASTOMYCOSIS: GILCHRIST DISEASE (TOM p756-757)", [
+        ("SKIN", skin, [("Winding border, wart-like crust", _YEL), "Pus exudes when the crust is lifted"]), ("MOUTH", lip, [("Painless, verrucous, indurated", _YEL), ("Mistaken for squamous cell carcinoma", _RED)])],
+        [("Soil; farm workers; inhaled", _WHT), ("Lung, skin, disseminated", _WHT), ("Periostitis, new bone", _WHT)],
+        [("Pseudoepitheliomatous hyperplasia is benign. Itraconazole; amphotericin B for 8 to 10 weeks", _GRN)], cap=54, art=160)
+
+
+def _svg_m29_mucor():
+    def head(x, y):
+        r = _oval(x, y, 88, 80, "#334155", "#cbd5e1", 2) + _path(f"M{x - 70} {y - 40} Q{x} {y - 96} {x + 70} {y - 40} Q{x} {y - 22} {x - 70} {y - 40} Z", "#94a3b8", 1.5, "#64748b") + _t(x, y - 46, "brain", "#f8fafc", 11)
+        for k in (-1, 1):
+            r += _oval(x + 38 * k, y - 16, 18, 13, "#e2e8f0", "#475569") + _path(f"M{x + 18 * k} {y + 4} L{x + 62 * k} {y + 4} L{x + 46 * k} {y + 38} L{x + 20 * k} {y + 38} Z", "#cbd5e1", 1.5, "#0b1329")
+        r += _path(f"M{x - 12} {y - 14} L{x + 12} {y - 14} L{x + 14} {y + 36} L{x - 14} {y + 36} Z", "#cbd5e1", 1.5, "#0b1329") + _line(x, y - 14, x, y + 36, "#cbd5e1") + _path(f"M{x - 48} {y + 42} H{x + 48}", "#fda4af", 6)
+        r += _path(f"M{x + 20} {y + 6} L{x + 60} {y + 6} L{x + 45} {y + 36} L{x + 21} {y + 36} Z", "none", 0, "#7f1d1d") + _path(f"M{x + 10} {y + 42} H{x + 38}", "#020617", 8) + _oval(x + 13, y + 12, 5, 9, "#450a0a", "#ef4444", 1.5)
+        r += _arr(x + 18, y + 14, x + 36, y + 18, "#ef4444") + _arr(x + 38, y + 4, x + 38, y - 6, "#ef4444") + _arr(x + 44, y - 26, x + 34, y - 44, "#ef4444") + _arr(x + 28, y + 26, x + 26, y + 38, "#ef4444")
+        for yy, n, a in ((-60, "4. cavernous sinus, brain", 46), (-16, "3. orbit: proptosis", 56), (16, "2. maxillary sinus", 56), (44, "3. palate: black ulcer", 40)):
+            r += _line(x + a, y + yy, x + 104, y + yy, _YEL) + _t(x + 108, y + yy + 4, n, _WHT, 11, "start")
+        return r + _line(x + 8, y + 12, x - 94, y + 12, _YEL) + _t(x - 98, y + 16, "1. lateral wall of the nose", _YEL, 11, "end")
+    pal = lambda x, y: _pal20(x, y, over=_pat(x + 14, y - 2, ((-24, -18), (0, -28), (24, -16), (24, 14), (2, 26), (-22, 16)), "#020617", "#7f1d1d", 4) + _oval(x + 14, y - 2, 10, 9, "#e7e5e4", "#a8a29e", 1))
+    p = _open14(462, "MUCORMYCOSIS (TOM p757-758)")
+    p.append(_panel(24, 50, 580, 250, "SPREAD THROUGH THE ARTERIES") + head(318, 176) + _panel(616, 50, 260, 250, "PALATE") + pal(746, 160) + _t(746, 254, "Black, necrotic, deep", _RED, 11) + _t(746, 272, "Bare bone in the center", _WHT, 11))
+    _strip(p, 312, [("Diabetes, renal failure, leukemia, burns", _WHT), ("Non-septate hyphae, obtuse angles", _YEL), ("CT: bone, orbit, brain", _WHT)])
+    p.append(_t(450, 374, "Artery invaded: fibrosis, ischemia, necrosis. Early film: mucoperiosteal thickening of the sinus; later it looks like a tumor", _WHT, 11))
+    p.append(_t(450, 400, "1. Radical debridement   2. High dose amphotericin B   3. Control diabetes   4. Obturator   5. Treat pain and infection", _GRN, 11) + '</svg>')
+    return "".join(p).replace('height="462"', 'height="420"').replace(' 462"', ' 420"')
+
+
+def _svg_m29_crypto():
+    yst = lambda x, y: _field29(x, y, 64, "#1e293b") + _oval(x - 10, y + 6, 40, 40, "#f8fafc", "#cbd5e1", 1) + _oval(x - 10, y + 6, 18, 18, "#9d174d", "#4c0519") + _oval(x + 30, y - 28, 20, 20, "#f8fafc", "#cbd5e1", 1) + _oval(x + 28, y - 26, 9, 9, "#9d174d", "#4c0519") + _line(x + 18, y + 26, x + 78, y + 40, _YEL) + _t(x + 82, y + 44, "capsule", _YEL, 11, "start") + _line(x - 2, y + 4, x + 78, y + 6, _YEL) + _t(x + 82, y + 10, "cell", _YEL, 11, "start")
+    lung = lambda x, y: _lungs29(x, y, _oval(x + 34, y + 4, 11, 11, "#f8fafc", "#fbbf24", 2) + _line(x + 45, y + 4, x + 78, y - 14, _YEL) + _t(x + 82, y - 12, "coin", _YEL, 11, "start"))
+    body = lambda x, y: _person(x, y, 1.2) + _dots([(x - 8, y - 20), (x + 6, y - 12), (x - 4, y - 2), (x + 9, y + 6)], 3, "#92400e") + _line(x + 6, y - 64, x + 34, y - 60, _RED) + _t(x + 38, y - 56, "meninges", _RED, 11, "start") + _line(x + 6, y - 12, x + 40, y - 8, _WHT) + _t(x + 44, y - 4, "brown papules", _WHT, 11, "start")
+    return _m12("CRYPTOCOCCOSIS: TORULOSIS (TOM p758-759)", [
+        ("BUDDING CAPSULATED YEAST", lambda x, y: yst(x - 24, y), [("5 to 20 microns, gram positive", _YEL)]), ("CHEST FILM", lung, [("Coin lesion", _YEL)]), ("BODY", lambda x, y: body(x - 26, y), ["Mouth: palate, gingiva, extraction socket"])],
+        [("Commonest in HIV", _WHT), ("Raised intracranial pressure", _RED), ("Sabouraud's glucose agar", _WHT)],
+        [("Ketoconazole for 6 to 12 weeks; severe: amphotericin B up to 10 weeks, with flucytosine", _GRN)], cap=50, art=160)
+
+
+def _svg_m29_cocci():
+    def line(x, y):
+        r = _arr(x - 370, y, x + 372, y, "#94a3b8", 3)
+        for a, n, s, c in ((-320, "DUST STORM", "spores inhaled, summer", "#f59e0b"), (-110, "DAY 14", "cough, joint pain, fever", _YEL), (110, "10 TO 14 DAYS LATER", "recovers by itself", _GRN)):
+            r += _oval(x + a, y, 9, 9, c, "#0b1329") + _t(x + a, y - 24, n, c, 12, weight="700") + _t(x + a, y + 26, s, _WHT, 11)
+        r += _path(f"M{x - 60} {y + 36} Q{x + 30} {y + 72} {x + 150} {y + 66}", "#ef4444", 2.5, "none", "5,4") + _arr(x + 140, y + 66, x + 170, y + 66, "#ef4444") + _t(x + 178, y + 64, "DISSEMINATED: rapid; viscera, bone,", _RED, 11, "start") + _t(x + 178, y + 80, "joints; meningitis kills", _RED, 11, "start")
+        r += "".join(_glow(x - 372 + 13 * i, y - 60 - 6 * (i % 3), 13, 6, "#d6b37a", 0.5) for i in range(9))
+        return r
+    return _m12("COCCIDIOIDOMYCOSIS: VALLEY FEVER (TOM p759)", [("FROM DUST TO DISEASE", line, [("Skin: erythema nodosum or erythema multiforme", _YEL)])],
+        [("Coccidioides immitis", _WHT), ("All ages, mostly males", _WHT), ("Coagulation necrosis", _WHT)],
+        [("Mouth: proliferative granulomatous ulcers that heal by hyalinization and scar; lytic jaw lesions", _WHT), ("Amphotericin B, fluconazole; ketoconazole as alternative", _GRN)], cap=36, art=190)
+
+
+def _svg_m29_para():
+    gum = lambda x, y: _gum21(x, y - 8, 6) + "".join(_oval(x + a, y + b, 8, 7, "#b91c1c", "#fecaca", 1.2) for a, b in ((-38, 20), (-26, 16), (-14, 21), (-2, 17), (-34, 32), (-21, 30), (-8, 32), (5, 29), (15, 21), (-14, 41), (-28, 42), (0, 41)))
+    def body(x, y):
+        r = _person(x, y, 1.25) + _oval(x - 9, y - 18, 6, 12, "#fca5a5", "#7f1d1d", 1) + _oval(x + 9, y - 18, 6, 12, "#fca5a5", "#7f1d1d", 1) + _node27(x + 6, y - 44, 4) + _dots([(x - 6, y + 3), (x + 6, y + 3)], 4, "#fbbf24")
+        for b, n, s in ((-44, "neck nodes", 1), (-18, "lungs", -1), (3, "adrenals: low cortisol", 1)):
+            r += _line(x + 10 * s, y + b, x + 52 * s, y + b, _YEL) + _t(x + 56 * s, y + b + 4, n, _WHT, 11, "start" if s > 0 else "end")
+        return r
+    return _m12("PARACOCCIDIOIDOMYCOSIS (TOM p759-760)", [
+        ("MULBERRY-LIKE ULCER", gum, [("Gingiva, alveolar mucosa and palate", _YEL), "May enter through the periodontal tissues"]), ("SPREAD", lambda x, y: body(x - 20, y), ["Hypoadrenocorticism in some"])],
+        [("P. brasiliensis", _WHT), ("Farmers, South America, men", _WHT), ("Lutz disease", _WHT)],
+        [("Sulfonamide if mild to moderate; intravenous amphotericin B if severe", _GRN)], cap=54, art=160)
+
+
+def _svg_m29_geo():
+    tng = lambda x, y: _tng(x, y, 1.0, over=_pat(x + 4, y + 8, ((-32, -20), (-6, -30), (24, -18), (30, 12), (6, 30), (-26, 22)), "#f8fafc", "#cbd5e1", 1.5) + _dots([(x - 14 + 9 * (i % 4), y - 6 + 10 * (i // 4)) for i in range(12)], 1.6, "#cbd5e1"))
+    sp = lambda x, y: _field29(x, y, 64) + "".join(f'<rect x="{x + a}" y="{y + b}" width="22" height="13" rx="{r}" fill="#9d174d" stroke="#4c0519"/>' for a, b, r in ((-54, -14, 2), (-30, -14, 2), (-6, -14, 2), (18, -14, 6), (-40, 12, 6), (-14, 12, 2), (12, 12, 2), (-20, -38, 6), (6, -38, 2)))
+    return _m12("GEOTRICHOSIS (TOM p760)", [
+        ("MOUTH", tng, [("White velvety patch, like thrush", _YEL), "Tonsils are often involved"]), ("GEOTRICHUM CANDIDUM", sp, [("Rectangular; some ends rounded", _YEL), "Spores of 4 to 8 microns"])],
+        [("Debilitated patient", _WHT), ("Lung: blood-tinted sputum", _RED), ("Acute inflammation", _WHT)],
+        [("Nystatin and amphotericin B, topical and systemic", _GRN)], cap=54, art=150)
+
+
+def _svg_m29_sporo():
+    def arm(x, y):
+        r = _path(f"M{x - 60} {y - 18} L{x + 130} {y - 24} L{x + 130} {y + 26} L{x - 60} {y + 26} Z", "none", 0, _SKN) + f'<g transform="rotate(-90 {x - 92} {y + 4})">' + _hand28(x - 92, y + 4) + '</g>'
+        r += _oval(x - 84, y + 4, 10, 9, "#7e22ce", "#f0abfc", 2) + "".join(_oval(x + a, y + b, 9, 7, "#c026d3", "#701a75", 1.2) for a, b in ((-30, 0), (14, 4), (58, -2), (100, 4))) + _path(f"M{x - 74} {y + 3} L{x + 100} {y + 4}", "#b91c1c", 1.5, "none", "4,3")
+        return r + _path(f"M{x - 84} {y - 50} l5 24 l5 -24 Z", "#365314", 1, "#84cc16") + _t(x - 60, y - 44, "thorn", _GRN, 11, "start") + _t(x + 34, y + 46, "nodes swell, ulcerate and drain", _YEL, 11)
+    jaw = lambda x, y: _jaw16(x, y - 6, 1.05) + _teeth16(x, y - 11, (-74, -56, -38, -18)) + _path(f"M{x - 34} {y + 40} Q{x + 6} {y + 70} {x + 54} {y + 38}", "#cbd5e1", 2, "#475569") + _blob(x + 8, y + 22, 27, "#f8fafc", "#0b1329", 2) + _blob(x + 46, y + 4, 18, "#f8fafc", "#0b1329", 2) + _path(f"M{x - 8} {y + 4} L{x + 16} {y + 44} M{x + 24} {y + 6} L{x + 4} {y + 24}", "#e2e8f0", 1.5)
+    return _m12("SPOROTRICHOSIS (TOM p760-761)", [
+        ("SPOROTRICHOTIC CHANCRE", arm, [("Firm red to purple nodule at the prick", _YEL), "Appears in one to three weeks"]), ("MANDIBLE", jaw, [("Loculated lesion, molar region and ramus", _YEL), "Lower border is expanded"])],
+        [("Animals, thorns, laboratory", _WHT), ("3 to 5 microns, septate hyphae", _WHT), ("Cervical nodes always enlarged", _WHT)],
+        [("Potassium iodide by mouth", _GRN)], cap=54, art=160)
+
+
+def _svg_m29_rhino():
+    def sec(x, y):
+        r = _prof(x, y, 1.15) + _path(f"M{x - 56} {y + 8} Q{x - 20} {y + 2} {x + 6} {y + 6} L{x + 8} {y + 60}", "#0b1329", 9) + _path(f"M{x - 48} {y + 16} L{x - 14} {y + 16} Q{x - 4} {y + 18} {x - 2} {y + 28}", "#fda4af", 6)
+        r += _path(f"M{x - 22} {y + 5} Q{x + 2} {y + 4} {x + 6} {y + 22}", "#e11d48", 7) + _blob(x + 7, y + 34, 12, "#fecaca", "#e11d48", 1.5)
+        return r + _line(x + 18, y + 34, x + 76, y + 34, _YEL) + _t(x + 80, y + 32, "polyp from the nose,", _YEL, 11, "start") + _t(x + 80, y + 47, "behind the soft palate", _YEL, 11, "start")
+    return _m12("RHINOSPORIDIOSIS (TOM p761)", [
+        ("SOFT VASCULAR POLYP", lambda x, y: sec(x - 60, y - 4), [("Reddish pink, bleeds readily", _RED), "Mucoid discharge"]), ("SPORANGIUM", lambda x, y: _field29(x, y, 66) + _spor29(x, y, 52), [("Packed with endospores of 5 to 7 microns", _YEL)])],
+        [("Rhinosporidium seeberi", _WHT), ("Skin: pedunculated warts", _WHT), ("Genital: like condyloma", _WHT)],
+        [("Surgical removal with cautery", _GRN)], cap=54, art=160)
+
+
+def _svg_m29_asper():
+    def sin(x, y):
+        r = _path(f"M{x - 70} {y - 50} L{x + 64} {y - 50} L{x + 46} {y + 36} Q{x} {y + 50} {x - 52} {y + 36} Z", "#cbd5e1", 3, "#0b1329") + _teeth16(x, y + 54, (-34, -10, 14), 0.8)
+        return r + _rag(x - 12, y - 2, 34, 26, "#64748b", "#cbd5e1", 16, 0.86, 1.2) + _pat(x + 30, y + 18, ((-9, -7), (2, -10), (10, 0), (4, 9), (-8, 7)), "#f8fafc") + _line(x + 40, y + 18, x + 82, y + 14, _YEL) + _t(x + 86, y + 18, "antrolith", _YEL, 11, "start") + _line(x + 14, y - 14, x + 82, y - 24, _YEL) + _t(x + 86, y - 20, "fungus ball", _YEL, 11, "start")
+    pal = lambda x, y: _pal20(x, y, over=_oval(x + 6, y + 2, 25, 21, "#020617", "none", 0) + _oval(x + 6, y + 2, 16, 13, "#dc2626", "#fca5a5", 1.5))
+    return _m12("ASPERGILLOSIS (TOM p761)", [
+        ("MAXILLARY SINUS", lambda x, y: sin(x - 40, y - 10), ["Aspergilloma: mass of hyphae"]), ("PALATE", pal, [("Painful ulcer in a ring of black tissue", _RED), "Gingiva: gray or violaceous"])],
+        [("A. fumigatus: 90 percent", _WHT), ("Second to candidiasis", _WHT), ("Diabetes, low immunity", _WHT)],
+        [("Intravenous amphotericin B, debridement, itraconazole. Disseminated form: poor prognosis", _GRN)], cap=54, art=160)
+
+
+def _svg_m29_leish():
+    def fly(x, y):
+        return _oval(x, y + 6, 22, 5, "#a16207", "#fde68a", 1) + _oval(x - 24, y + 2, 6, 6, "#a16207", "#fde68a", 1) + _path(f"M{x - 12} {y + 2} L{x + 4} {y - 34} L{x + 14} {y - 4} Z M{x - 6} {y + 2} L{x + 26} {y - 26} L{x + 20} {y} Z", "#fde68a", 1, "#fef3c7") + _path(f"M{x - 29} {y + 5} l-8 12 M{x - 10} {y + 10} l-8 18 M{x} {y + 11} v20 M{x + 10} {y + 10} l9 18", "#cbd5e1", 1.5) + _t(x, y + 54, "sandfly bite", _YEL, 11)
+    vis = lambda x, y: _person(x, y, 1.3) + _oval(x, y - 62, 13, 15, "#44403c", "#94a3b8") + _oval(x + 8, y + 2, 13, 19, "#7e22ce", "#e9d5ff") + _line(x + 20, y + 2, x + 46, y + 2, _YEL) + _t(x + 50, y + 6, "huge spleen", _YEL, 11, "start") + _line(x + 13, y - 62, x + 40, y - 58, _WHT) + _t(x + 44, y - 54, "dark face", _WHT, 11, "start")
+    muc = lambda x, y: _face(x, y, 1.0, "#8d6e63") + _pat(x, y + 14, ((-16, -20), (10, -24), (20, -4), (16, 20), (-8, 24), (-20, 8)), "#7f1d1d", "#fca5a5", 2) + _oval(x - 30, y - 38, 8, 6, "#5d4037", "#d7ccc8", 1.5) + _line(x - 38, y - 38, x - 64, y - 46, _YEL) + _t(x - 66, y - 52, "old scar", _YEL, 11)
+    return _m12("LEISHMANIASIS (TOM p762)", [
+        ("VISCERAL: KALA AZAR", lambda x, y: vis(x - 26, y), [("Bleeding edematous gingiva, loose teeth", _RED), "2 weeks to 2 years"]), ("VECTOR", fly, ["Flagellate protozoa"]), ("MUCOCUTANEOUS", lambda x, y: muc(x + 10, y), [("Nose, lip, soft palate destroyed", _RED), "1 to 2 years after the skin ulcer"])],
+        [("L. donovani", _WHT), ("Amphotericin B", _GRN), ("L. braziliensis", _WHT)],
+        [("Small mucocutaneous lesions: freezing with liquid carbon dioxide, curettage or infiltration", _GRN)], cap=54, art=160)
+
+
+def _svg_m29_trich():
+    def mus(x, y):
+        r = "".join(f'<rect x="{x - 130}" y="{y - 58 + 24 * i}" width="260" height="21" rx="8" fill="#be123c" stroke="#fda4af"/>' + "".join(_line(x - 122 + 10 * k, y - 57 + 24 * i, x - 122 + 10 * k, y - 38 + 24 * i, "#9f1239") for k in range(25)) for i in range(5))
+        return r + _oval(x, y, 46, 27, "#fecdd3", "#e2e8f0", 2.5) + _path(f"M{x - 28} {y + 4} Q{x - 26} {y - 18} {x - 4} {y - 16} Q{x + 22} {y - 14} {x + 18} {y + 4} Q{x + 12} {y + 18} {x - 8} {y + 12} Q{x - 18} {y + 2} {x - 4} {y - 4} Q{x + 6} {y - 4} {x + 4} {y + 4}", "#1e3a8a", 4)
+    def face(x, y):
+        r = _face(x, y) + _glow(x - 18, y - 8, 15, 11, "#fda4af", 0.75) + _glow(x + 18, y - 8, 15, 11, "#fda4af", 0.75) + _pat(x - 36, y + 26, ((-5, -18), (6, -16), (7, 14), (-2, 18)), "#dc2626") + _pat(x + 36, y + 26, ((5, -18), (-6, -16), (-7, 14), (2, 18)), "#dc2626")
+        for a, b, n, c in ((32, -8, "puffy eyes", _YEL), (40, 24, "masseter: trismus", _RED), (12, 34, "tongue: monotone", _WHT)):
+            r += _line(x + a, y + b, x + 78, y + (b if b < 30 else 48), c) + _t(x + 82, y + (b if b < 30 else 48) + 4, n, c, 11, "start")
+        return r
+    return _m12("TRICHINOSIS (TOM p762)", [
+        ("LARVA COILED IN STRIATED MUSCLE", mus, [("Trichinella spiralis from undercooked pork", _YEL)]), ("FACE AND MOUTH", lambda x, y: face(x - 50, y), ["Petechiae: cheek, palate, floor of the mouth"])],
+        [("Fever, muscle pain", _WHT), ("Eosinophilia", _YEL), ("Diaphragm, neck muscles", _WHT)],
+        [("No specific treatment; poor prognosis in severe cases", _RED)], cap=46, art=150)
+
+
+REGISTRY.update({
+    "om_m29_fungal_overview": _svg_m29_overview, "om_m29_histoplasmosis": _svg_m29_histo, "om_m29_african_histoplasmosis": _svg_m29_african, "om_m29_blastomycosis": _svg_m29_blasto, "om_m29_mucormycosis": _svg_m29_mucor,
+    "om_m29_cryptococcosis": _svg_m29_crypto, "om_m29_coccidioidomycosis": _svg_m29_cocci, "om_m29_paracoccidioidomycosis": _svg_m29_para, "om_m29_geotrichosis": _svg_m29_geo, "om_m29_sporotrichosis": _svg_m29_sporo,
+    "om_m29_rhinosporidiosis": _svg_m29_rhino, "om_m29_aspergillosis": _svg_m29_asper, "om_m29_leishmaniasis": _svg_m29_leish, "om_m29_trichinosis": _svg_m29_trich,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m29_fungal_overview": {"title": "Mold on Old Bread", "analogy": "Mold spores are everywhere, but they grow on bread left out. A weakened body is the bread left out."},
+    "om_m29_histoplasmosis": {"title": "Thief in the Police Van", "analogy": "The macrophage arrests the yeast and puts it in the van. The yeast lives there and rides to every town."},
+    "om_m29_african_histoplasmosis": {"title": "Bigger Brother", "analogy": "Same family, larger build, different habits: it prefers skin and bone to the lung."},
+    "om_m29_blastomycosis": {"title": "Wolf's Mask on a Sheep", "analogy": "It wears the mask of carcinoma. Culture takes off the mask."},
+    "om_m29_mucormycosis": {"title": "Blocked Water Main", "analogy": "The fungus grows inside the pipe. Everything the pipe supplied dries, dies and turns black."},
+    "om_m29_cryptococcosis": {"title": "Seed in Jelly", "analogy": "A small seed in a thick coat of jelly. The jelly is what you see and what protects it."},
+    "om_m29_coccidioidomycosis": {"title": "Bill After the Storm", "analogy": "The dust storm passes today. The bill comes two weeks later as cough and joint pain."},
+    "om_m29_paracoccidioidomycosis": {"title": "Mulberry on the Gum", "analogy": "Many small red beads pressed together, like the fruit, sitting on the gingiva."},
+    "om_m29_geotrichosis": {"title": "Bricks, Not Beads", "analogy": "Both make a white carpet. Look closer: thrush is made of beads, this one of little bricks."},
+    "om_m29_sporotrichosis": {"title": "Stops on a Railway Line", "analogy": "The thorn is the first station. The nodes light up one after another along the track."},
+    "om_m29_rhinosporidiosis": {"title": "Bag of Marbles", "analogy": "Each sporangium is a bag full of marbles. When it bursts, every marble can start a new bag."},
+    "om_m29_aspergillosis": {"title": "Ball of Wool in an Empty Room", "analogy": "In a quiet sinus the threads roll into a ball and stay. If the walls are weak, the threads go through them."},
+    "om_m29_leishmaniasis": {"title": "Small Bite, Late Damage", "analogy": "The sandfly's bite heals and is forgotten. A year or two later the nose pays for it."},
+    "om_m29_trichinosis": {"title": "Springs in the Meat", "analogy": "Tiny springs hidden in raw pork end up in your own muscles, and every chew hurts."},
+})
+
+FLASHCARDS.update(_cards25(_chapters_of("om_fungal_infections")))

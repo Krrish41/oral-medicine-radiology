@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29.
 """
 
 CHAPTERS = [
@@ -824,6 +824,26 @@ CHAPTERS = [
 | **Infectious mononucleosis** | EBV; Paul Bunnell, monospot | Palatal petechiae; no sport (TOM p751-752) |
 | **Smallpox** | Eradicated December 9, 1979 | Monoform rash (TOM p747, p752) |
 | **Chikungunya** | Aedes aegypti; alpha virus | Aphthae, joint pain (TOM p752-753) |"""
+            },
+            {
+                "title": "35. Oral Medicine Chapter 29: Fungal and Protozoal Infections",
+                "content": """| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Fungal tests** | KOH, calcofluor white, Gram, India ink | Three forms: yeast, yeast-like, filamentous (TOM p755) |
+| **Histoplasmosis** | Darling's disease; yeasts in macrophages | Indurated ulcer, gray membrane (TOM p755-756) |
+| **African histoplasmosis** | H. duboisii, larger | Jaw resorption, loose teeth (TOM p756) |
+| **Blastomycosis** | Gilchrist disease; farm workers | Verrucous ulcer like carcinoma (TOM p756-757) |
+| **Mucormycosis** | Non-septate hyphae, obtuse angles | Black palate, diabetes, CT (TOM p757-758) |
+| **Mucormycosis treatment** | Debridement, high dose amphotericin B | Control diabetes; obturator (TOM p758) |
+| **Cryptococcosis** | Capsule; 5 to 20 microns | Coin lesion, meninges, HIV (TOM p758-759) |
+| **Coccidioidomycosis** | Valley fever; 14 days | Meningitis kills (TOM p759) |
+| **Paracoccidioidomycosis** | Lutz disease; mulberry-like ulcer | Sulfonamide (TOM p759-760) |
+| **Geotrichosis** | Rectangular spores, 4 to 8 microns | Like thrush (TOM p760) |
+| **Sporotrichosis** | Chancre after a thorn prick | Potassium iodide (TOM p760-761) |
+| **Rhinosporidiosis** | Sporangia; vascular polyp | Surgery with cautery (TOM p761) |
+| **Aspergillosis** | A. fumigatus 90 percent | Fungus ball, antrolith, black ring (TOM p761) |
+| **Leishmaniasis** | Sandfly; kala azar | Amphotericin B (TOM p762) |
+| **Trichinosis** | Undercooked pork | Trismus, eosinophilia; no specific drug (TOM p762) |"""
             }
         ]
     }
