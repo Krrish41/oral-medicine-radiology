@@ -45,6 +45,7 @@ _KIND = {"L": "Long Essay (15 Marks)", "S": "Short Notes (5 Marks each)", "B": "
 
 def _lq(asked, defs=(), head=_PRED):
     """First section: likely questions, then exact definitions as (name, quote, reference)."""
+    head = _BOOK if any("(TB" in t for _, t in asked) else head
     s = head + "\n" + "\n".join(f"* **{_KIND[k]}:** {t}" for k, t in asked)
     if defs:
         s += "\n\n### Say It Word for Word\n" + "\n".join(f'* **{n}:** "{q}" *({r})*' for n, q, r in defs)
