@@ -808,133 +808,144 @@
 803. [Mouthwashes](#om_m47_mouthwashes) - *Oral Medicine: Drugs*
 804. [Chlorhexidine](#om_m47_chlorhexidine) - *Oral Medicine: Drugs*
 805. [Gum Paints](#om_m47_gum_paints) - *Oral Medicine: Drugs*
-806. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-807. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-808. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-809. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-810. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-811. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-812. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-813. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-814. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-815. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-816. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-817. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-818. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-819. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-820. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-821. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-822. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-823. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-824. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-825. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-826. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-827. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-828. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-829. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-830. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-831. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-832. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-833. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-834. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-835. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-836. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-837. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-838. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-839. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-840. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-841. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-842. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-843. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-844. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-845. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-846. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-847. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-848. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-849. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-850. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-851. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-852. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-853. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-854. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
-855. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
-856. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
-857. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
-858. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
-859. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
-860. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
-861. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
-862. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
-863. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
-864. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
-865. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
-866. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
-867. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
-868. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
-869. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
-870. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
-871. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
-872. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
-873. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
-874. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
-875. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
-876. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
-877. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
-878. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
-879. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
-880. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
-881. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
-882. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
-883. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
-884. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
-885. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
-886. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
-887. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
-888. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
-889. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
-890. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
-891. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
-892. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
-893. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
-894. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
-895. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
-896. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
-897. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
-898. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
-899. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
-900. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
-901. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
-902. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
-903. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
-904. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
-905. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
-906. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
-907. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
-908. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
-909. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
-910. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
-911. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
-912. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
-913. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
-914. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
-915. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
-916. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
-917. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
-918. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
-919. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
-920. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
-921. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
-922. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
-923. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
-924. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
-925. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
-926. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
-927. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
-928. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
-929. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
-930. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
-931. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
-932. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+806. [Forensic Odontology: Definition, Scope and Records](#om_m48_scope) - *Oral Medicine: Miscellaneous*
+807. [Identification from Teeth](#om_m48_identification) - *Oral Medicine: Miscellaneous*
+808. [Mass Disaster: Radiographs, UV, Serology, DNA and Digital Autopsy](#om_m48_mass_disaster) - *Oral Medicine: Miscellaneous*
+809. [Radiography of Postmortem Material](#om_m48_pm_radiography) - *Oral Medicine: Miscellaneous*
+810. [Comparison Radiography, Skull Landmarks and Reconstruction](#om_m48_comparison) - *Oral Medicine: Miscellaneous*
+811. [Dental Implants on Forensic Radiographs](#om_m48_implants) - *Oral Medicine: Miscellaneous*
+812. [Age Estimation: Types of Age and the First Two Decades](#om_m48_age_young) - *Oral Medicine: Miscellaneous*
+813. [Age Estimation After the First Two Decades](#om_m48_age_adult) - *Oral Medicine: Miscellaneous*
+814. [Sex and Race Determination](#om_m48_sex_race) - *Oral Medicine: Miscellaneous*
+815. [Bite Marks and Skin Wounds](#om_m48_bite_marks) - *Oral Medicine: Miscellaneous*
+816. [Medicolegal Aspects and the Dentists Act](#om_m48_medicolegal) - *Oral Medicine: Miscellaneous*
+817. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+818. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+819. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+820. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+821. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+822. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+823. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+824. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+825. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+826. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+827. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+828. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+829. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+830. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+831. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+832. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+833. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+834. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+835. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+836. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+837. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+838. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+839. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+840. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+841. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+842. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+843. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+844. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+845. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+846. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+847. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+848. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+849. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+850. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+851. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+852. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+853. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+854. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+855. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+856. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+857. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+858. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+859. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+860. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+861. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+862. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+863. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+864. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+865. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
+866. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
+867. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
+868. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
+869. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
+870. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
+871. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
+872. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
+873. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
+874. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
+875. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
+876. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
+877. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
+878. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
+879. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
+880. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
+881. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
+882. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
+883. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
+884. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
+885. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
+886. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
+887. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
+888. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
+889. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
+890. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
+891. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
+892. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
+893. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
+894. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
+895. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
+896. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
+897. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
+898. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
+899. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
+900. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
+901. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
+902. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
+903. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
+904. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
+905. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
+906. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
+907. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
+908. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
+909. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
+910. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
+911. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
+912. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
+913. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
+914. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
+915. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
+916. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
+917. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
+918. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
+919. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
+920. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
+921. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
+922. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
+923. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
+924. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
+925. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
+926. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
+927. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
+928. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
+929. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
+930. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
+931. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
+932. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
+933. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
+934. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
+935. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
+936. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
+937. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
+938. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
+939. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
+940. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
+941. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
+942. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
+943. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -106500,6 +106511,1674 @@ Others: Sensorok (zinc sulfate, massage 2 to 3 times daily), Gumex, Pyastringent
 
 ---
 
+<a id='om_m48_scope'></a>
+## Forensic Odontology: Definition, Scope and Records
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Dental science applied to law and justice (TOM p1018).
+- Teeth outlast all other tissues; enamel is the hardest (TOM p1018).
+- Two principles: comparison and exclusion (TOM p1018).
+- Three kinds of identification: comparative, reconstructive, DNA (DMR p946).
+- Keep records at least 7 to 10 years (TOM p1019).
+
+> [!TIP]
+> **Clinical Pearl:** Never erase a record: draw one line through the mistake so it can still be read (TOM p1018).
+
+> [!NOTE]
+> **Layman's Intuition — Library Card:**
+> The mouth is a card with 160 boxes; compare it with the card kept by the dentist.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define forensic odontology. Describe its scope and the methods of dental identification.
+* **Short Notes (5 Marks each):** (a) Scope of forensic odontology; (b) Management of dental records; (c) Methods of identification; (d) History of forensic odontology.
+* **Brief Answers (2 Marks each):** (1) Origin of the word forensic; (2) First reported case; (3) Correcting a dental record; (4) Period of storage; (5) Principles of dental identification.
+
+### Say It Word for Word
+* **Forensic odontology:** "Forensic odontology may be defined as the application of dental science to the administration of the law and the furtherance of justice." *(TOM p1018)*
+* **Forensic odontology (DMR):** "the positive identification of the living or deceased persons using the unique traits and characteristics of teeth and jaws" *(DMR p945)*
+* **Forensic science:** "Forensic science refers to areas of endeavor that can be used in a judicial setting and accepted by court and the general scientific community to separate truth from untruth." *(DMR p945)*
+
+
+#### 2. History
+
+### Word and Cases *(DMR p945)*
+* Latin **forensis**, public.
+* **49 A.D.:** Lollia Paulina, known by her distinctive teeth (Agrippina's soldiers).
+* **1193:** Raja Jai Chandra Rathore of Kannauj (printed Chai Chandra, Cannoy), known by a false anterior tooth.
+
+**Branches of forensic medicine:** criminalistics, engineering, jurisprudence, odontology, pathology and biology, psychiatry, questioned documents, toxicology, physical anthropology.
+
+
+#### 3. Scope
+
+### Two Books Compared
+
+| TOM *(p1018)* | DMR *(p945)* |
+| :--- | :--- |
+| Record preparation and evidence | Identification: of unknown, or confirming |
+| Identification, single or mass disaster | Role in mass disasters |
+| Age assessment | Age estimation; sex; blood group |
+| Bite marks | Bite marks |
+| Human abuse: domestic, child | Domestic violence, abuse, neglect |
+| Lip prints | Lip prints |
+| Legal aspect of dental trauma | Recent: DNA typing, computer identification, digital bite analysis, digital autopsy |
+
+### Findings That Help *(DMR p945-946)*
+Age, sex, race, blood group, genetic findings; **occupational and prosthetic marks**, habits; occlusion, jaw deformity, dental pathology, **dental treatment**; radiology, microscopy, holography.
+
+
+#### 4. Three Methods of Identification
+
+### Methods *(DMR p946)*
+1. **Comparative:** ante- against postmortem records: radiographs, photographs, odontogram, casts, appliances, dentures, mouth guards. Give the **originals**; poor records fail.
+2. **Reconstructive postmortem profiling:** no suspect; age, sex and race narrow the search.
+3. **DNA profiling** of oral tissue, when no dental records exist.
+
+**Principles** *(TOM p1018)*: **comparison** when the records of the supposed person exist; **exclusion** when those of others exist. Without records relatives are asked: often unreliable.
+
+
+#### 5. Record Management
+
+### The Record Is a Legal Document *(TOM p1018-1019)*
+* **Contents:** subjective and objective findings, pathology report, radiographs, photographs, treatment plan, progress notes; letters of reference, **consent**, insurance, finance; summaries of phone calls.
+* **Sign it.** Do not erase; **cross with a line**, still readable.
+* Electronic records are easy to share.
+* **7 to 10 years** at least; children until they reach maturity.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Exclusion is easier than proof**, also for bite marks *(TOM p1021)*.
+
+**Must-draw:** Hub with forensic odontology in the centre and seven spokes: records, identification, age, sex, bite marks, lip prints, abuse. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Comparative versus Reconstructive Identification (DMR p946)
+
+| Point | Comparative | Reconstructive |
+| --- | --- | --- |
+| Suspected identity | Yes | No |
+| Needs | Antemortem records | Age, sex, race clues |
+| Result | Confirms | Narrows the search |
+
+
+##### Comparison versus Exclusion (TOM p1018)
+
+| Point | Comparison | Exclusion |
+| --- | --- | --- |
+| Records of | The proposed deceased | Other persons |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Hub with forensic odontology in the centre and seven spokes: records, identification, age, sex, bite marks, lip prints, abuse.
+
+
+### High-Yield Viva Voce Pearls
+- Define forensic odontology. (Answer: Application of dental science to the administration of law and justice [TOM p1018].)
+- Origin of the word forensic? (Answer: Latin forensis, public [DMR p945].)
+- Earliest reported case? (Answer: Lollia Paulina, 49 A.D. [DMR p945].)
+- Early Indian case? (Answer: A king killed in 1193, known by his false anterior tooth [DMR p945].)
+- Two principles of dental identification? (Answer: Comparison and exclusion [TOM p1018].)
+- Three methods of identification? (Answer: Comparative, reconstructive and DNA profiling [DMR p946].)
+- Hardest substance in the body? (Answer: Enamel [TOM p1018].)
+- How is an error in a record corrected? (Answer: A line is drawn through it, never erased [TOM p1018].)
+- How long are records kept? (Answer: 7 to 10 years at least [TOM p1019].)
+- How long are a child's records kept? (Answer: Until the age of maturity [TOM p1019].)
+- Three antemortem records besides radiographs? (Answer: Study casts, photographs and odontograms [DMR p946].)
+- When is DNA profiling chosen? (Answer: When dental records are not available [DMR p946].)
+- What is stored by holography? (Answer: Individual tooth prints [DMR p946].)
+
+
+---
+
+<a id='om_m48_identification'></a>
+## Identification from Teeth
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- 32 teeth with 5 surfaces: no two sets are alike (TOM p1019).
+- Teeth resist decay, fire and acid (TOM p1019).
+- Look for faulty development, alignment, stains, wear, missing teeth (TOM p1019).
+- Clean socket with no clot: tooth lost after death (TOM p1019).
+- Two examiners: one examines, one records (TOM p1020).
+
+> [!TIP]
+> **Clinical Pearl:** Look into the socket: clot means life, a clean socket with sharp edge means loss after death (TOM p1019).
+
+> [!NOTE]
+> **Layman's Intuition — Key and Lock:**
+> The dead mouth is the lock; the old record is the only key that turns.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the role of teeth in establishing identity and the procedure of dental identification.
+* **Short Notes (5 Marks each):** (a) Antemortem and postmortem tooth loss; (b) Occupational and habit marks on teeth; (c) Problems in dental identification; (d) Identification of edentulous bodies.
+* **Brief Answers (2 Marks each):** (1) Socket healing at 14 days; (2) Copper line; (3) Hutchinson's teeth; (4) Effect of fire on teeth; (5) Denture marking.
+
+### Say It Word for Word
+* **Overbite (as printed):** "when there is protrusion of upper incisors resulting in overlap of lateral incisors the bite pattern is known as overbite and the reverse pattern is known as crossbite" *(TOM p1019)*
+
+
+#### 2. Why Teeth
+
+### Three Reasons *(TOM p1019)*
+1. **Resistant** to decomposition, heat, force; acrylic dentures resist acids too. Sheltered in the mouth.
+2. **Individual:** size, shape, position, spacing, restorations.
+3. **Antemortem records** and radiographs exist.
+
+**Record should show:** number and place of teeth present and lost; arrangement, irregularity, erosion, caries, fillings, bridges, crowns, dentures; shape of the edentulous arch.
+
+
+#### 3. Identifying Features
+
+### Five Features *(TOM p1019)*
+
+| Feature | Examples |
+| :--- | :--- |
+| **Faulty development** | Small, large, notched. **Hutchinson's teeth** of congenital syphilis: small, spaced, notched central incisors, narrow edge, **screwdriver** |
+| **Faulty alignment** | Spacing, overriding, overbite, crossbite |
+| **Stains** | **Pan, tobacco:** dark brown or black. **Cigarette:** back of incisors. **Fluorosis:** chalky white, yellow-brown |
+| **Gum signs** | **Copper green; mercury and lead blue-black** line (poisoning). **Phenytoin** hyperplasia: epilepsy |
+| **Local wear** | **Pipe:** incisors or angle. **Notch:** tailor, hairdresser, cobbler |
+| **Missing teeth** | See the socket |
+
+DMR adds upholsterers and shoemakers who hold nails or pins; tobacco stain *(DMR p970)*.
+
+
+#### 4. Reading the Socket
+
+### Time Since Tooth Loss *(TOM p1019)*
+
+| Time | Socket |
+| :--- | :--- |
+| **24 hours to 2 or 3 days** | Bleeding stops, **clot** |
+| **14 days** | Fibrous tissue replaces clot; rim smooth |
+| **5 to 6 months** | New bone fills it; **outline still seen on X-ray** |
+| **6 months to 1 year** | Remodeled; slight depression, **outline gone** |
+
+* **Antemortem loss by trauma** near death: thin bony plate fractured.
+* **Postmortem loss:** clean socket, **no clot**; in a skeleton the rim is **sharp and feathered**.
+* DMR: a socket may stay **unhealed up to 15 years**, lamina dura intact *(DMR p971)*.
+
+
+#### 5. Procedure
+
+### Six Steps *(TOM p1019-1020)*
+1. **Area:** mouth and surrounding scene, rubble.
+2. **Recovery:** begins at the site; save and label loose teeth, fix with adhesive cement.
+3. **Instruments:** explorer, mirror, forceps, autopsy scalpel, clamps, syringe, rubber gloves, polythene bags, gauze, light; examination form.
+4. **Examine:** **two persons**; recorder also sees the teeth; jaw removed if needed.
+5. **Chart:** missing, unerupted, supernumerary, restored, decayed, broken, malposed, crowded, spaced, odd shape; prosthesis.
+6. **Edentulous body:** denture fits the mouth; best if **marked** with name or code when made.
+
+**Dry jaws:** press loose teeth back so that the ligament space is not misread *(DMR p971)*.
+
+
+#### 6. Problems
+
+### Three Groups *(TOM p1020)*
+* **Material:** scorching, charring, crumbling; very high heat **calcines and shrinks** teeth; enamel separates; impact breaks jaws; parts not recovered.
+* **Errors** in examination and recording.
+* **Poor antemortem data:** charting errors, few details, records destroyed when a dentist retires.
+
+**Dental fragments:** low power microscope; serology from less than **1 cubic mm** of tooth, chiefly dentin antigen; radiograph if inside soft tissue *(DMR p971)*.
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **Handle burnt teeth with care:** they are very fragile *(TOM p1020)*.
+
+**Must-draw:** Four sockets in a row: clot, fibrous tissue, bone with outline, remodeled bone; apart from them a clean empty socket with sharp rim. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Antemortem versus Postmortem Tooth Loss (TOM p1019)
+
+| Point | Antemortem | Postmortem |
+| --- | --- | --- |
+| Clot | Present | Absent |
+| Rim | Smoothened | Sharp and feathered |
+| Bony plate | Fractured if trauma | Intact |
+
+
+##### Metal Lines on the Gum (TOM p1019)
+
+| Point | Copper | Mercury and lead |
+| --- | --- | --- |
+| Color | Green | Blue-black |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four sockets in a row: clot, fibrous tissue, bone with outline, remodeled bone; apart from them a clean empty socket with sharp rim.
+
+
+### High-Yield Viva Voce Pearls
+- Why are no two dentitions alike? (Answer: 32 teeth with 5 surfaces each, all varying [TOM p1019].)
+- Three bases of dental identification? (Answer: Resistance, individuality and antemortem records [TOM p1019].)
+- Shape of Hutchinson's incisors? (Answer: Notched and narrow at the edge, like a screwdriver [TOM p1019].)
+- Gum line in copper poisoning? (Answer: Green [TOM p1019].)
+- Gum line in lead or mercury poisoning? (Answer: Blue-black [TOM p1019].)
+- Drug sign suggesting epilepsy? (Answer: Phenytoin gum hyperplasia [TOM p1019].)
+- Occupation suggested by notched incisors? (Answer: Tailor, hairdresser or cobbler [TOM p1019].)
+- Sign of tooth loss after death? (Answer: Clean socket without clot [TOM p1019].)
+- Rim of such a socket in a skeleton? (Answer: Sharp and feathered [TOM p1019].)
+- What replaces the clot at 14 days? (Answer: Fibrous tissue [TOM p1019].)
+- When is the socket outline lost on X-ray? (Answer: 6 months to 1 year [TOM p1019].)
+- How many people examine? (Answer: Two, one examining and one recording [TOM p1020].)
+- How are loose teeth put back? (Answer: With adhesive cement [TOM p1020].)
+- Best way to identify a denture? (Answer: Name or code marked during manufacture [TOM p1020].)
+- Effect of very high temperature on teeth? (Answer: Calcination with shrinkage [TOM p1020].)
+
+
+---
+
+<a id='om_m48_mass_disaster'></a>
+## Mass Disaster: Radiographs, UV, Serology, DNA and Digital Autopsy
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Four techniques: radiography, UV light, serology, DNA (TOM p1020).
+- CAPMI compares records by computer (TOM p1020).
+- UV: semen gives bluish white fluorescence (TOM p1020).
+- RFLP cuts DNA; PCR works on a minute quantity (TOM p1021).
+- MSCT: whole body in about 60 seconds, non-destructive (DMR p972).
+
+> [!TIP]
+> **Clinical Pearl:** A panoramic film is the only regularly updated identity card in the mouth (DMR p971-972).
+
+> [!NOTE]
+> **Layman's Intuition — Sorting Lost Luggage:**
+> Labels first, then color and size, and last of all open the bag: record, serology, DNA.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the techniques of identification in a mass disaster.
+* **Short Notes (5 Marks each):** (a) DNA profiling; (b) CAPMI; (c) Ultraviolet light in forensic dentistry; (d) Digital autopsy; (e) Orthopantomogram in forensic odontology.
+* **Brief Answers (2 Marks each):** (1) RFLP and PCR; (2) Fluorescence of seminal stains; (3) Occupational signs on radiographs; (4) Two limits of MSCT; (5) Postmortem serology.
+
+### Say It Word for Word
+* **CAPMI:** "The CAPMI (computer-assisted postmortem identification) system compares dental record of victims of mass disaster and enables rapid identification of air crash, flood and explosion victims." *(TOM p1020)*
+
+
+#### 2. Radiographs
+
+### What They Show *(TOM p1020)*
+Take them for every suspicious or unrecognizable body: water, fire, acid, explosion. **A dental radiograph is among the most valuable evidence.**
+
+| Finding | Clue |
+| :--- | :--- |
+| **Age** | Root calcification, bones, costal cartilage, osteoarthritis |
+| **Occupation** | Silicosis, asbestosis; **radial artery calcified:** pneumatic drill; **ligamentum nuchae:** coal carrier, wrestler; **thigh hematoma:** football |
+| **Identity** | Ante- and postmortem films |
+| **Cause of death** | Fracture of skull, **hyoid**, cervical spine, ribs; foreign body in airway; heavy metals; tumor |
+
+### Panoramic Film *(DMR p971-972)*
+Whole jaws on one film; "truly reliable identification card". Advised for **armed forces abroad and airline staff**, along with the chest X-ray.
+
+
+#### 3. UV Light, Serology and DNA
+
+### UV *(TOM p1020)*
+Shows **tattoos and scars** on burned or decomposed skin, sorts mixed bones, **washed blood stains**; semen **bluish white**.
+
+### Serology *(TOM p1020)*
+Blood group narrows the search; antigens last in putrefied bodies and **bone marrow** of skeletons.
+
+### DNA *(TOM p1020-1021)*
+Blood or stored semen; compare with parents, children, siblings by single probe analysis.
+
+* **RFLP:** splits DNA into thousands of fragments.
+* **PCR:** works on **minute** amounts, dental DNA.
+
+
+#### 4. Digital Autopsy
+
+### Multislice CT *(DMR p972)*
+* Postmortem radiography 1989 (as printed); CT early 1970s; spiral CT gives volume data; **MSCT 1998**.
+* **Advantages:** rapid (**about 60 seconds** for the body), objective, **non-destructive**, more precise than standard autopsy; coronal, sagittal, oblique and **3D** views of bone and soft tissue; bullet path.
+* **Limitation:** no circulation, so **no contrast**: vessels, perfusion, bleeding sites and tissue differences are not shown.
+
+
+#### 5. Other Aids
+
+### Extra Tools *(DMR p971)*
+* **Dental alloy:** energy-dispersive X-ray microanalysis and scanning electron microscope show the country of origin.
+* **Rigor mortis:** inflated **balloon catheter** holds the film.
+* **Skeleton with teeth missing:** root shape rebuilt from the socket, then radiographed.
+* Tissue in fixative becomes more opaque.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Fractured hyoid** suggests strangulation *(extra; TOM p1020 lists it among causes of death)*.
+
+**Must-draw:** Four panels: panoramic film; UV lamp on a stain; gel ladder with matching bands; body passing through a CT ring. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### RFLP versus PCR (TOM p1021)
+
+| Point | RFLP | PCR |
+| --- | --- | --- |
+| Does | Splits DNA into fragments | Evaluates a minute amount |
+| Dental use | Needs more tissue (extra) | Dental DNA |
+
+
+##### Standard Autopsy versus MSCT (DMR p972)
+
+| Point | Standard | MSCT |
+| --- | --- | --- |
+| Body | Opened | Left intact |
+| Speed | Slow | Seconds |
+| Vessels and tissue | Seen directly | Poorly shown |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four panels: panoramic film; UV lamp on a stain; gel ladder with matching bands; body passing through a CT ring.
+
+
+### High-Yield Viva Voce Pearls
+- Four techniques in mass disaster? (Answer: Radiography, UV light, serology and DNA profiling [TOM p1020].)
+- Full form of CAPMI? (Answer: Computer-assisted postmortem identification [TOM p1020].)
+- Fluorescence of semen under UV? (Answer: Bluish white [TOM p1020].)
+- What else does UV show? (Answer: Tattoos, scars and washed blood stains [TOM p1020].)
+- Where do blood antigens persist in a skeleton? (Answer: Bone marrow [TOM p1020].)
+- Two methods of DNA profiling? (Answer: RFLP and PCR [TOM p1021].)
+- Which works on a minute amount? (Answer: PCR [TOM p1021].)
+- Radiographic sign of a pneumatic drill worker? (Answer: Calcified radial artery [TOM p1020].)
+- Sign of a coal carrier or wrestler? (Answer: Calcified ligamentum nuchae [TOM p1020].)
+- For whom are panoramic films advised in advance? (Answer: Armed forces abroad and airline staff [DMR p972].)
+- What is MSCT? (Answer: Multislice computed tomography [DMR p972].)
+- Scan time of a whole body? (Answer: About 60 seconds [DMR p972].)
+- Main limitation of MSCT? (Answer: No contrast because there is no circulation [DMR p972].)
+- How is a film held in rigor mortis? (Answer: Inflated balloon catheter [DMR p971].)
+- How is the origin of a dental alloy found? (Answer: Energy-dispersive X-ray microanalysis [DMR p971].)
+
+
+---
+
+<a id='om_m48_pm_radiography'></a>
+## Radiography of Postmortem Material
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Copy the antemortem view exactly (DMR p947, p952).
+- Take two films with different exposure if in doubt (DMR p947).
+- Low kVp for fetus and dry bone; 65 to 75 for a fresh skull (DMR p947).
+- Two meters gives true size (DMR p947).
+- In the field only an anteroposterior skull view (DMR p948).
+
+> [!TIP]
+> **Clinical Pearl:** The dead do not move, so exposure time is no problem: simply press the timer again (DMR p947).
+
+> [!NOTE]
+> **Layman's Intuition — Same Camera, Same Spot:**
+> Two photographs can be compared only when taken from the same place.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the radiographic techniques used on postmortem material.
+* **Short Notes (5 Marks each):** (a) Exposure factors in forensic radiography; (b) Radiography in the mortuary; (c) Oblique lateral view of a cadaver; (d) Auxiliary equipment.
+* **Brief Answers (2 Marks each):** (1) Exposure for a waterlogged skull; (2) Anode distance for true size; (3) Field view; (4) Occlusal angles; (5) Ideal oblique lateral angles.
+
+### Say It Word for Word
+* **Density of the X-ray beam:** "The density of the X-ray beam is measured in milliampere seconds (milliamperes x time)." *(DMR p947)*
+
+
+#### 2. Exposure Factors
+
+### What to Set *(DMR p947-948)*
+
+| Factor | Rule |
+| :--- | :--- |
+| **Density** | From burnt or fetal remains (very low) to waterlogged skull; **two films** if in doubt |
+| **Apparatus** | 45 to 50 kVp: intraoral only; variable kVp is ideal |
+| **Low kVp** | High contrast, little detail: **fetus, dry specimen** |
+| **High kVp** | More detail; **65 to 75 for a fresh skull** |
+| **mAs** | Time may be repeated: no movement |
+| **Distance** | **2 m: parallel beam, exact size** |
+| **Field** | Adjustable diaphragm cuts scatter |
+
+### Table 37.1A and B: Intraoral Views *(DMR p947)*
+
+| kVp | mAs | Bitewing, periapical: distance | D film | E film | Occlusal: distance | Time |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **50** | 7.5 | 10 cm | 0.5 s | 0.25 s | 20 | 1.0 s |
+| **60** | 10 | 20 cm | 0.6 s | 0.3 s | 30 | 1.0 s |
+| **70** | 10 | 20 cm | 0.3 s | 0.15 s | 30 | 0.5 s |
+| **80** | 15 | 40 cm | 1.0 s | 0.5 s | 40 | 0.75 s |
+
+### Table 37.1C: Maxillofacial Views *(DMR p947)*
+
+| View | kVp | Time | mAs |
+| :--- | :--- | :--- | :--- |
+| **PA, Townes: jaws** | 65 | 0.3 s | 30 |
+| **PA, Townes: whole skull** | 65 | 0.6 s | 60 |
+| **Lateral: jaws** | 55 | 0.3 s | 30 |
+| **Lateral: vault** | not printed | 0.6 s | 60 |
+| **Occipitomental** | 65 to 75 | 0.3 s | 30 |
+
+
+#### 3. Equipment
+
+### Eight Aids *(DMR p948)*
+Tape measure; **radiopaque measure**; clear plastic plate; foam wedge and skull rest; **sandbags, wax, cotton rolls**; plastic bags and gloves; **R and L letters**; small manual processor.
+
+
+#### 4. Where the Film Is Taken
+
+### Three Places *(DMR p948-950)*
+
+| Place | How |
+| :--- | :--- |
+| **Field** | Portable unit, **anteroposterior only**, 80 to 120 cm; cassette in plastic under the skull. Injury, bullet. Fragile body with soil: **low kVp**; set in concrete: **high kVp** |
+| **Mortuary** | Mobile unit. **Frozen: AP and lateral only.** AP beam parallel to the orbitomeatal line, down from the vertex. Lateral: raise the head on foam, beam parallel to the floor |
+| **Dental surgery** | Skull separated from the spine. Main problem is **to keep the object still**: foam, cotton rolls. Film held with a holder or **Spencer Wells forceps**. Write down the factors |
+
+
+#### 5. Views
+
+### Positions *(DMR p949-952)*
+
+| View | Set-up |
+| :--- | :--- |
+| **Upper occlusal** | Beam over the bridge of the nose, **60 degrees** down, 30 cm |
+| **Lower occlusal** | From below, **45 degrees** up; impossible if rigor fixes the chin down |
+| **Oblique lateral** | Best for the dentition: sides not superimposed. Separation **20 to 30 degrees**. Ideal: sagittal plane **10**, rotation **10 to 20**, beam **10** degrees; center on the opposite angle |
+| **PA** | Frontal sinus. Orbitomeatal line at 90 degrees; beam parallel; center below the occipital protuberance |
+| **AP** | Center over the bridge of the nose |
+| **Townes** | Beam **30 degrees** to the orbitomeatal line, 5 cm above nasion: **condylar neck** |
+| **Occipitomental** | Orbitomeatal line **45 degrees**, beam vertical, 5 cm above the occipital protuberance: **sinuses** |
+| **Lateral, facial bones** | Sagittal plane parallel to film; beam 90 degrees to the lower orbital margin |
+| **Lateral, vault** | Midway between glabella and occipital protuberance |
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **An angled film misleads:** all separation from the beam lengthens the image and may prevent identification *(DMR p951)*.
+
+**Must-draw:** Body on its back: tube angled down from the vertex for AP; tube horizontal with raised head and upright cassette for lateral. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Low versus High Kilovoltage (DMR p947)
+
+| Point | Low | High |
+| --- | --- | --- |
+| Contrast | High | Low |
+| Detail | Little | More |
+| For | Fetus, dry or burnt bone | Fresh skull, body in concrete |
+
+
+##### Field versus Mortuary (DMR p948)
+
+| Point | Field | Mortuary |
+| --- | --- | --- |
+| Unit | Portable | Mobile |
+| Views | AP | AP and lateral, more if not frozen |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Body on its back: tube angled down from the vertex for AP; tube horizontal with raised head and upright cassette for lateral.
+
+
+### High-Yield Viva Voce Pearls
+- First rule of postmortem radiography? (Answer: Reproduce the antemortem view exactly [DMR p952].)
+- What to do if density is doubtful? (Answer: Take two films with different exposures [DMR p947].)
+- Kilovoltage for a fetus? (Answer: Low [DMR p947].)
+- Kilovoltage for a fresh skull? (Answer: 65 to 75 kVp [DMR p947].)
+- Distance that gives true size? (Answer: 2 meters [DMR p947].)
+- Why is time not a problem? (Answer: The object does not move [DMR p947].)
+- Only view possible in the field? (Answer: Anteroposterior skull [DMR p948].)
+- Views possible in a frozen cadaver? (Answer: Anteroposterior and lateral [DMR p948].)
+- Beam angle for the upper occlusal view? (Answer: 60 degrees [DMR p949].)
+- Beam angle for the lower occlusal view? (Answer: 45 degrees [DMR p949].)
+- Best view for the dentition in general? (Answer: Oblique lateral [DMR p949].)
+- Angle of separation needed? (Answer: 20 to 30 degrees [DMR p950].)
+- What does the Townes view show? (Answer: Neck of the condyle [DMR p951].)
+- What does the occipitomental view show? (Answer: Maxillary and frontal sinuses [DMR p951].)
+- Which forceps hold the film? (Answer: Spencer Wells [DMR p950].)
+
+
+---
+
+<a id='om_m48_comparison'></a>
+## Comparison Radiography, Skull Landmarks and Reconstruction
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Frontal sinus is unique; no two are alike (DMR p952).
+- It appears in the second year and grows to 20 (DMR p952).
+- One root canal film may be enough for identification (DMR p953).
+- Restorations stay unchanged; silicate and calcium hydroxide may go (DMR p953).
+- Superimposition: the Ruxton case, 1935 (DMR p970).
+
+> [!TIP]
+> **Clinical Pearl:** Edentulous skull? Look at the frontal sinus (uniqueness DMR p952; application added).
+
+> [!NOTE]
+> **Layman's Intuition — Coastline on a Map:**
+> The edge of the frontal sinus is a coastline found in only one country.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe comparison radiography and the role of skull radiographs in identification.
+* **Short Notes (5 Marks each):** (a) Frontal sinus in identification; (b) Superimposition technique; (c) Facial reconstruction; (d) Sassouni's cephalometric identification.
+* **Brief Answers (2 Marks each):** (1) Growth of the frontal sinus; (2) Value of root canal fillings; (3) Restorations that disappear; (4) Ruxton case; (5) Four planes of Sassouni.
+
+### Say It Word for Word
+* **Comparison radiography:** "Antemortem radiographs of the deceased which may have been taken during routine dental treatment should be compared with that of postmortem radiograph taken at the time of investigations." *(DMR p952)*
+
+
+#### 2. Skull Landmarks
+
+### Who Showed What *(DMR p952)*
+
+| Author | Finding |
+| :--- | :--- |
+| **Schuller, 1921** | Frontal sinuses are useful for identification |
+| **Culbert and Law, 1927** | First case with frontal sinus and mastoid |
+| **Poole, 1931** | **No two frontal sinuses are alike** |
+| **Voluter, 1960** | Sphenoid, pituitary fossa, sinus, air cells: as unique as fingerprints |
+| **Bostrom, 1973** | Frontal sinus with sella turcica |
+| **Kullman, 1990** | **100 percent** success with frontal sinuses |
+
+**Frontal sinus:** appears in the 2nd year, grows until about 20, larger in males.
+
+### Sassouni *(DMR p952)*
+**PA film, 8 measures:** bigonal, bimaxillary, bizygomatic, maximum cranial and sinus breadth; mastoid to apex, incisor and total facial height.
+**Lateral film, 4 planes:** cranial base, palatal, occlusal, mandibular.
+
+
+#### 3. Comparing Dental Films
+
+### Useful and Not Useful *(DMR p952-953)*
+* Copy the antemortem projection **identically**. Sources: dentist, hospital skull films.
+* **Useful:** radiopaque restorations with complicated outlines; **roots**; **root canal filling** (one film may prove identity); amalgam pieces or a broken bur in bone; wiring; orthodontics *(p971)*; implants.
+* **Careful:** silicate dissolves; **calcium hydroxide lining** may be absorbed; roots resorb and teeth drift.
+* **Example:** Hitler: metal window crown on the upper left central incisor, special lower right bridge, bone loss at lower incisors (Sognnaes and Strom, 1973).
+
+### Systemic Disease as a Clue *(DMR p952)*
+Anodontia in ectodermal dysplasia; supernumerary teeth in cleidocranial dysostosis; disturbed eruption in pituitary disease, cretinism, rickets; eosinophilic granuloma; osteopetrosis, Paget's disease; fibrous dysplasia. They rarely prove identity but **exclude suspects** and lead to hospital records.
+
+
+#### 4. Superimposition and Reconstruction
+
+### From Photograph and Skull *(DMR p970-971)*
+* **Ruxton case, 1935:** Glaister and Brash laid photographs of the wife and maid over **skull radiographs at the same angle**.
+* **Furness, 1967:** photograph of face on photograph of skull: **23 points** matched.
+* **Furuhata and Yamamoto, 1967:** average tissue thickness at reference points.
+* **Whittaker and McDonald, 1989:** plaster skull, **wooden pegs** for tissue thickness, clay muscles, clay fill, skin. Outline is fair; hair and color cannot be known; accuracy not proved.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Frontal sinus is absent below 2 years** and may be absent in some adults *(first part DMR p952; second extra)*.
+
+**Must-draw:** Two frontal sinus outlines side by side, matched by dotted lines; below them two periapical films with the same root filling. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Superimposition versus Reconstruction (DMR p970-971)
+
+| Point | Superimposition | Reconstruction |
+| --- | --- | --- |
+| Needs | Photograph of a suspected person | Skull only |
+| Method | Skull over photograph | Pegs and clay |
+
+
+##### Lasting versus Vanishing Dental Work (DMR p953)
+
+| Point | Lasting | Vanishing |
+| --- | --- | --- |
+| Examples | Amalgam, crown, root filling | Silicate, calcium hydroxide lining |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two frontal sinus outlines side by side, matched by dotted lines; below them two periapical films with the same root filling.
+
+
+### High-Yield Viva Voce Pearls
+- Most individual landmark on a skull film? (Answer: Frontal sinus [DMR p952].)
+- When does the frontal sinus appear? (Answer: Second year of life [DMR p952].)
+- Until when does it grow? (Answer: About 20 years [DMR p952].)
+- In which sex is it larger? (Answer: Male [DMR p952].)
+- Who claimed the sella area is as unique as fingerprints? (Answer: Voluter, 1960 [DMR p952].)
+- Four planes of Sassouni? (Answer: Cranial base, palatal, occlusal and mandibular [DMR p952].)
+- Which single film may prove identity? (Answer: One showing a root canal filling [DMR p953].)
+- Which restoration dissolves in saliva? (Answer: Silicate cement [DMR p953].)
+- Which lining may disappear? (Answer: Calcium hydroxide [DMR p953].)
+- Which leader was identified from dental films? (Answer: Adolf Hitler [DMR p953].)
+- Case that introduced superimposition? (Answer: Ruxton murders, 1935 [DMR p970].)
+- How many points matched in Furness's case? (Answer: 23 [DMR p970].)
+- What do the wooden pegs represent? (Answer: Soft tissue thickness [DMR p971].)
+- What cannot be reconstructed? (Answer: Hair contour and color [DMR p971].)
+- Disease suggested by many supernumerary teeth? (Answer: Cleidocranial dysostosis [DMR p952].)
+
+
+---
+
+<a id='om_m48_implants'></a>
+## Dental Implants on Forensic Radiographs
+**Category:** Oral Medicine: Miscellaneous | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- A fixture's image changes with rotation (DMR p972-978).
+- Branemark standard: 12 threads per 10 mm, apical perforation (DMR p972).
+- Self tapping: 11 threads, two perforations, no cuts (DMR p973).
+- Bonefit hollow screw: 9 holes in 3 levels (DMR p975).
+- Astra: 3 cuts, no holes. IMZ: no threads, 4 slits (DMR p976-977).
+
+> [!TIP]
+> **Clinical Pearl:** Count threads, holes and cuts: that is the fingerprint of an implant (DMR p972-978).
+
+> [!NOTE]
+> **Layman's Intuition — Screw Shop:**
+> Know the screw by its thread, slots and holes.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Identification of dental implants on radiographs; (b) Branemark fixture on radiographs; (c) IMZ and Astra fixtures.
+* **Long Essay (15 Marks):** Describe the radiographic features used to identify dental implants.
+* **Brief Answers (2 Marks each):** (1) Threads in a Branemark standard fixture; (2) Fixture without threads; (3) Fixture with nine holes; (4) Peripheral burnout; (5) Fixture with three cuts.
+
+### Say It Word for Word
+* **Why implants matter:** "The number of patients being treated with dental implants is increasing, thus the precise recognition of implants on radiographs is of increasing importance in victim identification." *(DMR p972)*
+
+
+#### 2. Fixtures Compared
+
+### Eleven Fixtures *(DMR p972-978)*
+
+| Fixture | Threads | Holes or cuts | On the film |
+| :--- | :--- | :--- | :--- |
+| **Branemark standard** | Fine, **12 per 10 mm**; end 1 mm above the bottom | 1 round perforation, **4 vertical cuts** | Dot at 0 degrees, **two dots at 45**, band when parallel; false **conical** apex |
+| **Branemark self tapping** | **11 per 10 mm**; plain 1.5 mm end | 2 long perforations at right angles, **no cuts** | Sharp lucency at 0; cylinder at 45 degrees; repeats |
+| **Screw vent** | Yes | 2 long perforations, 2 diagonal cuts | Conical when the cuts lie laterally |
+| **Swede vent** | As Branemark standard | As standard | Identical |
+| **Micro vent** | Flutes; **2 threads at the apex**; hydroxyapatite coat, coarse | 1 round perforation, 2 vertical grooves | Irregular apex at 90 degrees |
+| **Bonefit hollow screw** | Coarse | **9 round holes, 3 levels**, apical two thirds | Mirror image after 60 degrees; holes in a line at 30 |
+| **Bonefit hollow cylinder** | **None** | Same 9 holes | Lateral indentations |
+| **Bonefit solid screw** | Coarse, 5 and 6 units in 13 mm | None | Symmetric |
+| **Astra** | Fine | **3 cuts at 120 degrees**, no holes | Slightly conical, one side blurred |
+| **IMZ, titanium** | **None**; round closed base | **4 long slits** | Central lucency, waist at 0; plain at 45 |
+| **IMZ, hydroxyapatite** | None | Same, wider, irregular | Longer internal canal |
+
+
+#### 3. Principles
+
+### Reading the Image *(DMR p973, p978)*
+* **Burnout:** where cuts lie at the edge, metal is thinner, and the apex looks conical when it is not.
+* Perforation at right angles to the film: **dot**; at 45 degrees: **two dots**; parallel: **band**.
+* The book considers only **rotation**; tilt gives still more images.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Implants survive fire** better than teeth *(extra)*: record the brand in every chart.
+
+**Must-draw:** Six fixtures side by side: dot, cross slots, nine holes, coarse thread, three cuts, smooth cylinder with slits. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Branemark Standard versus Self Tapping (DMR p972-973)
+
+| Point | Standard | Self tapping |
+| --- | --- | --- |
+| Threads in 10 mm | 12 | 11 |
+| Perforations | One, round | Two, elongated |
+| Cuts | Four | None |
+
+
+##### Astra versus IMZ (DMR p976-977)
+
+| Point | Astra | IMZ |
+| --- | --- | --- |
+| Thread | Fine | None |
+| Apex | Three cuts | Four slits |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Six fixtures side by side: dot, cross slots, nine holes, coarse thread, three cuts, smooth cylinder with slits.
+
+
+### High-Yield Viva Voce Pearls
+- Threads in a 10 mm Branemark standard fixture? (Answer: 12 [DMR p972].)
+- Threads in the self tapping type? (Answer: 11 [DMR p973].)
+- Cuts in the standard fixture? (Answer: Four vertical [DMR p973].)
+- Image of the perforation at 45 degrees? (Answer: Two radiolucent dots [DMR p972-973].)
+- Which fixture looks identical to Branemark standard? (Answer: Swede vent [DMR p975].)
+- Which fixture has nine holes? (Answer: Bonefit hollow screw [DMR p975].)
+- How are the nine holes arranged? (Answer: Three levels of three [DMR p975].)
+- Which fixture has three cuts at 120 degrees? (Answer: Astra [DMR p976].)
+- Which fixture has no threads and four slits? (Answer: IMZ [DMR p977].)
+- Coating of the micro vent fixture? (Answer: Hydroxyapatite [DMR p975].)
+- Why does a fixture look conical? (Answer: Peripheral burnout from the cuts [DMR p973].)
+- Which fixture is symmetric at every rotation? (Answer: Bonefit solid screw [DMR p976].)
+- What is not considered in these descriptions? (Answer: Tilt of the fixture to the beam or film [DMR p978].)
+
+
+---
+
+<a id='om_m48_age_young'></a>
+## Age Estimation: Types of Age and the First Two Decades
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 22 min read
+
+### High-Yield Key Points
+- Tooth formation is a better guide than emergence (DMR p954).
+- Schour and Massler: atlas; Moorrees: 14 stages (DMR p955).
+- Nolla: add the stages and read the table (DMR p956).
+- Demirjian: 7 left lower teeth, 8 stages A to H, score out of 100 (DMR p961-963).
+- Third molar: roots formed at 18, apex closed at 19 (DMR p956).
+
+> [!TIP]
+> **Clinical Pearl:** Girls are ahead: up to 11 months for the lower canine (DMR p955).
+
+> [!NOTE]
+> **Layman's Intuition — House Under Construction:**
+> Count which floor is finished to know how long the builders have worked.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe age estimation from teeth in the first two decades of life.
+* **Short Notes (5 Marks each):** (a) Nolla's method; (b) Demirjian's method; (c) Schour and Massler chart; (d) Third molar in age estimation; (e) Types of age.
+* **Brief Answers (2 Marks each):** (1) Chronologic age; (2) Calcification age; (3) Stages of Moorrees; (4) Two drawbacks of Demirjian's method; (5) Thomson's rule.
+
+### Say It Word for Word
+* **Calcification age:** "The stage sequence of tooth development from the first appearance of cusps to root apical closure." *(DMR p954)*
+* **Eruption age:** "The progressive emergence of the tooth from its alveolus into functional occlusion." *(DMR p954)*
+* **Chronologic age:** "This is the time from birth to death." *(DMR p954)*
+
+
+#### 2. Types of Age
+
+### Four Ages *(DMR p954)*
+* **Chronologic:** by calendar; the one wanted.
+* **Physiologic** (biologic, developmental): growth, such as **apical closure**.
+* **Pathologic:** wear; joint arthritis, attrition, root transparency.
+* **Dental:** calcification or eruption age. Formation is **better**: less influenced by environment.
+
+**Other indicators:** bone, secondary sexual characters, height or weight.
+
+**TOM methods** *(TOM p1021)*: visual (eruption, attrition); radiographic; histological, more accurate; physical and chemical (ions). Age also decides whether an offender is a **juvenile**.
+
+**In court** *(DMR p953)*: choose the right survey, same type of film, know the law. **Thomson, 1836:** third molar (first permanent molar today) not through means the culprit is not past 7.
+
+
+#### 3. What Can Be Studied
+
+### Signs *(DMR p954)*
+Tooth germ; first mineral; completion; enamel and neonatal line; emergence; root completion; root resorption; attrition; secondary dentin; cementum; root translucency; recession; discoloration; chemistry; disease.
+
+**First 6 months:** no teeth seen: **radiograph** or section *(p955)*. Histology serves from **7 weeks in the uterus to 3 years** *(p955)*.
+
+
+#### 4. Charts and Surveys
+
+### Who Did What *(DMR p955-961)*
+
+| Author | Method |
+| :--- | :--- |
+| **Kronfeld, 1933** | Yearly stages; sexes not separated |
+| **Schour and Massler, 1941** | **Atlas** from jaw sections, life size, updated by the American Dental Association; shows resorption |
+| **Moorrees, Fanning and Hunt, 1963** | **14 stages**; mean and 2 SD; from 6 months; third molar included. Crown stages vary less than root |
+| **Nolla, 1960** | Yearly films of American children; sum of stages |
+| **Demirjian, 1973** | 8 stages, score 0 to 100; most highly developed |
+| **Gleiser and Hunt, 1953** | First molar: **female age = 0.95 x male age** |
+| **Kraus, 1959** | 95 fetuses |
+| **Stack, 1960** | **Weight** of developing teeth |
+| **Boyde, 1963** | Count **enamel increments** from the neonatal line: days |
+| **Moore** | Pulp to tooth diameter **0.333 young, 0.125 old** |
+| **Shirolkar, 1984** | Third molar, oblique lateral film: **96 percent** accurate, 16 to 20 years, Indians |
+
+**14 stages:** initial cusp, coalescence, cusp outline, crown half, three quarters, complete; root initial (cleft in molars), quarter, half, three quarters, complete; apex half, closed *(p958)*. Teeth emerge at **root three quarters**; observers differ in 27 percent, by one stage *(p960)*.
+
+
+#### 5. Nolla
+
+### Nine Stages Listed *(DMR p956)*
+No crypt; crypt; initial calcification; one third crown; two thirds crown; crown almost complete; one third root; root complete; apex closed.
+
+**Method:** score every tooth of the two quadrants, **add**, read the age.
+
+### Seven Teeth, Without Third Molar *(DMR p959-960)*
+
+| Age | Girls lower | Girls upper | Girls sum | Boys lower | Boys upper | Boys sum |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **3** | 24.6 | 22.2 | 46.8 | 22.3 | 18.9 | 41.2 |
+| **4** | 32.7 | 29.6 | 62.3 | 30.3 | 26.1 | 56.4 |
+| **5** | 40.1 | 37.9 | 78.0 | 37.1 | 33.1 | 70.2 |
+| **6** | 46.6 | 43.4 | 90.0 | 43.0 | 39.6 | 82.6 |
+| **7** | 52.4 | 49.5 | 101.9 | 48.7 | 45.5 | 94.2 |
+| **8** | 57.4 | 54.9 | 112.3 | 53.7 | 50.8 | 104.5 |
+| **9** | 58.4 | 59.6 | 118.0 | 57.9 | 55.5 | 113.3 |
+| **10** | 64.3 | 63.4 | 127.7 | 61.5 | 59.5 | 121.0 |
+| **11** | 66.3 | 64.0 | 130.3 | 64.0 | 62.6 | 126.6 |
+| **12** | 67.9 | 67.8 | 135.7 | 66.3 | 65.3 | 131.6 |
+| **13** | 68.9 | 69.2 | 138.1 | 67.8 | 67.3 | 135.1 |
+| **14** | 69.4 | 69.7 | 139.1 | 69.0 | 68.5 | 137.5 |
+| **15** | 69.8 | 69.8 | 139.6 | 69.7 | 69.3 | 139.0 |
+| **16, 17** | 70.0 | 70.0 | 140.0 | 70.0 | 70.0 | 140.0 |
+
+### Eight Teeth, With Third Molar *(DMR p959-960)*
+
+| Age | Girls lower | Girls upper | Girls sum | Boys lower | Boys upper | Boys sum |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **7** | 54.2 | 49.5 | 103.7 | 49.5 | 45.5 | 95.0 |
+| **8** | 59.5 | 57.0 | 116.5 | 55.1 | 51.8 | 106.9 |
+| **9** | 66.7 | 62.0 | 122.7 | 59.7 | 57.3 | 117.0 |
+| **10** | 67.5 | 66.6 | 134.1 | 63.5 | 61.8 | 125.3 |
+| **11** | 70.0 | 68.3 | 138.3 | 66.7 | 65.6 | 132.3 |
+| **12** | 72.6 | 73.2 | 145.7 | 69.8 | 69.3 | 139.1 |
+| **13** | 74.7 | 75.4 | 150.1 | 72.3 | 72.2 | 144.5 |
+| **14** | 75.9 | 76.5 | 152.4 | 74.3 | 74.4 | 148.7 |
+| **15** | 76.7 | 77.1 | 153.8 | 75.9 | 75.9 | 151.8 |
+| **16** | 77.5 | 78.0 | 155.5 | 77.3 | 77.7 | 155.0 |
+| **17** | 78.0 | 78.7 | 156.7 | 77.6 | 78.0 | 155.6 |
+
+
+#### 6. Demirjian
+
+### Steps *(DMR p961-963)*
+1. Films of **7 lower teeth of one side** (I1 to M2): periapicals, oblique laterals with occlusals, or panoramic. Replace a missing tooth from the other side; first molar by central incisor. A 4-tooth version exists (1976).
+2. Give each a **stage A to H** (0 if none).
+3. Change stages to numbers; **add: maturity score**.
+4. Read the median age on the graph for boys or girls; note other percentiles.
+
+| Stage | Look for *(p963)* |
+| :--- | :--- |
+| **A** | Calcified cones, not joined |
+| **B** | Cusps joined, occlusal outline |
+| **C** | Occlusal enamel complete, dentin starts, pulp roof curved |
+| **D** | **Crown complete** to the cementoenamel junction; pulp horns like an umbrella top, trapezoid in molars; root spicule |
+| **E** | Root **shorter** than crown; pulp walls straight; bifurcation starts |
+| **F** | Root **equal or longer**; pulp an isosceles triangle; funnel apex |
+| **G** | Canal walls **parallel**, apex partly open |
+| **H** | **Apex closed**, even ligament space |
+
+### Table 37.9: Scores *(DMR p964)*
+
+| Tooth | 0 | A | B | C | D | E | F | G | H |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Boys M2** | 0.0 | 1.7 | 3.1 | 5.4 | 8.6 | 11.4 | 12.4 | 12.8 | 13.6 |
+| **Boys M1** | | | | 0.0 | 5.3 | 7.5 | 10.3 | 13.9 | 16.8 |
+| **Boys PM2** | 0.0 | 1.5 | 2.7 | 5.2 | 8.0 | 10.8 | 12.0 | 12.5 | 13.2 |
+| **Boys PM1** | | 0.0 | 4.0 | 6.3 | 9.4 | 13.2 | 14.9 | 15.5 | 16.1 |
+| **Boys C** | | | | 0.0 | 4.0 | 7.8 | 10.1 | 11.4 | 12.0 |
+| **Boys I2** | | | | 0.0 | 2.8 | 5.4 | 7.7 | 10.5 | 13.2 |
+| **Boys I1** | | | | 0.0 | 4.3 | 6.3 | 8.2 | 11.2 | 15.1 |
+| **Girls M2** | 0.0 | 1.8 | 3.1 | 5.4 | 9.0 | 11.7 | 12.8 | 13.2 | 13.8 |
+| **Girls M1** | | | | 0.0 | 3.5 | 5.6 | 8.4 | 12.5 | 15.4 |
+| **Girls PM2** | 0.0 | 1.7 | 2.9 | 5.4 | 8.6 | 11.1 | 12.3 | 12.8 | 13.3 |
+| **Girls PM1** | | 0.0 | 3.1 | 5.2 | 8.8 | 12.6 | 14.3 | 14.9 | 15.5 |
+| **Girls C** | | | | 0.0 | 3.7 | 7.3 | 10.0 | 11.8 | 12.5 |
+| **Girls I2** | | | | 0.0 | 2.8 | 5.3 | 8.1 | 11.2 | 13.8 |
+| **Girls I1** | | | | 0.0 | 4.4 | 6.3 | 8.5 | 12.0 | 15.8 |
+
+**Drawbacks:** needs the **mandible**, which is often lost; **no third molar**; wrong in endocrine disease; observers differ in 20 to 25 percent, by one stage *(p962-963)*.
+
+
+#### 7. Second Molar in Three Studies
+
+### Table 37.7: Mean Age (SD) at Each Moorrees Stage *(DMR p961)*
+
+| Stage | Anderson male | Anderson female | Moorrees male | Moorrees female | Ciapparelli male | Ciapparelli female |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **1** | 3.8 (0.4) | 3.7 (0.4) | 3.6 (0.5) | 3.4 (0.3) | | |
+| **2** | 4.2 (0.5) | 4.2 (0.5) | 3.9 (0.4) | 3.5 (0.5) | | |
+| **3** | 4.8 (0.5) | 4.6 (0.5) | 4.7 (0.7) | 4.2 (0.4) | | |
+| **4** | 5.3 (0.6) | 5.1 (0.6) | 5.1 (0.5) | 4.8 (0.5) | 6.1 (0.4) | 5.8 (0.1) |
+| **5** | 5.9 (0.7) | 5.6 (0.6) | 5.6 (0.6) | 5.3 (0.6) | 7.2 (0.5) | 6.5 (0.4) |
+| **6** | 6.7 (0.8) | 6.3 (0.7) | 6.4 (0.7) | 6.3 (0.7) | 7.4 (0.9) | 6.8 (0.6) |
+| **7** | 7.6 (0.8) | 7.1 (0.7) | 7.1 (0.6) | 7.0 (0.8) | 8.3 (1.7) | 7.9 (0.6) |
+| **8** | 8.5 (0.9) | 8.1 (0.8) | 7.8 (0.8) | 7.8 (0.9) | 9.1 (0.9) | 8.7 (0.5) |
+| **9** | 9.5 (0.9) | 9.0 (0.8) | 9.1 (1.0) | 9.0 (1.0) | 9.7 (0.9) | 9.4 (1.2) |
+| **10** | 10.6 (1.0) | 10.0 (0.9) | 9.9 (1.1) | 9.8 (1.0) | 10.4 (1.6) | 9.9 (1.4) |
+| **11** | 11.5 (1.1) | 11.0 (0.9) | 10.6 (1.3) | 10.4 (1.2) | 11.7 (1.0) | 11.6 (0.7) |
+| **12** | 12.4 (1.2) | 11.8 (1.0) | 11.3 (1.1) | 11.0 (1.3) | 12.0 (1.1) | 11.9 (1.7) |
+| **13** | 13.4 (1.3) | 12.6 (1.1) | 12.1 (1.3) | 12.2 (1.1) | 13.9 (1.1) | 13.8 (1.3) |
+| **14** | 14.6 (1.3) | 13.6 (1.3) | 14.4 (1.3) | 14.1 (1.5) | 15.6 (1.0) | 14.9 (0.9) |
+
+
+#### 8. Viva Pearls & Must-Draw
+
+* **Eighteen years:** third molar roots are formed though the apex may be open; at 19 it is closed in most *(DMR p956)*.
+
+**Must-draw:** Eight molars in a row, stages A to H: cones, joined cusps, half crown, full crown, short root, long root, parallel canals, closed apex. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Nolla versus Demirjian (DMR p956, p961-963)
+
+| Point | Nolla | Demirjian |
+| --- | --- | --- |
+| Teeth | Upper and lower, one side | Seven lower |
+| Stages | Up to 10 per tooth | Eight, A to H |
+| Third molar | Can be included | Not included |
+
+
+##### Calcification versus Eruption Age (DMR p954)
+
+| Point | Calcification | Eruption |
+| --- | --- | --- |
+| Seen on | Radiograph | Mouth |
+| Affected by environment | Little | Much |
+
+
+##### Third Molar at 18 and 19 (DMR p956)
+
+| Point | 18 years | 19 years |
+| --- | --- | --- |
+| Roots | Formed | Formed |
+| Apex | May be open | Closed in most |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Eight molars in a row, stages A to H: cones, joined cusps, half crown, full crown, short root, long root, parallel canals, closed apex.
+
+
+### High-Yield Viva Voce Pearls
+- Which age is wanted in court? (Answer: Chronologic age [DMR p954].)
+- What is physiologic age? (Answer: Age judged from growth and development [DMR p954].)
+- What is pathologic age? (Answer: Age judged from wear and disease of tissues [DMR p954].)
+- Better guide, formation or eruption? (Answer: Tooth formation [DMR p954].)
+- Who drew the life-size atlas? (Answer: Schour and Massler, 1941 [DMR p955].)
+- How many stages did Moorrees describe? (Answer: 14 [DMR p955].)
+- At what stage do teeth emerge? (Answer: Root three quarters formed [DMR p955].)
+- Tooth with the greatest sex difference? (Answer: Mandibular canine [DMR p955].)
+- Which are more constant, crown or root stages? (Answer: Crown stages [DMR p955].)
+- How does Nolla's method give the age? (Answer: Stages of the teeth are added and compared with a table [DMR p956].)
+- Nolla's total for 14 teeth when complete? (Answer: 140 [DMR p959].)
+- How many teeth and stages in Demirjian's method? (Answer: Seven teeth, eight stages [DMR p961-962].)
+- What is complete at stage D? (Answer: The crown, to the cementoenamel junction [DMR p963].)
+- What marks stage H? (Answer: Closed apex with even ligament space [DMR p963].)
+- Two drawbacks of Demirjian's method? (Answer: Needs the mandible and leaves out the third molar [DMR p963].)
+- Age when the third molar apex closes in most? (Answer: 19 years [DMR p956].)
+- Formula of Gleiser and Hunt? (Answer: Female age is 0.95 times male age [DMR p956].)
+- What did Boyde count? (Answer: Enamel increments from the neonatal line [DMR p956, p960].)
+
+
+---
+
+<a id='om_m48_age_adult'></a>
+## Age Estimation After the First Two Decades
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Gustafson: attrition, secondary dentin, periodontosis, cementum, translucency, resorption (DMR p965).
+- Error of Gustafson's method: 3.6 years either way (DMR p965).
+- Cementum grows 0.030 mm in ten years (DMR p966).
+- Mandibular angle: 110 degrees in adults, about 140 in old age (DMR p960).
+- Pulp narrows and crest falls with age (DMR p966).
+
+> [!TIP]
+> **Clinical Pearl:** Remember SCRAPT for Gustafson's six changes (aid added; list DMR p965).
+
+> [!NOTE]
+> **Layman's Intuition — Old Shoe:**
+> A finished shoe tells its age only by its wear.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe age estimation from teeth and jaws in adults.
+* **Short Notes (5 Marks each):** (a) Gustafson's method; (b) Cementum annulation; (c) Age changes in the mandible; (d) Harvold's values.
+* **Brief Answers (2 Marks each):** (1) Six criteria of Gustafson; (2) Standard error; (3) Modified Gustafson formula; (4) Mental foramen in old age; (5) Rate of cementum growth.
+
+### Say It Word for Word
+* **Why age is harder after 20:** "Once the development of crown and roots is completed and the teeth are in functional occlusion, age determination using dental findings becomes difficult." *(DMR p963)*
+
+
+#### 2. Gustafson
+
+### Six Changes, 1950 *(DMR p963-966)*
+
+| Letter | Change |
+| :--- | :--- |
+| **A** | Attrition |
+| **S** | Secondary dentin |
+| **P** | Periodontosis: attachment moves apically |
+| **C** | Cementum apposition |
+| **T** | Apical translucency |
+| **R** | Root resorption (the figure says apical closure) |
+
+* Section of a tooth; score each change (**0 to 3** in the figure). **Sum = A + S + P + C + T + R**, plotted against known age.
+* **Standard error 3.6 years.**
+* **Modified:** (A + D + T + CE) divided by 4, measured with a micrometer; D is secondary dentin, CE cementum.
+
+Useful after about **24 years** *(p963)*.
+
+
+#### 3. Cementum and Pulp
+
+### Other Dental Signs *(DMR p966)*
+* **Cementum annulation:** layers added all life, **0.030 mm in 10 years**. Age = usual **eruption age + number of lines** (Scott, 1982).
+* **Pulp chamber** height and width of the first molar on bitewings follow age (Prapanpoch, 1992).
+* **Morse, 1994:** 13 radiographic parameters; the statistical model is slightly better in older people under ideal conditions, the clinical model in a real disaster.
+
+### Table 37.11: Mean Values *(DMR p966)*
+
+| Group | RCL | CW | RCL-2 | CW-2 | AC | PP | At | RW | RC | RCF | TM | MT | Re |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **17 to 29** | 18.0 | 1.1 | 18.9 | 1.4 | 0.9 | 1.8 | 0.5 | 0.3 | 0.0 | 0.1 | 2.8 | 3.8 | 3.9 |
+| **30 to 39** | 16.2 | 0.8 | 17.7 | 1.1 | 1.6 | 3.1 | 0.8 | 0.8 | 0.2 | 1.1 | 1.5 | 4.2 | 13.1 |
+| **40 to 49** | 15.5 | 0.6 | 17.0 | 0.9 | 1.8 | 3.1 | 1.2 | 1.1 | 0.4 | 1.2 | 1.0 | 5.3 | 12.9 |
+| **50 to 59** | 14.2 | 0.4 | 15.6 | 0.6 | 2.3 | 3.7 | 1.7 | 1.5 | 0.9 | 1.9 | 0.8 | 8.0 | 12.9 |
+| **60 to 69** | 12.0 | 0.3 | 13.6 | 0.4 | 2.5 | 4.2 | 1.9 | 1.7 | 1.1 | 2.3 | 0.8 | 7.5 | 13.9 |
+| **70 to 79** | 10.4 | 0.2 | 11.6 | 0.3 | 2.8 | 4.3 | 1.9 | 2.0 | 2.4 | 3.8 | 0.5 | 8.9 | 12.6 |
+| **Mean** | 14.4 | 0.6 | 15.7 | 0.8 | 2.0 | 3.4 | 1.3 | 1.2 | 0.8 | 1.7 | 1.5 | 6.3 | 11.6 |
+
+RCL, CW: root canal length, cervical width of the lower incisor (2: other tooth); AC alveolar crest; PP pocket bone level; At attrition; RW restoration wear; RC root caries; RCF root fillings; TM third molars; MT missing teeth; Re restorations.
+
+
+#### 4. The Mandible
+
+### Table 37.6 *(DMR p960)*
+
+| Age | Mandible |
+| :--- | :--- |
+| **Birth** | Two halves, fibrous symphysis; canal at the **lower border**; mental foramen below the first deciduous molar; **obtuse** angle |
+| **1 to 3 years** | Halves join; body lengthens; foramen takes its adult position |
+| **Adult** | Foramen **midway**; canal parallel to the mylohyoid line; angle about **110 degrees** |
+| **Old age** | Teeth lost, alveolus resorbed; canal and foramen near the **upper border**; angle about **140 degrees** |
+
+**Right side** gives better values in right-handed people, who brush harder there (reason as printed) *(p965-966)*.
+
+
+#### 5. Formulas and Cephalometry
+
+### Nair Hospital Equations, 25 to 45 Years *(DMR p967)*
+* **Male** = 8.442 + 2.562 CSS + 3.514 CBFS + 8.687 MRD2 + 0.436 MRA - 0.263 MLA
+* **Female** = 22.673 + 2.074 CSS + 0 CBFS + 9.550 MRD2 + 0.273 MRA - 0.242 MLA
+
+CSS combined skin score; CBFS combined bone fusion score; MRA, MLA right and left mandibular angle; MRD2 least distance from the right canal to the lower border. Fit **88 percent**; 22 of 32 (69 percent) matched.
+
+### Harvold's Values in mm: Mean (SD) *(DMR p967)*
+
+| Age | Maxilla male | Maxilla female | Mandible male | Mandible female | Lower face male | Lower face female |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **6** | 82 (3.2) | 80 (3.0) | 99 (3.9) | 97 (3.6) | 59 (3.6) | 57 (3.2) |
+| **9** | 87 (3.4) | 85 (3.4) | 107 (4.4) | 105 (3.9) | 62 (4.3) | 60 (3.6) |
+| **12** | 92 (3.7) | 90 (4.1) | 114 (4.9) | 113 (5.2) | 64 (4.6) | 62 (4.4) |
+| **14** | 96 (4.5) | 92 (3.7) | 121 (6.1) | 117 (3.6) | 68 (5.2) | 64 (4.4) |
+| **16** | 100 (4.2) | 93 (3.5) | 127 (5.3) | 119 (4.4) | 71 (5.7) | 65 (4.2) |
+
+**Lengths** from the temporomandibular joint: maxilla to the anterior nasal spine, mandible to prognathion; lower face, spine to menton.
+
+**Skeletal age:** hand-wrist film, ossification of long bones, fusion of epiphyses *(DMR p968)*.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Translucency** starts at the apex and moves up *(figure DMR p966)*; many books call it the best single sign *(extra)*.
+
+**Must-draw:** Two teeth in section, young and old, with letters A S P C T R at the changed places; below, mandible at birth, adult and old. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Mandible in Adult and Old Age (DMR p960)
+
+| Point | Adult | Old age |
+| --- | --- | --- |
+| Angle | 110 degrees | 140 degrees |
+| Mental foramen | Midway | Near the upper border |
+| Alveolus | Full | Resorbed |
+
+
+##### Gustafson versus Modified Gustafson (DMR p965)
+
+| Point | Gustafson | Modified |
+| --- | --- | --- |
+| Criteria | Six | Four |
+| Formula | Sum of points | Sum of indices divided by 4 |
+
+
+##### Young versus Old Pulp (DMR p956, p966)
+
+| Point | Young | Old |
+| --- | --- | --- |
+| Pulp to tooth ratio | 0.333 | 0.125 |
+| Canal | Long, wide | Short, narrow |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two teeth in section, young and old, with letters A S P C T R at the changed places; below, mandible at birth, adult and old.
+
+
+### High-Yield Viva Voce Pearls
+- Six changes of Gustafson? (Answer: Attrition, secondary dentin, periodontosis, cementum, translucency and root resorption [DMR p965].)
+- Standard error of the method? (Answer: 3.6 years [DMR p965].)
+- Modified Gustafson formula? (Answer: Attrition, dentin, translucency and cementum indices divided by 4 [DMR p965].)
+- How fast does cementum grow? (Answer: 0.030 mm in ten years [DMR p966].)
+- How is age found from cementum lines? (Answer: Eruption age plus the number of lines [DMR p966].)
+- Mandibular angle in an adult? (Answer: About 110 degrees [DMR p960].)
+- Mandibular angle in old age? (Answer: About 140 degrees [DMR p960].)
+- Mental foramen in the adult? (Answer: Midway between the borders [DMR p960].)
+- Mental foramen in old age? (Answer: Near the upper border [DMR p960].)
+- Mental foramen at birth? (Answer: Below the first deciduous molar [DMR p960].)
+- Pulp to tooth ratio in the old? (Answer: 0.125 [DMR p956].)
+- Which side of the mandible is better for age? (Answer: Right [DMR p965].)
+- Accuracy of the Nair Hospital formula? (Answer: 88 percent [DMR p967].)
+- Three measures of Harvold? (Answer: Maxillary length, mandibular length and lower face height [DMR p967].)
+- Three ways to judge skeletal age? (Answer: Hand-wrist film, long bone ossification and epiphyseal fusion [DMR p968].)
+
+
+---
+
+<a id='om_m48_sex_race'></a>
+## Sex and Race Determination
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Complete skeleton 98, skull 90, long bones 80 percent (DMR p969).
+- Mandibular canine width alone: 74.3 percent (DMR p969).
+- Barr body: female. F body: male (DMR p969-970).
+- Amelogenin gene shows XX or XY (DMR p969).
+- Carabelli cusp: Caucasian. Shovel incisor: Mongoloid (DMR p970).
+
+> [!TIP]
+> **Clinical Pearl:** One pulp can tell the sex: Barr body or Y fluorescence, best before putrefaction (DMR p970).
+
+> [!NOTE]
+> **Layman's Intuition — Many Witnesses:**
+> Each bone is a witness; the more agree, the surer the verdict.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the methods of sex determination in forensic odontology.
+* **Short Notes (5 Marks each):** (a) Sex differences in the skull and mandible; (b) Sex determination from dental pulp; (c) Mandibular canine index; (d) Racial characteristics of teeth.
+* **Brief Answers (2 Marks each):** (1) Barr body; (2) Drumstick; (3) Amelogenin; (4) Shovel-shaped incisor; (5) Accuracy of sexing from the pelvis.
+
+### Say It Word for Word
+* **Sex from the pulp:** "A method of identifying the sex from a single human tooth on the basis of fluorescence of the distal end of a long arm of Y-chromosome in the nucleated cell of dental pulp." *(DMR p970)*
+
+
+#### 2. Skull, Mandible and Skeleton
+
+### Male and Female *(DMR p968-969)*
+
+| Part | Male | Female |
+| :--- | :--- | :--- |
+| **Skull** | Larger | Rounded, delicate |
+| **Orbits** | More square | |
+| **Nasal aperture** | High, narrow, sharp margins | |
+| **Supraorbital ridge** | **Prominent** | Minimal, rounded |
+| **Forehead** | | More **vertical** |
+| **Metopic suture persists** | | Female features (as printed) |
+| **Mandibular angle** | **Rough, ridged** (masseter), turned out | Rounded, smooth |
+
+**Accuracy:** complete skeleton **98**, sciatic notch **95**, skull **90**, long bones **80**, skull measurements **68.2 percent**.
+
+Bone and dental age agree: probably male; bone age ahead: probably female *(p968)*.
+
+
+#### 3. Teeth
+
+### Tooth Size *(DMR p969)*
+* **Mandibular canine width alone: 74.3 percent.** Use with intercanine distance when other bones are missing.
+* Upper first molar also differs (Moorrees, 1957).
+* **Crown index** = BL / MD x 100 (printed BL over MD x 100).
+* **Standard mandibular canine index** = (mean male MCI - SD + mean female MCI + SD) / 2 (word male missing in print).
+
+
+#### 4. Nuclear Methods
+
+### Cells *(DMR p969-970)*
+
+| Source | Test |
+| :--- | :--- |
+| **Pulp** | **Barr body** (toluidine blue) female; **Y chromosome F body** (0.5 percent quinacrine) male; acetic orcein; works in necrosed pulp, less reliable with putrefaction |
+| **Tooth DNA** | **Amelogenin gene:** XX or XY |
+| **Blood stain** | **Drumstick** in neutrophils: female; fluorescent Y; radioimmunoassay |
+| **Hair** | Sex chromatin in the root sheath; fluorescent Y |
+| **Saliva** | Spots, **cigarette ends** |
+| **Epithelium** | Buccal, vaginal |
+
+
+#### 5. Race
+
+### Dental Signs *(DMR p970)*
+
+| Group | Signs |
+| :--- | :--- |
+| **African** | Wide arch, good alignment, few restorations: hard to identify |
+| **Caucasian** | **Carabelli cusp**, crowding |
+| **Mongoloid** | **Shovel-shaped incisors**, lower incisors missing, molar pulp deep and wide |
+| **Eskimo** | Shovel-shaped incisors, **enamel pearls** |
+| **Chinese** | Enamel extends between molar roots |
+
+Difficult and limited because of intermarriage.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Barr body count:** one less than the number of X chromosomes *(extra)*.
+
+**Must-draw:** Male and female skulls in side view: ridge, sloping or vertical forehead, angle; two nuclei, one with Barr body, one with a bright F body. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Male versus Female Mandible (DMR p969)
+
+| Point | Male | Female |
+| --- | --- | --- |
+| Angle surface | Rough, ridged | Smooth |
+| Lower border | Turned outward | Not everted |
+| Build | Heavy | Gracile |
+
+
+##### Barr Body versus F Body (DMR p970)
+
+| Point | Barr body | F body |
+| --- | --- | --- |
+| Chromosome | X | Y |
+| Sex | Female | Male |
+| Stain | Toluidine blue | Quinacrine |
+
+
+##### Caucasian versus Mongoloid Teeth (DMR p970)
+
+| Point | Caucasian | Mongoloid |
+| --- | --- | --- |
+| Upper molar or incisor | Carabelli cusp | Shovel-shaped incisor |
+| Arch | Crowded | Lower incisor may be absent |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Male and female skulls in side view: ridge, sloping or vertical forehead, angle; two nuclei, one with Barr body, one with a bright F body.
+
+
+### High-Yield Viva Voce Pearls
+- Accuracy of sexing a complete skeleton? (Answer: 98 percent [DMR p969].)
+- Accuracy from the skull alone? (Answer: 90 percent [DMR p969].)
+- Accuracy from the sciatic notch? (Answer: 95 percent [DMR p969].)
+- Best tooth for sex determination? (Answer: Mandibular canine [DMR p969].)
+- Its accuracy? (Answer: 74.3 percent [DMR p969].)
+- Supraorbital ridge in males? (Answer: Prominent [DMR p969].)
+- Angle of the male mandible? (Answer: Rough and everted from the masseter [DMR p969].)
+- What is a Barr body? (Answer: Female sex chromatin in the nucleus [DMR p969-970].)
+- Stain for the Y chromosome? (Answer: Quinacrine [DMR p970].)
+- What is a drumstick? (Answer: A neutrophil nuclear appendage seen in females [DMR p969].)
+- Which gene tells the sex? (Answer: Amelogenin [DMR p969].)
+- Racial sign of Caucasians? (Answer: Cusp of Carabelli [DMR p970].)
+- Racial sign of Mongoloids? (Answer: Shovel-shaped incisors [DMR p970].)
+- Radiographic sign of Eskimo origin? (Answer: Enamel pearls on roots [DMR p970].)
+- Can a cigarette end tell the sex? (Answer: Yes, from saliva cells [DMR p970].)
+
+
+---
+
+<a id='om_m48_bite_marks'></a>
+## Bite Marks and Skin Wounds
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Patterned injury made by teeth on a living or lifeless object (TOM p1021).
+- Two bows facing each other with a gap at each end (TOM p1023).
+- Photograph first, at right angles, with a scale (TOM p1022-1023).
+- Then swab for saliva, then impression (TOM p1023).
+- Consent of the suspect is essential (TOM p1023).
+
+> [!TIP]
+> **Clinical Pearl:** Photograph at once: in the living the mark may fade within 20 minutes (TOM p1022).
+
+> [!NOTE]
+> **Layman's Intuition — Footprint in Wet Sand:**
+> It is clear at once and washed away soon: photograph it first.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p1026, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Define bite mark. Describe the classification, preservation and investigation of bite marks.
+* **Short Notes (5 Marks each):** (a) Bite marks (TB); (b) Bite marks in foodstuff; (c) Preservation of bite marks; (d) Matching a bite mark with the suspect; (e) Classification of skin wounds.
+* **Brief Answers (2 Marks each):** (1) Arch mark; (2) Campden solution; (3) Human and animal bite; (4) Love bite; (5) Three types of abrasion.
+
+### Say It Word for Word
+* **Bite mark:** "A bite mark is a patterned injury produced by teeth on animate or inanimate objects, is caused by small enamel defects on the incisal edge of incisor teeth creating individual characteristics during biting procedures." *(TOM p1021)*
+* **Tooth mark:** "Mark left by a tooth (human or non-human)." *(TOM p1021)*
+* **Arch mark:** "Mark produced by four or five adjacent teeth in the same arch" *(TOM p1021)*
+
+
+#### 2. Causes and Sites
+
+### Where to Look *(TOM p1021)*
+
+| Setting | Sites |
+| :--- | :--- |
+| **Child abuse** | Arms, hands, shoulders, **cheeks, buttocks**, trunk; most often by the mother |
+| **Sexual assault** | **Breast, nipple**; neck, shoulder, thigh, abdomen, pubis, vulva |
+| **Police** | While arresting |
+| **Sports** | Football, wrestling: hands, fingers, nose, forearm, ears, lips |
+| **Self** | Tongue, lips in a fall or fit; on purpose for gain or in mental illness |
+
+**Importance:** alignment is individual; **saliva** on the mark holds amylase and blood group.
+
+
+#### 3. Classification
+
+### By Maker and Object *(TOM p1022)*
+1. **Non-human.**
+2. **Human:** in foodstuff; on objects (pencil, pipe stem, detonator); **in skin**: non-criminal (erotic) or criminal (**offensive** on the victim, **defensive** on the assailant).
+
+### In Food *(TOM p1022)*
+
+| Type | Food | Mark |
+| :--- | :--- | :--- |
+| **I** | **Chocolate** | Fractures early, shallow |
+| **II** | **Apple** | Good grip, piece breaks away |
+| **III** | **Cheese** | Bitten right through, scrape marks; shows centric occlusion |
+
+Shallow bite: biting edges. Deep bite: labial surfaces. Size changes with time and heat.
+
+### By Severity *(TOM p1022)*
+Definite, amorous, moderately aggressive, aggressive, very aggressive.
+
+
+#### 4. Nature and Variables
+
+### What a Bite Looks Like *(TOM p1022-1023)*
+* **Human:** nearly circular or shallow oval; **two bows** with concavities facing and gaps at the ends, canine to canine. **Deep U: animal.**
+* Abrasion, bruise, laceration or a mix. Not only teeth: lips and suction give petechiae.
+* **Love bite:** airtight lips and suction; venules rupture.
+
+**What spoils it** *(p1022-1023)*
+
+| Factor | Effect |
+| :--- | :--- |
+| **Site** | Loose, fatty skin bruises and blurs; fibrous or muscular skin records better |
+| **Age, sex** | Infants, elderly, females bruise easily; marks last longer in females |
+| **Time** | Dent recovers in **10 to 20 minutes**; color and swelling last **24 to 72 hours** |
+| **Force** | Bruise to laceration; strong bite blurs |
+| **Teeth** | More teeth, better identity; usually upper front teeth |
+| **Curved part** | Only part of the arch touches |
+| **Healing** | Inflammation shows the bite is hours or days old |
+
+
+#### 5. Preservation
+
+### Food and Skin *(TOM p1022-1023)*
+* **Butter, cheese, lard, chocolate: refrigerator, not deep freeze** (cracks).
+* **Fruit: Campden solution** (metabisulphite), or **5 percent acetic acid in 40 percent formaldehyde**.
+* **After autopsy:** skin cut out and kept in formalin.
+
+
+#### 6. Investigation
+
+### In This Order *(TOM p1023-1024)*
+1. **Photograph:** many angles, above all **perpendicular**; **scale** beside it; fill the frame.
+2. **Swab** for saliva with cotton wool; **deep freeze** unless sent at once.
+3. **Impression** in rubber or silicone; plaster is worse and may damage the mark. Make a cast.
+4. **Suspect:** informed **consent**; refusal ends it; parents or guardian for a child.
+5. **Examine:** number, missing, denture, occlusion, broken, irregular teeth; photographs.
+6. **Impression and cast** of the suspect; ink the edges, trace on a **transparent sheet**, lay over the photograph.
+
+
+#### 7. Skin Wounds
+
+### Types *(TOM p1024-1025)*
+
+| Wound | Cause and mark |
+| :--- | :--- |
+| **Abrasion** | Skin only, no scar: **graze** (friction), **scratch** (pointed), **imprint** (pattern, such as a bite) |
+| **Bruise** | Blood under the skin from ruptured vessels |
+| **Laceration** | **Blunt** object, to subcutaneous tissue |
+| **Incised** | **Sharp** edge; **length** greatest |
+| **Stab** | Pointed end; **depth** greatest |
+
+Bruise and abrasion are measured in **2** dimensions, the others in **3**.
+
+
+#### 8. Viva Pearls & Must-Draw
+
+* **Skin is a poor recording material**: elastic, curved, alive *(TOM p1021-1022)*.
+
+**Must-draw:** Two facing bows with a scale beside them; a deep U for comparison; below, the five steps photograph, swab, impression, cast, overlay. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Human versus Animal Bite (TOM p1022)
+
+| Point | Human | Animal |
+| --- | --- | --- |
+| Shape | Circular or shallow oval | Deep parabolic or U |
+
+
+##### Offensive versus Defensive Bite (TOM p1022)
+
+| Point | Offensive | Defensive |
+| --- | --- | --- |
+| Bitten person | Victim | Assailant |
+| Bitten by | Assailant | Victim |
+
+
+##### Incised, Stab and Lacerated Wounds (TOM p1024)
+
+| Point | Incised | Stab | Laceration |
+| --- | --- | --- | --- |
+| Object | Sharp edge | Pointed | Blunt |
+| Greatest dimension | Length | Depth | Irregular (extra) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two facing bows with a scale beside them; a deep U for comparison; below, the five steps photograph, swab, impression, cast, overlay.
+
+
+### High-Yield Viva Voce Pearls
+- Define a bite mark. (Answer: Patterned injury produced by teeth on animate or inanimate objects [TOM p1021].)
+- What is an arch mark? (Answer: Mark of four or five adjacent teeth of one arch [TOM p1021].)
+- Shape of a human bite? (Answer: Near circular or shallow oval [TOM p1022].)
+- Shape of an animal bite? (Answer: Deep parabola or U [TOM p1022].)
+- First step of investigation? (Answer: Photograph [TOM p1023].)
+- Second step? (Answer: Swab for saliva [TOM p1023].)
+- How is a bitten apple preserved? (Answer: Campden solution [TOM p1022].)
+- How is bitten cheese preserved? (Answer: In a refrigerator, not frozen [TOM p1022].)
+- Type III food bite? (Answer: Bitten right through, such as cheese [TOM p1022].)
+- How soon can a mark fade in the living? (Answer: Within 20 minutes [TOM p1022].)
+- What makes a love bite? (Answer: Suction with lips sealed, rupturing small venules [TOM p1023].)
+- Impression material for a bite? (Answer: Rubber or silicone base [TOM p1023].)
+- Who consents for a child suspect? (Answer: Parent or guardian [TOM p1024].)
+- How is the overlay made? (Answer: Inked edges of the cast traced on a transparent sheet [TOM p1024].)
+- Common site in sexual assault? (Answer: Breast and nipple [TOM p1021].)
+- Which wound is deeper than long? (Answer: Stab wound [TOM p1024].)
+- Three types of abrasion? (Answer: Graze, scratch and imprint [TOM p1024].)
+
+
+---
+
+<a id='om_m48_medicolegal'></a>
+## Medicolegal Aspects and the Dentists Act
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Dentist Act 1948: Dental Council of India and registers (TOM p1025).
+- Negligence is prevented by consent, records and skill (TOM p1025).
+- 304 (A) IPC: death by rash or negligent act (TOM p1026).
+- 320 IPC: grievous hurt; includes fracture of a tooth (TOM p1026).
+- Secrecy: never disclose a patient's secret (TOM p1025).
+
+> [!TIP]
+> **Clinical Pearl:** Consent, record, consult, refer: four habits that keep a dentist out of court (points TOM p1025; wording added).
+
+> [!NOTE]
+> **Layman's Intuition — Seat Belt:**
+> Consent and records feel useless until the crash.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p1026, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Discuss the medicolegal aspects of dentistry: the Dentist Act, duties, misconduct and negligence.
+* **Short Notes (5 Marks each):** (a) Dentist Act 1948 (TB); (b) Precautions against negligence; (c) Professional misconduct; (d) Rights and duties of a dentist; (e) Grievous hurt.
+* **Brief Answers (2 Marks each):** (1) Duties of the Dental Council of India; (2) 304 (A) IPC; (3) Four examples of misconduct; (4) Declaration of Geneva; (5) Rights of a registered dentist.
+
+### Say It Word for Word
+* **Dentist Act 1948:** "The act was passed to regulate the profession of dentistry in general and to constitute the Dental Council of India and for a register called 'Indian Dentist Register'." *(TOM p1025)*
+
+
+#### 2. Dentist Act 1948
+
+### Two Councils *(TOM p1025)*
+
+| Dental Council of India | State Dental Council |
+| :--- | :--- |
+| Maintain the dental register | Maintain the dentist register |
+| **Regulate dental education** | Disciplinary control |
+| **Recognize foreign qualifications** | Warning notice for misconduct |
+| Appeal against disciplinary action | |
+| Warning notice for misconduct | |
+
+The act also sets up the State Council and State Register.
+
+
+#### 3. Declaration of Geneva
+
+### The Oath in Short *(TOM p1025)*
+Serve humanity; respect teachers; practise with conscience and dignity; **keep secrets**; **patient's health first**; honor the profession; colleagues as brothers; no bar of religion, nationality, race, party, politics or social standing; **respect life from conception**, even under threat.
+
+
+#### 4. Rights and Duties
+
+### Rights *(TOM p1025)*
+Choose patients; use title and qualification; appointment in hospitals; prescribe and dispense; realize fees; issue certificates and reports on dental problems; give **expert evidence**; exemption from serving as a juror at an inquest.
+
+### Duties *(TOM p1025)*
+Reasonable **skill**; attend and examine; suitable medicines; instructions; control and warn; care of children and the incapable; **inform of risks**; **notify certain diseases**; operations; Geneva conventions; consultation; X-ray examination; **secrecy**.
+
+
+#### 5. Professional Misconduct
+
+### Sixteen Examples *(TOM p1025)*
+* **Personal:** adultery; improper conduct with a patient or family; drunk at work; court conviction.
+* **Papers:** false certificates; hiding a notifiable disease; **disclosing secrets**.
+* **Trade:** **advertising; touts and agents**; link with manufacturers; open shop for medicines or appliances; selling scheduled poisons; breaking the Drug Act.
+* **Unqualified persons:** joining their bodies; helping illegal abortion or operation.
+* **Refusing service on religious grounds.**
+
+
+#### 6. Precautions Against Negligence
+
+### Checklist *(TOM p1025-1026)*
+* **Before:** informed consent, also for operation, anesthesia and experiment; good rapport; diagnosis confirmed by tests; skiagram in bone injury or doubt; **sensitivity test** before risky injections; tetanus immunization; early tests in suspected cancer; identify the drug before injecting.
+* **During:** ordinary skill and care; nothing beyond your skill; standard methods, checked equipment; anesthesia only by a qualified person; **a third person present** with a female patient; careful choice of assistants.
+* **Records:** full, accurate, legible.
+* **Speech:** do not criticize colleagues, admit fault, over-promise or **guarantee a cure**; no prescriptions by telephone.
+* **After:** instructions, postoperative care, consultation, transfer if needed; tell the patient of absence or give a substitute; **never abandon**.
+
+
+#### 7. Penal Provisions
+
+### Sections as Printed *(TOM p1026)*
+
+| Section | Offence |
+| :--- | :--- |
+| **176 IPC** | Not giving notice to a public servant |
+| **177** | Furnishing false information |
+| **191, 192, 193** | Giving false evidence; fabricating it; punishment |
+| **197** | False certificate |
+| **201** | Causing evidence to disappear |
+| **203** | False information about an offence |
+| **204** | Destroying a document or electronic record |
+| **39 Cr.P.C.** | Duty to inform magistrate or police of an offence |
+| **304 (A)** | **Death by rash or negligent act** |
+| **320** | **Grievous hurt** |
+
+**Grievous hurt, eight kinds:** emasculation; loss of sight of either eye; hearing of either ear; loss of a member or joint; its power impaired; **permanent disfigurement of head or face**; **fracture or dislocation of bone or tooth**; danger to life, or **20 days** of severe pain or inability to work.
+
+*Extra: the Indian Penal Code and Cr.P.C. were replaced on 1 July 2024 by the Bharatiya Nyaya Sanhita and Bharatiya Nagarik Suraksha Sanhita, with new section numbers. Check the current numbers before writing them.*
+
+
+#### 8. Viva Pearls & Must-Draw
+
+* **A broken tooth is grievous hurt** *(TOM p1026)*: record trauma carefully.
+
+**Must-draw:** Table with two columns, Dental Council of India and State Council; beside it a shield with consent, records, skill, referral. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Dental Council of India versus State Council (TOM p1025)
+
+| Point | Dental Council of India | State Council |
+| --- | --- | --- |
+| Education | Regulates | No |
+| Foreign degrees | Recognizes | No |
+| Discipline | Hears appeals | Takes action |
+
+
+##### Misconduct versus Negligence (TOM p1025-1026)
+
+| Point | Misconduct | Negligence |
+| --- | --- | --- |
+| Meaning | Breach of ethics | Lack of due care |
+| Example | Advertising, touts | Operating beyond skill |
+| Dealt with by | Council | Court (extra) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Table with two columns, Dental Council of India and State Council; beside it a shield with consent, records, skill, referral.
+
+
+### High-Yield Viva Voce Pearls
+- Year of the Dentist Act? (Answer: 1948 [TOM p1025].)
+- Two bodies set up by the Act? (Answer: Dental Council of India and State Dental Councils [TOM p1025].)
+- Four duties of the Dental Council of India? (Answer: Register, education, foreign qualifications and appeals [TOM p1025].)
+- Which declaration is the modern Hippocratic oath? (Answer: Declaration of Geneva [TOM p1025].)
+- Four rights of a registered dentist? (Answer: Choose patients, prescribe, realize fees and give expert evidence [TOM p1025].)
+- Four examples of misconduct? (Answer: Advertising, touts, false certificates and disclosing secrets [TOM p1025].)
+- Section for death by negligence, as printed? (Answer: 304 (A) IPC [TOM p1026].)
+- Section for grievous hurt, as printed? (Answer: 320 IPC [TOM p1026].)
+- Is a fractured tooth grievous hurt? (Answer: Yes [TOM p1026].)
+- How many days of pain make a hurt grievous? (Answer: 20 days [TOM p1026].)
+- Section for a false certificate, as printed? (Answer: 197 IPC [TOM p1026].)
+- Who must be present when a female patient is examined? (Answer: A third person [TOM p1026].)
+- What must never be promised? (Answer: A cure [TOM p1025].)
+- Test before an injection that may cause anaphylaxis? (Answer: Sensitivity test [TOM p1025].)
+
+
+---
+
 <a id='rad_r01_discovery_and_pioneers'></a>
 ## Discovery of X-rays and the Pioneers of Dental Radiology
 **Category:** Radiology: Physics and Biology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
@@ -129631,6 +131310,22 @@ The radiologist should be **closely involved** in office implant imaging, and th
 | **Mouthwash** | Supragingival only | Peroxide in ANUG; alcohol softens composite (TOM p1012-1013) |
 | **Chlorhexidine** | Substantivity; 0.2 or 0.12 percent | Stain, taste, calculus (TOM p1012-1014) |
 | **Gum paint** | Antiseptic and tannic acid | 3-4 drops, 3-4 times a day (TOM p1014-1015) |
+
+
+#### TOM Chapter 48: Forensic Dentistry
+
+| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Definition** | Dental science for law and justice | Comparison, exclusion (TOM p1018) |
+| **Records** | 7-10 years; cross out, never erase | Child: to maturity (TOM p1018-1019) |
+| **Socket** | Clot; 14 days fibrous; 6-12 months gone | Clean, sharp: postmortem (TOM p1019) |
+| **Mass disaster** | X-ray, UV, serology, DNA; CAPMI | MSCT 60 seconds (TOM p1020; DMR p972) |
+| **Skull film** | Frontal sinus is unique | 2nd year to 20 (DMR p952) |
+| **Child age** | Schour, Moorrees 14, Nolla sum, Demirjian A-H | Third molar 18-19 (DMR p955-963) |
+| **Adult age** | Gustafson: A S P C T R, error 3.6 years | Angle 110 to 140 (DMR p960-965) |
+| **Sex** | Skeleton 98, notch 95, skull 90, bones 80, canine 74.3 percent | Barr body, amelogenin (DMR p969) |
+| **Bite mark** | Photograph, swab, impression, consent, overlay | Two bows; U is animal (TOM p1022-1024) |
+| **Law** | Dentist Act 1948; 304 (A), 320 IPC as printed | Tooth fracture is grievous (TOM p1025-1026) |
 
 
 ### High-Yield Viva Voce Pearls

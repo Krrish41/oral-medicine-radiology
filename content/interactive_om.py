@@ -2170,3 +2170,25 @@ PAIRS.extend([
     {'id': 'comp_m47_gm', 'title': 'Gum Paint versus Mouthwash (TOM p1012-1015)', 'table': [['Gum paint', 'Massaged, astringent'], ['Mouthwash', 'Rinsed, antiseptic']]},
 ])
 # ---- END TOM Chapter 47
+
+
+# ---- BEGIN TOM Chapter 48
+PRESETS.update({
+    'om_m48_identification': {'title': 'Reading the Socket (TOM p1019)', 'types': [{'name': 'Clot', 'badge': '1-3 days', 'hemodynamics': 'Bleeding stops', 'summary': 'Tooth lost in life.'}, {'name': 'Fibrous tissue', 'badge': '14 days', 'hemodynamics': 'Rim smooth', 'summary': 'Clot replaced.'}, {'name': 'New bone', 'badge': '5-6 months', 'hemodynamics': 'Outline on X-ray', 'summary': 'Still visible.'}, {'name': 'Remodeled', 'badge': '6-12 months', 'hemodynamics': 'Slight dip', 'summary': 'Outline gone.'}, {'name': 'Clean socket', 'badge': 'After death', 'hemodynamics': 'No clot | Sharp rim', 'summary': 'Postmortem loss.'}]},
+    'om_m48_age_young': {'title': 'Methods in the Young (DMR p955-963)', 'types': [{'name': 'Schour, Massler', 'badge': 'Atlas', 'hemodynamics': 'Life size chart', 'summary': 'Match and read.'}, {'name': 'Moorrees', 'badge': '14 stages', 'hemodynamics': 'Mean and 2 SD', 'summary': 'Emergence at root 3/4.'}, {'name': 'Nolla', 'badge': 'Add stages', 'hemodynamics': '140 for 14 teeth', 'summary': 'Table for boys and girls.'}, {'name': 'Demirjian', 'badge': 'A to H', 'hemodynamics': '7 lower teeth', 'summary': 'Score out of 100.'}]},
+    'om_m48_sex_race': {'title': 'How Sure Is the Sex? (DMR p969)', 'types': [{'name': 'Skeleton', 'badge': '98 percent', 'hemodynamics': 'All bones', 'summary': 'Best.'}, {'name': 'Sciatic notch', 'badge': '95 percent', 'hemodynamics': 'Pelvis', 'summary': 'Very good.'}, {'name': 'Skull', 'badge': '90 percent', 'hemodynamics': 'Ridge | Forehead', 'summary': 'Good.'}, {'name': 'Long bones', 'badge': '80 percent', 'hemodynamics': 'Femur | Humerus', 'summary': 'Fair.'}, {'name': 'Lower canine', 'badge': '74.3 percent', 'hemodynamics': 'Width alone', 'summary': 'When bones are missing.'}]},
+    'om_m48_bite_marks': {'title': 'Bite Mark Drill (TOM p1023-1024)', 'types': [{'name': 'Photograph', 'badge': '1', 'hemodynamics': 'Right angle | Scale', 'summary': 'At once.'}, {'name': 'Swab', 'badge': '2', 'hemodynamics': 'Saliva', 'summary': 'Deep freeze.'}, {'name': 'Impression', 'badge': '3', 'hemodynamics': 'Silicone', 'summary': 'Then cast.'}, {'name': 'Suspect', 'badge': '4', 'hemodynamics': 'Consent', 'summary': 'Refusal ends it.'}, {'name': 'Overlay', 'badge': '5', 'hemodynamics': 'Transparent sheet', 'summary': 'Compare.'}]},
+})
+SPOTTERS.extend([
+    {'id': 'spot_m48_bow', 'title': 'Two Bows on the Skin', 'clue': 'Two curved lines of bruises face each other with a gap at each end; a scale lies beside them.', 'diagnosis': 'Human bite mark.', 'viva_pearl': 'Photograph, swab, impression (TOM p1023).'},
+    {'id': 'spot_m48_sock', 'title': 'Empty Socket Without Clot', 'clue': 'A clean socket with sharp, feathered rim in a skeleton.', 'diagnosis': 'Postmortem tooth loss.', 'viva_pearl': 'A clot means loss in life (TOM p1019).'},
+    {'id': 'spot_m48_sinus', 'title': 'Two Matching Sinus Films', 'clue': 'The scalloped outline of the frontal sinus is the same on two skull films.', 'diagnosis': 'Positive identification by frontal sinus.', 'viva_pearl': 'No two are alike (DMR p952).'},
+    {'id': 'spot_m48_angle', 'title': 'Rough, Everted Jaw Angle', 'clue': 'Dry mandible with ridged angle turned outward.', 'diagnosis': 'Male mandible.', 'viva_pearl': 'Masseter attachment (DMR p969).'},
+    {'id': 'spot_m48_holes', 'title': 'Nine Holes in an Implant', 'clue': 'Hollow threaded fixture with three rows of round holes.', 'diagnosis': 'Bonefit hollow screw fixture.', 'viva_pearl': 'Three levels of three (DMR p975).'},
+])
+PAIRS.extend([
+    {'id': 'comp_m48_ap', 'title': 'Antemortem versus Postmortem Loss (TOM p1019)', 'table': [['Antemortem', 'Clot, later healing'], ['Postmortem', 'Clean, sharp rim']]},
+    {'id': 'comp_m48_mf', 'title': 'Male versus Female Skull (DMR p969)', 'table': [['Male', 'Prominent ridge, square orbit'], ['Female', 'Vertical forehead, smooth']]},
+    {'id': 'comp_m48_nd', 'title': 'Nolla versus Demirjian (DMR p956-963)', 'table': [['Nolla', 'Upper and lower, sum'], ['Demirjian', 'Seven lower teeth, A to H']]},
+])
+# ---- END TOM Chapter 48

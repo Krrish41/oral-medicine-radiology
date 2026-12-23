@@ -104,12 +104,13 @@ from content.om_drugs_pregnancy import CHAPTERS as c_om44
 from content.om_emergency_drugs import CHAPTERS as c_om45
 from content.om_antifungal_drugs import CHAPTERS as c_om46
 from content.om_desensitizers_mouthwashes import CHAPTERS as c_om47
+from content.om_forensic_dentistry import CHAPTERS as c_om48
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_om01 + c_om02 + c_om03 + c_om04 + c_om05 + c_om06 + c_om07 + c_om08 + c_om09 + c_om10 + c_om11 + c_om12 + c_om13 + c_om14 + c_om15 + c_om16 + c_om17 + c_om18 + c_om19 + c_om20 + c_om21 + c_om22 + c_om23 + c_om24 + c_om25 + c_om26 + c_om27 + c_om28 + c_om29 + c_om30 + c_om31 + c_om32 + c_om33 + c_om34 + c_om35 + c_om36 + c_om37 + c_om38 + c_om39 + c_om40 + c_om41 + c_om42 + c_om43 + c_om44 + c_om45 + c_om46 + c_om47 + c_rad01 + c_rad02 + c_rad03 + c_rad04 + c_rad05 + c_rad06 + c_rad07 + c_rad08 + c_rad09 + c_rad10 + c_rad11 + c_rad12 + c_rad13 + c_rad14 + c_rad15 + c_rad16 + c_rad17 + c_rad18 + c_rad19 + c_rad20 + c_rad36 + c_cheat
+ALL_CHAPTERS = c1 + c_om01 + c_om02 + c_om03 + c_om04 + c_om05 + c_om06 + c_om07 + c_om08 + c_om09 + c_om10 + c_om11 + c_om12 + c_om13 + c_om14 + c_om15 + c_om16 + c_om17 + c_om18 + c_om19 + c_om20 + c_om21 + c_om22 + c_om23 + c_om24 + c_om25 + c_om26 + c_om27 + c_om28 + c_om29 + c_om30 + c_om31 + c_om32 + c_om33 + c_om34 + c_om35 + c_om36 + c_om37 + c_om38 + c_om39 + c_om40 + c_om41 + c_om42 + c_om43 + c_om44 + c_om45 + c_om46 + c_om47 + c_om48 + c_rad01 + c_rad02 + c_rad03 + c_rad04 + c_rad05 + c_rad06 + c_rad07 + c_rad08 + c_rad09 + c_rad10 + c_rad11 + c_rad12 + c_rad13 + c_rad14 + c_rad15 + c_rad16 + c_rad17 + c_rad18 + c_rad19 + c_rad20 + c_rad36 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

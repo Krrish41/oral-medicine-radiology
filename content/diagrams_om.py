@@ -15645,3 +15645,263 @@ LAYMAN_ANALOGIES.update({"om_m47_" + k: {"title": t, "analogy": a} for k, t, a i
 )})
 FLASHCARDS.update(_cards25(_chapters_of("om_desensitizers_mouthwashes")))
 # ---- END TOM Chapter 47
+
+
+# ---- BEGIN TOM Chapter 48
+# ---------------------------------------------------------------- TOM Chapter 48 with DMR Chapter 37 (forensic dentistry)
+
+def _crowd48(x, y):
+    return "".join(_person(x + dx, y + dy, s) for dx, dy, s in ((-60, 0, 0.7), (0, -6, 0.8), (60, 0, 0.7)))
+
+
+def _sock48(x, y, kind):
+    """Tooth socket in section, 60 wide: clot, fibrous, bone, gone, clean."""
+    bone = "#e7d3a8"
+    if kind == "gone":
+        return _path(f"M{x - 60} {y + 80} V{y} Q{x - 20} {y} {x} {y + 8} Q{x + 20} {y} {x + 60} {y} V{y + 80} Z", "#a16207", 1.5, bone)
+    top = f"M{x - 60} {y + 80} V{y} H{x - 24} L{x - 14} {y + 58} Q{x} {y + 70} {x + 14} {y + 58} L{x + 24} {y} H{x + 60} V{y + 80} Z"
+    if kind == "clean":
+        top = f"M{x - 60} {y + 80} V{y + 4} L{x - 24} {y - 8} L{x - 14} {y + 58} Q{x} {y + 70} {x + 14} {y + 58} L{x + 24} {y - 8} L{x + 60} {y + 4} V{y + 80} Z"
+    r = ""
+    fill = {"clot": "#b91c1c", "fibrous": "#f9a8d4", "bone": "#f5e6c4"}.get(kind)
+    if fill:
+        r += _path(f"M{x - 24} {y + 2} L{x - 14} {y + 58} Q{x} {y + 70} {x + 14} {y + 58} L{x + 24} {y + 2} Z", "none", 0, fill)
+    r += _path(top, "#a16207", 1.5, bone)
+    if kind == "bone":
+        r += _dots([(x - 8, y + 16), (x + 8, y + 28), (x - 4, y + 42), (x + 4, y + 56)], 2.5, "#a16207")
+    return r
+
+
+def _svg_m48_scope():
+    p = _open14(450, "FORENSIC ODONTOLOGY (TOM p1018-1019, DMR p945-946)")
+    p.append(_oval(230, 186, 74, 40, "#1e3a8a", "#93c5fd", 2) + _t(230, 182, "DENTAL SCIENCE", _WHT, 13, weight="700") + _t(230, 200, "for law and justice", _WHT, 11))
+    for x, y, n, c in ((230, 84, "Records, evidence", "#93c5fd"), (376, 124, "Identification", "#34d399"), (376, 200, "Age", "#fbbf24"), (362, 262, "Sex, race", "#f472b6"), (230, 304, "Bite marks", "#ef4444"), (98, 262, "Lip prints", "#fb923c"), (84, 200, "Abuse", "#a78bfa"), (84, 124, "Mass disaster", "#38bdf8")):
+        dx, dy = x - 230, y - 186
+        k = 1 / ((dx / 78) ** 2 + (dy / 44) ** 2) ** 0.5
+        p.append(_line(230 + dx * k, 186 + dy * k, x - (30 if dx > 0 else -30 if dx < 0 else 0), y - (14 if dy > 0 else -14), c, 1.5) + f'<rect x="{x - 58}" y="{y - 15}" width="116" height="30" rx="7" fill="{_PANEL}" stroke="{c}"/>' + _t(x, y + 5, n, _WHT, 12))
+    p.append(_panel(460, 50, 416, 130, "THREE METHODS") + _kv37(668, 118, [("1 Comparative", "old and new records", _GRN), ("2 Reconstructive", "age, sex, race narrow it", _YEL), ("3 DNA profile", "no dental record", "#a78bfa")], 384, 30, 12.5))
+    p.append(_panel(460, 192, 416, 134, "THE RECORD"))
+    p.append('<rect x="484" y="222" width="150" height="90" rx="4" fill="#f8fafc"/>' + _t(494, 242, "36: amalgam", "#0f172a", 12, "start") + _t(494, 264, "46: extracted", "#0f172a", 12, "start") + _line(492, 260, 572, 260, "#dc2626", 2) + _t(494, 284, "46: crown", "#0f172a", 12, "start") + _path("M590 300 q8 -16 14 0 t18 -4", "#1d4ed8", 2))
+    p.append(_t(652, 236, "Cross out, never erase", _GRN, 12, "start") + _t(652, 258, "Sign it", _WHT, 12, "start") + _t(652, 280, "Keep 7 to 10 years", _WHT, 12, "start") + _t(652, 302, "Child: until maturity", _WHT, 12, "start"))
+    p.append(_t(450, 358, "Comparison: records of the proposed person.   Exclusion: records of others", _YEL, 12.5) + _t(450, 384, "Lollia Paulina, 49 A.D.   Indian king, 1193, known by a false front tooth", _WHT, 12) + _t(450, 410, "Teeth outlast every other tissue; restorations resist fire and chemicals", _WHT, 12) + _t(450, 436, "Forensis: public", _ACCENT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m48_identification():
+    p = _open14(470, "WHEN WAS THE TOOTH LOST? (TOM p1019)")
+    for i, (k, a, b, c) in enumerate((("clot", "1-3 DAYS", "blood clot", "#fca5a5"), ("fibrous", "14 DAYS", "fibrous tissue", "#f9a8d4"), ("bone", "5-6 MONTHS", "outline on X-ray", "#fde68a"), ("gone", "6-12 MONTHS", "slight dip only", "#e2e8f0"), ("clean", "AFTER DEATH", "clean, sharp rim", "#ef4444"))):
+        x = 24 + 172 * i
+        p.append(f'<rect x="{x}" y="50" width="164" height="172" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(x + 82, 74, a, c, 13, weight="700") + _sock48(x + 82, 100, k) + _t(x + 82, 208, b, _WHT, 12))
+    p.append(_panel(24, 234, 420, 130, "MARKS THAT IDENTIFY") + _kv37(234, 308, [("Notched incisor", "tailor, cobbler, hairdresser", _WHT), ("Local wear", "pipe smoker", _WHT), ("Screwdriver incisor", "congenital syphilis", _YEL), ("Chalky white", "fluorosis", _WHT)], 388, 24, 12))
+    p.append(_panel(456, 234, 420, 130, "LINE ON THE GUM"))
+    for x, c, n in ((560, "#22c55e", "copper: green"), (770, "#1e3a8a", "lead, mercury: blue-black")):
+        p.append(f'<rect x="{x - 72}" y="264" width="144" height="34" rx="6" fill="#f1f5f9"/><rect x="{x - 72}" y="294" width="144" height="44" fill="#f9a8d4"/><rect x="{x - 72}" y="294" width="144" height="7" fill="{c}"/>' + _t(x, 356, n, _WHT, 12))
+    p.append(_t(450, 392, "Two examiners: one looks, one writes.   Label loose teeth and fix them with adhesive cement", _GRN, 12) + _t(450, 418, "Fire: scorched, charred, crumbled; very high heat shrinks teeth", _RED, 12) + _t(450, 444, "Edentulous body: does the denture fit? Best if marked with a name", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m48_mass_disaster():
+    def opg(x, y):
+        r = f'<rect x="{x - 88}" y="{y - 40}" width="176" height="82" rx="6" fill="#020617" stroke="#64748b"/>' + _path(f"M{x - 74} {y - 24} Q{x - 64} {y + 32} {x} {y + 34} Q{x + 64} {y + 32} {x + 74} {y - 24}", "#94a3b8", 9)
+        r += "".join(f'<rect x="{x - 56 + 14 * i}" y="{y - 20 + (4 - abs(i - 4)) * 1.5}" width="10" height="15" rx="3" fill="#e2e8f0"/><rect x="{x - 56 + 14 * i}" y="{y - 2 + (4 - abs(i - 4)) * 1.5}" width="10" height="15" rx="3" fill="#cbd5e1"/>' for i in range(9))
+        return r + f'<rect x="{x + 28}" y="{y - 2}" width="10" height="7" fill="#fff"/><rect x="{x - 42}" y="{y - 14}" width="10" height="6" fill="#fff"/>'
+    def uv(x, y):
+        return f'<rect x="{x - 40}" y="{y - 52}" width="80" height="16" rx="6" fill="#7c3aed"/>' + _path(f"M{x - 34} {y - 34} L{x - 70} {y + 34} H{x + 70} L{x + 34} {y - 34} Z", "none", 0, "#4c1d95") + _oval(x - 20, y + 20, 24, 10, "#dbeafe", "#93c5fd", 1.5) + _oval(x + 34, y + 22, 16, 8, "#312e81", "#1e1b4b", 1.5)
+    def dna(x, y):
+        r = ""
+        for i, (n, b) in enumerate((("body", (0, 22, 46, 62)), ("mother", (0, 10, 46, 74)), ("father", (4, 22, 34, 62)))):
+            cx = x - 60 + 60 * i
+            r += f'<rect x="{cx - 20}" y="{y - 46}" width="40" height="88" fill="#0b1329" stroke="#475569"/>' + "".join(f'<rect x="{cx - 15}" y="{y - 40 + k}" width="30" height="5" fill="{"#34d399" if i == 0 else "#93c5fd"}"/>' for k in b) + _t(cx, y + 58, n, _WHT, 11)
+        return r
+    def ct(x, y):
+        return _oval(x, y, 34, 50, "none", "#93c5fd", 13) + f'<rect x="{x - 96}" y="{y + 8}" width="180" height="8" rx="3" fill="#64748b"/>' + _oval(x - 74, y - 6, 10, 9, "#cbd5e1", "none", 0) + _path(f"M{x - 62} {y - 14} H{x + 10} L{x + 72} {y - 6} V{y + 4} H{x - 62} Z", "none", 0, "#cbd5e1")
+    p = [_m12("IDENTIFICATION IN A MASS DISASTER (TOM p1020-1021, DMR p971-972)", [("RADIOGRAPH", opg, [("Most valuable evidence", _GRN)]), ("ULTRAVIOLET", uv, [("Semen: bluish white", _YEL)]), ("DNA", dna, [("Every band has a parent", _WHT)]), ("DIGITAL AUTOPSY", ct, [("MSCT, about 60 seconds", _WHT)])],
+        [("CAPMI: computer match", _WHT), ("Serology: bone marrow", _WHT), ("PCR: minute amounts", _WHT), ("MSCT: no contrast", _RED)], [("Occupation: radial artery (drill), ligamentum nuchae (coal carrier), lungs (silica, asbestos)", _WHT), ("Cause of death: skull, hyoid, neck, ribs, foreign body", _WHT)], cap=30, art=170)]
+    return "".join(p)
+
+
+def _svg_m48_pm_radiography():
+    tube = lambda x, y, a: f'<g transform="translate({x} {y}) rotate({a})"><rect x="-24" y="-16" width="48" height="26" rx="6" fill="#64748b"/><path d="M-9 10 H9 L12 28 H-12 Z" fill="#94a3b8"/></g>'
+    p = _open14(460, "RADIOGRAPHY OF THE BODY (DMR p947-952)")
+    p.append(_panel(24, 50, 420, 200, "ANTEROPOSTERIOR: FIELD AND MORTUARY") + _panel(456, 50, 420, 200, "LATERAL: RAISE THE HEAD"))
+    head = lambda x, y: f'<g transform="translate({x} {y}) rotate(90) scale(0.58)">' + _sk07(0, 0) + '</g>'
+    p.append(f'<rect x="60" y="222" width="350" height="10" fill="#475569"/><rect x="150" y="212" width="120" height="8" fill="#fbbf24"/>' + head(204, 170) + tube(204, 98, 0) + _arr(204, 128, 204, 140, "#fbbf24") + _t(330, 120, "beam parallel to the", _WHT, 12) + _t(330, 136, "orbitomeatal line", _WHT, 12) + _t(330, 208, "film in plastic", _YEL, 12))
+    p.append(f'<rect x="492" y="222" width="350" height="10" fill="#475569"/><rect x="600" y="204" width="130" height="18" rx="4" fill="#38bdf8"/>' + _face(664, 150, 0.72, "#cbd5e1") + f'<rect x="738" y="96" width="8" height="106" fill="#fbbf24"/>' + tube(520, 150, -90) + _arr(552, 150, 612, 150, "#fbbf24") + _t(560, 218, "foam pad", "#7dd3fc", 12) + _t(794, 150, "film upright", _YEL, 12))
+    p.append(_panel(24, 262, 852, 104, "SET THE EXPOSURE"))
+    for i, (a, b, c) in enumerate((("Fetus, burnt, dry bone", "LOW kVp", "#38bdf8"), ("Fresh skull", "65-75 kVp", "#fbbf24"), ("In concrete", "HIGH kVp", "#ef4444"), ("True size", "2 METERS", "#34d399"), ("In doubt", "TWO FILMS", "#a78bfa"))):
+        p.append(_t(110 + 170 * i, 312, b, c, 15, weight="700") + _t(110 + 170 * i, 338, a, _WHT, 12))
+    p.append(_t(450, 394, "Oblique lateral: sagittal plane 10, rotation 10-20, beam 10 degrees.   Occlusal: upper 60, lower 45 degrees", _WHT, 12) + _t(450, 420, "Townes 30 degrees: condylar neck.   Occipitomental 45 degrees: sinuses.   PA: frontal sinus", _WHT, 12) + _t(450, 446, "Copy the antemortem view exactly", _GRN, 13, weight="700") + '</svg>')
+    return "".join(p)
+
+
+def _svg_m48_comparison():
+    p = _open14(460, "COMPARING OLD AND NEW FILMS (DMR p952-953, p970-971)")
+    p.append(_panel(24, 50, 420, 190, "FRONTAL SINUS: NO TWO ALIKE"))
+    for x, n in ((134, "before death"), (334, "after death")):
+        p.append(f'<rect x="{x - 88}" y="80" width="176" height="126" rx="6" fill="#020617" stroke="#64748b"/>' + _path(f"M{x - 60} 160 Q{x - 66} 128 {x - 46} 124 Q{x - 40} 100 {x - 24} 112 Q{x - 12} 92 {x - 2} 112 V160 Z M{x + 4} 160 V118 Q{x + 14} 98 {x + 28} 116 Q{x + 48} 112 {x + 52} 134 Q{x + 66} 142 {x + 58} 160 Z", "#e2e8f0", 2, "#1e293b") + _path(f"M{x - 66} 196 Q{x - 40} 164 {x - 12} 190 M{x + 12} 190 Q{x + 40} 164 {x + 66} 196", "#94a3b8", 3) + _t(x, 226, n, _WHT, 12))
+    p.append(_tick44(234, 140, True, 1.0))
+    p.append(_panel(456, 50, 420, 190, "ONE ROOT FILLING MAY BE ENOUGH"))
+    for x, n in ((566, "before death"), (766, "after death")):
+        p.append(f'<rect x="{x - 60}" y="80" width="120" height="126" rx="6" fill="#020617" stroke="#64748b"/>' + _path(f"M{x - 26} 96 H{x + 26} L{x + 20} 132 L{x + 10} 192 Q{x} 202 {x - 10} 192 L{x - 20} 132 Z", "#94a3b8", 1.5, "#64748b") + _path(f"M{x - 18} 96 H{x + 14} L{x + 8} 114 L{x - 6} 110 Z", "none", 0, "#fff") + _path(f"M{x} 116 Q{x + 6} 150 {x + 1} 188", "#fff", 4) + _t(x, 226, n, _WHT, 12))
+    p.append(_tick44(666, 140, True, 1.0))
+    p.append(_panel(24, 252, 420, 120, "SUPERIMPOSITION: RUXTON, 1935") + '<g transform="translate(130 326) scale(0.62)">' + _sk07(0, 0, "", True) + _path("M-68 14 Q-72 -70 8 -78 Q90 -70 80 14", "#fbbf24", 3, "none", "7 6") + '</g>' + _t(330, 300, "photograph (dotted) laid", _WHT, 12) + _t(330, 318, "over the skull film", _WHT, 12) + _t(330, 336, "at the same angle", _WHT, 12))
+    p.append(_panel(456, 252, 420, 120, "FACE BUILT ON A SKULL") + '<g transform="translate(562 326) scale(0.62)">' + _sk07(0, 0, "", True) + "".join(_line(a, b, c, d, "#fbbf24", 6) for a, b, c, d in ((-42, -44, -52, -56), (-54, -16, -70, -18), (-50, 22, -66, 28), (0, -68, 0, -84), (62, -34, 78, -42))) + '</g>' + _t(764, 300, "pegs: tissue thickness", _YEL, 12) + _t(764, 318, "clay: muscle, then skin", _WHT, 12) + _t(764, 336, "hair stays unknown", _RED, 12))
+    p.append(_t(450, 400, "Silicate and calcium hydroxide linings may vanish; amalgam, crowns and root fillings stay", _WHT, 12) + _t(450, 424, "Frontal sinus: from the 2nd year to about 20; larger in males", _GRN, 12) + _t(450, 448, "Sassouni planes: cranial base, palatal, occlusal, mandibular", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _fix48(x, y, kind):
+    """Implant fixture on a film, about 36 by 130."""
+    g = "#cbd5e1"
+    def body(t, n=0):
+        r = f'<rect x="{x - 15}" y="{y - 60}" width="30" height="{t}" rx="{9 if kind == "imz" else 2}" fill="{g}"/>'
+        return r + "".join(_path(f"M{x - 20} {y - 52 + (t - 16) / n * i} H{x + 20}", g, 3 if n > 8 else 5) for i in range(n))
+    if kind == "std":
+        return body(120, 12) + _oval(x, y + 44, 6, 6, "#020617", "none", 0) + _path(f"M{x - 15} {y + 60} V{y + 30} M{x + 15} {y + 60} V{y + 30}", "#475569", 5)
+    if kind == "self":
+        return body(120, 11) + _oval(x, y + 42, 5, 11, "#020617", "none", 0)
+    if kind == "hollow":
+        return body(120, 6) + "".join(_oval(x + (-6 if k % 2 else 6), y - 16 + 26 * k, 5, 5, "#020617", "none", 0) + _oval(x + (9 if k % 2 else -9), y - 16 + 26 * k, 4, 5, "#334155", "none", 0) for k in range(3))
+    if kind == "solid":
+        return body(120, 6)
+    if kind == "astra":
+        return body(120, 14) + _path(f"M{x + 15} {y + 60} V{y + 28} H{x + 7} V{y + 60} Z", "none", 0, "#334155")
+    return body(120) + f'<rect x="{x - 4}" y="{y + 10}" width="8" height="36" rx="4" fill="#020617"/>' + _path(f"M{x - 15} {y + 12} q6 16 0 32 M{x + 15} {y + 12} q-6 16 0 32", "#020617", 3)
+
+
+def _svg_m48_implants():
+    p = _open14(400, "IMPLANTS ON A FILM: COUNT THREADS, HOLES, CUTS (DMR p972-978)")
+    for i, (k, a, b, c) in enumerate((("std", "BRANEMARK", "12 threads, 1 hole", "4 cuts"), ("self", "SELF TAPPING", "11 threads", "2 long holes, no cuts"), ("hollow", "BONEFIT HOLLOW", "9 holes, 3 levels", "coarse thread"), ("solid", "BONEFIT SOLID", "coarse thread", "no holes"), ("astra", "ASTRA", "fine thread", "3 cuts, no holes"), ("imz", "IMZ", "no thread", "4 slits, round base"))):
+        x = 24 + 143 * i
+        p.append(f'<rect x="{x}" y="50" width="137" height="238" rx="8" fill="#020617" stroke="#64748b"/>' + _t(x + 68, 74, a, _ACCENT, 12, weight="700") + _fix48(x + 68, 156, k) + _t(x + 68, 252, b, _WHT, 11.5) + _t(x + 68, 272, c, _WHT, 11.5))
+    p.append(_t(450, 318, "Round perforation: one dot at right angles, two dots at 45 degrees, a band when parallel to the film", _YEL, 12) + _t(450, 344, "Burnout at the cuts makes the apex look conical when it is not", _WHT, 12) + _t(450, 370, "Swede vent looks like Branemark standard.   Micro vent: flutes, 2 apical threads, hydroxyapatite", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _stage48(x, y, s):
+    """Demirjian stages A to H for a molar, crown up; y is the neck line."""
+    e, d = "#f1f5f9", "#fde68a"
+    r = _oval(x, y - 6, 34, 42 if s in "ABCD" else 66, "none", "#475569", 1.5) if s in "ABCDE" else ""
+    if s == "A":
+        return r + _path(f"M{x - 16} {y - 18} l-6 9 h12 Z M{x + 16} {y - 18} l-6 9 h12 Z M{x} {y - 22} l-6 9 h12 Z", "none", 0, e)
+    if s == "B":
+        return r + _path(f"M{x - 24} {y - 8} Q{x - 18} {y - 28} {x - 9} {y - 20} Q{x} {y - 32} {x + 9} {y - 20} Q{x + 18} {y - 28} {x + 24} {y - 8} Q{x} {y - 18} {x - 24} {y - 8} Z", "none", 0, e)
+    crown = f"M{x - 24} {y} Q{x - 30} {y - 32} {x - 12} {y - 30} L{x} {y - 25} L{x + 12} {y - 30} Q{x + 30} {y - 32} {x + 24} {y}"
+    if s == "C":
+        return r + _path(f"M{x - 25} {y - 10} Q{x - 27} {y - 32} {x - 12} {y - 30} L{x} {y - 25} L{x + 12} {y - 30} Q{x + 27} {y - 32} {x + 25} {y - 10} Q{x} {y - 18} {x - 25} {y - 10} Z", "none", 0, e) + _path(f"M{x - 20} {y - 9} Q{x} {y - 16} {x + 20} {y - 9}", d, 4)
+    L = {"D": 6, "E": 22, "F": 40, "G": 52, "H": 56}[s]
+    w = {"D": 0, "E": 5, "F": 5, "G": 3, "H": 0}[s]
+    r += _path(crown + f" Z", "#94a3b8", 1, e)
+    if s == "D":
+        return r + _path(f"M{x - 24} {y} l2 7 M{x + 24} {y} l-2 7", d, 4) + _path(f"M{x - 13} {y - 2} L{x - 8} {y - 14} H{x + 8} L{x + 13} {y - 2} Z", "none", 0, "#fb7185")
+    r += _path(f"M{x - 24} {y} L{x - 18} {y + L} H{x - 8} L{x - 4} {y + 12} H{x + 4} L{x + 8} {y + L} H{x + 18} L{x + 24} {y} Z", "#a16207", 1, d)
+    r += _path(f"M{x - 13} {y - 12} H{x + 13} L{x + 13} {y + L} H{x + 13 - w} L{x + 8} {y + 4} H{x - 8} L{x - 13 + w} {y + L} H{x - 13} Z", "none", 0, "#fb7185")
+    if s == "H":
+        r += _path(f"M{x - 19} {y + L - 2} Q{x - 13} {y + L + 8} {x - 7} {y + L - 2} Z M{x + 7} {y + L - 2} Q{x + 13} {y + L + 8} {x + 19} {y + L - 2} Z", "#a16207", 1, d)
+    return r
+
+
+def _svg_m48_age_young():
+    p = _open14(460, "TOOTH FORMATION TELLS THE AGE (DMR p954-964)")
+    for i, (s, a, b) in enumerate((("A", "cones", "not joined"), ("B", "cusps", "joined"), ("C", "occlusal enamel", "dentin starts"), ("D", "crown", "complete"), ("E", "root shorter", "than crown"), ("F", "root equal", "or longer"), ("G", "canals parallel", "apex open"), ("H", "apex", "closed"))):
+        x = 24 + 107 * i
+        p.append(f'<rect x="{x}" y="50" width="101" height="190" rx="8" fill="{_PANEL}" stroke="#3b82f6"/>' + _t(x + 50, 74, s, _YEL, 16, weight="700") + _stage48(x + 50, 132, s) + _t(x + 50, 212, a, _WHT, 11) + _t(x + 50, 228, b, _WHT, 11))
+    p.append(_t(450, 262, "DEMIRJIAN: rate 7 lower teeth A to H, change to scores, add (out of 100), read the graph", _GRN, 12.5, weight="700"))
+    p.append(_panel(24, 276, 852, 100, "OTHER METHODS"))
+    for i, (a, b, c) in enumerate((("SCHOUR, MASSLER", "life-size atlas", "match and read"), ("MOORREES", "14 stages", "mean and 2 SD"), ("NOLLA", "add the stages", "14 teeth finished: 140"), ("THIRD MOLAR", "root formed at 18", "apex closed at 19"))):
+        p.append(_t(130 + 213 * i, 316, a, "#7dd3fc", 13, weight="700") + _t(130 + 213 * i, 338, b, _WHT, 12) + _t(130 + 213 * i, 358, c, _WHT, 12))
+    p.append(_t(450, 402, "Formation is a better guide than eruption.   Girls are ahead: lower canine up to 11 months", _WHT, 12) + _t(450, 426, "Not in endocrine disease.   Demirjian fails if the mandible is lost and leaves out the third molar", _RED, 12) + _t(450, 450, "Female age = 0.95 x male age (first molar)", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m48_age_adult():
+    p = _open14(470, "ADULT AGE: TOOTH AND MANDIBLE (DMR p960-966)")
+    p.append(_panel(24, 50, 420, 270, "GUSTAFSON: YOUNG AND OLD TOOTH"))
+    p.append(_path("M110 90 Q130 78 150 90 L156 150 L140 290 Q130 300 120 290 L104 150 Z", "#a16207", 1.5, "#fde68a") + _path("M110 90 Q130 78 150 90 L156 150 Q148 126 130 118 Q112 126 104 150 Z", "#94a3b8", 1, "#f1f5f9") + _path("M130 128 L138 160 L132 284 H128 L122 160 Z", "none", 0, "#fb7185"))
+    p.append(_path("M242 116 L282 108 L290 156 L274 290 Q262 304 250 290 L234 156 Z", "#a16207", 1.5, "#fde68a") + _path("M282 108 L290 156 Q284 134 276 124 Z M242 116 L234 156 Q240 136 248 126 Z", "#94a3b8", 1, "#f1f5f9") + _path("M262 172 L265 200 L263 280 H261 L259 200 Z", "none", 0, "#fb7185") + _path("M247 262 L250 290 Q262 304 274 290 L277 262 L268 256 L262 284 L256 256 Z", "none", 0, "#93c5fd") + _path("M243 236 Q240 280 250 294 Q262 308 274 294 Q284 280 281 236", "#a16207", 5))
+    p.append(_lb30(262, 200, [(2, -92, "A attrition", _WHT, 1), (4, -44, "S secondary dentin", _WHT, 1), (26, -18, "P attachment lower", _WHT, 1), (18, 46, "C cementum", _WHT, 1), (2, 76, "T translucency", "#93c5fd", 1), (10, 98, "R resorption", _WHT, 1)], 44, 12))
+    p.append(_t(130, 314, "young", _WHT, 12) + _t(262, 317, "old", _WHT, 12))
+    p.append(_panel(456, 50, 420, 270, "MANDIBLE"))
+    def man(x, y, ang, alv, fy, n, a, b, col="#e7d3a8"):
+        r = _path(f"M{x - 80} {y + 24} L{x + 26} {y + 28} Q{x + 40} {y + 26} {x + 44} {y + 10} L{x + 44 + ang} {y - 50} L{x + 24 + ang} {y - 52} L{x + 10 + ang * 0.3} {y - 8 + alv} L{x - 80} {y - 8 + alv} Z", "#a16207", 1.5, col)
+        r += _oval(x - 40, y + fy, 4, 4, "#1e293b", "none", 0)
+        if n:
+            r += "".join(f'<rect x="{x - 76 + 16 * k}" y="{y - 26}" width="12" height="20" rx="3" fill="#f1f5f9" stroke="#94a3b8"/>' for k in range(n))
+        return r + _t(x + 210, y - 14, a, _YEL, 13, weight="700") + _t(x + 210, y + 6, b, _WHT, 12)
+    p.append('<g transform="translate(66 34) scale(0.88)">' + man(560, 124, 34, 6, 18, 0, "BIRTH", "canal low, angle obtuse") + man(560, 206, 4, 0, 8, 5, "ADULT: 110 degrees", "foramen midway") + man(560, 288, 30, 14, 9, 0, "OLD: 140 degrees", "foramen near upper border") + '</g>')
+    p.append(_t(450, 346, "Gustafson: A + S + P + C + T + R, error 3.6 years.   Modified: (A + D + T + CE) / 4", _GRN, 12.5) + _t(450, 372, "Cementum: 0.030 mm in ten years; eruption age + number of lines", _WHT, 12) + _t(450, 398, "Pulp to tooth ratio: 0.333 young, 0.125 old", _WHT, 12) + _t(450, 424, "Skeletal age: hand-wrist film, long bones, epiphyses", _WHT, 12) + _t(450, 450, "Nair Hospital formula, 25-45 years: 88 percent fit", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m48_sex_race():
+    p = _open14(460, "SEX AND RACE (DMR p968-970)")
+    p.append(_panel(24, 50, 270, 200, "MALE") + _panel(306, 50, 270, 200, "FEMALE"))
+    p.append('<g transform="translate(24 24) scale(0.84)">' + _sk07(166, 146, _path("M112 126 q-12 4 -8 14", "#ef4444", 5) + _path("M196 180 l8 6 M188 186 l8 6 M204 172 l8 6", "#ef4444", 3), True) + '</g>' + _t(158, 218, "ridge prominent, orbit square", _WHT, 12) + _t(158, 236, "jaw angle rough, turned out", _WHT, 12))
+    p.append('<g transform="translate(70 24) scale(0.84)">' + _sk07(448, 146, _path("M396 96 Q388 112 390 134", "#34d399", 4), True, "#f8e7ee") + '</g>' + _t(440, 218, "forehead vertical, ridge small", _WHT, 12) + _t(440, 236, "jaw angle smooth, rounded", _WHT, 12))
+    p.append(_panel(588, 50, 288, 200, "PULP CELLS") + _oval(662, 130, 44, 40, "#312e81", "#a78bfa", 2) + _oval(626, 146, 9, 6, "#f472b6", "none", 0) + _t(662, 192, "Barr body", "#f9a8d4", 13, weight="700") + _t(662, 210, "female", _WHT, 12) + _oval(802, 130, 44, 40, "#1e293b", "#94a3b8", 2) + _oval(812, 122, 5, 5, "#fde047", "none", 0) + _t(802, 192, "F body: Y glows", _YEL, 13, weight="700") + _t(802, 210, "male", _WHT, 12) + _t(732, 236, "amelogenin gene: XX or XY", _GRN, 12))
+    p.append(_panel(24, 262, 420, 116, "HOW SURE?"))
+    for i, (n, v) in enumerate((("skeleton", 98), ("sciatic notch", 95), ("skull", 90), ("long bones", 80), ("lower canine", 74.3))):
+        y = 290 + 17 * i
+        p.append(_t(130, y + 9, n, _WHT, 11, "end") + f'<rect x="138" y="{y}" width="{v * 2.4}" height="11" rx="2" fill="#38bdf8"/>' + _t(144 + v * 2.4, y + 10, f"{v}", _YEL, 11, "start"))
+    p.append(_panel(456, 262, 420, 116, "RACIAL SIGNS"))
+    p.append(_path("M500 298 Q524 286 548 298 L544 346 H504 Z", "#94a3b8", 1.5, "#f1f5f9") + _path("M508 302 Q512 330 510 344 M540 302 Q536 330 538 344", "#94a3b8", 5) + _t(524, 366, "shovel: Mongoloid", _WHT, 11.5))
+    p.append(f'<rect x="632" y="294" width="56" height="50" rx="12" fill="#f1f5f9" stroke="#94a3b8"/>' + _path("M660 298 V340 M638 318 H684", "#94a3b8", 2) + _oval(634, 306, 8, 8, "#fbbf24", "#a16207", 1) + _t(660, 366, "Carabelli: Caucasian", _WHT, 11.5))
+    p.append(f'<g transform="translate(800 312) scale(0.8)">{_molar21(0, 0)}</g>' + _oval(800, 326, 5, 5, "#fbbf24", "#a16207", 1) + _t(800, 366, "enamel pearl: Eskimo", _WHT, 11.5))
+    p.append(_t(450, 406, "Drumstick in neutrophils: female.   Sex can also be read from hair roots, saliva and cigarette ends", _WHT, 12) + _t(450, 430, "Race is hard to tell because of intermarriage; racial terms are those of the book", "#cbd5e1", 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m48_bite_marks():
+    def bows(x, y):
+        r = ""
+        for k in (-1, 1):
+            for i in range(6):
+                a = (-62.5 + 25 * i) * 3.14159 / 180
+                import math
+                r += f'<rect x="{x + 52 * math.sin(a) - 8:.1f}" y="{y + k * 40 * math.cos(a) - 3:.1f}" width="16" height="6" rx="2" fill="#7f1d1d" transform="rotate({k * -(-62.5 + 25 * i) * 0.8:.0f} {x + 52 * math.sin(a):.1f} {y + k * 40 * math.cos(a):.1f})"/>'
+        return r
+    p = _open14(470, "BITE MARKS (TOM p1021-1024)")
+    p.append(_panel(24, 50, 276, 200, "HUMAN: TWO BOWS") + f'<rect x="44" y="80" width="236" height="130" rx="10" fill="#c9a58c"/>' + bows(150, 144) + '<rect x="222" y="86" width="16" height="118" fill="#f8fafc"/>' + "".join(_line(222, 92 + 12 * i, 230, 92 + 12 * i, "#0f172a", 1) for i in range(10)) + _t(162, 234, "gap at each side; scale beside it", _WHT, 12))
+    p.append(_panel(312, 50, 276, 200, "ANIMAL: DEEP U") + '<rect x="332" y="80" width="236" height="130" rx="10" fill="#c9a58c"/>' + _path("M406 96 V150 Q410 196 450 196 Q490 196 494 150 V96", "#7f1d1d", 7, "none", "10 6") + _t(450, 234, "long narrow arch", _WHT, 12))
+    p.append(_panel(600, 50, 276, 200, "BITTEN FOOD") + _kv37(738, 126, [("I  Chocolate", "breaks early", _WHT), ("II  Apple", "piece torn off", _WHT), ("III  Cheese", "bitten through", _WHT)], 244, 30, 12.5) + _t(738, 200, "Apple: Campden solution", _GRN, 12) + _t(738, 222, "Cheese, chocolate: refrigerate", _GRN, 12) + _t(738, 240, "never deep freeze", _RED, 12))
+    for i, (a, b, c) in enumerate((("1 PHOTOGRAPH", "right angle, scale", "#38bdf8"), ("2 SWAB", "saliva: deep freeze", "#34d399"), ("3 IMPRESSION", "silicone, then cast", "#fbbf24"), ("4 SUSPECT", "consent, own cast", "#f472b6"), ("5 OVERLAY", "transparent sheet", "#a78bfa"))):
+        x = 24 + 172 * i
+        p.append(f'<rect x="{x}" y="266" width="152" height="62" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(x + 76, 292, a, c, 12.5, weight="700") + _t(x + 76, 313, b, _WHT, 11.5) + (_arr(x + 153, 297, x + 170, 297, "#94a3b8", 2) if i < 4 else ""))
+    p.append(_t(450, 358, "Dent recovers in 10-20 minutes; color and swelling last 24-72 hours", _RED, 12.5) + _t(450, 384, "Child abuse: cheeks, buttocks, arms.   Sexual assault: breast, nipple.   Self: tongue, lips", _WHT, 12) + _t(450, 410, "Offensive bite: on the victim.   Defensive bite: on the assailant", _WHT, 12) + _t(450, 436, "Wounds: incised is long, stab is deep, laceration is blunt, a bite is an imprint abrasion", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m48_medicolegal():
+    p = _open14(460, "THE DENTIST AND THE LAW (TOM p1025-1026)")
+    p.append(_t(450, 62, "DENTIST ACT 1948", _YEL, 15, weight="700"))
+    p.append(_panel(24, 76, 420, 130, "DENTAL COUNCIL OF INDIA") + _panel(456, 76, 420, 130, "STATE DENTAL COUNCIL"))
+    for i, a in enumerate(("Dental register", "Dental education", "Foreign qualifications", "Appeals and warnings")):
+        p.append(_t(234, 122 + 22 * i, a, _WHT, 13))
+    for i, a in enumerate(("Dentist register of the state", "Disciplinary control", "Warning notice for misconduct")):
+        p.append(_t(666, 122 + 26 * i, a, _WHT, 13))
+    p.append(_panel(24, 218, 276, 150, "AVOID NEGLIGENCE") + _panel(312, 218, 276, 150, "MISCONDUCT") + _panel(600, 218, 276, 150, "PENAL CODE, AS PRINTED"))
+    for i, a in enumerate(("Informed consent", "Full, legible records", "Ordinary skill and care", "Sensitivity test", "Never guarantee a cure")):
+        p.append(_tick44(52, 254 + 22 * i, True, 0.5) + _t(72, 259 + 22 * i, a, _WHT, 12.5, "start"))
+    for i, a in enumerate(("Advertising, touts", "False certificates", "Disclosing secrets", "Drunk at work", "Helping the unqualified")):
+        p.append(_tick44(340, 254 + 22 * i, False, 0.5) + _t(360, 259 + 22 * i, a, _WHT, 12.5, "start"))
+    p.append(_kv37(738, 304, [("304 (A)", "death by negligence", _RED), ("320", "grievous hurt", _RED), ("197", "false certificate", _YEL), ("191-193", "false evidence", _YEL), ("201, 204", "destroying evidence", _YEL)], 244, 22, 12.5))
+    p.append(_t(450, 396, "Grievous hurt includes fracture of a tooth, disfigured face, or 20 days of severe pain", _RED, 12.5) + _t(450, 420, "A third person is present when a female patient is examined; never abandon a patient", _WHT, 12) + _t(450, 444, "Extra: the codes were replaced on 1 July 2024; check the new section numbers", "#cbd5e1", 12) + '</svg>')
+    return "".join(p)
+
+
+REGISTRY.update({"om_m48_" + k: v for k, v in {"scope": _svg_m48_scope, "identification": _svg_m48_identification, "mass_disaster": _svg_m48_mass_disaster, "pm_radiography": _svg_m48_pm_radiography, "comparison": _svg_m48_comparison, "implants": _svg_m48_implants, "age_young": _svg_m48_age_young, "age_adult": _svg_m48_age_adult, "sex_race": _svg_m48_sex_race, "bite_marks": _svg_m48_bite_marks, "medicolegal": _svg_m48_medicolegal}.items()})
+LAYMAN_ANALOGIES.update({"om_m48_" + k: {"title": t, "analogy": a} for k, t, a in (
+    ('scope', 'Library Card', 'The mouth is a card with 160 boxes; compare it with the card kept by the dentist.'),
+    ('identification', 'Key and Lock', 'The dead mouth is the lock; the old record is the only key that turns.'),
+    ('mass_disaster', 'Sorting Lost Luggage', 'Labels first, then color and size, and last of all open the bag: record, serology, DNA.'),
+    ('pm_radiography', 'Same Camera, Same Spot', 'Two photographs can be compared only when taken from the same place.'),
+    ('comparison', 'Coastline on a Map', 'The edge of the frontal sinus is a coastline found in only one country.'),
+    ('implants', 'Screw Shop', 'Know the screw by its thread, slots and holes.'),
+    ('age_young', 'House Under Construction', 'Count which floor is finished to know how long the builders have worked.'),
+    ('age_adult', 'Old Shoe', 'A finished shoe tells its age only by its wear.'),
+    ('sex_race', 'Many Witnesses', 'Each bone is a witness; the more agree, the surer the verdict.'),
+    ('bite_marks', 'Footprint in Wet Sand', 'It is clear at once and washed away soon: photograph it first.'),
+    ('medicolegal', 'Seat Belt', 'Consent and records feel useless until the crash.'),
+)})
+FLASHCARDS.update(_cards25(_chapters_of("om_forensic_dentistry")))
+# ---- END TOM Chapter 48

@@ -1524,6 +1524,21 @@ CHAPTERS = [
 | **Mouthwash** | Supragingival only | Peroxide in ANUG; alcohol softens composite (TOM p1012-1013) |
 | **Chlorhexidine** | Substantivity; 0.2 or 0.12 percent | Stain, taste, calculus (TOM p1012-1014) |
 | **Gum paint** | Antiseptic and tannic acid | 3-4 drops, 3-4 times a day (TOM p1014-1015) |"""
+            },
+            {
+                "title": "TOM Chapter 48: Forensic Dentistry",
+                "content": """| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Definition** | Dental science for law and justice | Comparison, exclusion (TOM p1018) |
+| **Records** | 7-10 years; cross out, never erase | Child: to maturity (TOM p1018-1019) |
+| **Socket** | Clot; 14 days fibrous; 6-12 months gone | Clean, sharp: postmortem (TOM p1019) |
+| **Mass disaster** | X-ray, UV, serology, DNA; CAPMI | MSCT 60 seconds (TOM p1020; DMR p972) |
+| **Skull film** | Frontal sinus is unique | 2nd year to 20 (DMR p952) |
+| **Child age** | Schour, Moorrees 14, Nolla sum, Demirjian A-H | Third molar 18-19 (DMR p955-963) |
+| **Adult age** | Gustafson: A S P C T R, error 3.6 years | Angle 110 to 140 (DMR p960-965) |
+| **Sex** | Skeleton 98, notch 95, skull 90, bones 80, canine 74.3 percent | Barr body, amelogenin (DMR p969) |
+| **Bite mark** | Photograph, swab, impression, consent, overlay | Two bows; U is animal (TOM p1022-1024) |
+| **Law** | Dentist Act 1948; 304 (A), 320 IPC as printed | Tooth fracture is grievous (TOM p1025-1026) |"""
             }
         ]
     }
