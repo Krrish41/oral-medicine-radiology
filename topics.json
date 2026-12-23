@@ -15789,18 +15789,208 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 106,
-    "readingTime": "106 min read",
+    "id": "ct-imaging-for-anatomy-scout-view-spr-hounsfield-scale-and-windowing",
+    "title": "CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing",
+    "category": "Radiology: Normal Anatomy and Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "omr",
     "portalName": "Oral Medicine and Radiology Pro",
     "paper": "Year IV \u00b7 OMR",
     "chapter": 832,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/ct-imaging-for-anatomy-scout-view-spr-hounsfield-scale-and-windowing",
+    "order": 832,
+    "tags": [
+      "Radiology: Normal Anatomy and Implants",
+      "omr",
+      "ct-imaging-for-anatomy-scout-view-spr-hounsfield-scale-and-windowing"
+    ]
+  },
+  {
+    "id": "ct-image-evaluation-and-processing-region-of-interest-multiplanar-reformation-sliding-thin-slab-and-three-dimensional-displays",
+    "title": "CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays",
+    "category": "Radiology: Normal Anatomy and Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 833,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/ct-image-evaluation-and-processing-region-of-interest-multiplanar-reformation-sliding-thin-slab-and-three-dimensional-displays",
+    "order": 833,
+    "tags": [
+      "Radiology: Normal Anatomy and Implants",
+      "omr",
+      "ct-image-evaluation-and-processing-region-of-interest-multiplanar-reformation-sliding-thin-slab-and-three-dimensional-displays"
+    ]
+  },
+  {
+    "id": "mr-imaging-for-anatomy-signal-formation-image-contrast-t1-t2-and-proton-density-weighting-t2-and-spatial-encoding",
+    "title": "MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding",
+    "category": "Radiology: Normal Anatomy and Implants",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 834,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/mr-imaging-for-anatomy-signal-formation-image-contrast-t1-t2-and-proton-density-weighting-t2-and-spatial-encoding",
+    "order": 834,
+    "tags": [
+      "Radiology: Normal Anatomy and Implants",
+      "omr",
+      "mr-imaging-for-anatomy-signal-formation-image-contrast-t1-t2-and-proton-density-weighting-t2-and-spatial-encoding"
+    ]
+  },
+  {
+    "id": "ct-and-mri-anatomy-of-the-neck-muscles-vessels-nerves-cervical-lymph-node-levels-and-thyroid",
+    "title": "CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid",
+    "category": "Radiology: Normal Anatomy and Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 835,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/ct-and-mri-anatomy-of-the-neck-muscles-vessels-nerves-cervical-lymph-node-levels-and-thyroid",
+    "order": 835,
+    "tags": [
+      "Radiology: Normal Anatomy and Implants",
+      "omr",
+      "ct-and-mri-anatomy-of-the-neck-muscles-vessels-nerves-cervical-lymph-node-levels-and-thyroid"
+    ]
+  },
+  {
+    "id": "ct-anatomy-of-the-nasopharynx-fossa-of-rosenmuller-parapharyngeal-space-and-muscles-of-mastication",
+    "title": "CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication",
+    "category": "Radiology: Normal Anatomy and Implants",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 836,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/ct-anatomy-of-the-nasopharynx-fossa-of-rosenmuller-parapharyngeal-space-and-muscles-of-mastication",
+    "order": 836,
+    "tags": [
+      "Radiology: Normal Anatomy and Implants",
+      "omr",
+      "ct-anatomy-of-the-nasopharynx-fossa-of-rosenmuller-parapharyngeal-space-and-muscles-of-mastication"
+    ]
+  },
+  {
+    "id": "ct-and-mri-anatomy-of-the-tongue-and-floor-of-the-oral-cavity",
+    "title": "CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity",
+    "category": "Radiology: Normal Anatomy and Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 837,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/ct-and-mri-anatomy-of-the-tongue-and-floor-of-the-oral-cavity",
+    "order": 837,
+    "tags": [
+      "Radiology: Normal Anatomy and Implants",
+      "omr",
+      "ct-and-mri-anatomy-of-the-tongue-and-floor-of-the-oral-cavity"
+    ]
+  },
+  {
+    "id": "ct-and-mri-anatomy-of-the-salivary-glands-parotid-facial-nerve-landmarks-and-submandibular-gland",
+    "title": "CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland",
+    "category": "Radiology: Normal Anatomy and Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 838,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/ct-and-mri-anatomy-of-the-salivary-glands-parotid-facial-nerve-landmarks-and-submandibular-gland",
+    "order": 838,
+    "tags": [
+      "Radiology: Normal Anatomy and Implants",
+      "omr",
+      "ct-and-mri-anatomy-of-the-salivary-glands-parotid-facial-nerve-landmarks-and-submandibular-gland"
+    ]
+  },
+  {
+    "id": "ct-anatomy-of-the-sinonasal-region-maxillary-sinus-recesses-septa-ethmomaxillary-plate-lamina-papyracea-and-retroantral-fat",
+    "title": "CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat",
+    "category": "Radiology: Normal Anatomy and Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 839,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/ct-anatomy-of-the-sinonasal-region-maxillary-sinus-recesses-septa-ethmomaxillary-plate-lamina-papyracea-and-retroantral-fat",
+    "order": 839,
+    "tags": [
+      "Radiology: Normal Anatomy and Implants",
+      "omr",
+      "ct-anatomy-of-the-sinonasal-region-maxillary-sinus-recesses-septa-ethmomaxillary-plate-lamina-papyracea-and-retroantral-fat"
+    ]
+  },
+  {
+    "id": "dentascan-images-locating-the-mandibular-canal-by-cortical-niche-sign-triangulation-and-interpolation",
+    "title": "Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation",
+    "category": "Radiology: Normal Anatomy and Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 840,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/dentascan-images-locating-the-mandibular-canal-by-cortical-niche-sign-triangulation-and-interpolation",
+    "order": 840,
+    "tags": [
+      "Radiology: Normal Anatomy and Implants",
+      "omr",
+      "dentascan-images-locating-the-mandibular-canal-by-cortical-niche-sign-triangulation-and-interpolation"
+    ]
+  },
+  {
+    "id": "sectional-atlas-of-the-head-and-neck-labelled-ct-landmarks-by-level-and-the-book-s-key-to-157-structures",
+    "title": "Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures",
+    "category": "Radiology: Normal Anatomy and Implants",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 841,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/sectional-atlas-of-the-head-and-neck-labelled-ct-landmarks-by-level-and-the-book-s-key-to-157-structures",
+    "order": 841,
+    "tags": [
+      "Radiology: Normal Anatomy and Implants",
+      "omr",
+      "sectional-atlas-of-the-head-and-neck-labelled-ct-landmarks-by-level-and-the-book-s-key-to-157-structures"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
+    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 108,
+    "readingTime": "108 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 842,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "order": 832,
+    "order": 842,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omr",

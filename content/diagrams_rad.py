@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Original inline SVG schematics, analogies and flashcards for Part B Radiology, DMR Reference Chapters 14 to 19.
+Original inline SVG schematics, analogies and flashcards for Part B Radiology, DMR Reference Chapters 14 to 20.
 Merged into the registries of diagrams_data.py. Zero textbook images, radiographs or Unicode emojis.
 """
 
@@ -1375,5 +1375,269 @@ FLASHCARDS.update({
         {"q": "Candlestick?", "a": "Pyknodysostosis (p395)."},
         {"q": "Codman's triangle?", "a": "Osteosarcoma (p395)."},
         {"q": "Salt and pepper?", "a": "Hyperparathyroidism (p395)."},
+    ],
+})
+
+
+# ---------------------------------------------------------------- DMR Chapter 20
+
+def _ell(cx, cy, rx, ry, col="#e2e8f0", fill="none", width=1.5, extra=""):
+    return f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" fill="{fill}" stroke="{col}" stroke-width="{width}"{extra}/>'
+
+
+def _svg_r20_hu():
+    p = [_panel(24, 50, 560, 370, "HOUNSFIELD SCALE (TABLE 20.1)")]
+    y0 = lambda hu: 380 - (hu + 1000) * 0.14
+    for hu in (-1000, -500, 0, 500, 1000):
+        p += [_line(92, f"{y0(hu):.0f}", 566, f"{y0(hu):.0f}", "#334155", hu != 0, 1), _t(84, f"{y0(hu) + 4:.0f}", str(hu), "#fde68a", 11, "end")]
+    bars = [("Air", -1000, -990, "-990 to -1000", _G), ("Lungs", -950, -550, "-550 to -950", "#60a5fa"), ("Fat", -100, -80, "-80 to -100", _Y), ("Water", -4, 4, "-4 to +4", "#60a5fa"), ("Blood", 50, 60, "50 to 60", _RED), ("Liver", 50, 70, "50 to 70", _RED), ("Spongy", 50, 200, "50 to 200", _GREEN), ("Compact", 250, 1040, "250 upwards", _W)]
+    for i, (n, a, b, v, c) in enumerate(bars):
+        x = 102 + i * 59
+        top, h = y0(b), max(4, (b - a) * 0.14)
+        p.append(f'<rect x="{x}" y="{top:.0f}" width="38" height="{h:.0f}" fill="{c}"/>')
+        ty = top - 20 if n != "Compact" else top + h + 16
+        p += [_t(x + 19, f"{ty:.0f}", n, _W, 10.5, "middle", 700), _t(x + 19, f"{ty + 13:.0f}", v, "#cbd5e1", 8.5)]
+    p += [_t(304, 408, "Kidneys 20 to 40, pancreas 30 to 50 HU", _G, 10.5)]
+    p += [_panel(600, 50, 276, 196, "WINDOWING"), '<defs><linearGradient id="r20w" x1="0" x2="1"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient></defs>', _rect(620, 112, 70, 34, _G, "#000"), f'<rect x="690" y="112" width="96" height="34" fill="url(#r20w)" stroke="{_G}"/>', _rect(786, 112, 70, 34, _G, "#fff")]
+    p += [_arr(738, 92, 738, 110, _V), _t(738, 88, "Level = center", "#ddd6fe", 11), _line(690, 158, 786, 158, _GREEN, False, 2), _line(690, 152, 690, 164, _GREEN), _line(786, 152, 786, 164, _GREEN), _t(738, 180, "Width = range shown", "#6ee7b7", 11), _t(738, 206, "Wide window: less contrast", _W, 11), _t(738, 226, "Eye sees about 80 grays", _W, 11)]
+    p += [_panel(600, 258, 276, 162, "CT NUMBER"), _t(738, 304, "1000 x (mu - mu water) / mu water", _Y, 12, "middle", 700), _t(738, 332, "Water 0, air -1000", _W, 11.5), _t(738, 354, "Scanners: -1024 to +3071 HU", _W, 11.5), _t(738, 384, "Scout: beam fixed, couch moves", "#93c5fd", 11.5), _t(738, 402, "Line width 1.5 - 2 mm", "#93c5fd", 11.5)]
+    return _svg(900, 440, "HOUNSFIELD SCALE AND WINDOWING (DMR p397-399)", p)
+
+
+def _svg_r20_mpr():
+    p = [_panel(24, 50, 270, 330, "AXIAL STACK")]
+    for i in range(7):
+        y = 290 - i * 26
+        p.append(f'<polygon points="70,{y} 200,{y} 250,{y - 34} 120,{y - 34}" fill="#1e3a6e" fill-opacity="0.85" stroke="#60a5fa"/>')
+    p += [_t(159, 330, "Same rows and columns aligned", _W, 11.5), _t(159, 352, "First result of every CT", "#cbd5e1", 11)]
+    p += [_arr(300, 215, 326, 215), _panel(332, 50, 270, 330, "MPR: ANY PLANE")]
+    for i, (n, c) in enumerate([("Axial", "#60a5fa"), ("Sagittal", _GREEN), ("Coronal", _Y), ("Oblique", _V)]):
+        x, y = 350 + (i % 2) * 122, 90 + (i // 2) * 116
+        p += [_rect(x, y, 112, 104, c, "#0b1329", 1.8), _t(x + 56, y + 94, n, c, 11.5, "middle", 700)]
+        cx, cy = x + 56, y + 44
+        p.append([_ell(cx, cy, 28, 34, _BONE, "#334155"), _path(f"M{cx - 26} {cy + 26} Q{cx - 40} {cy - 34} {cx + 4} {cy - 34} Q{cx + 36} {cy - 30} {cx + 30} {cy + 4} L{cx + 22} {cy + 30} Z", _BONE, 1.5, "#334155"), _path(f"M{cx} {cy - 34} Q{cx + 36} {cy - 28} {cx + 26} {cy + 8} Q{cx + 16} {cy + 34} {cx} {cy + 34} Q{cx - 16} {cy + 34} {cx - 26} {cy + 8} Q{cx - 36} {cy - 28} {cx} {cy - 34} Z", _BONE, 1.5, "#334155"), _ell(cx, cy, 22, 36, _BONE, "#334155", 1.5, f' transform="rotate(38 {cx} {cy})"')][i])
+    p += [_t(467, 344, "Four-quadrant display is standard", _W, 11.5), _t(467, 364, "STS: thin slices into slabs, for vessels", "#cbd5e1", 10.5)]
+    p += [_arr(608, 215, 634, 215), _panel(640, 50, 236, 330, "3D DISPLAY")]
+    p += [_path("M700 110 Q758 74 816 110 Q838 150 820 190 L806 206 L800 250 Q758 276 716 250 L710 206 L696 190 Q678 150 700 110 Z", "#ffffff", 1.5, "#94a3b8"), _ell(734, 172, 17, 14, "#0b1329", "#0b1329"), _ell(782, 172, 17, 14, "#0b1329", "#0b1329"), _path("M758 190 L748 212 L768 212 Z", "#0b1329", 1, "#0b1329"), _line(728, 232, 788, 232, "#0b1329", False, 3)]
+    p += [_t(758, 304, "Needs position and", _W, 11.5), _t(758, 320, "viewing direction", _W, 11.5), _t(758, 348, "Best: skeleton and", "#cbd5e1", 11), _t(758, 364, "contrast-filled vessels", "#cbd5e1", 11)]
+    p += [_t(450, 408, "Measure on 2D: distance, area, angle, volume, density over the ROI", _Y, 13, "middle", 700)]
+    return _svg(900, 430, "FROM AXIAL SLICES TO 3D (DMR p399)", p)
+
+
+def _svg_r20_relax():
+    p = []
+    for i, (h, l1, l2, c1, c2) in enumerate([("T1 RECOVERY", "Short T1 (fat): more signal", "Long T1 (water)", _Y, "#60a5fa"), ("T2 DECAY", "Long T2 (water): more signal", "Short T2", "#60a5fa", _Y)]):
+        x = 24 + i * 290
+        p += [_panel(x, 50, 278, 230, h), _line(x + 36, 86, x + 36, 246, _W), _line(x + 36, 246, x + 262, 246, _W), _t(x + 150, 266, "Time")]
+        if i == 0:
+            p += [_path(f"M{x + 36} 246 C{x + 76} 130 {x + 130} 104 {x + 256} 98", c1, 2.6), _path(f"M{x + 36} 246 C{x + 96} 214 {x + 170} 172 {x + 256} 150", c2, 2.6), _line(x + 122, 120, x + 122, 199, _GREEN, True, 2), _t(x + 130, 164, "T1 contrast", "#6ee7b7", 11, "start"), _t(x + 166, 90, l1, "#fde68a", 10.5), _t(x + 206, 194, l2, "#93c5fd", 10.5)]
+        else:
+            p += [_path(f"M{x + 36} 92 C{x + 96} 122 {x + 170} 158 {x + 256} 176", c1, 2.6), _path(f"M{x + 36} 92 C{x + 70} 196 {x + 130} 232 {x + 256} 240", c2, 2.6), _line(x + 130, 141, x + 130, 224, _GREEN, True, 2), _t(x + 138, 192, "T2 contrast", "#6ee7b7", 11, "start"), _t(x + 172, 110, l1, "#93c5fd", 10.5), _t(x + 66, 232, l2, "#fde68a", 10.5)]
+    p += [_panel(604, 50, 272, 230, "GRADIENTS"), _flow(630, 90, 220, 38, ["Slice selection", "Frequency encoding: long axis", "Phase encoding: short axis"], 20, [_Y, _GREEN, _V]), _t(740, 266, "K space, then Fast Fourier Transform", _W, 10.5)]
+    p += [_panel(24, 292, 852, 128, "TR AND TE (TABLE 20.2)")]
+    for i, (n, tr, te, lk, c) in enumerate([("T1 WEIGHTED", "TR short 250-700 ms", "TE short 10-25 ms", "Fat bright, water dark", _Y), ("T2 WEIGHTED", "TR long 2000 ms or more", "TE long 60 ms or more", "Water bright, fat intermediate", "#60a5fa"), ("PROTON DENSITY", "TR long 2000 ms or more", "TE short 10-25 ms", "Many protons = bright", _GREEN)]):
+        cx = 166 + i * 284
+        p += [_t(cx, 342, n, c, 12.5, "middle", 700), _t(cx, 362, tr, _W, 11.5), _t(cx, 380, te, _W, 11.5), _t(cx, 402, lk, "#cbd5e1", 11.5)]
+    return _svg(900, 440, "MRI CONTRAST AND WEIGHTING (DMR p400-402)", p)
+
+
+def _svg_r20_neck():
+    p = [_panel(24, 50, 440, 370, "NODE LEVELS I TO VI")]
+    p += [_path("M70 210 L80 176 Q150 196 250 170 L262 104 L300 100 L306 176 Q330 250 380 290 L420 330 L420 396 L120 396 L124 330 Q138 280 118 236 Q90 232 70 210 Z", _BONE, 1.8, "#1b2540")]
+    p += [_path("M302 140 L330 160 Q270 270 176 384 L146 384 Q220 260 302 140 Z", _RED, 1.5, "#4c1d2b"), _t(188, 362, "SCM", "#fca5a5", 10.5)]
+    p += [_circ(130, 216, 24, _Y, "#3a2f10"), _t(130, 221, "I", "#fde68a", 14, "middle", 700)]
+    for y, x, s in ((192, 268, "II"), (254, 234, "III"), (316, 206, "IV")):
+        p += [_circ(x, y, 21, "#60a5fa", "#14284f"), _t(x, y + 5, s, "#bfdbfe", 14, "middle", 700)]
+    p += [_circ(316, 300, 24, _GREEN, "#0f3b33"), _t(316, 305, "V", "#6ee7b7", 14, "middle", 700), _circ(150, 296, 20, _V, "#241f45"), _t(150, 301, "VI", "#ddd6fe", 13, "middle", 700)]
+    p += [_t(244, 412, "II, III, IV: upper, middle, lower third of the internal jugular chain", _W, 10.5)]
+    p += [_panel(476, 50, 400, 218, "AXIAL CT AT THE TRACHEA")]
+    p += [_ell(676, 168, 150, 74, _BONE, "#1b2540"), _circ(676, 130, 16, _W, "#050a18"), _path("M656 118 Q644 140 656 156 M696 118 Q708 140 696 156", _GREEN, 9), _path("M640 190 Q676 168 712 190 L700 214 L652 214 Z", _W, 1.5, "#cbd5e1")]
+    for sx in (-1, 1):
+        p += [_circ(676 + sx * 46, 154, 8, _RED, "#7f1d1d"), _circ(676 + sx * 68, 158, 13 if sx < 0 else 10, "#60a5fa", "#1e3a8a"), _ell(676 + sx * 98, 146, 14, 25, _RED, "#4c1d2b")]
+    p += [_line(684, 118, 716, 84, _G), _t(720, 86, "Trachea", _W, 10.5, "start"), _line(704, 136, 760, 100, _G), _t(764, 102, "Thyroid", _W, 10.5, "start"), _line(630, 160, 592, 224, _G), _t(586, 238, "Common carotid", "#fca5a5", 10.5), _line(608, 166, 540, 206, _G), _t(520, 220, "Jugular", "#93c5fd", 10.5), _line(788, 150, 826, 150, _G), _t(830, 154, "SCM", _W, 10.5, "start"), _t(796, 256, "Jugular lateral to carotid", "#cbd5e1", 10.5)]
+    p += [_panel(476, 280, 400, 140, "NUMBERS AND CLUES")] + [_t(496, 322 + i * 22, s, _W, 11.5, "start") for i, s in enumerate(["Node over 10 mm: often abnormal", "Jugulodigastric node: normal up to 15 mm", "Vessel: constant size; node: size changes", "Delphian nodes = pretracheal (level VI)"])]
+    return _svg(900, 440, "CT ANATOMY OF THE NECK (DMR p401-404)", p)
+
+
+def _svg_r20_naso():
+    p = [_panel(24, 50, 560, 370, "AXIAL SECTION, NASOPHARYNX (SCHEMATIC)")]
+    p += [_path("M304 110 C270 120 262 170 258 200 L240 226 L262 236 L280 250 L328 250 L346 236 L368 226 L350 200 C346 170 338 120 304 110 Z", _W, 1.8, "#050a18"), _t(304, 196, "Airway", _W, 11)]
+    p += [_path("M250 262 Q304 246 358 262 L346 306 L262 306 Z", _W, 1.5, "#cbd5e1"), _t(304, 288, "Clivus", "#0b1329", 11.5, "middle", 700)]
+    for s in (-1, 1):
+        X = lambda v: 304 + s * v
+        p += [_ell(X(40), 192, 11, 15, _GREEN, "#0f3b33"), _path(f"M{X(74)} 150 Q{X(62)} 200 {X(90)} 246 L{X(106)} 240 Q{X(88)} 200 {X(92)} 152 Z", _Y, 1.2, "#5b4a12"), _ell(X(124), 192, 25, 44, _RED, "#4c1d2b"), _rect(min(X(158), X(172)), 140, 14, 120, _W, "#e2e8f0"), _ell(X(196), 190, 18, 48, _RED, "#4c1d2b")]
+        p += [_circ(X(118), 262, 6, _W, "#ffffff"), _circ(X(88), 278, 9, _RED, "#7f1d1d"), _circ(X(108), 292, 11, "#60a5fa", "#1e3a8a"), _ell(X(184), 292, 30, 22, _V, "#2e2554")]
+    p += [_tag(264, 192, 1, _GREEN), _tag(236, 234, 2, _RED), _tag(222, 178, 3), _tag(186, 262, 4, _W), _tag(412, 292, 5, "#60a5fa"), _tag(180, 192, 6, _RED), _tag(108, 190, 7, _RED), _tag(120, 292, 8, _V)]
+    p += [_t(304, 346, "Tumor from the pharynx pushes on 3 from the medial side", "#6ee7b7", 11.5), _t(304, 368, "Parotid or pterygoid tumor: from the lateral side", "#ddd6fe", 11.5), _t(304, 390, "Carotid space tumor: from behind, capping deformity", "#fde68a", 11.5)]
+    p += [_panel(596, 50, 280, 236, "KEY"), _legend(618, 88, [("Torus tubarius, inverted J", _GREEN), ("Fossa of Rosenmuller", _RED), ("Prestyloid fat, lucent", _Y), ("Styloid process", _W), ("Carotid space", "#60a5fa"), ("Lateral pterygoid", _RED), ("Masseter, outside the ramus", _RED), ("Parotid gland", _V)], 25, 11)]
+    p += [_panel(596, 298, 280, 122, "VALSALVA TEST"), _t(736, 344, "Fossa expands: lymphoid tissue", "#6ee7b7", 11.5), _t(736, 368, "Fossa unchanged: tumor", "#fca5a5", 11.5), _t(736, 398, "Fossa lies below foramen lacerum", _W, 11)]
+    return _svg(900, 440, "NASOPHARYNX AND PARAPHARYNGEAL SPACE (DMR p404-406)", p)
+
+
+def _svg_r20_floor():
+    p = [_panel(24, 50, 540, 370, "CORONAL SECTION")]
+    p += [_path("M170 178 Q190 100 294 98 Q398 100 418 178 Q400 224 294 226 Q188 224 170 178 Z", "#fca5a5", 1.8, "#5b2333"), _t(294, 128, "Tongue", _W, 12)]
+    for s in (-1, 1):
+        X = lambda v: 294 + s * v
+        p += [_path(f"M{X(6)} 300 L{X(8)} 160 Q{X(60)} 146 {X(76)} 176 L{X(24)} 300 Z", _RED, 1.5, "#7f1d1d"), _ell(X(20), 318, 17, 15, _Y, "#5b4a12"), _path(f"M{X(184)} 270 Q{X(110)} 340 {X(0)} 344", _GREEN, 7), _ell(X(38), 368, 26, 13, "#60a5fa", "#1e3a6e"), _ell(X(104), 268, 26, 20, _V, "#2e2554")]
+        p += [_path(f"M{X(176)} 168 L{X(214)} 168 L{X(222)} 300 Q{X(212)} 338 {X(190)} 326 Z", _W, 2, "#94a3b8"), _circ(X(66), 262, 4, _Y, _Y)]
+    p += [_line(294, 146, 294, 336, "#fde68a", False, 4)]
+    p += [_tag(294, 196, 1), _tag(330, 200, 2, _RED), _tag(274, 318, 3), _tag(424, 312, 4, _GREEN), _tag(332, 368, 5, "#60a5fa"), _tag(190, 268, 6, _V), _tag(360, 246, 7), _tag(494, 236, 8, _W)]
+    p += [_t(294, 408, "Schematic, not to scale", _G, 10)]
+    p += [_panel(576, 50, 300, 240, "KEY"), _legend(598, 90, [("Lingual septum, fibrofatty", _Y), ("Genioglossus, fanned", _RED), ("Geniohyoid, denser", _Y), ("Mylohyoid: floor of the mouth", _GREEN), ("Anterior belly of digastric", "#60a5fa"), ("Sublingual gland", _V), ("Duct, nerves and vein", _Y), ("Mandible", _W)], 25, 11)]
+    p += [_panel(576, 302, 300, 118, "READING THE SEPTUM"), _t(726, 348, "Displaced, compressed or invaded", _W, 11.5), _t(726, 368, "= suspect contralateral spread", "#fca5a5", 11.5), _t(726, 396, "Smooth tongue base: lingual tonsil", "#6ee7b7", 11.5)]
+    return _svg(900, 440, "TONGUE AND FLOOR OF THE MOUTH (DMR p406-408)", p)
+
+
+def _svg_r20_salivary():
+    p = [_panel(24, 50, 540, 370, "AXIAL SECTION THROUGH THE PAROTID")]
+    p += [_path("M120 120 Q90 200 118 262 L160 262 Q140 190 160 122 Z", _RED, 1.5, "#4c1d2b"), _path("M176 112 L208 112 L216 268 Q200 284 184 268 Z", _W, 1.8, "#cbd5e1"), _path("M230 130 Q290 180 236 256 Q222 190 230 130 Z", _RED, 1.5, "#4c1d2b")]
+    p += [_path("M92 224 Q70 330 150 366 Q210 384 262 330 Q286 300 262 284 Q222 292 190 296 Q140 290 112 268 Z", _V, 1.8, "#2e2554")]
+    p += [_ell(204, 316, 14, 12, "#60a5fa", "#1e3a8a"), _circ(234, 312, 8, _RED, "#7f1d1d"), _circ(174, 322, 5, _Y, _Y), _path("M174 322 Q138 318 104 290", _Y, 2, "none", True)]
+    p += [_path("M330 150 Q350 220 326 290 L306 280 Q322 220 312 152 Z", _Y, 1.2, "#5b4a12"), _path("M150 380 Q190 398 250 380 Q220 366 178 368 Z", _RED, 1.2, "#4c1d2b"), _circ(286, 302, 6, _W, "#ffffff")]
+    p += [_line(188, 276, 188, 340, _GREEN, True), _t(334, 344, "Nerve 8.5 mm behind the ramus", "#6ee7b7", 11, "start"), _t(334, 362, "in the lower axial sections", "#6ee7b7", 11, "start")]
+    p += [_tag(126, 180, 1, _RED), _tag(196, 180, 2, _W), _tag(246, 190, 3, _RED), _tag(130, 336, 4, _V), _tag(214, 344, 5, "#60a5fa"), _tag(248, 294, 6, _RED), _tag(160, 302, 7), _tag(350, 212, 8)]
+    p += [_t(456, 120, "Lateral is to the left", _G, 10.5), _t(456, 136, "Schematic, not to scale", _G, 10.5)]
+    p += [_panel(576, 50, 300, 236, "KEY"), _legend(598, 88, [("Masseter", _RED), ("Ramus of the mandible", _W), ("Medial pterygoid", _RED), ("Parotid, deep lobe medially", _V), ("Retromandibular vein", "#60a5fa"), ("External carotid artery", _RED), ("Facial nerve, just lateral to 5", _Y), ("Parapharyngeal fat", _Y)], 25, 11)]
+    p += [_panel(576, 298, 300, 122, "CT NUMBERS"), _t(726, 342, "Parotid -10 to 10 HU", "#ddd6fe", 12.5, "middle", 700), _t(726, 364, "10-20 HU after contrast", _W, 11), _t(726, 392, "Submandibular 35-60 HU", "#6ee7b7", 12.5, "middle", 700)]
+    return _svg(900, 440, "SALIVARY GLANDS ON CT (DMR p408-410)", p)
+
+
+def _svg_r20_sinus():
+    p = [_panel(24, 50, 540, 370, "CORONAL SECTION")]
+    for s in (-1, 1):
+        X = lambda v: 294 + s * v
+        p += [_circ(X(120), 160, 52, _BONE, "#24314f", 2)]
+        p += [_path(f"M{X(18)} 112 L{X(62)} 116 L{X(64)} 206 L{X(34)} 206 Z", _W, 1.6, "#050a18"), _line(X(20), 144, X(63), 146, _BONE), _line(X(26), 176, X(64), 178, _BONE)]
+        p += [_path(f"M{X(70)} 218 L{X(172)} 210 Q{X(196)} 250 {X(150)} 320 L{X(92)} 334 Q{X(66)} 290 {X(70)} 218 Z", _W, 2, "#050a18")]
+        p += [_path(f"M{X(56)} 214 Q{X(26)} 222 {X(30)} 246 Q{X(46)} 252 {X(44)} 232", _GREEN, 5), _path(f"M{X(66)} 270 Q{X(24)} 272 {X(28)} 306 Q{X(48)} 316 {X(48)} 292", _GREEN, 5), _line(X(64), 112, X(66), 206, "#60a5fa", False, 4)]
+    p += [_line(294, 118, 294, 332, _BONE, False, 4), _path("M276 108 L294 78 L312 108 Z", _W, 1.5, "#e2e8f0"), _line(254, 110, 334, 110, _Y, False, 4), _path("M196 340 Q294 324 392 340 L392 352 Q294 338 196 352 Z", _W, 1.5, "#cbd5e1")]
+    p += [_tag(316, 90, 1, _W), _tag(262, 100, 2), _tag(252, 160, 3, "#60a5fa"), _tag(362, 186, 4, "#60a5fa"), _tag(438, 142, 5, _G), _tag(420, 262, 6, _W), _tag(350, 236, 7, _GREEN), _tag(238, 300, 8, _GREEN), _tag(294, 364, 9, _W)]
+    p += [_t(294, 404, "Schematic, not to scale", _G, 10)]
+    p += [_panel(576, 50, 300, 256, "KEY"), _legend(598, 86, [("Crista galli", _W), ("Cribriform plate", _Y), ("Ethmoid cells", "#60a5fa"), ("Lamina papyracea", "#60a5fa"), ("Orbit", _G), ("Maxillary sinus", _W), ("Middle turbinate", _GREEN), ("Inferior turbinate", _GREEN), ("Hard palate", _W)], 25, 11)]
+    p += [_panel(576, 318, 300, 102, "ALWAYS CHECK"), _t(726, 360, "Fluid level, thick mucosa, mass", _W, 11.5), _t(726, 380, "Bone displaced or destroyed", _W, 11.5), _t(726, 402, "Retroantral fat lost = spread out", "#fca5a5", 11.5)]
+    return _svg(900, 440, "SINONASAL REGION ON CORONAL CT (DMR p410-411)", p)
+
+
+def _jaw(x, top, canal=True):
+    """Mandibular cross section, base at y=330, buccal on the left."""
+    out = _path(f"M{x - 34} 316 Q{x - 44} {top + 60} {x - 26} {top + 8} Q{x} {top - 12} {x + 26} {top + 8} Q{x + 42} {top + 60} {x + 32} 316 Q{x} 344 {x - 34} 316 Z", "#ffffff", 5, "#334155")
+    return out + (_circ(x + 6, 272, 10, _RED, "#050a18", 2) if canal else "")
+
+
+def _svg_r20_dentascan():
+    p = [_panel(24, 50, 272, 330, "1. CORTICAL NICHE"), _path("M126 316 Q116 200 134 148 Q160 128 186 148 Q200 200 198 250 Q186 264 198 280 L192 316 Q160 344 126 316 Z", "#ffffff", 5, "#334155"), _circ(182, 265, 11, _RED, "#050a18", 2), _arr(256, 265, 210, 265), _t(248, 246, "Niche", "#fde68a", 11.5), _t(236, 180, "Lingual", _G, 10.5), _t(86, 180, "Buccal", _G, 10.5), _t(160, 366, "Indents the inner lingual cortex", _W, 11.5)]
+    p += [_panel(314, 50, 272, 330, "2. TRIANGULATION"), _path("M336 120 Q450 210 564 120 L564 150 Q450 246 336 150 Z", _W, 1.6, "#334155"), _path("M346 146 Q450 226 554 146", _RED, 3), _line(336, 226, 564, 226, _Y)]
+    p += [_line(344 + i * 20, 220, 344 + i * 20, 232, _Y) for i in range(12)]
+    p += [_line(424, 232, 424, 190, _GREEN, True, 2), _arr(424, 236, 424, 262, _GREEN), _t(500, 252, "Tick marks", "#fde68a", 11), _path("M404 340 Q396 300 408 278 Q424 268 440 278 Q452 300 444 340 Q424 352 404 340 Z", "#ffffff", 3, "#334155"), _circ(427, 326, 6, _RED, "#050a18", 2)]
+    p += [_line(480, 274 + i * 12, 490, 274 + i * 12, _Y) for i in range(7)]
+    p += [_line(434, 326, 480, 326, _GREEN, True), _t(450, 370, "Seen on one image, not on another", _W, 11.5)]
+    p += [_panel(604, 50, 272, 330, "3. INTERPOLATION"), _jaw(676, 140), _jaw(806, 200, False), _circ(812, 272, 10, _RED, "none", 2)]
+    p += [_line(626, 284, 860, 284, _GREEN, True), _line(626, 332, 860, 332, _GREEN, True), _arr(741, 322, 741, 286, _GREEN), _arr(741, 294, 741, 330, _GREEN), _t(741, 349, "Same distance", "#6ee7b7", 11), _t(806, 178, "Resorbed on top", "#fca5a5", 10.5), _t(740, 366, "Constant in the same patient", _W, 11.5)]
+    p += [_t(450, 408, "Red circle = mandibular canal. Resorption is always on the superior surface.", _Y, 12.5, "middle", 700)]
+    return _svg(900, 430, "FINDING THE MANDIBULAR CANAL ON DENTASCAN (DMR p412)", p)
+
+
+def _svg_r20_levels():
+    p = [_panel(24, 50, 330, 370, "AXIAL LEVELS")]
+    p += [_path("M150 92 Q246 78 294 128 Q312 170 292 212 L296 300 L330 396 L170 396 L176 330 Q186 296 172 280 L118 276 Q98 262 106 238 L98 222 L104 204 L76 188 L98 150 Q104 108 150 92 Z", _BONE, 1.8, "#1b2540")]
+    lv = [("Pharynx", 166), ("Mandible", 214), ("Tongue base", 238), ("Floor of the mouth", 260), ("Submandibular", 284), ("Larynx", 318), ("Trachea", 364)]
+    tx = ["Clivus, torus tubarius, fossa of Rosenmuller, condyle", "Symphysis, uvula, palatine tonsil, parotid, facial nerve", "Hyoglossus, geniohyoid, medial pterygoid, retromandibular vein", "Anterior digastric, geniohyoid, lingual tonsil", "Hyoid, vallecula, epiglottis, piriform sinus", "Thyroid, cricoid and arytenoid cartilages, true cord", "Thyroid gland, common carotid, internal jugular vein"]
+    cs = [_Y, _GREEN, "#60a5fa", _V, _RED, _Y, _GREEN]
+    p += [_panel(366, 50, 510, 370, "WHAT TO NAME AT EACH LEVEL")]
+    for i, ((n, y), s) in enumerate(zip(lv, tx)):
+        yy = 104 + i * 44
+        p += [_line(66, y, 330, y, cs[i], True, 1.8), _tag(50, y, i + 1, cs[i])]
+        p += [_tag(390, yy, i + 1, cs[i]), _t(410, yy - 1, n, cs[i], 12, "start", 700), _t(410, yy + 15, s, _W, 11, "start")]
+    p += [_t(189, 412, "Levels are approximate", _G, 10)]
+    return _svg(900, 440, "READING AXIAL CT BY LEVEL (DMR p403-408)", p)
+
+
+REGISTRY.update({
+    "rad_r20_ct_hounsfield_windowing": _svg_r20_hu,
+    "rad_r20_ct_displays": _svg_r20_mpr,
+    "rad_r20_mri_contrast_weighting": _svg_r20_relax,
+    "rad_r20_neck_anatomy": _svg_r20_neck,
+    "rad_r20_nasopharynx_parapharyngeal": _svg_r20_naso,
+    "rad_r20_tongue_floor_mouth": _svg_r20_floor,
+    "rad_r20_salivary_gland_anatomy": _svg_r20_salivary,
+    "rad_r20_sinonasal_anatomy": _svg_r20_sinus,
+    "rad_r20_dentascan_canal": _svg_r20_dentascan,
+    "rad_r20_sectional_atlas": _svg_r20_levels,
+})
+
+LAYMAN_ANALOGIES.update({
+    "rad_r20_ct_hounsfield_windowing": {"title": "A Piano With Too Many Keys", "analogy": "CT can play thousands of notes but your ear hears about eighty. Windowing slides those eighty over the part of the keyboard you want to listen to."},
+    "rad_r20_ct_displays": {"title": "A Sliced Loaf of Bread", "analogy": "Push the slices back together and you can cut the loaf again in any direction. That is multiplanar reformation."},
+    "rad_r20_mri_contrast_weighting": {"title": "Two Runners and a Camera", "analogy": "Take the photograph early and the fast runner is ahead: that is T1, with a short TR. Wait longer and see who still has energy: that is T2, with a long TE."},
+    "rad_r20_neck_anatomy": {"title": "Pipes and Beads", "analogy": "Slice a bundle again and again. A pipe is the same circle on every slice, a bead appears, grows and vanishes. Vessels are pipes, nodes are beads."},
+    "rad_r20_nasopharynx_parapharyngeal": {"title": "A Cushion Between Neighbours", "analogy": "The dark fat is a cushion between rooms. The side on which it is dented tells you which neighbour is pushing."},
+    "rad_r20_tongue_floor_mouth": {"title": "The Line Down the Middle of the Road", "analogy": "The lingual septum is the center line. If it is bent or rubbed out, something has crossed to the other side."},
+    "rad_r20_salivary_gland_anatomy": {"title": "A Wire Taped to a Water Pipe", "analogy": "You cannot see the thin wire, but it runs along the outside of the pipe. Find the retromandibular vein and you know where the facial nerve is."},
+    "rad_r20_sinonasal_anatomy": {"title": "Packing Foam Behind a Box", "analogy": "If the foam behind the box is soaked, the box has leaked. Lost retroantral fat means that disease has come through the sinus wall."},
+    "rad_r20_dentascan_canal": {"title": "A Pipe Above the Basement Floor", "analogy": "The roof may be lowered, but the pipe stays the same height above the basement floor. Measure from the floor of the mandible, not from the crest."},
+    "rad_r20_sectional_atlas": {"title": "Floors of a Building", "analogy": "Know which floor you are on and you can guess the rooms. The bone in the slice is the floor number."},
+})
+
+FLASHCARDS.update({
+    "rad_r20_ct_hounsfield_windowing": [
+        {"q": "CT number of water?", "a": "0 HU (p397)."},
+        {"q": "Window width controls?", "a": "Contrast (p399)."},
+        {"q": "Grays seen by the eye?", "a": "About 80 (p398)."},
+        {"q": "Scout image method?", "a": "Beam fixed, couch moves (p397)."},
+    ],
+    "rad_r20_ct_displays": [
+        {"q": "MPR?", "a": "Multi Planar Reformation (p399)."},
+        {"q": "ROI?", "a": "Region Of Interest (p399)."},
+        {"q": "STS is best for?", "a": "Vessels across several slices (p399)."},
+        {"q": "3D suits?", "a": "Skeleton, contrast-filled vessels (p399)."},
+    ],
+    "rad_r20_mri_contrast_weighting": [
+        {"q": "Bright fat, dark water?", "a": "T1 weighted (p400)."},
+        {"q": "TE for T2?", "a": "60 ms or more (p401)."},
+        {"q": "Proton density?", "a": "Long TR, short TE (p401)."},
+        {"q": "180 degree pulse gives?", "a": "Spin echo (p401)."},
+    ],
+    "rad_r20_neck_anatomy": [
+        {"q": "Abnormal node size?", "a": "Over 10 mm; jugulodigastric up to 15 mm is normal (p404)."},
+        {"q": "Level I?", "a": "Submental and submandibular (p404)."},
+        {"q": "Delphian nodes?", "a": "Pretracheal (p404)."},
+        {"q": "Muscle CT number?", "a": "30-70 HU (p403)."},
+    ],
+    "rad_r20_nasopharynx_parapharyngeal": [
+        {"q": "Below the foramen lacerum?", "a": "Fossa of Rosenmuller (p405)."},
+        {"q": "Divides the parapharyngeal space?", "a": "Styloid process (p406)."},
+        {"q": "Capping deformity?", "a": "Carotid space tumor (p406)."},
+        {"q": "Midline blind sac?", "a": "Pharyngeal bursa (p405)."},
+    ],
+    "rad_r20_tongue_floor_mouth": [
+        {"q": "Septum altered?", "a": "Suspect contralateral spread (p408)."},
+        {"q": "Floor of the oral cavity?", "a": "Mylohyoid (p408)."},
+        {"q": "Most of the tongue bulk?", "a": "Genioglossus (p408)."},
+        {"q": "Ranine vein accompanies?", "a": "Hypoglossal nerve (p408)."},
+    ],
+    "rad_r20_salivary_gland_anatomy": [
+        {"q": "Parotid CT number?", "a": "-10 to 10 HU (p408)."},
+        {"q": "Submandibular CT number?", "a": "35-60 HU (p410)."},
+        {"q": "Facial nerve and vein?", "a": "Just lateral to the retromandibular vein (p409)."},
+        {"q": "Lucent line between mass and parotid?", "a": "Parapharyngeal origin (p410)."},
+    ],
+    "rad_r20_sinonasal_anatomy": [
+        {"q": "Lamina papyracea?", "a": "Ethmoid part of the medial orbital wall (p410-411)."},
+        {"q": "Complete septum forms?", "a": "A blind compartment (p410)."},
+        {"q": "Retroantral fat lost?", "a": "Transmural extension (p411)."},
+        {"q": "Largest sinus?", "a": "Maxillary (p410)."},
+    ],
+    "rad_r20_dentascan_canal": [
+        {"q": "Niche is on?", "a": "Inner aspect of the lingual cortex (p412)."},
+        {"q": "Triangulation uses?", "a": "Tick marks (p412)."},
+        {"q": "Interpolation measures from?", "a": "Inferior cortex (p412)."},
+        {"q": "Resorption occurs on?", "a": "Superior surface (p412)."},
+    ],
+    "rad_r20_sectional_atlas": [
+        {"q": "Hyoid and vallecula?", "a": "Submandibular level (p407)."},
+        {"q": "Clivus and torus?", "a": "Pharynx level (p405)."},
+        {"q": "Foramen spinosum on?", "a": "Axial section of the maxillary sinus (p411)."},
+        {"q": "Uvula and palatine tonsil?", "a": "Mandible level (p407)."},
     ],
 })

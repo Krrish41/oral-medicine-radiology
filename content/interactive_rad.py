@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Explorer presets, spotters and comparison pairs for Part B Radiology, DMR Reference Chapters 14 to 19. Merged at the end of interactive_data.py."""
+"""Explorer presets, spotters and comparison pairs for Part B Radiology, DMR Reference Chapters 14 to 20. Merged at the end of interactive_data.py."""
 
 PRESETS = {
     "rad_r14_ct_generations": {
@@ -206,4 +206,40 @@ PAIRS.extend([
     {"id": "comp_r19_oblique_ridges", "title": "External versus Internal Oblique Ridge (DMR p387)", "table": [["External", "Outer surface; upper band", "Ends at the third molar"], ["Internal", "Inner surface; lower band", "May continue as the mylohyoid ridge"]]},
     {"id": "comp_r19_interpretation_diagnosis", "title": "Interpretation versus Diagnosis (DMR p390)", "table": [["Interpretation", "Explains what is viewed", "From the radiograph"], ["Diagnosis", "Identifies the disease", "From history, examination, radiographs and tests"]]},
     {"id": "comp_r19_moth_soap", "title": "Moth Eaten versus Soap Bubble (DMR p395)", "table": [["Moth eaten", "Smaller, even size", "Carcinoma, lymphoma, chronic osteomyelitis"], ["Soap bubble", "Bigger, various sizes", "Ameloblastoma, giant cell tumor, hemangioma"]]},
+])
+
+
+# ---------------------------------------------------------------- DMR Chapter 20
+PRESETS.update({
+    "rad_r20_neck_anatomy": {
+        "title": "Surgical Levels of Cervical Lymph Nodes (DMR p404)",
+        "types": [
+            {"name": "Level I", "badge": "Cluster", "hemodynamics": "Submental | Submandibular", "summary": "Submental and submandibular nodes."},
+            {"name": "Level II", "badge": "Upper", "hemodynamics": "Upper 1/3 Jugular | Upper 1/2 Accessory", "summary": "Superior third of the internal jugular chain and superior half of the spinal accessory chain."},
+            {"name": "Level III", "badge": "Middle", "hemodynamics": "Middle 1/3 Jugular", "summary": "Middle third of the internal jugular chain."},
+            {"name": "Level IV", "badge": "Lower", "hemodynamics": "Lower 1/3 Jugular", "summary": "Inferior third of the internal jugular chain."},
+            {"name": "Level V", "badge": "Posterior Triangle", "hemodynamics": "Lower 1/2 Accessory", "summary": "Inferior half of the spinal accessory chain."},
+            {"name": "Level VI", "badge": "Anterior", "hemodynamics": "Anterior Cervical | External Jugular | Juxtacervical", "summary": "Includes the pretracheal or Delphian nodes."},
+        ]
+    },
+    "rad_r20_mri_contrast_weighting": {
+        "title": "MRI Weighting (Table 20.2, DMR p401)",
+        "types": [
+            {"name": "T1 weighted", "badge": "TR 250-700 | TE 10-25 ms", "hemodynamics": "Short TR | Short TE", "summary": "Fat bright, water dark."},
+            {"name": "T2 weighted", "badge": "TR 2000+ | TE 60+ ms", "hemodynamics": "Long TR | Long TE", "summary": "Water bright, fat intermediate."},
+            {"name": "Proton density", "badge": "TR 2000+ | TE 10-25 ms", "hemodynamics": "Long TR | Short TE", "summary": "High proton density areas are bright."},
+        ]
+    },
+})
+
+SPOTTERS.extend([
+    {"id": "spot_r20_t2_brain", "title": "Axial MRI with White Ventricles", "clue": "An axial MRI of the head shows bright cerebrospinal fluid, and white matter darker than gray matter.", "diagnosis": "T2 weighted image.", "viva_pearl": "Fluid is bright because of its long T2 (DMR p402)."},
+    {"id": "spot_r20_capping", "title": "Dark Fat Bowed Forward Beside the Pharynx", "clue": "On axial CT the lucent parapharyngeal band is narrowed and curved, convex anteriorly, by a mass behind the styloid process.", "diagnosis": "Capping deformity from a carotid space tumor, neurogenic or nodal.", "viva_pearl": "The surgeon must look behind the stylopharyngeal fascia (DMR p406)."},
+    {"id": "spot_r20_niche", "title": "Notch on the Inner Side of the Lingual Cortex", "clue": "Consecutive cross-sectional images of the mandible show a small indentation on the inner aspect of the lingual cortex.", "diagnosis": "Cortical niche sign, marking the mandibular canal.", "viva_pearl": "It should not be confused with pathology (DMR p412)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_r20_t1_t2", "title": "T1 versus T2 Weighted Images (DMR p400-401)", "table": [["T1", "Short TR, short TE", "Fat bright, water dark"], ["T2", "Long TR, long TE", "Water bright, fat intermediate"]]},
+    {"id": "comp_r20_parotid_submandibular", "title": "Parotid versus Submandibular Gland on CT (DMR p408-410)", "table": [["Parotid", "-10 to 10 HU, fibro-fatty", "Triangular"], ["Submandibular", "35-60 HU, like muscle", "L-shaped, divided by mylohyoid"]]},
+    {"id": "comp_r20_level_width", "title": "Window Level versus Window Width (DMR p398-399)", "table": [["Level", "CT number of the central gray", "Decides which tissue is seen"], ["Width", "Range of CT numbers shown", "Wide window = less contrast"]]},
 ])

@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 19; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5, 6 (with DMR Chapter 23), 7 (with DMR Chapter 34).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 20; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5, 6 (with DMR Chapter 23), 7 (with DMR Chapter 34).
 """
 
 CHAPTERS = [
@@ -1318,6 +1318,27 @@ CHAPTERS = [
 | **Epicenter below the canal** | Unlikely to be odontogenic | (DMR p392) |
 | **Ligament widening** | Uniform: orthodontic; irregular with lost lamina dura: malignancy | (DMR p393) |
 | **Named appearances** | Driven snow: CEOT; candlestick: pyknodysostosis; heart: incisive canal cyst | (DMR p395) |"""
+            },
+            {
+                "title": "56. Radiology Chapter 20: Normal CT and MRI Anatomy of the Head and Neck",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **CT number** | 1000 x (mu - mu water) / mu water | Water 0, air -1000; scanners -1024 to +3071 HU (DMR p397) |
+| **Scout view** | Fixed beam, moving couch; lines 1.5-2 mm | Plans the scan (DMR p397) |
+| **Windowing** | Level = center; width = range | Eye sees about 80 gray values (DMR p398) |
+| **MPR, STS** | Any plane from axial slices; slabs for vessels | (DMR p399) |
+| **T1 weighting** | TR 250-700 ms, TE 10-25 ms | Fat bright, water dark (DMR p400-401) |
+| **T2 weighting** | TR 2000 ms or more, TE 60 ms or more | Water bright (DMR p400-401) |
+| **Proton density** | Long TR, short TE | (DMR p401) |
+| **Neck nodes** | Over 10 mm often abnormal; jugulodigastric to 15 mm | Levels I to VI; Delphian = pretracheal (DMR p404) |
+| **Vessel versus node** | Vessel enhances markedly, constant size | (DMR p403) |
+| **Fossa of Rosenmuller** | Below the foramen lacerum | Valsalva opens it in lymphoid hypertrophy, not tumor (DMR p405) |
+| **Parapharyngeal space** | Styloid divides prestyloid and carotid spaces | Capping deformity = carotid space tumor (DMR p406) |
+| **Lingual septum** | Fatty midline plane | Altered = contralateral spread (DMR p408) |
+| **Gland density** | Parotid -10 to 10 HU; submandibular 35-60 HU | (DMR p408, p410) |
+| **Facial nerve** | Just lateral to the retromandibular vein | 8.5 mm behind the ramus (DMR p409-410) |
+| **Retroantral fat pad** | Lost = transmural spread | (DMR p411) |
+| **Mandibular canal on dentascan** | Cortical niche, triangulation, interpolation | Distance from the inferior cortex is constant (DMR p412) |"""
             }
         ]
     }
