@@ -9102,3 +9102,391 @@ LAYMAN_ANALOGIES.update({
 })
 
 FLASHCARDS.update(_cards25(_chapters_of("om_soft_tissue_calcifications")))
+
+
+# ---------------------------------------------------------------- TOM Chapter 27 (bacterial infections)
+
+def _rod27(x, y, a=0, col="#f472b6", l=9):
+    return f'<rect x="{x - l}" y="{y - 2.5}" width="{2 * l}" height="5" rx="2.5" transform="rotate({a} {x} {y})" fill="{col}"/>'
+
+
+def _node27(x, y, r=9, col="#fca5a5"):
+    return _oval(x, y, r, r * 0.8, col, "#7f1d1d", 1.2)
+
+
+def _ulc27(x, y, kind):
+    """Ulcer in section: rolled, punched or undermined edge. Surface at y."""
+    d = {"rolled": "M -80 0 L -42 0 Q -34 -16 -24 -8 Q -20 8 -12 14 L 12 14 Q 20 8 24 -8 Q 34 -16 42 0 L 80 0 L 80 46 L -80 46 Z",
+         "punched": "M -80 0 L -28 0 L -28 30 L 28 30 L 28 0 L 80 0 L 80 46 L -80 46 Z",
+         "undermined": "M -80 0 L -16 0 L -38 24 Q 0 34 38 24 L 16 0 L 80 0 L 80 46 L -80 46 Z"}[kind]
+    b = {"rolled": ("M -14 14 L 14 14", "#b45309"), "punched": ("M -26 30 L 26 30", "#b91c1c"), "undermined": ("M -34 25 Q 0 34 34 25", "#fde047")}[kind]
+    return _path(_pt22(d, x, y), "#f9a8d4", 2, "#7f1d4e") + _path(_pt22(b[0], x, y), b[1], 6)
+
+
+def _leg27(x, y, bent=True):
+    c = 30 if bent else 0
+    return _path(f"M{x - 14} {y - 60} Q{x - 14 - c} {y} {x - 12} {y + 56} L{x + 8} {y + 56} Q{x + 6 - c} {y} {x + 12} {y - 60} Z", "#cbd5e1", 1.8, "#94a3b8")
+
+
+def _throat27(x, y, tonsil="#ef4444", over=""):
+    r = _oval(x, y, 74, 54, "#3b0a18", "#e58aa5", 7) + _path(f"M{x - 58} {y - 14} Q{x - 30} {y - 40} {x - 8} {y - 26} Q{x} {y - 4} {x + 8} {y - 26} Q{x + 30} {y - 40} {x + 58} {y - 14}", "#fda4af", 7)
+    r += _oval(x - 38, y + 4, 13, 19, tonsil, "#7f1d1d") + _oval(x + 38, y + 4, 13, 19, tonsil, "#7f1d1d") + _oval(x, y + 40, 40, 13, _TNG, "#881337", 1)
+    return r + over
+
+
+def _svg_m27_overview():
+    def line(x, y):
+        r = _arr(x - 380, y, x + 390, y, "#94a3b8", 3)
+        for px, n, t, c in ((-330, "EXPOSURE", "day 0", _WHT), (-190, "PRIMARY", "3 to 90 days", _YEL), (-40, "SECONDARY", "4 to 10 weeks later", _YEL), (120, "LATENT", "silent, serology positive", _GRN), (290, "TERTIARY", "from the third year", _RED)):
+            r += _oval(x + px, y, 9, 9, c, "#0b1329") + _t(x + px, y - 24, n, c, 12, weight="700") + _t(x + px, y + 28, t, _WHT, 10.5)
+        r += f'<rect x="{x - 345}" y="{y + 44}" width="470" height="22" rx="6" fill="#7f1d1d"/>' + _t(x - 110, y + 59, "EARLY: up to two years, infectious", "#fecaca", 11)
+        return r + f'<rect x="{x + 135}" y="{y + 44}" width="250" height="22" rx="6" fill="#1e3a5f"/>' + _t(x + 260, y + 59, "LATE: destructive, not infectious", "#bfdbfe", 11)
+    return _m12("SYPHILIS: TIME LINE (TOM p715-718)", [("TREPONEMA PALLIDUM: SEXUAL OR THROUGH THE PLACENTA", line, [("Quaternary: malignant tertiary neurosyphilis in HIV", _RED)])],
+        [("Treponemal test confirms", _YEL), ("VDRL, RPR follow therapy", _YEL), ("Penicillin 2.4 million units IM", _GRN)],
+        [("VDRL at 1, 3, 6, 9, 12, 18 and 24 months. Dark field microscopy is unreliable for oral lesions", _WHT)], cap=36, art=170)
+
+
+def _svg_m27_primary():
+    lip = lambda x, y: _lip20(x, y, 1.0, _oval(x + 28, y + 22, 21, 15, "#b45309", "#7c2d12", 2) + _oval(x + 28, y + 22, 13, 9, "#7f1d1d", "none", 0))
+    tng = lambda x, y: _tng(x, y, 1.0, over=_path(f"M{x - 26} {y - 6} Q{x - 14} {y - 18} {x - 4} {y - 4} Q{x + 6} {y + 8} {x + 20} {y - 2}", "#e5e7eb", 9))
+    pap = lambda x, y: _lip20(x, y, 1.0, _oval(x - 70, y - 6, 12, 8, "#fca5a5", "#7f1d1d") + _oval(x - 70, y + 7, 12, 8, "#fca5a5", "#7f1d1d") + _line(x - 84, y, x - 56, y, "#450a0a"))
+    return _m12("PRIMARY AND SECONDARY SYPHILIS IN THE MOUTH (TOM p716)", [
+        ("PRIMARY: CHANCRE", lip, [("Copper border, reddish brown base", _YEL), "0.5 to 2 cm, indurated, heals in 3 to 8 weeks"]),
+        ("SECONDARY: SNAIL TRACK", tng, [("Mucus patches that have joined", _YEL), "Grayish white on a red base; bleeds if rubbed"]),
+        ("SECONDARY: SPLIT PAPULE", pap, [("Cracked papule at the commissure", _YEL), ("Highly infectious", _RED)])],
+        [("Primary: regional rubbery nodes", _WHT), ("Secondary: generalized nodes", _WHT), ("Condyloma latum: silver gray, flat", _WHT)],
+        [("Lues maligna: explosive necrotic ulcers when immunity is compromised", _RED)], cap=66)
+
+
+def _svg_m27_tertiary():
+    pal = lambda x, y: _pal20(x, y, over=_oval(x, y - 8, 15, 13, "#0b1329", "#7f1d1d", 3))
+    tng = lambda x, y: _tng(x, y, 1.0, over="".join(_path(f"M{x + a} {y + b} q8 9 16 0", "#881337", 2.5) for a, b in ((-30, -20), (6, -24), (-34, 4), (-6, 2), (16, 6), (-20, 24), (4, 26))))
+    def eye(x, y):
+        r = ""
+        for k, (s, rr, c) in enumerate((("near object", 6, _GRN), ("light", 14, _RED))):
+            yy = y - 32 + 64 * k
+            r += _path(f"M{x - 34} {yy} Q{x} {yy - 28} {x + 34} {yy} Q{x} {yy + 28} {x - 34} {yy} Z", "#cbd5e1", 1.5, "#f8fafc") + _oval(x, yy, 17, 17, "#60a5fa", "#1e3a8a") + _oval(x, yy, rr, rr, "#020617", "none", 0) + _t(x - 74, yy + 4, s, c, 11) + _t(x + 76, yy + 4, "small" if k == 0 else "stays wide", c, 11)
+        return r
+    return _m12("TERTIARY SYPHILIS (TOM p716-717)", [
+        ("PALATAL GUMMA", pal, [("Midline; punched out; may perforate", _RED), "Vertical walls, dull red granulomatous base"]),
+        ("TUFTED TONGUE", tng, ["Scars of healed gummata", ("Luetic glossitis: papillae lost, firm", _YEL)]),
+        ("ARGYLL ROBERTSON PUPIL", eye, [("Accommodates, ignores light", _YEL), "General paresis"])],
+        [("One third gumma", _WHT), ("One third cardiovascular", _RED), ("One third neurosyphilis", _WHT)],
+        [("Tabes dorsalis: slapping gait, Romberg's sign, tabetic crises, Charcot's joint. Aorta: 80 percent of deaths", _WHT)], cap=66, art=140)
+
+
+def _svg_m27_radiographic():
+    def jaw(over):
+        return lambda x, y: _jaw16(x, y, 1.1) + _teeth16(x, y - 5, (-72, -54, -36, -18, 0)) + over(x, y)
+    cen = jaw(lambda x, y: _glow(x - 40, y + 20, 30, 14, "#0b1329", 0.55) + _glow(x - 40, y + 20, 20, 9, "#0b1329", 0.8) + _glow(x + 14, y + 22, 18, 10, "#0b1329", 0.7))
+    cor = jaw(lambda x, y: _path(f"M{x - 60} {y + 52} Q{x - 46} {y + 18} {x - 20} {y + 20} Q{x + 4} {y + 22} {x + 14} {y + 52} Z", "#f8fafc", 1.5, "#0b1329"))
+    per = jaw(lambda x, y: "".join(_path(f"M{x - 82} {y + 58 + 8 * i} L{x + 44} {y + 58 + 8 * i} Q{x + 78 + 6 * i} {y + 54 + 7 * i} {x + 88 + 7 * i} {y + 28}", "#e2e8f0", 3) for i in range(3)))
+    return _m12("SYPHILIS OF THE JAWS ON THE FILM (TOM p717-718)", [
+        ("CENTRAL GUMMA", cen, [("Ill-defined, merges with bone", _YEL), "Areas fuse into one dark shadow"]),
+        ("CORTICAL GUMMA", cor, [("Sharp margin, open to the surface", _YEL), "Cortex first, cancellous bone later"]),
+        ("PERIOSTITIS", per, [("Layers of new bone parallel to the jaw", _YEL), "Dark line between the layers"])],
+        [("Primary stage: no bone change", _GRN), ("Gumma: maxilla, hard palate", _WHT), ("Periostitis: mandible", _WHT)],
+        [("Diffuse infiltration: islands of bone, pus and sequestra, like untreated osteomyelitis", _RED)], cap=66, art=150)
+
+
+def _svg_m27_congenital():
+    def teeth(x, y):
+        r = "".join(_path(f"M{x + a - 13} {y - 34} L{x + a - 17} {y - 10} Q{x + a - 12} {y + 8} {x + a - 9} {y + 14} L{x + a - 4} {y + 14} Q{x + a} {y + 4} {x + a + 4} {y + 14} L{x + a + 9} {y + 14} Q{x + a + 12} {y + 8} {x + a + 17} {y - 10} L{x + a + 13} {y - 34} Z", "#64748b", 1.2, "#f8fafc") for a in (-76, -36))
+        r += _path(f"M{x + 20} {y + 20} Q{x + 6} {y - 8} {x + 30} {y - 24} Q{x + 56} {y - 34} {x + 80} {y - 24} Q{x + 104} {y - 8} {x + 90} {y + 20} Z", "#a16207", 1.2, "#fde68a") + "".join(_oval(x + a, y + b, 8, 7, "#fef3c7", "#a16207", 1) for a, b in ((38, -18), (54, -24), (70, -18), (46, -8), (62, -8)))
+        return r + _t(x - 56, y + 40, "screwdriver", _YEL, 11) + _t(x + 55, y + 40, "mulberry", _YEL, 11)
+    ear = lambda x, y: _path(f"M{x - 16} {y + 42} Q{x - 40} {y - 54} {x + 8} {y - 52} Q{x + 44} {y - 44} {x + 26} {y - 2} Q{x + 10} {y + 14} {x + 10} {y + 34} Q{x} {y + 56} {x - 16} {y + 42} Z", "#cbd5e1", 2, "#c08497") + _path(f"M{x - 6} {y + 12} Q{x - 16} {y - 32} {x + 8} {y - 32} Q{x + 22} {y - 26} {x + 8} {y - 6}", "#7f1d1d", 2.5) + _line(x - 48, y - 52, x + 48, y + 52, "#ef4444")
+    eye = lambda x, y: _path(f"M{x - 66} {y} Q{x} {y - 58} {x + 66} {y} Q{x} {y + 58} {x - 66} {y} Z", "#cbd5e1", 2, "#f8fafc") + _oval(x, y, 29, 29, "#94a3b8", "#475569") + _glow(x, y, 24, 24, "#e2e8f0", 0.8) + _path(f"M{x - 60} {y} Q{x - 44} {y - 8} {x - 26} {y - 4} M{x + 60} {y} Q{x + 44} {y + 8} {x + 26} {y + 5}", "#ef4444", 1.5)
+    return _m12("CONGENITAL SYPHILIS: HUTCHINSON'S TRIAD (TOM p718)", [
+        ("TEETH", teeth, [("Notched incisors, bud shaped first molars", _YEL), "Hypoplasia; dirty yellow molars"]),
+        ("EAR", ear, [("Eighth nerve deafness", _YEL), "Appears after 2 years"]),
+        ("EYE", eye, [("Interstitial keratitis", _YEL), "Cloudy cornea, new vessels, loss of vision"])],
+        [("Rhagades: mouth and anus", _WHT), ("Saber shin", _WHT), ("Saddle nose, frontal bossing", _WHT), ("Higoumenakis: clavicle", _WHT)],
+        [("Early (first 2 years): rhinitis, rash, bullae, peeling palms and soles", _WHT)], cap=66)
+
+
+def _svg_m27_nonvenereal():
+    yaws = lambda x, y: _face(x, y) + _oval(x - 12, y + 2, 7, 12, "#fca5a5", "#7f1d1d") + _oval(x + 12, y + 2, 7, 12, "#fca5a5", "#7f1d1d") + _t(x + 76, y + 4, "goundou", _YEL)
+    pin = lambda x, y: f'<rect x="{x - 80}" y="{y - 50}" width="160" height="100" rx="14" fill="#8d5a3b"/>' + _pat(x - 24, y, ((-34, -20), (0, -34), (32, -14), (28, 22), (-6, 34), (-36, 16)), "#e7c9b4") + "".join(_oval(x + a, y + b, 8, 6, "#e7c9b4", "none", 0) for a, b in ((38, -30), (54, 4), (36, 30)))
+    return _m12("NON-VENEREAL TREPONEMATOSES (TOM p719-720)", [
+        ("BEJEL: ENDEMIC SYPHILIS", lambda x, y: _leg27(x - 44, y) + _t(x + 34, y - 6, "sabre tibia", _YEL, 11) + _t(x + 34, y + 12, "bows forward", _WHT, 10), ["Mucus patches, angular stomatitis", ("Rhinopharyngitis mutilans", _RED)]),
+        ("PINTA", pin, [("Skin only: pintides, then loss of pigment", _YEL), "Satellites around the primary papule"]),
+        ("YAWS", yaws, [("Frambesial papilloma, goundou", _YEL), ("Gangosa: palate and nose destroyed", _RED)])],
+        [("T. pallidum, spirillar form", _WHT), ("T. carateum", _WHT), ("T. pertenue", _WHT)],
+        [("Penicillin is the drug of choice in all three. Milder course than venereal syphilis", _GRN)], cap=66, art=140)
+
+
+def _svg_m27_gonorrhea():
+    def gon(x, y):
+        r = _cells(x - 84, y - 60, 7, 2)
+        for a, b in ((-60, -66), (-37, -44), (-13, -28), (12, -10), (36, 10), (60, 26), (-40, 20), (-8, 36)):
+            r += _oval(x + a - 4, y + b, 3.6, 5, "#f472b6", "#831843", 0.8) + _oval(x + a + 4, y + b, 3.6, 5, "#f472b6", "#831843", 0.8)
+        return r + _t(x, y + 62, "between the cells to connective tissue", _WHT)
+    def face(x, y):
+        r = _prof(x, y)
+        for a, b, tx, n in ((-46, 24, -92, "lip"), (6, 4, 84, "TMJ"), (-18, 34, -88, "tongue"), (10, 44, 86, "pharynx")):
+            r += _oval(x + a, y + b, 5, 5, "#ef4444", "#fecaca") + _line(x + a, y + b, x + tx + (18 if tx < 0 else -18), y + b, _YEL) + _t(x + tx, y + b + 4, n, _YEL, 11)
+        return r
+    return _m12("GONORRHEA (TOM p720-721)", [
+        ("NEISSERIA GONORRHOEAE", gon, ["Gram negative, oval, in pairs", ("Discharge in 2 to 3 days", _YEL)]),
+        ("HEAD AND NECK SITES", face, ["Multiple painful round gray white erosions", ("TMJ in 14 percent: fibrous ankylosis", _RED)])],
+        [("15 to 24 years, males", _WHT), ("Incubation 2 to 5 days", _WHT), ("Smear, culture, fluorescent antibody", _YEL)],
+        [("Ceftriaxone 125 to 250 mg IM with doxycycline 100 mg twice a day for 7 days", _GRN)], cap=56, art=160)
+
+
+def _svg_m27_strep():
+    th = lambda x, y: _throat27(x, y, over=_dots([(x - 40, y - 4), (x - 34, y + 8), (x - 42, y + 12), (x + 36, y - 2), (x + 42, y + 8), (x + 35, y + 14)], 3.6, "#fde047") + _dots([(x - 26, y - 34), (x - 16, y - 30), (x + 14, y - 32), (x + 26, y - 36), (x + 2, y - 38)], 2.2, "#b91c1c"))
+    return _m12("STREPTOCOCCAL TONSILLITIS AND PHARYNGITIS (TOM p721-722)", [
+        ("THROAT", th, [("Yellowish exudate, palatal petechiae", _YEL), "Red oropharynx and tonsils"]),
+        ("NECK", lambda x, y: _prof(x, y) + _node27(x + 10, y + 52) + _node27(x + 24, y + 60, 7) + _t(x + 82, y + 56, "cervical nodes", _YEL), ["Sudden sore throat, fever, dysphagia"])],
+        [("Beta-hemolytic streptococci", _WHT), ("Adeno, entero, influenza viruses", _WHT), ("Headache, vomiting", _WHT)],
+        [("Penicillin or cephalosporin; erythromycin if sensitive; analgesic; warm saline gargle", _GRN)], cap=50, art=160)
+
+
+def _svg_m27_leprosy_types():
+    def scale(x, y):
+        r = f'<path d="M{x - 380} {y + 66} L{x + 380} {y + 66} L{x - 380} {y + 40} Z" fill="#10b981" opacity="0.7"/><path d="M{x - 380} {y + 74} L{x + 380} {y + 74} L{x + 380} {y + 100} Z" fill="#ef4444" opacity="0.7"/>'
+        r += _t(x - 330, y + 34, "immunity", _GRN, 11) + _t(x + 344, y + 114, "bacilli", _RED, 11)
+        for a, n, b in ((-270, "TUBERCULOID", "few, sharp, numb patches"), (0, "BORDERLINE", "mixed picture"), (270, "LEPROMATOUS", "many ill-defined nodules, claw hand")):
+            r += _t(x + a, y - 92, n, _YEL, 12, weight="700") + _t(x + a, y - 76, b, _WHT, 10.5)
+        sk = lambda a: f'<rect x="{x + a - 95}" y="{y - 66}" width="190" height="86" rx="12" fill="#8d5a3b"/>'
+        r += sk(-270) + _oval(x - 270, y - 23, 34, 25, "#8d5a3b", "#dc2626", 5) + _oval(x - 270, y - 23, 28, 19, "#e7c9b4", "none", 0)
+        r += sk(0) + _pat(x - 20, y - 26, ((-24, -14), (0, -22), (24, -10), (18, 16), (-14, 20)), "#d9a78a") + _pat(x + 46, y - 14, ((-14, -8), (4, -14), (16, 0), (4, 14), (-14, 8)), "#d9a78a")
+        r += sk(270) + "".join(_glow(x + 270 + a, y - 23 + b, q, q * 0.8, "#dc8a78", 0.85) for a, b, q in ((-66, -22, 13), (-36, 8, 16), (-6, -20, 14), (26, 10, 17), (56, -18, 14), (74, 14, 10), (-74, 18, 10)))
+        return r
+    return _m12("LEPROSY: IMMUNITY DECIDES THE TYPE (TOM p722)", [("FROM HIGH TO LOW IMMUNITY", scale, [("Borderline leprosy lies between the two poles", _YEL)])],
+        [("M. leprae, Hansen 1868", _WHT), ("Lives in Schwann cells", _WHT), ("Not grown in culture", _WHT)],
+        [("ENL: crops of tender nodules in the latter half of the first year of treatment", _RED)], cap=36, art=240)
+
+
+def _svg_m27_leprosy_oral():
+    def curve(x, y):
+        r = _line(x - 170, y + 50, x + 175, y + 50, "#94a3b8") + _line(x - 170, y + 50, x - 170, y - 56, "#94a3b8")
+        r += _path(f"M{x - 170} {y + 48} Q{x - 150} {y - 30} {x - 134} {y - 30} Q{x - 118} {y - 30} {x - 100} {y + 44}", "#38bdf8", 3) + _path(f"M{x - 80} {y + 46} Q{x - 20} {y + 40} {x + 40} {y - 48} Q{x + 90} {y + 30} {x + 165} {y + 46}", "#fbbf24", 3)
+        return r + _t(x - 128, y - 40, "FERNANDEZ", "#7dd3fc", 11) + _t(x + 44, y - 56, "MITSUDA", _YEL, 11) + _t(x - 134, y + 66, "24 to 48 hours", _WHT) + _t(x - 52, y + 66, "1 to 2 weeks", _WHT) + _t(x + 44, y + 66, "4 weeks", _WHT)
+    def face(x, y):
+        r = _face(x, y - 4, 1.0, "#8d6e63") + "".join(_path(f"M{x - 30} {y - 46 + 8 * i} Q{x} {y - 54 + 8 * i} {x + 30} {y - 46 + 8 * i}", "#4e342e", 2.5) for i in range(3)) + _oval(x - 50, y + 14, 6, 14, "#8d6e63", "#cbd5e1") + _oval(x + 50, y + 14, 6, 14, "#8d6e63", "#cbd5e1") + _oval(x, y + 4, 11, 5, "#4e342e", "none", 0)
+        for yy, n, a in ((-46, "leonine folds", 32), (4, "saddle nose", 12), (22, "long earlobe", 54)):
+            r += _line(x + a, y + yy, x + 92, y + yy, _YEL) + _t(x + 98, y + yy + 4, n, _YEL, 11, "start")
+        return r
+    return _m12("LEPROSY: FACE AND LEPROMIN TEST (TOM p723-724)", [
+        ("FACE", lambda x, y: face(x - 50, y), ["Lepromas: tongue, lips, hard palate", ("Pink anterior teeth: pulpal necrosis", _RED)]),
+        ("LEPROMIN TEST", curve, [("Positive: tuberculoid, good prognosis. Negative: lepromatous", _YEL), "Introduced by Mitsuda, 1919"])],
+        [("Paucibacillary: 6 months", _GRN), ("Multibacillary: 24 months", _GRN), ("Add clofazimine 50 mg", _WHT)],
+        [("Rifampicin 600 mg once a month and dapsone 100 mg daily in both. Ziehl-Neelsen stain: morphological index", _WHT)], cap=62, art=160)
+
+
+def _svg_m27_tb_general():
+    def body(x, y):
+        r = _person(x, y + 2, 1.35) + _oval(x - 9, y - 18, 7, 13, "#fca5a5", "#7f1d1d") + _oval(x + 9, y - 18, 7, 13, "#fca5a5", "#7f1d1d") + _dots([(x - 9, y - 26)], 4, "#fde047")
+        for a, b, tx, n, c in ((-9, -26, -170, "PRIMARY: inhaled, lung", _YEL), (6, -46, 170, "SCROFULA: neck nodes, infected milk", _YEL), (0, 6, -170, "POTT'S DISEASE: spine, child", _WHT), (12, 30, 170, "MILIARY: blood to kidney, liver", _RED), (-34, 14, -170, "", _WHT), (26, -4, 170, "LUPUS VULGARIS: skin", _WHT)):
+            if n:
+                r += _line(x + a, y + b, x + (tx + 62 if tx < 0 else tx - 62), y + b, c) + _t(x + (tx + 58 if tx < 0 else tx - 58), y + b + 4, n, c, 11, "end" if tx < 0 else "start")
+        return r
+    return _m12("TUBERCULOSIS: ONE BACILLUS, MANY NAMES (TOM p724-725)", [("SITES", body, [("Primary: new host. Secondary: reactivation. Cold abscess: no marked pain or heat", _YEL)])],
+        [("Evening rise 0.5 to 2 F", _WHT), ("Night sweats, hemoptysis", _WHT), ("Consumption: wasting", _WHT)],
+        [("Class 0 not exposed, 1 exposed, 2 infected, 3 current disease, 4 past disease, 5 suspect", _GRN)], cap=36, art=190)
+
+
+def _svg_m27_tb_oral():
+    def skin(x, y):
+        r = _path(f"M{x - 170} {y - 26} L{x + 150} {y - 34} L{x + 170} {y + 26} L{x - 170} {y + 40} Z", "#7c2d12", 1.5, _SKN) + _oval(x + 10, y + 2, 44, 20, "#fca5a5", "none", 0) + _oval(x + 10, y + 2, 24, 13, "#dc2626", "#7f1d1d")
+        r += _line(x - 14, y + 30, x + 34, y + 30, _YEL) + _line(x - 14, y + 24, x - 14, y + 36, _YEL) + _line(x + 34, y + 24, x + 34, y + 36, _YEL)
+        return r + _t(x + 10, y + 56, "measure the hard area, not the redness", _YEL, 11) + _t(x + 10, y - 50, "under 5 mm: negative; 5 to 9: doubtful; 10 or more: positive", _WHT, 10.5)
+    ulc = lambda x, y: _ulc27(x, y - 22, "undermined") + _dots([(x - 52, y - 25), (x - 66, y - 24), (x + 50, y - 25), (x + 66, y - 24)], 4.5, "#e5e7eb") + _t(x - 100, y - 44, "sentinel tubercles", _WHT) + _t(x, y + 42, "yellowish granular base, undermined edge", _YEL, 11)
+    return _m12("ORAL TUBERCULOSIS (TOM p725-727)", [
+        ("ULCER IN SECTION", ulc, ["Tongue first, then palate, lips, cheek, gingiva", ("Painful, slow, minimum induration", _YEL)]),
+        ("MANTOUX TEST", skin, ["5 units of PPD in 0.1 mL, intradermal", "Table 27.1"])],
+        [("3 sputum samples", _WHT), ("Mandible: osteitis", _WHT), ("Rubber dam, no aerosol", _GRN), ("Culture positive: delay", _RED)],
+        [("Isoniazid 5 mg/kg, maximum 300 mg daily, with rifampicin and ethambutol", _GRN)], cap=56, art=150)
+
+
+def _svg_m27_actinomycosis():
+    def gran(x, y):
+        import math as _m
+        r = _oval(x, y, 40, 38, "#312e81", "#818cf8", 1.5) + "".join(_path(f"M{x + a} {y + b} l14 8 l-6 12", "#a5b4fc", 1.4) for a, b in ((-26, -20), (0, -28), (12, -10), (-22, 6), (-4, 4), (8, 12)))
+        for i in range(18):
+            t = i * _m.pi / 9
+            r += _path(f"M{x + 40 * _m.cos(t):.0f} {y + 38 * _m.sin(t):.0f} L{x + 54 * _m.cos(t):.0f} {y + 52 * _m.sin(t):.0f}", "#fb7185", 5)
+        return r + _line(x + 20, y, x + 80, y - 24, "#a5b4fc") + _t(x + 84, y - 26, "filaments: hematoxylin", "#c7d2fe", 11, "start") + _line(x + 50, y + 22, x + 80, y + 34, "#fb7185") + _t(x + 84, y + 38, "clubs: eosin", "#fda4af", 11, "start")
+    face = lambda x, y: _prof(x, y, 1.05) + _glow(x - 8, y + 42, 30, 18, "#7e22ce", 0.75) + _dots([(x - 22, y + 40), (x - 6, y + 48), (x + 8, y + 38)], 4, "#fde047") + "".join(_path(f"M{x + a} {y + b} l0 13", "#fde047", 2.5) for a, b in ((-22, 42), (-6, 50), (8, 40))) + _t(x + 104, y + 46, "sinuses, sulfur granules", _YEL, 11)
+    return _m12("ACTINOMYCOSIS (TOM p727-728)", [
+        ("CERVICOFACIAL FORM", lambda x, y: face(x - 40, y - 4), ["Submandibular, painless, indurated, purplish", ("Trismus before pus", _YEL)]),
+        ("SULFUR GRANULE", lambda x, y: gran(x - 70, y), [("Ray fungus appearance", _YEL), "Anaerobic, gram positive, non-acid fast"])],
+        [("Mucosal breach needed", _WHT), ("Socket stays dark", _WHT), ("Human bite: skin form", _WHT)],
+        [("Two-fold therapy: surgery, then penicillin IV for 2 to 4 weeks and orally for 4 to 6 weeks", _GRN)], cap=56, art=150)
+
+
+def _svg_m27_noma():
+    face = lambda x, y: _face(x, y) + _pat(x + 24, y + 24, ((-24, -16), (0, -24), (22, -10), (22, 14), (0, 26), (-22, 14)), "#1e1b4b", "#fbbf24", 2.5) + _oval(x + 22, y + 26, 11, 9, "#7f1d1d", "none", 0) + "".join(f'<rect x="{x + 14 + 6 * i}" y="{y + 21}" width="5" height="8" fill="#f8fafc"/>' for i in range(3))
+    def steps(x, y):
+        r = ""
+        for i, (a, c) in enumerate((("1. small gingival ulcers", "#f59e0b"), ("2. skin turns black", "#f87171"), ("3. line of demarcation, slough", "#fb7185"), ("4. perforation, bare jaw", "#ef4444"))):
+            r += _box(x - 120, y - 70 + 36 * i, 240, 28, a, c, 11)
+        return r
+    return _m12("NOMA (CANCRUM ORIS) (TOM p728-729)", [
+        ("BLUE-BLACK CHEEK", face, ["Fusobacterium necrophorum", ("Foul odor, high fever", _RED)]),
+        ("COURSE", steps, ["Malnourished child, often after measles"])],
+        [("1. Fluids, electrolytes", _GRN), ("2. Blood", _GRN), ("3. Penicillin", _GRN), ("4. Reconstruction", _GRN)],
+        [("Nomein: to devour. Death from toxemia, pneumonia or septicemia", _WHT)], cap=50, art=150)
+
+
+def _svg_m27_scarlet():
+    dot = [(-30, -16), (-14, -22), (6, -20), (24, -14), (-34, 4), (-16, 0), (14, 2), (32, 6), (-24, 22), (0, 18), (22, 22), (-8, 36), (10, 38)]
+    white = lambda x, y: _tng(x, y, 1.0, "#f1f5f9", over=_dots([(x + a, y + b) for a, b in dot], 3.4, "#dc2626"))
+    red = lambda x, y: _tng(x, y, 1.0, "#b91c1c", over=_dots([(x + a, y + b) for a, b in dot], 3.8, "#f87171") + _path(f"M{x - 24} {y - 8} Q{x - 20} {y + 14} {x - 10} {y + 28}", "#fecaca", 3))
+    face = lambda x, y: _face(x, y, 1.0, "#ef6b6b") + _oval(x, y + 32, 27, 18, "#fde2d8", "none", 0) + _path(f"M{x - 15} {y + 32} Q{x} {y + 26} {x + 15} {y + 32} Q{x} {y + 40} {x - 15} {y + 32} Z", "#7f1d1d", 1, "#c0566b")
+    return _m12("SCARLET FEVER (TOM p729-730)", [
+        ("WHITE STRAWBERRY: FIRST", white, ["White coat, red swollen fungiform papillae"]),
+        ("RED RASPBERRY: LATER", red, ["Coat lost from tip and margins; deep red, glistening"]),
+        ("FACE", face, [("Circumoral pallor in a flushed face", _YEL)])],
+        [("Rash on day 2 or 3", _WHT), ("Sunburn with goose pimples", _YEL), ("Pastia's line in folds", _WHT)],
+        [("Group A beta-hemolytic streptococci, erythrogenic toxin. Late: rheumatic fever, glomerulonephritis. Penicillin", _WHT)], cap=52)
+
+
+def _svg_m27_diphtheria():
+    mem = lambda x, y: _throat27(x, y, "#94a3b8", _path(f"M{x - 52} {y - 6} Q{x - 40} {y - 26} {x - 24} {y - 14} Q{x} {y + 4} {x + 24} {y - 14} Q{x + 40} {y - 26} {x + 52} {y - 6} Q{x + 50} {y + 24} {x + 28} {y + 18} Q{x} {y + 10} {x - 28} {y + 18} Q{x - 50} {y + 24} {x - 52} {y - 6} Z", "#e2e8f0", 1.5, "#94a3b8") + _path(f"M{x - 28} {y + 19} Q{x} {y + 11} {x + 28} {y + 19}", "#ef4444", 4))
+    def tox(x, y):
+        r = _oval(x - 120, y, 34, 26, "#94a3b8", "#e2e8f0") + _t(x - 120, y + 4, "toxin", "#0b1329", 11, weight="700")
+        for i, n in enumerate(("heart: failure", "nerve: palate paralysis", "kidney: nephritis", "adrenal, muscle")):
+            yy = y - 54 + 36 * i
+            r += _arr(x - 84, y - 9 + 6 * i, x - 20, yy, "#ef4444") + _box(x - 14, yy - 13, 170, 26, n, "#f87171", 11)
+        return r
+    return _m12("DIPHTHERIA (TOM p730)", [
+        ("ADHERENT MEMBRANE", mem, [("Thick, grayish; bleeds when removed", _RED), "Bacteria, dead epithelium, macrophages, fibrin"]),
+        ("TOXIN TRAVELS IN THE BLOOD", tox, ["Soft palate paralysis in the 3rd to 5th week"])],
+        [("Incubation 2 days", _WHT), ("Bull neck, croup", _RED), ("Toxoid prevents", _GRN)],
+        [("Antitoxin: mild 10,000 to 20,000, moderate 20,000 to 40,000, severe 50,000 to 100,000 units, with penicillin or erythromycin", _GRN)], cap=56, art=150)
+
+
+def _svg_m27_cat():
+    arm = lambda x, y: _path(f"M{x - 180} {y - 22} L{x + 60} {y - 20} Q{x + 120} {y - 26} {x + 150} {y - 6} Q{x + 160} {y + 14} {x + 120} {y + 20} L{x - 180} {y + 24} Z", "#7c2d12", 1.5, _SKN) + "".join(_path(f"M{x - 90 + 14 * i} {y - 14} L{x - 40 + 14 * i} {y + 16}", "#dc2626", 2) for i in range(3)) + _dots([(x + 14, y + 2)], 7, "#b91c1c") + _t(x - 60, y + 44, "scratch", _YEL, 11) + _t(x + 26, y + 44, "papule or vesicle", _YEL, 11)
+    neck = lambda x, y: _prof(x, y) + _oval(x + 6, y + 42, 17, 13, "#fca5a5", "#7f1d1d") + _node27(x + 6, y + 14, 8) + f'<line x1="{x + 100}" y1="{y + 62}" x2="{x + 16}" y2="{y + 43}" stroke="#e2e8f0" stroke-width="3"/>' + _t(x + 110, y + 48, "needle from the side", _GRN, 11)
+    return _m12("CAT SCRATCH DISEASE (TOM p730-731)", [
+        ("SKIN", arm, ["Incubation 3 to 14 days"]),
+        ("NODES IN 1 TO 3 WEEKS", lambda x, y: neck(x - 30, y), [("Preauricular, submaxillary, cervical", _YEL), "Painful, then soft; last 1 to 6 months"])],
+        [("Bartonella henselae", _WHT), ("3 of 4 criteria", _YEL), ("Parinaud: eye and node", _WHT)],
+        [("Self-limiting. Analgesic; erythromycin first, or doxycycline", _GRN)], cap=50, art=150)
+
+
+def _svg_m27_tularemia():
+    rab = lambda x, y: _oval(x, y + 20, 42, 28, "#a8a29e", "#57534e") + _oval(x - 38, y - 8, 20, 17, "#a8a29e", "#57534e") + _oval(x - 44, y - 40, 6, 22, "#a8a29e", "#57534e") + _oval(x - 30, y - 42, 6, 22, "#a8a29e", "#57534e") + _oval(x - 44, y - 11, 3, 3, "#0b1329", "none", 0) + _oval(x + 42, y + 12, 9, 9, "#f5f5f4", "#57534e", 1)
+    arm = lambda x, y: _path(f"M{x - 100} {y + 14} L{x + 60} {y + 8} L{x + 100} {y - 40} L{x + 118} {y - 24} L{x + 76} {y + 44} L{x - 100} {y + 46} Z", "#7c2d12", 1.5, _SKN) + _oval(x - 56, y + 30, 14, 9, "#7f1d1d", "#fde047", 2) + _path(f"M{x - 42} {y + 29} Q{x + 10} {y + 18} {x + 56} {y + 22}", "#ef4444", 2, "none", "5,3") + _node27(x + 68, y + 16, 14)
+    mem = lambda x, y: _throat27(x, y, "#cbd5e1", _glow(x, y + 2, 30, 14, "#e2e8f0", 0.85))
+    return _m12("TULAREMIA: RABBIT FEVER (TOM p731)", [
+        ("SOURCE", rab, ["Rabbit, muskrat, ground squirrel; infected meat"]),
+        ("SKIN AND NODE", arm, [("One suppurative ulcer, very large nodes", _YEL)]),
+        ("THROAT", mem, [("Membrane like diphtheria, severe pain", _RED)])],
+        [("Francisella tularensis", _WHT), ("Up to 7 days", _WHT), ("Agglutination titer rises", _YEL)],
+        [("Streptomycin and tetracycline. Types: cutaneous, ophthalmic, pleuropulmonary, oral, abdominal", _GRN)], cap=52)
+
+
+def _svg_m27_tetanus():
+    arch = lambda x, y: _path(f"M{x - 100} {y + 44} Q{x} {y - 74} {x + 84} {y + 34}", "#94a3b8", 20) + _oval(x + 92, y + 40, 16, 15, "#94a3b8", "#cbd5e1") + _line(x - 124, y + 60, x + 124, y + 60, "#64748b") + _t(x, y + 30, "spine arches", _YEL, 11)
+    def face(x, y):
+        r = _face(x, y)
+        return r + _oval(x, y + 33, 24, 10, "#5b6b86", "none", 0) + _path(f"M{x - 26} {y + 24} Q{x} {y + 44} {x + 26} {y + 24} Q{x} {y + 34} {x - 26} {y + 24} Z", "#1e293b", 1.2, "#f8fafc") + _path(f"M{x - 34} {y + 18} l-6 -6 M{x + 34} {y + 18} l6 -6", "#fbbf24", 2.5)
+    def path(x, y):
+        r = ""
+        for i, (a, c) in enumerate((("dirty wound, no oxygen", "#f59e0b"), ("tetanospasmin", "#ef4444"), ("brainstem, anterior horn", "#a78bfa"), ("spasm: jaw first", "#fb7185"))):
+            r += _box(x - 95, y - 68 + 36 * i, 190, 26, a, c, 10.5)
+        return r
+    return _m12("TETANUS (TOM p731-732)", [
+        ("RISUS SARDONICUS", face, [("Corners drawn back, lip protruded", _YEL), "Lock jaw; forehead cannot wrinkle"]),
+        ("OPISTHOTONOS", arch, [("Respiratory spasm kills", _RED), "Reflex spasms after stimuli"]),
+        ("TOXIN PATH", path, ["Clostridium tetani: anaerobic, gram positive"])],
+        [("Antitoxin 20,000 IU IV", _GRN), ("Penicillin G 1,000,000 units", _GRN), ("Diazepam", _GRN), ("Nutrition", _GRN)],
+        [("Forms: local (under 1 percent mortality), generalized, cephalic (7th nerve), neonatal (3 to 10 days), chronic", _WHT)], cap=62, art=150)
+
+
+def _svg_m27_rhinoscleroma():
+    def nose(w, dots, gum=0):
+        def f(x, y):
+            r = _path(f"M{x - 12} {y - 54} Q{x - 14} {y - 10} {x - w} {y + 14} Q{x - w - 6} {y + 38} {x - w * 0.5:.0f} {y + 34} Q{x} {y + 44} {x + w * 0.5:.0f} {y + 34} Q{x + w + 6} {y + 38} {x + w} {y + 14} Q{x + 14} {y - 10} {x + 12} {y - 54}", "#7c2d12", 2, _SKN)
+            r += _oval(x - w * 0.45, y + 26, 8, 6, "#3b1f12", "none", 0) + _oval(x + w * 0.45, y + 26, 8, 6, "#3b1f12", "none", 0)
+            if gum:
+                r += _oval(x - w * 0.45, y + 26, 7, 5, "#f87171", "none", 0) + _oval(x + w * 0.45, y + 26, 7, 5, "#f87171", "none", 0)
+            return r + "".join(_oval(x + a, y + b, q, q * 0.85, "#e58aa5", "#9f1239", 1) for a, b, q in dots)
+        return f
+    return _m12("RHINOSCLEROMA: THREE STAGES (TOM p732-733)", [
+        ("1. RHINITIS", nose(30, ()), ["Blocked nose, deformity, epistaxis"]),
+        ("2. INFILTRATIVE", nose(36, (), 1), ["Granulation tissue, hoarse voice", ("Numb soft palate", _YEL)]),
+        ("3. NODULAR", nose(56, ((-40, 6, 12), (40, 4, 13), (-22, -12, 10), (22, -14, 9), (0, 10, 12)), 1), [("Hebra nose", _RED), "Larynx and trachea may be blocked"])],
+        [("Klebsiella rhinoscleromatis", _WHT), ("20 to 40 years, both sexes", _WHT), ("Antibiotics", _GRN)],
+        [("Mouth: granulomas of lip, soft palate and tonsil; impaired taste; enlarged upper lip and uvula", _WHT)], cap=56)
+
+
+def _svg_m27_granuloma_inguinale():
+    def mac(x, y):
+        r = _pat(x, y, ((-66, -30), (-10, -58), (56, -40), (72, 10), (30, 54), (-40, 48), (-74, 14)), "#4c1d95", "#a78bfa", 2) + _oval(x + 38, y - 10, 17, 14, "#a78bfa", "#ddd6fe")
+        for a, b, t in ((-40, -18, 20), (-14, -30, 80), (-34, 14, 130), (-6, 6, 40), (10, 32, 100), (-24, 34, 10)):
+            r += f'<g transform="rotate({t} {x + a} {y + b})">' + _oval(x + a, y + b, 11, 5, "#ddd6fe", "#6d28d9", 1) + _dots([(x + a - 8, y + b), (x + a + 8, y + b)], 3.4, "#db2777") + '</g>'
+        return r
+    lip = lambda x, y: _lip20(x, y, 1.0, _pat(x + 10, y + 20, ((-44, -8), (-10, -14), (34, -10), (44, 6), (10, 18), (-34, 14)), "#b91c1c", "#fca5a5", 5))
+    return _m12("GRANULOMA INGUINALE (DONOVANOSIS) (TOM p733)", [
+        ("DONOVAN BODIES", mac, [("Safety pins: dark at both ends", _YEL), "Gram negative oval bacteria in the smear"]),
+        ("LIP LESION", lip, ["Wide shallow ulcer, raised granular margin", "Old lesions: multiple extraoral sinuses"])],
+        [("Ulcerative: painful, bleeds", _WHT), ("Exuberant: granular mass", _WHT), ("Cicatricial: scar", _WHT)],
+        [("Calymmatobacterium granulomatis. Azithromycin until healed, 2 to 3 weeks", _GRN)], cap=56, art=150)
+
+
+def _svg_m27_lgv():
+    groin = lambda x, y: _path(f"M{x - 120} {y - 62} L{x + 120} {y - 62} L{x + 104} {y + 66} L{x - 60} {y + 66} Q{x - 100} {y + 30} {x - 120} {y - 62} Z", "#7c2d12", 1.5, _SKN) + _path(f"M{x - 96} {y - 42} L{x + 70} {y + 34}", "#7c2d12", 5) + "".join(_node27(x + a, y + b, 12) for a, b in ((-52, -44), (-14, -28), (26, -10), (66, 6))) + "".join(_node27(x + a, y + b, 12) for a, b in ((-70, -8), (-32, 10), (6, 28), (42, 46))) + _line(x + 70, y + 34, x + 122, y + 34, _YEL) + _t(x + 128, y + 38, "ligament", _YEL, 10.5, "start")
+    tng = lambda x, y: _tng(x, y, 1.15, over="".join(_path(f"M{x + a} {y - 24} Q{x + a + 5} {y} {x + a * 0.7:.0f} {y + 28}", "#7f1d1d", 3) for a in (-26, -12, 12, 26)) + _oval(x - 18, y + 34, 7, 5, "#fde68a", "#b91c1c", 1.5))
+    return _m12("LYMPHOGRANULOMA VENEREUM (TOM p733-734)", [
+        ("GROOVE SIGN", groin, [("Nodes above and below the inguinal ligament", _YEL), "Firm, tender, adherent; purulent fistulae"]),
+        ("TONGUE", tng, [("Commonest oral site", _YEL), "Shallow non-indurated ulcers; later scars and grooves"])],
+        [("Chlamydia trachomatis", _WHT), ("Incubation 10 days", _WHT), ("Node biopsy: tiny cocci", _WHT)],
+        [("Macrolides, tetracycline, fluoroquinolones; surgery for bubos and scars", _GRN)], cap=56, art=150)
+
+
+def _svg_m27_myiasis():
+    def larva(x, y, a=0, s=1.0):
+        return f'<g transform="translate({x} {y}) rotate({a}) scale({s})">' + "".join(_oval(-16 + 8 * i, 0, 6, 6 - abs(i - 2) * 0.6, "#fef3c7", "#a16207", 1) for i in range(5)) + '</g>'
+    def cyc(x, y):
+        r = _oval(x, y - 50, 9, 6, "#475569", "#cbd5e1") + _oval(x - 10, y - 58, 10, 4, "#cbd5e1", "#94a3b8", 0.8) + _oval(x + 10, y - 58, 10, 4, "#cbd5e1", "#94a3b8", 0.8) + _t(x, y - 26, "fly (Diptera)", _WHT)
+        r += "".join(_oval(x + 96 + a, y + 26 + b, 6, 3, "#f8fafc", "#94a3b8", 1) for a, b in ((-12, 0), (0, -5), (10, 2), (-2, 7))) + _t(x + 96, y + 52, "100 to 500 eggs", _WHT) + larva(x - 96, y + 28, 10, 1.2) + _t(x - 96, y + 52, "maggots", _WHT)
+        r += _arr(x + 38, y - 40, x + 84, y + 10) + _arr(x + 66, y + 32, x - 62, y + 32) + _arr(x - 88, y + 10, x - 38, y - 42)
+        return r + _t(x, y + 24, "under 1 week", _YEL, 11) + _t(x - 92, y - 22, "about 2 weeks", _YEL, 11)
+    gum = lambda x, y: _bone(x - 150, y + 14, 300, 54) + _path(f"M{x - 150} {y - 26} H{x + 20} L{x + 32} {y - 4} L{x + 46} {y - 26} H{x + 150} V{y + 14} H{x - 150} Z", "#be185d", 1.5, "#f9a8d4") + _path(f"M{x + 34} {y - 6} Q{x + 10} {y + 10} {x - 90} {y + 8}", "#450a0a", 14) + larva(x - 60, y + 8, 0, 1.1) + larva(x - 8, y + 8, -6, 1.0) + _t(x + 36, y - 36, "opening", _YEL, 11) + _t(x - 60, y + 42, "bone", "#e2e8f0", 11)
+    return _m12("ORAL MYIASIS (TOM p734)", [
+        ("LIFE CYCLE", cyc, ["Eggs on food, wounds, necrotic tissue, pockets"]),
+        ("TUNNEL UNDER THE MUCOPERIOSTEUM", gum, [("The lesion may pulsate as larvae move", _YEL)])],
+        [("1. Hydrogen peroxide", _GRN), ("2. Ether, turpentine oil", _GRN), ("3. Remove larvae", _GRN), ("4. Whitehead varnish", _GRN)],
+        [("At risk: mouth-breathers, mental retardation, cerebral palsy, hemiplegia, poor oral hygiene", _WHT)], cap=46, art=150)
+
+
+REGISTRY.update({
+    "om_m27_syphilis_overview": _svg_m27_overview, "om_m27_syphilis_primary_secondary": _svg_m27_primary, "om_m27_syphilis_tertiary": _svg_m27_tertiary, "om_m27_syphilis_radiographic": _svg_m27_radiographic, "om_m27_syphilis_congenital": _svg_m27_congenital,
+    "om_m27_nonvenereal_treponematoses": _svg_m27_nonvenereal, "om_m27_gonorrhea": _svg_m27_gonorrhea, "om_m27_strep_tonsillitis": _svg_m27_strep, "om_m27_leprosy_types": _svg_m27_leprosy_types, "om_m27_leprosy_oral": _svg_m27_leprosy_oral,
+    "om_m27_tb_general": _svg_m27_tb_general, "om_m27_tb_oral": _svg_m27_tb_oral, "om_m27_actinomycosis": _svg_m27_actinomycosis, "om_m27_noma": _svg_m27_noma, "om_m27_scarlet_fever": _svg_m27_scarlet,
+    "om_m27_diphtheria": _svg_m27_diphtheria, "om_m27_cat_scratch": _svg_m27_cat, "om_m27_tularemia": _svg_m27_tularemia, "om_m27_tetanus": _svg_m27_tetanus, "om_m27_rhinoscleroma": _svg_m27_rhinoscleroma,
+    "om_m27_granuloma_inguinale": _svg_m27_granuloma_inguinale, "om_m27_lymphogranuloma_venereum": _svg_m27_lgv, "om_m27_myiasis": _svg_m27_myiasis,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m27_syphilis_overview": {"title": "Fire That Goes Quiet", "analogy": "A small flame, a blaze, then embers under ash. Nobody sees smoke in the latent phase, but the test still finds the heat."},
+    "om_m27_syphilis_primary_secondary": {"title": "Seed, Then Pollen", "analogy": "One seed is planted at one spot. Weeks later pollen from it is all over the field."},
+    "om_m27_syphilis_tertiary": {"title": "Alarm Louder Than the Thief", "analogy": "Few germs remain, but the body overreacts and breaks its own walls. That broken wall is the gumma."},
+    "om_m27_syphilis_radiographic": {"title": "Damp, Hole and Plaster", "analogy": "A central gumma is a damp patch inside the wall. A cortical gumma is a hole dug from outside. Periostitis is coat after coat of plaster."},
+    "om_m27_syphilis_congenital": {"title": "A Mold Bent Early", "analogy": "Teeth are cast in a mold. If the mold is squeezed while it sets, every tooth from it keeps the pinch."},
+    "om_m27_nonvenereal_treponematoses": {"title": "Three Cousins", "analogy": "One spoils only the paint, which is pinta. The other two, bejel and yaws, also bend the beams."},
+    "om_m27_gonorrhea": {"title": "Slipping Between the Bricks", "analogy": "The germ does not break the bricks. It goes through the mortar, and the alarm rings on the other side in two or three days."},
+    "om_m27_strep_tonsillitis": {"title": "Guards at the Gate", "analogy": "Tonsils are guards at the gate of the throat. In the fight they swell, and the yellow exudate is the debris."},
+    "om_m27_leprosy_types": {"title": "Police Strength", "analogy": "A strong force keeps trouble to one street with clear borders. A weak force lets it spread across the town."},
+    "om_m27_leprosy_oral": {"title": "Two Knocks at the Door", "analogy": "Fernandez knocks within two days and leaves. Mitsuda comes weeks later and stays, but only if someone strong is at home."},
+    "om_m27_tb_general": {"title": "Sleeping Lodger", "analogy": "The first visit ends with the lodger locked in a calcified room. When the house grows weak, the lodger wakes."},
+    "om_m27_tb_oral": {"title": "River Bank", "analogy": "Water cuts under the bank and leaves a lip of grass above. The tuberculous ulcer has the same overhanging edge."},
+    "om_m27_actinomycosis": {"title": "Roots Under Paving", "analogy": "Slow roots spread in every direction, lift the stones and come up at many points. Cutting one shoot is not enough."},
+    "om_m27_noma": {"title": "Fire in Dry Grass", "analogy": "A spark goes out in a green field. In a starved, dry one it burns through everything in days."},
+    "om_m27_scarlet_fever": {"title": "Two Fruits", "analogy": "A strawberry under cream shows red points through white. Wash off the cream and it is a raspberry."},
+    "om_m27_diphtheria": {"title": "Factory and Smoke", "analogy": "The factory stays on the tonsil. The smoke travels and harms the heart and nerves, so you must clear the smoke too."},
+    "om_m27_cat_scratch": {"title": "Late Parcel", "analogy": "The scratch is posted today. The parcel, a sore gland, arrives one to three weeks later."},
+    "om_m27_tularemia": {"title": "Diphtheria's Double", "analogy": "Same gray coat in the throat, a different owner. Ask about rabbits before you name it."},
+    "om_m27_tetanus": {"title": "Brakes Cut", "analogy": "Muscles need a brake as well as an engine. The toxin leaves the engine running and the smallest touch sets it racing."},
+    "om_m27_rhinoscleroma": {"title": "Blocked, Filled, Swollen", "analogy": "A pipe first drips, then fills with soft growth, then bulges out of shape."},
+    "om_m27_granuloma_inguinale": {"title": "Safety Pins", "analogy": "Each germ is dark at both ends and pale in the middle, like a closed pin."},
+    "om_m27_lymphogranuloma_venereum": {"title": "Valley Between Two Hills", "analogy": "Two rows of swollen nodes rise on each side of a tight band, and the band becomes the valley."},
+    "om_m27_myiasis": {"title": "Unlocked Kitchen", "analogy": "Food left open in a warm room brings flies. An open, unclean mouth does the same."},
+})
+
+FLASHCARDS.update(_cards25(_chapters_of("om_bacterial_infections")))

@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27.
 """
 
 CHAPTERS = [
@@ -768,6 +768,34 @@ CHAPTERS = [
 | **Osteoma cutis** | Washer or doughnut | Acne scars; 60 kVp, cheek blown out (DMR p802) |
 | **Localized myositis ossificans** | Pseudotrabeculae, dark band | Excise when stationary (TOM p710) |
 | **Progressive myositis ossificans** | Petrified man, before 6 years | Death in 3rd or 4th decade (TOM p711) |"""
+            },
+            {
+                "title": "33. Oral Medicine Chapter 27: Bacterial Infections",
+                "content": """| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Syphilis stages** | Primary 3 to 90 days; secondary 4 to 10 weeks | Early form infectious up to 2 years (TOM p715) |
+| **Oral chancre** | 0.5 to 2 cm, copper border | Heals in 3 to 8 weeks (TOM p716) |
+| **Secondary** | Mucus patch, snail track, split papule | Generalized nodes (TOM p716) |
+| **Gumma** | Punched out, midline palate | One third of tertiary cases (TOM p717) |
+| **Hutchinson's triad** | Incisors and molars, deafness, keratitis | Congenital syphilis (TOM p718) |
+| **Syphilis treatment** | Benzathine penicillin 2.4 million units IM | VDRL to 24 months (TOM p718) |
+| **Bejel, pinta, yaws** | Sabre tibia; pintides; goundou, gangosa | Penicillin (TOM p719-720) |
+| **Gonorrhea** | Incubation 2 to 5 days; TMJ 14 percent | Ceftriaxone with doxycycline (TOM p721) |
+| **Leprosy** | Tuberculoid: 2 drugs, 6 months | Lepromatous: 3 drugs, 24 months (TOM p724) |
+| **Lepromin test** | Fernandez 24 to 48 hours; Mitsuda 4 weeks | Negative in lepromatous (TOM p724) |
+| **Tuberculous ulcer** | Undermined, yellowish granular base | Tongue; sentinel tubercles (TOM p725-726) |
+| **Mantoux** | Under 5, 5 to 9, 10 mm or more | 5 units PPD, 0.1 mL (TOM p726) |
+| **Actinomycosis** | Sulfur granules, ray fungus | Surgery with penicillin (TOM p727-728) |
+| **Noma** | Fusobacterium necrophorum | Fluids first (TOM p728-729) |
+| **Scarlet fever** | Strawberry, then raspberry tongue | Pastia's line (TOM p729) |
+| **Diphtheria** | Membrane bleeds on removal; bull neck | Antitoxin 10,000 to 100,000 units (TOM p730) |
+| **Cat scratch disease** | Bartonella henselae | 3 of 4 criteria (TOM p731) |
+| **Tularemia** | Rabbit fever | Streptomycin, tetracycline (TOM p731) |
+| **Tetanus** | Lock jaw, risus sardonicus, opisthotonos | Antitoxin 20,000 IU (TOM p732) |
+| **Rhinoscleroma** | Hebra nose | Numb soft palate (TOM p732) |
+| **Granuloma inguinale** | Donovan bodies, safety pin | Azithromycin (TOM p733) |
+| **LGV** | Groove sign | Chlamydia trachomatis (TOM p733) |
+| **Myiasis** | 100 to 500 eggs, 2 weeks | Hydrogen peroxide, removal (TOM p734) |"""
             }
         ]
     }

@@ -1371,3 +1371,67 @@ PAIRS.extend([
     {"id": "comp_m26_rhinoliths", "title": "True versus False Rhinolith (TOM p707)", "table": [["True", "Endogenous nidus", "Clot, mucus, bacteria"], ["False", "Exogenous nidus", "Bead, pebble, food"]]},
     {"id": "comp_m26_mo_sarcoma", "title": "Myositis Ossificans versus Osteogenic Sarcoma (DMR p803-804)", "table": [["Myositis ossificans", "Dark band from the bone", "Pseudotrabeculae"], ["Osteogenic sarcoma", "Joined to the bone", "Bone destruction"]]},
 ])
+
+
+# ---- TOM Chapter 27 (bacterial infections)
+PRESETS.update({
+    "om_m27_syphilis_overview": {"title": "Stages of Syphilis (TOM p715-717)", "types": [
+        {"name": "Primary", "badge": "3 to 90 days", "hemodynamics": "Chancre | Regional nodes", "summary": "Painless indurated ulcer with rolled raised edges."},
+        {"name": "Secondary", "badge": "4 to 10 weeks later", "hemodynamics": "Blood spread | Generalized nodes", "summary": "Rash, mucus patches, snail track ulcers, split papule and condyloma latum."},
+        {"name": "Latent", "badge": "Silent", "hemodynamics": "Serology positive", "summary": "No signs or symptoms."},
+        {"name": "Tertiary", "badge": "From the third year", "hemodynamics": "Gumma | Aorta | Nervous system", "summary": "Locally destructive and non-infectious."},
+        {"name": "Congenital", "badge": "Placenta", "hemodynamics": "Teeth | Ear | Eye", "summary": "Hutchinson's triad."},
+    ]},
+    "om_m27_nonvenereal_treponematoses": {"title": "Non-venereal Treponematoses (TOM p719-720)", "types": [
+        {"name": "Endemic syphilis", "badge": "Bejel", "hemodynamics": "Shared drinking bowls", "summary": "Mucus patches, sabre tibia and rhinopharyngitis mutilans."},
+        {"name": "Pinta", "badge": "T. carateum", "hemodynamics": "Skin only", "summary": "Pintides that lose their pigment."},
+        {"name": "Yaws", "badge": "T. pertenue", "hemodynamics": "Skin and bone", "summary": "Papilloma, goundou and gangosa."},
+    ]},
+    "om_m27_leprosy_types": {"title": "Types of Leprosy (TOM p722)", "types": [
+        {"name": "Tuberculoid", "badge": "Paucibacillary", "hemodynamics": "Good immunity", "summary": "Few sharp anesthetic patches."},
+        {"name": "Borderline", "badge": "Between the poles", "hemodynamics": "Unstable immunity", "summary": "Tuberculoid or lepromatous borderline."},
+        {"name": "Lepromatous", "badge": "Multibacillary", "hemodynamics": "Deficient immunity", "summary": "Many ill-defined nodules; face and mouth involved."},
+        {"name": "Others", "badge": "Listed forms", "hemodynamics": "Polyneuritic | Indeterminate | ENL", "summary": "Many nerves, no specific lesion, and the severe nodular reaction."},
+    ]},
+    "om_m27_tb_general": {"title": "International Classes of Tuberculosis (TOM p725)", "types": [
+        {"name": "Class 0 and 1", "badge": "No infection", "hemodynamics": "Mantoux under 5 mm", "summary": "Class 0 never exposed; class 1 exposed."},
+        {"name": "Class 2", "badge": "Infected, no disease", "hemodynamics": "Over 5 mm; over 10 mm in HIV", "summary": "Figures as printed."},
+        {"name": "Class 3", "badge": "Current disease", "hemodynamics": "Clinical and radiological evidence", "summary": "Active tuberculosis."},
+        {"name": "Class 4", "badge": "Past disease", "hemodynamics": "Bacteriology negative", "summary": "Old radiographic findings only."},
+        {"name": "Class 5", "badge": "Suspect", "hemodynamics": "Results pending", "summary": "Not for more than 3 months."},
+    ]},
+    "om_m27_actinomycosis": {"title": "Forms of Actinomycosis (TOM p727)", "types": [
+        {"name": "Cervicofacial", "badge": "Commonest", "hemodynamics": "Submandibular", "summary": "Painless indurated mass with sinuses and sulfur granules."},
+        {"name": "Abdominal", "badge": "Most serious", "hemodynamics": "Surgery, fish or chicken bone", "summary": "Fever, vomiting and a palpable mass."},
+        {"name": "Pulmonary", "badge": "Pleura", "hemodynamics": "Cough, pleural pain", "summary": "Empyema and sinus."},
+        {"name": "Cutaneous", "badge": "Human bite", "hemodynamics": "Subcutaneous", "summary": "Swelling that softens and ruptures."},
+    ]},
+    "om_m27_tetanus": {"title": "Forms of Tetanus (TOM p732)", "types": [
+        {"name": "Local", "badge": "Under 1 percent mortality", "hemodynamics": "Near the wound", "summary": "Spasm at the site of entry."},
+        {"name": "Generalized", "badge": "Whole body", "hemodynamics": "Opisthotonos", "summary": "Reflex spasms and respiratory failure."},
+        {"name": "Cephalic", "badge": "Head and neck wound", "hemodynamics": "7th nerve", "summary": "Cranial nerve palsy."},
+        {"name": "Neonatal", "badge": "3 to 10 days", "hemodynamics": "Umbilical cord", "summary": "Poor suckling and crying; high fatality."},
+        {"name": "Chronic", "badge": "Years", "hemodynamics": "Persisting focus", "summary": "Intermittent spasm of single muscles."},
+    ]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m27_chancre", "title": "Hard Sore on the Lower Lip", "clue": "Round indurated ulcer with a raised copper colored border; rubbery painless nodes.", "diagnosis": "Chancre of primary syphilis.", "viva_pearl": "Heals by itself in 3 to 8 weeks (TOM p716)."},
+    {"id": "spot_m27_perforation", "title": "Hole in the Palate", "clue": "Painless punched out midline perforation in an adult; positive serology.", "diagnosis": "Gumma of tertiary syphilis.", "viva_pearl": "A hypersensitivity reaction to the treponeme (TOM p717)."},
+    {"id": "spot_m27_notch", "title": "Notched Incisors", "clue": "Screwdriver shaped notched incisors, bud shaped first molars, deafness.", "diagnosis": "Congenital syphilis.", "viva_pearl": "Look for interstitial keratitis to complete the triad (TOM p718)."},
+    {"id": "spot_m27_lion", "title": "Folded Forehead", "clue": "Corrugated thick facial skin, long earlobes, saddle nose, pink upper incisors.", "diagnosis": "Lepromatous leprosy.", "viva_pearl": "Lepromin test is negative (TOM p724)."},
+    {"id": "spot_m27_undermined", "title": "Undermined Tongue Ulcer", "clue": "Slow painful ulcer with undermined edges, yellowish granular base and tiny nodules around it.", "diagnosis": "Tuberculous ulcer.", "viva_pearl": "The nodules are sentinel tubercles (TOM p726)."},
+    {"id": "spot_m27_grains", "title": "Yellow Grains Below the Jaw", "clue": "Hard purplish submandibular skin with several sinuses; yellow grains in the pus.", "diagnosis": "Cervicofacial actinomycosis.", "viva_pearl": "Surgery and long penicillin are both needed (TOM p728)."},
+    {"id": "spot_m27_straw", "title": "White Tongue With Red Knobs", "clue": "Feverish child in winter, rough scarlet rash, pale ring around the mouth.", "diagnosis": "Scarlet fever.", "viva_pearl": "The coat is lost later and the tongue is then called raspberry (TOM p729)."},
+    {"id": "spot_m27_lockjaw", "title": "Grin and Lock Jaw", "clue": "Young man with a splinter wound cannot open the mouth; corners of the mouth are drawn back.", "diagnosis": "Tetanus.", "viva_pearl": "Rigidity of the muscles of mastication is usually the first sign (TOM p732)."},
+    {"id": "spot_m27_pulse", "title": "Gingiva That Moves", "clue": "Granulomatous swelling with an opening that pulsates in a mouth-breather with cerebral palsy.", "diagnosis": "Oral myiasis.", "viva_pearl": "Hydrogen peroxide brings the larvae out (TOM p734)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m27_edges", "title": "Edges of Three Ulcers (TOM p716-717, p726)", "table": [["Chancre", "Rolled, raised", "Indurated"], ["Gumma", "Punched out", "Midline palate"], ["Tuberculous", "Undermined", "Minimum induration"]]},
+    {"id": "comp_m27_leprosy", "title": "Tuberculoid versus Lepromatous Leprosy (TOM p722-724)", "table": [["Tuberculoid", "Few, sharp, numb", "Lepromin positive"], ["Lepromatous", "Many, ill-defined", "Lepromin negative"]]},
+    {"id": "comp_m27_lepromin", "title": "Fernandez versus Mitsuda (TOM p724)", "table": [["Fernandez", "24 to 48 hours", "Erythema, induration"], ["Mitsuda", "Peak at 4 weeks", "Nodule, may ulcerate"]]},
+    {"id": "comp_m27_tongues", "title": "Strawberry versus Raspberry Tongue (TOM p729)", "table": [["Strawberry", "White coat, red knobs", "First"], ["Raspberry", "Bare, deep red, glistening", "Later"]]},
+    {"id": "comp_m27_groin", "title": "Granuloma Inguinale versus LGV (TOM p733-734)", "table": [["Granuloma inguinale", "Donovan bodies", "Pseudobubo"], ["LGV", "Chlamydia trachomatis", "Groove sign"]]},
+    {"id": "comp_m27_throat", "title": "Streptococcal Throat versus Diphtheria (TOM p721, p730)", "table": [["Streptococcal", "Yellowish exudate", "Petechiae"], ["Diphtheria", "Adherent gray membrane", "Bull neck"]]},
+])
