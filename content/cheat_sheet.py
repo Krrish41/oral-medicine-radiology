@@ -1564,6 +1564,23 @@ CHAPTERS = [
 | **Cementomas** | Dysplasia, cementoblastoma, ossifying fibroma | Lower first molar (TOM p1036) |
 | **Aneurysmal bone cyst** | Under 30, molar, soap bubble | No bruit, vital teeth (TOM p1037) |
 | **Others** | Granular S-100; LCH; bone cavity; schwannoma | Eagle: styloid (TOM p1038) |"""
+            },
+            {
+                "title": "TOM Chapter 51: Syndromes of Oral Cavity",
+                "content": """| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Inheritance** | Dominant every generation; recessive siblings | X-linked never father to son (TOM p1041) |
+| **Apert, Crouzon** | Fused fingers; parrot beak | Pfeiffer broad thumb (TOM p1042-1050) |
+| **Cleidocranial dysplasia** | No clavicle, extra teeth | Open fontanelle (TOM p1051) |
+| **Treacher-Collins, Pierre Robin** | Fish mouth; U cleft, glossoptosis | (TOM p1050-1051) |
+| **Trisomies** | 21 Down, 18 Edward, 13 Patau | (TOM p1045, p1049) |
+| **Papillon-Lefevre** | Hard palms, early periodontitis | (TOM p1049) |
+| **Ellis-Van Creveld** | No upper sulcus, polydactyly | (TOM p1045) |
+| **Gardner, Gorlin-Goltz** | Extra teeth, polyps; keratocysts, bifid rib | (TOM p1046-1047) |
+| **Peutz-Jeghers, MEN 3** | Lip pigment; lip neuromas | (TOM p1049-1050) |
+| **Behcet, Reiter** | Genital ulcer, uveitis; urethritis, arthritis | (TOM p1043, p1050) |
+| **Melkersson, Grinspan** | Lip, palsy, tongue; lichen, sugar, pressure | (TOM p1046, p1048) |
+| **Frey, Horner, Ramsay Hunt** | Sweat on eating; small pupil; zoster | (TOM p1043-1050) |"""
             }
         ]
     }

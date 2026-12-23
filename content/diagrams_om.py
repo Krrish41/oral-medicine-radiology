@@ -16109,3 +16109,171 @@ LAYMAN_ANALOGIES.update({"om_m50_" + k: {"title": t, "analogy": a} for k, t, a i
 )})
 FLASHCARDS.update(_cards25(_chapters_of("om_controversial_terms")))
 # ---- END TOM Chapter 50
+
+
+# ---- BEGIN TOM Chapter 51
+# ---------------------------------------------------------------- TOM Chapter 51 (syndromes)
+
+def _ped51(x, y, sex, st="n", r=11):
+    """Pedigree symbol. st: n normal, a affected, c carrier."""
+    f = {"n": "#0f172a", "a": "#ef4444", "c": "#0f172a"}[st]
+    s = f'<rect x="{x - r}" y="{y - r}" width="{2 * r}" height="{2 * r}" fill="{f}" stroke="#e2e8f0" stroke-width="1.6"/>' if sex == "m" else _oval(x, y, r, r, f, "#e2e8f0", 1.6)
+    return s + (_oval(x, y, 4, 4, "#fbbf24", "none", 0) if st == "c" else "")
+
+
+def _fam51(x, y, dad, mum, kids):
+    r = _line(x - 30, y - 50, x + 30, y - 50, "#94a3b8") + _line(x, y - 50, x, y - 14, "#94a3b8") + _line(x - 66, y - 14, x + 66, y - 14, "#94a3b8")
+    r += _ped51(x - 34, y - 50, "m", dad) + _ped51(x + 34, y - 50, "f", mum)
+    for i, (s, st) in enumerate(kids):
+        a = x - 66 + 44 * i
+        r += _line(a, y - 14, a, y + 10, "#94a3b8") + _ped51(a, y + 20, s, st)
+    return r
+
+
+def _svg_m51_principles():
+    return _m12("PATTERNS OF INHERITANCE (TOM p1041)", [
+        ("DOMINANT", lambda x, y: _fam51(x, y, "a", "n", (("m", "a"), ("f", "a"), ("m", "n"), ("f", "n"))), [("Half; every generation", _GRN)]),
+        ("RECESSIVE", lambda x, y: _fam51(x, y, "c", "c", (("m", "a"), ("f", "c"), ("m", "c"), ("f", "n"))), [("1 : 2 : 1; siblings only", _GRN)]),
+        ("X RECESSIVE", lambda x, y: _fam51(x, y, "n", "c", (("m", "a"), ("m", "n"), ("f", "c"), ("f", "n"))), [("Carrier mother, half the sons", _GRN)]),
+        ("Y-LINKED", lambda x, y: _fam51(x, y, "a", "n", (("m", "a"), ("m", "a"), ("f", "n"), ("f", "n"))), [("All sons, no daughters", _GRN)])],
+        [("Square male, circle female", _WHT), ("Red: affected", _RED), ("Yellow dot: carrier", _YEL), ("X: never father to son", _WHT)],
+        [("Causes: hereditary, chromosomal, immune, microbial antigen, glandular, vascular, nerve, metabolic", _WHT)], cap=30, art=150)
+
+
+def _svg_m51_skull():
+    def ap(x, y):
+        return f'<g transform="translate({x - 40} {y}) scale(0.82)">' + _hd07(0, 0, es=21, sl=8, w=40, h=66) + '</g>' + f'<g transform="translate({x + 52} {y + 10}) scale(0.7)">' + _hn07(0, 0, "fused") + '</g>'
+    def cr(x, y):
+        return _pr07(x + 6, y, nose=14, mx=-10, md=8, brow=6, eye=8)
+    def pf(x, y):
+        return f'<g transform="translate({x - 4} {y + 4})">' + _hand28(0, 0) + _oval(62, -14, 17, 14, _SKN, "#7c2d12", 1.6) + '</g>' + _arr(x + 84, y - 48, x + 66, y - 28, _YEL, 2)
+    def cc(x, y):
+        r = _oval(x, y - 46, 20, 24, _SKN, "#7c2d12", 1.5) + _path(f"M{x - 8} {y - 24} V{y - 12} Q{x - 46} {y - 4} {x - 52} {y + 60} H{x + 52} Q{x + 46} {y - 4} {x + 8} {y - 12} V{y - 24} Z", "#7c2d12", 1.5, _SKN)
+        r += "".join(_path(f"M{x + k * 6} {y + 4 + 13 * i} q{k * 24} -4 {k * 30} 10", "#e2e8f0", 3) for k in (-1, 1) for i in range(4)) + _line(x, y - 2, x, y + 48, "#e2e8f0", 5)
+        return r + "".join(_path(f"M{x + k * 8} {y - 4} L{x + k * 40} {y - 6}", "#ef4444", 2, "none", "4 4") for k in (-1, 1)) + _t(x, y + 74, "dashed: no clavicles", _RED, 11)
+    return _m12("SKULL AND BONE SYNDROMES (TOM p1042-1051)", [("APERT", ap, [("Tower skull, fused digits", _GRN)]), ("CROUZON", cr, [("Parrot beak, bulging eye", _GRN)]), ("PFEIFFER", pf, [("Broad thumb and great toe", _GRN)]), ("CLEIDOCRANIAL", cc, [("Extra unerupted teeth", _GRN)])],
+        [("Carpenter: cloverleaf", _WHT), ("Marfan: lens, aorta", _WHT), ("Albright: fibrous dysplasia", _WHT), ("Gorham: phantom bone", _WHT)], [("High palate is common to Apert, Crouzon, Carpenter, Pfeiffer, Saethre-Chotzen and Marfan", _YEL)], cap=30, art=186)
+
+
+def _svg_m51_arches():
+    def tc(x, y):
+        return _hd07(x, y, es=18, sl=18, mouth="big", ears=(0.5, 0.5), chin=6)
+    def pr(x, y):
+        return _pr07(x + 6, y, md=-16) + _path(f"M{x + 8} {y + 30} Q{x - 8} {y + 14} {x - 20} {y + 26}", "#e11d48", 7) + _arr(x - 16, y + 6, x + 6, y + 14, _YEL, 2)
+    def vw(x, y):
+        return _lips17(x, y, ((-16, 24, 5, "#4c0519"), (16, 24, 5, "#4c0519")), 1.1) + _path(f"M{x - 34} {y - 30} L{x - 26} {y - 2} L{x - 16} {y - 28} Z", "#881337", 1.5, "#0f172a") + _t(x, y + 72, "two pits, one cleft", _WHT, 11)
+    def wf(x, y):
+        return _hd07(x, y, es=20, sl=14, mouth="o", over=_path(f"M{x - 8} {y + 40} V{y + 52} M{x + 8} {y + 40} V{y + 52} M{x - 8} {y + 46} H{x + 8}", "#7c2d12", 2))
+    return _m12("ARCH AND CLEFT SYNDROMES (TOM p1050-1052)", [("TREACHER-COLLINS", tc, [("Slant, small ears, wide mouth", _GRN)]), ("PIERRE ROBIN", pr, [("Small jaw, tongue falls back", _GRN)]), ("VAN DER WOUDE", vw, [("Lower lip pits and cleft", _GRN)]), ("WHISTLING FACE", wf, [("Tiny mouth, H groove", _GRN)])],
+        [("Nager: arms too", _WHT), ("Goldenhar: one side", _WHT), ("Velocardiofacial: heart", _WHT), ("Popliteal: knee web", _WHT)], [("Ascher: double lip, blepharochalasis, goiter.   Hallermann-Streiff: double chin with a furrow", _YEL)], cap=30, art=170)
+
+
+def _svg_m51_tongue_digits():
+    def nt(x, y):
+        return _oval(x, y, 56, 58, "#4c0519", "#f9a8d4", 5) + _t(x, y - 4, "no tongue", _WHT, 12) + _oval(x, y + 40, 26, 6, "#be185d", "none", 0)
+    def cl(x, y, n):
+        c = [_path(f"M{x} {y + 60} L{x - 9} {y + 6} L{x + 9} {y + 6} Z", "#0f172a", 1, "#0f172a")] if n == 1 else [_path(f"M{x + a} {y + b} L{x + c} {y + 14}", "#0f172a", 8) for a, b, c in ((-26, 52, -14), (26, 52, 14))]
+        return _tng(x, y, 0.95, mid=False, over="".join(c))
+    def bg(x, y):
+        return _hd07(x, y - 6, mouth="small", over=_oval(x, y + 32, 22, 11, "#7f1d1d", "#4c0519", 1.5) + _path(f"M{x - 16} {y + 28} Q{x - 20} {y + 58} {x} {y + 60} Q{x + 20} {y + 58} {x + 16} {y + 28} Z", "#881337", 1.5, _TNG))
+    return _m12("TONGUE AND DIGIT SYNDROMES (TOM p1042-1049)", [("AGLOSSIA-ADACTYLIA", nt, [("Tongue and digits absent", _GRN)]), ("OROFACIAL DIGITAL", lambda x, y: cl(x, y, 1), [("Cleft tongue; girls only", _GRN)]), ("MOHR", lambda x, y: cl(x, y, 2), [("Lobate tongue; recessive", _GRN)]), ("BECKWITH", bg, [("Large tongue, low sugar", _GRN)])],
+        [("Hanhart: small tongue", _WHT), ("Limb hypogenesis", _WHT), ("No tear ducts: LADD", _WHT), ("Umbilical hernia", _WHT)], [("Small or cleft tongue: count the fingers.   Large tongue at birth: check blood sugar", _YEL)], cap=30, art=170)
+
+
+def _svg_m51_chromosomal():
+    def dn(x, y):
+        return _hd07(x, y - 4, es=17, sl=-14, nose="flat", mouth="small", over=_oval(x, y + 28, 16, 7, "#7f1d1d", "#4c0519", 1.3) + _path(f"M{x - 11} {y + 26} Q{x - 13} {y + 45} {x} {y + 46} Q{x + 13} {y + 45} {x + 11} {y + 26} Z M{x} {y + 29} V{y + 42} M{x - 5} {y + 32} l4 4 M{x + 5} {y + 36} l-4 4", "#881337", 1.3, _TNG))
+    def ed(x, y):
+        return _hand28(x, y + 6) + f'<g transform="rotate(24 {x + 24} {y})"><rect x="{x + 17}" y="{y - 56}" width="14" height="54" rx="7" fill="#f5c9a3" stroke="#7c2d12"/></g>'.replace("rotate(24", "rotate(-24") + f'<g transform="rotate(22 {x - 24} {y})"><rect x="{x - 32}" y="{y - 44}" width="14" height="46" rx="7" fill="#f5c9a3" stroke="#7c2d12"/></g>'
+    def pt(x, y):
+        return _hn07(x, y + 6, "six")
+    def ta(x, y):
+        a = _path(f"M{x - 66} {y - 40} H{x - 14} L{x - 18} {y - 4} L{x - 22} {y + 48} H{x - 32} L{x - 40} {y + 10} L{x - 48} {y + 48} H{x - 58} L{x - 62} {y - 4} Z", "#64748b", 1.5, "#f1f5f9") + f'<rect x="{x - 52}" y="{y - 24}" width="24" height="16" rx="4" fill="#ef4444"/>'
+        b = _path(f"M{x + 14} {y - 40} H{x + 66} V{y + 26} L{x + 58} {y + 48} H{x + 48} L{x + 40} {y + 34} L{x + 32} {y + 48} H{x + 22} L{x + 14} {y + 26} Z", "#64748b", 1.5, "#f1f5f9") + f'<rect x="{x + 27}" y="{y - 24}" width="26" height="50" rx="5" fill="#ef4444"/>'
+        return a + b + _t(x - 40, y + 66, "normal", _WHT, 11) + _t(x + 40, y + 66, "taurodont", _RED, 11)
+    return _m12("CHROMOSOMAL SYNDROMES (TOM p1045-1052)", [("DOWN: TRISOMY 21", dn, [("Fissured protruding tongue", _GRN)]), ("EDWARD: TRISOMY 18", ed, [("Overlapping fingers", _GRN)]), ("PATAU: TRISOMY 13", pt, [("Polydactyly, cleft lip", _GRN)]), ("KLINEFELTER, XXXXY", ta, [("Also in Down's", _GRN)])],
+        [("Down: late eruption", _WHT), ("Turner: early eruption", _WHT), ("Fragile X: large ears", _WHT), ("Noonan: heart", _WHT)], [("Down's: septal defects, leukemia, hepatitis carrier, atlantoaxial instability, bruxism, angular cheilitis", _YEL)], cap=30, art=170)
+
+
+def _svg_m51_teeth_gingiva():
+    def pl(x, y):
+        return f'<g transform="translate({x - 46} {y}) scale(0.8)">' + _hand28(0, 0) + _oval(0, 16, 28, 20, "#a16207", "#713f12", 1.5) + _path("M-20 10 L20 22 M-14 24 L16 8", "#fde68a", 2) + '</g>' + f'<g transform="translate({x + 48} {y})">' + _molar21(0, -8) + _path("M-32 34 Q-16 24 -14 40 L0 30 L14 40 Q16 24 32 34 V58 H-32 Z", "#a16207", 1.5, _BON) + '</g>'
+    def ev(x, y):
+        return _lips17(x, y + 6, (), 1.05) + "".join(f'<rect x="{x - 40 + 20 * i}" y="{y + 2}" width="17" height="13" rx="3" fill="#f1f5f9" stroke="#94a3b8"/>' for i in range(4)) + "".join(_path(f"M{x + a} {y - 20} V{y + 2}", "#fbbf24", 3) for a in (-14, 0, 14)) + _t(x, y - 44, "lip tied to the gum", _YEL, 11)
+    def td(x, y):
+        return _hd07(x, y, hair="none", over="".join(_path(f"M{x + a} {y - 38} q-9 -7 0 -13 q9 -7 0 -14", "#292524", 3) for a in range(-34, 36, 9)))
+    def gf(x, y):
+        return _gum21(x, y, 16)
+    return _m12("TEETH, HAIR, SKIN AND GINGIVA (TOM p1045-1052)", [("PAPILLON-LEFEVRE", pl, [("Hard palm, early bone loss", _GRN)]), ("ELLIS-VAN CREVELD", ev, [("No upper sulcus; six fingers", _GRN)]), ("TRICHODENTOOSSEOUS", td, [("Kinky hair, taurodontism", _GRN)]), ("GINGIVAL FIBROMATOSIS", gf, [("Ramon, Murray, Zimmerman", _GRN)])],
+        [("Rubber man: Ehlers-Danlos", _WHT), ("Progeria: early old age", _WHT), ("Book: early white hair", _WHT), ("Nance-Horan: cataract", _WHT)], [("Goltz-Gorlin: focal dermal hypoplasia.   Gorlin-Goltz: keratocysts, basal cell carcinoma, bifid rib", _YEL)], cap=30, art=170)
+
+
+def _svg_m51_tumors_vessels():
+    def ga(x, y):
+        r = _path(f"M{x - 84} {y - 34} Q{x - 78} {y + 58} {x} {y + 60} Q{x + 78} {y + 58} {x + 84} {y - 34} H{x + 58} Q{x + 52} {y + 6} {x} {y + 6} Q{x - 52} {y + 6} {x - 58} {y - 34} Z", "#a16207", 1.5, _BON)
+        return r + "".join(_oval(x + a, y + b, 11, 9, "#f8fafc", "#a16207", 2) for a, b in ((-76, 30), (74, 32), (0, 62))) + "".join(f'<rect x="{x + a}" y="{y + b}" width="12" height="17" rx="3" fill="#7dd3fc" stroke="#0369a1" transform="rotate({c} {x + a} {y + b})"/>' for a, b, c in ((-46, 22, 20), (-20, 30, -30), (12, 32, 40), (38, 20, -20))) + _t(x, y - 40, "blue: extra teeth", "#7dd3fc", 11) + _t(x, y - 22, "white: osteoma", _WHT, 11)
+    def go(x, y):
+        r = _line(x, y - 56, x, y + 56, "#e2e8f0", 9)
+        for i in range(5):
+            b = y - 46 + 23 * i
+            r += _path(f"M{x + 6} {b} Q{x + 60} {b - 4} {x + 68} {b + 22}", "#e2e8f0", 5)
+            r += _path(f"M{x - 6} {b} Q{x - 60} {b - 4} {x - 68} {b + 22}", "#e2e8f0", 5) if i != 2 else _path(f"M{x - 6} {b} Q{x - 30} {b - 2} {x - 42} {b + 2} Q{x - 62} {b - 6} {x - 74} {b + 6} M{x - 42} {b + 2} Q{x - 60} {b + 8} {x - 66} {b + 24}", "#ef4444", 5)
+        return r
+    def pj(x, y):
+        return _lips17(x, y - 2, [(a, b, 4, "#3b1d0f") for a, b in ((-48, -8), (-34, -16), (-20, -14), (18, -18), (36, -12), (50, -4), (-40, 14), (-22, 24), (-4, 30), (14, 22), (30, 20), (46, 10), (2, 14))], 1.15)
+    def sw(x, y):
+        return _hd07(x, y, over=_path(f"M{x} {y - 40} Q{x - 40} {y - 42} {x - 41} {y - 14} Q{x - 40} {y + 14} {x - 26} {y + 34} Q{x - 8} {y + 24} {x - 9} {y + 6} Q{x - 1} {y - 14} {x} {y - 40} Z", "none", 0, "#be123c").replace("<path", '<path opacity="0.55"'))
+    return _m12("TUMOR, PIGMENT AND VESSEL SYNDROMES (TOM p1046-1051)", [("GARDNER", ga, [("With polyps of the colon", _GRN)]), ("GORLIN-GOLTZ", go, [("Red: bifid rib; keratocysts", _GRN)]), ("PEUTZ-JEGHERS", pj, [("Lip pigment, gut polyps", _GRN)]), ("STURGE-WEBER", sw, [("Port-wine face, brain angioma", _GRN)])],
+        [("MEN 3: lip neuromas", _WHT), ("Cowden: pebbly papillomas", _WHT), ("Maffucci: chondroma", _WHT), ("Trotter: nasopharynx", _WHT)], [("Mouth signs can be the first clue to bowel, thyroid or adrenal tumors", _RED)], cap=30, art=170)
+
+
+def _svg_m51_immune_mucosa():
+    def tri(a, b, c, m, col):
+        def f(x, y):
+            return _path(f"M{x} {y - 48} L{x + 62} {y + 40} L{x - 62} {y + 40} Z", col, 3, "#0f172a") + "".join(_oval(x + i, y + j, 6, 6, col, "none", 0) for i, j in ((0, -48), (62, 40), (-62, 40))) + _t(x, y - 60, a, _WHT, 11.5) + _t(x - 50, y + 64, b, _WHT, 11.5) + _t(x + 50, y + 64, c, _WHT, 11.5) + _t(x, y + 20, m, col, 11.5, weight="700")
+        return f
+    return _m12("TRIADS TO REMEMBER (TOM p1046-1050)", [("REITER", tri("Urethritis", "Arthritis", "Conjunctivitis", "+ ulcers", "#38bdf8"), [("Also keratotic macules", _GRN)]), ("MELKERSSON ROSENTHAL", tri("Lip swelling", "Facial palsy", "Scrotal tongue", "nerve, lip", "#f472b6"), [("Lip alone: Miescher", _GRN)]), ("GRINSPAN", tri("Lichen planus", "Diabetes", "Hypertension", "check sugar", "#fbbf24"), [("Ask about drugs (extra)", _GRN)]), ("HEERFORDT", tri("Parotids", "Uveitis", "Facial palsy", "both sides", "#34d399"), [("Firm and painless", _GRN)])],
+        [("Behcet: mouth, genital, eye, skin", _WHT), ("Magic: plus cartilage", _WHT), ("Sjogren: dry eye, mouth", _WHT), ("Aldrich: purpura, eczema", _WHT)], [("CREST: Calcinosis, Raynaud, Esophagus, Sclerodactyly, Telangiectasia (p1044)", _YEL), ("HIV group 1: candidiasis, hairy leukoplakia, Kaposi's sarcoma, lymphoma, gingival disease (p1041)", _WHT)], cap=30, art=176)
+
+
+def _svg_m51_metabolic_blood():
+    def hu(x, y, cl):
+        r = _hd07(x, y, es=21, er=7, nose="flat", mouth="big")
+        return r + "".join(_oval(x + k * 21, y - 10, 5.5, 5.5, "#cbd5e1" if cl else "#0ea5e9", "#475569", 1) + ("" if cl else _oval(x + k * 21, y - 10, 2.2, 2.2, "#020617", "none", 0)) for k in (-1, 1))
+    def cu(x, y):
+        r = _hd07(x, y - 24, w=46, h=44, mouth="n")
+        return f'<g transform="translate({x} {y}) scale(0.9) translate({-x} {-y})">' + _path(f"M{x - 60} {y + 74} Q{x - 62} {y + 22} {x - 26} {y + 16} H{x + 26} Q{x + 62} {y + 22} {x + 60} {y + 74} Z", "#7c2d12", 1.5, _SKN) + "".join(_path(f"M{x + a} {y + 46} q4 10 0 24", "#7e22ce", 3) for a in (-36, -24, 24, 36)) + r + '</g>'
+    def ka(x, y):
+        return f'<g transform="translate({x} {y})">' + _path("M-10 -54 V-30 Q-58 -40 -60 44 Q-30 56 -8 40 V-20 M10 -54 V-30 Q58 -40 60 44 Q30 56 8 40 V-20", "#f9a8d4", 2, "#9f1239") + _path("M4 -4 Q30 -22 40 2 Q36 28 8 34 Q0 14 4 -4 Z", "#fecaca", 2, "#ef4444").replace("M4 -4 Q30 -22 40 2 Q36 28 8 34 Q0 14 4 -4", "M-4 -4 Q-30 -22 -40 2 Q-36 28 -8 34 Q0 14 -4 -4") + '</g>' + _t(x, y + 72, "heart on the right side", _WHT, 11)
+    return _m12("METABOLIC AND GENERAL SYNDROMES (TOM p1044-1047)", [("HURLER", lambda x, y: hu(x, y, True), [("Cloudy cornea, claw hand", _RED)]), ("HUNTER", lambda x, y: hu(x, y, False), [("Clear cornea, milder", _GRN)]), ("CUSHING", cu, [("Moon face, hump, striae", _GRN)]), ("KARTAGENER", ka, [("Bronchiectasis, sinusitis", _GRN)])],
+        [("Sanfilippo: pulp closed", _WHT), ("Morquio: gray enamel", _WHT), ("Riley-Day: no papillae", _WHT), ("Aortic arch: pulseless", _WHT)], [("Bernard-Soulier: platelet receptor absent.   Portsmouth: no collagen aggregation.   Fanconi: aplastic anemia", _YEL)], cap=30, art=176)
+
+
+def _svg_m51_nerve_pain():
+    def fr(x, y):
+        return _pr07(x + 6, y, over=_oval(x + 8, y - 26, 20, 15, "#ef4444", "none", 0).replace("<ellipse", '<ellipse opacity="0.5"') + "".join(_path(f"M{x + a} {y + b} q-4 7 0 9 q4 -2 0 -9", "#0284c7", 1, "#7dd3fc") for a, b in ((-2, -32), (8, -38), (18, -30), (4, -22), (15, -18))))
+    def ho(x, y):
+        return _hd07(x, y, over=_path(f"M{x + 7} {y - 11} Q{x + 17} {y - 22} {x + 28} {y - 11} Z", "#7c2d12", 1.2, _SKN) + _oval(x + 17, y - 8, 1.6, 1.6, "#000000", "none", 0)) + _t(x - 52, y - 66, "normal", _WHT, 10.5) + _t(x + 54, y - 66, "ptosis, miosis", _RED, 10.5)
+    def rh(x, y):
+        return _pr07(x + 6, y, over=_dots([(x + 22, y - 12), (x + 28, y - 6), (x + 20, y - 2), (x + 26, y + 4), (x + 32, y + 2)], 3.2, "#ef4444"))
+    def mg(x, y):
+        return f'<g transform="translate({x - 48} {y}) scale(0.72)">' + _hd07(0, 0, mouth="n", over=_path("M7 -11 Q17 -22 28 -11 Z", "#7c2d12", 1.2, _SKN)) + '</g>' + f'<g transform="translate({x + 48} {y}) scale(0.72)">' + _hd07(0, 0, mouth="small", over=_oval(17, -11, 10, 9, "#ffffff", "#7c2d12", 1.4) + _oval(17, -11, 3.5, 3.5, "#1e293b", "none", 0) + _oval(-5, 32, 14, 9, "#7f1d1d", "#4c0519", 1.4)) + '</g>' + _t(x - 48, y + 58, "at rest", _WHT, 11) + _t(x + 48, y + 58, "jaw moves", _YEL, 11)
+    return _m12("NERVE AND PAIN SYNDROMES (TOM p1043-1050)", [("FREY", fr, [("Sweats at the temple on eating", _GRN)]), ("HORNER", ho, [("Small pupil, ptosis, dry face", _GRN)]), ("RAMSAY HUNT", rh, [("Ear vesicles, facial palsy", _GRN)]), ("MARCUS-GUNN", mg, [("Drooping lid lifts", _GRN)])],
+        [("Gradenigo: ear, V, VI", _WHT), ("Jackson: X, XI, XII", _WHT), ("Eagle: long styloid", _WHT), ("SUNCT: short, tearing", _WHT)], [("Horton's: same hour every day, alarm clock headache.   Cracked tooth: sharp pain on biting", _YEL), ("Baby bottle: four upper incisors, then first molars, then canines", _WHT)], cap=30, art=170)
+
+
+REGISTRY.update({"om_m51_" + k: v for k, v in {"principles": _svg_m51_principles, "skull": _svg_m51_skull, "arches": _svg_m51_arches, "tongue_digits": _svg_m51_tongue_digits, "chromosomal": _svg_m51_chromosomal, "teeth_gingiva": _svg_m51_teeth_gingiva, "tumors_vessels": _svg_m51_tumors_vessels, "immune_mucosa": _svg_m51_immune_mucosa, "metabolic_blood": _svg_m51_metabolic_blood, "nerve_pain": _svg_m51_nerve_pain}.items()})
+LAYMAN_ANALOGIES.update({"om_m51_" + k: {"title": t, "analogy": a} for k, t, a in (
+    ('principles', 'Friends Who Always Come Together', 'See one at the door and you look for the rest: that is a syndrome.'),
+    ('skull', 'Balloon in a Box', 'The sutures close early, so the skull grows only where the box is still open.'),
+    ('arches', 'Half-Built Archway', 'Jaw, ear and cheek come from the same arch, so one bad brick spoils all three.'),
+    ('tongue_digits', 'Two Buds, One Frost', 'Tongue and finger buds grow at the same time; one frost harms both.'),
+    ('chromosomal', 'One Extra Page', 'An extra page in the book changes every chapter: heart, blood, teeth.'),
+    ('teeth_gingiva', 'Same Cloth, Many Clothes', 'Hair, nails and enamel are cut from the same cloth, so a flaw shows in all.'),
+    ('tumors_vessels', 'Smoke From Another Room', 'The mouth shows the smoke; the fire may be in the bowel, thyroid or brain.'),
+    ('immune_mucosa', 'Same Guest, Several Houses', 'The ulcer visits mouth, eye, joint and genitals; ask at every house.'),
+    ('metabolic_blood', 'Store Room Never Emptied', 'In Hurler the waste is not cleared, so tongue, liver and cornea fill up.'),
+    ('nerve_pain', 'Wrong Wire Connected', "In Frey's the saliva wire is joined to the sweat gland: food makes the cheek sweat."),
+)})
+FLASHCARDS.update(_cards25(_chapters_of("om_syndromes")))
+# ---- END TOM Chapter 51

@@ -2231,3 +2231,28 @@ PAIRS.extend([
     {'id': 'comp_m50_cc', 'title': 'Cemento-osseous Dysplasia versus Cementoblastoma (TOM p1036)', 'table': [['Dysplasia', 'Disorganized reaction'], ['Cementoblastoma', 'Neoplasm on a molar root']]},
 ])
 # ---- END TOM Chapter 50
+
+
+# ---- BEGIN TOM Chapter 51
+PRESETS.update({
+    'om_m51_principles': {'title': 'Read the Family Tree (TOM p1041)', 'types': [{'name': 'Every generation', 'badge': 'Autosomal dominant', 'hemodynamics': 'Half the children', 'summary': 'Both sexes.'}, {'name': 'Siblings only', 'badge': 'Autosomal recessive', 'hemodynamics': '1 to 2 to 1', 'summary': 'Parents look normal.'}, {'name': 'Only males, through mothers', 'badge': 'X-linked recessive', 'hemodynamics': 'Half the sons', 'summary': 'Never father to son.'}, {'name': 'Father to all sons', 'badge': 'Y-linked', 'hemodynamics': 'No daughters', 'summary': 'Holandric.'}]},
+    'om_m51_arches': {'title': 'Cleft Palate: What Else? (TOM p1049-1052)', 'types': [{'name': 'Lip pits', 'badge': 'Van der Woude', 'hemodynamics': 'Lower lip', 'summary': 'Check the parents.'}, {'name': 'Lip pits and knee web', 'badge': 'Popliteal pterygium', 'hemodynamics': 'Jaw bands', 'summary': 'Genital defects.'}, {'name': 'Small jaw, tongue back', 'badge': 'Pierre Robin', 'hemodynamics': 'U-shaped cleft', 'summary': 'Watch the airway.'}, {'name': 'Heart defect, long face', 'badge': 'Velocardiofacial', 'hemodynamics': 'Shprintzen', 'summary': 'Speech.'}, {'name': 'Slant eyes, small ears', 'badge': 'Treacher-Collins', 'hemodynamics': 'Fish mouth', 'summary': 'Fistulae.'}]},
+    'om_m51_teeth_gingiva': {'title': 'Big Gums in a Syndrome (TOM p1044-1052)', 'types': [{'name': 'Cherubism, epilepsy', 'badge': 'Ramon', 'hemodynamics': 'Hypertrichosis', 'summary': 'Fibromatosis.'}, {'name': 'Hyaline fibromas', 'badge': 'Murray Puretic-Drescher', 'hemodynamics': 'Contractures', 'summary': 'Fibromatosis.'}, {'name': 'Nail, ear, nose', 'badge': 'Zimmerman-Laband', 'hemodynamics': 'Big liver, spleen', 'summary': 'Fibromatosis.'}, {'name': 'Corneal dystrophy', 'badge': 'Rutherford', 'hemodynamics': 'Altered eruption', 'summary': 'Congenital.'}, {'name': 'Pale skin, small eyes', 'badge': 'Cross', 'hemodynamics': 'Athetosis', 'summary': 'Enlargement.'}]},
+    'om_m51_immune_mucosa': {'title': 'Oral Ulcers Plus (TOM p1043-1051)', 'types': [{'name': 'Genital ulcer, uveitis', 'badge': 'Behcet', 'hemodynamics': 'Pustules', 'summary': 'Eye care.'}, {'name': 'Urethritis, arthritis', 'badge': 'Reiter', 'hemodynamics': 'Conjunctivitis', 'summary': 'Joints.'}, {'name': 'Cartilage', 'badge': 'Magic', 'hemodynamics': 'Mouth, genital', 'summary': 'Letters.'}, {'name': 'Fever, neutrophils', 'badge': 'Sweet', 'hemodynamics': 'Tender plaques', 'summary': 'Blood count.'}]},
+    'om_m51_nerve_pain': {'title': 'Eyelid and Pupil (TOM p1046-1047)', 'types': [{'name': 'Small pupil, dry face', 'badge': 'Horner', 'hemodynamics': 'Ptosis', 'summary': 'Sympathetic.'}, {'name': 'Lid lifts on chewing', 'badge': 'Marcus-Gunn', 'hemodynamics': 'Congenital', 'summary': 'Jaw winking.'}, {'name': 'Eye shuts on opening', 'badge': 'Marin Amat', 'hemodynamics': 'After palsy', 'summary': 'Inverted.'}, {'name': 'Cannot close either', 'badge': 'Mobius', 'hemodynamics': 'No expression', 'summary': 'Congenital.'}]},
+})
+SPOTTERS.extend([
+    {'id': 'spot_m51_tc', 'title': 'Down-Slanting Eyes and Fish Mouth', 'clue': 'Small malar bones, receding chin, malformed ears, blind fistula near the mouth angle.', 'diagnosis': 'Treacher-Collins syndrome.', 'viva_pearl': 'Mandibulofacial dysostosis, dominant (TOM p1051).'},
+    {'id': 'spot_m51_gd', 'title': 'Too Many Teeth, Bony Lumps', 'clue': 'Panoramic film with jaw osteomas and several unerupted supernumerary teeth; scalp cysts.', 'diagnosis': "Gardner's syndrome.", 'viva_pearl': 'Polyposis of the large bowel (TOM p1046).'},
+    {'id': 'spot_m51_gg', 'title': 'Several Jaw Cysts and a Forked Rib', 'clue': 'Multiple keratocysts, palmar pits, basal cell carcinoma, bifid rib.', 'diagnosis': 'Gorlin-Goltz syndrome.', 'viva_pearl': 'Not the same as Goltz-Gorlin (TOM p1046-1047).'},
+    {'id': 'spot_m51_pl', 'title': 'Hard Palms, Loose Teeth', 'clue': 'Child with thick palms and soles and deep pockets.', 'diagnosis': 'Papillon-Lefevre syndrome.', 'viva_pearl': 'Juvenile periodontitis (TOM p1049).'},
+    {'id': 'spot_m51_mr', 'title': 'Swollen Lip, Furrowed Tongue', 'clue': 'Lip swelling, facial palsy, scrotal tongue.', 'diagnosis': 'Melkersson Rosenthal syndrome.', 'viva_pearl': "Cheilitis granulomatosa alone is Miescher's (TOM p1048)."},
+    {'id': 'spot_m51_cc', 'title': 'Shoulders That Almost Meet', 'clue': 'Open fontanelle, absent clavicles, many impacted teeth.', 'diagnosis': 'Cleidocranial dysplasia.', 'viva_pearl': 'Scheuthauer-Marie-Sainton syndrome (TOM p1051).'},
+])
+PAIRS.extend([
+    {'id': 'comp_m51_ac', 'title': 'Apert versus Crouzon (TOM p1042, p1044)', 'table': [['Apert', 'Fused fingers'], ['Crouzon', 'Parrot beak, exophthalmos']]},
+    {'id': 'comp_m51_hh', 'title': 'Hurler versus Hunter (TOM p1047)', 'table': [['Hurler', 'Cloudy cornea'], ['Hunter', 'Clear cornea']]},
+    {'id': 'comp_m51_mm', 'title': 'Marcus-Gunn versus Marin Amat (TOM p1047)', 'table': [['Marcus-Gunn', 'Eye opens'], ['Marin Amat', 'Eye closes']]},
+    {'id': 'comp_m51_m23', 'title': 'MEN 2 versus MEN 3 (TOM p1048-1049)', 'table': [['MEN 2', 'Parathyroid disease'], ['MEN 3', 'Mucosal neuromas']]},
+])
+# ---- END TOM Chapter 51
