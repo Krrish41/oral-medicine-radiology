@@ -1539,6 +1539,17 @@ CHAPTERS = [
 | **Sex** | Skeleton 98, notch 95, skull 90, bones 80, canine 74.3 percent | Barr body, amelogenin (DMR p969) |
 | **Bite mark** | Photograph, swab, impression, consent, overlay | Two bows; U is animal (TOM p1022-1024) |
 | **Law** | Dentist Act 1948; 304 (A), 320 IPC as printed | Tooth fracture is grievous (TOM p1025-1026) |"""
+            },
+            {
+                "title": "TOM Chapter 49: Halitosis",
+                "content": """| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Halitosis** | Unpleasant breath, oral or systemic | 85-90 percent oral (TOM p1027) |
+| **Gases** | H2S, CH3SH: 90 percent of sulfur | Cysteine, cystine, methionine (TOM p1027-1029) |
+| **Oral causes** | Food, gums, caries, tongue, dry mouth, denture, smoke | ANUG: rotting hay (TOM p1028) |
+| **Systemic odors** | Acetone, ammonia, mousy, sour | Diabetes, kidney, liver, stomach (TOM p1029) |
+| **Osmoscope** | Po1 to Po6 | Above Po3 is halitosis (TOM p1029) |
+| **Treatment** | Find the source; tongue and floss | Refer if no oral cause (TOM p1029) |"""
             }
         ]
     }

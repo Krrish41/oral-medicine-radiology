@@ -2192,3 +2192,21 @@ PAIRS.extend([
     {'id': 'comp_m48_nd', 'title': 'Nolla versus Demirjian (DMR p956-963)', 'table': [['Nolla', 'Upper and lower, sum'], ['Demirjian', 'Seven lower teeth, A to H']]},
 ])
 # ---- END TOM Chapter 48
+
+
+# ---- BEGIN TOM Chapter 49
+PRESETS.update({
+    'om_m49_systemic_causes': {'title': 'Name the Smell (TOM p1029)', 'types': [{'name': 'Acetone', 'badge': 'Pancreas', 'hemodynamics': 'Diabetes mellitus', 'summary': 'Ketones.'}, {'name': 'Ammonia', 'badge': 'Kidney', 'hemodynamics': 'Uremia', 'summary': 'Urea.'}, {'name': 'Mousy', 'badge': 'Liver', 'hemodynamics': 'Cirrhosis', 'summary': 'Dead rat smell.'}, {'name': 'Sour', 'badge': 'Stomach', 'hemodynamics': 'Hyperacidity | Ulcer', 'summary': 'Digestive.'}, {'name': 'Fetid', 'badge': 'Gum or lung', 'hemodynamics': 'ANUG | Bronchiectasis', 'summary': 'Rotting.'}, {'name': 'Fruity', 'badge': 'Recovery room', 'hemodynamics': 'After ether', 'summary': 'Transient.'}]},
+    'om_m49_oral_causes': {'title': 'Find the Oral Source (TOM p1028)', 'types': [{'name': 'Papilla', 'badge': 'ANUG', 'hemodynamics': 'Rotting hay', 'summary': 'Fusobacteria.'}, {'name': 'Tongue', 'badge': 'Coat', 'hemodynamics': 'Fever | Bland diet', 'summary': 'Clean it.'}, {'name': 'Appliance', 'badge': 'Deposits', 'hemodynamics': 'Pungent', 'summary': 'Clean daily.'}, {'name': 'Dry mucosa', 'badge': 'Mouth breathing', 'hemodynamics': 'Morning', 'summary': 'Mouth screen.'}]},
+})
+SPOTTERS.extend([
+    {'id': 'spot_m49_anug', 'title': 'Grey Papillae and Rotting Hay', 'clue': 'Young adult with painful punched-out papillae and a metallic fetor.', 'diagnosis': 'Acute necrotizing ulcerative gingivitis.', 'viva_pearl': 'The odor is pathognomonic (TOM p1028).'},
+    {'id': 'spot_m49_dm', 'title': 'Sweet Acetone on the Breath', 'clue': 'Drowsy patient with multiple abscesses; breath smells of acetone.', 'diagnosis': 'Uncontrolled diabetes mellitus.', 'viva_pearl': 'Ketones (TOM p1028).'},
+    {'id': 'spot_m49_mou', 'title': 'Dead Rat Smell', 'clue': 'Jaundiced patient with spider nevi has musty breath.', 'diagnosis': 'Liver cirrhosis.', 'viva_pearl': 'Mousy odor (TOM p1029).'},
+    {'id': 'spot_m49_osm', 'title': 'Tube With Side Holes', 'clue': 'The patient breathes in at one end, the examiner smells at the other.', 'diagnosis': 'Osmoscope.', 'viva_pearl': 'Above Po3 is halitosis (TOM p1029).'},
+])
+PAIRS.extend([
+    {'id': 'comp_m49_ft', 'title': 'Fetor ex Ore versus True Halitosis (TOM p1027)', 'table': [['Fetor ex ore', 'From the mouth'], ['True halitosis', 'From the intestine']]},
+    {'id': 'comp_m49_au', 'title': 'Acetone versus Ammonia (TOM p1029)', 'table': [['Acetone', 'Diabetes'], ['Ammonia', 'Uremia']]},
+])
+# ---- END TOM Chapter 49

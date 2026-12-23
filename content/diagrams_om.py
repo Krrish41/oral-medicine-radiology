@@ -15905,3 +15905,73 @@ LAYMAN_ANALOGIES.update({"om_m48_" + k: {"title": t, "analogy": a} for k, t, a i
 )})
 FLASHCARDS.update(_cards25(_chapters_of("om_forensic_dentistry")))
 # ---- END TOM Chapter 48
+
+
+# ---- BEGIN TOM Chapter 49
+# ---------------------------------------------------------------- TOM Chapter 49 (halitosis)
+
+def _svg_m49_overview():
+    p = _open14(430, "HOW BAD BREATH IS MADE (TOM p1027-1029)")
+    p.append(_panel(24, 50, 852, 150, "FROM PROTEIN TO GAS"))
+    for i, (a, b, c) in enumerate((("PROTEIN", "food, cells, blood", "#e2e8f0"), ("BACTERIA", "proteolysis", "#ef4444"), ("AMINO ACIDS", "cysteine, cystine, methionine", "#fbbf24"), ("SULFUR GAS", "H2S and CH3SH: 90 percent", "#34d399"))):
+        x = 40 + 212 * i
+        p.append(f'<rect x="{x}" y="84" width="184" height="96" rx="8" fill="#0b1329" stroke="{c}" stroke-width="1.5"/>' + _t(x + 92, 146, a, c, 13, weight="700") + _t(x + 92, 166, b, _WHT, 11.5) + (_arr(x + 186, 130, x + 210, 130, "#94a3b8", 2) if i < 3 else ""))
+    p.append("".join(_oval(96 + 18 * i, 110, 9, 9, "#94a3b8", "#e2e8f0", 1) for i in range(5)) + "".join(f'<rect x="{296 + 26 * i}" y="{100 + 8 * (i % 2)}" width="20" height="8" rx="4" fill="#ef4444"/>' for i in range(4)))
+    p.append("".join(_oval(512 + 24 * i, 110, 8, 8, "#fbbf24", "#a16207", 1) for i in range(4)) + "".join(_path(f"M{736 + 20 * i} 122 q-6 -8 0 -14 t0 -12", "#34d399", 2.5) for i in range(4)))
+    p.append(_panel(24, 212, 852, 120, "NORMAL BREATH CHANGES"))
+    for i, (a, b) in enumerate((("INFANT", "sweet"), ("ADOLESCENT", "heavier, pungent"), ("OLD AGE", "sour"), ("MORNING", "saliva at rest"), ("HUNGER", "no chewing"), ("MENSTRUATION", "mousy"))):
+        p.append(_t(95 + 142 * i, 268, a, "#7dd3fc", 13, weight="700") + _t(95 + 142 * i, 292, b, _WHT, 12))
+    p.append(_t(450, 316, "all transient", _GRN, 12) + _t(450, 360, "85 to 90 percent of bad breath comes from the mouth: fetor ex ore", _YEL, 13, weight="700") + _t(450, 386, "True halitosis: from the intestinal tract (this book's use)", _WHT, 12) + _t(450, 412, "Social handicap, loss of confidence, neurosis; also a clue to systemic disease", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m49_oral_causes():
+    p = _open14(440, "NINE ORAL SOURCES (TOM p1028)")
+    num = lambda x, y, n: _oval(x, y, 10, 10, "#fbbf24", "#a16207", 1) + _t(x, y + 5, n, "#0f172a", 12, weight="700")
+    p.append(_panel(24, 50, 400, 300, "WHERE TO LOOK"))
+    p.append(_oval(224, 210, 170, 122, "#4c0519", "#e58aa5", 10))
+    p.append("".join(f'<rect x="{118 + 27 * i}" y="{108 - (3 - abs(i - 3.5)) * 3:.0f}" width="24" height="42" rx="7" fill="#f1f5f9" stroke="#94a3b8"/><rect x="{118 + 27 * i}" y="{270 + (3 - abs(i - 3.5)) * 3:.0f}" width="24" height="40" rx="7" fill="#f1f5f9" stroke="#94a3b8"/>' for i in range(8)))
+    p.append(_path("M150 264 Q146 184 224 180 Q302 184 298 264 Q224 284 150 264 Z", "#9f1239", 2, "#fb7185") + _oval(224, 214, 48, 22, "#fef3c7", "none", 0) + _dots([(144, 146), (252, 144)], 5, "#a16207") + _oval(292, 284, 7, 9, "#1c1917", "none", 0) + _oval(122, 226, 12, 8, "#7f1d1d", "#fde68a", 2) + _path("M118 272 q12 -10 25 0", "#ef4444", 5))
+    for x, y, n in ((144, 126, "1"), (130, 292, "2"), (292, 304, "3"), (224, 214, "4"), (122, 206, "7")):
+        p.append(num(x, y, n))
+    for i, (n, a, b) in enumerate((("1", "Food retention", "between teeth, gum flap"), ("2", "Gum disease", "ANUG: rotting hay"), ("3", "Deep caries", "necrotic pulp"), ("4", "Coated tongue", "fever, bland diet"), ("5", "Mouth breathing", "mouth screen at night"), ("6", "Dirty denture", "pungent"), ("7", "Ulcer, cancer", "stench"), ("8", "Tobacco", "mouth and lungs"), ("9", "Dry mouth", "no cleansing by saliva"))):
+        y = 66 + 32 * i
+        p.append(num(454, y + 4, n) + _t(474, y + 9, a, _WHT, 13, "start", "700") + _t(870, y + 9, b, "#cbd5e1", 12.5, "end"))
+    p.append(_t(450, 380, "Fusobacteria and Porphyromonas gingivalis raise the sulfur gases", _RED, 12.5) + _t(450, 406, "Cleaning the tongue lowers them", _GRN, 12.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m49_systemic_causes():
+    p = _open14(440, "NAME THE SMELL, NAME THE ORGAN (TOM p1028-1029)")
+    p.append(_person(450, 206, 2.1))
+    for y, a, b, c, tx, ty in ((70, "NOSE, SINUS, TONSIL", "foul", "#93c5fd", 442, 104), (134, "LUNG: bronchiectasis", "fetid", "#a78bfa", 430, 156), (198, "LIVER: cirrhosis", "mousy", "#fb923c", 432, 186), (262, "BLOOD: leukemia", "infected clot", "#ef4444", 426, 216)):
+        p.append(f'<rect x="30" y="{y}" width="250" height="50" rx="8" fill="{_PANEL}" stroke="{c}"/>' + _t(155, y + 21, a, _WHT, 12.5, weight="700") + _t(155, y + 40, b, c, 13) + _line(280, y + 25, tx, ty, c, 1.5))
+    for y, a, b, c, tx, ty in ((70, "DIABETES", "acetone", "#fbbf24", 462, 178), (134, "STOMACH: ulcer", "sour", "#34d399", 464, 190), (198, "KIDNEY: uremia", "ammonia", "#fde047", 468, 204), (262, "GARLIC, ALCOHOL", "leave through the lungs", "#cbd5e1", 470, 160)):
+        p.append(f'<rect x="620" y="{y}" width="250" height="50" rx="8" fill="{_PANEL}" stroke="{c}"/>' + _t(745, y + 21, a, _WHT, 12.5, weight="700") + _t(745, y + 40, b, c, 13) + _line(620, y + 25, tx, ty, c, 1.5))
+    p.append(_t(450, 354, "Fruity: after ether or general anesthesia.   Blood odor: intestinal hemorrhage.   Stench: gangrene, cancer", _WHT, 12) + _t(450, 380, "Drugs: dry mouth (atropine, diuretics, antidepressants), ulcers (bleomycin), own smell (iodine)", _WHT, 12) + _t(450, 406, "Dimethyl sulfoxide: garlic smell for 72 hours", _YEL, 12) + _t(450, 430, "Systemic odor is stronger, characteristic and lasts longer", _GRN, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m49_investigation_treatment():
+    p = _open14(440, "MEASURE IT, THEN TREAT THE SOURCE (TOM p1029)")
+    p.append(_panel(24, 50, 500, 170, "OSMOSCOPE") + f'<g transform="translate(548 0) scale(-1 1)">{_pr07(446, 136)}</g>' + _pr07(462, 136))
+    p.append('<rect x="172" y="142" width="224" height="20" rx="6" fill="#0b1329" stroke="#93c5fd" stroke-width="2"/>' + "".join(_oval(216 + 32 * i, 142, 4, 4, "#93c5fd", "none", 0) + _arr(216 + 32 * i, 116, 216 + 32 * i, 134, "#7dd3fc", 1.5) for i in range(5)) + _arr(186, 152, 384, 152, "#fbbf24", 2) + _t(284, 106, "room air dilutes the breath", "#7dd3fc", 12) + _t(284, 186, "breath", _YEL, 12) + _t(100, 214, "patient", _WHT, 12) + _t(462, 214, "examiner", _WHT, 12))
+    p.append(_panel(536, 50, 340, 170, "HOW MANY DILUTIONS?"))
+    for i, (n, v) in enumerate((("Po1", "2"), ("Po2", "4"), ("Po3", "8"), ("Po4", "16"), ("Po5", "32"), ("Po6", "64"))):
+        x, h = 556 + 52 * i, 14 + 14 * i
+        p.append(f'<rect x="{x}" y="{188 - h}" width="40" height="{h}" fill="{"#34d399" if i < 2 else "#fbbf24" if i == 2 else "#ef4444"}"/>' + _t(x + 20, 182 - h, v, _WHT, 12) + _t(x + 20, 206, n, _WHT, 12))
+    p.append(_panel(24, 232, 420, 118, "OTHER TESTS") + _kv37(234, 300, [("Sniff nose and mouth", "finds the side", _GRN), ("Gas chromatography", "sulfur gases", _WHT), ("Tetralog", "current to oxidize sulfur", _WHT), ("Mass spectrometer", "ions", _WHT)], 388, 22, 12))
+    p.append(_panel(456, 232, 420, 118, "TREAT") + _kv37(666, 300, [("Mouth", "scaling, caries, lesions", _GRN), ("Home", "brush, floss, tongue, rinse", _GRN), ("Habits", "tobacco, alcohol, garlic", _YEL), ("No oral cause", "tests, endoscopy, chest film", _RED)], 388, 22, 12))
+    p.append(_t(450, 378, "Above Po3 is halitosis.   The book prints Po2 as 8; 4 fits the series", _YEL, 12) + _t(450, 404, "Machines must be confirmed by the nose", _WHT, 12) + _t(450, 428, "Mouth screen for mouth breathers; clean dentures", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+REGISTRY.update({"om_m49_" + k: v for k, v in {"overview": _svg_m49_overview, "oral_causes": _svg_m49_oral_causes, "systemic_causes": _svg_m49_systemic_causes, "investigation_treatment": _svg_m49_investigation_treatment}.items()})
+LAYMAN_ANALOGIES.update({"om_m49_" + k: {"title": t, "analogy": a} for k, t, a in (
+    ('overview', 'Forgotten Tiffin Box', 'Protein left closed overnight smells by morning; so does the mouth in sleep.'),
+    ('oral_causes', 'Blocked Kitchen Drain', 'Find the corner where food is stuck; perfume does not help.'),
+    ('systemic_causes', 'Chimney of the Body', 'The lungs let out whatever burns inside.'),
+    ('investigation_treatment', 'Diluting a Dye', 'The more water it takes to lose the color, the stronger the dye.'),
+)})
+FLASHCARDS.update(_cards25(_chapters_of("om_halitosis")))
+# ---- END TOM Chapter 49

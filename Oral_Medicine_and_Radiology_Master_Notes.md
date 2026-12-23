@@ -819,133 +819,137 @@
 814. [Sex and Race Determination](#om_m48_sex_race) - *Oral Medicine: Miscellaneous*
 815. [Bite Marks and Skin Wounds](#om_m48_bite_marks) - *Oral Medicine: Miscellaneous*
 816. [Medicolegal Aspects and the Dentists Act](#om_m48_medicolegal) - *Oral Medicine: Miscellaneous*
-817. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-818. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-819. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-820. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-821. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-822. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-823. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-824. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-825. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-826. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-827. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-828. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-829. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-830. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-831. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-832. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-833. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-834. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-835. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-836. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-837. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-838. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-839. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-840. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-841. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-842. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-843. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-844. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-845. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-846. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-847. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-848. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-849. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-850. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-851. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-852. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-853. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-854. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-855. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-856. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-857. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-858. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-859. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-860. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-861. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-862. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-863. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-864. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-865. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
-866. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
-867. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
-868. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
-869. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
-870. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
-871. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
-872. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
-873. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
-874. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
-875. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
-876. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
-877. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
-878. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
-879. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
-880. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
-881. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
-882. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
-883. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
-884. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
-885. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
-886. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
-887. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
-888. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
-889. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
-890. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
-891. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
-892. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
-893. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
-894. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
-895. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
-896. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
-897. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
-898. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
-899. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
-900. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
-901. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
-902. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
-903. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
-904. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
-905. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
-906. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
-907. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
-908. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
-909. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
-910. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
-911. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
-912. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
-913. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
-914. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
-915. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
-916. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
-917. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
-918. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
-919. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
-920. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
-921. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
-922. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
-923. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
-924. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
-925. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
-926. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
-927. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
-928. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
-929. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
-930. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
-931. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
-932. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
-933. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
-934. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
-935. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
-936. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
-937. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
-938. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
-939. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
-940. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
-941. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
-942. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
-943. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+817. [Halitosis: Definition, Chemistry and Normal Breath](#om_m49_overview) - *Oral Medicine: Miscellaneous*
+818. [Oral Causes of Halitosis](#om_m49_oral_causes) - *Oral Medicine: Miscellaneous*
+819. [Systemic Causes of Halitosis](#om_m49_systemic_causes) - *Oral Medicine: Miscellaneous*
+820. [Investigation and Treatment of Halitosis](#om_m49_investigation_treatment) - *Oral Medicine: Miscellaneous*
+821. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+822. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+823. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+824. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+825. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+826. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+827. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+828. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+829. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+830. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+831. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+832. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+833. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+834. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+835. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+836. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+837. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+838. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+839. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+840. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+841. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+842. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+843. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+844. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+845. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+846. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+847. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+848. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+849. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+850. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+851. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+852. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+853. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+854. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+855. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+856. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+857. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+858. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+859. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+860. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+861. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+862. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+863. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+864. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+865. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+866. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+867. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+868. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+869. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
+870. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
+871. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
+872. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
+873. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
+874. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
+875. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
+876. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
+877. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
+878. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
+879. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
+880. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
+881. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
+882. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
+883. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
+884. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
+885. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
+886. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
+887. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
+888. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
+889. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
+890. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
+891. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
+892. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
+893. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
+894. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
+895. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
+896. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
+897. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
+898. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
+899. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
+900. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
+901. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
+902. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
+903. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
+904. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
+905. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
+906. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
+907. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
+908. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
+909. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
+910. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
+911. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
+912. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
+913. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
+914. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
+915. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
+916. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
+917. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
+918. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
+919. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
+920. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
+921. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
+922. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
+923. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
+924. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
+925. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
+926. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
+927. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
+928. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
+929. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
+930. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
+931. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
+932. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
+933. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
+934. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
+935. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
+936. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
+937. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
+938. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
+939. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
+940. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
+941. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
+942. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
+943. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
+944. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
+945. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
+946. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
+947. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -108179,6 +108183,460 @@ Reasonable **skill**; attend and examine; suitable medicines; instructions; cont
 
 ---
 
+<a id='om_m49_overview'></a>
+## Halitosis: Definition, Chemistry and Normal Breath
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- 85 to 90 percent of bad breath starts in the mouth (TOM p1027).
+- Cause: hydrogen sulfide and methyl mercaptan from protein breakdown (TOM p1027).
+- Fetor ex ore: from the mouth; true halitosis: from the gut (TOM p1027).
+- Infant sweet, adolescent heavier, old age sour (TOM p1027).
+- Morning and hunger breath are normal and pass off (TOM p1027-1028).
+
+> [!TIP]
+> **Clinical Pearl:** Morning breath that goes after breakfast and brushing is physiology, not disease (TOM p1027-1028).
+
+> [!NOTE]
+> **Layman's Intuition — Forgotten Tiffin Box:**
+> Protein left closed overnight smells by morning; so does the mouth in sleep.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define halitosis. Describe the formation of oral malodor and the normal variations of breath.
+* **Short Notes (5 Marks each):** (a) Volatile sulfur compounds; (b) Physiologic halitosis; (c) Fetor ex ore; (d) Social effects of halitosis.
+* **Brief Answers (2 Marks each):** (1) Meaning of the word halitosis; (2) Two main odor gases; (3) Three amino acids; (4) Hunger breath; (5) Morning breath.
+
+### Say It Word for Word
+* **Halitosis:** "Halitosis is a general term, derived from the Latin words: 'Halitos' meaning breath and 'osis' meaning abnormal or diseased condition denoting unpleasant breath arising from physiological and pathological causes from oral and systemic sources." *(TOM p1027)*
+* **True halitosis and fetor ex ore:** "Occasionally 'true halitosis' is used to describe odors arising from the intestinal tract and 'fetor ex ore' is used to designate odors from the mouth and adjacent structures." *(TOM p1027)*
+
+
+#### 2. How the Odor Forms
+
+### Four Steps *(TOM p1027)*
+1. **Protein** from food, saliva, cells, blood.
+2. Bacteria split it into **peptides and amino acids**: **cysteine, cystine, methionine** *(p1028-1029)*.
+3. These become **volatile sulfur compounds**.
+4. **Hydrogen sulfide (H2S)** and **methyl mercaptan (CH3SH)**, together **90 percent** of the sulfur, with dimethyl sulfide *(p1029)*.
+
+**Tonzetich, 1969 to 1971:** cells in saliva and plaque carry the enzymes; more sulfur after long oral inactivity *(p1029)*.
+
+
+#### 3. Normal Breath
+
+### Physiologic Odor *(TOM p1027-1028)*
+
+| State | Breath | Why |
+| :--- | :--- | :--- |
+| **Infant, child** | Sweet, pleasing | |
+| **Adolescent** | Heavier, pungent | |
+| **Old age** | Sour, disagreeable | Periodontal disease, xerostomia, metabolism |
+| **Morning** | Unpleasant | Tongue, cheeks, saliva inactive in sleep |
+| **Hunger** | Unpleasant | No chewing; pancreatic juice putrefies, intestinal enzymes break protein |
+| **Menstruation** | **Mousy** | |
+
+Also diet, smoking, time since a meal. Physiologic odors are **transient**.
+
+
+#### 4. Social Side
+
+### Why It Matters *(TOM p1027)*
+* A **social handicap**: averted face, hand before the mouth, gum and mints; loss of confidence, even **neurosis**.
+* The **dentist** works close to others and must have clean breath.
+* It is a **diagnostic aid** to systemic disease.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Halitophobia:** the patient complains but nobody can smell it *(extra)*.
+
+**Must-draw:** Chain: food protein, bacteria on the tongue, amino acids, sulfur gas leaving the mouth. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Fetor ex Ore versus True Halitosis (TOM p1027)
+
+| Point | Fetor ex ore | True halitosis |
+| --- | --- | --- |
+| Source | Mouth and adjacent structures | Intestinal tract |
+| Share | 85 to 90 percent oral | Few |
+
+
+##### Physiologic versus Pathologic Odor (TOM p1027-1029)
+
+| Point | Physiologic | Systemic disease |
+| --- | --- | --- |
+| Lasts | Short | Long |
+| Strength | Mild | Greater, characteristic |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Chain: food protein, bacteria on the tongue, amino acids, sulfur gas leaving the mouth.
+
+
+### High-Yield Viva Voce Pearls
+- Origin of the word halitosis? (Answer: Halitos, breath, and osis, an abnormal condition [TOM p1027].)
+- What is fetor ex ore? (Answer: Odor from the mouth and adjacent structures [TOM p1027].)
+- What is true halitosis? (Answer: Odor arising from the intestinal tract [TOM p1027].)
+- How often is the cause oral? (Answer: 85 to 90 percent [TOM p1027].)
+- Two chief odor compounds? (Answer: Hydrogen sulfide and methyl mercaptan [TOM p1027].)
+- Their share of the sulfur? (Answer: 90 percent [TOM p1029].)
+- Three amino acids that produce them? (Answer: Cysteine, cystine and methionine [TOM p1028].)
+- Third sulfur compound? (Answer: Dimethyl sulfide [TOM p1029].)
+- Breath of an infant? (Answer: Sweet and pleasing [TOM p1027].)
+- Why is morning breath bad? (Answer: Tongue, cheeks and saliva are inactive in sleep [TOM p1027].)
+- Two reasons for hunger breath? (Answer: No chewing and putrefaction of pancreatic juice [TOM p1027].)
+- Odor at menstruation? (Answer: Mousy [TOM p1028].)
+- Who studied odor-producing enzymes in saliva? (Answer: Tonzetich [TOM p1029].)
+
+
+---
+
+<a id='om_m49_oral_causes'></a>
+## Oral Causes of Halitosis
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Food retention, gum disease, deep caries, coated tongue (TOM p1028).
+- Also mouth breathing, dirty dentures, lesions, smoking, dry mouth (TOM p1028).
+- Fusobacteria and Porphyromonas gingivalis raise sulfur gases (TOM p1028).
+- ANUG: metallic, rotting hay, pathognomonic (TOM p1028).
+- Cleaning the tongue lowers sulfur compounds (TOM p1028).
+
+> [!TIP]
+> **Clinical Pearl:** No pocket, no caries, still smells? Scrape the back of the tongue (tongue TOM p1028; tip added).
+
+> [!NOTE]
+> **Layman's Intuition — Blocked Kitchen Drain:**
+> Find the corner where food is stuck; perfume does not help.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p1030, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Discuss different causes of halitosis (TB).
+* **Short Notes (5 Marks each):** (a) Oral causes of halitosis; (b) Coated tongue; (c) Halitosis in periodontal disease; (d) Smoker's breath.
+* **Brief Answers (2 Marks each):** (1) Odor of ANUG; (2) Two bacteria; (3) Five sites of food retention; (4) Mouth screen; (5) Dehydration states.
+
+### Say It Word for Word
+* **Odor of ANUG:** "The fetor odor of Vincent's stomatitis (ANUG) is pathognomonic, being characteristic metallic, similar to rotting hay." *(TOM p1028)*
+
+
+#### 2. Nine Oral Causes
+
+### Cause and Mechanism *(TOM p1028)*
+
+| Cause | How |
+| :--- | :--- |
+| **1. Food retention** | Interdental areas, cervical undercuts, prostheses, orthodontic appliances, **gum flap** of erupting teeth |
+| **2. Gingival and periodontal disease** | Saliva putrefies fast; **fusobacteria, *P. gingivalis***; clot in saliva |
+| **3. Deep caries, necrotic pulp** | Food and dead tissue |
+| **4. Coated tongue** | Gastritis, bland diet, fever, debility; *Candida* |
+| **5. Mouth breathing** | Mucosa dry in sleep; malocclusion |
+| **6. Dirty appliance** | Mucoid deposits: **pungent** |
+| **7. Soft and hard tissue lesions** | Trapped food; **stench of malignant and necrotic lesions** |
+| **8. Smoking, snuff, mishri** | Stale burnt tobacco from mouth **and lungs** |
+| **9. Dehydration, xerostomia** | No cleansing by saliva |
+
+
+#### 3. Dry Mouth
+
+### Causes *(TOM p1028)*
+* **Less saliva:** gland disorders, long drug use, neurological disorder, radiation, toxemia.
+* **Dehydration:** vomiting, diabetes, heart failure, ascites, alcohol, "anti-diuretics" (as printed).
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **ANUG** triad: pain, punched-out papilla, fetor *(extra; fetor TOM p1028)*.
+
+**Must-draw:** Open mouth with numbered sites: interdental food, pocket, caries, tongue coat, denture, gum flap, ulcer. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Odor of ANUG versus Chronic Gingivitis (TOM p1028)
+
+| Point | ANUG | Chronic gingivitis |
+| --- | --- | --- |
+| Odor | Metallic, rotting hay | Bad breath |
+| Source | Necrotic tissue (extra) | Bleeding and strangled clot |
+
+
+##### Mouth Breathing versus Coated Tongue (TOM p1028)
+
+| Point | Mouth breathing | Coated tongue |
+| --- | --- | --- |
+| Worst | Morning | All day (extra) |
+| Remedy | Mouth screen | Tongue cleaning |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Open mouth with numbered sites: interdental food, pocket, caries, tongue coat, denture, gum flap, ulcer.
+
+
+### High-Yield Viva Voce Pearls
+- Four sites of food retention? (Answer: Interdental areas, cervical undercuts, appliances and gum flaps [TOM p1028].)
+- Two bacteria that raise sulfur gases? (Answer: Fusobacteria and Porphyromonas gingivalis [TOM p1028].)
+- Odor of ANUG? (Answer: Metallic, like rotting hay [TOM p1028].)
+- Why does chronic gingivitis smell? (Answer: Bleeding with clot retained in saliva [TOM p1028].)
+- Why does the tongue get coated in fever? (Answer: Oral hygiene and normal digestion are disturbed [TOM p1028].)
+- Organism that infects the coated tongue? (Answer: Candida [TOM p1028].)
+- Effect of tongue cleaning? (Answer: Fewer volatile sulfur compounds [TOM p1028].)
+- Remedy for mouth breathing at night? (Answer: Mouth screen [TOM p1028].)
+- Odor of a dirty denture? (Answer: Characteristic pungent odor [TOM p1028].)
+- From where does smoker's breath come? (Answer: Mouth and lungs [TOM p1028].)
+- Which lesions give a pathognomonic stench? (Answer: Malignant and necrotic lesions [TOM p1028].)
+- How does xerostomia cause halitosis? (Answer: Loss of the cleansing action of saliva [TOM p1028].)
+- Four states of dehydration? (Answer: Vomiting, diabetes, heart failure and ascites [TOM p1028].)
+
+
+---
+
+<a id='om_m49_systemic_causes'></a>
+## Systemic Causes of Halitosis
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Acetone: diabetes. Ammonia: uremia (TOM p1028-1029).
+- Mousy: liver cirrhosis. Sour: gastric ulcer (TOM p1029).
+- Fetid: ANUG, bronchiectasis (TOM p1029).
+- Fruity: after ether or general anesthesia (TOM p1029).
+- Dimethyl sulfoxide: garlic odor for 72 hours (TOM p1029).
+
+> [!TIP]
+> **Clinical Pearl:** Name the smell and you name the organ: acetone, ammonia, mouse, sour (TOM p1029).
+
+> [!NOTE]
+> **Layman's Intuition — Chimney of the Body:**
+> The lungs let out whatever burns inside.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the systemic causes of halitosis.
+* **Short Notes (5 Marks each):** (a) Characteristic odors in systemic disease; (b) Drugs causing halitosis; (c) Halitosis from the respiratory tract.
+* **Brief Answers (2 Marks each):** (1) Acetone breath; (2) Mousy odor; (3) Dimethyl sulfoxide; (4) Three drugs causing dry mouth; (5) Odor in uremia.
+
+### Say It Word for Word
+* **Systemic breath:** "It is important to remember that breath from systemic organs has a characteristic quality and greater intensity than local mouth odors and tend to persist for longer periods than transient physiological mouth odor." *(TOM p1029)*
+
+
+#### 2. Odor and Disease
+
+### Table 49.1 *(TOM p1029)*
+
+| Odor | Disease |
+| :--- | :--- |
+| **Sour** | Digestive dysfunction, hyperacidity, peptic or duodenal ulcer |
+| **Fetid** | ANUG, bronchiectasis |
+| **Urinous, ammonia** | Kidney dysfunction, **uremia** |
+| **Acetone** | **Diabetes mellitus** |
+| **Stench** | Gangrene, necrotic or malignant lesion |
+| **Mousy, dead rat** | **Liver cirrhosis**, chronic menorrhagia |
+| **Blood** | Intestinal hemorrhage |
+| **Fruity** | After ether or general anesthesia |
+
+
+#### 3. By System
+
+### Systems *(TOM p1028)*
+* **Nose and throat:** adenoids, sinusitis, polyp, post-nasal drip, tonsillitis, pharyngitis.
+* **Lung:** bronchitis, bronchiectasis, abscess, tuberculosis, malignancy; odor from **nose and lungs**.
+* **Gut:** gastritis, ulcer, carcinoma of stomach, hemorrhage.
+* **Metabolic:** diabetes (ketones), uremia (urea, creatinine), liver.
+* **Blood:** anemia, agranulocytosis (ulcers); leukemia, thrombocytopenia (**infected clot**).
+* **Salivary gland:** xerostomia.
+* **Aromatic substances through the lungs:** alcohol, **garlic, onion**.
+
+
+#### 4. Drugs
+
+### Three Ways *(TOM p1028-1029)*
+
+| Way | Drugs |
+| :--- | :--- |
+| **Dry mouth** | Isosorbide dinitrate, atropine-like drugs, diuretics, long-term steroids, antidepressants |
+| **Ulcers, candidiasis, bleeding** | Bleomycin, adriamycin |
+| **Own smell** | **Iodine** compounds; **dimethyl sulfoxide** (gout, arthritis, scleroderma, cord trauma): becomes dimethyl sulfide, **garlic for 72 hours** from skin and lungs |
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Garlic after brushing still smells**: it comes from the blood through the lungs *(TOM p1028)*.
+
+**Must-draw:** Body outline with labels: sinus, lung fetid, liver mousy, stomach sour, kidney ammonia, blood acetone. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Acetone versus Ammonia Breath (TOM p1028-1029)
+
+| Point | Acetone | Ammonia |
+| --- | --- | --- |
+| Disease | Diabetes | Uremia |
+| Substance | Ketones | Urea, creatinine |
+
+
+##### Local versus Systemic Odor (TOM p1029)
+
+| Point | Local | Systemic |
+| --- | --- | --- |
+| Quality | Not specific | Characteristic |
+| Intensity | Less | Greater |
+| Duration | Shorter | Persists |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Body outline with labels: sinus, lung fetid, liver mousy, stomach sour, kidney ammonia, blood acetone.
+
+
+### High-Yield Viva Voce Pearls
+- Breath in diabetes? (Answer: Acetone [TOM p1028].)
+- Breath in uremia? (Answer: Urinous, ammonia [TOM p1029].)
+- Breath in liver cirrhosis? (Answer: Mousy, dead rat smell [TOM p1029].)
+- Breath in peptic ulcer? (Answer: Sour [TOM p1029].)
+- Two causes of fetid odor? (Answer: ANUG and bronchiectasis [TOM p1029].)
+- When is fruity odor noticed? (Answer: After ether or general anesthesia [TOM p1029].)
+- Odor in intestinal hemorrhage? (Answer: Blood odor [TOM p1029].)
+- Three lung causes? (Answer: Bronchiectasis, lung abscess and tuberculosis [TOM p1028].)
+- Why does leukemia cause halitosis? (Answer: Infected clot from gingival bleeding [TOM p1028].)
+- Drug that gives a garlic smell? (Answer: Dimethyl sulfoxide [TOM p1029].)
+- How long does that smell last? (Answer: About 72 hours [TOM p1029].)
+- Three drugs that dry the mouth? (Answer: Atropine-like drugs, diuretics and antidepressants [TOM p1028].)
+- How does garlic odor reach the breath? (Answer: Through the blood and lungs [TOM p1028].)
+
+
+---
+
+<a id='om_m49_investigation_treatment'></a>
+## Investigation and Treatment of Halitosis
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Sniffing at close range is the simple test (TOM p1029).
+- Osmoscope: values above Po3 mean halitosis (TOM p1029).
+- Gas chromatography with flame photometry measures sulfur gases (TOM p1027-1029).
+- Odor must be confirmed by the nose, organoleptically (TOM p1029).
+- Treat the source; brush, floss, clean the tongue (TOM p1029).
+
+> [!TIP]
+> **Clinical Pearl:** Smell the nose and the mouth separately: that alone tells where to look (TOM p1029).
+
+> [!NOTE]
+> **Layman's Intuition — Diluting a Dye:**
+> The more water it takes to lose the color, the stronger the dye.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the investigations and treatment of halitosis.
+* **Short Notes (5 Marks each):** (a) Osmoscope; (b) Gas chromatography in halitosis; (c) Treatment of halitosis; (d) Tetralog.
+* **Brief Answers (2 Marks each):** (1) Organoleptic test; (2) Po3; (3) Principle of tetralog; (4) Tests for systemic cause; (5) Diet advice.
+
+### Say It Word for Word
+* **Osmoscope:** "The osmoscope gives a numerical evaluation of the breath. It consists of a tube with holes for dilution of air transported from the patient at one end of the tube to the investigators nose at the other end." *(TOM p1029)*
+
+
+#### 2. Investigations
+
+### Methods *(TOM p1027, p1029)*
+
+| Method | Principle |
+| :--- | :--- |
+| **Sniffing** (organoleptic) | Smell from nose: nose or sinus. From mouth: mouth or throat. Think of lung and metabolism |
+| **Osmoscope** | Breath diluted in a tube with holes |
+| **Gas chromatography** | Carrier gas sweeps the sample through a column; **flame photometric** detector |
+| **Mass spectrometer** | Ions pass a magnetic field and are compared with standards |
+| **Tetralog** | Ammeter: current needed to **oxidize sulfur** |
+| **Others** | Cryoscope, surface tension, hydrogen ion concentration |
+
+No single instrument or chemical test shows halitosis; machine results are **confirmed by smell**.
+
+
+#### 3. Osmoscope Values
+
+### Dilution Scale *(TOM p1029)*
+
+| Value | Still smelled when diluted |
+| :--- | :--- |
+| **Po6** | 64 times |
+| **Po5** | 32 times |
+| **Po4** | 16 times |
+| **Po3** | 8 times |
+| **Po2** | 8 times as printed; **4** fits the series |
+| **Po1** | 2 times |
+
+**Below Po3 acceptable; above Po3 halitosis.**
+
+
+#### 4. Treatment
+
+### Steps *(TOM p1029-1030)*
+1. **Find the source:** history; mouth, nasopharynx, oropharynx; systemic complaints.
+2. **Dental:** prophylaxis; remove pockets and food traps; treat infection and lesions.
+3. **Home care:** brushing, **tongue cleaning, flossing**, aromatic paste, antiseptic mouthwash; rinse after food. Fluoride paste for children.
+4. **Dentures and appliances** clean.
+5. **Mouth screen** at night for mouth breathers.
+6. **Diet:** balanced, less fat; less garlic, onion, alcohol; **no tobacco**.
+7. **No oral cause:** tests for diabetes, uremia, liver disease; **endoscopy; chest X-ray**; refer.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Mints only mask** the odor *(TOM p1027)*; zinc chloride rinse is named in the reading list *(TOM p1030)*.
+
+**Must-draw:** Tube with side holes between patient and examiner; scale Po1 to Po6 with a line at Po3; a flow chart mouth, nose, body. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Sniffing versus Gas Chromatography (TOM p1029)
+
+| Point | Sniffing | Gas chromatography |
+| --- | --- | --- |
+| Needs | A trained nose (extra) | Costly machine (extra) |
+| Gives | Source and presence | Amount of each sulfur gas |
+
+
+##### Oral versus No Oral Cause (TOM p1029)
+
+| Point | Oral cause | No oral cause |
+| --- | --- | --- |
+| Do | Prophylaxis and hygiene | Laboratory tests, referral |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Tube with side holes between patient and examiner; scale Po1 to Po6 with a line at Po3; a flow chart mouth, nose, body.
+
+
+### High-Yield Viva Voce Pearls
+- Simplest test for halitosis? (Answer: Sniffing at close range [TOM p1029].)
+- Odor from the nose points to what? (Answer: Nose or sinus disease [TOM p1029].)
+- What is an osmoscope? (Answer: A tube with holes that dilutes breath before it reaches the examiner's nose [TOM p1029].)
+- Meaning of Po6? (Answer: Odor still perceived after 64 dilutions [TOM p1029].)
+- Borderline value on the osmoscope? (Answer: Po3 [TOM p1029].)
+- Detector used with gas chromatography? (Answer: Flame photometric [TOM p1029].)
+- What does a tetralog measure? (Answer: Current needed to oxidize sulfur compounds [TOM p1029].)
+- How are machine results confirmed? (Answer: By organoleptic perception [TOM p1029].)
+- Four parts of home care? (Answer: Brushing, tongue cleaning, flossing and mouthwash [TOM p1029].)
+- Tests if no oral cause is found? (Answer: Diabetes, uremia, liver tests, endoscopy and chest X-ray [TOM p1029].)
+- First step in treatment? (Answer: Find the source [TOM p1029].)
+- Foods to restrict? (Answer: Garlic, onion, fat and alcohol [TOM p1029].)
+
+
+---
+
 <a id='rad_r01_discovery_and_pioneers'></a>
 ## Discovery of X-rays and the Pioneers of Dental Radiology
 **Category:** Radiology: Physics and Biology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
@@ -131326,6 +131784,18 @@ The radiologist should be **closely involved** in office implant imaging, and th
 | **Sex** | Skeleton 98, notch 95, skull 90, bones 80, canine 74.3 percent | Barr body, amelogenin (DMR p969) |
 | **Bite mark** | Photograph, swab, impression, consent, overlay | Two bows; U is animal (TOM p1022-1024) |
 | **Law** | Dentist Act 1948; 304 (A), 320 IPC as printed | Tooth fracture is grievous (TOM p1025-1026) |
+
+
+#### TOM Chapter 49: Halitosis
+
+| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Halitosis** | Unpleasant breath, oral or systemic | 85-90 percent oral (TOM p1027) |
+| **Gases** | H2S, CH3SH: 90 percent of sulfur | Cysteine, cystine, methionine (TOM p1027-1029) |
+| **Oral causes** | Food, gums, caries, tongue, dry mouth, denture, smoke | ANUG: rotting hay (TOM p1028) |
+| **Systemic odors** | Acetone, ammonia, mousy, sour | Diabetes, kidney, liver, stomach (TOM p1029) |
+| **Osmoscope** | Po1 to Po6 | Above Po3 is halitosis (TOM p1029) |
+| **Treatment** | Find the source; tongue and floss | Refer if no oral cause (TOM p1029) |
 
 
 ### High-Yield Viva Voce Pearls
