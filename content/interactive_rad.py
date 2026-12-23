@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Explorer presets, spotters and comparison pairs for Part B Radiology, DMR Reference Chapters 14 to 18. Merged at the end of interactive_data.py."""
+"""Explorer presets, spotters and comparison pairs for Part B Radiology, DMR Reference Chapters 14 to 19. Merged at the end of interactive_data.py."""
 
 PRESETS = {
     "rad_r14_ct_generations": {
@@ -168,4 +168,42 @@ SPOTTERS.extend([
 PAIRS.extend([
     {"id": "comp_r18_barrier", "title": "Film Handling with and without Barrier Envelopes (DMR p368)", "table": [["With barrier", "Envelope opened in light with gloves", "Gloves off, then lights off"], ["Without barrier", "Packet opened in the dark with gloves", "Lights off, then gloves off"]]},
     {"id": "comp_r18_reference_stepwedge", "title": "Reference versus Stepwedge Radiograph (DMR p365)", "table": [["Reference", "A new film exposed daily", "Replace solutions if densities do not match"], ["Stepwedge", "20 films exposed on day 1, one processed daily", "Replace if more than two steps apart"]]},
+])
+
+
+# ---------------------------------------------------------------- DMR Chapter 19
+PRESETS.update({
+    "rad_r19_five_step_analysis": {
+        "title": "Borders of Intraosseous Lesions (DMR p392-393)",
+        "types": [
+            {"name": "Punched out", "badge": "Well-defined", "hemodynamics": "Sharp | No Bone Reaction", "summary": "Multiple myeloma."},
+            {"name": "Corticated", "badge": "Well-defined", "hemodynamics": "Thin Uniform Radiopaque Line", "summary": "Cysts."},
+            {"name": "Sclerotic", "badge": "Well-defined", "hemodynamics": "Wide Radiopaque Border", "summary": "Periapical cemental dysplasia; width not necessarily uniform."},
+            {"name": "Radiolucent rim", "badge": "Well-defined", "hemodynamics": "Soft Tissue Capsule", "summary": "Around radiopaque lesions such as odontomas and cementomas."},
+            {"name": "Blending", "badge": "Ill-defined", "hemodynamics": "Gradual Transition", "summary": "Fibrous dysplasia and sclerosing osteitis."},
+            {"name": "Invasive or permeative", "badge": "Ill-defined", "hemodynamics": "Rapid Growth", "summary": "Malignancy."},
+        ]
+    },
+    "rad_r19_lesion_appearance_tables": {
+        "title": "Radiopaque Lesions (Table 19.1, DMR p394)",
+        "types": [
+            {"name": "Abnormalities of teeth", "badge": "Group A", "hemodynamics": "Unerupted | Odontome | Root | Hypercementosis", "summary": "Unerupted and misplaced teeth, compound and complex odontomes, root remnants, hypercementosis."},
+            {"name": "Conditions of bone", "badge": "Group B", "hemodynamics": "Developmental | Inflammatory | Tumor | Fibroosseous", "summary": "Tori, sclerosing osteitis, osteoma, osteosarcoma, fibrous dysplasia, Paget's disease, osteopetrosis."},
+            {"name": "Soft tissue calcifications", "badge": "Group C", "hemodynamics": "Superimposed", "summary": "Salivary calculi, lymph nodes, tonsils, phleboliths, acne scars."},
+            {"name": "Foreign bodies", "badge": "Group D", "hemodynamics": "Intrabony | Soft Tissue", "summary": "In bone, or within the soft tissues or overlying the skin."},
+        ]
+    },
+})
+
+SPOTTERS.extend([
+    {"id": "spot_r19_incisive_foramen", "title": "Oval Radiolucency Between the Upper Central Incisors", "clue": "A small ovoid radiolucency lies between the roots of the maxillary central incisors, over the midline suture.", "diagnosis": "Incisive foramen, a normal landmark.", "viva_pearl": "It may be incorrectly identified as a cyst (DMR p375-376)."},
+    {"id": "spot_r19_mental_foramen", "title": "Round Radiolucency at a Lower Premolar Apex", "clue": "A small round radiolucency lies in the apical region of a mandibular premolar.", "diagnosis": "Mental foramen.", "viva_pearl": "Frequently misdiagnosed as a periapical lesion because of its position (DMR p386)."},
+    {"id": "spot_r19_coronoid", "title": "Triangle on a Maxillary Molar Film", "clue": "A triangular radiopacity overlies the maxillary tuberosity on an upper molar periapical film.", "diagnosis": "Coronoid process of the mandible.", "viva_pearl": "It is seen on the maxillary film, not on a mandibular one (DMR p388-389)."},
+    {"id": "spot_r19_inverted_y", "title": "Upside Down Y Above the Canine", "clue": "Two radiopaque lines meet above the maxillary canine like an upside down Y.", "diagnosis": "Inverted Y: floor of the nasal fossa meeting the anterior border of the maxillary sinus.", "viva_pearl": "It marks the junction of sinus and nasal cavity (DMR p381)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_r19_oblique_ridges", "title": "External versus Internal Oblique Ridge (DMR p387)", "table": [["External", "Outer surface; upper band", "Ends at the third molar"], ["Internal", "Inner surface; lower band", "May continue as the mylohyoid ridge"]]},
+    {"id": "comp_r19_interpretation_diagnosis", "title": "Interpretation versus Diagnosis (DMR p390)", "table": [["Interpretation", "Explains what is viewed", "From the radiograph"], ["Diagnosis", "Identifies the disease", "From history, examination, radiographs and tests"]]},
+    {"id": "comp_r19_moth_soap", "title": "Moth Eaten versus Soap Bubble (DMR p395)", "table": [["Moth eaten", "Smaller, even size", "Carcinoma, lymphoma, chronic osteomyelitis"], ["Soap bubble", "Bigger, various sizes", "Ameloblastoma, giant cell tumor, hemangioma"]]},
 ])

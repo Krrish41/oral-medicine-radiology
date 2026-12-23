@@ -15618,18 +15618,189 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 105,
-    "readingTime": "105 min read",
+    "id": "normal-radiographic-landmarks-classification-and-radiographic-anatomy-of-the-tooth-enamel-dentin-cementum-pulp",
+    "title": "Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)",
+    "category": "Radiology: Normal Anatomy and Implants",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
     "portal": "omr",
     "portalName": "Oral Medicine and Radiology Pro",
     "paper": "Year IV \u00b7 OMR",
     "chapter": 823,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/normal-radiographic-landmarks-classification-and-radiographic-anatomy-of-the-tooth-enamel-dentin-cementum-pulp",
+    "order": 823,
+    "tags": [
+      "Radiology: Normal Anatomy and Implants",
+      "omr",
+      "normal-radiographic-landmarks-classification-and-radiographic-anatomy-of-the-tooth-enamel-dentin-cementum-pulp"
+    ]
+  },
+  {
+    "id": "radiographic-anatomy-of-the-supporting-structures-lamina-dura-alveolar-crest-periodontal-ligament-space-and-cancellous-bone",
+    "title": "Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone",
+    "category": "Radiology: Normal Anatomy and Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 824,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/radiographic-anatomy-of-the-supporting-structures-lamina-dura-alveolar-crest-periodontal-ligament-space-and-cancellous-bone",
+    "order": 824,
+    "tags": [
+      "Radiology: Normal Anatomy and Implants",
+      "omr",
+      "radiographic-anatomy-of-the-supporting-structures-lamina-dura-alveolar-crest-periodontal-ligament-space-and-cancellous-bone"
+    ]
+  },
+  {
+    "id": "maxillary-landmarks-i-incisive-foramen-median-palatine-suture-lateral-fossa-nasal-structures-nasolacrimal-canal-and-soft-tissue-shadows",
+    "title": "Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows",
+    "category": "Radiology: Normal Anatomy and Implants",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 825,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/maxillary-landmarks-i-incisive-foramen-median-palatine-suture-lateral-fossa-nasal-structures-nasolacrimal-canal-and-soft-tissue-shadows",
+    "order": 825,
+    "tags": [
+      "Radiology: Normal Anatomy and Implants",
+      "omr",
+      "maxillary-landmarks-i-incisive-foramen-median-palatine-suture-lateral-fossa-nasal-structures-nasolacrimal-canal-and-soft-tissue-shadows"
+    ]
+  },
+  {
+    "id": "maxillary-landmarks-ii-maxillary-sinus-septa-nutrient-canals-inverted-y-tuberosity-pterygoid-plates-hamulus-zygomatic-process-and-zygoma",
+    "title": "Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma",
+    "category": "Radiology: Normal Anatomy and Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 826,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/maxillary-landmarks-ii-maxillary-sinus-septa-nutrient-canals-inverted-y-tuberosity-pterygoid-plates-hamulus-zygomatic-process-and-zygoma",
+    "order": 826,
+    "tags": [
+      "Radiology: Normal Anatomy and Implants",
+      "omr",
+      "maxillary-landmarks-ii-maxillary-sinus-septa-nutrient-canals-inverted-y-tuberosity-pterygoid-plates-hamulus-zygomatic-process-and-zygoma"
+    ]
+  },
+  {
+    "id": "mandibular-landmarks-genial-tubercles-foramina-ridges-fossae-mandibular-canal-symphysis-and-coronoid-process",
+    "title": "Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process",
+    "category": "Radiology: Normal Anatomy and Implants",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 827,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/mandibular-landmarks-genial-tubercles-foramina-ridges-fossae-mandibular-canal-symphysis-and-coronoid-process",
+    "order": 827,
+    "tags": [
+      "Radiology: Normal Anatomy and Implants",
+      "omr",
+      "mandibular-landmarks-genial-tubercles-foramina-ridges-fossae-mandibular-canal-symphysis-and-coronoid-process"
+    ]
+  },
+  {
+    "id": "radiographic-appearance-of-restorative-materials",
+    "title": "Radiographic Appearance of Restorative Materials",
+    "category": "Radiology: Normal Anatomy and Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 828,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/radiographic-appearance-of-restorative-materials",
+    "order": 828,
+    "tags": [
+      "Radiology: Normal Anatomy and Implants",
+      "omr",
+      "radiographic-appearance-of-restorative-materials"
+    ]
+  },
+  {
+    "id": "basics-of-radiographic-interpretation-interpretation-versus-diagnosis-viewing-conditions-and-systematic-viewing-of-intraoral-extraoral-and-panoramic-images",
+    "title": "Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images",
+    "category": "Radiology: Normal Anatomy and Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 829,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/basics-of-radiographic-interpretation-interpretation-versus-diagnosis-viewing-conditions-and-systematic-viewing-of-intraoral-extraoral-and-panoramic-images",
+    "order": 829,
+    "tags": [
+      "Radiology: Normal Anatomy and Implants",
+      "omr",
+      "basics-of-radiographic-interpretation-interpretation-versus-diagnosis-viewing-conditions-and-systematic-viewing-of-intraoral-extraoral-and-panoramic-images"
+    ]
+  },
+  {
+    "id": "analysis-of-intraosseous-lesions-aunt-minnie-method-and-the-five-step-analysis-localize-periphery-and-shape-internal-structure-effects-interpretation",
+    "title": "Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)",
+    "category": "Radiology: Normal Anatomy and Implants",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 830,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/analysis-of-intraosseous-lesions-aunt-minnie-method-and-the-five-step-analysis-localize-periphery-and-shape-internal-structure-effects-interpretation",
+    "order": 830,
+    "tags": [
+      "Radiology: Normal Anatomy and Implants",
+      "omr",
+      "analysis-of-intraosseous-lesions-aunt-minnie-method-and-the-five-step-analysis-localize-periphery-and-shape-internal-structure-effects-interpretation"
+    ]
+  },
+  {
+    "id": "radiographic-differential-lists-radiopaque-lesions-radiolucent-lesions-36-named-appearances-and-causes-of-external-resorption",
+    "title": "Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption",
+    "category": "Radiology: Normal Anatomy and Implants",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 831,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/radiographic-differential-lists-radiopaque-lesions-radiolucent-lesions-36-named-appearances-and-causes-of-external-resorption",
+    "order": 831,
+    "tags": [
+      "Radiology: Normal Anatomy and Implants",
+      "omr",
+      "radiographic-differential-lists-radiopaque-lesions-radiolucent-lesions-36-named-appearances-and-causes-of-external-resorption"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
+    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 106,
+    "readingTime": "106 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 832,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "order": 823,
+    "order": 832,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omr",

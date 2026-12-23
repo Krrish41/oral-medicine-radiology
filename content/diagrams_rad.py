@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Original inline SVG schematics, analogies and flashcards for Part B Radiology, DMR Reference Chapters 14 to 18.
+Original inline SVG schematics, analogies and flashcards for Part B Radiology, DMR Reference Chapters 14 to 19.
 Merged into the registries of diagrams_data.py. Zero textbook images, radiographs or Unicode emojis.
 """
 
@@ -1070,5 +1070,310 @@ FLASHCARDS.update({
         {"q": "Patient's right?", "a": "Reasonable access (p369)."},
         {"q": "Consent?", "a": "Before exposure (p369)."},
         {"q": "Signed refusal?", "a": "Does not remove liability (p369)."},
+    ],
+})
+
+
+# ---------------------------------------------------------------- DMR Chapter 19
+
+_BONE = "#cbd5e1"
+
+
+def _tag(x, y, n, col=_Y):
+    """Numbered marker used with a side legend."""
+    return _circ(x, y, 10, col, "#0b1329", 1.8) + _t(x, y + 4, str(n), col, 11, "middle", 700)
+
+
+def _legend(x, y, rows, gap=24, size=11.5, start=1):
+    out = ""
+    for i, (s, c) in enumerate(rows):
+        yy = y + i * gap
+        out += _tag(x, yy, start + i, c) + _t(x + 18, yy + 4, s, _W, size, "start")
+    return out
+
+
+def _svg_r19_tooth():
+    p = [_panel(24, 50, 330, 370, "MATURE TOOTH")]
+    p += [_path("M120 170 C112 120 140 92 189 98 C238 92 266 120 258 170 Z", "#ffffff", 2, "#f1f5f9")]
+    p += [_path("M132 170 C128 134 150 116 189 122 C228 116 250 134 246 170 C240 250 214 350 204 376 C196 388 182 388 174 376 C164 350 138 250 132 170 Z", "#94a3b8", 1.5, "#94a3b8")]
+    p += [_path("M168 158 C172 144 206 144 210 158 C208 230 196 320 190 362 C184 320 170 230 168 158 Z", "#1e293b", 1, "#1e293b")]
+    p += [f'<ellipse cx="140" cy="194" rx="7" ry="17" fill="#0b1329" opacity="0.6"/><ellipse cx="238" cy="194" rx="7" ry="17" fill="#0b1329" opacity="0.6"/>']
+    p += [_path("M44 226 L112 226 L140 330", _BONE, 2), _path("M334 226 L266 226 L238 330", _BONE, 2)]
+    p += [_tag(150, 108, 1), _tag(220, 256, 2, _GREEN), _tag(189, 200, 3, "#60a5fa"), _line(106, 194, 134, 194, _RED), _tag(96, 194, 4, _RED), _tag(66, 226, 5, _V)]
+    p += [_panel(366, 50, 210, 370, "DEVELOPING ROOT")]
+    p += [_path("M422 96 L432 270 L446 318 L456 262 L462 130 Z", "#94a3b8", 1.5, "#94a3b8"), _path("M520 96 L510 270 L496 318 L486 262 L480 130 Z", "#94a3b8", 1.5, "#94a3b8")]
+    p += [_circ(471, 334, 27, _BONE, "#1e293b", 2.5), _tag(471, 334, 6, "#60a5fa"), _t(471, 384, "Knife-edge root walls,", _W, 11), _t(471, 400, "canal diverges", _W, 11)]
+    p += [_panel(588, 50, 288, 370, "KEY")]
+    p += [_legend(612, 96, [("Enamel: most radiopaque", _Y), ("Dentin: less radiopaque", _GREEN), ("Pulp: relatively radiolucent", "#60a5fa"), ("Cervical burn out", _RED), ("Alveolar crest", _V), ("Dental papilla in bony crypt", "#60a5fa")], 30)]
+    p += [_t(732, 300, "Cementum: not usually apparent", "#fde68a", 11.5), _t(732, 330, "Pulp shrinks with age", _W, 11.5), _t(732, 350, "Dentin forms from the apex coronally", _W, 11.5), _t(732, 384, "Burn out mimics cervical caries", "#fca5a5", 11.5)]
+    return _svg(900, 440, "THE TOOTH ON A RADIOGRAPH (DMR p371-372)", p)
+
+
+def _svg_r19_support():
+    p = [_panel(24, 50, 440, 370, "SOCKET AND CREST")]
+    for x in (130, 330):
+        p += [_path(f"M{x - 40} 130 C{x - 44} 92 {x + 44} 92 {x + 40} 130 Z", "#ffffff", 1.5, "#f1f5f9"), _path(f"M{x - 40} 130 L{x + 40} 130 L{x + 14} 360 Q{x} 376 {x - 14} 360 Z", "#94a3b8", 1.5, "#94a3b8")]
+        p += [_path(f"M{x - 52} 172 L{x - 24} 366 Q{x} 396 {x + 24} 366 L{x + 52} 172", "#ffffff", 2.6)]
+    p += [_line(182, 172, 278, 172, "#ffffff", False, 2.6), _line(162, 130, 298, 130, _Y, True), _arr(230, 132, 230, 169, _Y), _t(230, 122, "Cementoenamel junction", "#fde68a", 10.5), _t(236, 156, "1.5-2 mm", "#fde68a", 11, "start", 700)]
+    p += [_tag(230, 192, 1, _V), _tag(192, 250, 2, _GREEN), _tag(268, 300, 3, "#60a5fa"), _t(230, 340, "Cancellous", _G, 11), _t(230, 354, "bone", _G, 11)]
+    p += [_line(268, 290, 296, 262, "#60a5fa"), _line(182, 250, 167, 250, _GREEN)]
+    p += [_panel(476, 50, 400, 150, "KEY")]
+    p += [_legend(500, 92, [("Alveolar crest: flat behind, pointed in front", _V), ("Lamina dura: thin dense radiopaque line", _GREEN), ("Ligament space: thin radiolucent line", "#60a5fa")], 28)]
+    p += [_t(676, 184, "Rounded crest angle = periodontal disease", "#fca5a5", 11.5)]
+    p += [_panel(476, 212, 400, 208, "TRABECULAR PATTERN")]
+    import random
+    rnd = random.Random(19)
+    for i, (n, d, k, ln, hz) in enumerate([("Anterior maxilla", "fine, granular, dense", 70, 9, 0), ("Posterior maxilla", "similar, larger spaces", 40, 12, 0), ("Anterior mandible", "coarse, horizontal", 22, 24, 1), ("Posterior mandible", "larger spaces, variable", 12, 26, 0)]):
+        x, y = 494 + (i % 2) * 190, 244 + (i // 2) * 88
+        p.append(_rect(x, y, 74, 62, _G, "#1e293b"))
+        for _ in range(k):
+            a, b = rnd.uniform(x + 3, x + 71 - ln), rnd.uniform(y + 6, y + 56)
+            dy = rnd.uniform(-3, 3) if hz else rnd.uniform(-ln, ln)
+            p.append(_line(f"{a:.0f}", f"{b:.0f}", f"{a + ln:.0f}", f"{min(y + 60, max(y + 3, b + dy)):.0f}", _BONE, False, 1 if k > 30 else 2))
+        w = d.split(", ")
+        p += [_t(x + 82, y + 20, n.split()[0], _W, 11, "start", 700), _t(x + 82, y + 34, n.split()[1], _W, 11, "start", 700), _t(x + 82, y + 49, w[0], "#cbd5e1", 9.5, "start"), _t(x + 82, y + 61, ", ".join(w[1:]), "#cbd5e1", 9.5, "start")]
+    return _svg(900, 440, "SUPPORTING STRUCTURES OF THE TEETH (DMR p372-374)", p)
+
+
+def _root(x, top, w, h, up=True):
+    """Simple maxillary (roots up) tooth outline."""
+    return _path(f"M{x - w} {top + h} L{x - w * 0.3:.0f} {top + 6} Q{x} {top - 6} {x + w * 0.3:.0f} {top + 6} L{x + w} {top + h} L{x + w} {top + h + 44} L{x - w} {top + h + 44} Z", "#94a3b8", 1.4, "#64748b")
+
+
+def _svg_r19_max_ant():
+    p = [_panel(24, 50, 520, 370, "MAXILLARY ANTERIOR REGION")]
+    p += [_path("M272 82 C220 82 190 120 186 176 Q230 192 272 178 Z", _G, 1.5, "#050a18"), _path("M296 82 C348 82 378 120 382 176 Q338 192 296 178 Z", _G, 1.5, "#050a18")]
+    p += [_rect(272, 80, 24, 100, _BONE, "#94a3b8"), _path("M186 178 Q230 194 284 182 Q338 194 382 178", "#ffffff", 4), _path("M270 180 L284 206 L298 180 Z", "#ffffff", 1.5, "#e2e8f0")]
+    p += [_path("M190 132 Q222 118 226 150 Q214 160 190 154 Z", _BONE, 1, "#94a3b8"), _path("M378 132 Q346 118 342 150 Q354 160 378 154 Z", _BONE, 1, "#94a3b8")]
+    p += [_circ(258, 172, 5, _Y, "#050a18"), _circ(310, 172, 5, _Y, "#050a18")]
+    for x, t, w, h in ((246, 226, 24, 120), (322, 226, 24, 120), (184, 236, 19, 110), (384, 236, 19, 110), (112, 212, 23, 134), (456, 212, 23, 134)):
+        p.append(_root(x, t, w, h))
+    p += [_line(284, 212, 284, 372, "#050a18", False, 4), _line(281, 212, 281, 372, _BONE, False, 1), _line(287, 212, 287, 372, _BONE, False, 1)]
+    p += [f'<ellipse cx="284" cy="268" rx="9" ry="15" fill="#050a18" stroke="{_Y}" stroke-width="1.5"/>', f'<ellipse cx="149" cy="266" rx="12" ry="28" fill="#050a18" stroke="{_RED}" stroke-dasharray="3,3"/>', f'<ellipse cx="462" cy="186" rx="9" ry="13" fill="#050a18" stroke="{_GREEN}" stroke-width="1.5"/>']
+    p += [_tag(310, 252, 1), _tag(326, 166, 2), _tag(302, 398, 3, "#60a5fa"), _line(293, 392, 285, 372, "#60a5fa"), _tag(149, 224, 4, _RED), _tag(228, 108, 5, "#60a5fa"), _tag(284, 112, 6, _V), _tag(168, 184, 7, _V), _tag(264, 206, 8, _V), _tag(206, 142, 9, _V), _tag(486, 186, 10, _GREEN)]
+    p += [_panel(556, 50, 320, 370, "KEY")]
+    p += [_legend(580, 92, [("Incisive foramen (mimics a cyst)", _Y), ("Superior foramina", _Y), ("Median palatine suture", "#60a5fa"), ("Lateral fossa (globulomaxillary trap)", _RED), ("Nasal cavity", "#60a5fa"), ("Nasal septum", _V), ("Floor of the nasal cavity", _V), ("Anterior nasal spine, V-shaped", _V), ("Inferior nasal concha", _V), ("Nasolacrimal canal, above canine", _GREEN)], 28)]
+    p += [_t(716, 384, "Violet: radiopaque. Others: radiolucent", "#cbd5e1", 11), _t(716, 404, "Schematic, not to scale", _G, 10)]
+    return _svg(900, 440, "MAXILLARY LANDMARKS I (DMR p375-379)", p)
+
+
+def _svg_r19_max_post():
+    p = [_panel(24, 50, 540, 370, "MAXILLARY POSTERIOR REGION")]
+    p += [_path("M146 188 C160 110 250 92 340 100 C410 106 440 160 436 216 C400 236 360 210 330 232 C296 250 270 214 236 232 C200 240 158 226 146 188 Z", "#ffffff", 2.4, "#050a18")]
+    p += [_path("M40 170 Q100 196 158 160", "#ffffff", 3), _path("M250 104 L262 222", _BONE, 2.2)]
+    p += [_path("M296 104 Q330 150 398 158", _BONE, 1.2), _path("M290 110 Q326 160 396 168", _BONE, 1.2)]
+    for x, t, w, h in ((92, 214, 21, 126), (158, 238, 19, 102), (210, 244, 19, 96)):
+        p.append(_root(x, t, w, h))
+    for x in (276, 346, 414):
+        p.append(_path(f"M{x - 30} 340 L{x - 22} 236 L{x - 8} 300 L{x} 222 L{x + 8} 300 L{x + 22} 236 L{x + 30} 340 L{x + 30} 384 L{x - 30} 384 Z", "#94a3b8", 1.4, "#64748b"))
+    p += [_path("M252 150 L252 188 Q276 214 300 188 L300 150", _Y, 5)]
+    p += [_path("M300 166 L548 150 L548 178 L302 190 Z", "#64748b", 1, "#94a3b8")]
+    p += [_path("M440 214 Q478 260 458 334 L446 334", _BONE, 2, "#475569"), _path("M478 206 L516 206 L512 296 L484 296 Z", _BONE, 1.5, "#94a3b8"), _path("M494 296 L494 330 Q494 344 480 338", _BONE, 4)]
+    p += [_tag(200, 136, 1, "#60a5fa"), _tag(262, 128, 2, _V), _tag(350, 134, 3, "#60a5fa"), _tag(134, 146, 4, _V), _tag(276, 178, 5), _tag(430, 168, 6, _V), _tag(456, 276, 7, _V), _tag(498, 240, 8, _V), _tag(512, 330, 9, _V)]
+    p += [_panel(576, 50, 300, 370, "KEY")]
+    p += [_legend(600, 92, [("Maxillary sinus, radiolucent", "#60a5fa"), ("Septum", _V), ("Nutrient canal", "#60a5fa"), ("Inverted Y, above the canine", _V), ("Zygomatic process: J or U", _Y), ("Zygoma: diffuse band", _V), ("Tuberosity: bulge", _V), ("Pterygoid plates: no trabeculae", _V), ("Hamulus: hook", _V)], 28)]
+    p += [_t(726, 362, "Roots above the sinus floor:", "#fca5a5", 11.5), _t(726, 378, "usually an illusion of projection", "#fca5a5", 11.5), _t(726, 404, "Schematic, not to scale", _G, 10)]
+    return _svg(900, 440, "MAXILLARY LANDMARKS II (DMR p380-384)", p)
+
+
+def _svg_r19_mandible():
+    p = [_panel(24, 50, 560, 370, "MANDIBLE, INNER AND OUTER FEATURES TOGETHER")]
+    p += [_path("M60 250 L400 238 C430 230 436 170 440 104 Q456 86 474 112 Q490 146 508 112 Q530 92 550 116 L540 320 Q530 366 470 366 L120 366 Q64 350 60 250 Z", _BONE, 2, "#24314f")]
+    for x in (88, 118, 148, 184, 222, 262, 314, 368):
+        w = 11 if x < 240 else 20
+        p.append(_path(f"M{x - w} 246 L{x - w} 208 Q{x} 196 {x + w} 208 L{x + w} 246 L{x + 3} 288 L{x - 3} 288 Z", "#94a3b8", 1.2, "#64748b"))
+    p += [_path("M446 160 Q438 236 372 262", _Y, 5), _path("M470 190 Q452 262 376 284", _GREEN, 5), _path("M376 284 Q250 322 130 350", _V, 4)]
+    p += [_path("M508 214 Q470 326 236 312", "#ffffff", 9), _path("M508 214 Q470 326 236 312", "#050a18", 6), _circ(228, 306, 8, _RED, "#050a18", 2)]
+    p += [f'<ellipse cx="372" cy="340" rx="62" ry="15" fill="#050a18" opacity="0.7" stroke="#60a5fa" stroke-dasharray="4,3"/>', _line(120, 366, 470, 366, "#ffffff", False, 5)]
+    p += [_tag(446, 108, 1, _V), _tag(424, 206, 2, _Y), _tag(444, 262, 3, _GREEN), _tag(180, 336, 4, _V), _tag(488, 270, 5, "#60a5fa"), _tag(212, 326, 6, _RED), _tag(372, 340, 7, "#60a5fa"), _tag(300, 382, 8, "#e2e8f0")]
+    p += [_panel(596, 50, 280, 236, "KEY")]
+    p += [_legend(618, 88, [("Coronoid: seen on maxillary film", _V), ("External oblique ridge (upper)", _Y), ("Internal oblique ridge (lower)", _GREEN), ("Mylohyoid ridge", _V), ("Mandibular canal", "#60a5fa"), ("Mental foramen (lesion trap)", _RED), ("Submandibular fossa", "#60a5fa"), ("Inferior border", "#e2e8f0")], 25, 11)]
+    p += [_panel(596, 296, 280, 124, "MIDLINE, BELOW THE INCISORS"), _circ(646, 366, 14, _BONE, "#24314f", 5), _circ(646, 366, 3.5, "#050a18", "#050a18"), _t(674, 352, "Genial tubercles: ring", _W, 11, "start"), _t(674, 370, "Lingual foramen: dot", _W, 11, "start"), _t(674, 388, "Mental ridge: band", _W, 11, "start"), _t(674, 406, "Mental fossa: above the ridge", _W, 11, "start")]
+    return _svg(900, 440, "MANDIBULAR LANDMARKS (DMR p384-389)", p)
+
+
+def _svg_r19_materials():
+    p = [_panel(24, 50, 852, 236, "FROM COMPLETELY RADIOLUCENT TO COMPLETELY RADIOPAQUE")]
+    rows = [("Silicates", "completely|radiolucent", 10, "#fff"), ("Porcelain", "radiolucent", 45, "#fff"), ("Composites", "radiolucent, may|be radiopaque", 80, "#fff"), ("Ca hydroxide", "radiopaque, may|be radiolucent", 150, "#000"), ("Gutta percha", "radiopaque", 200, "#000"), ("Silver points", "completely|radiopaque", 250, "#000"), ("Steel, gold", "completely|radiopaque", 250, "#000"), ("Amalgam", "completely|radiopaque", 250, "#000")]
+    for i, (n, d, v, c) in enumerate(rows):
+        x = 38 + i * 103
+        p += [f'<rect x="{x}" y="96" width="101" height="96" fill="rgb({v},{v},{v})" stroke="#475569"/>', _t(x + 50, 149, n, c, 12, "middle", 700)]
+        for j, s in enumerate(d.split("|")):
+            p.append(_t(x + 50, 214 + j * 15, s, _W, 10.5))
+    p += [_t(450, 268, "Shades show the group only; the book gives no measured order within a group", _G, 10.5)]
+    for i, (n, d) in enumerate([("THICKNESS", "First factor"), ("DENSITY", "Second factor"), ("ATOMIC NUMBER", "Third factor")]):
+        x = 24 + i * 290
+        p += [_panel(x, 300, 272, 100, n), _t(x + 136, 354, d, _W, 13)]
+    return _svg(900, 420, "RESTORATIVE MATERIALS ON THE FILM (DMR p389-390)", p)
+
+
+def _svg_r19_sequence():
+    p = [_panel(24, 50, 852, 218, "PANORAMIC FILM: SIX STAGES, A TO F")]
+    st = [("A. OVERVIEW", ["Age: chronological,", "developmental", "Trace all outlines"], _Y), ("B. TEETH", ["Number, stage,", "position, crowns,", "roots"], "#60a5fa"), ("C. APICES", ["Lamina dura intact?", "Radiolucency or", "radiopacity?"], _RED), ("D. PERIODONTIUM", ["Ligament width,", "crest, bone loss,", "furcation, calculus"], _GREEN), ("E. MANDIBLE", ["Shape, outline,", "lower border,", "condylar heads"], _V), ("F. OTHERS", ["Antra,", "nasal cavity,", "styloid process"], _G)]
+    for i, (h, ls, c) in enumerate(st):
+        x = 38 + i * 140
+        p += [_rect(x, 96, 124, 140, c, "#13223e", 1.8), _t(x + 62, 120, h, c, 11.5, "middle", 700)] + [_t(x + 62, 152 + j * 24, s, _W, 11) for j, s in enumerate(ls)]
+        if i:
+            p.append(_arr(x - 15, 166, x - 2, 166))
+    p += [_panel(24, 280, 420, 140, "VIEWING CONDITIONS")] + [_t(44, 322 + i * 21, s, _W, 11.5, "start") for i, s in enumerate(["Reduced ambient light; films mounted", "View box: even light, same size as the film", "Intense light for dark regions", "Magnifying glass for small regions"])]
+    p += [_panel(456, 280, 420, 140, "INTRAORAL FILMS")] + [_t(476, 322 + i * 21, s, _W, 11.5, "start") for i, s in enumerate(["Periapical first, bitewing second", "Landmarks, trabeculae, compare the other side", "Alveolar process, then each tooth", "Ligament space and lamina dura"])]
+    return _svg(900, 440, "HOW TO VIEW A RADIOGRAPH (DMR p391-392)", p)
+
+
+def _svg_r19_five():
+    p = [_panel(24, 50, 330, 200, "STEP 1: EPICENTER")]
+    p += [_rect(44, 92, 290, 140, _G, "#17233f"), _line(44, 172, 334, 172, "#ffffff", False, 9), _line(44, 172, 334, 172, "#050a18", False, 6), _circ(110, 128, 17, _GREEN, "#0f3b33"), _circ(110, 208, 17, _RED, "#3f1220"), _circ(296, 172, 10, _V, "#241f45")]
+    p += [_t(136, 132, "Above canal: odontogenic", "#6ee7b7", 11, "start"), _t(136, 212, "Below: unlikely odontogenic", "#fca5a5", 11, "start"), _t(210, 160, "In canal: neural, vascular", "#ddd6fe", 11)]
+    p += [_panel(366, 50, 510, 200, "STEP 2: BORDER")]
+    bs = [("Punched out", "myeloma"), ("Corticated", "cyst"), ("Sclerotic", "PCD"), ("Soft tissue rim", "odontoma"), ("Blending", "fibrous dysplasia"), ("Invasive", "malignancy")]
+    for i, (n, e) in enumerate(bs):
+        x, y = 416 + i * 82, 136
+        p.append(_rect(x - 36, 94, 72, 84, "#475569", "#64748b"))
+        if i == 0:
+            p.append(_circ(x, y, 21, "#050a18", "#050a18"))
+        elif i == 1:
+            p.append(_circ(x, y, 21, "#ffffff", "#050a18", 2))
+        elif i == 2:
+            p.append(_circ(x, y, 22, "#f1f5f9", "#050a18", 8))
+        elif i == 3:
+            p += [_circ(x, y, 24, "#ffffff", "#050a18", 1.5), _circ(x, y, 16, "#f1f5f9", "#f1f5f9")]
+        elif i == 4:
+            p += [f'<circle cx="{x}" cy="{y}" r="{r}" fill="#1e293b" opacity="0.28"/>' for r in (30, 24, 18, 12)]
+        else:
+            p.append(_path(f"M{x - 26} {y - 8} L{x - 10} {y - 14} L{x - 6} {y - 32} L{x + 6} {y - 16} L{x + 28} {y - 22} L{x + 16} {y} L{x + 30} {y + 18} L{x + 8} {y + 14} L{x - 4} {y + 32} L{x - 10} {y + 12} L{x - 30} {y + 16} L{x - 16} {y + 2} Z", "#050a18", 1, "#050a18"))
+        p += [_t(x, 198, n, _W, 10.5, "middle", 700), _t(x, 214, e, "#cbd5e1", 9.5)]
+    p += [_t(621, 238, "First four: well-defined. Last two: ill-defined. PCD = periapical cemental dysplasia", "#fde68a", 10)]
+    p += [_panel(24, 262, 200, 158, "STEP 3: INSIDE")] + [_t(124, 306 + i * 22, s, _W, 11) for i, s in enumerate(["Radiolucent", "Mixed", "Radiopaque", "Septa: soap bubble,", "tennis racket"])]
+    p += [_panel(234, 262, 232, 158, "STEP 4: NEIGHBOURS")] + [_t(350, 306 + i * 22, s, _W, 11) for i, s in enumerate(["Teeth displaced: slow growth", "Lamina dura lost: malignancy", "Canal pushed up: fibrous", "dysplasia", "Cortex and periosteum"])]
+    p += [_panel(476, 262, 400, 158, "STEP 5: DECISIONS"), _box(488, 300, 80, 40, "Normal?", _GREEN), _box(582, 300, 100, 40, "Developmental|or acquired?", _Y, 9.5), _box(696, 300, 76, 40, "Classify", "#60a5fa"), _box(786, 300, 78, 40, "Proceed", _V), _arr(568, 320, 581, 320), _arr(682, 320, 695, 320), _arr(772, 320, 785, 320), _t(676, 366, "Cyst, benign, malignant, inflammatory, dysplasia,", _W, 11), _t(676, 384, "vascular, metabolic, trauma", _W, 11), _t(676, 407, "Proceed: other radiographs, biopsy, observation", "#ddd6fe", 11)]
+    return _svg(900, 440, "FIVE STEP ANALYSIS OF AN INTRAOSSEOUS LESION (DMR p392-394)", p)
+
+
+def _svg_r19_appear():
+    p = []
+    names = [("PUNCHED OUT", "Multiple myeloma"), ("SOAP BUBBLE", "Ameloblastoma"), ("TENNIS RACKET", "Odontogenic myxoma"), ("SUNRAY", "Osteosarcoma, Ewing's"), ("ONION PEEL", "Garre's, Ewing's"), ("HAIR ON END", "Thalassemia, sickle cell"), ("HEART SHAPED", "Incisive canal cyst"), ("DRIVEN SNOW", "Pindborg tumor (CEOT)")]
+    import math
+    import random
+    rnd = random.Random(7)
+    for i, (n, d) in enumerate(names):
+        x, y = 24 + (i % 4) * 215, 50 + (i // 4) * 188
+        cx, cy = x + 103, y + 86
+        p += [_panel(x, y, 207, 178, n), _rect(x + 28, y + 36, 150, 104, "#475569", "#475569"), _t(cx, y + 163, d, _W, 11.5)]
+        if i == 0:
+            p += [_circ(cx + a, cy + b, r, "#050a18", "#050a18") for a, b, r in ((-40, -20, 13), (6, -26, 10), (42, -4, 14), (-14, 14, 12), (-50, 26, 9), (22, 32, 11))]
+        elif i == 1:
+            p += [_circ(cx + a, cy + b, r, "#f1f5f9", "#0b1329", 2) for a, b, r in ((-34, -8, 25), (8, -22, 20), (38, 4, 24), (4, 20, 18), (-24, 30, 13))]
+        elif i == 2:
+            p.append(f'<ellipse cx="{cx}" cy="{cy}" rx="62" ry="40" fill="#0b1329" stroke="#f1f5f9" stroke-width="2"/>')
+            for k in range(-2, 3):
+                hy = 40 * math.sqrt(1 - (k * 22 / 62) ** 2)
+                p.append(_line(cx + k * 22, f"{cy - hy:.0f}", cx + k * 22, f"{cy + hy:.0f}", "#f1f5f9"))
+            for k in (-1, 0, 1):
+                hx = 62 * math.sqrt(1 - (k * 20 / 40) ** 2)
+                p.append(_line(f"{cx - hx:.0f}", cy + k * 20, f"{cx + hx:.0f}", cy + k * 20, "#f1f5f9"))
+        elif i == 3:
+            p.append(_rect(x + 28, cy + 22, 150, 32, "#e2e8f0", "#94a3b8"))
+            for k in range(11):
+                a = math.pi * (0.08 + 0.84 * k / 10)
+                p.append(_line(f"{cx - 16 * math.cos(a):.0f}", f"{cy + 22 - 8 * math.sin(a):.0f}", f"{cx - 64 * math.cos(a):.0f}", f"{cy + 22 - 62 * math.sin(a):.0f}", "#f8fafc", False, 2))
+        elif i == 4:
+            p.append(_rect(x + 28, cy + 26, 150, 28, "#e2e8f0", "#94a3b8"))
+            p += [_path(f"M{cx - 60} {cy + 24 - k * 3} Q{cx} {cy + 6 - k * 22} {cx + 60} {cy + 24 - k * 3}", "#f8fafc", 3) for k in range(1, 5)]
+        elif i == 5:
+            p.append(_path(f"M{cx - 70} {cy + 46} Q{cx} {cy - 24} {cx + 70} {cy + 46}", "#f8fafc", 4))
+            for k in range(15):
+                u = k / 14
+                bx = cx - 70 + 140 * u
+                by = (1 - u) ** 2 * (cy + 46) + 2 * u * (1 - u) * (cy - 24) + u ** 2 * (cy + 46)
+                p.append(_line(f"{bx:.0f}", f"{by:.0f}", f"{bx + (u - 0.5) * 22:.0f}", f"{by - 26:.0f}", "#f8fafc", False, 2))
+        elif i == 6:
+            p.append(_path(f"M{cx} {cy + 42} C{cx - 66} {cy} {cx - 44} {cy - 48} {cx} {cy - 18} C{cx + 44} {cy - 48} {cx + 66} {cy} {cx} {cy + 42} Z", "#f1f5f9", 2, "#0b1329"))
+        else:
+            p.append(f'<ellipse cx="{cx}" cy="{cy}" rx="64" ry="42" fill="#0b1329" stroke="#94a3b8"/>')
+            for _ in range(60):
+                a, r = rnd.uniform(0, 6.28), math.sqrt(rnd.random())
+                p.append(_circ(f"{cx + 56 * r * math.cos(a):.0f}", f"{cy + 35 * r * math.sin(a):.0f}", rnd.choice((1.5, 2, 3)), "#f8fafc", "#f8fafc", 0.5))
+    p.append(_t(450, 432, "Schematic patterns only; see Table 19.2 for every lesion listed under each name", _G, 10.5))
+    return _svg(900, 446, "EIGHT NAMED APPEARANCES (DMR p395)", p)
+
+
+REGISTRY.update({
+    "rad_r19_landmark_classification_tooth": _svg_r19_tooth,
+    "rad_r19_supporting_structures": _svg_r19_support,
+    "rad_r19_maxilla_anterior": _svg_r19_max_ant,
+    "rad_r19_maxilla_posterior": _svg_r19_max_post,
+    "rad_r19_mandible_landmarks": _svg_r19_mandible,
+    "rad_r19_restorative_materials": _svg_r19_materials,
+    "rad_r19_interpretation_sequence": _svg_r19_sequence,
+    "rad_r19_five_step_analysis": _svg_r19_five,
+    "rad_r19_lesion_appearance_tables": _svg_r19_appear,
+})
+
+LAYMAN_ANALOGIES.update({
+    "rad_r19_landmark_classification_tooth": {"title": "A Candle in Frosted Glass", "analogy": "Thick glass blocks the most light and the hollow inside lets it through. Enamel is the thick glass, dentin the frosted layer and the pulp the hollow."},
+    "rad_r19_supporting_structures": {"title": "A Post in a Lined Hole", "analogy": "The lining of the hole is the lamina dura, the thin gap around the post is the ligament space, and the ground surface is the alveolar crest. A post that carries a heavy load needs a thicker lining."},
+    "rad_r19_maxilla_anterior": {"title": "Looking Up at a House From the Front Gate", "analogy": "The two nasal fossae are the windows, the septum is the post between them, the nasal floor is the sill and the spine is the bracket below the middle of the sill."},
+    "rad_r19_maxilla_posterior": {"title": "A Ceiling With a Dip", "analogy": "A lamp in front of a sagging ceiling can look as if it goes through it. Roots in front of a dipping sinus floor look as if they enter the sinus, but they do not."},
+    "rad_r19_mandible_landmarks": {"title": "Two Stair Rails", "analogy": "One rail is fixed outside the stairs and one inside. From the side you see two lines: the upper one is the external oblique ridge and the lower one is the internal."},
+    "rad_r19_restorative_materials": {"title": "Shadows of Kitchen Things", "analogy": "A steel spoon throws a solid shadow and a clear glass almost none. Metals are the spoon, silicate is the glass."},
+    "rad_r19_interpretation_sequence": {"title": "A Pilot's Checklist", "analogy": "The pilot reads the same list in the same order before every flight, even after a thousand flights. Read every film the same way."},
+    "rad_r19_five_step_analysis": {"title": "Describing a Stranger to the Police", "analogy": "Where were they, what was their outline, what were they wearing, whom did they push, and only then who might it be. The five steps go in the same order."},
+    "rad_r19_lesion_appearance_tables": {"title": "Shapes in the Clouds", "analogy": "Many different clouds can look like a sheep. A named appearance is a memory aid; several lesions can share one shape."},
+})
+
+FLASHCARDS.update({
+    "rad_r19_landmark_classification_tooth": [
+        {"q": "Densest structure in the body?", "a": "Enamel (p371)."},
+        {"q": "Tooth tissue not usually apparent?", "a": "Cementum (p371)."},
+        {"q": "Cervical burn out mimics?", "a": "Cervical or root caries (p371)."},
+        {"q": "Radiolucency at a developing apex?", "a": "Dental papilla in its bony crypt (p372)."},
+    ],
+    "rad_r19_supporting_structures": [
+        {"q": "Crest level?", "a": "1.5 to 2 mm below the cementoenamel junction (p373)."},
+        {"q": "Lamina dura in heavy occlusion?", "a": "Wider and denser (p373)."},
+        {"q": "Ligament space is thinnest?", "a": "Middle of the root (p373)."},
+        {"q": "Trabeculae, anterior mandible?", "a": "Coarse, few, more horizontal (p374)."},
+    ],
+    "rad_r19_maxilla_anterior": [
+        {"q": "Lateral fossa mimics?", "a": "Globulomaxillary cyst (p377)."},
+        {"q": "V-shaped midline opacity?", "a": "Anterior nasal spine (p378)."},
+        {"q": "Septum is made of?", "a": "Vomer, ethmoid, cartilage (p377)."},
+        {"q": "Nasolacrimal canal on film?", "a": "Above the canine, steep vertical angulation (p378)."},
+    ],
+    "rad_r19_maxilla_posterior": [
+        {"q": "Inverted Y is formed by?", "a": "Nasal floor and anterior sinus border (p381)."},
+        {"q": "Zygomatic process shape?", "a": "J or U above the first molar (p383)."},
+        {"q": "Hamulus arises from?", "a": "Medial pterygoid plate (p383)."},
+        {"q": "Sinus at birth?", "a": "Size of a small pea (p380)."},
+    ],
+    "rad_r19_mandible_landmarks": [
+        {"q": "Upper oblique ridge on film?", "a": "External (p387)."},
+        {"q": "Symphysis fuses by?", "a": "End of the first year (p386)."},
+        {"q": "Coronoid is seen on?", "a": "Maxillary molar film (p389)."},
+        {"q": "Genial tubercle muscles?", "a": "Genioglossus, geniohyoid (p384)."},
+    ],
+    "rad_r19_restorative_materials": [
+        {"q": "Three factors?", "a": "Thickness, density, atomic number (p389)."},
+        {"q": "Silicate?", "a": "Completely radiolucent (p390)."},
+        {"q": "Calcium hydroxide base?", "a": "Generally radiopaque, may be radiolucent (p389)."},
+        {"q": "Porcelain?", "a": "Radiolucent (p390)."},
+    ],
+    "rad_r19_interpretation_sequence": [
+        {"q": "Interpretation?", "a": "Explanation of what is viewed (p390)."},
+        {"q": "Read first?", "a": "Periapical, then bitewing (p391)."},
+        {"q": "Most important finding may be?", "a": "Absence of a normal structure (p391)."},
+        {"q": "Panoramic stage A?", "a": "General overview (p391)."},
+    ],
+    "rad_r19_five_step_analysis": [
+        {"q": "Below the canal?", "a": "Unlikely to be odontogenic (p392)."},
+        {"q": "Wide radiopaque border?", "a": "Sclerotic margin (p393)."},
+        {"q": "Canal displaced superiorly?", "a": "Fibrous dysplasia (p393)."},
+        {"q": "Expansion without cortex?", "a": "Rapidly growing lesion (p394)."},
+    ],
+    "rad_r19_lesion_appearance_tables": [
+        {"q": "Driven snow?", "a": "Pindborg tumor (p395)."},
+        {"q": "Candlestick?", "a": "Pyknodysostosis (p395)."},
+        {"q": "Codman's triangle?", "a": "Osteosarcoma (p395)."},
+        {"q": "Salt and pepper?", "a": "Hyperparathyroidism (p395)."},
     ],
 })

@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 18; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5, 6 (with DMR Chapter 23), 7 (with DMR Chapter 34).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 19; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5, 6 (with DMR Chapter 23), 7 (with DMR Chapter 34).
 """
 
 CHAPTERS = [
@@ -1298,6 +1298,26 @@ CHAPTERS = [
 | **Infection needs** | Host, pathogen, portal of entry | Same precautions for all (DMR p367) |
 | **Barrier envelopes** | Gloves off, then lights off | Without barrier: lights off first (DMR p368) |
 | **Legal** | Dentist owns; patient has access | Consent before exposure; signed refusal no protection (DMR p369) |"""
+            },
+            {
+                "title": "55. Radiology Chapter 19: Normal Radiographic Anatomy and Basics of Interpretation",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Tooth** | Enamel densest; cementum not usually apparent | Cervical burn out mimics caries (DMR p371) |
+| **Lamina dura** | Thin dense radiopaque line | Wider and denser in heavy occlusion (DMR p373) |
+| **Alveolar crest** | 1.5 to 2 mm below the cementoenamel junction | Pointed anteriorly, flat posteriorly (DMR p373) |
+| **Trabeculae** | Maxilla fine and granular; mandible coarse, horizontal | (DMR p374) |
+| **Cyst mimics** | Incisive foramen; lateral fossa (globulomaxillary) | (DMR p376-377) |
+| **Inverted Y** | Nasal floor and anterior sinus border | Above the maxillary canine (DMR p381) |
+| **Zygomatic process** | J or U above the first molar | (DMR p383) |
+| **Oblique ridges** | External is the upper band, internal the lower | (DMR p387) |
+| **Mental foramen** | Premolar apex | Misdiagnosed as a periapical lesion (DMR p386) |
+| **Coronoid process** | Triangle on the maxillary molar film | (DMR p388-389) |
+| **Restorations** | Metals completely radiopaque; silicate completely radiolucent | Thickness, density, atomic number (DMR p389-390) |
+| **Five steps** | Localize; periphery and shape; inside; effects; interpretation | (DMR p392-394) |
+| **Epicenter below the canal** | Unlikely to be odontogenic | (DMR p392) |
+| **Ligament widening** | Uniform: orthodontic; irregular with lost lamina dura: malignancy | (DMR p393) |
+| **Named appearances** | Driven snow: CEOT; candlestick: pyknodysostosis; heart: incisive canal cyst | (DMR p395) |"""
             }
         ]
     }
