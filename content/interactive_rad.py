@@ -144,3 +144,28 @@ PAIRS.extend([
     {"id": "comp_r17_ccd_psp", "title": "CCD versus PSP (DMR p355-358)", "table": [["CCD", "Silicon; cable; immediate image", "Rigid; narrow exposure range"], ["PSP", "Europium phosphor; wireless; scanned", "Flexible but must not be bent; wide latitude"]]},
     {"id": "comp_r17_analog_digital", "title": "Analog versus Digital Image (DMR p354)", "table": [["Analog", "Silver crystals, random", "Continuous density"], ["Digital", "Pixels, ordered", "Discrete numbers and grays"]]},
 ])
+
+
+# ---------------------------------------------------------------- DMR Chapter 18
+PRESETS.update({
+    "rad_r18_quality_control_tests": {
+        "title": "Quality Control Schedule (DMR p364-365)",
+        "types": [
+            {"name": "X-ray machine", "badge": "Yearly", "hemodynamics": "Seven Tests", "summary": "Output, focal spot, collimation, HVL, timer, mA and kV."},
+            {"name": "Film", "badge": "Each New Box", "hemodynamics": "Fresh Film Test", "summary": "Clear with a slight blue tint is fresh; fogged is not."},
+            {"name": "Cassettes and screens", "badge": "Periodically", "hemodynamics": "Closure | Leaks | Warping", "summary": "Film screen contact test on a regular basis."},
+            {"name": "Darkroom", "badge": "Six Monthly", "hemodynamics": "Light Leak | Coin Test", "summary": "Coin outline means the safelight is too strong."},
+            {"name": "Processing", "badge": "Daily", "hemodynamics": "Stepwedge | Clearing Test", "summary": "Replace solutions when densities differ by more than two steps."},
+        ]
+    },
+})
+
+SPOTTERS.extend([
+    {"id": "spot_r18_coin", "title": "Pale Disk on a Developed Film", "clue": "A film developed without any X-ray exposure shows a pale round outline on a gray background after lying under the darkroom lamp.", "diagnosis": "Positive coin test: the safelight is too intense and not safe.", "viva_pearl": "Darkroom tests are done every six months (DMR p364-365)."},
+    {"id": "spot_r18_blue_tint", "title": "Clear Film with a Slight Blue Tint", "clue": "An unexposed film from a new box is processed in fresh solutions and comes out clear with a slight blue tint.", "diagnosis": "Fresh film, properly stored and protected.", "viva_pearl": "A fogged film means expiry, poor storage or exposure to radiation (DMR p364)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_r18_barrier", "title": "Film Handling with and without Barrier Envelopes (DMR p368)", "table": [["With barrier", "Envelope opened in light with gloves", "Gloves off, then lights off"], ["Without barrier", "Packet opened in the dark with gloves", "Lights off, then gloves off"]]},
+    {"id": "comp_r18_reference_stepwedge", "title": "Reference versus Stepwedge Radiograph (DMR p365)", "table": [["Reference", "A new film exposed daily", "Replace solutions if densities do not match"], ["Stepwedge", "20 films exposed on day 1, one processed daily", "Replace if more than two steps apart"]]},
+])

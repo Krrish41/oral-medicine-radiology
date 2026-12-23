@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 17; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5, 6 (with DMR Chapter 23), 7 (with DMR Chapter 34).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 18; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5, 6 (with DMR Chapter 23), 7 (with DMR Chapter 34).
 """
 
 CHAPTERS = [
@@ -1283,6 +1283,21 @@ CHAPTERS = [
 | **Processing** | Restoration, enhancement, analysis, compression, synthesis | Lossless reversible, lossy not (DMR p359-360) |
 | **Subtraction** | Loss dark, gain light | Periodontal bone level (DMR p361) |
 | **Disadvantages** | Set-up cost, thick sensor, wrapper, legal doubt | (DMR p360) |"""
+            },
+            {
+                "title": "54. Radiology Chapter 18: Prescription, Quality Control and Infection Control",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Relative exposure** | Periapical 1; panoramic 1-2; occlusal 2.5; full mouth 14-17; skull 30; CT head 25-800 | Bitewings printed as 10 (DMR p363) |
+| **Dose raisers** | D-speed more than doubles; round collimation 2.5 times | (DMR p363) |
+| **X-ray machine tests** | Yearly, seven tests | Output, focal spot, collimation, HVL, timer, mA, kV (DMR p364) |
+| **Fresh film test** | Each new box | Clear, slight blue tint = fresh (DMR p364) |
+| **Coin test** | Outline seen = safelight unsafe | Darkroom tests every six months (DMR p364-365) |
+| **Stepwedge** | 20 films on day 1; one a day | Replace solutions over two steps (DMR p365) |
+| **Fixer** | Clearing test, daily | Dentist finally responsible (DMR p365) |
+| **Infection needs** | Host, pathogen, portal of entry | Same precautions for all (DMR p367) |
+| **Barrier envelopes** | Gloves off, then lights off | Without barrier: lights off first (DMR p368) |
+| **Legal** | Dentist owns; patient has access | Consent before exposure; signed refusal no protection (DMR p369) |"""
             }
         ]
     }

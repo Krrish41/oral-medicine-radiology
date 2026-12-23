@@ -15504,18 +15504,132 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 103,
-    "readingTime": "103 min read",
+    "id": "radiographic-prescription-importance-of-dental-radiographs-common-examinations-responsibilities-and-professional-goals",
+    "title": "Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals",
+    "category": "Radiology: Films and Processing",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "omr",
     "portalName": "Oral Medicine and Radiology Pro",
     "paper": "Year IV \u00b7 OMR",
     "chapter": 817,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/radiographic-prescription-importance-of-dental-radiographs-common-examinations-responsibilities-and-professional-goals",
+    "order": 817,
+    "tags": [
+      "Radiology: Films and Processing",
+      "omr",
+      "radiographic-prescription-importance-of-dental-radiographs-common-examinations-responsibilities-and-professional-goals"
+    ]
+  },
+  {
+    "id": "quality-assurance-and-quality-control-tests-x-ray-machines-fresh-film-test-screens-and-cassettes-and-darkroom-lighting-coin-test",
+    "title": "Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)",
+    "category": "Radiology: Films and Processing",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 818,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/quality-assurance-and-quality-control-tests-x-ray-machines-fresh-film-test-screens-and-cassettes-and-darkroom-lighting-coin-test",
+    "order": 818,
+    "tags": [
+      "Radiology: Films and Processing",
+      "omr",
+      "quality-assurance-and-quality-control-tests-x-ray-machines-fresh-film-test-screens-and-cassettes-and-darkroom-lighting-coin-test"
+    ]
+  },
+  {
+    "id": "quality-control-of-film-processing-reference-and-stepwedge-radiographs-clearing-test-quality-administration-and-the-radiation-dosimetry-report",
+    "title": "Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report",
+    "category": "Radiology: Films and Processing",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 819,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/quality-control-of-film-processing-reference-and-stepwedge-radiographs-clearing-test-quality-administration-and-the-radiation-dosimetry-report",
+    "order": 819,
+    "tags": [
+      "Radiology: Films and Processing",
+      "omr",
+      "quality-control-of-film-processing-reference-and-stepwedge-radiographs-clearing-test-quality-administration-and-the-radiation-dosimetry-report"
+    ]
+  },
+  {
+    "id": "infection-control-in-dental-radiography-routes-of-transmission-recommended-practices-and-checklist-before-during-and-after-exposure",
+    "title": "Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure",
+    "category": "Radiology: Films and Processing",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 820,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/infection-control-in-dental-radiography-routes-of-transmission-recommended-practices-and-checklist-before-during-and-after-exposure",
+    "order": 820,
+    "tags": [
+      "Radiology: Films and Processing",
+      "omr",
+      "infection-control-in-dental-radiography-routes-of-transmission-recommended-practices-and-checklist-before-during-and-after-exposure"
+    ]
+  },
+  {
+    "id": "film-handling-during-processing-with-and-without-barrier-envelopes",
+    "title": "Film Handling during Processing: With and Without Barrier Envelopes",
+    "category": "Radiology: Films and Processing",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 821,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/film-handling-during-processing-with-and-without-barrier-envelopes",
+    "order": 821,
+    "tags": [
+      "Radiology: Films and Processing",
+      "omr",
+      "film-handling-during-processing-with-and-without-barrier-envelopes"
+    ]
+  },
+  {
+    "id": "legal-issues-in-dental-radiography-responsibility-informed-consent-records-ownership-and-refusal",
+    "title": "Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal",
+    "category": "Radiology: Films and Processing",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 822,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/legal-issues-in-dental-radiography-responsibility-informed-consent-records-ownership-and-refusal",
+    "order": 822,
+    "tags": [
+      "Radiology: Films and Processing",
+      "omr",
+      "legal-issues-in-dental-radiography-responsibility-informed-consent-records-ownership-and-refusal"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
+    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 105,
+    "readingTime": "105 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 823,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "order": 817,
+    "order": 823,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omr",

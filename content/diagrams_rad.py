@@ -942,3 +942,133 @@ FLASHCARDS.update({
         {"q": "PPR use?", "a": "Trial file length (p360)."},
     ],
 })
+
+
+# ---------------------------------------------------------------- DMR Chapter 18
+
+def _svg_r18_exposure():
+    p = [_panel(24, 50, 560, 370, "RELATIVE EXPOSURE (PERIAPICAL FILM = 1)")]
+    rows = [("Tomography, one slice", "0.2-0.6", 14, _G), ("Periapical", "1", 26, _GREEN), ("Panoramic", "1-2", 44, _GREEN), ("Occlusal", "2.5", 64, _GREEN), ("Bitewings", "10, as printed", 110, _Y), ("Full mouth periapical", "14-17", 150, _Y), ("Skull", "30", 200, _Y), ("CT, head", "25-800", 280, _RED)]
+    for i, (n, v, w, c) in enumerate(rows):
+        y = 92 + i * 38
+        p += [_t(182, y + 14, n, _W, 11.5, "end"), f'<rect x="194" y="{y}" width="{w}" height="20" rx="4" fill="{c}"/>', _t(204 + w, y + 14, v, _W, 11.5, "start")]
+    p += [_t(304, 410, "Bars show the order, not the scale. MRI: no value given", _G)]
+    p += [_panel(600, 50, 276, 178, "WHAT CHANGES THE DOSE"), _box(616, 86, 244, 52, "D-speed instead of F-speed:|more than doubled", _RED), _box(616, 150, 244, 52, "Round instead of rectangular|collimation: 2.5 times (periapical)", _RED, 10)]
+    p += [_panel(600, 242, 276, 178, "SIX GOALS")]
+    for i, s in enumerate(["Patient protection", "Operator protection", "Patient education", "Operator competence", "Operator efficiency", "High quality radiographs"]):
+        p += [_circ(640, 281 + i * 23, 3.5, _GREEN, _GREEN), _t(654, 285 + i * 23, s, _W, 11.5, "start")]
+    return _svg(900, 440, "PRESCRIBING DENTAL RADIOGRAPHS (DMR p363-364)", p)
+
+
+def _svg_r18_coin():
+    p = [_panel(24, 50, 420, 370, "COIN TEST FOR THE SAFELIGHT")]
+    p += [_rect(184, 84, 100, 26, _RED, "#3f1220"), _t(234, 101, "Safelight", "#fca5a5"), _line(200, 112, 170, 168, _RED, True), _line(268, 112, 298, 168, _RED, True), _rect(154, 176, 160, 46, _W, "#24365e"), f'<ellipse cx="234" cy="196" rx="28" ry="12" fill="{_Y}"/>', _t(234, 242, "Coin on an unexposed film, then develop", _W, 11)]
+    p += [_rect(60, 270, 150, 84, _GREEN, "#cbd5e1", 2), _t(135, 374, "No outline: safe", "#6ee7b7", 12, "middle", 700), _rect(258, 270, 150, 84, _RED, "#64748b", 2), _circ(333, 312, 24, "#e2e8f0", "#e2e8f0"), _t(333, 374, "Coin outline: NOT safe", "#fca5a5", 12, "middle", 700), _t(234, 402, "Safelight intensity too great")]
+    p += [_panel(456, 50, 420, 236, "HOW OFTEN?")]
+    for i, (a, b, c) in enumerate([("X-ray machine", "Yearly", _V), ("Film", "Each new box", _Y), ("Cassettes, screens", "Periodically", "#60a5fa"), ("Darkroom", "Every six months", _GREEN), ("Processing", "Daily", _RED)]):
+        y = 82 + i * 39
+        p += [_box(474, y, 170, 32, a, c, 11), _arr(646, y + 16, 672, y + 16), _t(684, y + 20, b, _W, 12, "start", 700)]
+    p += [_panel(456, 298, 420, 122, "FRESH FILM TEST"), _t(666, 342, "Process an unexposed film from the new box", _W, 11.5), _t(666, 366, "Clear with a slight blue tint = fresh", "#6ee7b7", 11.5), _t(666, 390, "Fogged = expired, badly stored or exposed", "#fca5a5", 11.5)]
+    return _svg(900, 440, "QUALITY CONTROL TESTS (DMR p364-365)", p)
+
+
+def _svg_r18_step():
+    p = [_panel(24, 50, 560, 262, "STEPWEDGE FILMS")]
+    for r, (n, sh, res, c) in enumerate([("Day 1: standard", 0, "optimum contrast and density", _W), ("Later day: match", 0, "continue processing", "#6ee7b7"), ("Later day: lighter", 3, "over two steps: replace solutions", "#fca5a5")]):
+        y = 88 + r * 72
+        p.append(_t(40, y + 24, n, _W, 11.5, "start"))
+        for i in range(8):
+            v = min(245, 20 + (i + sh) * 26)
+            p.append(f'<rect x="{180 + i * 48}" y="{y}" width="48" height="36" fill="rgb({v},{v},{v})" stroke="#334155"/>')
+        p.append(_t(372, y + 54, res, c, 11.5))
+    p += [_panel(600, 50, 276, 262, "DAILY ROUTINE"), _flow(616, 84, 244, 38, ["Day 1: expose 20 films", "Process one = standard", "Each day: process one more", "Compare the densities"], 18, [_Y, _GREEN, "#60a5fa", _V])]
+    p += [_panel(24, 324, 420, 96, "OTHER DAILY CHECKS"), _t(234, 368, "Fixer: clearing test. Manual: thermometer, timer", _W, 11.5), _t(234, 392, "Automatic processor: test films", _W, 11.5)]
+    p += [_panel(456, 324, 420, 96, "QUALITY ADMINISTRATION"), _t(666, 364, "Written plan, duties, schedule, logs, revision, training", _W, 11.5), _t(666, 384, "The dentist is finally responsible", "#fde68a", 11.5), _t(666, 406, "Dosimetry report: deep, eye and shallow dose")]
+    return _svg(900, 440, "QUALITY CONTROL OF PROCESSING (DMR p365-366)", p)
+
+
+def _svg_r18_infection():
+    p = []
+    for i, (h, rows, c) in enumerate([("BEFORE EXPOSURE", ["Cover or disinfect: machine,", "chair, work area, lead apron", "Lay out film, holder, cotton rolls,", "paper towel, container", "Adjust chair and head rest", "Place lead apron", "THEN wash hands, put on gloves"], "#60a5fa"), ("DURING EXPOSURE", ["Holder: work area to mouth", "and back to work area", "Never on an uncovered counter", "", "Dry each film with a", "paper towel", "Drop it in the container"], _Y), ("AFTER EXPOSURE", ["Gloves still on:", "discard contaminated items,", "holders to contaminated area", "", "Gloves off:", "wash hands, then", "remove the lead apron"], _GREEN)]):
+        x = 24 + i * 290
+        p += [_rect(x, 50, 272, 216, c, "#101a33", 1.8), _t(x + 136, 74, h, c, 12.5, "middle", 700)]
+        p += [_t(x + 136, 104 + j * 24, s, _W, 11.5) for j, s in enumerate(rows)]
+    p += [_arr(298, 160, 312, 160), _arr(588, 160, 602, 160)]
+    p += [_panel(24, 280, 420, 140, "THREE ROUTES"), _t(234, 328, "Direct contact: saliva, blood, secretions, lesions", _W, 11.5), _t(234, 354, "Indirect contact: contaminated objects", _W, 11.5), _t(234, 380, "Airborne: spatter and aerosols", _W, 11.5)]
+    p += [_panel(456, 280, 420, 140, "ALL THREE NEEDED FOR INFECTION"), _box(470, 320, 124, 44, "Susceptible|host", _RED), _box(604, 320, 124, 44, "Enough|pathogen", _RED), _box(738, 320, 124, 44, "Portal of|entry", _RED), _t(666, 396, "Same precautions for every patient, no exceptions", "#fde68a", 11.5)]
+    return _svg(900, 440, "INFECTION CONTROL IN RADIOGRAPHY (DMR p367)", p)
+
+
+def _svg_r18_barrier():
+    p = []
+    for i, (h, st, cols) in enumerate([("WITH BARRIER ENVELOPES", ["Towel on the surface; gloves on", "Tear open envelope, film packet drops out", "GLOVES OFF, wash hands", "LIGHTS OFF, door secured", "Unwrap and process with clean hands"], [_G, "#60a5fa", _GREEN, _RED, _V]), ("WITHOUT BARRIER ENVELOPES", ["Towel on the surface; gloves on", "LIGHTS OFF, door secured", "Slide out foil and paper, film drops out", "GLOVES OFF, wash hands", "Process with clean hands"], [_G, _RED, "#60a5fa", _GREEN, _V])]):
+        x = 24 + i * 432
+        p += [_panel(x, 50, 420, 320, h), _flow(x + 60, 84, 300, 40, st, 16, cols)]
+    p += [_t(450, 396, "Gloves touch the wrapper; clean hands touch the film", _Y, 13.5, "middle", 700), _t(450, 420, "Collect processed films in a mount, cup or envelope labeled with the patient's name", "#cbd5e1", 11)]
+    return _svg(900, 440, "FILM HANDLING IN THE DARKROOM (DMR p368-369)", p)
+
+
+def _svg_r18_legal():
+    p = [_panel(24, 50, 420, 370, "FROM PRESCRIPTION TO RECORD"), _flow(94, 84, 280, 42, ["Dentist prescribes", "Gives the requisite information", "Informed consent obtained", "Exposure and processing", "Interpretation, entered in the record"], 20, ["#60a5fa", "#60a5fa", _Y, _GREEN, _V]), _t(234, 400, "Consent always comes before exposure", "#fde68a", 11.5)]
+    p += [_panel(456, 50, 420, 116, "THE RECORD MUST SHOW"), _t(666, 96, "Informed consent", _W, 11.5), _t(666, 118, "Number and type of films", _W, 11.5), _t(666, 140, "Rationale of exposure; interpretation", _W, 11.5)]
+    p += [_panel(456, 178, 420, 100, "OWNERSHIP"), _box(474, 212, 186, 48, "Property of|the DENTIST", _GREEN, 11), _box(672, 212, 186, 48, "PATIENT has|reasonable access", "#60a5fa", 11)]
+    p += [_panel(456, 290, 420, 130, "IF THE PATIENT REFUSES"), _t(666, 338, "Diagnosis and treatment are compromised", _W, 11.5), _t(666, 362, "In most cases the dentist cannot treat", "#fca5a5", 11.5), _t(666, 388, "No signed document removes liability", "#fca5a5", 12, "middle", 700)]
+    return _svg(900, 440, "LEGAL ISSUES IN DENTAL RADIOGRAPHY (DMR p369)", p)
+
+
+REGISTRY.update({
+    "rad_r18_prescription": _svg_r18_exposure,
+    "rad_r18_quality_control_tests": _svg_r18_coin,
+    "rad_r18_processing_quality_admin": _svg_r18_step,
+    "rad_r18_infection_control_exposure": _svg_r18_infection,
+    "rad_r18_film_handling_barrier": _svg_r18_barrier,
+    "rad_r18_legal_issues": _svg_r18_legal,
+})
+
+LAYMAN_ANALOGIES.update({
+    "rad_r18_prescription": {"title": "Choosing the Right Map", "analogy": "A street map shows every house but only one street; an atlas shows the whole country without the houses. Periapical films are the street map, a panoramic view is the atlas."},
+    "rad_r18_quality_control_tests": {"title": "Servicing a Car", "analogy": "Some checks are yearly, some every few months and some each morning. Miss the small ones and the journey fails even with a good engine."},
+    "rad_r18_processing_quality_admin": {"title": "The First Cup of Tea", "analogy": "Keep the first perfect cup as your standard. When today's cup is clearly weaker, it is time for fresh leaves."},
+    "rad_r18_infection_control_exposure": {"title": "Painting a Room", "analogy": "Cover the furniture before you open the paint, touch only the brush while painting, and clean your hands before you uncover anything."},
+    "rad_r18_film_handling_barrier": {"title": "A Parcel With a Muddy Wrapper", "analogy": "Use gloves to take off the muddy wrapper, let the clean gift drop out, take the gloves off, and only then pick up the gift."},
+    "rad_r18_legal_issues": {"title": "A Library Book", "analogy": "The library owns the book and the reader may read it. The dentist owns the radiograph and the patient may see it."},
+})
+
+FLASHCARDS.update({
+    "rad_r18_prescription": [
+        {"q": "Full mouth relative exposure?", "a": "14-17 (p363)."},
+        {"q": "Panoramic relative exposure?", "a": "1-2 (p363)."},
+        {"q": "Round collimation effect?", "a": "Periapical values up 2.5 times (p363)."},
+        {"q": "Occlusal view shows?", "a": "Salivary stones, jaw expansion, anomalies (p363)."},
+    ],
+    "rad_r18_quality_control_tests": [
+        {"q": "X-ray machine tests?", "a": "Yearly (p364)."},
+        {"q": "Fresh film appearance?", "a": "Clear, slight blue tint (p364)."},
+        {"q": "Coin outline seen?", "a": "Safelight not safe (p365)."},
+        {"q": "Darkroom tests?", "a": "Every six months (p365)."},
+    ],
+    "rad_r18_processing_quality_admin": [
+        {"q": "Developer test?", "a": "Reference or stepwedge radiograph (p365)."},
+        {"q": "Fixer test?", "a": "Clearing test (p365)."},
+        {"q": "Replace solutions when?", "a": "More than two steps of difference (p365)."},
+        {"q": "Final responsibility?", "a": "The dentist (p365)."},
+    ],
+    "rad_r18_infection_control_exposure": [
+        {"q": "Conditions for infection?", "a": "Host, pathogen, portal of entry (p367)."},
+        {"q": "Before gloves?", "a": "Chair, head rest, lead apron (p367)."},
+        {"q": "After exposure of a film?", "a": "Dry it, put it in the container (p367)."},
+        {"q": "Extra precautions for some patients?", "a": "No (p367)."},
+    ],
+    "rad_r18_film_handling_barrier": [
+        {"q": "Barrier: lights off when?", "a": "After gloves are off and hands washed (p368)."},
+        {"q": "No barrier: lights off when?", "a": "Before opening the packets (p368)."},
+        {"q": "Gloves and film?", "a": "Never touch (p368)."},
+        {"q": "Lead foil?", "a": "Rotated away and discarded (p368)."},
+    ],
+    "rad_r18_legal_issues": [
+        {"q": "Owner of the radiograph?", "a": "The dentist (p369)."},
+        {"q": "Patient's right?", "a": "Reasonable access (p369)."},
+        {"q": "Consent?", "a": "Before exposure (p369)."},
+        {"q": "Signed refusal?", "a": "Does not remove liability (p369)."},
+    ],
+})
