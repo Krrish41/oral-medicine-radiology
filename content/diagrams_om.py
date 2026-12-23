@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, analogies and flashcards for Part A (Oral Medicine, TOM Reference).
 Merged into the registries of diagrams_data.py. Zero textbook images, radiographs or Unicode emojis.
-Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27), 14, 15, 16 (with DMR Reference Chapter 24), 17, 18 (with DMR Reference Chapter 21) and 21 (with DMR Reference Chapter 22).
+Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27), 14, 15, 16 (with DMR Reference Chapter 24), 17, 18 (with DMR Reference Chapter 21) and 21 (with DMR Reference Chapter 22), 19.
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -6156,4 +6156,477 @@ FLASHCARDS.update({
     "om_m21_mobility_occlusal": [{"q": "What is pathologic mobility?", "a": "Mobility beyond the physiologic range (TOM p585)."}, {"q": "First change in trauma from occlusion?", "a": "Resorption of the cortical layer of bone (TOM p585)."}, {"q": "Name two bone diseases causing mobility.", "a": "Osteomyelitis and jaw tumor (TOM p585)."}, {"q": "Clinical signs of occlusal trauma?", "a": "Mobility, wear facets and unusual response to percussion (DMR p446)."}, {"q": "What root changes occur?", "a": "Hypercementosis and root fracture (DMR p446)."}],
     "om_m21_radiographic_assessment": [{"q": "Define bone loss.", "a": "Difference between the present septal bone height and the assumed normal height for that patient (TOM p586)."}, {"q": "Recommended kilovoltage?", "a": "80 kVp or more (DMR p436)."}, {"q": "What does digital subtraction detect?", "a": "Small bone loss between films taken at different times (DMR p436)."}, {"q": "What cannot be seen at all?", "a": "Soft tissue to hard tissue relationship (TOM p586; DMR p436)."}, {"q": "Angle between crest and lamina dura?", "a": "Sharp (TOM p586; DMR p437)."}],
     "om_m21_bone_loss_patterns": [{"q": "Earliest radiographic sign of periodontitis?", "a": "Localized erosion or blunting of the alveolar crest (TOM p586; DMR p439)."}, {"q": "Commonest bony deformity?", "a": "Interproximal crater (TOM p587)."}, {"q": "What is a hemiseptum?", "a": "The part of the interdental septum left on the adjacent tooth, a one wall defect (TOM p587; DMR p444)."}, {"q": "Sign of maxillary molar furcation loss?", "a": "Triangular radiolucency (TOM p588; DMR p443)."}, {"q": "What is an unfavorable crown to root ratio?", "a": "Length out of the bone exceeds the root length in bone (DMR p447)."}],
+})
+
+
+# ---------------------------------------------------------------- TOM Chapter 19 (diseases of tongue)
+
+_TNG = "#e58aa0"
+
+
+def _tng(cx, cy, s=1.0, fill=_TNG, v=True, mid=True, over=""):
+    """Dorsal view of the tongue, base above and tip below, about 120 units tall at s=1."""
+    q = lambda x, y: f"{cx + x * s:.0f} {cy + y * s:.0f}"
+    r = _path(f"M{q(-34, -56)} Q{q(-60, -40)} {q(-50, 0)} Q{q(-44, 58)} {q(0, 60)} Q{q(44, 58)} {q(50, 0)} Q{q(60, -40)} {q(34, -56)} Q{q(0, -66)} {q(-34, -56)} Z", "#881337", 1.5, fill)
+    if v:
+        r += "".join(_oval(round(cx + x * s), round(cy + y * s), 3.6 * s, 3 * s, "#be185d", "#fbcfe8", 0.8) for x, y in ((-38, -18), (-28, -24), (-18, -30), (-8, -35), (8, -35), (18, -30), (28, -24), (38, -18)))
+        r += _oval(cx, round(cy - 42 * s), 2.5 * s, 2 * s, "#4c0519", "none", 0)
+    if mid:
+        r += _path(f"M{q(0, -26)} L{q(0, 46)}", "#9f1239", 1.2)
+    return r + over
+
+
+def _pat(cx, cy, pts, col="#dc2626", stroke="none", sw=0):
+    """Closed smooth patch through relative points."""
+    n = len(pts)
+    m = [((pts[i][0] + pts[(i + 1) % n][0]) / 2, (pts[i][1] + pts[(i + 1) % n][1]) / 2) for i in range(n)]
+    d = f"M{cx + m[-1][0]:.0f} {cy + m[-1][1]:.0f} " + " ".join(f"Q{cx + pts[i][0]} {cy + pts[i][1]} {cx + m[i][0]:.0f} {cy + m[i][1]:.0f}" for i in range(n))
+    return _path(d + " Z", stroke, sw, col)
+
+
+def _mouth19(cx, cy, tongue, w=62):
+    """Front view of an open mouth with a tongue drawing inside."""
+    return _oval(cx, cy, w, 48, "#3b0a18", "#e58aa5", 7) + "".join(f'<rect x="{cx - 33 + i * 11}" y="{cy - 43}" width="10" height="13" rx="3" fill="#f8fafc"/>' for i in range(6)) + tongue
+
+
+def _sag19(cx, cy, over="", tongue=_TNG):
+    """Midline section, facing left: palate above, tongue, mandible, pharynx on the right."""
+    r = _path(f"M{cx - 74} {cy - 30} Q{cx - 50} {cy - 56} {cx + 10} {cy - 54} L{cx + 40} {cy - 46} Q{cx + 52} {cy - 38} {cx + 48} {cy - 22}", "#fbcfe8", 6)
+    r += _path(f"M{cx - 62} {cy + 14} Q{cx - 60} {cy - 24} {cx - 20} {cy - 32} Q{cx + 30} {cy - 34} {cx + 40} {cy + 2} Q{cx + 42} {cy + 26} {cx + 20} {cy + 32} L{cx - 40} {cy + 30} Z", "#881337", 1.5, tongue)
+    r += _oval(cx - 62, cy + 34, 10, 15, "#64748b", "#cbd5e1", 1.2) + _path(f"M{cx + 70} {cy - 60} L{cx + 70} {cy + 62}", "#fbcfe8", 4)
+    return r + _oval(cx + 18, cy + 44, 8, 5, "#94a3b8", "#cbd5e1", 1) + over
+
+
+def _svg_m19_develop():
+    def emb(cx, cy):
+        r = _oval(cx - 26, cy - 8, 27, 34, "#f9a8d4", "#881337", 1.2) + _oval(cx + 26, cy - 8, 27, 34, "#f9a8d4", "#881337", 1.2)
+        r += _oval(cx, cy + 14, 13, 11, "#f472b6", "#881337", 1.2) + _oval(cx, cy + 46, 30, 15, "#c084fc", "#4c1d95", 1.2) + _oval(cx, cy + 28, 3, 3, "#0b1329", "none", 0)
+        return r + _t(cx - 28, cy - 12, "lateral", _INK, 9) + _t(cx + 28, cy - 12, "lateral", _INK, 9) + _t(cx, cy + 17, "TI", _INK, 9) + _t(cx, cy + 50, "copula", _INK, 9)
+
+    def dor(cx, cy):
+        o = _path(f"M{cx - 40} {cy - 24} L{cx} {cy - 44} L{cx + 40} {cy - 24}", "#fde047", 2)
+        o += "".join(_oval(cx + x, cy + y, 3, 3, "#dc2626", "none", 0) for x, y in ((-20, 10), (-28, 28), (-10, 40), (12, 38), (26, 26), (20, 6), (-14, 24), (14, 20)))
+        for k in (-1, 1):
+            o += "".join(_path(f"M{cx + k * 50} {cy - 14 + 6 * i} L{cx + k * 42} {cy - 14 + 6 * i}", "#881337", 1.6) for i in range(4))
+        return _tng(cx, cy, 1, over=o)
+
+    def pap(cx, cy):
+        b = _path(f"M{cx - 120} {cy + 40} H{cx + 120}", "#fbcfe8", 3)
+        b += "".join(_path(f"M{cx - 112 + i * 13} {cy + 40} L{cx - 106 + i * 13} {cy + 6} L{cx - 100 + i * 13} {cy + 40} Z", "#cbd5e1", 1, "#f8fafc") for i in range(3))
+        b += _path(f"M{cx - 52} {cy + 40} L{cx - 50} {cy + 22} Q{cx - 64} {cy + 2} {cx - 42} {cy} Q{cx - 20} {cy + 2} {cx - 34} {cy + 22} L{cx - 32} {cy + 40} Z", "#7f1d1d", 1, "#ef4444")
+        b += _path(f"M{cx - 6} {cy + 6} V{cy + 40} H{cx + 6} V{cy + 12} H{cx + 48} V{cy + 40} H{cx + 60} V{cy + 6}", "#fbcfe8", 2, "#e58aa0") + _dots([(cx + 9, cy + 26), (cx + 45, cy + 26), (cx + 9, cy + 34), (cx + 45, cy + 34)], 2.6, "#fde047")
+        b += "".join(_path(f"M{cx + 76 + i * 14} {cy + 40} V{cy + 12} Q{cx + 81 + i * 14} {cy + 4} {cx + 86 + i * 14} {cy + 12} V{cy + 40}", "#881337", 1, "#f472b6") for i in range(3))
+        return b + _t(cx - 94, cy + 56, "filiform") + _t(cx - 42, cy + 56, "fungiform") + _t(cx + 27, cy + 56, "vallate") + _t(cx + 94, cy + 56, "foliate")
+    return _m12("DEVELOPMENT AND SURFACE OF THE TONGUE (TOM p525-526)",
+                [("SWELLINGS OF THE FLOOR", emb, ["Lateral swellings and tuberculum impar (TI): anterior two-thirds; copula: posterior third"]), ("DORSUM", dor, ["Yellow V: sulcus terminalis, foramen cecum at its apex; vallate row in front"]), ("PAPILLAE", pap, ["Yellow dots: taste buds on the sides of the vallate papillae"])],
+                [("Vallate: 8 to 12, 1-3 mm", "#f472b6"), ("Fungiform: 100/cm2 at tip", "#ef4444"), ("Filiform: 500/cm2, smallest", "#e2e8f0"), ("Foliate: lateral margin", "#c084fc")],
+                [("4th week: lateral lingual swellings; 5th to 7th week: occipital myotomes bring the muscle", _YEL)])
+
+
+def _svg_m19_muscles():
+    p = _open14(470, "MUSCLES, NERVES AND LYMPH NODES OF THE TONGUE (TOM p526-527)")
+    p.append(_panel(24, 50, 440, 400, "EXTRINSIC MUSCLES, SIDE VIEW"))
+    p.append(_path("M96 230 Q90 150 190 140 Q320 130 336 210 Q340 260 300 280 L150 290 Z", "#881337", 1.5, _TNG))
+    p.append(_path("M70 260 Q60 330 110 340 L140 336 Q112 300 108 262 Z", "#cbd5e1", 1.5, "#64748b") + _path("M250 352 Q290 340 322 352 L318 364 Q288 356 254 364 Z", "#cbd5e1", 1.5, "#94a3b8"))
+    p.append(_path("M390 110 L352 176", "#e2e8f0", 6) + _path("M300 98 Q360 92 392 104", "#fbcfe8", 6))
+    p.append("".join(_path(f"M116 296 Q{x - 30} {y + 30} {x} {y}", "#7dd3fc", 2.2) for x, y in ((112, 220), (150, 176), (200, 160), (250, 164), (292, 196), (304, 240))))
+    p.append("".join(_path(f"M{x} 350 L{x - 8} 236", "#fbbf24", 2.6) for x in (268, 282, 296, 310)))
+    p.append(_path("M354 174 Q318 214 210 224", "#a7f3d0", 4) + _path("M334 100 Q338 150 312 178", "#f9a8d4", 4))
+    p.append(_t(110, 366, "Genioglossus", "#7dd3fc", 11) + _t(110, 382, "forward, flattens", "#7dd3fc", 9.5) + _t(290, 384, "Hyoglossus: depresses", "#fbbf24", 11))
+    p.append(_t(408, 160, "Styloglossus", "#a7f3d0", 11) + _t(408, 175, "up and back", "#a7f3d0", 9.5) + _t(262, 90, "Palatoglossus", "#f9a8d4", 11))
+    p.append(_wrap(244, 412, [("Intrinsic: superior longitudinal (concave), inferior longitudinal (convex), transverse (narrow, long), vertical (broad, flat)", "#e2e8f0")], 74, 10.5, 16))
+    p.append(_panel(474, 50, 402, 400, "NERVES AND NODES"))
+    p.append(_tng(675, 210, 1.9))
+    p.append(_path("M590 176 L675 130 L760 176", "#fde047", 2.5, dash="6,4"))
+    p.append(_t(675, 122, "IX: sensation and taste", "#0b1329", 10, weight="700") + _t(675, 226, "Lingual (V3): sensation", "#0b1329", 10, weight="700") + _t(675, 244, "Chorda tympani (VII): taste", "#0b1329", 10, weight="700"))
+    p.append(_arr(676, 326, 676, 346) + _t(676, 362, "Tip: submental, both sides", _YEL, 10.5) + _arr(764, 236, 790, 236) + _t(832, 232, "Submandibular", _YEL, 10) + _t(832, 246, "same side", _YEL, 10))
+    p.append(_arr(764, 130, 790, 120) + _t(832, 112, "Jugulo-", _YEL, 10) + _t(832, 126, "omohyoid,", _YEL, 10) + _t(832, 140, "both sides", _YEL, 10))
+    p.append(_wrap(675, 392, [("Motor: XII to all except palatoglossus (pharyngeal plexus)", _GRN), ("Most posterior part: vagus, internal laryngeal nerve", _WHT)], 62, 10.5, 16) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m19_functions():
+    def taste(cx, cy):
+        o = _glow(cx, cy + 46, 20, 11, "#fde047", 0.85) + _glow(cx - 40, cy + 8, 8, 24, "#4ade80", 0.85) + _glow(cx + 40, cy + 8, 8, 24, "#4ade80", 0.85) + _glow(cx, cy - 50, 26, 9, "#a78bfa", 0.9)
+        return _tng(cx, cy, 1, over=o) + _t(cx, cy + 50, "sweet", _INK, 9) + _t(cx - 72, cy + 10, "sour", "#4ade80") + _t(cx + 72, cy + 10, "sour", "#4ade80") + _t(cx, cy - 47, "bitter", _INK, 9)
+
+    def quad(cx, cy):
+        o = _path(f"M{cx} {cy - 58} V{cy + 58} M{cx - 46} {cy - 14} L{cx} {cy - 40} L{cx + 46} {cy - 14}", "#fde047", 2, dash="5,3")
+        return _tng(cx, cy, 1, mid=False, over=o) + _t(cx - 22, cy + 16, "V, VII", _INK) + _t(cx + 22, cy + 16, "V, VII", _INK) + _t(cx - 20, cy - 46, "IX", _INK) + _t(cx + 20, cy - 46, "IX", _INK)
+
+    def swal(cx, cy):
+        return _sag19(cx, cy, _oval(cx + 34, cy - 28, 13, 8, "#fbbf24", "#92400e", 1) + _arr(cx - 6, cy - 42, cx + 22, cy - 38, "#ffffff") + _arr(cx + 52, cy - 14, cx + 56, cy + 34, "#ffffff"))
+    return _m12("FUNCTIONS AND TASTE TESTING (TOM p527-528)",
+                [("TASTE MAP", taste, ["Salty is widespread, greatest at the tip"]), ("FOUR TEST QUADRANTS", quad, ["Pipette drops; tongue held out; rinse between tastes"]), ("DEGLUTITION", swal, ["Back of the tongue rises; negative pressure sucks the bolus into the pharynx"])],
+                [("Cineradiography: motion", "#38bdf8"), ("CT: deep base lesion", "#a78bfa"), ("Ultrasound: cyst, flow", "#10b981"), ("Isotope: thyroid tissue", "#f59e0b")],
+                [("Speech, mastication, deglutition, digestion (lipase), taste, barrier, jaw shape, hygiene, sucking, defense", _WHT)])
+
+
+def _svg_m19_class():
+    g = [("CONGENITAL", "Aglossia, macroglossia, ankyloglossia, cleft, lingual thyroid, varices", "#38bdf8"), ("LOCAL", "Fissured, median rhomboid, geographic, hairy, crenated, foliate papillitis", "#f472b6"),
+         ("DEPAPILLATION: LOCAL", "Eosinophilic granuloma, trauma, allergy, arteritis, candidiasis", "#fb923c"), ("DEPAPILLATION: SYSTEMIC", "Anemias, niacin, folate, diabetes, syphilis, zoster, tuberculosis", "#f59e0b"),
+         ("NEUROLOGICAL", "Glossodynia, dyskinesia, paralysis, oropharyngeal dysphagia", "#a78bfa"), ("CYST", "Anterior median, epidermoid, dermoid, gastric mucosal, thyroglossal", "#22d3ee"),
+         ("BENIGN TUMOR", "Fibroma, granular cell tumor, leiomyoma, rhabdomyoma, glomus", "#10b981"), ("PREMALIGNANT", "Leukoplakia, lichen planus, OSMF", "#eab308"),
+         ("MALIGNANT", "Squamous cell carcinoma, lymphoma, melanoma, sarcoma, metastatic", "#ef4444"), ("MISCELLANEOUS", "Pigmentation, phlebectasia", "#94a3b8")]
+    p = _open14(470, "CLASSIFICATION OF TONGUE DISORDERS (TABLE 19.3, TOM p530)")
+    p.append(_tng(450, 236, 1.5))
+    for i, (h, c, col) in enumerate(g):
+        k, r = i % 2, i // 2
+        x, y = (24, 54 + r * 80) if k == 0 else (556, 54 + r * 80)
+        p.append(_line(344 if k == 0 else 556, y + 34, 384 if k == 0 else 516, 210 + r * 14, col))
+        p.append(f'<rect x="{x}" y="{y}" width="320" height="70" rx="8" fill="{_PANEL}" stroke="{col}" stroke-width="1.5"/>' + _t(x + 160, y + 22, f"{i + 1}. {h}", col, 12, weight="700") + _wrap(x + 160, y + 42, [c], 54, 10.5, 15))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m19_macro():
+    def m(w, h, wid, note=""):
+        def f(cx, cy):
+            t = _pat(cx, cy + 14, [(-w, -h), (0, -h - 4), (w, -h), (w + 3, 4), (w * 0.6, h), (0, h + 6), (-w * 0.6, h), (-w - 3, 4)], _TNG, "#881337", 1.5)
+            if note == "cren":
+                t += "".join(_path(f"M{cx + k * (w + 3)} {cy - 2 + 11 * i} q{-k * 8} 5 0 10", "#881337", 2, "#3b0a18") for k in (-1, 1) for i in range(3))
+            return _mouth19(cx, cy, t, wid)
+        return f
+    return _m12("TONGUE SIZE: MICROGLOSSIA AND MACROGLOSSIA (TOM p528-530)",
+                [("MICROGLOSSIA", m(14, 12, 60), ["Small rudimentary tongue; narrow mandible"]), ("TRUE", m(46, 34, 62, "cren"), ["Increased bulk; crenated border"]), ("RELATIVE", m(28, 26, 38), ["Normal tongue, small oral cavity"]), ("APPARENT", m(44, 12, 62), ["Poor muscle control, no added bulk"])],
+                [("Hemangioma, lymphangioma", "#ef4444"), ("Down syndrome, cretinism", "#38bdf8"), ("Amyloidosis, myxedema", "#f59e0b"), ("Beckwith's syndrome", "#a78bfa")],
+                [("Airway obstruction, speech, dysphagia, cosmetics: partial glossectomy", _GRN), ("Most prominent in infants; may improve as the hyoid descends", _YEL)])
+
+
+def _svg_m19_ankylo():
+    def tie(cx, cy):
+        t = _pat(cx, cy - 4, [(-30, -22), (-14, -26), (0, -10), (14, -26), (30, -22), (32, 10), (14, 26), (-14, 26), (-32, 10)], "#f0a3b3", "#881337", 1.5)
+        return _mouth19(cx, cy, t + _path(f"M{cx - 4} {cy - 12} L{cx - 9} {cy + 38} H{cx + 9} L{cx + 4} {cy - 12} Z", "#881337", 1, "#fecdd3"))
+
+    def cleft(cx, cy):
+        return _tng(cx, cy, 1, mid=False, over=_path(f"M{cx} {cy - 22} L{cx - 7} {cy + 66} H{cx + 7} Z", "#4c0519", 1.5, "#101a33"))
+
+    def sup(cx, cy):
+        return _sag19(cx, cy, _pat(cx - 24, cy - 40, [(-16, -8), (16, -10), (18, 10), (-14, 14)], "#fda4af", "#881337", 1.5)) + _arr(cx - 24, cy - 2, cx - 24, cy - 26)
+    return _m12("TONGUE-TIE, CLEFT TONGUE AND ANKYLOGLOSSUM SUPERIUS (TOM p530-532)",
+                [("ANKYLOGLOSSIA", tie, ["Short or anterior frenum; V-shaped notch at the tip"]), ("CLEFT (BIFID) TONGUE", cleft, ["Lateral lingual swellings failed to merge; keep it clean"]), ("ANKYLOGLOSSUM SUPERIUS", sup, ["Tongue joined to the hard palate; limb malformation; separate surgically"])],
+                [("Lisping: t, d, n, l", "#38bdf8"), ("Midline diastema", "#f472b6"), ("Feeding problems", "#f59e0b"), ("Orofacial digital syndrome", "#a78bfa")],
+                [("Frenectomy: complete fusion, feeding problem, poor speech at 2-4 years, recurrence after snipping", _GRN), ("Newborn: injudicious cutting risks hemorrhage and asphyxia", _RED)])
+
+
+def _svg_m19_thyroid():
+    p = _open14(450, "THYROID DESCENT: LINGUAL THYROID AND THYROGLOSSAL CYST (TOM p532-533)")
+    p.append(_panel(24, 50, 420, 380, "PATH OF THE THYROID, MIDLINE SECTION"))
+    p.append(_path("M70 200 Q80 124 180 116 Q290 110 306 190 Q310 236 270 250 L110 246 Z", "#881337", 1.5, _TNG) + _path("M344 90 V400", "#fbcfe8", 5) + _path("M60 250 Q56 288 96 292 L104 252 Z", "#cbd5e1", 1.2, "#64748b"))
+    p.append(_oval(236, 284, 16, 9, "#94a3b8", "#e2e8f0") + _t(196, 288, "hyoid", "#e2e8f0", 10))
+    p.append(_path("M288 146 Q262 200 254 270 Q250 310 262 356", "#fde047", 2.5, dash="6,4") + _oval(288, 146, 4, 4, "#0b1329", "#fde047", 1.5))
+    p.append(_oval(292, 160, 19, 14, "#dc2626", "#fecaca", 1.5) + _oval(256, 318, 17, 14, "#facc15", "#fef9c3", 1.5) + _oval(256, 366, 14, 9, "#b91c1c", "#fecaca", 1.2) + _oval(276, 366, 14, 9, "#b91c1c", "#fecaca", 1.2))
+    p.append(_t(226, 164, "lingual thyroid", "#0b1329", 10.5, weight="700") + _t(188, 322, "thyroglossal cyst", "#facc15", 10.5) + _t(190, 370, "normal thyroid", "#fca5a5", 10.5) + _t(262, 104, "foramen cecum", "#fde047", 10) + _line(276, 108, 287, 142, "#fde047") + _t(234, 412, "Dotted line: thyroglossal tract", "#fde047", 10.5))
+    p.append(_panel(454, 50, 206, 380, "LINGUAL THYROID") + _panel(670, 50, 206, 380, "THYROGLOSSAL CYST"))
+    p.append(_wrap(557, 100, [("Females 7:1; peak 2nd decade", "#f9a8d4"), "Dysphagia, dysphonia, dyspnea, bleeding", "Smooth thin mucosa, prominent vessels", ("131I and 99Tc scintigraphy", "#7dd3fc"), ("CT without contrast", "#7dd3fc"), ("Thyroxin 6 months", _GRN), ("Then excision or radioiodine", _GRN), ("No neck gland: reimplant", _RED)], 30, 10.5, 15, 14))
+    p.append(_wrap(773, 100, [("Young; no sex predilection", "#f9a8d4"), "Midline, near the hyoid", "Firm, compressible; fistula may form", ("Aspirate: yellow fluid", "#fde047"), ("Columnar, respiratory or squamous lining", "#7dd3fc"), ("Excision or enucleation", _GRN)], 30, 10.5, 15, 14) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m19_minor():
+    def var(cx, cy):
+        t = _pat(cx, cy - 2, [(-32, -28), (0, -36), (32, -28), (34, 10), (16, 30), (-16, 30), (-34, 10)], "#f0a3b3", "#881337", 1.5) + _path(f"M{cx} {cy - 10} V{cy + 34}", "#fecdd3", 4)
+        return _mouth19(cx, cy, t + "".join(_oval(cx + x, cy + y, 4, 3.4, "#6d28d9", "none", 0) for x, y in ((-20, -10), (-16, -2), (-22, 6), (-14, 10), (20, -8), (15, 0), (22, 8), (14, 14), (-24, -18), (24, -16))))
+
+    def curl(cx, cy):
+        return _mouth19(cx, cy, _path(f"M{cx - 26} {cy - 14} Q{cx - 30} {cy + 30} {cx} {cy + 32} Q{cx + 30} {cy + 30} {cx + 26} {cy - 14} Q{cx + 8} {cy - 18} {cx + 12} {cy + 4} Q{cx} {cy + 16} {cx - 12} {cy + 4} Q{cx - 8} {cy - 18} {cx - 26} {cy - 14} Z", "#881337", 1.5, _TNG))
+
+    def thr(cx, cy):
+        r = _path(f"M{cx + 60} {cy - 40} Q{cx} {cy - 60} {cx - 24} {cy - 34}", "#fbcfe8", 6) + _tooth(cx - 26, cy - 22, 30, up=True, s=0.9) + _tooth(cx - 26, cy + 26, 30, s=0.9)
+        return r + _path(f"M{cx + 62} {cy + 22} Q{cx + 40} {cy - 24} {cx} {cy - 6} L{cx - 50} {cy - 3} Q{cx - 58} {cy + 3} {cx - 48} {cy + 8} L{cx - 4} {cy + 16} Q{cx + 30} {cy + 34} {cx + 62} {cy + 22} Z", "#881337", 1.5, _TNG) + _arr(cx + 10, cy + 4, cx - 34, cy + 3, "#ffffff")
+
+    def cyst(cx, cy):
+        return _tng(cx, cy, 1, over=_oval(cx, cy + 26, 15, 13, "#fde68a", "#92400e", 1.5) + _oval(cx - 26, cy - 50, 8, 5, "#fbcfe8", "none", 0) + _oval(cx + 26, cy - 50, 8, 5, "#fbcfe8", "none", 0) + _oval(cx, cy - 53, 8, 4, "#fbcfe8", "none", 0))
+    return _m12("MINOR DEVELOPMENTAL VARIATIONS (TOM p532-533)",
+                [("LINGUAL VARICES", var, ["Purple shot-like clusters on the ventral surface"]), ("CURLED TONGUE", curl, ["65 percent of Caucasians; autosomal dominant"]), ("TONGUE THRUST", thr, ["Between the anterior teeth; open bite"]), ("CYST AND LYMPHOID", cyst, ["Yellow: midline lingual cyst; pale: lingual tonsil"])],
+                [("Trefoil: clover leaf", "#38bdf8"), ("Gorlin sign: nose to pharynx", "#f472b6"), ("No link with leg varices", "#a78bfa"), ("Lingual cyst: excise", "#10b981")],
+                [("Lingual cyst: epithelium trapped as the lateral lingual processes fuse", _YEL)])
+
+
+def _svg_m19_fissured():
+    L = lambda cx, cy, *segs: "".join(_path(f"M{cx + a} {cy + b} L{cx + c} {cy + d}", "#4c0519", 2.4) for a, b, c, d in segs)
+    side = [(k * 4, y, k * 34, y - 8) for y in (-8, 6, 20, 34) for k in (-1, 1)]
+    ART = [("PLICATION", lambda x, y: _tng(x, y, 0.9, mid=False, over="".join(_path(f"M{x - 30} {y - 8 + 13 * i} q8 -8 15 0 t15 0 t15 0 t15 0", "#4c0519", 2) for i in range(4)))),
+           ("CENTRAL LONGITUDINAL", lambda x, y: _tng(x, y, 0.9, mid=False, over=L(x, y, (0, -18, 0, 44)))),
+           ("DOUBLE", lambda x, y: _tng(x, y, 0.9, mid=False, over=L(x, y, (-11, -14, -9, 42), (11, -14, 9, 42)))),
+           ("TRANSVERSE FROM CENTER", lambda x, y: _tng(x, y, 0.9, mid=False, over=L(x, y, (0, -18, 0, 44), *[(0, b, c, d) for a, b, c, d in side]))),
+           ("TRANSVERSE + CENTRAL", lambda x, y: _tng(x, y, 0.9, mid=False, over=L(x, y, (0, -18, 0, 44), *[(k * 12, yy, k * 36, yy) for yy in (-6, 8, 22) for k in (-1, 1)]))),
+           ("LATERAL LONGITUDINAL", lambda x, y: _tng(x, y, 0.9, mid=False, over=L(x, y, (-32, -8, -28, 26), (-20, -12, -18, 34), (32, -8, 28, 26), (20, -12, 18, 34))))]
+    p = _open14(480, "SIX PATTERNS OF FISSURED TONGUE (TOM p534)")
+    for i, (h, f) in enumerate(ART):
+        x, y = 24 + (i % 3) * 287, 50 + (i // 3) * 158
+        p.append(_panel(x, y, 278, 150, f"{i + 1}. {h}") + f(x + 139, y + 88))
+    _strip(p, 374, [("Scrotal, plicated, lingua dissecta", "#38bdf8"), ("Foliaceus, cribriform, plicated", "#f472b6"), ("Deepens with age", "#f59e0b"), ("Brush out the debris", "#10b981")])
+    p.append(_t(450, 440, "Melkersson-Rosenthal syndrome: cheilitis granulomatosa, facial paralysis, fissured tongue, painless facial edema", _YEL, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m19_rhomboid():
+    dia = lambda x, y, c="#b91c1c": _path(f"M{x} {y - 30} L{x + 17} {y - 10} L{x} {y + 14} L{x - 17} {y - 10} Z", "#7f1d1d", 1.5, c)
+
+    def dev(cx, cy):
+        return _oval(cx - 27, cy, 27, 46, "#f9a8d4", "#881337", 1.2) + _oval(cx + 27, cy, 27, 46, "#f9a8d4", "#881337", 1.2) + _oval(cx, cy - 6, 12, 17, "#b91c1c", "#fecaca", 1.2) + _t(cx - 32, cy + 24, "half", _INK) + _t(cx + 32, cy + 24, "half", _INK) + _t(cx, cy - 3, "TI", "#fff")
+
+    def les(cx, cy):
+        return _tng(cx, cy, 1, over=dia(cx, cy))
+
+    def kiss(cx, cy):
+        return _sag19(cx, cy, _path(f"M{cx + 6} {cy - 35} Q{cx + 20} {cy - 38} {cx + 30} {cy - 26}", "#b91c1c", 7) + _path(f"M{cx + 8} {cy - 50} L{cx + 38} {cy - 44}", "#b91c1c", 6) + _arr(cx - 14, cy - 12, cx + 10, cy - 28))
+
+    def his(cx, cy):
+        s = f'<rect x="{cx - 86}" y="{cy - 40}" width="172" height="98" fill="#5b3a4a"/><rect x="{cx - 86}" y="{cy - 48}" width="172" height="14" fill="#fecdd3"/>'
+        s += _path(f"M{cx - 86} {cy - 34} H{cx + 86} V{cy - 4} L{cx + 70} {cy + 34} L{cx + 56} {cy - 2} L{cx + 40} {cy + 12} L{cx + 30} {cy + 42} L{cx + 16} {cy - 2} L{cx - 2} {cy + 24} L{cx - 14} {cy + 44} L{cx - 26} {cy + 18} L{cx - 36} {cy - 2} L{cx - 54} {cy + 38} L{cx - 70} {cy - 2} L{cx - 86} {cy + 18} Z", "#9d174d", 1.2, "#f472b6")
+        return s + _t(cx, cy - 38, "parakeratin", _INK, 9)
+    return _m12("MEDIAN RHOMBOID GLOSSITIS (TOM p535)",
+                [("ORIGIN", dev, ["Tuberculum impar trapped between the halves"]), ("LESION", les, ["Red bald rhomboid before the foramen cecum"]), ("KISSING LESION", kiss, ["Erythema of the soft palate at contact"]), ("BIOPSY", his, ["No papillae; long branching rete pegs"])],
+                [("Males 3:1", "#38bdf8"), ("15 to 84 years", "#a78bfa"), ("Candida albicans", "#f59e0b"), ("Commoner in diabetes", "#ef4444")],
+                [("Antifungal if Candida is found; cryosurgery or excisional biopsy only in long-standing cases", _GRN)])
+
+
+def _svg_m19_geographic():
+    P1 = [[(-14, -16), (4, -20), (8, -4), (-4, 6), (-18, 0)], [(-10, -8), (10, -12), (14, 4), (0, 12), (-12, 6)]]
+
+    def isl(cx, cy, k, f=1.0):
+        pts = [(round(a * f), round(b * f)) for a, b in P1[k]]
+        dots = "".join(_oval(cx + a, cy + b, 1.8, 1.8, "#7f1d1d", "none", 0) for a, b in ((-6, -6), (2, 0), (-3, 4), (4, -8)))
+        return _pat(cx, cy, pts, "#ef4444", "#fef9c3", 3.5) + dots
+
+    def v1(cx, cy):
+        return _tng(cx, cy, 1, over=isl(cx - 18, cy + 4, 0) + isl(cx + 22, cy + 28, 1))
+
+    def v2(cx, cy):
+        return _tng(cx, cy, 1, over=isl(cx + 26, cy - 2, 0) + isl(cx - 20, cy + 32, 1) + isl(cx - 34, cy - 4, 1, 0.7))
+
+    def sec(cx, cy):
+        s = f'<rect x="{cx - 86}" y="{cy + 14}" width="172" height="40" fill="#5b3a4a"/>' + _path(f"M{cx - 86} {cy + 16} V{cy - 10} H{cx - 40} Q{cx - 30} {cy + 2} {cx} {cy + 2} Q{cx + 30} {cy + 2} {cx + 40} {cy - 10} H{cx + 86} V{cy + 16} Z", "#9d174d", 1, "#f472b6")
+        s += "".join(_path(f"M{cx + x - 5} {cy - 10} L{cx + x} {cy - 40} L{cx + x + 5} {cy - 10} Z", "#cbd5e1", 1, "#f8fafc") for x in (-78, -64, -50, 50, 64, 78))
+        return s + _oval(cx, cy + 6, 12, 4, "#fde047", "#a16207", 1) + _t(cx, cy - 14, "bald area", _RED) + _t(cx, cy + 34, "Monro's abscess", "#fde047")
+    return _m12("GEOGRAPHIC TONGUE: SAME PATIENT, TWO VISITS (TOM p536-537)",
+                [("FIRST VISIT", v1, ["Red bald areas with a raised whitish-yellow rim"]), ("LATER VISIT", v2, ["Old areas have healed; new ones appear: migration"]), ("SECTION", sec, ["Filiform papillae lost in the center; fungiform stay as red dots"])],
+                [("I: tongue only", "#38bdf8"), ("II: tongue + mouth", "#a78bfa"), ("III: fixed, abortive", "#f59e0b"), ("IV: mouth, no tongue", "#f472b6")],
+                [("Asthma, eczema, hay fever; burning with spicy or citrus food; females", _WHT), ("Reassure; topical lidocaine, dyclonine or diphenhydramine; topical steroid; zinc", _GRN)])
+
+
+def _svg_m19_hairy():
+    def fil(cx, cy, h, col, top):
+        return "".join(_path(f"M{cx - 60 + i * 24} {cy + 40} L{cx - 57 + i * 24} {cy + 40 - h} Q{cx - 51 + i * 24} {cy + 34 - h} {cx - 45 + i * 24} {cy + 40 - h} L{cx - 42 + i * 24} {cy + 40} Z", "#cbd5e1", 1, col) for i in range(5)) + _path(f"M{cx - 76} {cy + 42} H{cx + 76}", "#f472b6", 7) + top
+
+    def nor(cx, cy):
+        return fil(cx, cy, 24, "#f8fafc", "")
+
+    def lon(cx, cy):
+        d = [(cx - 63 + 24 * i, cy + y) for i in range(6) for y in (-30, -12, 8, 24)]
+        return fil(cx, cy, 82, "#a16207", _dots(d, 2.6, "#22c55e") + _dots([(a + 3, b + 8) for a, b in d[::3]], 2.4, "#1c1917"))
+
+    def dor(cx, cy):
+        h = "".join(_path(f"M{cx + x} {cy + y} q3 6 1 11", "#1c1917", 1.8) for x in range(-32, 33, 7) for y in (-24, -13, -2, 9))
+        return _tng(cx, cy, 1, mid=False, over=_glow(cx, cy - 6, 38, 24, "#78350f", 0.75) + h)
+    return _m12("HAIRY TONGUE (TOM p537-538)",
+                [("NORMAL FILIFORM", nor, ["Short cones, regular shedding"]), ("HAIRY TONGUE", lon, ["Up to 2 cm; keratin with bacteria and debris"]), ("DORSUM", dor, ["Middle and posterior third; green, brown, black or yellow"])],
+                [("Candida, bacteria", "#22c55e"), ("Penicillin, aureomycin", "#38bdf8"), ("Perborate, peroxide", "#a78bfa"), ("Radiation, poor hygiene", "#f59e0b")],
+                [("Brush twice daily for 2 minutes; remove the cause; podophyllum in acetone and alcohol", _GRN), ("Earthy or encrusted tongue: dehydrated, debilitated, terminally ill", _YEL)])
+
+
+def _svg_m19_crenated():
+    def cre(cx, cy):
+        o = "".join(_path(f"M{cx + k * 52} {cy - 22 + 15 * i} q{-k * 11} 7 0 14", "#881337", 1.5, "#101a33") for k in (-1, 1) for i in range(4))
+        t = "".join(f'<rect x="{cx + (k * 62) - 8}" y="{cy - 21 + 15 * i}" width="16" height="12" rx="4" fill="#f8fafc"/>' for k in (-1, 1) for i in range(4))
+        return _tng(cx, cy, 1, over=o) + t
+
+    def fol(cx, cy):
+        r = _path(f"M{cx - 80} {cy + 40} Q{cx - 70} {cy - 40} {cx + 80} {cy - 36} V{cy + 40} Z", "#881337", 1.5, _TNG) + _glow(cx + 34, cy + 4, 34, 32, "#dc2626", 0.75)
+        return r + "".join(_path(f"M{cx + 12 + i * 9} {cy - 18} q-5 20 0 42", "#7f1d1d", 4) for i in range(6)) + _t(cx - 40, cy + 26, "tip side", _INK, 9)
+
+    def golf(cx, cy):
+        return _tng(cx, cy, 1, "#f1f5f9", mid=False, over=_dots([(cx + x + (4 if j % 2 else 0), cy + y) for j, y in enumerate(range(-12, 48, 10)) for x in range(-32 + max(0, j - 3) * 8, 33 - max(0, j - 3) * 8, 9)], 2.4, "#64748b"))
+    return _m12("CRENATED TONGUE, FOLIATE PAPILLITIS, SMOKER'S TONGUE (TOM p538)",
+                [("CRENATED", cre, ["Tooth indentations on the lateral margins; harmless"]), ("FOLIATE PAPILLITIS", fol, ["Red swollen folds at the back of the lateral border"]), ("SMOKER'S TONGUE", golf, ["Even pinpoint dimples: golf ball appearance"])],
+                [("Pressure habit, thrust", "#38bdf8"), ("4 to 8 leaves each side", "#f472b6"), ("Women, later half of life", "#a78bfa"), ("Heavy smoking", "#94a3b8")],
+                [("Foliate papillitis: smooth sharp edges of teeth and dentures", _GRN)])
+
+
+def _svg_m19_dep_local():
+    def tra(cx, cy):
+        return _tng(cx - 14, cy, 1, over=_oval(cx + 28, cy + 6, 10, 15, "#fde68a", "#dc2626", 2)) + _path(f"M{cx + 46} {cy - 16} L{cx + 40} {cy + 4} L{cx + 47} {cy + 8} L{cx + 41} {cy + 22} H{cx + 74} V{cy - 16} Z", "#64748b", 1.2, "#f8fafc")
+
+    def eos(cx, cy):
+        return _tng(cx, cy, 1, over=_oval(cx + 6, cy + 12, 22, 18, "#dc2626", "#7f1d1d", 1.5) + _oval(cx + 6, cy + 12, 16, 12, "#fef3c7", "#d6d3d1", 1))
+
+    def hem(cx, cy):
+        return _path(f"M{cx - 34} {cy - 56} Q{cx - 60} {cy - 40} {cx - 50} {cy} Q{cx - 44} {cy + 58} {cx} {cy + 60} L{cx} {cy - 60} Z", "#881337", 1.5, _TNG) + _path(f"M{cx} {cy - 60} Q{cx + 26} {cy - 52} {cx + 24} {cy - 6} Q{cx + 20} {cy + 44} {cx} {cy + 60} Z", "#881337", 1.5, "#fda4af") + _t(cx + 52, cy, "atrophied", _YEL, 10)
+
+    def art(cx, cy):
+        return _tng(cx, cy, 1, over=_glow(cx - 20, cy + 14, 19, 26, "#f8fafc", 0.85) + _oval(cx + 24, cy + 28, 10, 10, "#1c1917", "#7f1d1d", 1.5))
+    return _m12("DEPAPILLATION: LOCAL CAUSES (TOM p538-539)",
+                [("TRAUMATIC ULCER", tra, ["Beside a jagged edge; yellowish, not indurated"]), ("EOSINOPHILIC", eos, ["Fibrin-covered ulcer; heals in weeks"]), ("HEMIATROPHY", hem, ["Half the face and half the tongue"]), ("CRANIAL ARTERITIS", art, ["Blanching, ulcer, gangrene; steroid 40 to 60 mg daily"])],
+                [("Automutilation: self biting", "#a78bfa"), ("Allergy: drugs, monomer", "#f59e0b"), ("Candida: scrape, cytology", "#10b981"), ("Phenol, eugenol burns", "#38bdf8")],
+                [("Soft base: trauma. Indurated base: think of carcinoma", _YEL), ("Arteritis untreated: blindness", _RED)])
+
+
+def _svg_m19_dep_sys():
+    def iron(cx, cy):
+        return _tng(cx, cy, 1, "#f3b6c0", over=_path(f"M{cx - 47} {cy + 4} Q{cx - 40} {cy + 56} {cx} {cy + 57} Q{cx + 40} {cy + 56} {cx + 47} {cy + 4} L{cx + 34} {cy + 6} Q{cx + 28} {cy + 38} {cx} {cy + 40} Q{cx - 28} {cy + 38} {cx - 34} {cy + 6} Z", "none", 0, "#ef4444"))
+
+    def per(cx, cy):
+        return _tng(cx, cy, 1.04, "#dc2626", mid=False, over=_glow(cx - 14, cy + 14, 9, 22, "#fecaca", 0.6))
+
+    def pel(cx, cy):
+        return _tng(cx, cy, 1.04, "#b91c1c", mid=False, over="".join(_path(f"M{cx + k * 53} {cy - 20 + 15 * i} q{-k * 10} 7 0 14", "#450a0a", 1.5, "#101a33") for k in (-1, 1) for i in range(4)) + _dots([(cx - 16, cy + 6), (cx + 14, cy + 16), (cx - 6, cy + 32), (cx + 22, cy - 4)], 3.5, "#fca5a5"))
+
+    def syp(cx, cy):
+        return _tng(cx, cy, 1, "#d97a90", mid=False, over=_path(f"M{cx - 30} {cy - 10} Q{cx - 8} {cy + 4} {cx - 20} {cy + 36} M{cx + 4} {cy - 20} Q{cx + 22} {cy + 6} {cx - 2} {cy + 44} M{cx + 16} {cy + 8} L{cx + 40} {cy + 2}", "#4c0519", 3) + _oval(cx + 24, cy + 26, 11, 9, "#fde68a", "#7f1d1d", 1.5))
+    return _m12("DEPAPILLATION: SYSTEMIC CAUSES (TOM p539-540)",
+                [("IRON DEFICIENCY", iron, ["Tip and borders first; pale or fiery red"]), ("PERNICIOUS ANEMIA", per, ["Smooth, fiery red, flabby"]), ("PELLAGRA", pel, ["Red, swollen, tooth marks; fungiform enlarge"]), ("TERTIARY SYPHILIS", syp, ["Asymmetric grooves, induration, gumma"])],
+                [("Folate: small cracks", "#f59e0b"), ("Scleroderma: small, stiff", "#a78bfa"), ("Diabetes: central atrophy", "#38bdf8"), ("Tuberculosis: undermined ulcer", "#10b981")],
+                [("Filiform papillae are the most sensitive and go first", _YEL), ("Zoster: vesicles on the ventral surface. Plummer-Vinson: dysphagia, cheilitis, nail dystrophy", _WHT)])
+
+
+def _svg_m19_glossodynia():
+    return _flow16("PAINFUL OR BURNING TONGUE (TOM p540)",
+                   [("LISTEN", "Pain: glossalgia. Burning: glossopyrosis. Whole mouth: stomatodynia", "#f472b6"), ("LOOK", "Geographic, plicated, lichen planus, median rhomboid; or no visible change", "#38bdf8"), ("LOCAL CAUSE", "Denture, clasp, new bridge, dissimilar metals, peppermint oil, tobacco, allergy", "#f59e0b"),
+                    ("SYSTEMIC CAUSE", "Anemia, pellagra, diabetes, vitamin B, hypothyroidism, xerostomia, myeloma", "#ef4444"), ("NERVE CAUSE", "Trigeminal or glossopharyngeal neuralgia, lingual nerve damage", "#a78bfa"), ("IDIOPATHIC", "Nothing found: depression, cancerophobia, neurosis", "#94a3b8")],
+                   [("Best treatment: remove the local cause. Muscle relaxant: diazepam. Neuropathy: surgical exploration", _GRN), ("Topical: 0.5 percent diphenhydramine alone or with 0.5 percent dyclonine or lidocaine", _YEL)])
+
+
+def _svg_m19_dyskinesia():
+    base = lambda cx, cy, w=20, l=52: _path(f"M{cx - w} {cy - 6} Q{cx - w - 2} {cy + l} {cx} {cy + l + 4} Q{cx + w + 2} {cy + l} {cx + w} {cy - 6} Z", "#881337", 1.5, _TNG)
+
+    def wor(cx, cy):
+        return _mouth19(cx, cy, _pat(cx, cy + 10, [(-34, -14), (0, -20), (34, -14), (30, 18), (0, 26), (-30, 18)], _TNG, "#881337", 1.5) + "".join(_path(f"M{cx - 24} {cy + 2 + 9 * i} q6 -7 12 0 t12 0 t12 0 t12 0", "#7f1d1d", 1.8) for i in range(3)))
+
+    def fly(cx, cy):
+        return _mouth19(cx, cy - 6, base(cx, cy - 4)) + _arr(cx + 40, cy + 4, cx + 40, cy + 54, "#ffffff") + _arr(cx + 54, cy + 54, cx + 54, cy + 4, "#ffffff")
+
+    def rab(cx, cy):
+        return _lips17(cx, cy, s=1.0) + base(cx, cy + 6, 14, 40) + "".join(_path(f"M{cx + k * 76} {cy - 20 + 12 * i} q{k * 6} 4 0 9", "#fbbf24", 2) for k in (-1, 1) for i in range(4))
+
+    def cho(cx, cy):
+        return _face(cx, cy - 4, 0.88) + _path(f"M{cx - 9} {cy + 24} Q{cx - 9} {cy + 50} {cx} {cy + 50} Q{cx + 9} {cy + 50} {cx + 9} {cy + 24} Z", "#881337", 1.2, _TNG) + _arr(cx + 26, cy + 52, cx + 26, cy + 22, "#fbbf24")
+    return _m12("DYSKINESIA OF THE TONGUE (TOM p540-541)",
+                [("VERMICULAR", wor, ["Fine tremors and fasciculations"]), ("FLY-CATCHER'S", fly, ["Bon-bon sign: rapid darting"]), ("RABBIT SYNDROME", rab, ["Bon-bon sign, lip smacking and tremor"]), ("CHOREA MINOR", cho, ["Out quickly, then rapidly withdrawn"])],
+                [("Huntington's: hereditary", "#a78bfa"), ("Tourette's: tics, echolalia", "#38bdf8"), ("ALS: atrophy, fasciculation", "#ef4444"), ("Spontaneous: jaw, lips", "#10b981")],
+                [("ALS: early flaccid and weak; middle spastic; late unintelligible speech", _YEL)])
+
+
+def _svg_m19_paralysis():
+    def out(k, atro=False):
+        def f(cx, cy):
+            t = _path(f"M{cx - 22} {cy - 8} Q{cx - 24} {cy + 20} {cx + k * 22 - 14} {cy + 42} Q{cx + k * 28} {cy + 56} {cx + k * 22 + 12} {cy + 38} Q{cx + 26} {cy + 16} {cx + 22} {cy - 8} Z", "#881337", 1.5, _TNG)
+            if atro:
+                t += _path(f"M{cx - 20} {cy - 6} Q{cx - 24} {cy + 18} {cx - 34} {cy + 40} Q{cx - 16} {cy + 26} {cx - 4} {cy - 6} Z", "#881337", 1, "#fda4af") + _path(f"M{cx - 18} {cy + 2} L{cx - 10} {cy + 4} M{cx - 20} {cy + 12} L{cx - 12} {cy + 14} M{cx - 26} {cy + 24} L{cx - 18} {cy + 25}", "#881337", 1.6)
+            return _mouth19(cx, cy - 8, t) + _t(cx - 62, cy + 56, "paralyzed", _RED, 9.5) + _t(cx + 60, cy + 56, "healthy", _GRN, 9.5)
+        return f
+
+    def rest(cx, cy):
+        t = _path(f"M{cx - 34} {cy + 28} Q{cx - 40} {cy - 8} {cx} {cy - 12} Q{cx + 40} {cy - 6} {cx + 38} {cy + 16} Q{cx + 24} {cy + 6} {cx + 14} {cy + 28} Z", "#881337", 1.5, _TNG)
+        return _mouth19(cx, cy - 8, t + _arr(cx - 6, cy + 6, cx + 24, cy + 4, "#ffffff")) + _t(cx - 62, cy + 56, "paralyzed", _RED, 9.5) + _t(cx + 60, cy + 56, "healthy", _GRN, 9.5)
+    return _m12("PARALYSIS OF THE TONGUE (TOM p541)",
+                [("PROTRUDED", out(-1), ["Deviates to the paralyzed side"]), ("AT REST IN THE FLOOR", rest, ["May curl slightly to the healthy side"]), ("WITH ATROPHY", out(-1, True), ["Paralyzed side small; sickle-shaped deformity"])],
+                [("Hypoglossal nerve or nucleus", "#38bdf8"), ("Syringobulbia, polio", "#a78bfa"), ("Tortuous internal carotid", "#ef4444"), ("Tapia, Collet-Sicard", "#f59e0b")],
+                [("Dysphagia: aspiration, nasal regurgitation; contrast retained in the valleculae", _YEL), ("Dysgeusia: persistent abnormal taste, metallic, foul, rancid. Hypogeusia: diminished taste (TOM p542)", _WHT)])
+
+
+def _svg_m19_leuko():
+    def s1(cx, cy):
+        return _tng(cx, cy, 1, over=_glow(cx, cy + 16, 36, 30, "#e2e8f0", 0.45))
+
+    def s2(cx, cy):
+        return _tng(cx, cy, 1, over=_pat(cx, cy + 14, [(-34, -22), (0, -28), (34, -20), (30, 16), (0, 34), (-30, 18)], "#f8fafc", "#cbd5e1", 1) + _path(f"M{cx - 18} {cy} L{cx - 8} {cy + 14} L{cx - 14} {cy + 30} M{cx + 10} {cy - 4} L{cx + 16} {cy + 14} L{cx + 6} {cy + 30}", "#475569", 2))
+
+    def s3(cx, cy):
+        return s2(cx, cy) + "".join(_oval(cx + x, cy + y, 6, 5, "#fff", "#94a3b8", 1.5) for x, y in ((-24, 6), (0, 4), (24, 10), (-4, 34))) + _glow(cx + 22, cy + 28, 10, 8, "#dc2626", 0.9) + _glow(cx - 24, cy + 22, 8, 7, "#dc2626", 0.9)
+
+    def s4(cx, cy):
+        return s2(cx, cy) + _pat(cx + 12, cy + 14, [(-14, -14), (12, -18), (18, 4), (6, 18), (-14, 12)], "#7f1d1d", "#fca5a5", 4)
+    return _m12("LEUKOPLAKIA OF THE TONGUE: FOUR STAGES (TOM p542)",
+                [("STAGE I", s1, ["Thin gray transparent film"]), ("STAGE II", s2, ["Opaque white; cracks and fissures"]), ("STAGE III", s3, ["Warty nodules; red shiny areas"]), ("STAGE IV", s4, ["Carcinoma, usually in a fissure"])],
+                [("Smoking, Syphilis", "#94a3b8"), ("Sharp tooth, Sepsis", "#38bdf8"), ("Spirits, Spices", "#f59e0b"), ("Anterior two-thirds", "#f472b6")],
+                [("Also called chronic superficial glossitis", _WHT), ("Local thickening, bleeding or pain: suspect carcinoma", _RED)])
+
+
+def _svg_m19_carcinoma():
+    def ulc(cx, cy):
+        return _tng(cx, cy, 1, over=_pat(cx + 38, cy + 6, [(-14, -20), (8, -22), (14, 0), (6, 22), (-12, 18)], "#ca8a04", "#fda4af", 6))
+
+    def war(cx, cy):
+        return _tng(cx, cy, 1, over=_blob(cx + 40, cy + 6, 22, "#7f1d1d", "#fecaca", 1.5) + _dots([(cx + 34, cy), (cx + 46, cy + 4), (cx + 38, cy + 14)], 3, "#b91c1c"))
+
+    def pla(cx, cy):
+        return _path(f"M{cx - 80} {cy - 20} H{cx + 80} V{cy + 46} H{cx - 80} Z", "#881337", 1.2, _TNG) + _path(f"M{cx - 80} {cy - 20} Q{cx} {cy - 32} {cx + 80} {cy - 20}", "#fbcfe8", 6) + _rag(cx, cy + 10, 40, 16, "#7f1d1d", "#fca5a5") + _t(cx, cy + 14, "hard", "#fff")
+
+    def fis(cx, cy):
+        return _tng(cx, cy, 1, over=_glow(cx + 30, cy + 10, 12, 26, "#fecaca", 0.7) + _path(f"M{cx + 32} {cy - 12} L{cx + 26} {cy + 6} L{cx + 32} {cy + 18} L{cx + 24} {cy + 34}", "#450a0a", 4))
+    return _m12("CARCINOMA OF THE TONGUE (TOM p542-544)",
+                [("ULCERATIVE", ulc, ["Raised everted edge, gray slough, hard base"]), ("WARTY", war, ["Broad indurated base"]), ("INDURATED PLAQUE", pla, ["Submucous; felt, not seen"]), ("FISSURE", fis, ["Chronic crack that does not heal"])],
+                [("Tip: submental", "#38bdf8"), ("Body: submandibular", "#10b981"), ("Base: jugulodigastric, both sides", "#ef4444"), ("Blood: rare, late", "#94a3b8")],
+                [("Under 1 cm: excise with 1 cm margin. Within 2 cm of the jaw: hemimandibulectomy may be needed", _GRN), ("Over 1 cm, anterior: interstitial radiotherapy first. 5-year survival not over 25 percent", _YEL)])
+
+
+REGISTRY.update({
+    "om_m19_development_anatomy": _svg_m19_develop,
+    "om_m19_muscles_supply": _svg_m19_muscles,
+    "om_m19_functions_examination": _svg_m19_functions,
+    "om_m19_classification": _svg_m19_class,
+    "om_m19_macroglossia": _svg_m19_macro,
+    "om_m19_ankyloglossia_cleft": _svg_m19_ankylo,
+    "om_m19_lingual_thyroid": _svg_m19_thyroid,
+    "om_m19_minor_developmental": _svg_m19_minor,
+    "om_m19_fissured_tongue": _svg_m19_fissured,
+    "om_m19_median_rhomboid": _svg_m19_rhomboid,
+    "om_m19_geographic_tongue": _svg_m19_geographic,
+    "om_m19_hairy_tongue": _svg_m19_hairy,
+    "om_m19_crenated_foliate": _svg_m19_crenated,
+    "om_m19_depapillation_local": _svg_m19_dep_local,
+    "om_m19_depapillation_systemic": _svg_m19_dep_sys,
+    "om_m19_glossodynia": _svg_m19_glossodynia,
+    "om_m19_dyskinesia": _svg_m19_dyskinesia,
+    "om_m19_paralysis_taste": _svg_m19_paralysis,
+    "om_m19_leukoplakia_tongue": _svg_m19_leuko,
+    "om_m19_carcinoma_pigmentation": _svg_m19_carcinoma,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m19_development_anatomy": {"title": "Two Rivers Meet", "analogy": "The front and the back of the tongue come from different springs and meet at a V-shaped confluence. That is why different nerves serve each side of the V."},
+    "om_m19_muscles_supply": {"title": "Tent and Guy Ropes", "analogy": "The outside muscles are ropes that move the tent around. The inside muscles are the poles that change its shape."},
+    "om_m19_functions_examination": {"title": "A Hand in the Mouth", "analogy": "The tongue picks up, sorts, pushes and cleans like a hand, and it tastes what it touches."},
+    "om_m19_classification": {"title": "Filing Cabinet", "analogy": "Ten drawers, always in the same order. Name the drawer first, then pull out the disease."},
+    "om_m19_macroglossia": {"title": "Sofa and Room", "analogy": "A sofa looks huge because it is huge (true), because the room is small (relative), or because the cushions have slumped (apparent)."},
+    "om_m19_ankyloglossia_cleft": {"title": "Boat on a Short Rope", "analogy": "Tie the boat too close to the dock and it cannot leave. Cut the rope carelessly and it drifts away."},
+    "om_m19_lingual_thyroid": {"title": "The Passenger Who Stayed", "analogy": "The thyroid boards at the foramen cecum and should get off in the neck. The lingual thyroid never left the station; the cyst is luggage left on the way."},
+    "om_m19_minor_developmental": {"title": "Party Tricks", "analogy": "Curling, folding and touching the nose are party tricks of the tongue: inherited, harmless and good for an examiner's question."},
+    "om_m19_fissured_tongue": {"title": "Dry Riverbed", "analogy": "The cracks do no harm by themselves. Trouble starts when rubbish collects in them, and the cracks deepen with the years."},
+    "om_m19_median_rhomboid": {"title": "A Tile From an Old Floor", "analogy": "When the new floor was laid from both sides, one old tile stayed in the middle. It has no carpet (papillae) and fungus likes to grow on it."},
+    "om_m19_geographic_tongue": {"title": "Moving Map", "analogy": "Red islands with white beaches that change place each week. The map changes, the sea stays calm."},
+    "om_m19_hairy_tongue": {"title": "Uncut Lawn", "analogy": "The grass (filiform papillae) is not mowed, grows long and catches leaves and dirt. Mow it twice a day with a brush."},
+    "om_m19_crenated_foliate": {"title": "Print in Dough", "analogy": "Press dough against a comb and it keeps the marks. The tongue keeps the print of the teeth in the same way."},
+    "om_m19_depapillation_local": {"title": "A Bald Patch on a Carpet", "analogy": "One worn patch means something rubs there: a sharp tooth, a bite or a burn. Find what rubs."},
+    "om_m19_depapillation_systemic": {"title": "The Whole Lawn Is Dying", "analogy": "When all the grass goes, do not blame a footprint. The soil lacks something: iron, B12, folate or niacin."},
+    "om_m19_glossodynia": {"title": "Alarm Without Smoke", "analogy": "The alarm rings. Check the kitchen (local), the wiring (nerves) and the power supply (systemic) before you call the alarm faulty."},
+    "om_m19_dyskinesia": {"title": "Puppet With Tangled Strings", "analogy": "The puppet moves, but not as the hand intended. The tongue darts, trembles or jerks because the strings are crossed."},
+    "om_m19_paralysis_taste": {"title": "One Oar Rowing", "analogy": "With one working oar the boat turns to the side of the dead oar. The protruded tongue does the same."},
+    "om_m19_leukoplakia_tongue": {"title": "Paint on a Wall", "analogy": "First a thin wash, then thick white paint, then blisters and cracks, and at last the wall itself rots in a crack."},
+    "om_m19_carcinoma_pigmentation": {"title": "Iceberg", "analogy": "Little may show on the surface while the mass spreads below. Your finger finds what your eye misses."},
+})
+
+FLASHCARDS.update({
+    "om_m19_development_anatomy": [{"q": "Which branchial arches form the tongue?", "a": "First, second and third, with the occipital myotomes (TOM p525)."}, {"q": "What is the copula?", "a": "A central mound formed by fusion of the 3rd branchial arches (TOM p526)."}, {"q": "What is the foramen cecum?", "a": "A depression at the apex of the sulcus terminalis (TOM p526)."}, {"q": "Which papillae are the smallest and most numerous?", "a": "Filiform (TOM p526)."}, {"q": "Which duct opens beside the lingual frenulum?", "a": "The submandibular duct (TOM p526)."}],
+    "om_m19_muscles_supply": [{"q": "Name the extrinsic muscles.", "a": "Genioglossus, hyoglossus, styloglossus and palatoglossus (TOM p526)."}, {"q": "Origin of genioglossus?", "a": "Upper mental spine (TOM p526)."}, {"q": "Which muscle makes the dorsum convex?", "a": "Inferior longitudinal (TOM p527)."}, {"q": "Main artery of the tongue?", "a": "Lingual artery, a branch of the external carotid (TOM p527)."}, {"q": "Where does the tip drain?", "a": "Bilaterally to the submental nodes (TOM p527)."}],
+    "om_m19_functions_examination": [{"q": "Which enzyme do lingual glands secrete?", "a": "Salivary lipase (TOM p527)."}, {"q": "Where is sour taste best felt?", "a": "Lateral margins (TOM p527)."}, {"q": "How is the bolus sucked into the pharynx?", "a": "By negative pressure from rapid relaxation of tongue and pharynx with the airways closed (TOM p527)."}, {"q": "Which test studies the tongue in motion?", "a": "Cineradiography (TOM p528)."}, {"q": "Why use a pipette for taste testing?", "a": "Drops are best applied with it rather than a cotton swab (TOM p528)."}],
+    "om_m19_classification": [{"q": "How many classification tables does the book give?", "a": "Three, Tables 19.1 to 19.3 (TOM p528)."}, {"q": "Name the local tongue disorders.", "a": "Fissured, median rhomboid, geographic, hairy and crenated tongue, foliate papillitis, leukokeratosis nicotina glossi (TOM p530)."}, {"q": "Which mouthwash causes papillary hypertrophy?", "a": "Hydrogen peroxide (TOM p529)."}, {"q": "Name the premalignant entries.", "a": "Leukoplakia, lichen planus and oral submucous fibrosis (TOM p530)."}, {"q": "What stands under miscellaneous?", "a": "Pigmentation of the tongue and phlebectasia (TOM p530)."}],
+    "om_m19_macroglossia": [{"q": "Define aglossia.", "a": "Complete absence of the tongue at birth (TOM p528)."}, {"q": "What happens to the palate and mandible in microglossia?", "a": "High arched palate and narrow constricted mandible (TOM p528)."}, {"q": "What is apparent macroglossia?", "a": "Tongue looks large from poor muscular control without increased bulk (TOM p529)."}, {"q": "Why may macroglossia improve with age?", "a": "The hyoid descends (TOM p530)."}, {"q": "Indications for surgery?", "a": "Airway obstruction, speech difficulty, dysphagia and cosmetics (TOM p530)."}],
+    "om_m19_ankyloglossia_cleft": [{"q": "What is tongue-tie called?", "a": "Ankyloglossia (TOM p530)."}, {"q": "What sign appears on protrusion?", "a": "V-shaped notch at the tip (TOM p531)."}, {"q": "Name syndromes with ankyloglossia.", "a": "Ankyloglossum superius, Rainbow, Fraser's and orofacial digital syndromes (TOM p531)."}, {"q": "Which muscle attachment is involved in familial cases?", "a": "Genioglossus (TOM p530-531)."}, {"q": "Which bowel defects go with ankyloglossum superius?", "a": "Jejunal and ileal atresias (TOM p532)."}],
+    "om_m19_lingual_thyroid": [{"q": "What is ectopic thyroid?", "a": "Thyroid tissue in any region other than normal (TOM p532)."}, {"q": "Sex ratio of lingual thyroid?", "a": "Females to males 7:1 (TOM p532)."}, {"q": "Name its three Ds.", "a": "Dysphagia, dysphonia and dyspnea (TOM p532)."}, {"q": "What does Doppler show?", "a": "Low resistance arterial blood flow (TOM p532)."}, {"q": "What lines the thyroglossal cyst?", "a": "Columnar, respiratory or stratified squamous epithelium (TOM p533)."}],
+    "om_m19_minor_developmental": [{"q": "What is a varix?", "a": "A dilated tortuous vessel, most commonly a vein (TOM p532)."}, {"q": "Where are lingual varices seen?", "a": "Ventral surface, lateral borders and floor of the mouth (TOM p532)."}, {"q": "Inheritance of tongue curling?", "a": "Autosomal dominant (TOM p533)."}, {"q": "What is tongue thrusting?", "a": "Tongue between the anterior teeth in swallowing, speaking or rest (TOM p533)."}, {"q": "Treatment of a lingual cyst?", "a": "Surgical excision (TOM p533)."}],
+    "om_m19_fissured_tongue": [{"q": "Give three synonyms of fissured tongue.", "a": "Scrotal tongue, plicated tongue and lingua dissecta (TOM p534)."}, {"q": "Name the etiological factors.", "a": "Genetic, psychological, trauma and nutritional deficiency (TOM p534)."}, {"q": "How many patterns are described?", "a": "Six (TOM p534)."}, {"q": "Name the parts of that syndrome.", "a": "Cheilitis granulomatosa, facial paralysis, fissured tongue and painless facial edema (TOM p534)."}, {"q": "Management?", "a": "Cleaning the debris with a brush (TOM p534)."}],
+    "om_m19_median_rhomboid": [{"q": "Give the synonym of median rhomboid glossitis.", "a": "Central papillary atrophy of the tongue (TOM p535)."}, {"q": "Which fungus is found?", "a": "Candida albicans (TOM p535)."}, {"q": "Sex ratio?", "a": "Males to females 3:1 (TOM p535)."}, {"q": "What is a kissing lesion?", "a": "Erythema of the soft palate where the lesion touches it (TOM p535)."}, {"q": "Treatment of long-standing cases?", "a": "Cryosurgery or excisional biopsy (TOM p535)."}],
+    "om_m19_geographic_tongue": [{"q": "Give synonyms of geographic tongue.", "a": "Wandering rash, glossitis areata exfoliativa, erythema migrans (TOM p536)."}, {"q": "Which papillae are lost?", "a": "Filiform (TOM p536)."}, {"q": "What is type IV?", "a": "No tongue lesion, but geographic areas elsewhere in the mouth (TOM p536)."}, {"q": "What makes the burning worse?", "a": "Spicy or citrus food (TOM p536)."}, {"q": "Which supplement may help?", "a": "Zinc (TOM p537)."}],
+    "om_m19_hairy_tongue": [{"q": "Give synonyms of hairy tongue.", "a": "Lingua villosa, lingua nigra, black hairy tongue (TOM p537)."}, {"q": "What are the two keratin mechanisms?", "a": "Delayed shedding of the horny layer or increased keratin formation (TOM p537)."}, {"q": "How does lowered pH act?", "a": "It blocks normal desquamation over the filiform papillae (TOM p537)."}, {"q": "Why does the patient gag?", "a": "Long papillae brush the palate (TOM p537)."}, {"q": "Which keratolytic is used?", "a": "Podophyllum in acetone and alcohol suspension (TOM p538)."}],
+    "om_m19_crenated_foliate": [{"q": "What is a crenated tongue?", "a": "Indentations of the teeth on the lateral margins (TOM p538)."}, {"q": "Is it harmful?", "a": "No, usually asymptomatic and harmless (TOM p538)."}, {"q": "What causes foliate papillitis?", "a": "Lymphoid hypertrophy followed by trauma (TOM p538)."}, {"q": "Which infection contributes?", "a": "Upper respiratory tract infection (TOM p538)."}, {"q": "What appearance does it show?", "a": "Golf ball appearance (TOM p538)."}],
+    "om_m19_depapillation_local": [{"q": "Name the local causes of depapillation.", "a": "Eosinophilic granuloma, trauma, automutilation, allergy, facial hemiatrophy, cranial arteritis, chronic candidiasis (TOM p538-539)."}, {"q": "Is it related to eosinophilic granuloma of bone?", "a": "No (TOM p538)."}, {"q": "Management of the granuloma?", "a": "Spontaneous healing is expected in weeks (TOM p538)."}, {"q": "What is automutilation?", "a": "Self-inflicted biting, usually in mentally handicapped persons (TOM p539)."}, {"q": "How is chronic candidiasis diagnosed?", "a": "Scraping and cytological examination (TOM p539)."}],
+    "om_m19_depapillation_systemic": [{"q": "Where does atrophy begin in iron deficiency?", "a": "Tip and lateral borders (TOM p539)."}, {"q": "Why is the tongue flabby in pernicious anemia?", "a": "Muscle tone is reduced (TOM p539)."}, {"q": "Tongue in folic acid deficiency?", "a": "Fiery red, swollen, with small cracks on the dorsum (TOM p539)."}, {"q": "How does the tongue change in dermatomyositis?", "a": "Swollen, then harder, then atrophic (TOM p540)."}, {"q": "Describe the tuberculous ulcer.", "a": "Dorsum, irregular, undermined borders, yellowish gray cover, painful (TOM p540)."}],
+    "om_m19_glossodynia": [{"q": "Define glossalgia.", "a": "Painful tongue (TOM p540)."}, {"q": "What is stomatodynia?", "a": "The same symptom involving the entire oral cavity (TOM p540)."}, {"q": "Which glossitis may refer pain?", "a": "Moeller's glossitis (TOM p540)."}, {"q": "When is it called idiopathic?", "a": "When no local, systemic or neurological cause is found (TOM p540)."}, {"q": "Give the topical mixture.", "a": "0.5 percent diphenhydramine alone or with 0.5 percent dyclonine or lidocaine (TOM p540)."}],
+    "om_m19_dyskinesia": [{"q": "Define dyskinesia.", "a": "Impairment of voluntary motion causing incomplete or partial movements (TOM p540)."}, {"q": "What are echolalia and coprolalia part of?", "a": "Gilles de la Tourette's syndrome (TOM p540)."}, {"q": "Which muscles are commonly affected in it?", "a": "Palate, pharynx and tongue (TOM p541)."}, {"q": "What is the speed of buccolingual masticatory movements?", "a": "That of normal voluntary movements (TOM p541)."}, {"q": "What is rabbit syndrome?", "a": "Bon-bon sign with lip smacking and constant lip tremor (TOM p541)."}],
+    "om_m19_paralysis_taste": [{"q": "What is glossoplegia?", "a": "Paralysis of the tongue (TOM p541)."}, {"q": "To which side does the protruded tongue deviate?", "a": "The paralyzed side (TOM p541)."}, {"q": "How can an artery paralyze the tongue?", "a": "A tortuous internal carotid compresses the nerve (TOM p541)."}, {"q": "Radiographic sign of oropharyngeal dysphagia?", "a": "Contrast retained in the valleculae (TOM p541)."}, {"q": "What is the outcome after the cause is removed?", "a": "Taste returns to normal (TOM p542)."}],
+    "om_m19_leukoplakia_tongue": [{"q": "What is leukoplakia of the tongue called?", "a": "Chronic superficial glossitis (TOM p542)."}, {"q": "Which part of the tongue is affected?", "a": "Anterior two-thirds (TOM p542)."}, {"q": "What happens in course of time?", "a": "Atrophy; the surface becomes smooth and red (TOM p542)."}, {"q": "What is stage III?", "a": "Small nodules and warty outgrowths with desquamation (TOM p542)."}, {"q": "When do you suspect carcinoma?", "a": "Local thickening, bleeding and pain (TOM p542)."}],
+    "om_m19_carcinoma_pigmentation": [{"q": "Which is the most common oral carcinoma?", "a": "Squamous cell carcinoma of the tongue (TOM p542)."}, {"q": "Mean age at presentation?", "a": "About 60 years (TOM p543)."}, {"q": "Name the four varieties.", "a": "Ulcerative, warty, indurated plaque or mass, and fissure (TOM p543)."}, {"q": "How do patients die?", "a": "Cachexia, starvation, bronchopneumonia, asphyxia and hemorrhage (TOM p543-544)."}, {"q": "Why is endogenous pigment rarely seen on the dorsum?", "a": "The epithelium is thick (TOM p545)."}],
 })

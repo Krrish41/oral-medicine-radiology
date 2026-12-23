@@ -1039,3 +1039,52 @@ PAIRS.extend([
     {"id": "comp_m21_perio_ca", "title": "Periodontitis versus Carcinoma of the Gingiva (TOM p577)", "table": [["Periodontitis", "Smooth sclerotic margin, no fragments", "Usually generalized"], ["Carcinoma", "Ill-defined, bony fragments, no sclerosis", "Localized; biopsy"]]},
     {"id": "comp_m21_abscess", "title": "Gingival versus Periodontal Abscess (TOM p568, p579)", "table": [["Gingival abscess", "Foreign body; margin or papilla", "Incise and rinse"], ["Periodontal abscess", "Occluded pocket of 5 to 8 mm", "Drain; debride or extract"]]},
 ])
+
+# ---- TOM Chapter 19 (diseases of tongue)
+PRESETS.update({
+    "om_m19_development_anatomy": {"title": "Papillae of the Tongue (TOM p526)", "types": [
+        {"name": "Circumvallate", "badge": "Largest", "hemodynamics": "8 to 12 | 1 to 3 mm", "summary": "Row in front of the sulcus terminalis; taste buds on the sides."},
+        {"name": "Fungiform", "badge": "Bright red", "hemodynamics": "100/cm2 at the tip", "summary": "Mushroom-shaped; carry taste buds."},
+        {"name": "Filiform", "badge": "Smallest", "hemodynamics": "About 500/cm2", "summary": "Conical, keratinized, whitish; most numerous."},
+        {"name": "Foliate", "badge": "Margins", "hemodynamics": "Vertical folds", "summary": "Just anterior to the palatoglossal arch."},
+    ]},
+    "om_m19_macroglossia": {"title": "Types of Macroglossia (TOM p529)", "types": [
+        {"name": "Congenital", "badge": "True", "hemodynamics": "Bulk increased", "summary": "Hemangioma, lymphangioma, lingual thyroid, cretinism, Down syndrome."},
+        {"name": "Acquired", "badge": "True", "hemodynamics": "Hypertrophic, inflammatory, neoplastic", "summary": "Muscle hypertrophy, syphilis, Ludwig's angina, tumors."},
+        {"name": "Relative", "badge": "Normal bulk", "hemodynamics": "Small oral cavity", "summary": "A normal-sized tongue looks large."},
+        {"name": "Apparent", "badge": "Normal bulk", "hemodynamics": "Poor muscular control", "summary": "Looks large without increased tissue."},
+    ]},
+    "om_m19_geographic_tongue": {"title": "Types of Benign Migratory Glossitis (TOM p536)", "types": [
+        {"name": "Type I", "badge": "Tongue only", "hemodynamics": "Active and remission phases", "summary": "No lesion elsewhere in the mouth."},
+        {"name": "Type II", "badge": "Tongue and mouth", "hemodynamics": "Similar lesions elsewhere", "summary": "As type I with other oral lesions."},
+        {"name": "Type III", "badge": "Atypical", "hemodynamics": "Fixed or abortive", "summary": "Fixed: same place. Abortive: yellow-white patches that vanish early."},
+        {"name": "Type IV", "badge": "No tongue lesion", "hemodynamics": "Elsewhere in the mouth", "summary": "Geographic areas only on other mucosa."},
+    ]},
+    "om_m19_leukoplakia_tongue": {"title": "Stages of Leukoplakia of the Tongue (TOM p542)", "types": [
+        {"name": "Stage I", "badge": "Film", "hemodynamics": "Thin gray, transparent", "summary": "May be widespread."},
+        {"name": "Stage II", "badge": "White", "hemodynamics": "Opaque", "summary": "Soft first, then cracks and fissures."},
+        {"name": "Stage III", "badge": "Warty", "hemodynamics": "Nodules and desquamation", "summary": "Smooth red shiny areas appear."},
+        {"name": "Stage IV", "badge": "Carcinoma", "hemodynamics": "Usually in a fissure", "summary": "Thickening, bleeding and pain."},
+    ]},
+    "om_m19_carcinoma_pigmentation": {"title": "Varieties of Carcinoma of the Tongue (TOM p543)", "types": [
+        {"name": "Ulcerative", "badge": "Near the edge", "hemodynamics": "Everted edge", "summary": "Yellowish gray slough, indurated base."},
+        {"name": "Warty", "badge": "Exophytic", "hemodynamics": "Broad indurated base", "summary": "Rarely cauliflower-like."},
+        {"name": "Indurated plaque or mass", "badge": "Submucous", "hemodynamics": "Felt on palpation", "summary": "Little surface change."},
+        {"name": "Fissure", "badge": "Chronic", "hemodynamics": "Does not heal", "summary": "Crack that persists."},
+    ]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m19_geographic", "title": "Red Islands That Move", "clue": "Woman with burning on citrus food; red bald areas with a whitish-yellow rim, in new places since last week.", "diagnosis": "Benign migratory glossitis.", "viva_pearl": "Monro's abscess on biopsy (TOM p536)."},
+    {"id": "spot_m19_rhomboid", "title": "Red Diamond in the Midline", "clue": "Diabetic man with a smooth dusky red patch just in front of the circumvallate papillae and matching palatal erythema.", "diagnosis": "Median rhomboid glossitis with a kissing lesion.", "viva_pearl": "Look for Candida (TOM p535)."},
+    {"id": "spot_m19_tie", "title": "V-shaped Notch at the Tip", "clue": "Child who lisps; the tip notches when the tongue is put out and there is a lower midline diastema.", "diagnosis": "Ankyloglossia.", "viva_pearl": "Short or anteriorly placed frenum (TOM p531)."},
+    {"id": "spot_m19_thyroid", "title": "Mass Near the Foramen Cecum", "clue": "Girl of 15 with dysphagia and a smooth nodular mass with prominent vessels at the base of the tongue.", "diagnosis": "Lingual thyroid nodule.", "viva_pearl": "Scintigraphy before any surgery; thyroxin for 6 months (TOM p532-533)."},
+    {"id": "spot_m19_hairy", "title": "Black Hair on the Tongue", "clue": "Smoker on penicillin who gags; long brown-black papillae on the posterior dorsum lift with a probe.", "diagnosis": "Hairy tongue.", "viva_pearl": "Overgrown filiform papillae, up to 2 cm (TOM p537)."},
+    {"id": "spot_m19_palsy", "title": "Tongue Points to the Left", "clue": "Tongue deviates to the left when protruded and the left half is small and curved.", "diagnosis": "Left hypoglossal paralysis with atrophy.", "viva_pearl": "It points to the paralyzed side (TOM p541)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m19_mrg_geo", "title": "Median Rhomboid Glossitis versus Geographic Tongue (TOM p535-536)", "table": [["Median rhomboid glossitis", "Midline, fixed, males, Candida", "Antifungal"], ["Geographic tongue", "Multiple, migrates, white-yellow rim, females", "Reassurance, topical anesthetic"]]},
+    {"id": "comp_m19_thyroid_cyst", "title": "Lingual Thyroid versus Thyroglossal Duct Cyst (TOM p532-533)", "table": [["Lingual thyroid", "Tongue base, females 7:1", "Thyroxin, then excision"], ["Thyroglossal duct cyst", "Midline of the neck, yellow fluid", "Excision or enucleation"]]},
+    {"id": "comp_m19_ulcer_ca", "title": "Traumatic Ulcer versus Carcinoma of the Tongue (TOM p538, p543)", "table": [["Traumatic ulcer", "Soft, well circumscribed, painful", "Remove the sharp edge"], ["Carcinoma", "Indurated, everted, painless at first", "Biopsy, surgery or radiotherapy"]]},
+])

@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19.
 """
 
 CHAPTERS = [
@@ -564,6 +564,33 @@ CHAPTERS = [
 | **Films** | 80 kVp or more | OPG underestimates minor, overestimates major loss (DMR p436) |
 | **Before loss shows** | 6 to 8 months | Bone loss does not show activity (DMR p439) |
 | **Osseous defects** | Crater seen at 1 mm | Three wall, two wall, one wall hemiseptum (TOM p587; DMR p441-444) |"""
+            },
+            {
+                "title": "26. Oral Medicine Chapter 19: Diseases of Tongue",
+                "content": """| Item | Value | Highest-Yield Note |
+|---|---|---|
+| **Development** | 1st to 3rd arches, occipital myotomes | Tuberculum impar and lateral swellings; copula (TOM p525-526) |
+| **Papillae** | Vallate 8 to 12; filiform 500/cm2 | Taste buds on the sides of the vallate papillae (TOM p526) |
+| **Nerves** | XII to all but palatoglossus | Lingual and chorda tympani in front; IX behind (TOM p527) |
+| **Lymph** | Tip submental, body submandibular | Posterior third to both sides (TOM p527) |
+| **Macroglossia** | True, relative, apparent | Beckwith's syndrome; partial glossectomy (TOM p529-530) |
+| **Ankyloglossia** | V-shaped notch | Frenectomy at 2 to 4 years for speech (TOM p531) |
+| **Ankyloglossum superius** | Tongue to hard palate | Limb malformation, jejunal and ileal atresia (TOM p532) |
+| **Lingual thyroid** | Females 7:1, 2nd decade | 131I and 99Tc; thyroxin 6 months (TOM p532-533) |
+| **Thyroglossal cyst** | Midline near the hyoid | Yellow fluid (TOM p533) |
+| **Tongue curling** | 65 percent of Caucasians | Autosomal dominant; Gorlin sign is a different trick (TOM p533) |
+| **Fissured tongue** | Six patterns | Melkersson-Rosenthal syndrome (TOM p534) |
+| **Median rhomboid glossitis** | Males 3:1; 15 to 84 years | Before the foramen cecum; kissing lesion; Candida (TOM p535) |
+| **Geographic tongue** | Types I to IV | Monro's abscess; topical anesthetic, zinc (TOM p536-537) |
+| **Hairy tongue** | Up to 2 cm | Brush twice daily for 2 minutes; podophyllum (TOM p537-538) |
+| **Foliate papilla** | 4 to 8 leaves | Papillitis in women, later life (TOM p538) |
+| **Cranial arteritis** | Steroid 40 to 60 mg daily | Blindness is the danger (TOM p539) |
+| **Bald tongue** | Iron, B12, niacin, folate | Filiform papillae go first (TOM p539) |
+| **Glossodynia** | 0.5 percent diphenhydramine | With 0.5 percent dyclonine or lidocaine (TOM p540) |
+| **Tardive dyskinesia** | Bon-bon sign | Rabbit syndrome with lip tremor (TOM p541) |
+| **Paralysis** | Deviates to the paralyzed side | Curls to the healthy side at rest (TOM p541) |
+| **Leukoplakia** | Six S, four stages | Chronic superficial glossitis (TOM p542) |
+| **Carcinoma** | 60 percent anterior two-thirds | Margin 1 cm; jaw within 2 cm; survival 25 percent (TOM p542-544) |"""
             }
         ]
     }
