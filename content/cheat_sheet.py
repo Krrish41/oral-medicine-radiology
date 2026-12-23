@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5, 6 (with DMR Chapter 23), 7 (with DMR Chapter 34).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 14; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5, 6 (with DMR Chapter 23), 7 (with DMR Chapter 34).
 """
 
 CHAPTERS = [
@@ -1206,6 +1206,29 @@ CHAPTERS = [
 | **Hallermann-Streiff** | Francois 1958: 7 criteria | Bird face, cataract, ghost teeth (TOM p166-167) |
 | **Russell-Silver** | 1953 and 1954: 5 criteria | Triangular face, shark mouth (TOM p167-169) |
 | **Lingual bone depression** | 1 to 3 cm, below the canal | No epithelial lining (DMR p863-865) |"""
+            },
+            {
+                "title": "50. Radiology Chapter 14: Computed Tomography",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Tomography** | Tube and film opposite, about the fulcrum | Wide angle = thin layer; parasite lines = linear (DMR p272-273) |
+| **Gantry** | Aperture 70 cm; tilt plus or minus 30 degrees | 2000 kg (DMR p275) |
+| **CT tube** | 80-140 kV, 20-60 kW, focal spot 0.6-1.2 sq. mm | Source to detector 110 cm (DMR p275-276) |
+| **Detectors** | Sodium iodide, caesium iodide; xenon 20-30 atm | Xenon in third generation (DMR p276) |
+| **Pitch** | Table feed per rotation / collimation | 1 to 2 good; above 1 saves dose (DMR p278) |
+| **Useful overlap** | 30-50 percent | No extra dose in spiral CT (DMR p278) |
+| **Patient** | Fast 4 hours; remove metal and dentures | Axial: 10 degrees, 10 mm slices (DMR p280) |
+| **Hounsfield units** | Air -1000, fat -90, water 0, muscle 35-70, dense bone +1000 | H = 1000 (mu tissue - mu water) / mu water (DMR p282-283) |
+| **Bone quality** | D1 1250; D2 850-1250; D3 350-850; D4 150-350; D5 <150 HU | Table 14.2 (DMR p282) |
+| **Window** | Width = range; level = usually the center | Narrow = contrast and noise (DMR p283-284) |
+| **Artifacts** | System related; patient related | Tube ageing, detectors; motion, metal, position (DMR p285-286) |
+| **Generations** | Pencil; narrow fan; wide fan; wide fan; electron beam | 2.5 min, 10 s, 0.5 s, 1 s, 33 ms (DMR p286) |
+| **Ring; streak** | Third generation; fourth generation | Current scanners are third generation design (DMR p287-288) |
+| **Helical CT** | Kalender and Katada, early 1990s | Slip rings, switched mode power supply (DMR p288-289) |
+| **SSD; MIP; VRT** | Threshold; highest density; all voxels | SSD hardly suitable for diagnosis (DMR p291-292) |
+| **Dentascan** | Schwarz, 1987; 1 mm, 140 kV, 70 mA | Best for vertical root fracture (DMR p293-295) |
+| **CBCT** | Cone beam; 80 kVp, 5 mA, 12-24 s; 0.1 mm slice | 3-20 percent of CT dose (DMR p295-297) |
+| **TACT** | Optical aperture theory, six steps | Geometry found after acquisition (DMR p299) |"""
             }
         ]
     }

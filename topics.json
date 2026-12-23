@@ -14858,18 +14858,208 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 97,
-    "readingTime": "97 min read",
+    "id": "conventional-tomography-body-section-radiography-principle-movements-fulcrum-systems-and-uses",
+    "title": "Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "omr",
     "portalName": "Oral Medicine and Radiology Pro",
     "paper": "Year IV \u00b7 OMR",
     "chapter": 783,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/conventional-tomography-body-section-radiography-principle-movements-fulcrum-systems-and-uses",
+    "order": 783,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "conventional-tomography-body-section-radiography-principle-movements-fulcrum-systems-and-uses"
+    ]
+  },
+  {
+    "id": "computed-tomography-principle-indications-gantry-x-ray-tube-detectors-and-scanning-geometry",
+    "title": "Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 784,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/computed-tomography-principle-indications-gantry-x-ray-tube-detectors-and-scanning-geometry",
+    "order": 784,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "computed-tomography-principle-indications-gantry-x-ray-tube-detectors-and-scanning-geometry"
+    ]
+  },
+  {
+    "id": "ct-scanning-parameters-collimation-increment-pitch-rotation-time-mas-patient-preparation-positioning-and-radiation-dose",
+    "title": "CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 785,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/ct-scanning-parameters-collimation-increment-pitch-rotation-time-mas-patient-preparation-positioning-and-radiation-dose",
+    "order": 785,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "ct-scanning-parameters-collimation-increment-pitch-rotation-time-mas-patient-preparation-positioning-and-radiation-dose"
+    ]
+  },
+  {
+    "id": "ct-image-display-consoles-pixel-voxel-hounsfield-units-partial-volume-effect-filters-and-windowing",
+    "title": "CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 786,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/ct-image-display-consoles-pixel-voxel-hounsfield-units-partial-volume-effect-filters-and-windowing",
+    "order": 786,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "ct-image-display-consoles-pixel-voxel-hounsfield-units-partial-volume-effect-filters-and-windowing"
+    ]
+  },
+  {
+    "id": "ct-image-generation-back-projection-and-convolution-ct-artifacts-advantages-and-limitations",
+    "title": "CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 787,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/ct-image-generation-back-projection-and-convolution-ct-artifacts-advantages-and-limitations",
+    "order": 787,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "ct-image-generation-back-projection-and-convolution-ct-artifacts-advantages-and-limitations"
+    ]
+  },
+  {
+    "id": "generations-of-ct-scanners-electron-beam-helical-multislice-dual-source-256-slice-inverse-geometry-ct-and-volume-imaging",
+    "title": "Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 788,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/generations-of-ct-scanners-electron-beam-helical-multislice-dual-source-256-slice-inverse-geometry-ct-and-volume-imaging",
+    "order": 788,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "generations-of-ct-scanners-electron-beam-helical-multislice-dual-source-256-slice-inverse-geometry-ct-and-volume-imaging"
+    ]
+  },
+  {
+    "id": "three-dimensional-ct-multiplanar-reformatting-ssd-mip-volume-rendering-virtual-endoscopy-and-ct-angiography",
+    "title": "Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 789,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/three-dimensional-ct-multiplanar-reformatting-ssd-mip-volume-rendering-virtual-endoscopy-and-ct-angiography",
+    "order": 789,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "three-dimensional-ct-multiplanar-reformatting-ssd-mip-volume-rendering-virtual-endoscopy-and-ct-angiography"
+    ]
+  },
+  {
+    "id": "dentascan-imaging-procedure-indications-advantages-and-limitations-interactive-ct",
+    "title": "Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 790,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/dentascan-imaging-procedure-indications-advantages-and-limitations-interactive-ct",
+    "order": 790,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "dentascan-imaging-procedure-indications-advantages-and-limitations-interactive-ct"
+    ]
+  },
+  {
+    "id": "cone-beam-computed-tomography-cbct-principle-exposure-comparison-with-ct-and-dental-applications",
+    "title": "Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 791,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/cone-beam-computed-tomography-cbct-principle-exposure-comparison-with-ct-and-dental-applications",
+    "order": 791,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "cone-beam-computed-tomography-cbct-principle-exposure-comparison-with-ct-and-dental-applications"
+    ]
+  },
+  {
+    "id": "tuned-aperture-computed-tomography-tact-spect-ct-and-pet-ct-hybrid-scanners-and-the-ct-glossary",
+    "title": "Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 792,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/tuned-aperture-computed-tomography-tact-spect-ct-and-pet-ct-hybrid-scanners-and-the-ct-glossary",
+    "order": 792,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "tuned-aperture-computed-tomography-tact-spect-ct-and-pet-ct-hybrid-scanners-and-the-ct-glossary"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
+    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 99,
+    "readingTime": "99 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 793,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "order": 783,
+    "order": 793,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omr",

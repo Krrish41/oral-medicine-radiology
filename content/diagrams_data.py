@@ -2041,3 +2041,12 @@ _spec_om.loader.exec_module(_mod_om)
 _REGISTRY.update(_mod_om.REGISTRY)
 LAYMAN_ANALOGIES.update(_mod_om.LAYMAN_ANALOGIES)
 FLASHCARDS.update(_mod_om.FLASHCARDS)
+
+
+# ---------------------------------------------------------------- Part B: Radiology, DMR Reference Chapters 14 to 18
+_spec_rad = _ilu.spec_from_file_location('omr_diagrams_rad', _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'diagrams_rad.py'))
+_mod_rad = _ilu.module_from_spec(_spec_rad)
+_spec_rad.loader.exec_module(_mod_rad)
+_REGISTRY.update(_mod_rad.REGISTRY)
+LAYMAN_ANALOGIES.update(_mod_rad.LAYMAN_ANALOGIES)
+FLASHCARDS.update(_mod_rad.FLASHCARDS)
