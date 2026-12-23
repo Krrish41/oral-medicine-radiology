@@ -82,7 +82,7 @@
 77. [Natal and Neonatal Teeth; Post-permanent Dentition](#om_m06_natal_teeth) - *Oral Medicine: Developmental Disorders*
 78. [Amelogenesis Imperfecta](#om_m06_amelogenesis_imperfecta) - *Oral Medicine: Developmental Disorders*
 79. [Dentinogenesis Imperfecta](#om_m06_dentinogenesis_imperfecta) - *Oral Medicine: Developmental Disorders*
-80. [Osteogenesis Imperfecta](#om_m06_osteogenesis_imperfecta) - *Oral Medicine: Developmental Disorders*
+80. [Osteogenesis Imperfecta and the Teeth](#om_m06_osteogenesis_imperfecta) - *Oral Medicine: Developmental Disorders*
 81. [Dentin Dysplasia](#om_m06_dentin_dysplasia) - *Oral Medicine: Developmental Disorders*
 82. [Regional Odontodysplasia (Ghost Teeth)](#om_m06_regional_odontodysplasia) - *Oral Medicine: Developmental Disorders*
 83. [Enamel Hypoplasia: Types, Causes and Management](#om_m06_enamel_hypoplasia) - *Oral Medicine: Developmental Disorders*
@@ -11024,7 +11024,7 @@ Both dentitions; enamel of normal thickness, **very thin dentin**; opalescent, *
 ---
 
 <a id='om_m06_osteogenesis_imperfecta'></a>
-## Osteogenesis Imperfecta
+## Osteogenesis Imperfecta and the Teeth
 **Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
 
 ### High-Yield Key Points

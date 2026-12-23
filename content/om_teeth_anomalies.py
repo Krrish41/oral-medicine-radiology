@@ -24,7 +24,7 @@ Topics
 16. Natal and Neonatal Teeth; Post-permanent Dentition
 17. Amelogenesis Imperfecta
 18. Dentinogenesis Imperfecta
-19. Osteogenesis Imperfecta
+19. Osteogenesis Imperfecta and the Teeth
 20. Dentin Dysplasia
 21. Regional Odontodysplasia (Ghost Teeth)
 22. Enamel Hypoplasia: Types, Causes and Management
@@ -1224,7 +1224,7 @@ Both dentitions; enamel of normal thickness, **very thin dentin**; opalescent, *
         "Rule for children aged 5 to 15?|Do not extract [DMR p468]",
         "Material used to cover teeth under an overdenture?|Fluoride-releasing glass ionomer cement [TOM p126]"]),
 
-    _topic("osteogenesis_imperfecta", "Osteogenesis Imperfecta", _SHORT, [
+    _topic("osteogenesis_imperfecta", "Osteogenesis Imperfecta and the Teeth", _SHORT, [
         "Brittle bone disease, Lobstein disease (DMR p468).",
         "Inborn error in synthesis of type I collagen; autosomal dominant (DMR p468-469).",
         "Congenital or Vrolik's type; tarda or Lobstein's type (DMR p469).",
