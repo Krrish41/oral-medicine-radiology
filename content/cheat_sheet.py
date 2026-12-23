@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697).
 """
 
 CHAPTERS = [
@@ -945,6 +945,35 @@ CHAPTERS = [
 | **Tests** | ELISA screens, Western blot confirms | env, pol, gag bands (TOM p852-853) |
 | **HAART** | Two NRTI with PI or NNRTI | CD4 and load every 3 to 4 months (TOM p854) |
 | **Needle prick** | Soap and water; PEP in 2 hours | Not after 72 hours; 4 weeks (TOM p855) |"""
+            },
+            {
+                "title": "39. Oral Medicine Chapter 33: Endocrine Disorders",
+                "content": """| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Endocrine classification** | 8 groups | Negative feedback; hypothalamus commands (DMR p682-683) |
+| **Bone turnover** | Trabecular 20, cortical 5 percent | Teeth stand out in pale bone (DMR p681) |
+| **T3 and T4** | 83 percent of T3 from T4 | T4 is a prohormone; PTH has 84 amino acids (TOM p858) |
+| **Gigantism and acromegaly** | 7 to 8 feet; class III | Pegvisomant 10 then 20 mg a day (TOM p859-860) |
+| **Dwarfism** | Third molar buds absent | After puberty Simmond's; postpartum Sheehan's (TOM p860-861) |
+| **Progeria** | Death before 27 years | Beak nose, irregular dentin (TOM p861) |
+| **Hyperthyroidism** | T3, T4 up; TSH down | Carbimazole 40 to 60 mg; early eruption (TOM p862) |
+| **Hypothyroidism** | TSH up; T3, T4 down | Wormian bones; sedatives cause coma (TOM p863) |
+| **Hyperparathyroidism** | Primary: Ca up, P down, ALP up | Secondary: Ca down, P and ALP up (TOM p865) |
+| **Its radiograph** | Phalanges first; pepper-pot skull | Loss of lamina dura; brown tumor (TOM p865) |
+| **Hypoparathyroidism** | Calcium below 7 mg/dL | Trousseau 3 minutes; Chvostek tap (TOM p866) |
+| **Albright osteodystrophy** | Ia, Ib, Ic, II | Short 4th metacarpal; dagger pulp stone (TOM p867) |
+| **Diabetes types** | I no insulin; II resistance | MODY; gestational; secondary (TOM p868; DMR p694) |
+| **Diabetes in the mouth** | Abscess, candidiasis, dry socket | Bilateral painless parotid (TOM p869-870) |
+| **Diabetes tests and drugs** | Above 140; GTT 200 mg/dL | Metformin 500 mg 12 hourly (TOM p870-871) |
+| **Diabetes in the chair** | Morning, short, no epinephrine | Glucose drink ready (TOM p871) |
+| **Diabetes insipidus** | No vasopressin | Urine of low specific gravity (TOM p871) |
+| **Addison's disease** | K up; Na, Cl down | Hydrocortisone 15 mg and 5 mg (TOM p872) |
+| **Adrenogenital syndrome** | Excess androgen | Premature eruption (TOM p872) |
+| **Cushing's syndrome** | Moon face, buffalo hump, striae | Not suppressed by dexamethasone (TOM p873) |
+| **Adrenal crisis** | Hydrocortisone 100 to 200 mg | Double or triple dose before surgery (TOM p874) |
+| **Gonads** | Hyper: short adult | Hypo: pointed chin, large sinuses (TOM p874) |
+| **Pregnancy** | Second trimester safest | Left side for supine hypotension (TOM p875) |
+| **Menopause** | 40 to 55 years | Burning mouth, desquamative gingivitis (TOM p875) |"""
             }
         ]
     }

@@ -11346,3 +11346,323 @@ LAYMAN_ANALOGIES.update({
 })
 
 FLASHCARDS.update(_cards25(_chapters_of("om_aids")))
+
+
+# ---------------------------------------------------------------- TOM Chapter 33 with DMR Chapter 29 (endocrine disorders)
+
+def _sk33(x, y, s=1.0, sella=10, jaw=0, sinus=10, vault=3, over="", fill="#475569"):
+    """Lateral skull facing left. jaw: forward shift of the mandible; sella and sinus: size."""
+    q = lambda a, b: f"{x + a * s:.0f} {y + b * s:.0f}"
+    r = _path(f"M{q(-52, 6)} Q{q(-66, -66)} {q(8, -70)} Q{q(76, -66)} {q(68, -8)} Q{q(64, 16)} {q(30, 18)} L{q(-6, 14)} L{q(-14, 34)} L{q(-54, 32)} Z", "#e2e8f0", vault, fill)
+    r += _oval(x - 36 * s, y - 2 * s, 12 * s, 11 * s, "#0b1329", "#cbd5e1") + _oval(x - 50 * s, y - 24 * s, sinus * 0.6 * s, sinus * s, "#0b1329", "#93c5fd")
+    r += _oval(x + 4 * s, y + 2 * s, sella * s, sella * 0.8 * s, "#7f1d1d", "#fbbf24", 2)
+    r += _path(f"M{q(-52 - jaw, 42)} L{q(8 - jaw / 2, 40)} L{q(18, 14)} L{q(28, 12)} L{q(24, 52)} Q{q(18, 66)} {q(0, 66)} L{q(-46 - jaw, 66)} Q{q(-60 - jaw, 62)} {q(-52 - jaw, 42)} Z", "#e2e8f0", 2, fill)
+    return r + "".join(f'<rect x="{x + (a - 0) * s:.0f}" y="{y + 32 * s:.0f}" width="{7 * s:.0f}" height="{7 * s:.0f}" rx="2" fill="#f1f5f9"/><rect x="{x + (a - jaw) * s:.0f}" y="{y + 40 * s:.0f}" width="{7 * s:.0f}" height="{8 * s:.0f}" rx="2" fill="#f1f5f9"/>' for a in (-50, -40, -30, -20)) + over
+
+
+def _svg_m33_over():
+    def b(x, y):
+        o = _oval(x, y - 64, 4, 4, "#f472b6", "none", 0) + _oval(x, y - 42, 9, 4.5, "#fbbf24", "none", 0) + _dots([(x - 6, y - 39), (x + 6, y - 39)], 2, "#34d399") + _oval(x - 9, y - 4, 5, 4, "#fb923c", "none", 0) + _oval(x + 9, y - 4, 5, 4, "#fb923c", "none", 0) + _oval(x + 2, y + 5, 11, 3.5, "#fde68a", "none", 0) + _dots([(x - 5, y + 24), (x + 5, y + 24)], 3.5, "#c084fc")
+        return _bod30(x, y, [(0, -64, "pituitary: GH, ACTH, TSH, FSH, LH, prolactin", "#f9a8d4", 1), (-8, -42, "thyroid: T3, T4, thyrocalcitonin", _YEL, -1), (6, -39, "parathyroid: PTH", _GRN, 1), (-9, -4, "adrenal: cortisol, aldosterone, epinephrine", "#fdba74", -1), (12, 5, "pancreas: insulin", "#fde68a", 1), (-5, 24, "gonads: estrogen, progesterone, testosterone", "#d8b4fe", -1)], o)
+    return _m12("ENDOCRINE GLANDS (TOM p857; DMR p682-683)", [("GLANDS AND HORMONES", b, [])],
+        [("Negative feedback", _WHT), ("Hypothalamus commands", _YEL), ("Medulla, posterior pituitary: nerves", _WHT)],
+        [("Disorders: pituitary, thyroid, parathyroid, pancreas, adrenal, gonads, physiological, oral contraceptives", _WHT)], cap=10, art=180)
+
+
+def _svg_m33_radio():
+    def jaw(kind, base, tooth):
+        def f(x, y):
+            r = _tex31(x - 84, y - 14, 168, 74, kind, base) + "".join(_tooth(x + a, y - 16, 44, col=tooth, s=1.15) for a in (-54, -18, 18, 54)) + _oval(x, y + 42, 74, 5, "none", "#e2e8f0", 1.5)
+            return r + _line(x - 84, y + 58, x + 84, y + 58, "#f8fafc" if kind != "glass" or base != "#334155" else "#64748b")
+        return f
+    return _m12("SYSTEMIC DISEASE IN THE JAW RADIOGRAPH (DMR p681)", [("NORMAL", jaw("lines", "#64748b", "#e2e8f0"), ["Clear lower cortex"]), ("LOW DENSITY", jaw("plain", "#1f2937", "#f8fafc"), [("Teeth stand out; thin cortex", _YEL)]), ("HIGH DENSITY", jaw("plain", "#cbd5e1", "#f1f5f9"), [("Lower cortex merges", _YEL)])],
+        [("Trabecular turnover 20 percent", _WHT), ("Cortical 5 percent", _WHT), ("5 to 10 percent of bone a year", _WHT)],
+        [("A endocrine, B nutritional metabolic, C blood disorders", _YEL)], cap=36, art=150)
+
+
+def _svg_m33_phys():
+    def loop(x, y):
+        r = _box(x - 80, y - 82, 160, 28, "HYPOTHALAMUS: TRH", "#c084fc", 11) + _box(x - 80, y - 26, 160, 28, "PITUITARY: TSH", "#f472b6", 11) + _box(x - 80, y + 30, 160, 28, "THYROID: T3, T4", "#fbbf24", 11)
+        return r + _arr(x, y - 54, x, y - 28) + _arr(x, y + 2, x, y + 28) + _path(f"M{x + 80} {y + 44} H{x + 124} V{y - 12} H{x + 86}", "#ef4444", 2, "none", "5,4") + _path(f"M{x + 92} {y - 18} L{x + 82} {y - 12} L{x + 92} {y - 6}", "#ef4444", 2) + _t(x + 136, y + 20, "minus", _RED, 12, "start")
+    def pth(x, y):
+        r = _box(x - 60, y - 84, 120, 28, "PTH, 84 amino acids", "#34d399", 10.5) + "".join(_arr(x + a * 0.4, y - 56, x + a, y - 34) for a in (-126, 0, 126))
+        r += f'<rect x="{x - 152}" y="{y - 20}" width="52" height="16" rx="8" fill="#e2e8f0"/>' + _kid30(x, y - 4, 0.55) + _path(f"M{x + 98} {y - 18} h50 v13 h-46 v13 h46", "#fda4af", 8)
+        return r + _t(x - 126, y + 28, "bone: osteolysis", _WHT, 11) + _t(x, y + 40, "kidney: keeps calcium", _WHT, 11) + _t(x + 126, y + 28, "gut: vitamin D", _WHT, 11) + _t(x, y + 68, "serum calcium rises", _GRN, 12.5, weight="700")
+    return _m12("HORMONE CONTROL (TOM p857-858)", [("THYROID FEEDBACK", loop, []), ("PARATHYROID", pth, [])],
+        [("83 percent of T3 from T4", _WHT), ("Thyrocalcitonin lowers calcium", _YEL), ("Parathyroid: no pituitary control", _WHT)],
+        [("Adrenal medulla: epinephrine, norepinephrine. Cortex: cortisol, aldosterone, sex hormones", _WHT)], cap=12, art=180)
+
+
+def _svg_m33_hyperpit():
+    sk = lambda x, y: _sk33(x, y - 6, 1.15, sella=18, jaw=22, sinus=17, vault=7) + _lb30(x, y - 6, [(6, 0, "ballooned sella", _YEL, 1), (-60, -28, "large sinus", "#93c5fd", -1), (64, -44, "thick outer table", _WHT, 1), (-84, 60, "class III jaw", _RED, -1)], 104)
+    gi = lambda x, y: _person(x - 60, y + 26, 0.75) + _person(x + 44, y, 1.28, "#7f1d1d") + _t(x - 60, y + 88, "normal", _WHT, 11) + _t(x + 44, y + 92, "7 to 8 feet", _RED, 11.5)
+    return _m12("GIGANTISM AND ACROMEGALY (TOM p859-860; DMR p682-685)", [("ACROMEGALY", sk, []), ("GIGANTISM", gi, [])],
+        [("Before closure: gigantism", _YEL), ("After closure: acromegaly", _YEL), ("Fanned teeth, large tongue", _WHT), ("Hypercementosis", _WHT)],
+        [("Growth hormone by radioimmunoassay. Trans-sphenoidal surgery, octreotide, pegvisomant", _GRN)], cap=12, art=200)
+
+
+def _svg_m33_hypopit():
+    pe = lambda x, y: _person(x - 60, y, 1.2) + _person(x + 50, y + 34, 0.62, "#7f1d1d") + _t(x - 60, y + 86, "same age", _WHT, 11) + _t(x + 50, y + 86, "small, in proportion", _YEL, 11)
+    def tee(x, y):
+        r = f'<rect x="{x - 150}" y="{y - 10}" width="300" height="62" rx="8" fill="#475569" stroke="#94a3b8"/>'
+        for a in (-104, -58, -12): r += _tooth(x + a, y - 12, 22, col="#fef3c7", s=0.95) + _path(f"M{x + a - 11} {y + 24} q11 -12 22 0 l-3 16 M{x + a + 11} {y + 24} l-3 16 M{x + a - 11} {y + 24} l3 16", "#f1f5f9", 3)
+        r += _path(f"M{x + 40} {y - 12} q16 -16 32 0 l-4 24 M{x + 40} {y - 12} l4 24", "#f1f5f9", 4) + _oval(x + 118, y + 16, 17, 14, "none", "#ef4444", 2)
+        return r + _t(x - 58, y - 46, "retained deciduous", _YEL, 11.5) + _t(x + 56, y - 46, "short, open root", _YEL, 11.5) + _t(x + 118, y + 70, "no third molar bud", _RED, 11.5)
+    return _m12("HYPOPITUITARISM (TOM p860-861; DMR p685-686)", [("DWARFISM", pe, []), ("JAW", tee, [])],
+        [("After puberty: Simmond's", _WHT), ("Postpartum: Sheehan's", _RED), ("Late shedding, crowding", _YEL)],
+        [("Growth is retarded more than bone and dental development", _YEL)], cap=12, art=190)
+
+
+def _svg_m33_progeria():
+    f = lambda x, y: _prof(x + 6, y, 1.12) + _path(f"M{x - 44} {y - 16} Q{x - 78} {y - 4} {x - 68} {y + 16} L{x - 46} {y + 12} Z", "#cbd5e1", 1.5, "#5b6b86") + _path(f"M{x + 8} {y - 52} q14 10 8 26 q-6 10 6 18 M{x + 30} {y - 44} q10 12 4 24", "#93c5fd", 2) + _lb30(x, y, [(20, -34, "prominent veins, no hair", "#93c5fd", 1), (-70, 6, "beak nose", _YEL, -1), (-42, 46, "small chin", _YEL, -1)], 82)
+    t = lambda x, y: _tooth(x, y - 14, 74, s=2.6) + _path(f"M{x - 9} {y - 24} h18 l-6 70 h-6 Z", "#7f1d1d", 1, "#ef4444") + _pat(x, y - 14, ((-8, -8), (8, -8), (5, 22), (-5, 22)), "#fbbf24") + _lb30(x, y, [(4, -10, "irregular dentin", _YEL, 1), (1, 32, "narrow pulp", _RED, 1)], 56)
+    return _m12("PROGERIA (TOM p861; DMR p686-687)", [("FACE", f, []), ("TOOTH", t, [])],
+        [("Autosomal dominant", _WHT), ("Squeaky voice", _WHT), ("Osteoporosis", _WHT), ("Death before 27 years", _RED)],
+        [("Normal or above normal intelligence. No treatment", _YEL)], cap=12, art=180)
+
+
+def _svg_m33_hyperthy():
+    def f(x, y):
+        r = _path(f"M{x - 22} {y + 46} V{y + 84} H{x + 22} V{y + 46}", "#cbd5e1", 1.5, "#5b6b86") + _face(x, y - 12, 1.0) + "".join(_oval(x + k * 18, y - 26, 13, 11, "#f8fafc", "#1e293b") + _oval(x + k * 18, y - 26, 4, 4, "#1e293b", "none", 0) for k in (-1, 1))
+        return r + _oval(x - 16, y + 68, 17, 14, "#f59e0b", "#fde68a") + _oval(x + 16, y + 68, 17, 14, "#f59e0b", "#fde68a") + _lb30(x, y, [(28, -26, "exophthalmos", _YEL, 1), (30, 68, "goiter", _YEL, 1)], 60)
+    def e(x, y):
+        r = _path(f"M{x - 95} {y - 34} " + " ".join(f"h12 l4 -26 l6 40 l5 -14" for _ in range(7)), "#ef4444", 2.5) + _t(x, y - 72, "fast pulse", _RED, 12)
+        return r + "".join(_tooth(x + a, y + 34, 26, col=c, s=0.95) for a, c in ((-60, "#f1f5f9"), (-30, "#f1f5f9"), (0, "#f1f5f9"), (30, "#f1f5f9"), (60, "#f1f5f9"))) + _t(x, y + 82, "permanent teeth too early", _YEL, 12)
+    h = lambda x, y: _hand28(x, y, _SKN) + "".join(_path(f"M{x - 52 + k * 104} {y - 44} q8 8 0 16 q-8 8 0 16", "#fbbf24", 2) for k in (0, 1))
+    return _m12("HYPERTHYROIDISM (TOM p861-862; DMR p687-688)", [("FACE AND NECK", f, []), ("PULSE AND TEETH", e, []), ("HAND", h, [("Fine tremor, warm and moist", _YEL)])],
+        [("T3, T4 high; TSH low", _WHT), ("Weight falls, hunger rises", _WHT), ("Thyroid storm", _RED), ("Avoid epinephrine", _RED)],
+        [("Carbimazole 40 to 60 mg at first; surgery; iodine 131; propranolol", _GRN)], cap=36, art=175)
+
+
+def _svg_m33_hypothy():
+    f = lambda x, y: _face(x, y, 1.1) + _oval(x, y + 36, 27, 12, "#fda4af", "#881337") + _path(f"M{x - 14} {y + 36} Q{x - 14} {y + 66} {x} {y + 66} Q{x + 14} {y + 66} {x + 14} {y + 36} Z", "#881337", 1.5, _TNG) + _path(f"M{x - 12} {y + 6} Q{x} {y - 4} {x + 12} {y + 6}", "#1e293b", 2) + _glow(x - 20, y - 2, 13, 5, "#94a3b8", 0.8) + _glow(x + 20, y - 2, 13, 5, "#94a3b8", 0.8) + _lb30(x, y, [(6, 2, "flat bridge", _WHT, 1), (24, 36, "thick lip", _YEL, 1), (6, 58, "large tongue", _YEL, 1)], 60)
+    def w(x, y):
+        r = _oval(x, y, 82, 64, "#475569", "#e2e8f0", 3) + _path(f"M{x - 80} {y + 4} l12 -8 l10 10 l12 -10 l12 10 l12 -10 l12 10 l12 -10 l12 10 l12 -10 l12 10 l12 -8 l10 6", "#e2e8f0", 2)
+        return r + "".join(_oval(x + a, y + b, 10, 7, "#94a3b8", "#fde68a", 2) for a, b in ((-44, 0), (-10, 0), (26, 0), (54, 2))) + _t(x, y + 82, "wormian bones in the suture", _YEL, 11.5)
+    t = lambda x, y: _tooth(x, y - 14, 60, s=2.6) + _path(f"M{x - 19} {y - 40} h38 l-13 70 h-12 Z", "#7f1d1d", 1.2, "#ef4444") + _t(x, y + 78, "large pulp, thin enamel", _YEL, 11.5)
+    return _m12("HYPOTHYROIDISM (TOM p862-863; DMR p688-690)", [("CRETINISM", lambda x, y: f(x - 28, y), []), ("SKULL", w, []), ("TOOTH", t, [])],
+        [("Infant: cretinism", _WHT), ("Child: juvenile myxedema", _WHT), ("Adult: myxedema", _WHT), ("TSH high; T3, T4 low", _YEL)],
+        [("Sedatives and analgesics can precipitate coma. Levothyroxine", _RED)], cap=12, art=180)
+
+
+def _svg_m33_hyperpara():
+    def tri(x, y):
+        r = _kid30(x - 126, y - 20, 0.9) + _dots([(x - 130, y - 14), (x - 122, y - 4)], 5, "#fde047") + f'<rect x="{x - 28}" y="{y - 32}" width="60" height="22" rx="11" fill="#e2e8f0"/>' + _dots([(x - 14, y - 26), (x + 2, y - 16), (x + 16, y - 26)], 5, "#0b1329")
+        r += _path(f"M{x + 100} {y - 46} Q{x + 90} {y + 14} {x + 130} {y + 8} Q{x + 160} {y} {x + 148} {y - 30} Q{x + 128} {y - 26} {x + 120} {y - 48} Z", "#fda4af", 2, "#be123c") + _oval(x + 126, y - 8, 8, 5, "#fde68a", "#450a0a", 2)
+        return r + _t(x - 126, y + 48, "stones", _YEL, 13, weight="700") + _t(x, y + 48, "bones", _YEL, 13, weight="700") + _t(x + 126, y + 48, "ulcers", _YEL, 13, weight="700") + _t(x, y - 66, "classic triad", _WHT, 12)
+    def se(x, y):
+        r = _line(x - 150, y + 8, x + 160, y + 8, "#94a3b8")
+        for i, (n, a, b) in enumerate((("Calcium", 1, -1), ("Phosphorus", -1, 1), ("Alk. phosphatase", 1, 1))):
+            for k, v, c in ((-14, a, "#f87171"), (14, b, "#60a5fa")):
+                cx = x - 98 + 104 * i + k
+                r += f'<rect x="{cx - 10}" y="{y + 8 - (46 if v > 0 else 0)}" width="20" height="46" fill="{c}"/>'
+            r += _t(x - 98 + 104 * i, y + 72, n, _WHT, 11.5)
+        return r + _t(x - 60, y - 62, "primary", _RED, 12, weight="700") + _t(x + 60, y - 62, "secondary", "#93c5fd", 12, weight="700") + _t(x - 152, y + 4, "normal", _WHT, 10, "start")
+    return _m12("HYPERPARATHYROIDISM (TOM p864-866; DMR p690-692)", [("STONES, BONES, ULCERS", tri, []), ("SERUM", se, [])],
+        [("Primary: gland", _RED), ("Secondary: low calcium", "#93c5fd"), ("Tertiary: tumor after secondary", _WHT), ("Ectopic: malignant disease", _WHT)],
+        [("Female to male 3:1. Loose, drifting teeth and brown tumor", _YEL)], cap=12, art=170)
+
+
+def _svg_m33_hprad():
+    fi = lambda x, y: _path(f"M{x - 16} {y - 58} H{x + 16} L{x + 11} {y - 34} V{y + 26} L{x + 18} {y + 56} H{x - 18} L{x - 11} {y + 26} V{y - 34} Z", "#cbd5e1", 1.5, "#e2e8f0") + "".join(_oval(x + 12, y - 28 + 12 * i, 5, 5, "#0b1329", "none", 0) for i in range(5)) + _arr(x + 46, y - 4, x + 22, y - 4, "#ef4444")
+    sk = lambda x, y: _oval(x, y, 74, 58, "#64748b", "#cbd5e1", 1.5) + "".join(f'<circle cx="{x - 60 + 12 * i + (j % 2) * 6}" cy="{y - 40 + 11 * j}" r="2.6" fill="#0b1329"/>' for i in range(11) for j in range(8) if ((i * 12 - 60) / 70) ** 2 + ((j * 11 - 40) / 54) ** 2 < 0.8)
+    la = lambda x, y: _tex31(x - 74, y - 20, 148, 78, "glass", "#475569") + _tooth(x - 32, y - 22, 54, s=1.5) + _tooth(x + 32, y - 22, 54, s=1.5) + _path(f"M{x - 52} {y - 14} L{x - 41} {y + 40} Q{x - 32} {y + 48} {x - 23} {y + 40} L{x - 12} {y - 14}", "#fbbf24", 2.5, "none", "4,8")
+    br = lambda x, y: _jaw16(x, y, 0.92) + _teeth16(x, y - 4, (-68, -50, 8, 24)) + _pat(x - 14, y + 20, ((-26, -14), (-4, -20), (22, -14), (26, 6), (6, 18), (-22, 12)), "#7c2d12", "#fbbf24", 1.5)
+    return _m12("HYPERPARATHYROIDISM: RADIOGRAPHS (TOM p864-866; DMR p692)", [("PHALANX", fi, [("Earliest: ragged border", _YEL)]), ("SKULL", sk, [("Pepper-pot", _YEL)]), ("LAMINA DURA", la, [("Lost; ground glass bone", _YEL)]), ("BROWN TUMOR", br, [("Late; ill-defined, no trabeculae", _RED)])],
+        [("Change in 1 of 5 patients", _WHT), ("Mature teeth keep their mineral", _WHT), ("Moth eaten in some", _WHT)],
+        [("Same histology as giant cell granuloma: test serum calcium", _RED)], cap=40, art=150)
+
+
+def _svg_m33_hypopara():
+    def tr(x, y):
+        r = f'<rect x="{x - 150}" y="{y - 24}" width="150" height="34" rx="16" fill="{_SKN}"/><rect x="{x - 122}" y="{y - 32}" width="58" height="50" rx="8" fill="#1e3a8a" stroke="#93c5fd"/>'
+        r += _path(f"M{x - 6} {y - 24} Q{x + 24} {y - 24} {x + 32} {y + 4} L{x + 28} {y + 12} L{x - 6} {y + 10} Z", "#7c2d12", 1.5, _SKN) + "".join(f'<rect x="{x + 12 + 7 * i}" y="{y - 4 + i}" width="9" height="54" rx="4.5" fill="{_SKN}" stroke="#7c2d12"/>' for i in range(4)) + _path(f"M{x + 4} {y + 4} L{x + 20} {y + 38}", _SKN, 9)
+        return r + _t(x - 93, y - 44, "cuff, 3 minutes", "#93c5fd", 12) + _t(x + 26, y + 70, "carpopedal spasm", _YEL, 12)
+    ch = lambda x, y: _prof(x - 10, y, 1.1) + _arr(x + 66, y - 30, x + 2, y - 2, "#ef4444") + _t(x + 70, y - 34, "tap here", _RED, 12, "start") + _path(f"M{x - 72} {y + 22} q-9 5 -2 12 M{x - 80} {y + 18} q-14 9 -3 20", "#fbbf24", 2.5) + _t(x - 90, y + 32, "lip twitches", _YEL, 12, "end")
+    return _m12("HYPOPARATHYROIDISM (TOM p866; DMR p693-694)", [("TROUSSEAU'S SIGN", tr, []), ("CHVOSTEK SIGN", ch, [])],
+        [("After thyroid surgery", _RED), ("Calcium below 7 mg/dL", _YEL), ("Enamel hypoplasia", _WHT), ("Basal ganglion calcifies", _WHT)],
+        [("Calcium with vitamin D; severe: intravenous calcium gluconate", _GRN)], cap=12, art=170)
+
+
+def _svg_m33_pseudo():
+    def ha(x, y):
+        r = "".join(f'<rect x="{x - 42 + 24 * i}" y="{y - 60 + c}" width="13" height="36" rx="5" fill="#e2e8f0"/><rect x="{x - 42 + 24 * i}" y="{y - 20 + c}" width="13" height="{h}" rx="5" fill="{k}"/>' for i, (c, h, k) in enumerate(((0, 66, "#cbd5e1"), (-6, 72, "#cbd5e1"), (22, 40, "#fbbf24"), (12, 52, "#cbd5e1"))))
+        return r + _lb30(x, y, [(18, 24, "short 4th", _YEL, 1)], 48)
+    t = lambda x, y: _tooth(x, y - 14, 52, s=2.6) + _path(f"M{x - 17} {y - 34} h34 l-11 66 h-12 Z", "#7f1d1d", 1.2, "#ef4444") + _path(f"M{x - 6} {y - 28} h12 l-6 48 Z", "#fff", 1, "#f8fafc") + _lb30(x, y, [(2, -10, "dagger", _WHT, 1)], 40)
+    ce = lambda x, y: f'<rect x="{x - 92}" y="{y - 30}" width="184" height="94" rx="14" fill="#1e293b" stroke="#93c5fd" stroke-width="2"/>' + _path(f"M{x - 70} {y - 46} v14 h26 v-14", "#fbbf24", 4) + _dots([(x - 57, y - 54)], 7, "#34d399") + _t(x - 40, y - 52, "PTH", _GRN, 11.5, "start") + "".join(_oval(x + a, y + b, 20, 15, "#334155", c, 2) + _t(x + a, y + b + 5, n, c, 13) for a, b, n, c in ((-57, -8, "Ib", _YEL), (-6, 6, "Ia", _RED), (50, 6, "Ic", "#d8b4fe"))) + _arr(x + 40, y + 24, x + 18, y + 42) + _t(x - 10, y + 54, "cAMP, then type II", _WHT, 11.5)
+    return _m12("ALBRIGHT HEREDITARY OSTEODYSTROPHY (TOM p866-868)", [("HAND", ha, []), ("TOOTH", t, []), ("TARGET CELL", ce, [])],
+        [("Short stature, round face", _WHT), ("Osteoma cutis", _WHT), ("Oligodontia, hypoplasia", _WHT), ("PTH high, calcium low", _YEL)],
+        [("Ib receptor, Ia binding protein, Ic adenylate cyclase, II no response to cAMP", _WHT)], cap=12, art=175)
+
+
+def _svg_m33_dmtype():
+    def cell(n, two):
+        def f(x, y):
+            r = _oval(x + 66, y, 58, 52, "#1e3a8a", "#93c5fd", 2.5) + _t(x + 70, y + 4, "cell", _WHT, 12) + _dots([(x - 34, y - 40), (x - 20, y - 16), (x - 40, y + 4), (x - 22, y + 26), (x - 42, y + 44), (x - 8, y + 48)], 7, "#fde047")
+            r += _oval(x - 118, y, 34, 17, "#fbbf24" if two else "#475569", "#fde68a") + _t(x - 118, y + 38, "pancreas", _WHT, 11)
+            if two: r += _dots([(x - 78, y - 20), (x - 70, y + 6), (x - 62, y - 38), (x - 74, y + 30)], 4.5, "#34d399") + _path(f"M{x + 4} {y - 2} h12 M{x + 4} {y - 8} v12", "#f472b6", 4)
+            else: r += _path(f"M{x - 130} {y - 12} L{x - 106} {y + 12} M{x - 106} {y - 12} L{x - 130} {y + 12}", "#ef4444", 4) + "".join(_path(f"M{x + a} {y + b} h12 M{x + a} {y + b - 6} v12", "#f472b6", 4) for a, b in ((4, -4), (12, -32), (12, 26)))
+            return r + _t(x, y - 66, n, _YEL, 12)
+        return f
+    return _m12("DIABETES MELLITUS: TWO TYPES (TOM p868-869; DMR p694)", [("TYPE I", cell("receptors, but no insulin", False), []), ("TYPE II", cell("insulin, but few receptors", True), [])],
+        [("Yellow: glucose", _YEL), ("Green: insulin", _GRN), ("Pink: receptor", "#f9a8d4"), ("Polyuria, then polydipsia", _WHT)],
+        [("Type I: virus, cow's milk, autoimmunity. Type II: genes, obesity, age, pregnancy", _WHT)], cap=12, art=165)
+
+
+def _svg_m33_dmoral():
+    fa = lambda x, y: _jowl23(x, y, "#fbbf24", True, 1.0)
+    to = lambda x, y: _tng(x, y, 0.95, over=_pat(x, y - 14, ((0, -20), (15, 0), (0, 22), (-15, 0)), "#dc2626", "#fecaca", 1.5))
+    pe = lambda x, y: _tex31(x - 74, y + 6, 148, 54, "lines", "#64748b") + "".join(_tooth(x + a, y - 30, 62, s=1.4) for a in (-40, 6, 48)) + _oval(x - 18, y + 14, 13, 17, "#fde047", "#dc2626", 3)
+    so = lambda x, y: _gum(x, y - 6, n=4, tw=38) + _oval(x, y + 18, 17, 18, "#450a0a", "#fca5a5", 3) + f'<rect x="{x - 19}" y="{y - 58}" width="38" height="58" fill="#101a33"/>'
+    return _m12("DIABETES IN THE MOUTH (TOM p869-870; DMR p694-695)", [("PAROTID", fa, [("Bilateral, painless", _YEL)]), ("TONGUE", to, ["Median rhomboid glossitis"]), ("PERIODONTIUM", pe, [("Abscess, rapid bone loss", _RED)]), ("EXTRACTION", so, ["Dry socket, slow healing"])],
+        [("Thirst, urine, hunger", _WHT), ("Acetone breath", _YEL), ("Candidiasis, burning, dry mouth", _WHT)],
+        [("Diabetes does not start periodontal disease; it makes it faster and worse", _YEL)], cap=40, art=155)
+
+
+def _svg_m33_dmcare():
+    pl = lambda x, y: _oval(x, y, 58, 58, "#f1f5f9", "#94a3b8", 3) + _path(f"M{x} {y - 48} A48 48 0 0 1 {x} {y + 48} Z", "#a16207", 1, "#fbbf24") + _path(f"M{x} {y - 48} A48 48 0 0 0 {x - 46} {y + 12} L{x} {y} Z", "#166534", 1, "#4ade80") + _path(f"M{x - 46} {y + 12} A48 48 0 0 0 {x} {y + 48} L{x} {y} Z", "#9a3412", 1, "#fb923c") + _t(x + 22, y + 5, "50%", "#1e293b", 13, weight="700")
+    ta = lambda x, y: "".join(_t(x - 122, y - 54 + 38 * i, a, c, 12, "start", "700") + _t(x - 122, y - 39 + 38 * i, b, _WHT, 11, "start") for i, (a, b, c) in enumerate((("Tolbutamide", "8 or 12 hourly", _YEL), ("Metformin", "500 mg 12 hourly; not in kidney disease", _RED), ("Acarbose", "50 to 100 mg with meals", _GRN), ("Repaglinide", "insulin enhancer", "#93c5fd"))))
+    ins = lambda x, y: _person(x - 40, y, 1.2) + _dots([(x - 68, y - 24), (x - 12, y - 24), (x - 46, y + 2), (x - 34, y + 2), (x - 54, y + 36), (x - 26, y + 36)], 4.5, "#fbbf24") + _t(x + 16, y - 20, "upper arm", _YEL, 11, "start") + _t(x + 16, y + 6, "abdomen", _YEL, 11, "start") + _t(x + 16, y + 40, "thigh, buttock", _YEL, 11, "start")
+    return _m12("DIABETES: DIAGNOSIS AND CARE (TOM p870-871)", [("1. DIET", pl, [("Half from carbohydrate", _YEL)]), ("2. TABLETS", ta, []), ("3. INSULIN", ins, [("30 minutes before a meal", _RED)])],
+        [("Glucose above 140 mg/dL", _RED), ("Tolerance test 200 mg/dL", _RED), ("HbA1c; fructosamine", _WHT)],
+        [("Insulin without food: insulin shock", _RED)], cap=36, art=170)
+
+
+def _svg_m33_dmdent():
+    def sc(x, y):
+        r = ""
+        for i, (n, t, c) in enumerate((("Morning", "short visit", _YEL), ("Glucose drink", "for hypoglycemia", _GRN), ("No epinephrine", "it favors dry socket", _RED), ("Suture", "aids hemostasis", _WHT), ("Antibiotic", "before surgery", "#93c5fd"), ("Physician", "before general anesthesia", "#d8b4fe"))):
+            a, b = x - 274 + 274 * (i % 3), y - 50 + 92 * (i // 3)
+            r += _oval(a - 78, b, 27, 27, "#1e293b", c, 2)
+            r += [_path(f"M{a - 78} {b - 16} V{b} L{a - 90} {b - 4}", c, 3), _path(f"M{a - 90} {b - 13} h24 l-4 28 h-16 Z", c, 2, "#166534"), f'<rect x="{a - 94}" y="{b - 6}" width="32" height="12" rx="3" fill="#cbd5e1"/>' + _path(f"M{a - 94} {b + 16} L{a - 62} {b - 16}", "#ef4444", 4), _path(f"M{a - 94} {b} H{a - 62} M{a - 88} {b - 8} v16 M{a - 78} {b - 8} v16 M{a - 68} {b - 8} v16", c, 2.5), _oval(a - 78, b, 16, 8, c, "none", 0), _path(f"M{a - 78} {b - 14} V{b + 14} M{a - 92} {b} H{a - 64}", c, 6)][i]
+            r += _t(a - 40, b - 2, n, c, 13, "start", "700") + _t(a - 40, b + 16, t, _WHT, 11, "start")
+        return r
+    return _m12("DENTAL CARE OF THE DIABETIC PATIENT (TOM p871-872; DMR p695)", [("SIX RULES", sc, [])],
+        [("Thirst, nausea, breathless, warm dry skin: refer", _RED), ("Uncontrolled: emergency care only", _YEL)],
+        [("Large daily insulin: risk of diabetic coma or insulin shock", _RED)], cap=10, art=190)
+
+
+def _svg_m33_di():
+    p = lambda x, y: _path(f"M{x - 10} {y - 66} L{x - 6} {y - 26} H{x + 6} L{x + 10} {y - 66} Z", "#fbcfe8", 1.5, "#f472b6") + _oval(x - 24, y + 4, 34, 30, "#f472b6", "#fbcfe8") + _oval(x + 28, y + 6, 22, 24, "#64748b", "#ef4444", 2) + _path(f"M{x + 12} {y - 10} L{x + 44} {y + 22} M{x + 44} {y - 10} L{x + 12} {y + 22}", "#ef4444", 4) + _t(x - 24, y + 54, "anterior", _WHT, 11) + _t(x + 36, y + 54, "posterior", _RED, 11)
+    k = lambda x, y: _kid30(x - 20, y - 24, 1.0) + _path(f"M{x + 6} {y + 18} V{y + 30}", "#fef9c3", 5) + f'<rect x="{x - 40}" y="{y + 32}" width="92" height="38" rx="6" fill="#fef9c3" stroke="#cbd5e1"/>'
+    w = lambda x, y: _path(f"M{x - 32} {y - 48} H{x + 32} L{x + 22} {y + 52} H{x - 22} Z", "#cbd5e1", 2.5, "none") + _path(f"M{x - 29} {y - 26} H{x + 29} L{x + 21} {y + 50} H{x - 21} Z", "#60a5fa", 1, "#3b82f6")
+    return _m12("DIABETES INSIPIDUS (TOM p871; DMR p695)", [("NO VASOPRESSIN", p, []), ("KIDNEY", k, [("Much dilute urine", _YEL)]), ("THIRST", w, [("Drinks large quantities", "#93c5fd")])],
+        [("Head injury, surgery", _WHT), ("Craniopharyngioma", _WHT), ("Syphilis, basal meningitis", _WHT)],
+        [("Vasopressin; desmopressin by the nose. No glucose problem", _GRN)], cap=30, art=155)
+
+
+def _svg_m33_addison():
+    a = lambda x, y: _kid30(x - 40, y + 14, 0.95) + '<g transform="translate(%s 0) scale(-1 1)">' % (2 * x + 0) + _kid30(x - 40, y + 14, 0.95) + '</g>' + "".join(_path(f"M{x + k * 40 - 12} {y - 24} L{x + k * 40} {y - 42} L{x + k * 40 + 12} {y - 24} Z", "#fdba74", 1.5, "#9a3412") for k in (-1, 1)) + _t(x, y - 56, "small, destroyed adrenals", "#fdba74", 11.5)
+    b = lambda x, y: _person(x, y, 1.2, "#92400e")
+    m = lambda x, y: _oval(x, y, 78, 58, "#4c0519", "#e58aa5", 7) + _path(f"M{x - 44} {y + 48} Q{x - 50} {y - 6} {x} {y - 8} Q{x + 50} {y - 6} {x + 44} {y + 48} Z", "#881337", 1.2, _TNG) + "".join(_pat(x + p, y + q, ((-10, -6), (4, -8), (10, 2), (0, 8), (-9, 5)), "#5b2c0a") for p, q in ((-14, 14), (18, 26), (-60, 2), (60, -4), (-56, 22)))
+    return _m12("ADDISON'S DISEASE (TOM p872; DMR p695-696)", [("ADRENALS", a, []), ("SKIN", b, [("Bronze; weak; low pressure", _YEL)]), ("MOUTH", m, [("Pale brown to chocolate", _YEL)])],
+        [("Potassium high", _RED), ("Sodium, chloride low", _WHT), ("Hypoglycemia", _WHT), ("Tuberculosis, autoimmune", _WHT)],
+        [("Hydrocortisone 15 mg on waking, 5 mg at 6 pm", _GRN)], cap=36, art=165)
+
+
+def _svg_m33_adreno():
+    ad = lambda x, y: _path(f"M{x - 74} {y + 38} L{x - 6} {y - 56} L{x + 74} {y + 38} Q{x} {y + 14} {x - 74} {y + 38} Z", "#fde68a", 2, "#f59e0b") + _path(f"M{x - 28} {y + 14} L{x - 4} {y - 16} L{x + 26} {y + 14} Q{x} {y + 6} {x - 28} {y + 14} Z", "#7c2d12", 1.5, "#b91c1c") + _t(x, y + 60, "large cortex: androgen", _YEL, 11.5)
+    def tb(x, y):
+        r = _t(x - 30, y - 60, "FEMALE", "#f9a8d4", 12, weight="700") + _t(x + 124, y - 60, "MALE", "#93c5fd", 12, weight="700")
+        for i, (a, f, m) in enumerate((("Birth", "pseudohermaphroditism", "macrogenitosomia"), ("Child", "masculinization", "sexual precocity"), ("Adult", "virilism", "feminization"))):
+            yy = y - 28 + 38 * i
+            r += _line(x - 190, yy - 18, x + 192, yy - 18, "#334155") + _t(x - 186, yy + 4, a, _YEL, 12, "start", "700") + _t(x - 30, yy + 4, f, _WHT, 11.5) + _t(x + 124, yy + 4, m, _WHT, 11.5)
+        return r
+    return _m12("ADRENOGENITAL SYNDROME (TOM p872; DMR p695-696)", [("ADRENAL", ad, []), ("EFFECT BY AGE", tb, [])],
+        [("Hyperplasia or tumor", _WHT), ("Early onset: premature eruption", _YEL), ("Corticosteroid or estrogen", _GRN)],
+        [("DMR case: girl of 9 years, dental age about 13", _WHT)], cap=12, art=165)
+
+
+def _svg_m33_cushing():
+    def b(x, y):
+        r = _path(f"M{x - 16} {y + 28} L{x - 13} {y + 80} H{x - 5} L{x - 2} {y + 30} H{x + 2} L{x + 5} {y + 80} H{x + 13} L{x + 16} {y + 28} Z", "#94a3b8", 1.5, "#475569") + _path(f"M{x - 28} {y - 32} L{x - 42} {y + 22} M{x + 28} {y - 32} L{x + 42} {y + 22}", "#475569", 8)
+        r += _oval(x, y - 2, 32, 38, "#475569", "#94a3b8") + _oval(x + 17, y - 38, 15, 10, "#64748b", "#94a3b8") + _oval(x, y - 60, 21, 20, "#fda4af", "#94a3b8") + "".join(_path(f"M{x + a} {y + 6} q3 9 0 18", "#a855f7", 3) for a in (-18, -9, 9, 18))
+        return r + _lb30(x, y, [(16, -60, "moon face", _RED, 1), (26, -38, "buffalo hump", _YEL, 1), (18, 14, "purple striae", "#d8b4fe", 1), (-10, 60, "thin limbs", _WHT, -1)], 60)
+    d = lambda x, y: _bar30(x, y - 36, [("Normal, after dexamethasone", 0.2, "#34d399", "falls"), ("Cushing's, after dexamethasone", 0.92, "#ef4444", "unchanged")], 240) + _t(x, y + 46, "serum cortisol", _WHT, 11.5)
+    return _m12("CUSHING'S SYNDROME (TOM p872-873; DMR p696-697)", [("LOOK", b, []), ("TEST", d, [])],
+        [("ACTH dependent or independent", _WHT), ("Osteoporosis, fractures", _RED), ("Loss of lamina dura", _YEL), ("Steroid therapy", _WHT)],
+        [("Surgery, pituitary irradiation, metyrapone 2 to 6 g a day", _GRN)], cap=12, art=190)
+
+
+def _svg_m33_crisis():
+    def ch(x, y):
+        r = _path(f"M{x - 104} {y + 26} L{x + 74} {y - 14}", "#94a3b8", 12) + f'<rect x="{x - 26}" y="{y + 14}" width="18" height="44" fill="#64748b"/>' + _path(f"M{x - 80} {y + 6} L{x + 8} {y - 14} L{x + 82} {y - 32}", "#3b82f6", 18) + _oval(x - 98, y + 10, 15, 14, _SKN, "#7c2d12") + _oval(x - 104, y + 2, 9, 7, "#86efac", "#166534")
+        r += _line(x + 34, y - 74, x + 34, y - 30, "#93c5fd") + f'<rect x="{x + 24}" y="{y - 88}" width="20" height="30" rx="4" fill="#bfdbfe"/>'
+        return r + _t(x - 104, y - 24, "oxygen", _GRN, 11.5) + _t(x + 50, y - 70, "5 percent dextrose saline", "#93c5fd", 11, "start") + _t(x, y + 78, "head low, feet up; hydrocortisone 100 to 200 mg", _YEL, 11.5)
+    def st(x, y):
+        r = ""
+        for i, (n, h, c) in enumerate((("usual", 26, "#60a5fa"), ("day -3", 78, "#fbbf24"), ("day -2", 78, "#fbbf24"), ("surgery", 78, "#ef4444"), ("taper", 52, "#fbbf24"), ("usual", 26, "#60a5fa"))):
+            r += f'<rect x="{x - 156 + 54 * i}" y="{y + 44 - h}" width="42" height="{h}" fill="{c}"/>' + _t(x - 135 + 54 * i, y + 60, n, _WHT, 11)
+        return r + _t(x, y - 52, "double or triple dose", _YEL, 12)
+    return _m12("ADRENAL CRISIS (TOM p873-874)", [("IN THE CHAIR", ch, []), ("STEROID COVER", st, [])],
+        [("Sudden withdrawal or stress", _RED), ("Low pressure, confusion", _WHT), ("Pigment patches", _WHT), ("Waterhouse-Friderichsen: sepsis", _RED)],
+        [("Stop treatment, call the physician. Off steroid one year without ill effect: no cover", _YEL)], cap=12, art=190)
+
+
+def _svg_m33_gonad():
+    def g(x, y):
+        r = _line(x - 140, y - 70, x - 140, y + 56, "#94a3b8") + _line(x - 140, y + 56, x + 150, y + 56, "#94a3b8") + _path(f"M{x - 140} {y + 50} Q{x - 90} {y - 20} {x - 40} {y - 22} H{x + 146}", "#ef4444", 3.5) + _path(f"M{x - 140} {y + 52} Q{x - 20} {y + 20} {x + 60} {y - 36} L{x + 146} {y - 72}", "#60a5fa", 3.5)
+        return r + _t(x - 60, y - 34, "hyper: stops early", _RED, 11.5) + _t(x + 60, y + 14, "hypo: long and slow", "#93c5fd", 11.5, "start") + _t(x, y + 74, "age", _WHT, 11) + _t(x - 136, y - 78, "height", _WHT, 11, "start")
+    s = lambda x, y: _sk33(x, y - 6, 1.05, sella=9, jaw=14, sinus=19, over=_dots([(x + 40, y), (x + 50, y + 4), (x + 44, y - 10), (x + 54, y - 6)], 5, "#0b1329")) + _lb30(x, y - 6, [(-54, -28, "large frontal sinus", "#93c5fd", -1), (56, 4, "large mastoid cells", "#93c5fd", 1), (-72, 60, "pointed chin", _YEL, -1), (22, 40, "short ramus", _YEL, 1)], 94)
+    return _m12("DISORDERS OF THE GONADS (TOM p874; DMR p697)", [("GROWTH", g, []), ("HYPOGONADISM", s, [])],
+        [("Hyper: precocious puberty", _RED), ("Eruption early", _WHT), ("Hypo: high arched palate", "#93c5fd"), ("Late fusion", _WHT)],
+        [("The tall child with early puberty may be a short adult", _YEL)], cap=12, art=185)
+
+
+def _svg_m33_preg():
+    def su(x, y):
+        r = f'<rect x="{x - 130}" y="{y + 40}" width="260" height="12" rx="4" fill="#64748b"/>' + _oval(x - 104, y + 20, 17, 17, _SKN, "#7c2d12") + f'<rect x="{x - 86}" y="{y + 6}" width="200" height="32" rx="14" fill="#3b82f6"/>' + _oval(x + 4, y - 8, 48, 34, "#f9a8d4", "#be185d", 2) + _oval(x + 4, y - 8, 20, 16, "#fecdd3", "#be185d") + _path(f"M{x - 78} {y + 32} H{x - 34} M{x + 44} {y + 32} H{x + 104}", "#93c5fd", 7) + _path(f"M{x - 34} {y + 32} H{x + 44}", "#ef4444", 2.5) + _arr(x + 4, y - 62, x + 4, y - 44, "#ef4444")
+        return r + _t(x + 4, y + 72, "vena cava pressed: pressure falls", _RED, 11.5)
+    def le(x, y):
+        r = _oval(x, y, 62, 46, "#3b82f6", "#93c5fd", 2) + _oval(x - 34, y + 16, 36, 30, "#f9a8d4", "#be185d", 2) + _oval(x + 22, y - 2, 9, 9, "#60a5fa", "#e0f2fe", 3) + _path(f"M{x + 64} {y - 46} Q{x} {y - 86} {x - 64} {y - 38} M{x - 60} {y - 54} l-4 17 l17 -1", "#34d399", 3)
+        return r + _line(x + 32, y - 2, x + 68, y + 12, _WHT) + _t(x + 70, y + 26, "vein open", _WHT, 11)
+    tr = lambda x, y: "".join(f'<rect x="{x - 120}" y="{y - 62 + 42 * i}" width="240" height="34" rx="6" fill="{c}" opacity="0.35"/>' + _t(x - 110, y - 40 + 42 * i, a, c, 12.5, "start", "700") + _t(x + 112, y - 40 + 42 * i, b, _WHT, 11, "end") for i, (a, b, c) in enumerate((("First", "avoid surgery and X-rays", "#ef4444"), ("Second", "safest", "#34d399"), ("Third", "postpone", "#fbbf24"))))
+    return _m12("PREGNANCY (TOM p874-875; DMR p697)", [("SUPINE", su, []), ("LEFT SIDE", le, [("Turn her on the left side", _GRN)]), ("TRIMESTERS", tr, [])],
+        [("Gingivitis from the second month", _RED), ("Estrogen, progesterone", _WHT), ("Lead apron if X-ray is needed", _WHT)],
+        [("Pregnancy tumor: granulation tissue at the interdental papilla", _YEL)], cap=36, art=165)
+
+
+def _svg_m33_meno():
+    c = lambda x, y: _line(x - 140, y - 60, x - 140, y + 50, "#94a3b8") + _line(x - 140, y + 50, x + 150, y + 50, "#94a3b8") + f'<rect x="{x - 10}" y="{y - 60}" width="80" height="110" fill="#ef4444" opacity="0.18"/>' + _path(f"M{x - 140} {y - 44} H{x - 30} Q{x + 30} {y - 40} {x + 60} {y + 20} Q{x + 80} {y + 38} {x + 146} {y + 40}", "#f472b6", 4) + _t(x + 30, y + 68, "40 to 55 years", _RED, 12) + _t(x - 90, y - 54, "estrogen", "#f9a8d4", 12)
+    t = lambda x, y: _tng(x - 104, y, 0.78, over=_glow(x - 104, y + 14, 24, 30, "#ef4444", 0.6)) + _t(x - 104, y + 70, "burning", _RED, 11.5) + _lip20(x, y, 0.62, _path(f"M{x - 20} {y - 12} v20 M{x} {y - 12} v24 M{x + 20} {y - 12} v20", "#7f1d1d", 1.6)) + _t(x, y + 70, "dry", _YEL, 11.5) + _gum(x + 108, y, "#dc2626", n=3, tw=30) + _pat(x + 108, y + 20, ((-20, -7), (4, -9), (20, 0), (0, 8), (-18, 5)), "#fecaca", "#dc2626", 2) + _t(x + 108, y + 70, "peeling gingiva", _RED, 11.5)
+    return _m12("MENOPAUSE (TOM p875; DMR p697)", [("ESTROGEN FALLS", c, []), ("MOUTH", t, [])],
+        [("Irritability, insomnia", _WHT), ("Osteoporosis, back pain", _WHT), ("Altered taste", _WHT)],
+        [("Estrogen replacement, depending on symptoms. No radiographic change in the jaws", _GRN)], cap=12, art=165)
+
+
+REGISTRY.update({
+    "om_m33_endocrine_overview": _svg_m33_over, "om_m33_systemic_radiographic_principles": _svg_m33_radio, "om_m33_endocrine_physiology": _svg_m33_phys, "om_m33_hyperpituitarism": _svg_m33_hyperpit, "om_m33_hypopituitarism": _svg_m33_hypopit,
+    "om_m33_progeria": _svg_m33_progeria, "om_m33_hyperthyroidism": _svg_m33_hyperthy, "om_m33_hypothyroidism": _svg_m33_hypothy, "om_m33_hyperparathyroidism": _svg_m33_hyperpara, "om_m33_hyperparathyroidism_radiology": _svg_m33_hprad,
+    "om_m33_hypoparathyroidism": _svg_m33_hypopara, "om_m33_pseudohypoparathyroidism": _svg_m33_pseudo, "om_m33_diabetes_types_pathogenesis": _svg_m33_dmtype, "om_m33_diabetes_oral_features": _svg_m33_dmoral, "om_m33_diabetes_diagnosis_management": _svg_m33_dmcare,
+    "om_m33_diabetes_dental_considerations": _svg_m33_dmdent, "om_m33_diabetes_insipidus": _svg_m33_di, "om_m33_addisons_disease": _svg_m33_addison, "om_m33_adrenogenital_syndrome": _svg_m33_adreno, "om_m33_cushings_syndrome": _svg_m33_cushing,
+    "om_m33_adrenal_insufficiency": _svg_m33_crisis, "om_m33_gonadal_disorders": _svg_m33_gonad, "om_m33_pregnancy": _svg_m33_preg, "om_m33_menopause": _svg_m33_meno,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m33_endocrine_overview": {"title": "Post Office of the Body", "analogy": "Hormones are letters dropped in the blood. Every house gets the letter, but only the house with the right name plate opens it."},
+    "om_m33_systemic_radiographic_principles": {"title": "Posts in a Drying Pond", "analogy": "When the water level falls, the posts stand out. The posts did not grow; the pond sank."},
+    "om_m33_endocrine_physiology": {"title": "Room Thermostat", "analogy": "When the room is warm the thermostat switches the heater off. High thyroid hormone switches TSH off in the same way."},
+    "om_m33_hyperpituitarism": {"title": "Tap Left Open", "analogy": "If the tap runs while the pots are small, all pots overflow. If it runs after most are sealed, only the open ones do: hands, feet and jaw."},
+    "om_m33_hypopituitarism": {"title": "Photocopy at Half Size", "analogy": "Every part is there and in proportion, only printed small. The teeth were printed nearly full size, so the page looks crowded."},
+    "om_m33_progeria": {"title": "Film on Fast Forward", "analogy": "The film of life plays too fast. The story is complete, but it is over before thirty."},
+    "om_m33_hyperthyroidism": {"title": "Engine Racing at a Red Light", "analogy": "The car stands still but the engine races, burns fuel, heats and shakes."},
+    "om_m33_hypothyroidism": {"title": "Phone in Power Saving Mode", "analogy": "Dim screen, slow answers, cold battery. Add a heavy app such as a sedative and it shuts down."},
+    "om_m33_hyperparathyroidism": {"title": "Bank Robbed From Inside", "analogy": "PTH empties the calcium vault of bone. The streets fill with coins, and some get stuck in the drains as stones."},
+    "om_m33_hyperparathyroidism_radiology": {"title": "Wall Eaten by Termites", "analogy": "First small pits at the edge, then the plaster line goes, and late a hollow appears. The stone pillars, the teeth, remain."},
+    "om_m33_hypoparathyroidism": {"title": "Loose Trigger", "analogy": "Calcium keeps the trigger stiff. Without it a squeeze of the arm or a tap on the cheek fires the muscle."},
+    "om_m33_pseudohypoparathyroidism": {"title": "Bell With a Cut Wire", "analogy": "The visitor presses harder and harder, but the wire is cut. The visitor is fine; the house does not hear."},
+    "om_m33_diabetes_types_pathogenesis": {"title": "Key and Lock", "analogy": "In type I the key is lost. In type II the keys are there but few locks work. Either way sugar waits outside the door."},
+    "om_m33_diabetes_oral_features": {"title": "Sugar on a Picnic Cloth", "analogy": "The ants were always there. Sugar brings them in crowds, and the guards are slow to come."},
+    "om_m33_diabetes_diagnosis_management": {"title": "Three Steps of a Ladder", "analogy": "Food is the first step, tablets the second, insulin the third. Do not leave the first when you climb."},
+    "om_m33_diabetes_dental_considerations": {"title": "Short Flight in the Morning", "analogy": "Fly early, keep it short, eat before you board, and know where the nearest airport is."},
+    "om_m33_diabetes_insipidus": {"title": "Tank With a Broken Valve", "analogy": "Water runs straight out, so the tank must be filled all the time. The water is clean, not sweet."},
+    "om_m33_addisons_disease": {"title": "Factory Closed, Boss Still Shouting", "analogy": "The adrenal is shut, so the pituitary shouts louder. The loud ACTH also darkens the skin (mechanism is extra)."},
+    "om_m33_adrenogenital_syndrome": {"title": "Clock Set Ahead", "analogy": "Androgen turns the clock forward. The bones follow first and the teeth after them."},
+    "om_m33_cushings_syndrome": {"title": "Money Moved to One Room", "analogy": "Wealth is moved to face, neck and belly, while beams and limbs are sold off. The house looks rich but its frame is weak."},
+    "om_m33_adrenal_insufficiency": {"title": "Generator Not Used for a Year", "analogy": "While the mains ran, the generator rusted. If the mains is cut in a storm, nothing starts."},
+    "om_m33_gonadal_disorders": {"title": "Shop Shutters", "analogy": "If the shutters close early, trade is brisk but short. If nobody closes them, growth goes on late into the night."},
+    "om_m33_pregnancy": {"title": "Foot on the Garden Hose", "analogy": "The baby lies on the hose that returns blood. Roll to the left and the foot comes off."},
+    "om_m33_menopause": {"title": "Garden Without Rain", "analogy": "When the rain of estrogen stops, the soil dries, cracks and peels."},
+})
+
+FLASHCARDS.update(_cards25(_chapters_of("om_endocrine")))

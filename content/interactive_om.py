@@ -1664,3 +1664,32 @@ PAIRS.extend([
     {"id": "comp_m32_cand", "title": "Mouth versus Esophagus (TOM p844-845)", "table": [["Oral candidiasis", "CDC category B"], ["Esophageal candidiasis", "CDC category C"]]},
     {"id": "comp_m32_time", "title": "Two Limits after a Prick (TOM p855)", "table": [["2 hours", "Start PEP"], ["72 hours", "Too late for PEP"]]},
 ])
+
+
+# ---- TOM Chapter 33 (endocrine disorders)
+PRESETS.update({
+    "om_m33_hyperparathyroidism": {"title": "Types of Hyperparathyroidism (TOM p864-865)", "types": [{"name": "Primary", "badge": "Calcium high", "hemodynamics": "Gland makes PTH on its own", "summary": "Phosphorus low | Surgery."}, {"name": "Secondary", "badge": "Calcium low", "hemodynamics": "Answer to hypocalcemia", "summary": "Phosphorus high | Vitamin D."}, {"name": "Tertiary", "badge": "Calcium high", "hemodynamics": "Tumor after long secondary disease", "summary": "Gland no longer listens."}, {"name": "Ectopic", "badge": "Malignant disease", "hemodynamics": "PTH from elsewhere", "summary": "Look for the tumor."}]},
+    "om_m33_pseudohypoparathyroidism": {"title": "Types of Pseudohypoparathyroidism (TOM p867)", "types": [{"name": "Type Ia", "badge": "Binding protein", "hemodynamics": "No cyclic AMP", "summary": "Autosomal dominant."}, {"name": "Type Ib", "badge": "Receptor", "hemodynamics": "Surface of the cell", "summary": "Autosomal dominant."}, {"name": "Type Ic", "badge": "Adenylate cyclase", "hemodynamics": "Enzyme defect", "summary": "No cyclic AMP."}, {"name": "Type II", "badge": "After cyclic AMP", "hemodynamics": "cAMP forms", "summary": "Cell does not respond."}]},
+    "om_m33_diabetes_types_pathogenesis": {"title": "Types of Diabetes (TOM p868; DMR p694)", "types": [{"name": "Type I", "badge": "No insulin", "hemodynamics": "Autoimmune | Virus", "summary": "Ketoacidosis."}, {"name": "Type II", "badge": "Resistance", "hemodynamics": "Obese | Elderly | MODY", "summary": "Mild symptoms."}, {"name": "Gestational", "badge": "Pregnancy", "hemodynamics": "First seen in pregnancy", "summary": "May become permanent."}, {"name": "Secondary", "badge": "Another cause", "hemodynamics": "Pancreas | Endocrine | Drugs | Syndromes", "summary": "Treat the cause."}]},
+    "om_m33_hypothyroidism": {"title": "Hypothyroidism by Age (TOM p863)", "types": [{"name": "Cretinism", "badge": "Infancy", "hemodynamics": "Hoarse cry | Umbilical hernia", "summary": "Late teeth, open bite."}, {"name": "Juvenile myxedema", "badge": "Childhood", "hemodynamics": "Large tongue | Retained teeth", "summary": "Growth slows."}, {"name": "Myxedema", "badge": "After puberty", "hemodynamics": "Non-pitting edema | Cold intolerance", "summary": "Periodontal loss."}]},
+    "om_m33_cushings_syndrome": {"title": "Cushing's Syndrome by ACTH (TOM p873)", "types": [{"name": "ACTH dependent", "badge": "ACTH high", "hemodynamics": "Pituitary or ectopic", "summary": "Adrenal hyperplasia."}, {"name": "ACTH independent", "badge": "ACTH low", "hemodynamics": "Adrenal neoplasm or nodules", "summary": "Cortisol suppresses ACTH."}, {"name": "Cushing's disease", "badge": "Pituitary adenoma", "hemodynamics": "Basophilic adenoma", "summary": "One cause of the syndrome."}]},
+    "om_m33_endocrine_overview": {"title": "Endocrine Control (TOM p857)", "types": [{"name": "Feedback", "badge": "Most glands", "hemodynamics": "Target hormone is the brake", "summary": "Thyroid is the example."}, {"name": "Nerve", "badge": "Adrenal medulla | Posterior pituitary", "hemodynamics": "Electrical stimuli", "summary": "Autonomic link."}]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m33_hat", "title": "The Hat No Longer Fits", "clue": "Man in his thirties, new gaps between the teeth, lower jaw moving forward, ballooned sella turcica.", "diagnosis": "Acromegaly.", "viva_pearl": "Growth hormone after the epiphyses close (TOM p859)."},
+    {"id": "spot_m33_lamina", "title": "Teeth Without Lamina Dura", "clue": "Woman of 50 with kidney stones, generalized loss of lamina dura and a radiolucency in the mandible.", "diagnosis": "Hyperparathyroidism with brown tumor.", "viva_pearl": "Check serum calcium, phosphorus and alkaline phosphatase (TOM p865)."},
+    {"id": "spot_m33_tap", "title": "Twitch at the Corner of the Mouth", "clue": "After thyroid surgery a tap in front of the ear makes the lip twitch.", "diagnosis": "Hypoparathyroidism, Chvostek sign.", "viva_pearl": "Serum calcium is usually below 7 mg/dL (TOM p866)."},
+    {"id": "spot_m33_dagger", "title": "Dagger in the Pulp", "clue": "Short stocky child, round face, short fourth finger, pointed calcification in the pulp chambers.", "diagnosis": "Pseudohypoparathyroidism.", "viva_pearl": "PTH is high but the cells do not answer (TOM p867-868)."},
+    {"id": "spot_m33_bronze", "title": "Brown Cheek and Bronze Skin", "clue": "Weak, dizzy man with chocolate patches from the angle of the mouth over the buccal mucosa.", "diagnosis": "Addison's disease.", "viva_pearl": "Potassium high, sodium low (TOM p872)."},
+    {"id": "spot_m33_moon", "title": "Round Face, Purple Lines", "clue": "Moon face, hump at the base of the neck, purple abdominal striae and a vertebral fracture.", "diagnosis": "Cushing's syndrome.", "viva_pearl": "Cortisol does not fall after dexamethasone (TOM p873)."},
+    {"id": "spot_m33_abscess", "title": "Many Periodontal Abscesses", "clue": "Thirsty patient with several abscesses, mobile teeth and painless bilateral parotid swelling.", "diagnosis": "Uncontrolled diabetes mellitus.", "viva_pearl": "Defer complicated surgery until glucose is stable (TOM p869-872)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m33_thy", "title": "Hyperthyroidism versus Hypothyroidism (TOM p862-863)", "table": [["Hyperthyroidism", "TSH low", "Early eruption"], ["Hypothyroidism", "TSH high", "Late eruption"]]},
+    {"id": "comp_m33_para", "title": "Primary versus Secondary Hyperparathyroidism (TOM p865)", "table": [["Primary", "Calcium high", "Phosphorus low"], ["Secondary", "Calcium low", "Phosphorus high"]]},
+    {"id": "comp_m33_adr", "title": "Addison's versus Cushing's (TOM p872-873)", "table": [["Addison's", "Low cortisol", "Bronze skin"], ["Cushing's", "High cortisol", "Moon face"]]},
+    {"id": "comp_m33_dia", "title": "Mellitus versus Insipidus (TOM p868-871)", "table": [["Mellitus", "Insulin", "Glucose in urine"], ["Insipidus", "Vasopressin", "Dilute urine"]]},
+    {"id": "comp_m33_gh", "title": "Gigantism versus Acromegaly (TOM p859)", "table": [["Gigantism", "Epiphyses open"], ["Acromegaly", "Epiphyses closed"]]},
+])
