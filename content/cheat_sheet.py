@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5, 6 (with DMR Chapter 23).
 """
 
 CHAPTERS = [
@@ -1156,6 +1156,31 @@ CHAPTERS = [
 | **Renal threshold** | 160 to 180 mg/dL | Raised in kidney disease (TOM p101) |
 | **Calcium** | 8.6 to 10.6 mg/dL; tetany under 7 | Ca x P 30 to 40 (TOM p100, p102) |
 | **Uric acid in gout** | 8 to 15 mg/dL | TMJ tophi (TOM p102) |"""
+            },
+            {
+                "title": "48. Oral Medicine Chapter 6: Teeth Anomalies",
+                "content": """| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Microdont molars** | Lower 5 to 4 cusps, upper 4 to 3 | Peg lateral is the common single tooth (TOM p108, DMR p455) |
+| **Gemination or fusion** | Normal count; one tooth less | Fusion joins at dentin, concrescence at cementum (TOM p108-110) |
+| **Dilaceration** | Upper incisors (TOM); upper molars (DMR) | Bull's eye when bent toward the film or tube (TOM p112, DMR p458) |
+| **Dens in dente** | Maxillary lateral incisor | Coronal: enamel lining; radicular: cementum, open umbrella (TOM p113-114) |
+| **Leong's premolar** | Dens evaginatus | Worn tubercle exposes the pulp (TOM p114-115) |
+| **Taurodontism** | Keith, 1913; hypo, meso, hyper | Hertwig's root sheath fails to invaginate (TOM p115) |
+| **Enamel pearl** | 1 or 2 mm (TOM); 1.3 mm (DMR) | About 3 percent of people (TOM p116, DMR p462-463) |
+| **Oligodontia** | Six or more teeth missing | Third molar, second premolar, upper lateral (TOM p118-119) |
+| **Supernumerary teeth** | 0.1 to 3.6 (TOM) or 1 to 4 percent (DMR) | Male to female 2:1 (TOM p120, DMR p450) |
+| **Natal and neonatal** | At birth; within 30 days | Extract after 10 days of life (TOM p121, p123) |
+| **Amelogenesis imperfecta** | Hypoplastic, hypocalcified, hypomaturation | Matrix, mineral, crystal (TOM p123) |
+| **Dentinogenesis imperfecta** | I with bone disease, II alone, III Brandywine | Shell teeth in type III (TOM p125-126) |
+| **Dentin dysplasia** | I rootless; II thistle tube | Lava flowing around boulders (TOM p127) |
+| **Fluorosis** | Above 1 ppm; scores 0 to 9 | Permanent teeth worse (TOM p130) |
+| **Congenital syphilis** | 30 percent have the teeth | On films 4 to 5 years before eruption (DMR p472-473) |
+| **Red line of Winter** | 5 mm or more: difficult | White occlusal, amber bone, red depth (TOM p133-134) |
+| **Internal resorption** | Fourth and fifth decades, males | Pink tooth of Mummery (TOM p141) |
+| **Tetracycline** | 21 mg per kg; avoid until 8 years | Golden fluorescence (TOM p131, p143) |
+| **Fluoride stain bleach** | Ether 0.2, HCl 30% 1, H2O2 30% 1 mL | Black bacterial stain is ferric sulfide (TOM p144-145) |
+| **Pulpal sclerosis** | 66 percent at 10 to 20, 90 percent at 50 to 70 years | Pulp stones seen in 15 to 25 percent (DMR p480) |"""
             }
         ]
     }

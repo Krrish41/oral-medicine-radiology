@@ -64,661 +64,701 @@
 59. [Detection of Diabetes Mellitus](#om_m05_diabetes_detection) - *Oral Medicine: Basics*
 60. [Blood Chemistry](#om_m05_blood_chemistry) - *Oral Medicine: Basics*
 61. [Radiological Investigations](#om_m05_radiological_investigations) - *Oral Medicine: Basics*
-62. [White Lesions of the Oral Mucosa: Classification and Normal Variations (Leukoedema, Fordyce's Granules, Linea Alba)](#om_m08_normal_variations_white_lesions) - *Oral Medicine: Mucosal Lesions*
-63. [Chronic Cheek and Lip Biting and Oral Burns: Thermal, Electrical and Chemical Burns](#om_m08_cheek_biting_burns) - *Oral Medicine: Mucosal Lesions*
-64. [Radiation Mucositis and Uremic Stomatitis](#om_m08_radiation_mucositis_uremic_stomatitis) - *Oral Medicine: Mucosal Lesions*
-65. [Oral Candidiasis: Definition, Classifications, Causative Organisms and Predisposing Factors](#om_m08_candidiasis_classification_etiology) - *Oral Medicine: Mucosal Lesions*
-66. [Clinical Forms of Oral Candidiasis: Thrush, Acute Atrophic, Chronic Hyperplastic, Id Reaction and Denture Stomatitis](#om_m08_candidiasis_clinical_forms) - *Oral Medicine: Mucosal Lesions*
-67. [Management of Oral Candidiasis; Chronic Mucocutaneous, Systemic and Extraoral Candidiasis](#om_m08_candidiasis_management_extraoral) - *Oral Medicine: Mucosal Lesions*
-68. [Keratotic White Lesions with No Definite Precancerous Potential: Traumatic Keratosis, Psoriasis and Focal Epithelial Hyperplasia](#om_m08_keratotic_lesions_no_precancer) - *Oral Medicine: Mucosal Lesions*
-69. [Oral Genodermatoses: White Sponge Nevus, Hereditary Benign Intraepithelial Dyskeratosis, Pachyonychia Congenita, Porokeratosis, Keratosis Follicularis, Warty Dyskeratoma, Pseudoxanthoma Elasticum and Hyalinosis Cutis et Mucosa Oris](#om_m08_oral_genodermatoses) - *Oral Medicine: Mucosal Lesions*
-70. [Concept of Precancer; Leukoplakia: Definition, Classification and Etiopathogenesis](#om_m09_precancer_leukoplakia_etiology) - *Oral Medicine: Mucosal Lesions*
-71. [Leukoplakia: Clinical Features, Clinical Types, Staging, Diagnosis and Malignant Potential](#om_m09_leukoplakia_clinical_staging) - *Oral Medicine: Mucosal Lesions*
-72. [Leukoplakia: Differential Diagnosis and Management (Medical, Surgical, Cryosurgery, Laser)](#om_m09_leukoplakia_dd_management) - *Oral Medicine: Mucosal Lesions*
-73. [Erythroplakia, Carcinoma In Situ and Actinic Keratosis](#om_m09_erythroplakia_cis_actinic) - *Oral Medicine: Mucosal Lesions*
-74. [Oral Lesions Associated with Tobacco: Stomatitis Nicotina, Snuff Dipper Lesion and Cigarette Smoker's Lip Lesion](#om_m09_tobacco_associated_lesions) - *Oral Medicine: Mucosal Lesions*
-75. [Lichen Planus: Etiology, Types and Clinical Features (Skin and Oral)](#om_m09_lichen_planus_etiology_clinical) - *Oral Medicine: Mucosal Lesions*
-76. [Lichen Planus: Diagnosis, Differential Diagnosis and Management; Erosive Lichen Planus](#om_m09_lichen_planus_diagnosis_management) - *Oral Medicine: Mucosal Lesions*
-77. [Graft-versus-Host Disease and Lichenoid Reaction](#om_m09_gvhd_lichenoid_reaction) - *Oral Medicine: Mucosal Lesions*
-78. [Oral Submucous Fibrosis: Definition, Etiopathogenesis, Clinical Features, Staging, Grading and Malignant Potential](#om_m09_oral_submucous_fibrosis_clinical) - *Oral Medicine: Mucosal Lesions*
-79. [Oral Submucous Fibrosis: Management (Habit, Medical, Surgical, Laser, Physiotherapy)](#om_m09_oral_submucous_fibrosis_management) - *Oral Medicine: Mucosal Lesions*
-80. [Dyskeratosis Congenita and Lupus Erythematosus (Discoid and Systemic)](#om_m09_dyskeratosis_congenita_lupus) - *Oral Medicine: Mucosal Lesions*
-81. [Cysts of the Orofacial Region: Definitions and General Diagnostic Features](#om_m10_definitions_general_features) - *Oral Medicine: Cysts and Tumors*
-82. [Theories of Cyst Enlargement and Classification of Cysts](#om_m10_enlargement_classification) - *Oral Medicine: Cysts and Tumors*
-83. [Primordial Cyst and Odontogenic Keratocyst](#om_m10_primordial_keratocyst) - *Oral Medicine: Cysts and Tumors*
-84. [Jaw Cyst-Basal Cell Nevus-Bifid Rib Syndrome (Gorlin-Goltz Syndrome)](#om_m10_gorlin_goltz_syndrome) - *Oral Medicine: Cysts and Tumors*
-85. [Dentigerous Cyst (Follicular or Pericoronal Cyst)](#om_m10_dentigerous_cyst) - *Oral Medicine: Cysts and Tumors*
-86. [Eruption Cyst, Palatal Cyst of Newborn and Dental Lamina Cyst](#om_m10_eruption_newborn_cysts) - *Oral Medicine: Cysts and Tumors*
-87. [Lateral Periodontal Cyst, Botryoid Odontogenic Cyst and Gingival Cyst of Adult](#om_m10_lateral_periodontal_gingival) - *Oral Medicine: Cysts and Tumors*
-88. [Calcifying Epithelial Odontogenic Cyst, Glandular Odontogenic Cyst and Adenomatoid Odontogenic Cyst](#om_m10_ceoc_glandular_adenomatoid) - *Oral Medicine: Cysts and Tumors*
-89. [Radicular Cyst (Apical Periodontal Cyst)](#om_m10_radicular_cyst) - *Oral Medicine: Cysts and Tumors*
-90. [Residual, Paradental and Buccal Bifurcation Cysts; Suppurating and Healing Cysts](#om_m10_residual_paradental_buccal) - *Oral Medicine: Cysts and Tumors*
-91. [Nasopalatine Duct Cyst, Median Palatine, Anterior Alveolar and Median Mandibular Cysts](#om_m10_nasopalatine_median_cysts) - *Oral Medicine: Cysts and Tumors*
-92. [Globulomaxillary Cyst and Nasolabial (Klestadt's) Cyst](#om_m10_globulomaxillary_nasolabial) - *Oral Medicine: Cysts and Tumors*
-93. [Simple (Traumatic) Bone Cyst and Aneurysmal Bone Cyst](#om_m10_simple_aneurysmal_bone_cyst) - *Oral Medicine: Cysts and Tumors*
-94. [Epidermoid Cyst and Dermoid Cyst](#om_m10_epidermoid_dermoid_cysts) - *Oral Medicine: Cysts and Tumors*
-95. [Lymphoepithelial, Thyroglossal and Other Soft Tissue Cysts of the Mouth and Neck](#om_m10_neck_soft_tissue_cysts) - *Oral Medicine: Cysts and Tumors*
-96. [Parasitic Cysts: Hydatid Cyst and Cysticercosis Cellulosae](#om_m10_parasitic_cysts) - *Oral Medicine: Cysts and Tumors*
-97. [Treatment of Cysts: Conservative Regression, Marsupialization and Enucleation](#om_m10_treatment_of_cysts) - *Oral Medicine: Cysts and Tumors*
-98. [Benign Tumors of the Jaws: Definitions, General Features and Classification of Odontogenic Tumors](#om_m11_general_classification) - *Oral Medicine: Cysts and Tumors*
-99. [Ameloblastoma](#om_m11_ameloblastoma) - *Oral Medicine: Cysts and Tumors*
-100. [Types of Ameloblastoma: Peripheral, Mural, Unicystic, Desmoplastic, Pituitary and Long Bone](#om_m11_types_of_ameloblastoma) - *Oral Medicine: Cysts and Tumors*
-101. [Calcifying Epithelial Odontogenic Tumor (Pindborg's Tumor)](#om_m11_ceot_pindborg) - *Oral Medicine: Cysts and Tumors*
-102. [Adenomatoid Odontogenic Tumor and Squamous Odontogenic Tumor](#om_m11_aot_squamous) - *Oral Medicine: Cysts and Tumors*
-103. [Ameloblastic Fibroma, Ameloblastic Fibro-odontoma and Ameloblastic Odontoma](#om_m11_ameloblastic_mixed_tumors) - *Oral Medicine: Cysts and Tumors*
-104. [Odontoma: Complex, Compound and Cystic Odontome](#om_m11_odontoma) - *Oral Medicine: Cysts and Tumors*
-105. [Enameloma (Enamel Pearl) and Dentinoma](#om_m11_enameloma_dentinoma) - *Oral Medicine: Cysts and Tumors*
-106. [Odontogenic Myxoma](#om_m11_odontogenic_myxoma) - *Oral Medicine: Cysts and Tumors*
-107. [Central and Peripheral Odontogenic Fibroma, Granular Cell Odontogenic Tumor](#om_m11_odontogenic_fibromas) - *Oral Medicine: Cysts and Tumors*
-108. [Keratocystic Odontogenic Tumor (Odontogenic Keratocyst)](#om_m11_keratocystic_odontogenic_tumor) - *Oral Medicine: Cysts and Tumors*
-109. [Periapical Cemental Dysplasia (Cementoma) and Florid Osseous Dysplasia](#om_m11_cemental_dysplasia) - *Oral Medicine: Cysts and Tumors*
-110. [Benign Cementoblastoma and Cemento-ossifying Fibroma](#om_m11_cementoblastoma_ossifying_fibroma) - *Oral Medicine: Cysts and Tumors*
-111. [Malignant Ameloblastoma, Odontogenic Sarcomas and Clear Cell Odontogenic Carcinoma](#om_m11_malignant_ameloblastoma_sarcomas) - *Oral Medicine: Cysts and Tumors*
-112. [Primary Intraosseous Carcinoma and Malignant Change in Odontogenic Cyst](#om_m11_primary_intraosseous_carcinoma) - *Oral Medicine: Cysts and Tumors*
-113. [Benign Tumors of the Orofacial Region: Characteristics and Classification](#om_m12_characteristics_classification) - *Oral Medicine: Cysts and Tumors*
-114. [Papilloma, Verruciform Xanthoma and Keratoacanthoma](#om_m12_papilloma_keratoacanthoma) - *Oral Medicine: Cysts and Tumors*
-115. [Benign Melanocytic Nevus (Pigmented Mole)](#om_m12_melanocytic_nevus) - *Oral Medicine: Cysts and Tumors*
-116. [Fibroma, Fibrous Hyperplasia (Epulis Fissuratum), Fibrous Epulis and Giant Cell Fibroma](#om_m12_fibroma_epulis) - *Oral Medicine: Cysts and Tumors*
-117. [Desmoplastic Fibroma, Fibrous Histiocytoma, Myofibroma, Focal Mucinosis, Myxofibroma and Myxoma](#om_m12_desmoplastic_other_fibrous) - *Oral Medicine: Cysts and Tumors*
-118. [Chondroma, Chondroblastoma, Chondromyxoid Fibroma and Osteochondroma](#om_m12_cartilage_tumors) - *Oral Medicine: Cysts and Tumors*
-119. [Lipoma](#om_m12_lipoma) - *Oral Medicine: Cysts and Tumors*
-120. [Osteoma and Gardner's Syndrome](#om_m12_osteoma_gardner) - *Oral Medicine: Cysts and Tumors*
-121. [Osteoid Osteoma and Osteoblastoma](#om_m12_osteoid_osteoma_osteoblastoma) - *Oral Medicine: Cysts and Tumors*
-122. [Torus Palatinus, Torus Mandibularis, Exostosis and Enostosis](#om_m12_tori_exostosis_enostosis) - *Oral Medicine: Cysts and Tumors*
-123. [Hemangioma: Types, Radiology and Management](#om_m12_hemangioma) - *Oral Medicine: Cysts and Tumors*
-124. [Sturge-Weber Syndrome and Hereditary Hemorrhagic Telangiectasia](#om_m12_sturge_weber_telangiectasia) - *Oral Medicine: Cysts and Tumors*
-125. [Lymphangioma and Arteriovenous Fistula](#om_m12_lymphangioma_av_fistula) - *Oral Medicine: Cysts and Tumors*
-126. [Glomus Tumor, Hemangiopericytoma, Nasopharyngeal Angiofibroma and Olfactory Neuroblastoma](#om_m12_glomus_angiofibroma_neuroblastoma) - *Oral Medicine: Cysts and Tumors*
-127. [Neurofibroma and Neurofibromatosis](#om_m12_neurofibroma_neurofibromatosis) - *Oral Medicine: Cysts and Tumors*
-128. [Schwannoma, Traumatic Neuroma, Palisaded Neuroma, Ganglioneuroma and Melanotic Neuroectodermal Tumor](#om_m12_schwannoma_neuroma_mnti) - *Oral Medicine: Cysts and Tumors*
-129. [Leiomyoma, Rhabdomyoma, Granular Cell Tumor and Teratoma](#om_m12_muscle_granular_teratoma) - *Oral Medicine: Cysts and Tumors*
-130. [Giant Cell Tumor, Central and Peripheral Giant Cell Granuloma](#om_m12_giant_cell_lesions) - *Oral Medicine: Cysts and Tumors*
-131. [Pyogenic Granuloma, Pregnancy Tumor, Parulis, Papillary Hyperplasia, Epulis Granulomatosa and Nodular Fasciitis](#om_m12_inflammatory_hyperplasias) - *Oral Medicine: Cysts and Tumors*
-132. [Malignant Tumors of the Orofacial Region: Characteristics, Classification and General Imaging](#om_m13_characteristics_classification) - *Oral Medicine: Cysts and Tumors*
-133. [Etiology and Risk Factors for Oral Cancer](#om_m13_etiology_risk_factors) - *Oral Medicine: Cysts and Tumors*
-134. [Oral Squamous Cell Carcinoma: Clinical Features by Site](#om_m13_oscc_clinical) - *Oral Medicine: Cysts and Tumors*
-135. [Oral Squamous Cell Carcinoma: Radiology, Differential Diagnosis and Management](#om_m13_oscc_radiology_management) - *Oral Medicine: Cysts and Tumors*
-136. [Diagnostic Aids in Early Detection of Oral Cancer](#om_m13_early_detection_aids) - *Oral Medicine: Cysts and Tumors*
-137. [Malignant Odontogenic and Central Carcinomas of the Jaws](#om_m13_odontogenic_central_carcinomas) - *Oral Medicine: Cysts and Tumors*
-138. [Metastatic Carcinoma of the Jaws](#om_m13_metastatic_carcinoma) - *Oral Medicine: Cysts and Tumors*
-139. [Basal Cell Carcinoma (Rodent Ulcer)](#om_m13_basal_cell_carcinoma) - *Oral Medicine: Cysts and Tumors*
-140. [Malignant Melanoma](#om_m13_malignant_melanoma) - *Oral Medicine: Cysts and Tumors*
-141. [Verrucous Carcinoma and Spindle Cell Carcinoma](#om_m13_verrucous_spindle_carcinoma) - *Oral Medicine: Cysts and Tumors*
-142. [Adenoid Squamous, Transitional Cell, Nasopharyngeal and Multicentric Carcinoma](#om_m13_adenoid_transitional_nasopharyngeal) - *Oral Medicine: Cysts and Tumors*
-143. [Fibrosarcoma, Malignant Fibrous Histiocytoma, Synovial Sarcoma and Liposarcoma](#om_m13_fibrosarcoma_soft_tissue) - *Oral Medicine: Cysts and Tumors*
-144. [Chondrosarcoma and Mesenchymal Chondrosarcoma](#om_m13_chondrosarcoma) - *Oral Medicine: Cysts and Tumors*
-145. [Osteosarcoma (Osteogenic Sarcoma)](#om_m13_osteosarcoma) - *Oral Medicine: Cysts and Tumors*
-146. [Ewing's Sarcoma](#om_m13_ewings_sarcoma) - *Oral Medicine: Cysts and Tumors*
-147. [Vascular and Neural Malignancies](#om_m13_vascular_neural_malignancies) - *Oral Medicine: Cysts and Tumors*
-148. [Leiomyosarcoma, Rhabdomyosarcoma and Alveolar Soft Part Sarcoma](#om_m13_muscle_alveolar_sarcomas) - *Oral Medicine: Cysts and Tumors*
-149. [Hodgkin's Lymphoma](#om_m13_hodgkins_lymphoma) - *Oral Medicine: Cysts and Tumors*
-150. [Non-Hodgkin's Lymphoma, Primary Lymphoma of Bone and Mycosis Fungoides](#om_m13_non_hodgkins_mycosis) - *Oral Medicine: Cysts and Tumors*
-151. [Burkitt's Lymphoma (African Jaw Lymphoma)](#om_m13_burkitts_lymphoma) - *Oral Medicine: Cysts and Tumors*
-152. [Leukemia: Classification, Etiology and Acute Leukemia](#om_m13_leukemia_acute) - *Oral Medicine: Cysts and Tumors*
-153. [Chronic Leukemia, Radiographic Features and Dental Care in Leukemia](#om_m13_chronic_leukemia_dental) - *Oral Medicine: Cysts and Tumors*
-154. [Multiple Myeloma, Solitary Myeloma and Plasmacytoma](#om_m13_multiple_myeloma_plasmacytoma) - *Oral Medicine: Cysts and Tumors*
-155. [Radiotherapy of Oral Cancer I: Beams, Teletherapy, Brachytherapy and Isotopes](#om_m13_radiotherapy_equipment) - *Oral Medicine: Cysts and Tumors*
-156. [Radiotherapy of Oral Cancer II: Planning, Dose Strategy and Complications](#om_m13_radiotherapy_planning) - *Oral Medicine: Cysts and Tumors*
-157. [Surgery, Reconstruction and Newer Therapies for Oral Cancer](#om_m13_surgery_new_therapies) - *Oral Medicine: Cysts and Tumors*
-158. [Oral Ulcers: Definitions and Classification of Vesicular, Bullous and Erosive Lesions](#om_m14_ulcer_definitions_classification) - *Oral Medicine: Mucosal Lesions*
-159. [Ulcers Associated with Trauma: Traumatic Ulcer, Anesthetic Necrosis and Oral Trauma from Sexual Practice](#om_m14_traumatic_ulcers) - *Oral Medicine: Mucosal Lesions*
-160. [Aphthous Stomatitis: Definition, Etiology, Classification and Clinical Features](#om_m14_aphthous_stomatitis_clinical) - *Oral Medicine: Mucosal Lesions*
-161. [Aphthous Stomatitis: Diagnosis, Differential Diagnosis and Management; Behcet's Disease](#om_m14_aphthous_management_behcet) - *Oral Medicine: Mucosal Lesions*
-162. [Ulcers Associated with Allergic Reactions: Drug Allergy, Contact Allergy and Angioedema](#om_m14_allergic_ulcers_angioedema) - *Oral Medicine: Mucosal Lesions*
-163. [Erythema Multiforme: Etiology, Types, Clinical Features, Differential Diagnosis and Management](#om_m14_erythema_multiforme) - *Oral Medicine: Mucosal Lesions*
-164. [Stevens-Johnson Syndrome (SJS) and Toxic Epidermal Necrolysis (TEN, Lyell's Disease)](#om_m14_sjs_ten) - *Oral Medicine: Mucosal Lesions*
-165. [Pemphigus Vulgaris: Epidemiology, Pathogenesis, Clinical Features, Histopathology and Diagnosis](#om_m14_pemphigus_vulgaris) - *Oral Medicine: Mucosal Lesions*
-166. [Variants of Pemphigus (Vegetans, Erythematosus, Foliaceous, Paraneoplastic, IgA, Drug-induced) and Familial Benign Chronic Pemphigus](#om_m14_pemphigus_variants) - *Oral Medicine: Mucosal Lesions*
-167. [Pemphigus: Differential Diagnosis and Management](#om_m14_pemphigus_dd_management) - *Oral Medicine: Mucosal Lesions*
-168. [Bullous Pemphigoid and Benign Mucous Membrane (Cicatricial) Pemphigoid](#om_m14_pemphigoid) - *Oral Medicine: Mucosal Lesions*
-169. [Dermatitis Herpetiformis (Duhring-Brocq Disease) and Linear IgA Disease](#om_m14_dermatitis_herpetiformis_liga) - *Oral Medicine: Mucosal Lesions*
-170. [Epidermolysis Bullosa and Angina Bullosa Hemorrhagica](#om_m14_epidermolysis_bullosa_abh) - *Oral Medicine: Mucosal Lesions*
-171. [Orofacial Pain: Definitions, Types and Nature of Pain](#om_m15_definitions_types) - *Oral Medicine: Pain and Infections*
-172. [Neurophysiology of Pain: Nerve Structure, Sensory Receptors and Pain Conduction](#om_m15_neurophysiology) - *Oral Medicine: Pain and Infections*
-173. [Theories of Pain and Measurement of Pain Intensity](#om_m15_theories_measurement) - *Oral Medicine: Pain and Infections*
-174. [Classification of Orofacial Pain; Acute and Chronic Pain](#om_m15_classification_acute_chronic) - *Oral Medicine: Pain and Infections*
-175. [Superficial Pain, Deep Pain and Pains of Dental Origin](#om_m15_superficial_deep_dental) - *Oral Medicine: Pain and Infections*
-176. [Musculoskeletal Pain and Temporomandibular Joint Pain](#om_m15_musculoskeletal_tmj) - *Oral Medicine: Pain and Infections*
-177. [Vascular Pain: Migraine and Cluster Headache](#om_m15_vascular_migraine_cluster) - *Oral Medicine: Pain and Infections*
-178. [Temporal Arteritis, Tension Headache, Chronic Paroxysmal Hemicrania and Carotidynia](#om_m15_arteritis_tension_cph) - *Oral Medicine: Pain and Infections*
-179. [Atypical Facial Pain and Psychogenic Pain](#om_m15_atypical_psychogenic) - *Oral Medicine: Pain and Infections*
-180. [Trigeminal Neuralgia (Tic Douloureux)](#om_m15_trigeminal_neuralgia) - *Oral Medicine: Pain and Infections*
-181. [Glossopharyngeal, Geniculate and Occipital Neuralgia](#om_m15_glossopharyngeal_geniculate) - *Oral Medicine: Pain and Infections*
-182. [Eagle's Syndrome and Other Causes of Symptomatic Neuralgia](#om_m15_eagle_symptomatic) - *Oral Medicine: Pain and Infections*
-183. [Burning Mouth Syndrome](#om_m15_burning_mouth) - *Oral Medicine: Pain and Infections*
-184. [Therapeutic Modalities of Orofacial Pain Control](#om_m15_therapeutic_modalities) - *Oral Medicine: Pain and Infections*
-185. [Infection: Host Defense Mechanism, Microbial Factors and Oral Microflora](#om_m16_host_defense) - *Oral Medicine: Pain and Infections*
-186. [Anatomic Considerations and Spread of Odontogenic Infection](#om_m16_spread_anatomy) - *Oral Medicine: Pain and Infections*
-187. [Diagnosis, Pathophysiology and Principles of Management of Odontogenic Infection](#om_m16_diagnosis_principles) - *Oral Medicine: Pain and Infections*
-188. [Sequelae of Pulpitis and Imaging of Jaw Infection](#om_m16_sequelae_imaging) - *Oral Medicine: Pain and Infections*
-189. [Acute and Chronic Apical Periodontitis; Phoenix Abscess](#om_m16_apical_periodontitis) - *Oral Medicine: Pain and Infections*
-190. [Periapical (Dentoalveolar) Abscess: Acute and Chronic](#om_m16_periapical_abscess) - *Oral Medicine: Pain and Infections*
-191. [Periapical Granuloma](#om_m16_granuloma) - *Oral Medicine: Pain and Infections*
-192. [Periapical Scar and Periapical (Radicular) Cyst as Sequelae of Pulp Death](#om_m16_scar_periapical_cyst) - *Oral Medicine: Pain and Infections*
-193. [Pericoronal Abscess (Pericoronitis) and Folliculitis](#om_m16_pericoronitis) - *Oral Medicine: Pain and Infections*
-194. [Superficial Abscess and Cellulitis (Phlegmon)](#om_m16_cellulitis) - *Oral Medicine: Pain and Infections*
-195. [Ludwig's Angina](#om_m16_ludwigs_angina) - *Oral Medicine: Pain and Infections*
-196. [Impetigo and Erysipelas](#om_m16_impetigo_erysipelas) - *Oral Medicine: Pain and Infections*
-197. [Pyostomatitis Vegetans](#om_m16_pyostomatitis) - *Oral Medicine: Pain and Infections*
-198. [Chronic Hyperplastic Pulpitis (Pulp Polyp) and Necrosis of Pulp](#om_m16_pulp_polyp_necrosis) - *Oral Medicine: Pain and Infections*
-199. [Pulp Calcifications (Denticles and Diffuse Calcification)](#om_m16_pulp_calcifications) - *Oral Medicine: Pain and Infections*
-200. [Osteomyelitis: Definition, Etiology, Pathogenesis, Microbiology and Classification](#om_m16_osteomyelitis_pathogenesis) - *Oral Medicine: Pain and Infections*
-201. [Osteomyelitis: Clinical Features, Radiographic Features and Differential Diagnosis](#om_m16_osteomyelitis_clinical) - *Oral Medicine: Pain and Infections*
-202. [Management of Osteomyelitis and Hyperbaric Oxygen Therapy](#om_m16_osteomyelitis_management) - *Oral Medicine: Pain and Infections*
-203. [Condensing Osteitis, Diffuse Sclerosing Osteomyelitis and Osteosclerosis](#om_m16_sclerosing_osteomyelitis) - *Oral Medicine: Pain and Infections*
-204. [Garre's Osteomyelitis (Proliferative Periostitis) and Infantile Osteomyelitis](#om_m16_garre_infantile) - *Oral Medicine: Pain and Infections*
-205. [Specific and Radiation Osteomyelitis, Chronic Tendoperiostitis and SAPHO Syndrome](#om_m16_specific_osteomyelitis) - *Oral Medicine: Pain and Infections*
-206. [Fascial Space Infections I: Classification; Canine, Buccal, Parotid and Infratemporal Spaces](#om_m16_spaces_maxillary) - *Oral Medicine: Pain and Infections*
-207. [Fascial Space Infections II: Body of Mandible, Submental, Submandibular and Sublingual Spaces](#om_m16_spaces_mandibular) - *Oral Medicine: Pain and Infections*
-208. [Fascial Space Infections III: Submasseteric, Temporal, Pterygomandibular and Pharyngeal Spaces](#om_m16_spaces_masticator_pharyngeal) - *Oral Medicine: Pain and Infections*
-209. [Management of Fascial Space Infection: Incision and Drainage](#om_m16_space_management) - *Oral Medicine: Pain and Infections*
-210. [Bacterial Meningitis, Brain Abscess, Cavernous Sinus Thrombosis and Infection of Orbit](#om_m16_intracranial_orbit) - *Oral Medicine: Pain and Infections*
-211. [Mediastinitis, Septicemia, Septic Shock and Necrotizing Fasciitis](#om_m16_mediastinitis_septicemia_nf) - *Oral Medicine: Pain and Infections*
-212. [Focal Infection and Oral Foci of Infection](#om_m16_focal_infection) - *Oral Medicine: Pain and Infections*
-213. [Pits, Fistulae and Draining Sinuses of the Oral Cavity](#om_m16_pits_fistulae) - *Oral Medicine: Pain and Infections*
-214. [Oral Pigmentation: Pigments, Melanin, Terminology and Classification](#om_m17_definitions_classification) - *Oral Medicine: Mucosal Lesions*
-215. [Blue and Purple Vascular Lesions: Hemangioma, Varix, Thrombus and Telangiectasia](#om_m17_vascular_lesions) - *Oral Medicine: Mucosal Lesions*
-216. [Kaposi's Sarcoma: Types, Oral Manifestations and Management](#om_m17_kaposi_sarcoma) - *Oral Medicine: Mucosal Lesions*
-217. [Blue Nevus and Pigmented Nevus](#om_m17_nevi) - *Oral Medicine: Mucosal Lesions*
-218. [Melanotic Macule, Melanoacanthoma and Melanoplakia](#om_m17_macule_melanoacanthoma) - *Oral Medicine: Mucosal Lesions*
-219. [Smoker's Melanosis](#om_m17_smokers_melanosis) - *Oral Medicine: Mucosal Lesions*
-220. [Melanoma of the Oral Mucosa](#om_m17_melanoma) - *Oral Medicine: Mucosal Lesions*
-221. [Drug-induced, Physiologic, Postinflammatory and HIV Pigmentation](#om_m17_drug_physiologic) - *Oral Medicine: Mucosal Lesions*
-222. [Addison's Disease: Oral Pigmentation of Adrenal Insufficiency](#om_m17_addisons_disease) - *Oral Medicine: Mucosal Lesions*
-223. [Peutz-Jegher's Syndrome](#om_m17_peutz_jegher) - *Oral Medicine: Mucosal Lesions*
-224. [Neurofibromatosis, Albright's Syndrome and Hormonal Pigmentation](#om_m17_neurofibromatosis_albright) - *Oral Medicine: Mucosal Lesions*
-225. [Brown Heme Associated Lesions: Petechiae, Ecchymosis and Hematoma](#om_m17_ecchymosis_hematoma) - *Oral Medicine: Mucosal Lesions*
-226. [Hemochromatosis, Carotenemia, Jaundice and Cyanosis](#om_m17_hemochromatosis) - *Oral Medicine: Mucosal Lesions*
-227. [Exogenous Pigmentation: Graphite and Amalgam Tattoo](#om_m17_amalgam_tattoo) - *Oral Medicine: Mucosal Lesions*
-228. [Bismuthism and Plumbism](#om_m17_bismuth_lead) - *Oral Medicine: Mucosal Lesions*
-229. [Mercurialism: Pink Disease or Acrodynia](#om_m17_mercurialism) - *Oral Medicine: Mucosal Lesions*
-230. [Argyria, Arsenism, Gold, Copper, Chromium and Zinc Pigmentation](#om_m17_silver_arsenic_gold) - *Oral Medicine: Mucosal Lesions*
-231. [Hypopigmentation and Clinical Evaluation of a Pigmented Lesion](#om_m17_hypopigmentation_evaluation) - *Oral Medicine: Mucosal Lesions*
-232. [Dental Caries: Definition, Etiology and Pathogenesis](#om_m18_definition_pathogenesis) - *Oral Medicine: Teeth and Periodontium*
-233. [Theories of Cariogenesis](#om_m18_theories) - *Oral Medicine: Teeth and Periodontium*
-234. [Secondary Factors in Dental Caries and Classification](#om_m18_classification) - *Oral Medicine: Teeth and Periodontium*
-235. [Clinical Diagnosis of Caries: Visual, Tactile, Tooth Separation, FOTI and DIFOTI](#om_m18_clinical_diagnosis) - *Oral Medicine: Teeth and Periodontium*
-236. [Other Diagnostic Aids for Caries: Electrical, Fluorescence, Dyes, Ultrasound and Newer Methods](#om_m18_other_aids) - *Oral Medicine: Teeth and Periodontium*
-237. [Radiographic Diagnosis of Caries: Projections, Xeroradiography and Limitations](#om_m18_radiographic_methods) - *Oral Medicine: Teeth and Periodontium*
-238. [Interproximal Caries: Clinical and Radiographic Stages](#om_m18_interproximal) - *Oral Medicine: Teeth and Periodontium*
-239. [Pit and Fissure Caries and Buccal, Lingual and Cervical Caries](#om_m18_occlusal_cervical) - *Oral Medicine: Teeth and Periodontium*
-240. [Root Caries, Recurrent Caries and the Radiopaque Zone Beneath Amalgam](#om_m18_root_recurrent) - *Oral Medicine: Teeth and Periodontium*
-241. [Nursing Bottle Caries, Radiation Caries and Rampant Caries](#om_m18_nursing_radiation_rampant) - *Oral Medicine: Teeth and Periodontium*
-242. [Arrested, Pre-eruptive, Linear Enamel, Acute and Chronic Caries](#om_m18_arrested_other) - *Oral Medicine: Teeth and Periodontium*
-243. [Radiographic Differential Diagnosis of Caries and Cervical Burnout](#om_m18_radiographic_dd_burnout) - *Oral Medicine: Teeth and Periodontium*
-244. [Control of Dental Caries: Nutritional, Mechanical and Chemical Measures](#om_m18_control) - *Oral Medicine: Teeth and Periodontium*
-245. [Development, Surface Anatomy and Papillae of the Tongue](#om_m19_development_anatomy) - *Oral Medicine: Tongue, Lip and TMJ*
-246. [Muscles, Blood Supply, Nerves and Lymphatics of the Tongue](#om_m19_muscles_supply) - *Oral Medicine: Tongue, Lip and TMJ*
-247. [Functions and Specialized Examination of the Tongue](#om_m19_functions_examination) - *Oral Medicine: Tongue, Lip and TMJ*
-248. [Classification of Tongue Disorders](#om_m19_classification) - *Oral Medicine: Tongue, Lip and TMJ*
-249. [Aglossia, Microglossia and Macroglossia](#om_m19_macroglossia) - *Oral Medicine: Tongue, Lip and TMJ*
-250. [Ankyloglossia, Cleft Tongue and Ankyloglossum Superius Syndrome](#om_m19_ankyloglossia_cleft) - *Oral Medicine: Tongue, Lip and TMJ*
-251. [Lingual Thyroid Nodule and Thyroglossal Duct Cyst](#om_m19_lingual_thyroid) - *Oral Medicine: Tongue, Lip and TMJ*
-252. [Lingual Varices, Tongue Movement Variations, Thrusting, Lymphoid Aggregate and Lingual Cyst](#om_m19_minor_developmental) - *Oral Medicine: Tongue, Lip and TMJ*
-253. [Fissured Tongue](#om_m19_fissured_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
-254. [Median Rhomboid Glossitis](#om_m19_median_rhomboid) - *Oral Medicine: Tongue, Lip and TMJ*
-255. [Benign Migratory Glossitis (Geographic Tongue)](#om_m19_geographic_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
-256. [Hairy Tongue](#om_m19_hairy_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
-257. [Crenated Tongue, Foliate Papillitis and Leukokeratosis Nicotina Glossi](#om_m19_crenated_foliate) - *Oral Medicine: Tongue, Lip and TMJ*
-258. [Depapillation of the Tongue: Local Causes](#om_m19_depapillation_local) - *Oral Medicine: Tongue, Lip and TMJ*
-259. [Depapillation of the Tongue: Systemic Causes](#om_m19_depapillation_systemic) - *Oral Medicine: Tongue, Lip and TMJ*
-260. [Glossodynia](#om_m19_glossodynia) - *Oral Medicine: Tongue, Lip and TMJ*
-261. [Dyskinesia of the Tongue](#om_m19_dyskinesia) - *Oral Medicine: Tongue, Lip and TMJ*
-262. [Paralysis of the Tongue, Oropharyngeal Dysphagia and Taste Disorders](#om_m19_paralysis_taste) - *Oral Medicine: Tongue, Lip and TMJ*
-263. [Leukoplakia of the Tongue (Chronic Superficial Glossitis)](#om_m19_leukoplakia_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
-264. [Squamous Cell Carcinoma and Pigmentation of the Tongue](#om_m19_carcinoma_pigmentation) - *Oral Medicine: Tongue, Lip and TMJ*
-265. [Development and Anatomy of the Lip; Classification of Lip Disorders](#om_m20_lip_anatomy) - *Oral Medicine: Tongue, Lip and TMJ*
-266. [Congenital Lip Pits, Commissural Pits and Double Lip](#om_m20_lip_pits_double_lip) - *Oral Medicine: Tongue, Lip and TMJ*
-267. [Cleft Lip and Cleft Palate: Development and Etiology](#om_m20_cleft_development) - *Oral Medicine: Tongue, Lip and TMJ*
-268. [Cleft Lip and Cleft Palate: Classification and Clinical Features](#om_m20_cleft_classification) - *Oral Medicine: Tongue, Lip and TMJ*
-269. [Cleft Lip and Cleft Palate: Radiographic Features and Management](#om_m20_cleft_management) - *Oral Medicine: Tongue, Lip and TMJ*
-270. [Glandular Cheilitis (Cheilitis Glandularis)](#om_m20_glandular_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
-271. [Granulomatous Cheilitis (Orofacial Granulomatosis)](#om_m20_granulomatous_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
-272. [Angular Cheilitis (Perleche)](#om_m20_angular_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
-273. [Contact, Eczematous and Drug-induced Cheilitis](#om_m20_contact_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
-274. [Actinic Cheilitis (Farmer's Lip, Sailor's Lip)](#om_m20_actinic_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
-275. [Exfoliative Cheilitis and Plasma Cell Cheilitis](#om_m20_exfoliative_plasma) - *Oral Medicine: Tongue, Lip and TMJ*
-276. [Carcinoma of the Lip](#om_m20_carcinoma_lip) - *Oral Medicine: Tongue, Lip and TMJ*
-277. [Chapping of the Lips, Actinic Elastosis and Caliber Persistent Artery](#om_m20_chapping_artery) - *Oral Medicine: Tongue, Lip and TMJ*
-278. [Normal Periodontium: Gingiva, Periodontal Ligament and Alveolar Process](#om_m21_normal_periodontium) - *Oral Medicine: Teeth and Periodontium*
-279. [Epidemiology and Classification of Periodontal Diseases](#om_m21_classification) - *Oral Medicine: Teeth and Periodontium*
-280. [Hereditary Gingival Fibromatosis (Elephantiasis Gingivae)](#om_m21_fibromatosis) - *Oral Medicine: Teeth and Periodontium*
-281. [Gingivitis: Pathogenesis, Stages, Clinical Features and Management](#om_m21_gingivitis) - *Oral Medicine: Teeth and Periodontium*
-282. [Gingivitis with Local and Systemic Factors; Plasma Cell Gingivitis](#om_m21_systemic_gingivitis) - *Oral Medicine: Teeth and Periodontium*
-283. [Gingival Enlargement: Classification, Gingival Abscess and Chronic Inflammatory Enlargement](#om_m21_inflammatory_enlargement) - *Oral Medicine: Teeth and Periodontium*
-284. [Drug-influenced Gingival Enlargement: Dilantin, Cyclosporine and Nifedipine](#om_m21_drug_enlargement) - *Oral Medicine: Teeth and Periodontium*
-285. [Pregnancy-induced and Puberty-induced Gingival Enlargement](#om_m21_pregnancy_puberty) - *Oral Medicine: Teeth and Periodontium*
-286. [Necrotizing Ulcerative Gingivitis (Trench Mouth, Vincent's Infection)](#om_m21_nug) - *Oral Medicine: Teeth and Periodontium*
-287. [Non-plaque-induced Gingival Diseases: Bacterial, Viral, Fungal and Systemic](#om_m21_nonplaque) - *Oral Medicine: Teeth and Periodontium*
-288. [Gingival Recession, Traumatic Lesions and Foreign Body Reaction](#om_m21_recession_trauma) - *Oral Medicine: Teeth and Periodontium*
-289. [Carcinoma of the Gingiva](#om_m21_carcinoma_gingiva) - *Oral Medicine: Teeth and Periodontium*
-290. [Periodontitis: Etiology, Pathogenesis and Periodontal Pockets](#om_m21_pocket) - *Oral Medicine: Teeth and Periodontium*
-291. [Periodontal Abscess](#om_m21_periodontal_abscess) - *Oral Medicine: Teeth and Periodontium*
-292. [Chronic Periodontitis](#om_m21_chronic_periodontitis) - *Oral Medicine: Teeth and Periodontium*
-293. [Aggressive Periodontitis](#om_m21_aggressive_periodontitis) - *Oral Medicine: Teeth and Periodontium*
-294. [Prepubertal Periodontitis, Necrotizing Ulcerative Periodontitis and Papillon-Lefevre Syndrome](#om_m21_papillon_prepubertal) - *Oral Medicine: Teeth and Periodontium*
-295. [Tooth Mobility, Occlusal Trauma, Open Contacts and Local Irritants](#om_m21_mobility_occlusal) - *Oral Medicine: Teeth and Periodontium*
-296. [Radiographic Assessment of the Periodontium: Uses, Limitations and Healthy Features](#om_m21_radiographic_assessment) - *Oral Medicine: Teeth and Periodontium*
-297. [Radiographic Types of Periodontitis: Bone Loss, Osseous Defects, Furcation and Follow-up](#om_m21_bone_loss_patterns) - *Oral Medicine: Teeth and Periodontium*
-298. [Anatomy of the TMJ: Glenoid Fossa, Condyle and Articular Disc](#om_m22_joint_anatomy) - *Oral Medicine: Tongue, Lip and TMJ*
-299. [TMJ Ligaments, Synovial Fluid, Supply and Functional Movements](#om_m22_ligaments_movements) - *Oral Medicine: Tongue, Lip and TMJ*
-300. [Classification of TMJ Disorders and Diagnostic Studies](#om_m22_classification) - *Oral Medicine: Tongue, Lip and TMJ*
-301. [Diagnostic Criteria for Temporomandibular Disorders (DMR Table 30.5)](#om_m22_diagnostic_criteria) - *Oral Medicine: Tongue, Lip and TMJ*
-302. [Imaging of the TMJ and Its Normal Radiographic Appearance](#om_m22_imaging) - *Oral Medicine: Tongue, Lip and TMJ*
-303. [Hypoplasia and Agenesis of the Condyle](#om_m22_condylar_hypoplasia) - *Oral Medicine: Tongue, Lip and TMJ*
-304. [Hyperplasia of the Condyle](#om_m22_condylar_hyperplasia) - *Oral Medicine: Tongue, Lip and TMJ*
-305. [Bifid Condyle and Coronoid Hyperplasia](#om_m22_bifid_coronoid) - *Oral Medicine: Tongue, Lip and TMJ*
-306. [Juvenile Arthrosis (Boering's Arthrosis) and Remodeling of the TMJ](#om_m22_juvenile_arthrosis_remodeling) - *Oral Medicine: Tongue, Lip and TMJ*
-307. [Osteoarthritis of the TMJ](#om_m22_osteoarthritis) - *Oral Medicine: Tongue, Lip and TMJ*
-308. [Rheumatoid and Juvenile Rheumatoid Arthritis of the TMJ](#om_m22_rheumatoid_arthritis) - *Oral Medicine: Tongue, Lip and TMJ*
-309. [Psoriatic Arthritis and Ankylosing Spondylitis](#om_m22_psoriatic_ankylosing) - *Oral Medicine: Tongue, Lip and TMJ*
-310. [Infective (Septic) Arthritis of the TMJ](#om_m22_infective_arthritis) - *Oral Medicine: Tongue, Lip and TMJ*
-311. [Condylar Fracture](#om_m22_condylar_fracture) - *Oral Medicine: Tongue, Lip and TMJ*
-312. [Ankylosis of the TMJ](#om_m22_ankylosis) - *Oral Medicine: Tongue, Lip and TMJ*
-313. [Dislocation of the TMJ](#om_m22_dislocation) - *Oral Medicine: Tongue, Lip and TMJ*
-314. [Subluxation (Hypermobility) of the TMJ](#om_m22_subluxation) - *Oral Medicine: Tongue, Lip and TMJ*
-315. [Internal Derangement (Disc Displacement) and Adhesions](#om_m22_internal_derangement) - *Oral Medicine: Tongue, Lip and TMJ*
-316. [Gout and Steroid-induced Disorder of the TMJ](#om_m22_gout_steroid) - *Oral Medicine: Tongue, Lip and TMJ*
-317. [Benign and Malignant Tumors of the TMJ](#om_m22_tumors) - *Oral Medicine: Tongue, Lip and TMJ*
-318. [Synovial Chondromatosis](#om_m22_synovial_chondromatosis) - *Oral Medicine: Tongue, Lip and TMJ*
-319. [Articular Loose Bodies, Chondrocalcinosis (Pseudogout) and Joint Effusion](#om_m22_loose_bodies_effusion) - *Oral Medicine: Tongue, Lip and TMJ*
-320. [Myofascial Pain Dysfunction Syndrome: Etiology, Pathogenesis, Features and Laskin's Criteria](#om_m22_mpds_features) - *Oral Medicine: Tongue, Lip and TMJ*
-321. [Management of Myofascial Pain Dysfunction Syndrome](#om_m22_mpds_management) - *Oral Medicine: Tongue, Lip and TMJ*
-322. [TMJ Disorders: Drug Doses, Physiotherapy, Splints and Arthrocentesis (DMR)](#om_m22_drugs_splints_arthrocentesis) - *Oral Medicine: Tongue, Lip and TMJ*
-323. [TMJ Pain and Trismus](#om_m22_pain_trismus) - *Oral Medicine: Tongue, Lip and TMJ*
-324. [Development and Anatomy of the Major Salivary Glands](#om_m23_gland_anatomy) - *Oral Medicine: Salivary Glands and Sinus*
-325. [Minor Salivary Glands](#om_m23_minor_glands) - *Oral Medicine: Salivary Glands and Sinus*
-326. [Saliva: Composition, Collection and Functions](#om_m23_saliva) - *Oral Medicine: Salivary Glands and Sinus*
-327. [Examination of the Salivary Glands and Differential Diagnosis of Enlargement](#om_m23_examination_enlargement) - *Oral Medicine: Salivary Glands and Sinus*
-328. [Classification of Salivary Gland Disorders and Choice of Diagnostic Test](#om_m23_classification_tests) - *Oral Medicine: Salivary Glands and Sinus*
-329. [Plain Films and Sialography](#om_m23_plain_film_sialography) - *Oral Medicine: Salivary Glands and Sinus*
-330. [Pathological Sialographic Appearances and Interventional Sialography](#om_m23_sialographic_signs) - *Oral Medicine: Salivary Glands and Sinus*
-331. [Ultrasonography, Scintigraphy and Flow-rate Studies](#om_m23_ultrasound_scintigraphy) - *Oral Medicine: Salivary Glands and Sinus*
-332. [CT and MRI of the Salivary Glands](#om_m23_ct_mri) - *Oral Medicine: Salivary Glands and Sinus*
-333. [Developmental Disorders of the Salivary Glands](#om_m23_developmental) - *Oral Medicine: Salivary Glands and Sinus*
-334. [Developmental Salivary Gland Defect (Stafne's Cyst, Static Bone Cavity)](#om_m23_stafne) - *Oral Medicine: Salivary Glands and Sinus*
-335. [Sialorrhea (Ptyalism)](#om_m23_sialorrhea) - *Oral Medicine: Salivary Glands and Sinus*
-336. [Xerostomia: Etiology and Clinical Features](#om_m23_xerostomia_features) - *Oral Medicine: Salivary Glands and Sinus*
-337. [Xerostomia: Management](#om_m23_xerostomia_management) - *Oral Medicine: Salivary Glands and Sinus*
-338. [Sialolithiasis: Composition, Causes and Clinical Features](#om_m23_sialolithiasis_features) - *Oral Medicine: Salivary Glands and Sinus*
-339. [Sialolithiasis: Radiology, Differential Diagnosis and Management](#om_m23_sialolithiasis_radiology) - *Oral Medicine: Salivary Glands and Sinus*
-340. [Mucus Plug, Stricture, Sialodochitis and Parotid Fistula](#om_m23_other_obstruction) - *Oral Medicine: Salivary Glands and Sinus*
-341. [Mucocele, Salivary Duct Cyst and Imaging of Salivary Cysts](#om_m23_mucocele_duct_cyst) - *Oral Medicine: Salivary Glands and Sinus*
-342. [Ranula](#om_m23_ranula) - *Oral Medicine: Salivary Glands and Sinus*
-343. [Sialosis, Allergic Sialadenitis and Nutritional Enlargement](#om_m23_sialosis_allergic) - *Oral Medicine: Salivary Glands and Sinus*
-344. [Viral Infection: Mumps and Cytomegalovirus Inclusion Disease](#om_m23_mumps_cmv) - *Oral Medicine: Salivary Glands and Sinus*
-345. [Acute Bacterial Sialadenitis](#om_m23_acute_bacterial) - *Oral Medicine: Salivary Glands and Sinus*
-346. [Chronic Bacterial and Chronic Sclerosing Sialadenitis](#om_m23_chronic_sialadenitis) - *Oral Medicine: Salivary Glands and Sinus*
-347. [Sjogren's Syndrome: Types, Pathogenesis and Clinical Features](#om_m23_sjogren_features) - *Oral Medicine: Salivary Glands and Sinus*
-348. [Sjogren's Syndrome: Radiology, Investigations and Management](#om_m23_sjogren_diagnosis) - *Oral Medicine: Salivary Glands and Sinus*
-349. [Mikulicz's Disease, Uveoparotid Fever and Recurrent Nonspecific Parotitis](#om_m23_mikulicz_uveoparotid) - *Oral Medicine: Salivary Glands and Sinus*
-350. [Classification, Firmness and Staging of Salivary Gland Tumors](#om_m23_tumor_classification) - *Oral Medicine: Salivary Glands and Sinus*
-351. [Pleomorphic Adenoma (Benign Mixed Tumor)](#om_m23_pleomorphic_adenoma) - *Oral Medicine: Salivary Glands and Sinus*
-352. [Warthin's Tumor and Oncocytoma](#om_m23_warthin_oncocytoma) - *Oral Medicine: Salivary Glands and Sinus*
-353. [Basal Cell and Canalicular Adenoma, Myoepithelioma and Ductal Papilloma](#om_m23_other_benign) - *Oral Medicine: Salivary Glands and Sinus*
-354. [Hemangioma and Other Connective Tissue Tumors of the Salivary Glands](#om_m23_hemangioma) - *Oral Medicine: Salivary Glands and Sinus*
-355. [Mucoepidermoid Carcinoma: Peripheral and Central](#om_m23_mucoepidermoid) - *Oral Medicine: Salivary Glands and Sinus*
-356. [Acinic Cell Tumor, Adenoid Cystic Carcinoma and Adenocarcinoma](#om_m23_acinic_adenoid_adenocarcinoma) - *Oral Medicine: Salivary Glands and Sinus*
-357. [Malignant Pleomorphic Adenoma, Other Carcinomas and Metastatic Tumors](#om_m23_malignant_mixed_metastatic) - *Oral Medicine: Salivary Glands and Sinus*
-358. [Necrotizing Sialometaplasia and Minor Salivary Gland Tumors](#om_m23_necrotizing_sialometaplasia) - *Oral Medicine: Salivary Glands and Sinus*
-359. [Development of the Maxillary Sinus and Other Paranasal Sinuses](#om_m24_development) - *Oral Medicine: Salivary Glands and Sinus*
-360. [Anatomy and Functions of the Maxillary Sinus](#om_m24_anatomy_functions) - *Oral Medicine: Salivary Glands and Sinus*
-361. [Clinical Examination, Transillumination, Antral Puncture and Antroscopy](#om_m24_examination) - *Oral Medicine: Salivary Glands and Sinus*
-362. [Imaging of the Maxillary Sinus](#om_m24_imaging) - *Oral Medicine: Salivary Glands and Sinus*
-363. [Classification, General Clinical Features and Developmental Disorders of the Sinus](#om_m24_classification) - *Oral Medicine: Salivary Glands and Sinus*
-364. [Mucositis, Dental Inflammation of the Sinus Lining and Periostitis](#om_m24_mucositis) - *Oral Medicine: Salivary Glands and Sinus*
-365. [Maxillary Sinusitis: Types, Etiology and Clinical Features](#om_m24_sinusitis_features) - *Oral Medicine: Salivary Glands and Sinus*
-366. [Maxillary Sinusitis: Radiology and Diagnosis, with Empyema](#om_m24_sinusitis_radiology) - *Oral Medicine: Salivary Glands and Sinus*
-367. [Maxillary Sinusitis: Management](#om_m24_sinusitis_management) - *Oral Medicine: Salivary Glands and Sinus*
-368. [Antral Pseudocyst (Benign Mucosal Cyst, Retention Pseudocyst)](#om_m24_pseudocyst) - *Oral Medicine: Salivary Glands and Sinus*
-369. [Sinus Mucocele (Pyocele, Mucopyocele)](#om_m24_mucocele) - *Oral Medicine: Salivary Glands and Sinus*
-370. [Postoperative Maxillary Cyst (Surgical Ciliated Cyst of the Maxilla)](#om_m24_postoperative_cyst) - *Oral Medicine: Salivary Glands and Sinus*
-371. [Odontogenic Cysts and Tumors that Encroach on the Sinus](#om_m24_odontogenic_invasion) - *Oral Medicine: Salivary Glands and Sinus*
-372. [Antral Polyp](#om_m24_polyp) - *Oral Medicine: Salivary Glands and Sinus*
-373. [Antral Papilloma and Osteoma](#om_m24_papilloma_osteoma) - *Oral Medicine: Salivary Glands and Sinus*
-374. [Squamous Cell Carcinoma of the Maxillary Sinus: Etiology and Clinical Features](#om_m24_carcinoma_features) - *Oral Medicine: Salivary Glands and Sinus*
-375. [Carcinoma of the Maxillary Sinus: Radiology, Management, Local Invasion and Metastasis](#om_m24_carcinoma_radiology) - *Oral Medicine: Salivary Glands and Sinus*
-376. [Fungal Pseudotumor and Craniofacial Fibrous Dysplasia](#om_m24_pseudotumor_fibrous) - *Oral Medicine: Salivary Glands and Sinus*
-377. [Root in the Antrum and Foreign Bodies](#om_m24_root_foreign_body) - *Oral Medicine: Salivary Glands and Sinus*
-378. [Sinus Contusion and Blow-out Fracture](#om_m24_contusion_blowout) - *Oral Medicine: Salivary Glands and Sinus*
-379. [Isolated, Zygomatic Complex and Tuberosity Fractures of the Sinus](#om_m24_other_fractures) - *Oral Medicine: Salivary Glands and Sinus*
-380. [Oroantral Fistula: Definition, Causes and Clinical Features](#om_m24_oaf_features) - *Oral Medicine: Salivary Glands and Sinus*
-381. [Oroantral Fistula: Diagnosis and Management](#om_m24_oaf_management) - *Oral Medicine: Salivary Glands and Sinus*
-382. [Antroliths](#om_m24_antrolith) - *Oral Medicine: Salivary Glands and Sinus*
-383. [Traumatic Injuries of the Oral Soft Tissues](#om_m25_soft_tissue) - *Oral Medicine: Trauma and Calcifications*
-384. [Cervicofacial Emphysema and Pneumoparotid](#om_m25_emphysema) - *Oral Medicine: Trauma and Calcifications*
-385. [Injuries to Teeth: Causes, Factors and Classification](#om_m25_tooth_classification) - *Oral Medicine: Trauma and Calcifications*
-386. [Radiographic Investigation of Injured Teeth](#om_m25_tooth_radiography) - *Oral Medicine: Trauma and Calcifications*
-387. [Concussion of a Tooth](#om_m25_concussion) - *Oral Medicine: Trauma and Calcifications*
-388. [Luxation of Teeth](#om_m25_luxation) - *Oral Medicine: Trauma and Calcifications*
-389. [Avulsion, Replantation and Transplantation of Teeth](#om_m25_avulsion) - *Oral Medicine: Trauma and Calcifications*
-390. [Bruxism](#om_m25_bruxism) - *Oral Medicine: Trauma and Calcifications*
-391. [Dental Crown Fracture](#om_m25_crown_fracture) - *Oral Medicine: Trauma and Calcifications*
-392. [Dental Root Fracture](#om_m25_root_fracture) - *Oral Medicine: Trauma and Calcifications*
-393. [Crown-Root Fracture and Vertical Root Fracture](#om_m25_crown_root_vertical) - *Oral Medicine: Trauma and Calcifications*
-394. [Perforation of the Root and Tooth Ankylosis](#om_m25_perforation_ankylosis) - *Oral Medicine: Trauma and Calcifications*
-395. [Radiographic Signs of Jaw Fracture and Teeth in the Fracture Line](#om_m25_fracture_signs) - *Oral Medicine: Trauma and Calcifications*
-396. [Dentoalveolar Fractures](#om_m25_dentoalveolar) - *Oral Medicine: Trauma and Calcifications*
-397. [Mandibular Fractures: Classification](#om_m25_mandible_classification) - *Oral Medicine: Trauma and Calcifications*
-398. [Mandibular Fractures: Clinical Features](#om_m25_mandible_clinical) - *Oral Medicine: Trauma and Calcifications*
-399. [Mandibular Fractures: Radiology and Differential Diagnosis](#om_m25_mandible_radiology) - *Oral Medicine: Trauma and Calcifications*
-400. [Mandibular Fractures: Management](#om_m25_mandible_management) - *Oral Medicine: Trauma and Calcifications*
-401. [Fractures of the Mandibular Condyle](#om_m25_condyle) - *Oral Medicine: Trauma and Calcifications*
-402. [Fractures of the Coronoid, Ramus, Angle and Symphysis](#om_m25_other_mandible) - *Oral Medicine: Trauma and Calcifications*
-403. [Middle Third Fractures: Classification](#om_m25_midface_classification) - *Oral Medicine: Trauma and Calcifications*
-404. [Middle Third Fractures: Reading the Radiographs](#om_m25_midface_radiology) - *Oral Medicine: Trauma and Calcifications*
-405. [Le Fort I Fracture](#om_m25_lefort1) - *Oral Medicine: Trauma and Calcifications*
-406. [Le Fort II Fracture](#om_m25_lefort2) - *Oral Medicine: Trauma and Calcifications*
-407. [Le Fort III Fracture (Craniofacial Disjunction)](#om_m25_lefort3) - *Oral Medicine: Trauma and Calcifications*
-408. [Zygomaticomaxillary Complex Fracture](#om_m25_zmc) - *Oral Medicine: Trauma and Calcifications*
-409. [Nasoethmoidal Injuries, Orbital Blow-out and Associated Skull Injuries](#om_m25_nasoethmoidal) - *Oral Medicine: Trauma and Calcifications*
-410. [Healing of Fractures: Monitoring and Complications](#om_m25_fracture_healing) - *Oral Medicine: Trauma and Calcifications*
-411. [Dry Socket and Fibrous Healing of an Extraction Wound](#om_m25_dry_socket) - *Oral Medicine: Trauma and Calcifications*
-412. [Soft Tissue Calcification: Definition, Classification and General Features](#om_m26_classification) - *Oral Medicine: Trauma and Calcifications*
-413. [General Dystrophic Calcification of the Oral Region](#om_m26_general_dystrophic) - *Oral Medicine: Trauma and Calcifications*
-414. [Calcified Lymph Nodes](#om_m26_lymph_nodes) - *Oral Medicine: Trauma and Calcifications*
-415. [Tonsillolithiasis (Tonsillar Calculi)](#om_m26_tonsilloliths) - *Oral Medicine: Trauma and Calcifications*
-416. [Cysticercosis](#om_m26_cysticercosis) - *Oral Medicine: Trauma and Calcifications*
-417. [Arterial Calcification: Carotid Artery, Monckeberg's Calcinosis and Plaque](#om_m26_arterial) - *Oral Medicine: Trauma and Calcifications*
-418. [Sialoliths as Soft Tissue Calcifications](#om_m26_sialoliths) - *Oral Medicine: Trauma and Calcifications*
-419. [Phleboliths](#om_m26_phleboliths) - *Oral Medicine: Trauma and Calcifications*
-420. [Laryngeal Cartilage Calcification](#om_m26_laryngeal) - *Oral Medicine: Trauma and Calcifications*
-421. [Rhinoliths and Antroliths](#om_m26_rhinolith) - *Oral Medicine: Trauma and Calcifications*
-422. [Ossification of the Stylohyoid Ligament, Eagle's and Stylohyoid Syndromes](#om_m26_stylohyoid) - *Oral Medicine: Trauma and Calcifications*
-423. [Osteoma Cutis](#om_m26_osteoma_cutis) - *Oral Medicine: Trauma and Calcifications*
-424. [Localized (Traumatic) Myositis Ossificans](#om_m26_myositis_localized) - *Oral Medicine: Trauma and Calcifications*
-425. [Progressive (Generalized) Myositis Ossificans](#om_m26_myositis_progressive) - *Oral Medicine: Trauma and Calcifications*
-426. [Syphilis: Etiology, Classification, Diagnosis and Management](#om_m27_syphilis_overview) - *Oral Medicine: Systemic Diseases*
-427. [Primary and Secondary Syphilis](#om_m27_syphilis_primary_secondary) - *Oral Medicine: Systemic Diseases*
-428. [Tertiary Syphilis: Gumma, Neurosyphilis and Cardiovascular Syphilis](#om_m27_syphilis_tertiary) - *Oral Medicine: Systemic Diseases*
-429. [Radiographic Features of Syphilis](#om_m27_syphilis_radiographic) - *Oral Medicine: Systemic Diseases*
-430. [Congenital Syphilis](#om_m27_syphilis_congenital) - *Oral Medicine: Systemic Diseases*
-431. [Non-venereal Treponematoses: Endemic Syphilis, Pinta and Yaws](#om_m27_nonvenereal_treponematoses) - *Oral Medicine: Systemic Diseases*
-432. [Gonorrhea](#om_m27_gonorrhea) - *Oral Medicine: Systemic Diseases*
-433. [Streptococcal Tonsillitis and Pharyngitis](#om_m27_strep_tonsillitis) - *Oral Medicine: Systemic Diseases*
-434. [Leprosy (Hansen Disease): Pathogenesis, Types and Clinical Features](#om_m27_leprosy_types) - *Oral Medicine: Systemic Diseases*
-435. [Leprosy: Facial and Oral Manifestations, Lepromin Test and Management](#om_m27_leprosy_oral) - *Oral Medicine: Systemic Diseases*
-436. [Tuberculosis: Etiology, Types, Classification and Clinical Features](#om_m27_tb_general) - *Oral Medicine: Systemic Diseases*
-437. [Oral Tuberculosis: Lesions, Radiographs, Diagnosis and Management](#om_m27_tb_oral) - *Oral Medicine: Systemic Diseases*
-438. [Actinomycosis](#om_m27_actinomycosis) - *Oral Medicine: Systemic Diseases*
-439. [Noma (Cancrum Oris)](#om_m27_noma) - *Oral Medicine: Systemic Diseases*
-440. [Scarlet Fever](#om_m27_scarlet_fever) - *Oral Medicine: Systemic Diseases*
-441. [Diphtheria](#om_m27_diphtheria) - *Oral Medicine: Systemic Diseases*
-442. [Cat Scratch Disease](#om_m27_cat_scratch) - *Oral Medicine: Systemic Diseases*
-443. [Tularemia](#om_m27_tularemia) - *Oral Medicine: Systemic Diseases*
-444. [Tetanus (Lock Jaw)](#om_m27_tetanus) - *Oral Medicine: Systemic Diseases*
-445. [Rhinoscleroma](#om_m27_rhinoscleroma) - *Oral Medicine: Systemic Diseases*
-446. [Granuloma Inguinale (Donovanosis)](#om_m27_granuloma_inguinale) - *Oral Medicine: Systemic Diseases*
-447. [Lymphogranuloma Venereum](#om_m27_lymphogranuloma_venereum) - *Oral Medicine: Systemic Diseases*
-448. [Myiasis](#om_m27_myiasis) - *Oral Medicine: Systemic Diseases*
-449. [Viruses: Definition, Classification and the Herpes Group](#om_m28_classification) - *Oral Medicine: Systemic Diseases*
-450. [Herpes Simplex: Etiopathogenesis and Extraoral Forms](#om_m28_hsv_general) - *Oral Medicine: Systemic Diseases*
-451. [Primary Herpetic Gingivostomatitis](#om_m28_primary_herpetic) - *Oral Medicine: Systemic Diseases*
-452. [Recurrent Herpes: Labialis, Intraoral and in the Immunocompromised](#om_m28_recurrent_herpes) - *Oral Medicine: Systemic Diseases*
-453. [Herpes Simplex: Differential Diagnosis, Laboratory Diagnosis and Management](#om_m28_hsv_diagnosis) - *Oral Medicine: Systemic Diseases*
-454. [Chickenpox (Primary Varicella Zoster Infection)](#om_m28_chickenpox) - *Oral Medicine: Systemic Diseases*
-455. [Herpes Zoster (Shingles)](#om_m28_herpes_zoster) - *Oral Medicine: Systemic Diseases*
-456. [Postherpetic Neuralgia and James Ramsay Hunt Syndrome](#om_m28_postherpetic_neuralgia) - *Oral Medicine: Systemic Diseases*
-457. [Measles (Rubeola)](#om_m28_measles) - *Oral Medicine: Systemic Diseases*
-458. [Rubella (German Measles)](#om_m28_rubella) - *Oral Medicine: Systemic Diseases*
-459. [Coxsackievirus Infection and Herpangina](#om_m28_herpangina) - *Oral Medicine: Systemic Diseases*
-460. [Hand, Foot and Mouth Disease](#om_m28_hand_foot_mouth) - *Oral Medicine: Systemic Diseases*
-461. [Acute Lymphonodular Pharyngitis](#om_m28_lymphonodular_pharyngitis) - *Oral Medicine: Systemic Diseases*
-462. [Cytomegalovirus Infection](#om_m28_cytomegalovirus) - *Oral Medicine: Systemic Diseases*
-463. [Foot and Mouth Disease](#om_m28_foot_and_mouth) - *Oral Medicine: Systemic Diseases*
-464. [Condyloma Acuminatum (Venereal Wart)](#om_m28_condyloma_acuminatum) - *Oral Medicine: Systemic Diseases*
-465. [Verruca Vulgaris (Common Wart)](#om_m28_verruca_vulgaris) - *Oral Medicine: Systemic Diseases*
-466. [Molluscum Contagiosum](#om_m28_molluscum_contagiosum) - *Oral Medicine: Systemic Diseases*
-467. [Epstein-Barr Virus and Infectious Mononucleosis](#om_m28_infectious_mononucleosis) - *Oral Medicine: Systemic Diseases*
-468. [Smallpox (Variola)](#om_m28_smallpox) - *Oral Medicine: Systemic Diseases*
-469. [Chikungunya](#om_m28_chikungunya) - *Oral Medicine: Systemic Diseases*
-470. [Fungal Infections: Introduction, Diagnosis and Antifungal Drugs](#om_m29_fungal_overview) - *Oral Medicine: Systemic Diseases*
-471. [Histoplasmosis](#om_m29_histoplasmosis) - *Oral Medicine: Systemic Diseases*
-472. [African Histoplasmosis](#om_m29_african_histoplasmosis) - *Oral Medicine: Systemic Diseases*
-473. [Blastomycosis](#om_m29_blastomycosis) - *Oral Medicine: Systemic Diseases*
-474. [Mucormycosis](#om_m29_mucormycosis) - *Oral Medicine: Systemic Diseases*
-475. [Cryptococcosis](#om_m29_cryptococcosis) - *Oral Medicine: Systemic Diseases*
-476. [Coccidioidomycosis](#om_m29_coccidioidomycosis) - *Oral Medicine: Systemic Diseases*
-477. [Paracoccidioidomycosis (South American Blastomycosis)](#om_m29_paracoccidioidomycosis) - *Oral Medicine: Systemic Diseases*
-478. [Geotrichosis](#om_m29_geotrichosis) - *Oral Medicine: Systemic Diseases*
-479. [Sporotrichosis](#om_m29_sporotrichosis) - *Oral Medicine: Systemic Diseases*
-480. [Rhinosporidiosis](#om_m29_rhinosporidiosis) - *Oral Medicine: Systemic Diseases*
-481. [Aspergillosis](#om_m29_aspergillosis) - *Oral Medicine: Systemic Diseases*
-482. [Leishmaniasis](#om_m29_leishmaniasis) - *Oral Medicine: Systemic Diseases*
-483. [Trichinosis](#om_m29_trichinosis) - *Oral Medicine: Systemic Diseases*
-484. [Basic Life Support in the Dental Office](#om_m30_basic_life_support) - *Oral Medicine: Systemic Diseases*
-485. [Cardiovascular Disease: Symptoms, Signs and Examination of the Heart](#om_m30_cardiac_examination) - *Oral Medicine: Systemic Diseases*
-486. [Antibiotic Prophylaxis in Cardiac Patients and Cardiac Transplantation](#om_m30_cardiac_prophylaxis) - *Oral Medicine: Systemic Diseases*
-487. [Angina Pectoris](#om_m30_angina_pectoris) - *Oral Medicine: Systemic Diseases*
-488. [Myocardial Infarction](#om_m30_myocardial_infarction) - *Oral Medicine: Systemic Diseases*
-489. [Rheumatic Fever and Rheumatic Heart Disease](#om_m30_rheumatic_fever) - *Oral Medicine: Systemic Diseases*
-490. [Hypertension](#om_m30_hypertension) - *Oral Medicine: Systemic Diseases*
-491. [Infective Bacterial Endocarditis](#om_m30_infective_endocarditis) - *Oral Medicine: Systemic Diseases*
-492. [Congestive Cardiac Failure](#om_m30_cardiac_failure) - *Oral Medicine: Systemic Diseases*
-493. [Congenital Heart Disease and Coarctation of the Aorta](#om_m30_congenital_heart) - *Oral Medicine: Systemic Diseases*
-494. [Bronchial Asthma](#om_m30_bronchial_asthma) - *Oral Medicine: Systemic Diseases*
-495. [Chronic Obstructive Pulmonary Disease and Pulmonary Foreign Bodies](#om_m30_copd_foreign_bodies) - *Oral Medicine: Systemic Diseases*
-496. [Renal Failure and Uremia](#om_m30_renal_failure) - *Oral Medicine: Systemic Diseases*
-497. [Renal Osteodystrophy (Renal Rickets)](#om_m30_renal_osteodystrophy) - *Oral Medicine: Systemic Diseases*
-498. [Kidney Transplantation: Oral Manifestations and Dental Care](#om_m30_kidney_transplantation) - *Oral Medicine: Systemic Diseases*
-499. [Viral Hepatitis](#om_m30_hepatitis) - *Oral Medicine: Systemic Diseases*
-500. [Inflammatory Bowel Disease](#om_m30_inflammatory_bowel_disease) - *Oral Medicine: Systemic Diseases*
-501. [Gastroesophageal Reflux Disease and Diseases of the Esophagus](#om_m30_gerd_esophagus) - *Oral Medicine: Systemic Diseases*
-502. [Jaundice](#om_m30_jaundice) - *Oral Medicine: Systemic Diseases*
-503. [Peptic Ulceration](#om_m30_peptic_ulcer) - *Oral Medicine: Systemic Diseases*
-504. [Auriculotemporal (Frey's) Syndrome](#om_m30_freys_syndrome) - *Oral Medicine: Systemic Diseases*
-505. [Bell's Palsy](#om_m30_bells_palsy) - *Oral Medicine: Systemic Diseases*
-506. [Motor System Disease](#om_m30_motor_system_disease) - *Oral Medicine: Systemic Diseases*
-507. [Multiple Sclerosis](#om_m30_multiple_sclerosis) - *Oral Medicine: Systemic Diseases*
-508. [Cerebral Palsy](#om_m30_cerebral_palsy) - *Oral Medicine: Systemic Diseases*
-509. [Epilepsy](#om_m30_epilepsy) - *Oral Medicine: Systemic Diseases*
-510. [Parkinson's Disease and Orofacial Dyskinesia](#om_m30_parkinsons_dyskinesia) - *Oral Medicine: Systemic Diseases*
-511. [Wegener's Granulomatosis](#om_m30_wegeners_granulomatosis) - *Oral Medicine: Systemic Diseases*
-512. [Sarcoidosis](#om_m30_sarcoidosis) - *Oral Medicine: Systemic Diseases*
-513. [Midline Lethal Granuloma and Chronic Granulomatous Disease](#om_m30_midline_granuloma_cgd) - *Oral Medicine: Systemic Diseases*
-514. [Scleroderma (Systemic Sclerosis)](#om_m30_scleroderma) - *Oral Medicine: Systemic Diseases*
-515. [Kawasaki Disease](#om_m30_kawasaki) - *Oral Medicine: Systemic Diseases*
-516. [Pityriasis Rosea and Incontinentia Pigmenti](#om_m30_pityriasis_incontinentia) - *Oral Medicine: Systemic Diseases*
-517. [Acanthosis Nigricans](#om_m30_acanthosis_nigricans) - *Oral Medicine: Systemic Diseases*
-518. [Ehlers-Danlos Syndrome](#om_m30_ehlers_danlos) - *Oral Medicine: Systemic Diseases*
-519. [Tuberous Sclerosis](#om_m30_tuberous_sclerosis) - *Oral Medicine: Systemic Diseases*
-520. [Seborrheic Keratosis, Sebaceous Hyperplasia, Actinic Lentigo and Melasma](#om_m30_skin_spots_growths) - *Oral Medicine: Systemic Diseases*
-521. [Xeroderma Pigmentosum and Clouston Syndrome](#om_m30_xeroderma_clouston) - *Oral Medicine: Systemic Diseases*
-522. [Muscular Dystrophy](#om_m30_muscular_dystrophy) - *Oral Medicine: Systemic Diseases*
-523. [Myotonias and Paramyotonia](#om_m30_myotonias) - *Oral Medicine: Systemic Diseases*
-524. [Hemifacial Spasm and Meige's Syndrome (Oromandibular Dystonia)](#om_m30_hemifacial_spasm_meige) - *Oral Medicine: Systemic Diseases*
-525. [Myasthenia Gravis](#om_m30_myasthenia_gravis) - *Oral Medicine: Systemic Diseases*
-526. [Dermatomyositis](#om_m30_dermatomyositis) - *Oral Medicine: Systemic Diseases*
-527. [Moebius Syndrome](#om_m30_moebius_syndrome) - *Oral Medicine: Systemic Diseases*
-528. [Primary Immune Deficiency](#om_m30_primary_immunodeficiency) - *Oral Medicine: Systemic Diseases*
-529. [Drug Allergy and Anaphylaxis](#om_m30_drug_allergy) - *Oral Medicine: Systemic Diseases*
-530. [Syncope and Shock](#om_m30_syncope_shock) - *Oral Medicine: Systemic Diseases*
-531. [Fibro-osseous Lesions: Definition and Classification](#om_m31_fol_classification) - *Oral Medicine: Systemic Diseases*
-532. [Fibrous Dysplasia: Etiology and Types](#om_m31_fd_overview) - *Oral Medicine: Systemic Diseases*
-533. [Fibrous Dysplasia: Clinical Features and McCune-Albright's Syndrome](#om_m31_fd_clinical) - *Oral Medicine: Systemic Diseases*
-534. [Fibrous Dysplasia: Radiographic Features](#om_m31_fd_radiographic) - *Oral Medicine: Systemic Diseases*
-535. [Fibrous Dysplasia: Diagnosis, Differential Diagnosis and Management](#om_m31_fd_differential) - *Oral Medicine: Systemic Diseases*
-536. [Juvenile Ossifying Fibroma](#om_m31_juvenile_ossifying_fibroma) - *Oral Medicine: Systemic Diseases*
-537. [Cherubism](#om_m31_cherubism) - *Oral Medicine: Systemic Diseases*
-538. [Central Giant Cell Granuloma](#om_m31_cgcg) - *Oral Medicine: Systemic Diseases*
-539. [Paget's Disease: Etiology and Clinical Features](#om_m31_paget_clinical) - *Oral Medicine: Systemic Diseases*
-540. [Paget's Disease: Radiographic Features, Diagnosis and Management](#om_m31_paget_radiographic) - *Oral Medicine: Systemic Diseases*
-541. [Florid Osseous Dysplasia](#om_m31_florid_osseous_dysplasia) - *Oral Medicine: Systemic Diseases*
-542. [Cemento-ossifying Fibroma](#om_m31_cemento_ossifying_fibroma) - *Oral Medicine: Systemic Diseases*
-543. [Peripheral Ossifying Fibroma](#om_m31_peripheral_ossifying_fibroma) - *Oral Medicine: Systemic Diseases*
-544. [Osteoporosis](#om_m31_osteoporosis) - *Oral Medicine: Systemic Diseases*
-545. [Infantile Cortical Hyperostosis (Caffey's Disease)](#om_m31_infantile_cortical_hyperostosis) - *Oral Medicine: Systemic Diseases*
-546. [Osteopetrosis](#om_m31_osteopetrosis) - *Oral Medicine: Systemic Diseases*
-547. [Osteogenesis Imperfecta](#om_m31_osteogenesis_imperfecta) - *Oral Medicine: Systemic Diseases*
-548. [Leontiasis Ossea](#om_m31_leontiasis_ossea) - *Oral Medicine: Systemic Diseases*
-549. [Progressive Systemic Sclerosis (Scleroderma): Jaw Changes](#om_m31_scleroderma) - *Oral Medicine: Systemic Diseases*
-550. [Pierre Robin Syndrome](#om_m31_pierre_robin) - *Oral Medicine: Systemic Diseases*
-551. [Marfan's Syndrome](#om_m31_marfan) - *Oral Medicine: Systemic Diseases*
-552. [Down's Syndrome](#om_m31_down_syndrome) - *Oral Medicine: Systemic Diseases*
-553. [Achondroplasia](#om_m31_achondroplasia) - *Oral Medicine: Systemic Diseases*
-554. [Skeletal Fluorosis (Fluoride Toxicity)](#om_m31_skeletal_fluorosis) - *Oral Medicine: Systemic Diseases*
-555. [Generalized Cortical Hyperostosis (Van Buchem Disease)](#om_m31_generalized_cortical_hyperostosis) - *Oral Medicine: Systemic Diseases*
-556. [Massive Osteolysis (Gorham Syndrome)](#om_m31_massive_osteolysis) - *Oral Medicine: Systemic Diseases*
-557. [AIDS: Definition, Epidemiology and Transmission](#om_m32_aids_introduction) - *Oral Medicine: Systemic Diseases*
-558. [The Human Immunodeficiency Virus](#om_m32_hiv_virus) - *Oral Medicine: Systemic Diseases*
-559. [Mechanism of Action of HIV and the Window Period](#om_m32_hiv_pathogenesis) - *Oral Medicine: Systemic Diseases*
-560. [1993 Revised CDC Classification of HIV Infection](#om_m32_hiv_cdc_classification) - *Oral Medicine: Systemic Diseases*
-561. [WHO Clinical Staging and Other Classifications of HIV](#om_m32_hiv_who_staging) - *Oral Medicine: Systemic Diseases*
-562. [AIDS-Related Complex and Clinical Features of AIDS](#om_m32_arc_clinical_features) - *Oral Medicine: Systemic Diseases*
-563. [Oral Manifestations of HIV: Overview and EC-Clearinghouse Classification](#om_m32_hiv_oral_overview) - *Oral Medicine: Systemic Diseases*
-564. [Candidiasis in HIV Infection](#om_m32_hiv_candidiasis) - *Oral Medicine: Systemic Diseases*
-565. [Atypical Periodontal Disease in HIV](#om_m32_hiv_periodontal) - *Oral Medicine: Systemic Diseases*
-566. [Herpes Simplex and Herpes Zoster in HIV](#om_m32_hiv_herpes) - *Oral Medicine: Systemic Diseases*
-567. [Hairy Leukoplakia](#om_m32_hairy_leukoplakia) - *Oral Medicine: Systemic Diseases*
-568. [Kaposi's Sarcoma](#om_m32_kaposi_sarcoma) - *Oral Medicine: Systemic Diseases*
-569. [Uncommon Oral Manifestations of AIDS](#om_m32_hiv_uncommon_oral) - *Oral Medicine: Systemic Diseases*
-570. [Diagnostic Tests for AIDS](#om_m32_hiv_diagnostic_tests) - *Oral Medicine: Systemic Diseases*
-571. [Management of AIDS and HAART](#om_m32_hiv_management) - *Oral Medicine: Systemic Diseases*
-572. [Preventing HIV in the Dental Clinic and Post-Exposure Prophylaxis](#om_m32_hiv_dental_safety) - *Oral Medicine: Systemic Diseases*
-573. [Endocrine System: Glands, Hormones and Classification of Disorders](#om_m33_endocrine_overview) - *Oral Medicine: Systemic Diseases*
-574. [Systemic Disease in the Jaws: General Radiographic Features](#om_m33_systemic_radiographic_principles) - *Oral Medicine: Systemic Diseases*
-575. [Anatomy and Physiology of the Pituitary, Thyroid, Parathyroid and Adrenal Glands](#om_m33_endocrine_physiology) - *Oral Medicine: Systemic Diseases*
-576. [Hyperpituitarism: Gigantism and Acromegaly](#om_m33_hyperpituitarism) - *Oral Medicine: Systemic Diseases*
-577. [Hypopituitarism: Pituitary Dwarfism, Simmond's Disease and Sheehan's Syndrome](#om_m33_hypopituitarism) - *Oral Medicine: Systemic Diseases*
-578. [Progeria](#om_m33_progeria) - *Oral Medicine: Systemic Diseases*
-579. [Hyperthyroidism (Thyrotoxicosis)](#om_m33_hyperthyroidism) - *Oral Medicine: Systemic Diseases*
-580. [Hypothyroidism: Cretinism, Juvenile Myxedema and Myxedema](#om_m33_hypothyroidism) - *Oral Medicine: Systemic Diseases*
-581. [Hyperparathyroidism: Types, Clinical and Oral Features](#om_m33_hyperparathyroidism) - *Oral Medicine: Systemic Diseases*
-582. [Hyperparathyroidism: Radiographic Features and Differential Diagnosis](#om_m33_hyperparathyroidism_radiology) - *Oral Medicine: Systemic Diseases*
-583. [Hypoparathyroidism](#om_m33_hypoparathyroidism) - *Oral Medicine: Systemic Diseases*
-584. [Pseudohypoparathyroidism (Albright Hereditary Osteodystrophy)](#om_m33_pseudohypoparathyroidism) - *Oral Medicine: Systemic Diseases*
-585. [Diabetes Mellitus: Definition, Types, Etiology and Pathogenesis](#om_m33_diabetes_types_pathogenesis) - *Oral Medicine: Systemic Diseases*
-586. [Diabetes Mellitus: Clinical, Oral and Radiographic Features and Complications](#om_m33_diabetes_oral_features) - *Oral Medicine: Systemic Diseases*
-587. [Diabetes Mellitus: Diagnosis and Medical Management](#om_m33_diabetes_diagnosis_management) - *Oral Medicine: Systemic Diseases*
-588. [Diabetes Mellitus: Dental Considerations](#om_m33_diabetes_dental_considerations) - *Oral Medicine: Systemic Diseases*
-589. [Diabetes Insipidus](#om_m33_diabetes_insipidus) - *Oral Medicine: Systemic Diseases*
-590. [Addison's Disease (Chronic Adrenal Insufficiency)](#om_m33_addisons_disease) - *Oral Medicine: Systemic Diseases*
-591. [Adrenogenital Syndrome](#om_m33_adrenogenital_syndrome) - *Oral Medicine: Systemic Diseases*
-592. [Cushing's Syndrome](#om_m33_cushings_syndrome) - *Oral Medicine: Systemic Diseases*
-593. [Acute Adrenal Insufficiency and Steroid Cover](#om_m33_adrenal_insufficiency) - *Oral Medicine: Systemic Diseases*
-594. [Hypergonadism and Hypogonadism](#om_m33_gonadal_disorders) - *Oral Medicine: Systemic Diseases*
-595. [Pregnancy: Oral Changes and Dental Management](#om_m33_pregnancy) - *Oral Medicine: Systemic Diseases*
-596. [Menopause](#om_m33_menopause) - *Oral Medicine: Systemic Diseases*
-597. [Blood: Composition, Plasma Proteins and Basic Facts](#om_m34_blood_composition) - *Oral Medicine: Systemic Diseases*
-598. [Red Blood Cells and Hemoglobin](#om_m34_rbc_hemoglobin) - *Oral Medicine: Systemic Diseases*
-599. [White Blood Cells and Platelets](#om_m34_wbc_platelets) - *Oral Medicine: Systemic Diseases*
-600. [Blood Coagulation, Clotting Factors and Blood Groups](#om_m34_coagulation_blood_groups) - *Oral Medicine: Systemic Diseases*
-601. [Anemia: Definition, Symptoms and Classifications](#om_m34_anemia_classification) - *Oral Medicine: Systemic Diseases*
-602. [Posthemorrhagic Anemia](#om_m34_posthemorrhagic_anemia) - *Oral Medicine: Systemic Diseases*
-603. [Iron Deficiency Anemia](#om_m34_iron_deficiency_anemia) - *Oral Medicine: Systemic Diseases*
-604. [Plummer-Vinson Syndrome](#om_m34_plummer_vinson) - *Oral Medicine: Systemic Diseases*
-605. [Erythroblastosis Fetalis (Hemolytic Disease of the Newborn)](#om_m34_erythroblastosis_fetalis) - *Oral Medicine: Systemic Diseases*
-606. [Sickle Cell Anemia: Pathogenesis, Clinical and Oral Features](#om_m34_sickle_cell_features) - *Oral Medicine: Systemic Diseases*
-607. [Sickle Cell Anemia: Radiographic Features, Management and Dental Considerations](#om_m34_sickle_cell_radiology) - *Oral Medicine: Systemic Diseases*
-608. [Thalassemia: Types, Clinical and Oral Features](#om_m34_thalassemia_features) - *Oral Medicine: Systemic Diseases*
-609. [Thalassemia: Radiographic Features, Diagnosis and Management](#om_m34_thalassemia_radiology) - *Oral Medicine: Systemic Diseases*
-610. [Erythropoietic Porphyria](#om_m34_erythropoietic_porphyria) - *Oral Medicine: Systemic Diseases*
-611. [Megaloblastic Anemia](#om_m34_megaloblastic_anemia) - *Oral Medicine: Systemic Diseases*
-612. [Pernicious Anemia](#om_m34_pernicious_anemia) - *Oral Medicine: Systemic Diseases*
-613. [Aplastic Anemia](#om_m34_aplastic_anemia) - *Oral Medicine: Systemic Diseases*
-614. [Fanconi's Anemia](#om_m34_fanconi_anemia) - *Oral Medicine: Systemic Diseases*
-615. [Uncommon Anemias, Hereditary Spherocytosis and Enzyme Deficiencies](#om_m34_uncommon_anemias) - *Oral Medicine: Systemic Diseases*
-616. [Dental Considerations in Anemia](#om_m34_anemia_dental_considerations) - *Oral Medicine: Systemic Diseases*
-617. [Polycythemia](#om_m34_polycythemia) - *Oral Medicine: Systemic Diseases*
-618. [White Cell Disorders: Classification and Raised Counts](#om_m34_wbc_disorders_classification) - *Oral Medicine: Systemic Diseases*
-619. [Agranulocytosis and Neutropenia](#om_m34_agranulocytosis) - *Oral Medicine: Systemic Diseases*
-620. [Cyclic Neutropenia](#om_m34_cyclic_neutropenia) - *Oral Medicine: Systemic Diseases*
-621. [Chronic Idiopathic Neutropenia and Other Variants](#om_m34_neutropenia_variants) - *Oral Medicine: Systemic Diseases*
-622. [Lazy Leukocyte Syndrome and Chediak-Higashi Syndrome](#om_m34_lazy_leukocyte_chediak) - *Oral Medicine: Systemic Diseases*
-623. [Platelet Disorders and Thrombocytopenic Purpura](#om_m34_thrombocytopenic_purpura) - *Oral Medicine: Systemic Diseases*
-624. [Von Willebrand Disease](#om_m34_von_willebrand_disease) - *Oral Medicine: Systemic Diseases*
-625. [Wiskott-Aldrich Syndrome and Familial Thrombasthenia (Glanzmann's Disease)](#om_m34_platelet_function_disorders) - *Oral Medicine: Systemic Diseases*
-626. [Onyalai and Thrombocytosis](#om_m34_onyalai_thrombocytosis) - *Oral Medicine: Systemic Diseases*
-627. [Hemophilia A and B](#om_m34_hemophilia) - *Oral Medicine: Systemic Diseases*
-628. [Dental Management of Hemophilia](#om_m34_hemophilia_dental) - *Oral Medicine: Systemic Diseases*
-629. [Parahemophilia (Factor V Deficiency) and Hypofibrinogenemia](#om_m34_factor_v_fibrinogen) - *Oral Medicine: Systemic Diseases*
-630. [Macroglobulinemia of Waldenstrom](#om_m34_macroglobulinemia) - *Oral Medicine: Systemic Diseases*
-631. [Hereditary Hemorrhagic Telangiectasia (Osler-Rendu-Weber Syndrome)](#om_m34_hereditary_hemorrhagic_telangiectasia) - *Oral Medicine: Systemic Diseases*
-632. [Rare Hemorrhagic Disorders, DIC and Anticoagulant Bleeding](#om_m34_rare_hemorrhagic_disorders) - *Oral Medicine: Systemic Diseases*
-633. [Vitamins: Definition, Classification and Causes of Deficiency](#om_m35_vitamins_overview) - *Oral Medicine: Systemic Diseases*
-634. [Thiamine (Vitamin B1)](#om_m35_thiamine_b1) - *Oral Medicine: Systemic Diseases*
-635. [Beriberi, Wernicke's Encephalopathy and Korsakoff's Psychosis](#om_m35_beriberi) - *Oral Medicine: Systemic Diseases*
-636. [Riboflavin (Vitamin B2)](#om_m35_riboflavin_b2) - *Oral Medicine: Systemic Diseases*
-637. [Niacin (Vitamin B3) and Pellagra](#om_m35_niacin_pellagra) - *Oral Medicine: Systemic Diseases*
-638. [Pantothenic Acid (Vitamin B5)](#om_m35_pantothenic_acid_b5) - *Oral Medicine: Systemic Diseases*
-639. [Pyridoxine (Vitamin B6) and Biotin (Vitamin B8)](#om_m35_pyridoxine_biotin) - *Oral Medicine: Systemic Diseases*
-640. [Folic Acid (Vitamin B9)](#om_m35_folic_acid_b9) - *Oral Medicine: Systemic Diseases*
-641. [Cyanocobalamin (Vitamin B12)](#om_m35_cyanocobalamin_b12) - *Oral Medicine: Systemic Diseases*
-642. [Choline and Inositol](#om_m35_choline_inositol) - *Oral Medicine: Systemic Diseases*
-643. [Vitamin C (Ascorbic Acid)](#om_m35_vitamin_c) - *Oral Medicine: Systemic Diseases*
-644. [Scurvy](#om_m35_scurvy) - *Oral Medicine: Systemic Diseases*
-645. [Vitamin A (Retinol) and Its Deficiency](#om_m35_vitamin_a) - *Oral Medicine: Systemic Diseases*
-646. [Hypervitaminosis A and Carotenemia](#om_m35_hypervitaminosis_a) - *Oral Medicine: Systemic Diseases*
-647. [Vitamin D: Forms, Metabolism and Functions](#om_m35_vitamin_d) - *Oral Medicine: Systemic Diseases*
-648. [Rickets (Vitamin D Deficient)](#om_m35_rickets) - *Oral Medicine: Systemic Diseases*
-649. [Vitamin D Resistant Rickets (Familial Hypophosphatemia)](#om_m35_vitamin_d_resistant_rickets) - *Oral Medicine: Systemic Diseases*
-650. [Osteomalacia (Adult Rickets)](#om_m35_osteomalacia) - *Oral Medicine: Systemic Diseases*
-651. [Vitamin E (Tocopherol)](#om_m35_vitamin_e) - *Oral Medicine: Systemic Diseases*
-652. [Vitamin K (Phylloquinone)](#om_m35_vitamin_k) - *Oral Medicine: Systemic Diseases*
-653. [Metabolism and Nutritional Disturbances: Definitions and Classification](#om_m36_metabolism_overview) - *Oral Medicine: Systemic Diseases*
-654. [Protein Energy Malnutrition: Marasmus and Kwashiorkor](#om_m36_protein_energy_malnutrition) - *Oral Medicine: Systemic Diseases*
-655. [Amyloidosis](#om_m36_amyloidosis) - *Oral Medicine: Systemic Diseases*
-656. [Porphyria](#om_m36_porphyria) - *Oral Medicine: Systemic Diseases*
-657. [Langerhans Cell Histiocytosis: Names, Variants and Clinical Features](#om_m36_lch_clinical) - *Oral Medicine: Systemic Diseases*
-658. [Langerhans Cell Histiocytosis: Radiographic Features, Diagnosis and Management](#om_m36_lch_radiology) - *Oral Medicine: Systemic Diseases*
-659. [Gaucher's Disease](#om_m36_gaucher_disease) - *Oral Medicine: Systemic Diseases*
-660. [Niemann-Pick Disease and Tay-Sachs Disease](#om_m36_niemann_pick_tay_sachs) - *Oral Medicine: Systemic Diseases*
-661. [Hurler's Syndrome](#om_m36_hurler_syndrome) - *Oral Medicine: Systemic Diseases*
-662. [Hereditary Fructose Intolerance, Lipoid Proteinosis and Hypoglycemia](#om_m36_fructose_intolerance_hypoglycemia) - *Oral Medicine: Systemic Diseases*
-663. [Acrodermatitis Enteropathica (Zinc Deficiency)](#om_m36_acrodermatitis_enteropathica) - *Oral Medicine: Systemic Diseases*
-664. [Phosphorus and Hypophosphatasia](#om_m36_hypophosphatasia) - *Oral Medicine: Systemic Diseases*
-665. [Calcium and Magnesium](#om_m36_calcium_magnesium) - *Oral Medicine: Systemic Diseases*
-666. [Sodium and Potassium](#om_m36_sodium_potassium) - *Oral Medicine: Systemic Diseases*
-667. [Malabsorption Syndrome (Sprue, Celiac Disease)](#om_m36_malabsorption_syndrome) - *Oral Medicine: Systemic Diseases*
-668. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-669. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-670. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-671. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-672. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-673. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-674. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-675. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-676. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-677. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-678. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-679. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-680. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-681. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-682. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-683. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-684. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-685. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-686. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-687. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-688. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-689. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-690. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-691. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-692. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-693. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-694. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-695. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-696. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-697. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-698. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-699. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-700. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-701. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-702. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-703. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-704. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-705. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-706. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-707. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-708. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-709. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-710. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-711. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-712. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-713. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-714. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-715. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-716. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+62. [Dental Anomalies: Causes and Classification](#om_m06_classification) - *Oral Medicine: Developmental Disorders*
+63. [Microdontia and Macrodontia](#om_m06_microdontia_macrodontia) - *Oral Medicine: Developmental Disorders*
+64. [Gemination, Twinning and Fusion](#om_m06_gemination_fusion) - *Oral Medicine: Developmental Disorders*
+65. [Concrescence](#om_m06_concrescence) - *Oral Medicine: Developmental Disorders*
+66. [Talon's Cusp, Cusp of Carabelli, Bolk Cusp and Shovel-Shaped Incisors](#om_m06_accessory_cusps) - *Oral Medicine: Developmental Disorders*
+67. [Dilaceration](#om_m06_dilaceration) - *Oral Medicine: Developmental Disorders*
+68. [Dens in Dente (Dens Invaginatus)](#om_m06_dens_invaginatus) - *Oral Medicine: Developmental Disorders*
+69. [Dens Evaginatus](#om_m06_dens_evaginatus) - *Oral Medicine: Developmental Disorders*
+70. [Taurodontism](#om_m06_taurodontism) - *Oral Medicine: Developmental Disorders*
+71. [Supernumerary Roots and Enamel Pearl](#om_m06_roots_enamel_pearl) - *Oral Medicine: Developmental Disorders*
+72. [Globodontia (Otodental Syndrome)](#om_m06_globodontia) - *Oral Medicine: Developmental Disorders*
+73. [Hypercementosis and Cementicles](#om_m06_hypercementosis) - *Oral Medicine: Developmental Disorders*
+74. [Missing Teeth: Anodontia, Hypodontia, Oligodontia](#om_m06_missing_teeth) - *Oral Medicine: Developmental Disorders*
+75. [Hereditary Ectodermal Dysplasia](#om_m06_ectodermal_dysplasia) - *Oral Medicine: Developmental Disorders*
+76. [Supernumerary Teeth](#om_m06_supernumerary) - *Oral Medicine: Developmental Disorders*
+77. [Natal and Neonatal Teeth; Post-permanent Dentition](#om_m06_natal_teeth) - *Oral Medicine: Developmental Disorders*
+78. [Amelogenesis Imperfecta](#om_m06_amelogenesis_imperfecta) - *Oral Medicine: Developmental Disorders*
+79. [Dentinogenesis Imperfecta](#om_m06_dentinogenesis_imperfecta) - *Oral Medicine: Developmental Disorders*
+80. [Osteogenesis Imperfecta](#om_m06_osteogenesis_imperfecta) - *Oral Medicine: Developmental Disorders*
+81. [Dentin Dysplasia](#om_m06_dentin_dysplasia) - *Oral Medicine: Developmental Disorders*
+82. [Regional Odontodysplasia (Ghost Teeth)](#om_m06_regional_odontodysplasia) - *Oral Medicine: Developmental Disorders*
+83. [Enamel Hypoplasia: Types, Causes and Management](#om_m06_enamel_hypoplasia) - *Oral Medicine: Developmental Disorders*
+84. [Turner's Hypoplasia](#om_m06_turners) - *Oral Medicine: Developmental Disorders*
+85. [Teeth of Congenital Syphilis](#om_m06_syphilitic_teeth) - *Oral Medicine: Developmental Disorders*
+86. [Dental Fluorosis](#om_m06_fluorosis) - *Oral Medicine: Developmental Disorders*
+87. [Premature and Delayed Eruption; Premature Exfoliation](#om_m06_eruption_time) - *Oral Medicine: Developmental Disorders*
+88. [Embedded and Impacted Teeth](#om_m06_impacted_teeth) - *Oral Medicine: Developmental Disorders*
+89. [Radiographic Assessment of the Impacted Mandibular Third Molar](#om_m06_third_molar_assessment) - *Oral Medicine: Developmental Disorders*
+90. [Ankylosis (Submerged Teeth)](#om_m06_ankylosis) - *Oral Medicine: Developmental Disorders*
+91. [Transposition, Eruption Sequestrum and Ectopic Eruption](#om_m06_transposition_ectopic) - *Oral Medicine: Developmental Disorders*
+92. [Attrition](#om_m06_attrition) - *Oral Medicine: Developmental Disorders*
+93. [Abrasion](#om_m06_abrasion) - *Oral Medicine: Developmental Disorders*
+94. [Erosion](#om_m06_erosion) - *Oral Medicine: Developmental Disorders*
+95. [Abfraction and Comparison of Tooth Wear](#om_m06_abfraction) - *Oral Medicine: Developmental Disorders*
+96. [External Resorption](#om_m06_external_resorption) - *Oral Medicine: Developmental Disorders*
+97. [Internal Resorption](#om_m06_internal_resorption) - *Oral Medicine: Developmental Disorders*
+98. [Discoloration of Teeth: Classification and Causes from Within](#om_m06_discoloration) - *Oral Medicine: Developmental Disorders*
+99. [Tetracycline Staining and Hypoplasia](#om_m06_tetracycline) - *Oral Medicine: Developmental Disorders*
+100. [Discoloring Agents, Stains by Color and Management](#om_m06_stains_management) - *Oral Medicine: Developmental Disorders*
+101. [Dentinal Sclerosis, Secondary Dentin, Pulp Stones and Pulpal Sclerosis](#om_m06_pulp_calcification) - *Oral Medicine: Developmental Disorders*
+102. [White Lesions of the Oral Mucosa: Classification and Normal Variations (Leukoedema, Fordyce's Granules, Linea Alba)](#om_m08_normal_variations_white_lesions) - *Oral Medicine: Mucosal Lesions*
+103. [Chronic Cheek and Lip Biting and Oral Burns: Thermal, Electrical and Chemical Burns](#om_m08_cheek_biting_burns) - *Oral Medicine: Mucosal Lesions*
+104. [Radiation Mucositis and Uremic Stomatitis](#om_m08_radiation_mucositis_uremic_stomatitis) - *Oral Medicine: Mucosal Lesions*
+105. [Oral Candidiasis: Definition, Classifications, Causative Organisms and Predisposing Factors](#om_m08_candidiasis_classification_etiology) - *Oral Medicine: Mucosal Lesions*
+106. [Clinical Forms of Oral Candidiasis: Thrush, Acute Atrophic, Chronic Hyperplastic, Id Reaction and Denture Stomatitis](#om_m08_candidiasis_clinical_forms) - *Oral Medicine: Mucosal Lesions*
+107. [Management of Oral Candidiasis; Chronic Mucocutaneous, Systemic and Extraoral Candidiasis](#om_m08_candidiasis_management_extraoral) - *Oral Medicine: Mucosal Lesions*
+108. [Keratotic White Lesions with No Definite Precancerous Potential: Traumatic Keratosis, Psoriasis and Focal Epithelial Hyperplasia](#om_m08_keratotic_lesions_no_precancer) - *Oral Medicine: Mucosal Lesions*
+109. [Oral Genodermatoses: White Sponge Nevus, Hereditary Benign Intraepithelial Dyskeratosis, Pachyonychia Congenita, Porokeratosis, Keratosis Follicularis, Warty Dyskeratoma, Pseudoxanthoma Elasticum and Hyalinosis Cutis et Mucosa Oris](#om_m08_oral_genodermatoses) - *Oral Medicine: Mucosal Lesions*
+110. [Concept of Precancer; Leukoplakia: Definition, Classification and Etiopathogenesis](#om_m09_precancer_leukoplakia_etiology) - *Oral Medicine: Mucosal Lesions*
+111. [Leukoplakia: Clinical Features, Clinical Types, Staging, Diagnosis and Malignant Potential](#om_m09_leukoplakia_clinical_staging) - *Oral Medicine: Mucosal Lesions*
+112. [Leukoplakia: Differential Diagnosis and Management (Medical, Surgical, Cryosurgery, Laser)](#om_m09_leukoplakia_dd_management) - *Oral Medicine: Mucosal Lesions*
+113. [Erythroplakia, Carcinoma In Situ and Actinic Keratosis](#om_m09_erythroplakia_cis_actinic) - *Oral Medicine: Mucosal Lesions*
+114. [Oral Lesions Associated with Tobacco: Stomatitis Nicotina, Snuff Dipper Lesion and Cigarette Smoker's Lip Lesion](#om_m09_tobacco_associated_lesions) - *Oral Medicine: Mucosal Lesions*
+115. [Lichen Planus: Etiology, Types and Clinical Features (Skin and Oral)](#om_m09_lichen_planus_etiology_clinical) - *Oral Medicine: Mucosal Lesions*
+116. [Lichen Planus: Diagnosis, Differential Diagnosis and Management; Erosive Lichen Planus](#om_m09_lichen_planus_diagnosis_management) - *Oral Medicine: Mucosal Lesions*
+117. [Graft-versus-Host Disease and Lichenoid Reaction](#om_m09_gvhd_lichenoid_reaction) - *Oral Medicine: Mucosal Lesions*
+118. [Oral Submucous Fibrosis: Definition, Etiopathogenesis, Clinical Features, Staging, Grading and Malignant Potential](#om_m09_oral_submucous_fibrosis_clinical) - *Oral Medicine: Mucosal Lesions*
+119. [Oral Submucous Fibrosis: Management (Habit, Medical, Surgical, Laser, Physiotherapy)](#om_m09_oral_submucous_fibrosis_management) - *Oral Medicine: Mucosal Lesions*
+120. [Dyskeratosis Congenita and Lupus Erythematosus (Discoid and Systemic)](#om_m09_dyskeratosis_congenita_lupus) - *Oral Medicine: Mucosal Lesions*
+121. [Cysts of the Orofacial Region: Definitions and General Diagnostic Features](#om_m10_definitions_general_features) - *Oral Medicine: Cysts and Tumors*
+122. [Theories of Cyst Enlargement and Classification of Cysts](#om_m10_enlargement_classification) - *Oral Medicine: Cysts and Tumors*
+123. [Primordial Cyst and Odontogenic Keratocyst](#om_m10_primordial_keratocyst) - *Oral Medicine: Cysts and Tumors*
+124. [Jaw Cyst-Basal Cell Nevus-Bifid Rib Syndrome (Gorlin-Goltz Syndrome)](#om_m10_gorlin_goltz_syndrome) - *Oral Medicine: Cysts and Tumors*
+125. [Dentigerous Cyst (Follicular or Pericoronal Cyst)](#om_m10_dentigerous_cyst) - *Oral Medicine: Cysts and Tumors*
+126. [Eruption Cyst, Palatal Cyst of Newborn and Dental Lamina Cyst](#om_m10_eruption_newborn_cysts) - *Oral Medicine: Cysts and Tumors*
+127. [Lateral Periodontal Cyst, Botryoid Odontogenic Cyst and Gingival Cyst of Adult](#om_m10_lateral_periodontal_gingival) - *Oral Medicine: Cysts and Tumors*
+128. [Calcifying Epithelial Odontogenic Cyst, Glandular Odontogenic Cyst and Adenomatoid Odontogenic Cyst](#om_m10_ceoc_glandular_adenomatoid) - *Oral Medicine: Cysts and Tumors*
+129. [Radicular Cyst (Apical Periodontal Cyst)](#om_m10_radicular_cyst) - *Oral Medicine: Cysts and Tumors*
+130. [Residual, Paradental and Buccal Bifurcation Cysts; Suppurating and Healing Cysts](#om_m10_residual_paradental_buccal) - *Oral Medicine: Cysts and Tumors*
+131. [Nasopalatine Duct Cyst, Median Palatine, Anterior Alveolar and Median Mandibular Cysts](#om_m10_nasopalatine_median_cysts) - *Oral Medicine: Cysts and Tumors*
+132. [Globulomaxillary Cyst and Nasolabial (Klestadt's) Cyst](#om_m10_globulomaxillary_nasolabial) - *Oral Medicine: Cysts and Tumors*
+133. [Simple (Traumatic) Bone Cyst and Aneurysmal Bone Cyst](#om_m10_simple_aneurysmal_bone_cyst) - *Oral Medicine: Cysts and Tumors*
+134. [Epidermoid Cyst and Dermoid Cyst](#om_m10_epidermoid_dermoid_cysts) - *Oral Medicine: Cysts and Tumors*
+135. [Lymphoepithelial, Thyroglossal and Other Soft Tissue Cysts of the Mouth and Neck](#om_m10_neck_soft_tissue_cysts) - *Oral Medicine: Cysts and Tumors*
+136. [Parasitic Cysts: Hydatid Cyst and Cysticercosis Cellulosae](#om_m10_parasitic_cysts) - *Oral Medicine: Cysts and Tumors*
+137. [Treatment of Cysts: Conservative Regression, Marsupialization and Enucleation](#om_m10_treatment_of_cysts) - *Oral Medicine: Cysts and Tumors*
+138. [Benign Tumors of the Jaws: Definitions, General Features and Classification of Odontogenic Tumors](#om_m11_general_classification) - *Oral Medicine: Cysts and Tumors*
+139. [Ameloblastoma](#om_m11_ameloblastoma) - *Oral Medicine: Cysts and Tumors*
+140. [Types of Ameloblastoma: Peripheral, Mural, Unicystic, Desmoplastic, Pituitary and Long Bone](#om_m11_types_of_ameloblastoma) - *Oral Medicine: Cysts and Tumors*
+141. [Calcifying Epithelial Odontogenic Tumor (Pindborg's Tumor)](#om_m11_ceot_pindborg) - *Oral Medicine: Cysts and Tumors*
+142. [Adenomatoid Odontogenic Tumor and Squamous Odontogenic Tumor](#om_m11_aot_squamous) - *Oral Medicine: Cysts and Tumors*
+143. [Ameloblastic Fibroma, Ameloblastic Fibro-odontoma and Ameloblastic Odontoma](#om_m11_ameloblastic_mixed_tumors) - *Oral Medicine: Cysts and Tumors*
+144. [Odontoma: Complex, Compound and Cystic Odontome](#om_m11_odontoma) - *Oral Medicine: Cysts and Tumors*
+145. [Enameloma (Enamel Pearl) and Dentinoma](#om_m11_enameloma_dentinoma) - *Oral Medicine: Cysts and Tumors*
+146. [Odontogenic Myxoma](#om_m11_odontogenic_myxoma) - *Oral Medicine: Cysts and Tumors*
+147. [Central and Peripheral Odontogenic Fibroma, Granular Cell Odontogenic Tumor](#om_m11_odontogenic_fibromas) - *Oral Medicine: Cysts and Tumors*
+148. [Keratocystic Odontogenic Tumor (Odontogenic Keratocyst)](#om_m11_keratocystic_odontogenic_tumor) - *Oral Medicine: Cysts and Tumors*
+149. [Periapical Cemental Dysplasia (Cementoma) and Florid Osseous Dysplasia](#om_m11_cemental_dysplasia) - *Oral Medicine: Cysts and Tumors*
+150. [Benign Cementoblastoma and Cemento-ossifying Fibroma](#om_m11_cementoblastoma_ossifying_fibroma) - *Oral Medicine: Cysts and Tumors*
+151. [Malignant Ameloblastoma, Odontogenic Sarcomas and Clear Cell Odontogenic Carcinoma](#om_m11_malignant_ameloblastoma_sarcomas) - *Oral Medicine: Cysts and Tumors*
+152. [Primary Intraosseous Carcinoma and Malignant Change in Odontogenic Cyst](#om_m11_primary_intraosseous_carcinoma) - *Oral Medicine: Cysts and Tumors*
+153. [Benign Tumors of the Orofacial Region: Characteristics and Classification](#om_m12_characteristics_classification) - *Oral Medicine: Cysts and Tumors*
+154. [Papilloma, Verruciform Xanthoma and Keratoacanthoma](#om_m12_papilloma_keratoacanthoma) - *Oral Medicine: Cysts and Tumors*
+155. [Benign Melanocytic Nevus (Pigmented Mole)](#om_m12_melanocytic_nevus) - *Oral Medicine: Cysts and Tumors*
+156. [Fibroma, Fibrous Hyperplasia (Epulis Fissuratum), Fibrous Epulis and Giant Cell Fibroma](#om_m12_fibroma_epulis) - *Oral Medicine: Cysts and Tumors*
+157. [Desmoplastic Fibroma, Fibrous Histiocytoma, Myofibroma, Focal Mucinosis, Myxofibroma and Myxoma](#om_m12_desmoplastic_other_fibrous) - *Oral Medicine: Cysts and Tumors*
+158. [Chondroma, Chondroblastoma, Chondromyxoid Fibroma and Osteochondroma](#om_m12_cartilage_tumors) - *Oral Medicine: Cysts and Tumors*
+159. [Lipoma](#om_m12_lipoma) - *Oral Medicine: Cysts and Tumors*
+160. [Osteoma and Gardner's Syndrome](#om_m12_osteoma_gardner) - *Oral Medicine: Cysts and Tumors*
+161. [Osteoid Osteoma and Osteoblastoma](#om_m12_osteoid_osteoma_osteoblastoma) - *Oral Medicine: Cysts and Tumors*
+162. [Torus Palatinus, Torus Mandibularis, Exostosis and Enostosis](#om_m12_tori_exostosis_enostosis) - *Oral Medicine: Cysts and Tumors*
+163. [Hemangioma: Types, Radiology and Management](#om_m12_hemangioma) - *Oral Medicine: Cysts and Tumors*
+164. [Sturge-Weber Syndrome and Hereditary Hemorrhagic Telangiectasia](#om_m12_sturge_weber_telangiectasia) - *Oral Medicine: Cysts and Tumors*
+165. [Lymphangioma and Arteriovenous Fistula](#om_m12_lymphangioma_av_fistula) - *Oral Medicine: Cysts and Tumors*
+166. [Glomus Tumor, Hemangiopericytoma, Nasopharyngeal Angiofibroma and Olfactory Neuroblastoma](#om_m12_glomus_angiofibroma_neuroblastoma) - *Oral Medicine: Cysts and Tumors*
+167. [Neurofibroma and Neurofibromatosis](#om_m12_neurofibroma_neurofibromatosis) - *Oral Medicine: Cysts and Tumors*
+168. [Schwannoma, Traumatic Neuroma, Palisaded Neuroma, Ganglioneuroma and Melanotic Neuroectodermal Tumor](#om_m12_schwannoma_neuroma_mnti) - *Oral Medicine: Cysts and Tumors*
+169. [Leiomyoma, Rhabdomyoma, Granular Cell Tumor and Teratoma](#om_m12_muscle_granular_teratoma) - *Oral Medicine: Cysts and Tumors*
+170. [Giant Cell Tumor, Central and Peripheral Giant Cell Granuloma](#om_m12_giant_cell_lesions) - *Oral Medicine: Cysts and Tumors*
+171. [Pyogenic Granuloma, Pregnancy Tumor, Parulis, Papillary Hyperplasia, Epulis Granulomatosa and Nodular Fasciitis](#om_m12_inflammatory_hyperplasias) - *Oral Medicine: Cysts and Tumors*
+172. [Malignant Tumors of the Orofacial Region: Characteristics, Classification and General Imaging](#om_m13_characteristics_classification) - *Oral Medicine: Cysts and Tumors*
+173. [Etiology and Risk Factors for Oral Cancer](#om_m13_etiology_risk_factors) - *Oral Medicine: Cysts and Tumors*
+174. [Oral Squamous Cell Carcinoma: Clinical Features by Site](#om_m13_oscc_clinical) - *Oral Medicine: Cysts and Tumors*
+175. [Oral Squamous Cell Carcinoma: Radiology, Differential Diagnosis and Management](#om_m13_oscc_radiology_management) - *Oral Medicine: Cysts and Tumors*
+176. [Diagnostic Aids in Early Detection of Oral Cancer](#om_m13_early_detection_aids) - *Oral Medicine: Cysts and Tumors*
+177. [Malignant Odontogenic and Central Carcinomas of the Jaws](#om_m13_odontogenic_central_carcinomas) - *Oral Medicine: Cysts and Tumors*
+178. [Metastatic Carcinoma of the Jaws](#om_m13_metastatic_carcinoma) - *Oral Medicine: Cysts and Tumors*
+179. [Basal Cell Carcinoma (Rodent Ulcer)](#om_m13_basal_cell_carcinoma) - *Oral Medicine: Cysts and Tumors*
+180. [Malignant Melanoma](#om_m13_malignant_melanoma) - *Oral Medicine: Cysts and Tumors*
+181. [Verrucous Carcinoma and Spindle Cell Carcinoma](#om_m13_verrucous_spindle_carcinoma) - *Oral Medicine: Cysts and Tumors*
+182. [Adenoid Squamous, Transitional Cell, Nasopharyngeal and Multicentric Carcinoma](#om_m13_adenoid_transitional_nasopharyngeal) - *Oral Medicine: Cysts and Tumors*
+183. [Fibrosarcoma, Malignant Fibrous Histiocytoma, Synovial Sarcoma and Liposarcoma](#om_m13_fibrosarcoma_soft_tissue) - *Oral Medicine: Cysts and Tumors*
+184. [Chondrosarcoma and Mesenchymal Chondrosarcoma](#om_m13_chondrosarcoma) - *Oral Medicine: Cysts and Tumors*
+185. [Osteosarcoma (Osteogenic Sarcoma)](#om_m13_osteosarcoma) - *Oral Medicine: Cysts and Tumors*
+186. [Ewing's Sarcoma](#om_m13_ewings_sarcoma) - *Oral Medicine: Cysts and Tumors*
+187. [Vascular and Neural Malignancies](#om_m13_vascular_neural_malignancies) - *Oral Medicine: Cysts and Tumors*
+188. [Leiomyosarcoma, Rhabdomyosarcoma and Alveolar Soft Part Sarcoma](#om_m13_muscle_alveolar_sarcomas) - *Oral Medicine: Cysts and Tumors*
+189. [Hodgkin's Lymphoma](#om_m13_hodgkins_lymphoma) - *Oral Medicine: Cysts and Tumors*
+190. [Non-Hodgkin's Lymphoma, Primary Lymphoma of Bone and Mycosis Fungoides](#om_m13_non_hodgkins_mycosis) - *Oral Medicine: Cysts and Tumors*
+191. [Burkitt's Lymphoma (African Jaw Lymphoma)](#om_m13_burkitts_lymphoma) - *Oral Medicine: Cysts and Tumors*
+192. [Leukemia: Classification, Etiology and Acute Leukemia](#om_m13_leukemia_acute) - *Oral Medicine: Cysts and Tumors*
+193. [Chronic Leukemia, Radiographic Features and Dental Care in Leukemia](#om_m13_chronic_leukemia_dental) - *Oral Medicine: Cysts and Tumors*
+194. [Multiple Myeloma, Solitary Myeloma and Plasmacytoma](#om_m13_multiple_myeloma_plasmacytoma) - *Oral Medicine: Cysts and Tumors*
+195. [Radiotherapy of Oral Cancer I: Beams, Teletherapy, Brachytherapy and Isotopes](#om_m13_radiotherapy_equipment) - *Oral Medicine: Cysts and Tumors*
+196. [Radiotherapy of Oral Cancer II: Planning, Dose Strategy and Complications](#om_m13_radiotherapy_planning) - *Oral Medicine: Cysts and Tumors*
+197. [Surgery, Reconstruction and Newer Therapies for Oral Cancer](#om_m13_surgery_new_therapies) - *Oral Medicine: Cysts and Tumors*
+198. [Oral Ulcers: Definitions and Classification of Vesicular, Bullous and Erosive Lesions](#om_m14_ulcer_definitions_classification) - *Oral Medicine: Mucosal Lesions*
+199. [Ulcers Associated with Trauma: Traumatic Ulcer, Anesthetic Necrosis and Oral Trauma from Sexual Practice](#om_m14_traumatic_ulcers) - *Oral Medicine: Mucosal Lesions*
+200. [Aphthous Stomatitis: Definition, Etiology, Classification and Clinical Features](#om_m14_aphthous_stomatitis_clinical) - *Oral Medicine: Mucosal Lesions*
+201. [Aphthous Stomatitis: Diagnosis, Differential Diagnosis and Management; Behcet's Disease](#om_m14_aphthous_management_behcet) - *Oral Medicine: Mucosal Lesions*
+202. [Ulcers Associated with Allergic Reactions: Drug Allergy, Contact Allergy and Angioedema](#om_m14_allergic_ulcers_angioedema) - *Oral Medicine: Mucosal Lesions*
+203. [Erythema Multiforme: Etiology, Types, Clinical Features, Differential Diagnosis and Management](#om_m14_erythema_multiforme) - *Oral Medicine: Mucosal Lesions*
+204. [Stevens-Johnson Syndrome (SJS) and Toxic Epidermal Necrolysis (TEN, Lyell's Disease)](#om_m14_sjs_ten) - *Oral Medicine: Mucosal Lesions*
+205. [Pemphigus Vulgaris: Epidemiology, Pathogenesis, Clinical Features, Histopathology and Diagnosis](#om_m14_pemphigus_vulgaris) - *Oral Medicine: Mucosal Lesions*
+206. [Variants of Pemphigus (Vegetans, Erythematosus, Foliaceous, Paraneoplastic, IgA, Drug-induced) and Familial Benign Chronic Pemphigus](#om_m14_pemphigus_variants) - *Oral Medicine: Mucosal Lesions*
+207. [Pemphigus: Differential Diagnosis and Management](#om_m14_pemphigus_dd_management) - *Oral Medicine: Mucosal Lesions*
+208. [Bullous Pemphigoid and Benign Mucous Membrane (Cicatricial) Pemphigoid](#om_m14_pemphigoid) - *Oral Medicine: Mucosal Lesions*
+209. [Dermatitis Herpetiformis (Duhring-Brocq Disease) and Linear IgA Disease](#om_m14_dermatitis_herpetiformis_liga) - *Oral Medicine: Mucosal Lesions*
+210. [Epidermolysis Bullosa and Angina Bullosa Hemorrhagica](#om_m14_epidermolysis_bullosa_abh) - *Oral Medicine: Mucosal Lesions*
+211. [Orofacial Pain: Definitions, Types and Nature of Pain](#om_m15_definitions_types) - *Oral Medicine: Pain and Infections*
+212. [Neurophysiology of Pain: Nerve Structure, Sensory Receptors and Pain Conduction](#om_m15_neurophysiology) - *Oral Medicine: Pain and Infections*
+213. [Theories of Pain and Measurement of Pain Intensity](#om_m15_theories_measurement) - *Oral Medicine: Pain and Infections*
+214. [Classification of Orofacial Pain; Acute and Chronic Pain](#om_m15_classification_acute_chronic) - *Oral Medicine: Pain and Infections*
+215. [Superficial Pain, Deep Pain and Pains of Dental Origin](#om_m15_superficial_deep_dental) - *Oral Medicine: Pain and Infections*
+216. [Musculoskeletal Pain and Temporomandibular Joint Pain](#om_m15_musculoskeletal_tmj) - *Oral Medicine: Pain and Infections*
+217. [Vascular Pain: Migraine and Cluster Headache](#om_m15_vascular_migraine_cluster) - *Oral Medicine: Pain and Infections*
+218. [Temporal Arteritis, Tension Headache, Chronic Paroxysmal Hemicrania and Carotidynia](#om_m15_arteritis_tension_cph) - *Oral Medicine: Pain and Infections*
+219. [Atypical Facial Pain and Psychogenic Pain](#om_m15_atypical_psychogenic) - *Oral Medicine: Pain and Infections*
+220. [Trigeminal Neuralgia (Tic Douloureux)](#om_m15_trigeminal_neuralgia) - *Oral Medicine: Pain and Infections*
+221. [Glossopharyngeal, Geniculate and Occipital Neuralgia](#om_m15_glossopharyngeal_geniculate) - *Oral Medicine: Pain and Infections*
+222. [Eagle's Syndrome and Other Causes of Symptomatic Neuralgia](#om_m15_eagle_symptomatic) - *Oral Medicine: Pain and Infections*
+223. [Burning Mouth Syndrome](#om_m15_burning_mouth) - *Oral Medicine: Pain and Infections*
+224. [Therapeutic Modalities of Orofacial Pain Control](#om_m15_therapeutic_modalities) - *Oral Medicine: Pain and Infections*
+225. [Infection: Host Defense Mechanism, Microbial Factors and Oral Microflora](#om_m16_host_defense) - *Oral Medicine: Pain and Infections*
+226. [Anatomic Considerations and Spread of Odontogenic Infection](#om_m16_spread_anatomy) - *Oral Medicine: Pain and Infections*
+227. [Diagnosis, Pathophysiology and Principles of Management of Odontogenic Infection](#om_m16_diagnosis_principles) - *Oral Medicine: Pain and Infections*
+228. [Sequelae of Pulpitis and Imaging of Jaw Infection](#om_m16_sequelae_imaging) - *Oral Medicine: Pain and Infections*
+229. [Acute and Chronic Apical Periodontitis; Phoenix Abscess](#om_m16_apical_periodontitis) - *Oral Medicine: Pain and Infections*
+230. [Periapical (Dentoalveolar) Abscess: Acute and Chronic](#om_m16_periapical_abscess) - *Oral Medicine: Pain and Infections*
+231. [Periapical Granuloma](#om_m16_granuloma) - *Oral Medicine: Pain and Infections*
+232. [Periapical Scar and Periapical (Radicular) Cyst as Sequelae of Pulp Death](#om_m16_scar_periapical_cyst) - *Oral Medicine: Pain and Infections*
+233. [Pericoronal Abscess (Pericoronitis) and Folliculitis](#om_m16_pericoronitis) - *Oral Medicine: Pain and Infections*
+234. [Superficial Abscess and Cellulitis (Phlegmon)](#om_m16_cellulitis) - *Oral Medicine: Pain and Infections*
+235. [Ludwig's Angina](#om_m16_ludwigs_angina) - *Oral Medicine: Pain and Infections*
+236. [Impetigo and Erysipelas](#om_m16_impetigo_erysipelas) - *Oral Medicine: Pain and Infections*
+237. [Pyostomatitis Vegetans](#om_m16_pyostomatitis) - *Oral Medicine: Pain and Infections*
+238. [Chronic Hyperplastic Pulpitis (Pulp Polyp) and Necrosis of Pulp](#om_m16_pulp_polyp_necrosis) - *Oral Medicine: Pain and Infections*
+239. [Pulp Calcifications (Denticles and Diffuse Calcification)](#om_m16_pulp_calcifications) - *Oral Medicine: Pain and Infections*
+240. [Osteomyelitis: Definition, Etiology, Pathogenesis, Microbiology and Classification](#om_m16_osteomyelitis_pathogenesis) - *Oral Medicine: Pain and Infections*
+241. [Osteomyelitis: Clinical Features, Radiographic Features and Differential Diagnosis](#om_m16_osteomyelitis_clinical) - *Oral Medicine: Pain and Infections*
+242. [Management of Osteomyelitis and Hyperbaric Oxygen Therapy](#om_m16_osteomyelitis_management) - *Oral Medicine: Pain and Infections*
+243. [Condensing Osteitis, Diffuse Sclerosing Osteomyelitis and Osteosclerosis](#om_m16_sclerosing_osteomyelitis) - *Oral Medicine: Pain and Infections*
+244. [Garre's Osteomyelitis (Proliferative Periostitis) and Infantile Osteomyelitis](#om_m16_garre_infantile) - *Oral Medicine: Pain and Infections*
+245. [Specific and Radiation Osteomyelitis, Chronic Tendoperiostitis and SAPHO Syndrome](#om_m16_specific_osteomyelitis) - *Oral Medicine: Pain and Infections*
+246. [Fascial Space Infections I: Classification; Canine, Buccal, Parotid and Infratemporal Spaces](#om_m16_spaces_maxillary) - *Oral Medicine: Pain and Infections*
+247. [Fascial Space Infections II: Body of Mandible, Submental, Submandibular and Sublingual Spaces](#om_m16_spaces_mandibular) - *Oral Medicine: Pain and Infections*
+248. [Fascial Space Infections III: Submasseteric, Temporal, Pterygomandibular and Pharyngeal Spaces](#om_m16_spaces_masticator_pharyngeal) - *Oral Medicine: Pain and Infections*
+249. [Management of Fascial Space Infection: Incision and Drainage](#om_m16_space_management) - *Oral Medicine: Pain and Infections*
+250. [Bacterial Meningitis, Brain Abscess, Cavernous Sinus Thrombosis and Infection of Orbit](#om_m16_intracranial_orbit) - *Oral Medicine: Pain and Infections*
+251. [Mediastinitis, Septicemia, Septic Shock and Necrotizing Fasciitis](#om_m16_mediastinitis_septicemia_nf) - *Oral Medicine: Pain and Infections*
+252. [Focal Infection and Oral Foci of Infection](#om_m16_focal_infection) - *Oral Medicine: Pain and Infections*
+253. [Pits, Fistulae and Draining Sinuses of the Oral Cavity](#om_m16_pits_fistulae) - *Oral Medicine: Pain and Infections*
+254. [Oral Pigmentation: Pigments, Melanin, Terminology and Classification](#om_m17_definitions_classification) - *Oral Medicine: Mucosal Lesions*
+255. [Blue and Purple Vascular Lesions: Hemangioma, Varix, Thrombus and Telangiectasia](#om_m17_vascular_lesions) - *Oral Medicine: Mucosal Lesions*
+256. [Kaposi's Sarcoma: Types, Oral Manifestations and Management](#om_m17_kaposi_sarcoma) - *Oral Medicine: Mucosal Lesions*
+257. [Blue Nevus and Pigmented Nevus](#om_m17_nevi) - *Oral Medicine: Mucosal Lesions*
+258. [Melanotic Macule, Melanoacanthoma and Melanoplakia](#om_m17_macule_melanoacanthoma) - *Oral Medicine: Mucosal Lesions*
+259. [Smoker's Melanosis](#om_m17_smokers_melanosis) - *Oral Medicine: Mucosal Lesions*
+260. [Melanoma of the Oral Mucosa](#om_m17_melanoma) - *Oral Medicine: Mucosal Lesions*
+261. [Drug-induced, Physiologic, Postinflammatory and HIV Pigmentation](#om_m17_drug_physiologic) - *Oral Medicine: Mucosal Lesions*
+262. [Addison's Disease: Oral Pigmentation of Adrenal Insufficiency](#om_m17_addisons_disease) - *Oral Medicine: Mucosal Lesions*
+263. [Peutz-Jegher's Syndrome](#om_m17_peutz_jegher) - *Oral Medicine: Mucosal Lesions*
+264. [Neurofibromatosis, Albright's Syndrome and Hormonal Pigmentation](#om_m17_neurofibromatosis_albright) - *Oral Medicine: Mucosal Lesions*
+265. [Brown Heme Associated Lesions: Petechiae, Ecchymosis and Hematoma](#om_m17_ecchymosis_hematoma) - *Oral Medicine: Mucosal Lesions*
+266. [Hemochromatosis, Carotenemia, Jaundice and Cyanosis](#om_m17_hemochromatosis) - *Oral Medicine: Mucosal Lesions*
+267. [Exogenous Pigmentation: Graphite and Amalgam Tattoo](#om_m17_amalgam_tattoo) - *Oral Medicine: Mucosal Lesions*
+268. [Bismuthism and Plumbism](#om_m17_bismuth_lead) - *Oral Medicine: Mucosal Lesions*
+269. [Mercurialism: Pink Disease or Acrodynia](#om_m17_mercurialism) - *Oral Medicine: Mucosal Lesions*
+270. [Argyria, Arsenism, Gold, Copper, Chromium and Zinc Pigmentation](#om_m17_silver_arsenic_gold) - *Oral Medicine: Mucosal Lesions*
+271. [Hypopigmentation and Clinical Evaluation of a Pigmented Lesion](#om_m17_hypopigmentation_evaluation) - *Oral Medicine: Mucosal Lesions*
+272. [Dental Caries: Definition, Etiology and Pathogenesis](#om_m18_definition_pathogenesis) - *Oral Medicine: Teeth and Periodontium*
+273. [Theories of Cariogenesis](#om_m18_theories) - *Oral Medicine: Teeth and Periodontium*
+274. [Secondary Factors in Dental Caries and Classification](#om_m18_classification) - *Oral Medicine: Teeth and Periodontium*
+275. [Clinical Diagnosis of Caries: Visual, Tactile, Tooth Separation, FOTI and DIFOTI](#om_m18_clinical_diagnosis) - *Oral Medicine: Teeth and Periodontium*
+276. [Other Diagnostic Aids for Caries: Electrical, Fluorescence, Dyes, Ultrasound and Newer Methods](#om_m18_other_aids) - *Oral Medicine: Teeth and Periodontium*
+277. [Radiographic Diagnosis of Caries: Projections, Xeroradiography and Limitations](#om_m18_radiographic_methods) - *Oral Medicine: Teeth and Periodontium*
+278. [Interproximal Caries: Clinical and Radiographic Stages](#om_m18_interproximal) - *Oral Medicine: Teeth and Periodontium*
+279. [Pit and Fissure Caries and Buccal, Lingual and Cervical Caries](#om_m18_occlusal_cervical) - *Oral Medicine: Teeth and Periodontium*
+280. [Root Caries, Recurrent Caries and the Radiopaque Zone Beneath Amalgam](#om_m18_root_recurrent) - *Oral Medicine: Teeth and Periodontium*
+281. [Nursing Bottle Caries, Radiation Caries and Rampant Caries](#om_m18_nursing_radiation_rampant) - *Oral Medicine: Teeth and Periodontium*
+282. [Arrested, Pre-eruptive, Linear Enamel, Acute and Chronic Caries](#om_m18_arrested_other) - *Oral Medicine: Teeth and Periodontium*
+283. [Radiographic Differential Diagnosis of Caries and Cervical Burnout](#om_m18_radiographic_dd_burnout) - *Oral Medicine: Teeth and Periodontium*
+284. [Control of Dental Caries: Nutritional, Mechanical and Chemical Measures](#om_m18_control) - *Oral Medicine: Teeth and Periodontium*
+285. [Development, Surface Anatomy and Papillae of the Tongue](#om_m19_development_anatomy) - *Oral Medicine: Tongue, Lip and TMJ*
+286. [Muscles, Blood Supply, Nerves and Lymphatics of the Tongue](#om_m19_muscles_supply) - *Oral Medicine: Tongue, Lip and TMJ*
+287. [Functions and Specialized Examination of the Tongue](#om_m19_functions_examination) - *Oral Medicine: Tongue, Lip and TMJ*
+288. [Classification of Tongue Disorders](#om_m19_classification) - *Oral Medicine: Tongue, Lip and TMJ*
+289. [Aglossia, Microglossia and Macroglossia](#om_m19_macroglossia) - *Oral Medicine: Tongue, Lip and TMJ*
+290. [Ankyloglossia, Cleft Tongue and Ankyloglossum Superius Syndrome](#om_m19_ankyloglossia_cleft) - *Oral Medicine: Tongue, Lip and TMJ*
+291. [Lingual Thyroid Nodule and Thyroglossal Duct Cyst](#om_m19_lingual_thyroid) - *Oral Medicine: Tongue, Lip and TMJ*
+292. [Lingual Varices, Tongue Movement Variations, Thrusting, Lymphoid Aggregate and Lingual Cyst](#om_m19_minor_developmental) - *Oral Medicine: Tongue, Lip and TMJ*
+293. [Fissured Tongue](#om_m19_fissured_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
+294. [Median Rhomboid Glossitis](#om_m19_median_rhomboid) - *Oral Medicine: Tongue, Lip and TMJ*
+295. [Benign Migratory Glossitis (Geographic Tongue)](#om_m19_geographic_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
+296. [Hairy Tongue](#om_m19_hairy_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
+297. [Crenated Tongue, Foliate Papillitis and Leukokeratosis Nicotina Glossi](#om_m19_crenated_foliate) - *Oral Medicine: Tongue, Lip and TMJ*
+298. [Depapillation of the Tongue: Local Causes](#om_m19_depapillation_local) - *Oral Medicine: Tongue, Lip and TMJ*
+299. [Depapillation of the Tongue: Systemic Causes](#om_m19_depapillation_systemic) - *Oral Medicine: Tongue, Lip and TMJ*
+300. [Glossodynia](#om_m19_glossodynia) - *Oral Medicine: Tongue, Lip and TMJ*
+301. [Dyskinesia of the Tongue](#om_m19_dyskinesia) - *Oral Medicine: Tongue, Lip and TMJ*
+302. [Paralysis of the Tongue, Oropharyngeal Dysphagia and Taste Disorders](#om_m19_paralysis_taste) - *Oral Medicine: Tongue, Lip and TMJ*
+303. [Leukoplakia of the Tongue (Chronic Superficial Glossitis)](#om_m19_leukoplakia_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
+304. [Squamous Cell Carcinoma and Pigmentation of the Tongue](#om_m19_carcinoma_pigmentation) - *Oral Medicine: Tongue, Lip and TMJ*
+305. [Development and Anatomy of the Lip; Classification of Lip Disorders](#om_m20_lip_anatomy) - *Oral Medicine: Tongue, Lip and TMJ*
+306. [Congenital Lip Pits, Commissural Pits and Double Lip](#om_m20_lip_pits_double_lip) - *Oral Medicine: Tongue, Lip and TMJ*
+307. [Cleft Lip and Cleft Palate: Development and Etiology](#om_m20_cleft_development) - *Oral Medicine: Tongue, Lip and TMJ*
+308. [Cleft Lip and Cleft Palate: Classification and Clinical Features](#om_m20_cleft_classification) - *Oral Medicine: Tongue, Lip and TMJ*
+309. [Cleft Lip and Cleft Palate: Radiographic Features and Management](#om_m20_cleft_management) - *Oral Medicine: Tongue, Lip and TMJ*
+310. [Glandular Cheilitis (Cheilitis Glandularis)](#om_m20_glandular_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
+311. [Granulomatous Cheilitis (Orofacial Granulomatosis)](#om_m20_granulomatous_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
+312. [Angular Cheilitis (Perleche)](#om_m20_angular_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
+313. [Contact, Eczematous and Drug-induced Cheilitis](#om_m20_contact_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
+314. [Actinic Cheilitis (Farmer's Lip, Sailor's Lip)](#om_m20_actinic_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
+315. [Exfoliative Cheilitis and Plasma Cell Cheilitis](#om_m20_exfoliative_plasma) - *Oral Medicine: Tongue, Lip and TMJ*
+316. [Carcinoma of the Lip](#om_m20_carcinoma_lip) - *Oral Medicine: Tongue, Lip and TMJ*
+317. [Chapping of the Lips, Actinic Elastosis and Caliber Persistent Artery](#om_m20_chapping_artery) - *Oral Medicine: Tongue, Lip and TMJ*
+318. [Normal Periodontium: Gingiva, Periodontal Ligament and Alveolar Process](#om_m21_normal_periodontium) - *Oral Medicine: Teeth and Periodontium*
+319. [Epidemiology and Classification of Periodontal Diseases](#om_m21_classification) - *Oral Medicine: Teeth and Periodontium*
+320. [Hereditary Gingival Fibromatosis (Elephantiasis Gingivae)](#om_m21_fibromatosis) - *Oral Medicine: Teeth and Periodontium*
+321. [Gingivitis: Pathogenesis, Stages, Clinical Features and Management](#om_m21_gingivitis) - *Oral Medicine: Teeth and Periodontium*
+322. [Gingivitis with Local and Systemic Factors; Plasma Cell Gingivitis](#om_m21_systemic_gingivitis) - *Oral Medicine: Teeth and Periodontium*
+323. [Gingival Enlargement: Classification, Gingival Abscess and Chronic Inflammatory Enlargement](#om_m21_inflammatory_enlargement) - *Oral Medicine: Teeth and Periodontium*
+324. [Drug-influenced Gingival Enlargement: Dilantin, Cyclosporine and Nifedipine](#om_m21_drug_enlargement) - *Oral Medicine: Teeth and Periodontium*
+325. [Pregnancy-induced and Puberty-induced Gingival Enlargement](#om_m21_pregnancy_puberty) - *Oral Medicine: Teeth and Periodontium*
+326. [Necrotizing Ulcerative Gingivitis (Trench Mouth, Vincent's Infection)](#om_m21_nug) - *Oral Medicine: Teeth and Periodontium*
+327. [Non-plaque-induced Gingival Diseases: Bacterial, Viral, Fungal and Systemic](#om_m21_nonplaque) - *Oral Medicine: Teeth and Periodontium*
+328. [Gingival Recession, Traumatic Lesions and Foreign Body Reaction](#om_m21_recession_trauma) - *Oral Medicine: Teeth and Periodontium*
+329. [Carcinoma of the Gingiva](#om_m21_carcinoma_gingiva) - *Oral Medicine: Teeth and Periodontium*
+330. [Periodontitis: Etiology, Pathogenesis and Periodontal Pockets](#om_m21_pocket) - *Oral Medicine: Teeth and Periodontium*
+331. [Periodontal Abscess](#om_m21_periodontal_abscess) - *Oral Medicine: Teeth and Periodontium*
+332. [Chronic Periodontitis](#om_m21_chronic_periodontitis) - *Oral Medicine: Teeth and Periodontium*
+333. [Aggressive Periodontitis](#om_m21_aggressive_periodontitis) - *Oral Medicine: Teeth and Periodontium*
+334. [Prepubertal Periodontitis, Necrotizing Ulcerative Periodontitis and Papillon-Lefevre Syndrome](#om_m21_papillon_prepubertal) - *Oral Medicine: Teeth and Periodontium*
+335. [Tooth Mobility, Occlusal Trauma, Open Contacts and Local Irritants](#om_m21_mobility_occlusal) - *Oral Medicine: Teeth and Periodontium*
+336. [Radiographic Assessment of the Periodontium: Uses, Limitations and Healthy Features](#om_m21_radiographic_assessment) - *Oral Medicine: Teeth and Periodontium*
+337. [Radiographic Types of Periodontitis: Bone Loss, Osseous Defects, Furcation and Follow-up](#om_m21_bone_loss_patterns) - *Oral Medicine: Teeth and Periodontium*
+338. [Anatomy of the TMJ: Glenoid Fossa, Condyle and Articular Disc](#om_m22_joint_anatomy) - *Oral Medicine: Tongue, Lip and TMJ*
+339. [TMJ Ligaments, Synovial Fluid, Supply and Functional Movements](#om_m22_ligaments_movements) - *Oral Medicine: Tongue, Lip and TMJ*
+340. [Classification of TMJ Disorders and Diagnostic Studies](#om_m22_classification) - *Oral Medicine: Tongue, Lip and TMJ*
+341. [Diagnostic Criteria for Temporomandibular Disorders (DMR Table 30.5)](#om_m22_diagnostic_criteria) - *Oral Medicine: Tongue, Lip and TMJ*
+342. [Imaging of the TMJ and Its Normal Radiographic Appearance](#om_m22_imaging) - *Oral Medicine: Tongue, Lip and TMJ*
+343. [Hypoplasia and Agenesis of the Condyle](#om_m22_condylar_hypoplasia) - *Oral Medicine: Tongue, Lip and TMJ*
+344. [Hyperplasia of the Condyle](#om_m22_condylar_hyperplasia) - *Oral Medicine: Tongue, Lip and TMJ*
+345. [Bifid Condyle and Coronoid Hyperplasia](#om_m22_bifid_coronoid) - *Oral Medicine: Tongue, Lip and TMJ*
+346. [Juvenile Arthrosis (Boering's Arthrosis) and Remodeling of the TMJ](#om_m22_juvenile_arthrosis_remodeling) - *Oral Medicine: Tongue, Lip and TMJ*
+347. [Osteoarthritis of the TMJ](#om_m22_osteoarthritis) - *Oral Medicine: Tongue, Lip and TMJ*
+348. [Rheumatoid and Juvenile Rheumatoid Arthritis of the TMJ](#om_m22_rheumatoid_arthritis) - *Oral Medicine: Tongue, Lip and TMJ*
+349. [Psoriatic Arthritis and Ankylosing Spondylitis](#om_m22_psoriatic_ankylosing) - *Oral Medicine: Tongue, Lip and TMJ*
+350. [Infective (Septic) Arthritis of the TMJ](#om_m22_infective_arthritis) - *Oral Medicine: Tongue, Lip and TMJ*
+351. [Condylar Fracture](#om_m22_condylar_fracture) - *Oral Medicine: Tongue, Lip and TMJ*
+352. [Ankylosis of the TMJ](#om_m22_ankylosis) - *Oral Medicine: Tongue, Lip and TMJ*
+353. [Dislocation of the TMJ](#om_m22_dislocation) - *Oral Medicine: Tongue, Lip and TMJ*
+354. [Subluxation (Hypermobility) of the TMJ](#om_m22_subluxation) - *Oral Medicine: Tongue, Lip and TMJ*
+355. [Internal Derangement (Disc Displacement) and Adhesions](#om_m22_internal_derangement) - *Oral Medicine: Tongue, Lip and TMJ*
+356. [Gout and Steroid-induced Disorder of the TMJ](#om_m22_gout_steroid) - *Oral Medicine: Tongue, Lip and TMJ*
+357. [Benign and Malignant Tumors of the TMJ](#om_m22_tumors) - *Oral Medicine: Tongue, Lip and TMJ*
+358. [Synovial Chondromatosis](#om_m22_synovial_chondromatosis) - *Oral Medicine: Tongue, Lip and TMJ*
+359. [Articular Loose Bodies, Chondrocalcinosis (Pseudogout) and Joint Effusion](#om_m22_loose_bodies_effusion) - *Oral Medicine: Tongue, Lip and TMJ*
+360. [Myofascial Pain Dysfunction Syndrome: Etiology, Pathogenesis, Features and Laskin's Criteria](#om_m22_mpds_features) - *Oral Medicine: Tongue, Lip and TMJ*
+361. [Management of Myofascial Pain Dysfunction Syndrome](#om_m22_mpds_management) - *Oral Medicine: Tongue, Lip and TMJ*
+362. [TMJ Disorders: Drug Doses, Physiotherapy, Splints and Arthrocentesis (DMR)](#om_m22_drugs_splints_arthrocentesis) - *Oral Medicine: Tongue, Lip and TMJ*
+363. [TMJ Pain and Trismus](#om_m22_pain_trismus) - *Oral Medicine: Tongue, Lip and TMJ*
+364. [Development and Anatomy of the Major Salivary Glands](#om_m23_gland_anatomy) - *Oral Medicine: Salivary Glands and Sinus*
+365. [Minor Salivary Glands](#om_m23_minor_glands) - *Oral Medicine: Salivary Glands and Sinus*
+366. [Saliva: Composition, Collection and Functions](#om_m23_saliva) - *Oral Medicine: Salivary Glands and Sinus*
+367. [Examination of the Salivary Glands and Differential Diagnosis of Enlargement](#om_m23_examination_enlargement) - *Oral Medicine: Salivary Glands and Sinus*
+368. [Classification of Salivary Gland Disorders and Choice of Diagnostic Test](#om_m23_classification_tests) - *Oral Medicine: Salivary Glands and Sinus*
+369. [Plain Films and Sialography](#om_m23_plain_film_sialography) - *Oral Medicine: Salivary Glands and Sinus*
+370. [Pathological Sialographic Appearances and Interventional Sialography](#om_m23_sialographic_signs) - *Oral Medicine: Salivary Glands and Sinus*
+371. [Ultrasonography, Scintigraphy and Flow-rate Studies](#om_m23_ultrasound_scintigraphy) - *Oral Medicine: Salivary Glands and Sinus*
+372. [CT and MRI of the Salivary Glands](#om_m23_ct_mri) - *Oral Medicine: Salivary Glands and Sinus*
+373. [Developmental Disorders of the Salivary Glands](#om_m23_developmental) - *Oral Medicine: Salivary Glands and Sinus*
+374. [Developmental Salivary Gland Defect (Stafne's Cyst, Static Bone Cavity)](#om_m23_stafne) - *Oral Medicine: Salivary Glands and Sinus*
+375. [Sialorrhea (Ptyalism)](#om_m23_sialorrhea) - *Oral Medicine: Salivary Glands and Sinus*
+376. [Xerostomia: Etiology and Clinical Features](#om_m23_xerostomia_features) - *Oral Medicine: Salivary Glands and Sinus*
+377. [Xerostomia: Management](#om_m23_xerostomia_management) - *Oral Medicine: Salivary Glands and Sinus*
+378. [Sialolithiasis: Composition, Causes and Clinical Features](#om_m23_sialolithiasis_features) - *Oral Medicine: Salivary Glands and Sinus*
+379. [Sialolithiasis: Radiology, Differential Diagnosis and Management](#om_m23_sialolithiasis_radiology) - *Oral Medicine: Salivary Glands and Sinus*
+380. [Mucus Plug, Stricture, Sialodochitis and Parotid Fistula](#om_m23_other_obstruction) - *Oral Medicine: Salivary Glands and Sinus*
+381. [Mucocele, Salivary Duct Cyst and Imaging of Salivary Cysts](#om_m23_mucocele_duct_cyst) - *Oral Medicine: Salivary Glands and Sinus*
+382. [Ranula](#om_m23_ranula) - *Oral Medicine: Salivary Glands and Sinus*
+383. [Sialosis, Allergic Sialadenitis and Nutritional Enlargement](#om_m23_sialosis_allergic) - *Oral Medicine: Salivary Glands and Sinus*
+384. [Viral Infection: Mumps and Cytomegalovirus Inclusion Disease](#om_m23_mumps_cmv) - *Oral Medicine: Salivary Glands and Sinus*
+385. [Acute Bacterial Sialadenitis](#om_m23_acute_bacterial) - *Oral Medicine: Salivary Glands and Sinus*
+386. [Chronic Bacterial and Chronic Sclerosing Sialadenitis](#om_m23_chronic_sialadenitis) - *Oral Medicine: Salivary Glands and Sinus*
+387. [Sjogren's Syndrome: Types, Pathogenesis and Clinical Features](#om_m23_sjogren_features) - *Oral Medicine: Salivary Glands and Sinus*
+388. [Sjogren's Syndrome: Radiology, Investigations and Management](#om_m23_sjogren_diagnosis) - *Oral Medicine: Salivary Glands and Sinus*
+389. [Mikulicz's Disease, Uveoparotid Fever and Recurrent Nonspecific Parotitis](#om_m23_mikulicz_uveoparotid) - *Oral Medicine: Salivary Glands and Sinus*
+390. [Classification, Firmness and Staging of Salivary Gland Tumors](#om_m23_tumor_classification) - *Oral Medicine: Salivary Glands and Sinus*
+391. [Pleomorphic Adenoma (Benign Mixed Tumor)](#om_m23_pleomorphic_adenoma) - *Oral Medicine: Salivary Glands and Sinus*
+392. [Warthin's Tumor and Oncocytoma](#om_m23_warthin_oncocytoma) - *Oral Medicine: Salivary Glands and Sinus*
+393. [Basal Cell and Canalicular Adenoma, Myoepithelioma and Ductal Papilloma](#om_m23_other_benign) - *Oral Medicine: Salivary Glands and Sinus*
+394. [Hemangioma and Other Connective Tissue Tumors of the Salivary Glands](#om_m23_hemangioma) - *Oral Medicine: Salivary Glands and Sinus*
+395. [Mucoepidermoid Carcinoma: Peripheral and Central](#om_m23_mucoepidermoid) - *Oral Medicine: Salivary Glands and Sinus*
+396. [Acinic Cell Tumor, Adenoid Cystic Carcinoma and Adenocarcinoma](#om_m23_acinic_adenoid_adenocarcinoma) - *Oral Medicine: Salivary Glands and Sinus*
+397. [Malignant Pleomorphic Adenoma, Other Carcinomas and Metastatic Tumors](#om_m23_malignant_mixed_metastatic) - *Oral Medicine: Salivary Glands and Sinus*
+398. [Necrotizing Sialometaplasia and Minor Salivary Gland Tumors](#om_m23_necrotizing_sialometaplasia) - *Oral Medicine: Salivary Glands and Sinus*
+399. [Development of the Maxillary Sinus and Other Paranasal Sinuses](#om_m24_development) - *Oral Medicine: Salivary Glands and Sinus*
+400. [Anatomy and Functions of the Maxillary Sinus](#om_m24_anatomy_functions) - *Oral Medicine: Salivary Glands and Sinus*
+401. [Clinical Examination, Transillumination, Antral Puncture and Antroscopy](#om_m24_examination) - *Oral Medicine: Salivary Glands and Sinus*
+402. [Imaging of the Maxillary Sinus](#om_m24_imaging) - *Oral Medicine: Salivary Glands and Sinus*
+403. [Classification, General Clinical Features and Developmental Disorders of the Sinus](#om_m24_classification) - *Oral Medicine: Salivary Glands and Sinus*
+404. [Mucositis, Dental Inflammation of the Sinus Lining and Periostitis](#om_m24_mucositis) - *Oral Medicine: Salivary Glands and Sinus*
+405. [Maxillary Sinusitis: Types, Etiology and Clinical Features](#om_m24_sinusitis_features) - *Oral Medicine: Salivary Glands and Sinus*
+406. [Maxillary Sinusitis: Radiology and Diagnosis, with Empyema](#om_m24_sinusitis_radiology) - *Oral Medicine: Salivary Glands and Sinus*
+407. [Maxillary Sinusitis: Management](#om_m24_sinusitis_management) - *Oral Medicine: Salivary Glands and Sinus*
+408. [Antral Pseudocyst (Benign Mucosal Cyst, Retention Pseudocyst)](#om_m24_pseudocyst) - *Oral Medicine: Salivary Glands and Sinus*
+409. [Sinus Mucocele (Pyocele, Mucopyocele)](#om_m24_mucocele) - *Oral Medicine: Salivary Glands and Sinus*
+410. [Postoperative Maxillary Cyst (Surgical Ciliated Cyst of the Maxilla)](#om_m24_postoperative_cyst) - *Oral Medicine: Salivary Glands and Sinus*
+411. [Odontogenic Cysts and Tumors that Encroach on the Sinus](#om_m24_odontogenic_invasion) - *Oral Medicine: Salivary Glands and Sinus*
+412. [Antral Polyp](#om_m24_polyp) - *Oral Medicine: Salivary Glands and Sinus*
+413. [Antral Papilloma and Osteoma](#om_m24_papilloma_osteoma) - *Oral Medicine: Salivary Glands and Sinus*
+414. [Squamous Cell Carcinoma of the Maxillary Sinus: Etiology and Clinical Features](#om_m24_carcinoma_features) - *Oral Medicine: Salivary Glands and Sinus*
+415. [Carcinoma of the Maxillary Sinus: Radiology, Management, Local Invasion and Metastasis](#om_m24_carcinoma_radiology) - *Oral Medicine: Salivary Glands and Sinus*
+416. [Fungal Pseudotumor and Craniofacial Fibrous Dysplasia](#om_m24_pseudotumor_fibrous) - *Oral Medicine: Salivary Glands and Sinus*
+417. [Root in the Antrum and Foreign Bodies](#om_m24_root_foreign_body) - *Oral Medicine: Salivary Glands and Sinus*
+418. [Sinus Contusion and Blow-out Fracture](#om_m24_contusion_blowout) - *Oral Medicine: Salivary Glands and Sinus*
+419. [Isolated, Zygomatic Complex and Tuberosity Fractures of the Sinus](#om_m24_other_fractures) - *Oral Medicine: Salivary Glands and Sinus*
+420. [Oroantral Fistula: Definition, Causes and Clinical Features](#om_m24_oaf_features) - *Oral Medicine: Salivary Glands and Sinus*
+421. [Oroantral Fistula: Diagnosis and Management](#om_m24_oaf_management) - *Oral Medicine: Salivary Glands and Sinus*
+422. [Antroliths](#om_m24_antrolith) - *Oral Medicine: Salivary Glands and Sinus*
+423. [Traumatic Injuries of the Oral Soft Tissues](#om_m25_soft_tissue) - *Oral Medicine: Trauma and Calcifications*
+424. [Cervicofacial Emphysema and Pneumoparotid](#om_m25_emphysema) - *Oral Medicine: Trauma and Calcifications*
+425. [Injuries to Teeth: Causes, Factors and Classification](#om_m25_tooth_classification) - *Oral Medicine: Trauma and Calcifications*
+426. [Radiographic Investigation of Injured Teeth](#om_m25_tooth_radiography) - *Oral Medicine: Trauma and Calcifications*
+427. [Concussion of a Tooth](#om_m25_concussion) - *Oral Medicine: Trauma and Calcifications*
+428. [Luxation of Teeth](#om_m25_luxation) - *Oral Medicine: Trauma and Calcifications*
+429. [Avulsion, Replantation and Transplantation of Teeth](#om_m25_avulsion) - *Oral Medicine: Trauma and Calcifications*
+430. [Bruxism](#om_m25_bruxism) - *Oral Medicine: Trauma and Calcifications*
+431. [Dental Crown Fracture](#om_m25_crown_fracture) - *Oral Medicine: Trauma and Calcifications*
+432. [Dental Root Fracture](#om_m25_root_fracture) - *Oral Medicine: Trauma and Calcifications*
+433. [Crown-Root Fracture and Vertical Root Fracture](#om_m25_crown_root_vertical) - *Oral Medicine: Trauma and Calcifications*
+434. [Perforation of the Root and Tooth Ankylosis](#om_m25_perforation_ankylosis) - *Oral Medicine: Trauma and Calcifications*
+435. [Radiographic Signs of Jaw Fracture and Teeth in the Fracture Line](#om_m25_fracture_signs) - *Oral Medicine: Trauma and Calcifications*
+436. [Dentoalveolar Fractures](#om_m25_dentoalveolar) - *Oral Medicine: Trauma and Calcifications*
+437. [Mandibular Fractures: Classification](#om_m25_mandible_classification) - *Oral Medicine: Trauma and Calcifications*
+438. [Mandibular Fractures: Clinical Features](#om_m25_mandible_clinical) - *Oral Medicine: Trauma and Calcifications*
+439. [Mandibular Fractures: Radiology and Differential Diagnosis](#om_m25_mandible_radiology) - *Oral Medicine: Trauma and Calcifications*
+440. [Mandibular Fractures: Management](#om_m25_mandible_management) - *Oral Medicine: Trauma and Calcifications*
+441. [Fractures of the Mandibular Condyle](#om_m25_condyle) - *Oral Medicine: Trauma and Calcifications*
+442. [Fractures of the Coronoid, Ramus, Angle and Symphysis](#om_m25_other_mandible) - *Oral Medicine: Trauma and Calcifications*
+443. [Middle Third Fractures: Classification](#om_m25_midface_classification) - *Oral Medicine: Trauma and Calcifications*
+444. [Middle Third Fractures: Reading the Radiographs](#om_m25_midface_radiology) - *Oral Medicine: Trauma and Calcifications*
+445. [Le Fort I Fracture](#om_m25_lefort1) - *Oral Medicine: Trauma and Calcifications*
+446. [Le Fort II Fracture](#om_m25_lefort2) - *Oral Medicine: Trauma and Calcifications*
+447. [Le Fort III Fracture (Craniofacial Disjunction)](#om_m25_lefort3) - *Oral Medicine: Trauma and Calcifications*
+448. [Zygomaticomaxillary Complex Fracture](#om_m25_zmc) - *Oral Medicine: Trauma and Calcifications*
+449. [Nasoethmoidal Injuries, Orbital Blow-out and Associated Skull Injuries](#om_m25_nasoethmoidal) - *Oral Medicine: Trauma and Calcifications*
+450. [Healing of Fractures: Monitoring and Complications](#om_m25_fracture_healing) - *Oral Medicine: Trauma and Calcifications*
+451. [Dry Socket and Fibrous Healing of an Extraction Wound](#om_m25_dry_socket) - *Oral Medicine: Trauma and Calcifications*
+452. [Soft Tissue Calcification: Definition, Classification and General Features](#om_m26_classification) - *Oral Medicine: Trauma and Calcifications*
+453. [General Dystrophic Calcification of the Oral Region](#om_m26_general_dystrophic) - *Oral Medicine: Trauma and Calcifications*
+454. [Calcified Lymph Nodes](#om_m26_lymph_nodes) - *Oral Medicine: Trauma and Calcifications*
+455. [Tonsillolithiasis (Tonsillar Calculi)](#om_m26_tonsilloliths) - *Oral Medicine: Trauma and Calcifications*
+456. [Cysticercosis](#om_m26_cysticercosis) - *Oral Medicine: Trauma and Calcifications*
+457. [Arterial Calcification: Carotid Artery, Monckeberg's Calcinosis and Plaque](#om_m26_arterial) - *Oral Medicine: Trauma and Calcifications*
+458. [Sialoliths as Soft Tissue Calcifications](#om_m26_sialoliths) - *Oral Medicine: Trauma and Calcifications*
+459. [Phleboliths](#om_m26_phleboliths) - *Oral Medicine: Trauma and Calcifications*
+460. [Laryngeal Cartilage Calcification](#om_m26_laryngeal) - *Oral Medicine: Trauma and Calcifications*
+461. [Rhinoliths and Antroliths](#om_m26_rhinolith) - *Oral Medicine: Trauma and Calcifications*
+462. [Ossification of the Stylohyoid Ligament, Eagle's and Stylohyoid Syndromes](#om_m26_stylohyoid) - *Oral Medicine: Trauma and Calcifications*
+463. [Osteoma Cutis](#om_m26_osteoma_cutis) - *Oral Medicine: Trauma and Calcifications*
+464. [Localized (Traumatic) Myositis Ossificans](#om_m26_myositis_localized) - *Oral Medicine: Trauma and Calcifications*
+465. [Progressive (Generalized) Myositis Ossificans](#om_m26_myositis_progressive) - *Oral Medicine: Trauma and Calcifications*
+466. [Syphilis: Etiology, Classification, Diagnosis and Management](#om_m27_syphilis_overview) - *Oral Medicine: Systemic Diseases*
+467. [Primary and Secondary Syphilis](#om_m27_syphilis_primary_secondary) - *Oral Medicine: Systemic Diseases*
+468. [Tertiary Syphilis: Gumma, Neurosyphilis and Cardiovascular Syphilis](#om_m27_syphilis_tertiary) - *Oral Medicine: Systemic Diseases*
+469. [Radiographic Features of Syphilis](#om_m27_syphilis_radiographic) - *Oral Medicine: Systemic Diseases*
+470. [Congenital Syphilis](#om_m27_syphilis_congenital) - *Oral Medicine: Systemic Diseases*
+471. [Non-venereal Treponematoses: Endemic Syphilis, Pinta and Yaws](#om_m27_nonvenereal_treponematoses) - *Oral Medicine: Systemic Diseases*
+472. [Gonorrhea](#om_m27_gonorrhea) - *Oral Medicine: Systemic Diseases*
+473. [Streptococcal Tonsillitis and Pharyngitis](#om_m27_strep_tonsillitis) - *Oral Medicine: Systemic Diseases*
+474. [Leprosy (Hansen Disease): Pathogenesis, Types and Clinical Features](#om_m27_leprosy_types) - *Oral Medicine: Systemic Diseases*
+475. [Leprosy: Facial and Oral Manifestations, Lepromin Test and Management](#om_m27_leprosy_oral) - *Oral Medicine: Systemic Diseases*
+476. [Tuberculosis: Etiology, Types, Classification and Clinical Features](#om_m27_tb_general) - *Oral Medicine: Systemic Diseases*
+477. [Oral Tuberculosis: Lesions, Radiographs, Diagnosis and Management](#om_m27_tb_oral) - *Oral Medicine: Systemic Diseases*
+478. [Actinomycosis](#om_m27_actinomycosis) - *Oral Medicine: Systemic Diseases*
+479. [Noma (Cancrum Oris)](#om_m27_noma) - *Oral Medicine: Systemic Diseases*
+480. [Scarlet Fever](#om_m27_scarlet_fever) - *Oral Medicine: Systemic Diseases*
+481. [Diphtheria](#om_m27_diphtheria) - *Oral Medicine: Systemic Diseases*
+482. [Cat Scratch Disease](#om_m27_cat_scratch) - *Oral Medicine: Systemic Diseases*
+483. [Tularemia](#om_m27_tularemia) - *Oral Medicine: Systemic Diseases*
+484. [Tetanus (Lock Jaw)](#om_m27_tetanus) - *Oral Medicine: Systemic Diseases*
+485. [Rhinoscleroma](#om_m27_rhinoscleroma) - *Oral Medicine: Systemic Diseases*
+486. [Granuloma Inguinale (Donovanosis)](#om_m27_granuloma_inguinale) - *Oral Medicine: Systemic Diseases*
+487. [Lymphogranuloma Venereum](#om_m27_lymphogranuloma_venereum) - *Oral Medicine: Systemic Diseases*
+488. [Myiasis](#om_m27_myiasis) - *Oral Medicine: Systemic Diseases*
+489. [Viruses: Definition, Classification and the Herpes Group](#om_m28_classification) - *Oral Medicine: Systemic Diseases*
+490. [Herpes Simplex: Etiopathogenesis and Extraoral Forms](#om_m28_hsv_general) - *Oral Medicine: Systemic Diseases*
+491. [Primary Herpetic Gingivostomatitis](#om_m28_primary_herpetic) - *Oral Medicine: Systemic Diseases*
+492. [Recurrent Herpes: Labialis, Intraoral and in the Immunocompromised](#om_m28_recurrent_herpes) - *Oral Medicine: Systemic Diseases*
+493. [Herpes Simplex: Differential Diagnosis, Laboratory Diagnosis and Management](#om_m28_hsv_diagnosis) - *Oral Medicine: Systemic Diseases*
+494. [Chickenpox (Primary Varicella Zoster Infection)](#om_m28_chickenpox) - *Oral Medicine: Systemic Diseases*
+495. [Herpes Zoster (Shingles)](#om_m28_herpes_zoster) - *Oral Medicine: Systemic Diseases*
+496. [Postherpetic Neuralgia and James Ramsay Hunt Syndrome](#om_m28_postherpetic_neuralgia) - *Oral Medicine: Systemic Diseases*
+497. [Measles (Rubeola)](#om_m28_measles) - *Oral Medicine: Systemic Diseases*
+498. [Rubella (German Measles)](#om_m28_rubella) - *Oral Medicine: Systemic Diseases*
+499. [Coxsackievirus Infection and Herpangina](#om_m28_herpangina) - *Oral Medicine: Systemic Diseases*
+500. [Hand, Foot and Mouth Disease](#om_m28_hand_foot_mouth) - *Oral Medicine: Systemic Diseases*
+501. [Acute Lymphonodular Pharyngitis](#om_m28_lymphonodular_pharyngitis) - *Oral Medicine: Systemic Diseases*
+502. [Cytomegalovirus Infection](#om_m28_cytomegalovirus) - *Oral Medicine: Systemic Diseases*
+503. [Foot and Mouth Disease](#om_m28_foot_and_mouth) - *Oral Medicine: Systemic Diseases*
+504. [Condyloma Acuminatum (Venereal Wart)](#om_m28_condyloma_acuminatum) - *Oral Medicine: Systemic Diseases*
+505. [Verruca Vulgaris (Common Wart)](#om_m28_verruca_vulgaris) - *Oral Medicine: Systemic Diseases*
+506. [Molluscum Contagiosum](#om_m28_molluscum_contagiosum) - *Oral Medicine: Systemic Diseases*
+507. [Epstein-Barr Virus and Infectious Mononucleosis](#om_m28_infectious_mononucleosis) - *Oral Medicine: Systemic Diseases*
+508. [Smallpox (Variola)](#om_m28_smallpox) - *Oral Medicine: Systemic Diseases*
+509. [Chikungunya](#om_m28_chikungunya) - *Oral Medicine: Systemic Diseases*
+510. [Fungal Infections: Introduction, Diagnosis and Antifungal Drugs](#om_m29_fungal_overview) - *Oral Medicine: Systemic Diseases*
+511. [Histoplasmosis](#om_m29_histoplasmosis) - *Oral Medicine: Systemic Diseases*
+512. [African Histoplasmosis](#om_m29_african_histoplasmosis) - *Oral Medicine: Systemic Diseases*
+513. [Blastomycosis](#om_m29_blastomycosis) - *Oral Medicine: Systemic Diseases*
+514. [Mucormycosis](#om_m29_mucormycosis) - *Oral Medicine: Systemic Diseases*
+515. [Cryptococcosis](#om_m29_cryptococcosis) - *Oral Medicine: Systemic Diseases*
+516. [Coccidioidomycosis](#om_m29_coccidioidomycosis) - *Oral Medicine: Systemic Diseases*
+517. [Paracoccidioidomycosis (South American Blastomycosis)](#om_m29_paracoccidioidomycosis) - *Oral Medicine: Systemic Diseases*
+518. [Geotrichosis](#om_m29_geotrichosis) - *Oral Medicine: Systemic Diseases*
+519. [Sporotrichosis](#om_m29_sporotrichosis) - *Oral Medicine: Systemic Diseases*
+520. [Rhinosporidiosis](#om_m29_rhinosporidiosis) - *Oral Medicine: Systemic Diseases*
+521. [Aspergillosis](#om_m29_aspergillosis) - *Oral Medicine: Systemic Diseases*
+522. [Leishmaniasis](#om_m29_leishmaniasis) - *Oral Medicine: Systemic Diseases*
+523. [Trichinosis](#om_m29_trichinosis) - *Oral Medicine: Systemic Diseases*
+524. [Basic Life Support in the Dental Office](#om_m30_basic_life_support) - *Oral Medicine: Systemic Diseases*
+525. [Cardiovascular Disease: Symptoms, Signs and Examination of the Heart](#om_m30_cardiac_examination) - *Oral Medicine: Systemic Diseases*
+526. [Antibiotic Prophylaxis in Cardiac Patients and Cardiac Transplantation](#om_m30_cardiac_prophylaxis) - *Oral Medicine: Systemic Diseases*
+527. [Angina Pectoris](#om_m30_angina_pectoris) - *Oral Medicine: Systemic Diseases*
+528. [Myocardial Infarction](#om_m30_myocardial_infarction) - *Oral Medicine: Systemic Diseases*
+529. [Rheumatic Fever and Rheumatic Heart Disease](#om_m30_rheumatic_fever) - *Oral Medicine: Systemic Diseases*
+530. [Hypertension](#om_m30_hypertension) - *Oral Medicine: Systemic Diseases*
+531. [Infective Bacterial Endocarditis](#om_m30_infective_endocarditis) - *Oral Medicine: Systemic Diseases*
+532. [Congestive Cardiac Failure](#om_m30_cardiac_failure) - *Oral Medicine: Systemic Diseases*
+533. [Congenital Heart Disease and Coarctation of the Aorta](#om_m30_congenital_heart) - *Oral Medicine: Systemic Diseases*
+534. [Bronchial Asthma](#om_m30_bronchial_asthma) - *Oral Medicine: Systemic Diseases*
+535. [Chronic Obstructive Pulmonary Disease and Pulmonary Foreign Bodies](#om_m30_copd_foreign_bodies) - *Oral Medicine: Systemic Diseases*
+536. [Renal Failure and Uremia](#om_m30_renal_failure) - *Oral Medicine: Systemic Diseases*
+537. [Renal Osteodystrophy (Renal Rickets)](#om_m30_renal_osteodystrophy) - *Oral Medicine: Systemic Diseases*
+538. [Kidney Transplantation: Oral Manifestations and Dental Care](#om_m30_kidney_transplantation) - *Oral Medicine: Systemic Diseases*
+539. [Viral Hepatitis](#om_m30_hepatitis) - *Oral Medicine: Systemic Diseases*
+540. [Inflammatory Bowel Disease](#om_m30_inflammatory_bowel_disease) - *Oral Medicine: Systemic Diseases*
+541. [Gastroesophageal Reflux Disease and Diseases of the Esophagus](#om_m30_gerd_esophagus) - *Oral Medicine: Systemic Diseases*
+542. [Jaundice](#om_m30_jaundice) - *Oral Medicine: Systemic Diseases*
+543. [Peptic Ulceration](#om_m30_peptic_ulcer) - *Oral Medicine: Systemic Diseases*
+544. [Auriculotemporal (Frey's) Syndrome](#om_m30_freys_syndrome) - *Oral Medicine: Systemic Diseases*
+545. [Bell's Palsy](#om_m30_bells_palsy) - *Oral Medicine: Systemic Diseases*
+546. [Motor System Disease](#om_m30_motor_system_disease) - *Oral Medicine: Systemic Diseases*
+547. [Multiple Sclerosis](#om_m30_multiple_sclerosis) - *Oral Medicine: Systemic Diseases*
+548. [Cerebral Palsy](#om_m30_cerebral_palsy) - *Oral Medicine: Systemic Diseases*
+549. [Epilepsy](#om_m30_epilepsy) - *Oral Medicine: Systemic Diseases*
+550. [Parkinson's Disease and Orofacial Dyskinesia](#om_m30_parkinsons_dyskinesia) - *Oral Medicine: Systemic Diseases*
+551. [Wegener's Granulomatosis](#om_m30_wegeners_granulomatosis) - *Oral Medicine: Systemic Diseases*
+552. [Sarcoidosis](#om_m30_sarcoidosis) - *Oral Medicine: Systemic Diseases*
+553. [Midline Lethal Granuloma and Chronic Granulomatous Disease](#om_m30_midline_granuloma_cgd) - *Oral Medicine: Systemic Diseases*
+554. [Scleroderma (Systemic Sclerosis)](#om_m30_scleroderma) - *Oral Medicine: Systemic Diseases*
+555. [Kawasaki Disease](#om_m30_kawasaki) - *Oral Medicine: Systemic Diseases*
+556. [Pityriasis Rosea and Incontinentia Pigmenti](#om_m30_pityriasis_incontinentia) - *Oral Medicine: Systemic Diseases*
+557. [Acanthosis Nigricans](#om_m30_acanthosis_nigricans) - *Oral Medicine: Systemic Diseases*
+558. [Ehlers-Danlos Syndrome](#om_m30_ehlers_danlos) - *Oral Medicine: Systemic Diseases*
+559. [Tuberous Sclerosis](#om_m30_tuberous_sclerosis) - *Oral Medicine: Systemic Diseases*
+560. [Seborrheic Keratosis, Sebaceous Hyperplasia, Actinic Lentigo and Melasma](#om_m30_skin_spots_growths) - *Oral Medicine: Systemic Diseases*
+561. [Xeroderma Pigmentosum and Clouston Syndrome](#om_m30_xeroderma_clouston) - *Oral Medicine: Systemic Diseases*
+562. [Muscular Dystrophy](#om_m30_muscular_dystrophy) - *Oral Medicine: Systemic Diseases*
+563. [Myotonias and Paramyotonia](#om_m30_myotonias) - *Oral Medicine: Systemic Diseases*
+564. [Hemifacial Spasm and Meige's Syndrome (Oromandibular Dystonia)](#om_m30_hemifacial_spasm_meige) - *Oral Medicine: Systemic Diseases*
+565. [Myasthenia Gravis](#om_m30_myasthenia_gravis) - *Oral Medicine: Systemic Diseases*
+566. [Dermatomyositis](#om_m30_dermatomyositis) - *Oral Medicine: Systemic Diseases*
+567. [Moebius Syndrome](#om_m30_moebius_syndrome) - *Oral Medicine: Systemic Diseases*
+568. [Primary Immune Deficiency](#om_m30_primary_immunodeficiency) - *Oral Medicine: Systemic Diseases*
+569. [Drug Allergy and Anaphylaxis](#om_m30_drug_allergy) - *Oral Medicine: Systemic Diseases*
+570. [Syncope and Shock](#om_m30_syncope_shock) - *Oral Medicine: Systemic Diseases*
+571. [Fibro-osseous Lesions: Definition and Classification](#om_m31_fol_classification) - *Oral Medicine: Systemic Diseases*
+572. [Fibrous Dysplasia: Etiology and Types](#om_m31_fd_overview) - *Oral Medicine: Systemic Diseases*
+573. [Fibrous Dysplasia: Clinical Features and McCune-Albright's Syndrome](#om_m31_fd_clinical) - *Oral Medicine: Systemic Diseases*
+574. [Fibrous Dysplasia: Radiographic Features](#om_m31_fd_radiographic) - *Oral Medicine: Systemic Diseases*
+575. [Fibrous Dysplasia: Diagnosis, Differential Diagnosis and Management](#om_m31_fd_differential) - *Oral Medicine: Systemic Diseases*
+576. [Juvenile Ossifying Fibroma](#om_m31_juvenile_ossifying_fibroma) - *Oral Medicine: Systemic Diseases*
+577. [Cherubism](#om_m31_cherubism) - *Oral Medicine: Systemic Diseases*
+578. [Central Giant Cell Granuloma](#om_m31_cgcg) - *Oral Medicine: Systemic Diseases*
+579. [Paget's Disease: Etiology and Clinical Features](#om_m31_paget_clinical) - *Oral Medicine: Systemic Diseases*
+580. [Paget's Disease: Radiographic Features, Diagnosis and Management](#om_m31_paget_radiographic) - *Oral Medicine: Systemic Diseases*
+581. [Florid Osseous Dysplasia](#om_m31_florid_osseous_dysplasia) - *Oral Medicine: Systemic Diseases*
+582. [Cemento-ossifying Fibroma](#om_m31_cemento_ossifying_fibroma) - *Oral Medicine: Systemic Diseases*
+583. [Peripheral Ossifying Fibroma](#om_m31_peripheral_ossifying_fibroma) - *Oral Medicine: Systemic Diseases*
+584. [Osteoporosis](#om_m31_osteoporosis) - *Oral Medicine: Systemic Diseases*
+585. [Infantile Cortical Hyperostosis (Caffey's Disease)](#om_m31_infantile_cortical_hyperostosis) - *Oral Medicine: Systemic Diseases*
+586. [Osteopetrosis](#om_m31_osteopetrosis) - *Oral Medicine: Systemic Diseases*
+587. [Osteogenesis Imperfecta](#om_m31_osteogenesis_imperfecta) - *Oral Medicine: Systemic Diseases*
+588. [Leontiasis Ossea](#om_m31_leontiasis_ossea) - *Oral Medicine: Systemic Diseases*
+589. [Progressive Systemic Sclerosis (Scleroderma): Jaw Changes](#om_m31_scleroderma) - *Oral Medicine: Systemic Diseases*
+590. [Pierre Robin Syndrome](#om_m31_pierre_robin) - *Oral Medicine: Systemic Diseases*
+591. [Marfan's Syndrome](#om_m31_marfan) - *Oral Medicine: Systemic Diseases*
+592. [Down's Syndrome](#om_m31_down_syndrome) - *Oral Medicine: Systemic Diseases*
+593. [Achondroplasia](#om_m31_achondroplasia) - *Oral Medicine: Systemic Diseases*
+594. [Skeletal Fluorosis (Fluoride Toxicity)](#om_m31_skeletal_fluorosis) - *Oral Medicine: Systemic Diseases*
+595. [Generalized Cortical Hyperostosis (Van Buchem Disease)](#om_m31_generalized_cortical_hyperostosis) - *Oral Medicine: Systemic Diseases*
+596. [Massive Osteolysis (Gorham Syndrome)](#om_m31_massive_osteolysis) - *Oral Medicine: Systemic Diseases*
+597. [AIDS: Definition, Epidemiology and Transmission](#om_m32_aids_introduction) - *Oral Medicine: Systemic Diseases*
+598. [The Human Immunodeficiency Virus](#om_m32_hiv_virus) - *Oral Medicine: Systemic Diseases*
+599. [Mechanism of Action of HIV and the Window Period](#om_m32_hiv_pathogenesis) - *Oral Medicine: Systemic Diseases*
+600. [1993 Revised CDC Classification of HIV Infection](#om_m32_hiv_cdc_classification) - *Oral Medicine: Systemic Diseases*
+601. [WHO Clinical Staging and Other Classifications of HIV](#om_m32_hiv_who_staging) - *Oral Medicine: Systemic Diseases*
+602. [AIDS-Related Complex and Clinical Features of AIDS](#om_m32_arc_clinical_features) - *Oral Medicine: Systemic Diseases*
+603. [Oral Manifestations of HIV: Overview and EC-Clearinghouse Classification](#om_m32_hiv_oral_overview) - *Oral Medicine: Systemic Diseases*
+604. [Candidiasis in HIV Infection](#om_m32_hiv_candidiasis) - *Oral Medicine: Systemic Diseases*
+605. [Atypical Periodontal Disease in HIV](#om_m32_hiv_periodontal) - *Oral Medicine: Systemic Diseases*
+606. [Herpes Simplex and Herpes Zoster in HIV](#om_m32_hiv_herpes) - *Oral Medicine: Systemic Diseases*
+607. [Hairy Leukoplakia](#om_m32_hairy_leukoplakia) - *Oral Medicine: Systemic Diseases*
+608. [Kaposi's Sarcoma](#om_m32_kaposi_sarcoma) - *Oral Medicine: Systemic Diseases*
+609. [Uncommon Oral Manifestations of AIDS](#om_m32_hiv_uncommon_oral) - *Oral Medicine: Systemic Diseases*
+610. [Diagnostic Tests for AIDS](#om_m32_hiv_diagnostic_tests) - *Oral Medicine: Systemic Diseases*
+611. [Management of AIDS and HAART](#om_m32_hiv_management) - *Oral Medicine: Systemic Diseases*
+612. [Preventing HIV in the Dental Clinic and Post-Exposure Prophylaxis](#om_m32_hiv_dental_safety) - *Oral Medicine: Systemic Diseases*
+613. [Endocrine System: Glands, Hormones and Classification of Disorders](#om_m33_endocrine_overview) - *Oral Medicine: Systemic Diseases*
+614. [Systemic Disease in the Jaws: General Radiographic Features](#om_m33_systemic_radiographic_principles) - *Oral Medicine: Systemic Diseases*
+615. [Anatomy and Physiology of the Pituitary, Thyroid, Parathyroid and Adrenal Glands](#om_m33_endocrine_physiology) - *Oral Medicine: Systemic Diseases*
+616. [Hyperpituitarism: Gigantism and Acromegaly](#om_m33_hyperpituitarism) - *Oral Medicine: Systemic Diseases*
+617. [Hypopituitarism: Pituitary Dwarfism, Simmond's Disease and Sheehan's Syndrome](#om_m33_hypopituitarism) - *Oral Medicine: Systemic Diseases*
+618. [Progeria](#om_m33_progeria) - *Oral Medicine: Systemic Diseases*
+619. [Hyperthyroidism (Thyrotoxicosis)](#om_m33_hyperthyroidism) - *Oral Medicine: Systemic Diseases*
+620. [Hypothyroidism: Cretinism, Juvenile Myxedema and Myxedema](#om_m33_hypothyroidism) - *Oral Medicine: Systemic Diseases*
+621. [Hyperparathyroidism: Types, Clinical and Oral Features](#om_m33_hyperparathyroidism) - *Oral Medicine: Systemic Diseases*
+622. [Hyperparathyroidism: Radiographic Features and Differential Diagnosis](#om_m33_hyperparathyroidism_radiology) - *Oral Medicine: Systemic Diseases*
+623. [Hypoparathyroidism](#om_m33_hypoparathyroidism) - *Oral Medicine: Systemic Diseases*
+624. [Pseudohypoparathyroidism (Albright Hereditary Osteodystrophy)](#om_m33_pseudohypoparathyroidism) - *Oral Medicine: Systemic Diseases*
+625. [Diabetes Mellitus: Definition, Types, Etiology and Pathogenesis](#om_m33_diabetes_types_pathogenesis) - *Oral Medicine: Systemic Diseases*
+626. [Diabetes Mellitus: Clinical, Oral and Radiographic Features and Complications](#om_m33_diabetes_oral_features) - *Oral Medicine: Systemic Diseases*
+627. [Diabetes Mellitus: Diagnosis and Medical Management](#om_m33_diabetes_diagnosis_management) - *Oral Medicine: Systemic Diseases*
+628. [Diabetes Mellitus: Dental Considerations](#om_m33_diabetes_dental_considerations) - *Oral Medicine: Systemic Diseases*
+629. [Diabetes Insipidus](#om_m33_diabetes_insipidus) - *Oral Medicine: Systemic Diseases*
+630. [Addison's Disease (Chronic Adrenal Insufficiency)](#om_m33_addisons_disease) - *Oral Medicine: Systemic Diseases*
+631. [Adrenogenital Syndrome](#om_m33_adrenogenital_syndrome) - *Oral Medicine: Systemic Diseases*
+632. [Cushing's Syndrome](#om_m33_cushings_syndrome) - *Oral Medicine: Systemic Diseases*
+633. [Acute Adrenal Insufficiency and Steroid Cover](#om_m33_adrenal_insufficiency) - *Oral Medicine: Systemic Diseases*
+634. [Hypergonadism and Hypogonadism](#om_m33_gonadal_disorders) - *Oral Medicine: Systemic Diseases*
+635. [Pregnancy: Oral Changes and Dental Management](#om_m33_pregnancy) - *Oral Medicine: Systemic Diseases*
+636. [Menopause](#om_m33_menopause) - *Oral Medicine: Systemic Diseases*
+637. [Blood: Composition, Plasma Proteins and Basic Facts](#om_m34_blood_composition) - *Oral Medicine: Systemic Diseases*
+638. [Red Blood Cells and Hemoglobin](#om_m34_rbc_hemoglobin) - *Oral Medicine: Systemic Diseases*
+639. [White Blood Cells and Platelets](#om_m34_wbc_platelets) - *Oral Medicine: Systemic Diseases*
+640. [Blood Coagulation, Clotting Factors and Blood Groups](#om_m34_coagulation_blood_groups) - *Oral Medicine: Systemic Diseases*
+641. [Anemia: Definition, Symptoms and Classifications](#om_m34_anemia_classification) - *Oral Medicine: Systemic Diseases*
+642. [Posthemorrhagic Anemia](#om_m34_posthemorrhagic_anemia) - *Oral Medicine: Systemic Diseases*
+643. [Iron Deficiency Anemia](#om_m34_iron_deficiency_anemia) - *Oral Medicine: Systemic Diseases*
+644. [Plummer-Vinson Syndrome](#om_m34_plummer_vinson) - *Oral Medicine: Systemic Diseases*
+645. [Erythroblastosis Fetalis (Hemolytic Disease of the Newborn)](#om_m34_erythroblastosis_fetalis) - *Oral Medicine: Systemic Diseases*
+646. [Sickle Cell Anemia: Pathogenesis, Clinical and Oral Features](#om_m34_sickle_cell_features) - *Oral Medicine: Systemic Diseases*
+647. [Sickle Cell Anemia: Radiographic Features, Management and Dental Considerations](#om_m34_sickle_cell_radiology) - *Oral Medicine: Systemic Diseases*
+648. [Thalassemia: Types, Clinical and Oral Features](#om_m34_thalassemia_features) - *Oral Medicine: Systemic Diseases*
+649. [Thalassemia: Radiographic Features, Diagnosis and Management](#om_m34_thalassemia_radiology) - *Oral Medicine: Systemic Diseases*
+650. [Erythropoietic Porphyria](#om_m34_erythropoietic_porphyria) - *Oral Medicine: Systemic Diseases*
+651. [Megaloblastic Anemia](#om_m34_megaloblastic_anemia) - *Oral Medicine: Systemic Diseases*
+652. [Pernicious Anemia](#om_m34_pernicious_anemia) - *Oral Medicine: Systemic Diseases*
+653. [Aplastic Anemia](#om_m34_aplastic_anemia) - *Oral Medicine: Systemic Diseases*
+654. [Fanconi's Anemia](#om_m34_fanconi_anemia) - *Oral Medicine: Systemic Diseases*
+655. [Uncommon Anemias, Hereditary Spherocytosis and Enzyme Deficiencies](#om_m34_uncommon_anemias) - *Oral Medicine: Systemic Diseases*
+656. [Dental Considerations in Anemia](#om_m34_anemia_dental_considerations) - *Oral Medicine: Systemic Diseases*
+657. [Polycythemia](#om_m34_polycythemia) - *Oral Medicine: Systemic Diseases*
+658. [White Cell Disorders: Classification and Raised Counts](#om_m34_wbc_disorders_classification) - *Oral Medicine: Systemic Diseases*
+659. [Agranulocytosis and Neutropenia](#om_m34_agranulocytosis) - *Oral Medicine: Systemic Diseases*
+660. [Cyclic Neutropenia](#om_m34_cyclic_neutropenia) - *Oral Medicine: Systemic Diseases*
+661. [Chronic Idiopathic Neutropenia and Other Variants](#om_m34_neutropenia_variants) - *Oral Medicine: Systemic Diseases*
+662. [Lazy Leukocyte Syndrome and Chediak-Higashi Syndrome](#om_m34_lazy_leukocyte_chediak) - *Oral Medicine: Systemic Diseases*
+663. [Platelet Disorders and Thrombocytopenic Purpura](#om_m34_thrombocytopenic_purpura) - *Oral Medicine: Systemic Diseases*
+664. [Von Willebrand Disease](#om_m34_von_willebrand_disease) - *Oral Medicine: Systemic Diseases*
+665. [Wiskott-Aldrich Syndrome and Familial Thrombasthenia (Glanzmann's Disease)](#om_m34_platelet_function_disorders) - *Oral Medicine: Systemic Diseases*
+666. [Onyalai and Thrombocytosis](#om_m34_onyalai_thrombocytosis) - *Oral Medicine: Systemic Diseases*
+667. [Hemophilia A and B](#om_m34_hemophilia) - *Oral Medicine: Systemic Diseases*
+668. [Dental Management of Hemophilia](#om_m34_hemophilia_dental) - *Oral Medicine: Systemic Diseases*
+669. [Parahemophilia (Factor V Deficiency) and Hypofibrinogenemia](#om_m34_factor_v_fibrinogen) - *Oral Medicine: Systemic Diseases*
+670. [Macroglobulinemia of Waldenstrom](#om_m34_macroglobulinemia) - *Oral Medicine: Systemic Diseases*
+671. [Hereditary Hemorrhagic Telangiectasia (Osler-Rendu-Weber Syndrome)](#om_m34_hereditary_hemorrhagic_telangiectasia) - *Oral Medicine: Systemic Diseases*
+672. [Rare Hemorrhagic Disorders, DIC and Anticoagulant Bleeding](#om_m34_rare_hemorrhagic_disorders) - *Oral Medicine: Systemic Diseases*
+673. [Vitamins: Definition, Classification and Causes of Deficiency](#om_m35_vitamins_overview) - *Oral Medicine: Systemic Diseases*
+674. [Thiamine (Vitamin B1)](#om_m35_thiamine_b1) - *Oral Medicine: Systemic Diseases*
+675. [Beriberi, Wernicke's Encephalopathy and Korsakoff's Psychosis](#om_m35_beriberi) - *Oral Medicine: Systemic Diseases*
+676. [Riboflavin (Vitamin B2)](#om_m35_riboflavin_b2) - *Oral Medicine: Systemic Diseases*
+677. [Niacin (Vitamin B3) and Pellagra](#om_m35_niacin_pellagra) - *Oral Medicine: Systemic Diseases*
+678. [Pantothenic Acid (Vitamin B5)](#om_m35_pantothenic_acid_b5) - *Oral Medicine: Systemic Diseases*
+679. [Pyridoxine (Vitamin B6) and Biotin (Vitamin B8)](#om_m35_pyridoxine_biotin) - *Oral Medicine: Systemic Diseases*
+680. [Folic Acid (Vitamin B9)](#om_m35_folic_acid_b9) - *Oral Medicine: Systemic Diseases*
+681. [Cyanocobalamin (Vitamin B12)](#om_m35_cyanocobalamin_b12) - *Oral Medicine: Systemic Diseases*
+682. [Choline and Inositol](#om_m35_choline_inositol) - *Oral Medicine: Systemic Diseases*
+683. [Vitamin C (Ascorbic Acid)](#om_m35_vitamin_c) - *Oral Medicine: Systemic Diseases*
+684. [Scurvy](#om_m35_scurvy) - *Oral Medicine: Systemic Diseases*
+685. [Vitamin A (Retinol) and Its Deficiency](#om_m35_vitamin_a) - *Oral Medicine: Systemic Diseases*
+686. [Hypervitaminosis A and Carotenemia](#om_m35_hypervitaminosis_a) - *Oral Medicine: Systemic Diseases*
+687. [Vitamin D: Forms, Metabolism and Functions](#om_m35_vitamin_d) - *Oral Medicine: Systemic Diseases*
+688. [Rickets (Vitamin D Deficient)](#om_m35_rickets) - *Oral Medicine: Systemic Diseases*
+689. [Vitamin D Resistant Rickets (Familial Hypophosphatemia)](#om_m35_vitamin_d_resistant_rickets) - *Oral Medicine: Systemic Diseases*
+690. [Osteomalacia (Adult Rickets)](#om_m35_osteomalacia) - *Oral Medicine: Systemic Diseases*
+691. [Vitamin E (Tocopherol)](#om_m35_vitamin_e) - *Oral Medicine: Systemic Diseases*
+692. [Vitamin K (Phylloquinone)](#om_m35_vitamin_k) - *Oral Medicine: Systemic Diseases*
+693. [Metabolism and Nutritional Disturbances: Definitions and Classification](#om_m36_metabolism_overview) - *Oral Medicine: Systemic Diseases*
+694. [Protein Energy Malnutrition: Marasmus and Kwashiorkor](#om_m36_protein_energy_malnutrition) - *Oral Medicine: Systemic Diseases*
+695. [Amyloidosis](#om_m36_amyloidosis) - *Oral Medicine: Systemic Diseases*
+696. [Porphyria](#om_m36_porphyria) - *Oral Medicine: Systemic Diseases*
+697. [Langerhans Cell Histiocytosis: Names, Variants and Clinical Features](#om_m36_lch_clinical) - *Oral Medicine: Systemic Diseases*
+698. [Langerhans Cell Histiocytosis: Radiographic Features, Diagnosis and Management](#om_m36_lch_radiology) - *Oral Medicine: Systemic Diseases*
+699. [Gaucher's Disease](#om_m36_gaucher_disease) - *Oral Medicine: Systemic Diseases*
+700. [Niemann-Pick Disease and Tay-Sachs Disease](#om_m36_niemann_pick_tay_sachs) - *Oral Medicine: Systemic Diseases*
+701. [Hurler's Syndrome](#om_m36_hurler_syndrome) - *Oral Medicine: Systemic Diseases*
+702. [Hereditary Fructose Intolerance, Lipoid Proteinosis and Hypoglycemia](#om_m36_fructose_intolerance_hypoglycemia) - *Oral Medicine: Systemic Diseases*
+703. [Acrodermatitis Enteropathica (Zinc Deficiency)](#om_m36_acrodermatitis_enteropathica) - *Oral Medicine: Systemic Diseases*
+704. [Phosphorus and Hypophosphatasia](#om_m36_hypophosphatasia) - *Oral Medicine: Systemic Diseases*
+705. [Calcium and Magnesium](#om_m36_calcium_magnesium) - *Oral Medicine: Systemic Diseases*
+706. [Sodium and Potassium](#om_m36_sodium_potassium) - *Oral Medicine: Systemic Diseases*
+707. [Malabsorption Syndrome (Sprue, Celiac Disease)](#om_m36_malabsorption_syndrome) - *Oral Medicine: Systemic Diseases*
+708. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+709. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+710. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+711. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+712. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+713. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+714. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+715. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+716. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+717. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+718. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+719. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+720. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+721. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+722. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+723. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+724. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+725. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+726. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+727. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+728. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+729. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+730. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+731. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+732. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+733. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+734. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+735. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+736. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+737. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+738. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+739. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+740. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+741. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+742. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+743. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+744. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+745. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+746. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+747. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+748. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+749. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+750. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+751. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+752. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+753. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+754. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+755. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+756. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -8697,6 +8737,4850 @@ The techniques are covered in the radiology topics of this portal, from the DMR 
 - Three cross-sectional or non x-ray methods listed? (Answer: CT, MRI and ultrasound [TOM p103].)
 - Imaging with isotopes? (Answer: Radionuclide imaging [TOM p104].)
 - Full form of OPG? (Answer: Orthopantomograph (extra); listed as OPG [TOM p103].)
+
+
+---
+
+<a id='om_m06_classification'></a>
+## Dental Anomalies: Causes and Classification
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- An anomaly is a variation from the normal, developmental or acquired (DMR p449).
+- Developmental: number, size, shape, eruption and structure (DMR p449).
+- Acquired: changes that start after the tooth has developed (DMR p449).
+- TOM divides them into developmental and environmental alterations (TOM p107).
+- Nine groups of causes act during tooth formation (DMR p449).
+
+> [!TIP]
+> **Clinical Pearl:** Ask when it happened. A fault during formation is developmental; a change in a finished tooth is acquired (DMR p449).
+
+> [!NOTE]
+> **Layman's Intuition — Factory or Road:**
+> A car can leave the factory with a fault or be damaged on the road. Developmental and acquired are the same two questions.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p147, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Classify teeth anomalies. Write in detail about amelogenesis imperfecta (TB).
+* **Short Notes (5 Marks each):** (a) Causes of developmental anomalies of teeth; (b) Acquired anomalies of teeth; (c) Environmental tooth alteration.
+* **Brief Answers (2 Marks each):** (1) Define dental anomaly; (2) Two infections causing tooth anomalies; (3) Four hormonal causes; (4) Four anomalies of shape; (5) Postdevelopmental tooth loss.
+
+### Say It Word for Word
+* **Dental anomaly:** "Dental anomalies as the term indicates is a variation from the normal." *(DMR p449)*
+* **Acquired anomalies:** "Acquired anomalies are changes in the dentition that are initiated after development of the tooth as a result of change due to normal function and faulty habits." *(DMR p449)*
+
+
+#### 2. Classification
+
+### TOM Reference *(TOM p107)*
+
+| Group | Subgroup | Members |
+| :--- | :--- | :--- |
+| **Developmental** | Size | Microdontia, macrodontia |
+| | Shape | Gemination, twinning, fusion, concrescence, talon cusp, dilaceration, dens in dente, dens evaginatus, hypercementosis, supernumerary roots, paramolar tubercle or Bolk cusp, enamel pearl, globodontia, mulberry molar, Moon's molar, Hutchinson's incisor, Carabelli cusp, shovel-shaped incisor |
+| | Number | Anodontia, supernumerary teeth, pre-deciduous dentition |
+| | Structure | Amelogenesis imperfecta, dentinogenesis imperfecta, dentin dysplasia, regional odontodysplasia, dentin hypocalcification |
+| **Environmental** | Structure defect | Enamel hypoplasia |
+| | Disturbance of eruption | Premature and delayed eruption, impacted and embedded teeth, ankylosis, transposition, eruption sequestration, ectopic eruption, premature exfoliation |
+| | Postdevelopmental tooth loss | Attrition, abrasion, erosion, internal and external resorption |
+| | Discoloration | Extrinsic, bacterial, tobacco, restorative material, medication and chlorhexidine stains; intrinsic stain, erythropoietic porphyria, alkaptonuria, erythroblastosis fetalis, hyperbilirubinemia, trauma, lepromatous leprosy, tetracycline stain |
+
+*Dentin hypocalcification, alkaptonuria and lepromatous leprosy are listed in the outline but are not described in the chapter. Taurodontism is described in the text but is not in the outline.*
+
+### DMR Reference, Table 23.2 *(DMR p449)*
+1. **Developmental anomalies:** abnormalities in the **number, size, shape (morphology), eruption** and **structure** of the teeth.
+2. **Acquired anomalies:** attrition, abrasion, erosion, resorption (internal, external), secondary dentine, pulp stones, pulpal sclerosis, hypercementosis.
+
+
+#### 3. Causes of Developmental Anomalies
+
+### Table 23.1 *(DMR p449)*
+
+| Cause | Examples |
+| :--- | :--- |
+| **Infections** | Rubella, influenza |
+| **Physical injuries** | Pressure, temperature changes |
+| **Hormones** | Diabetes mellitus, hyperthyroidism, hypothyroidism, oral progestins |
+| **Nutrition** | Vitamin deficiency, protein deficiency, excess of vitamin A |
+| **Respiration** | Hypoxia, carbon dioxide excess |
+| **Drugs and chemicals** | Miscellaneous |
+| **Maternal diseases and defects** | Emotional disturbances, stress, uterine tumors |
+| **Embryonic defects** | Abnormalities of the ovum or semen, antigen antibody reactions |
+| **Genetic** | Hereditary |
+
+
+#### 4. How the Two Books Differ
+
+* **Hypercementosis:** a disturbance of **shape** in TOM (p107), an **acquired** anomaly in DMR (p449).
+* **Eruption disturbances:** **environmental** in TOM (p107), **developmental** in DMR (p449).
+* **Secondary dentine, pulp stones and pulpal sclerosis:** only in the DMR list (p449).
+* **Discoloration:** a separate group only in TOM (p107).
+
+**Must-draw:** Tree with two branches, developmental and acquired, and the members under each. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Developmental versus Acquired Anomalies (DMR p449)
+
+| Point | Developmental | Acquired |
+| --- | --- | --- |
+| Time | During formation of the tooth | After the tooth has developed |
+| Cause | Infection, injury, hormones, nutrition, genes | Normal function and faulty habits |
+| Examples | Gemination, amelogenesis imperfecta | Attrition, abrasion, erosion |
+
+
+##### TOM versus DMR Classification (TOM p107, DMR p449)
+
+| Point | TOM | DMR |
+| --- | --- | --- |
+| Main groups | Developmental and environmental | Developmental and acquired |
+| Hypercementosis | Shape | Acquired |
+| Eruption faults | Environmental | Developmental |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Tree with two branches, developmental and acquired, and the members under each.
+
+
+### High-Yield Viva Voce Pearls
+- Define dental anomaly. (Answer: A variation from the normal [DMR p449].)
+- What are acquired anomalies? (Answer: Changes initiated after development of the tooth, from normal function and faulty habits [DMR p449].)
+- Name the five developmental groups in DMR. (Answer: Number, size, shape, eruption and structure [DMR p449].)
+- What are the two main groups in TOM? (Answer: Developmental and environmental tooth alteration [TOM p107].)
+- Two infections that disturb tooth formation? (Answer: Rubella and influenza [DMR p449].)
+- Hormonal causes? (Answer: Diabetes mellitus, hyperthyroidism, hypothyroidism and oral progestins [DMR p449].)
+- Nutritional causes? (Answer: Vitamin deficiency, protein deficiency and excess of vitamin A [DMR p449].)
+- Respiratory causes? (Answer: Hypoxia and carbon dioxide excess [DMR p449].)
+- Maternal causes? (Answer: Emotional disturbances, stress and uterine tumors [DMR p449].)
+- Embryonic defects that act as causes? (Answer: Abnormal ovum or semen and antigen antibody reactions [DMR p449].)
+- Name four structural anomalies. (Answer: Amelogenesis imperfecta, dentinogenesis imperfecta, dentin dysplasia and regional odontodysplasia [TOM p107].)
+- What is postdevelopmental tooth loss? (Answer: Attrition, abrasion, erosion and internal or external resorption [TOM p107].)
+- Where does each book place hypercementosis? (Answer: TOM under shape, DMR under acquired anomalies [TOM p107, DMR p449].)
+- Which acquired changes involve the pulp? (Answer: Secondary dentine, pulp stones and pulpal sclerosis [DMR p449].)
+
+
+---
+
+<a id='om_m06_microdontia_macrodontia'></a>
+## Microdontia and Macrodontia
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Microdontia: teeth smaller than normal, autosomal dominant with incomplete penetrance (TOM p107).
+- True generalized, relative generalized and localized or single tooth (TOM p107-108, DMR p454-455).
+- Peg-shaped lateral is a common localized microdontia (TOM p108).
+- Microdont molars lose cusps: lower five to four, upper four to three (TOM p108, DMR p455).
+- Macrodontia: pituitary gigantism, facial hemihypertrophy; crowding and impaction (TOM p108, DMR p454).
+
+> [!TIP]
+> **Clinical Pearl:** Before calling teeth small or large, look at the jaw. In the relative types the jaw is the odd one, not the teeth (TOM p107-108, DMR p454-455).
+
+> [!NOTE]
+> **Layman's Intuition — Chairs in a Room:**
+> Small chairs leave gaps, big chairs jam the door. If the chairs are normal, look at the size of the room.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the anomalies of size of teeth: types, causes, clinical and radiographic features and management.
+* **Short Notes (5 Marks each):** (a) Microdontia; (b) Macrodontia; (c) Peg-shaped lateral; (d) Relative microdontia and relative macrodontia.
+* **Brief Answers (2 Marks each):** (1) Define microdontia; (2) Synonyms of macrodontia; (3) Three conditions with true generalized microdontia; (4) Hemihypertrophy and the teeth; (5) Change of cusps in microdont molars.
+
+### Say It Word for Word
+* **Microdontia:** "It refers to teeth that are smaller than normal." *(TOM p107)*
+* **Macrodontia:** "These are the teeth which are larger than normal." *(TOM p108)*
+* **Peg-shaped lateral:** "One of the common forms of localized microdontia is peg-shaped lateral in which the mesial and distal sides converge or taper incisally, forming peg-shaped or cone-shaped crown" *(TOM p108)*
+
+
+#### 2. Types and Causes
+
+A positive correlation exists between **tooth size** (mesiodistal by buccolingual diameter) and **body height** *(DMR p454)*.
+
+### Types *(TOM p107-108, DMR p454-455)*
+
+| Type | Microdontia | Macrodontia (megadontia, megalodontia) |
+| :--- | :--- | :--- |
+| **True generalized** | All teeth smaller: pituitary dwarfism, Down's syndrome, congenital heart disease | All teeth larger: pituitary gigantism |
+| **Relative generalized** | Normal or slightly small teeth in jaws somewhat larger than normal; hereditary; spacing | Normal or slightly large teeth in a smaller jaw |
+| **Localized or single tooth** | Peg lateral, third molar, supernumerary teeth; TOM links it with congenital heart disease, Down's syndrome and progeria | One or more large teeth in a normal dentition |
+
+* **DMR adds for macrodontia:** **localized true macrodontia** in hemihypertrophy of the face, and **macrodontia of a single tooth** with a **hemangioma** *(DMR p454)*.
+* **Inheritance of microdontia:** usually autosomal dominant with incomplete penetrance *(TOM p107)*.
+
+### Causes of Macrodontia *(TOM p108)*
+* **Facial hemihypertrophy:** half of the teeth, in a unilateral distribution, are affected.
+* **Gigantism:** generalized overgrowth of the body.
+* **Genetic** components.
+
+
+#### 3. Clinical Features
+
+### Microdontia *(TOM p108, DMR p455)*
+* **Site:** maxillary lateral incisors and third molars most often. Supernumerary teeth are frequently small. *(The TOM summary box says maxillary laterals and canines.)*
+* It **rarely involves the entire dentition**; usually a single tooth or a group *(DMR p455)*.
+* **Peg-shaped lateral:** mesial and distal sides taper incisally into a cone.
+* **Molars:** mandibular molar goes from **five to four** cusps, maxillary molar from **four to three**.
+
+### Macrodontia *(TOM p108, DMR p454)*
+* Large teeth, apparent on examination. Rarely the entire dentition.
+* **Crowding and malocclusion.**
+* **Impaction**, as space is less.
+
+
+#### 4. Radiographic Features and Differential Diagnosis
+
+### Radiographic Features
+* **Microdontia:** the film shows the size of both erupted and unerupted teeth *(TOM p108)*. The shape may be normal but is more often malformed *(DMR p455)*.
+* **Macrodontia:** increased size of erupted and unerupted teeth, crowding, impaction of other teeth; shape usually normal, sometimes mildly distorted *(DMR p454)*.
+
+### Differential Diagnosis
+* **Macrodontia versus fusion:** in fusion there is a **missing tooth** *(DMR p454)*.
+* **Macrodontia versus gemination:** all teeth may be present, but there is evidence of a **division or cleft** of the crown or root *(DMR p454)*.
+* **Microdontia:** number and distribution may suggest a syndrome, such as **congenital heart disease** or **progeria** *(DMR p455)*.
+
+**Diagnosis** is clinical, from the size of the tooth *(TOM p108)*.
+
+
+#### 5. Management
+
+* **Microdontia:** crown and bridge work for esthetics *(TOM p108)*; restorative or prosthetic treatment for a more normal appearance *(DMR p455)*.
+* **Macrodontia:** orthodontic treatment if necessary; extraction if impacted *(TOM p108)*. DMR: no treatment except orthodontics for malocclusion *(p454)*.
+
+**Must-draw:** Three jaws side by side: normal teeth, small teeth with spaces and a peg lateral, large teeth crowded. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Microdontia versus Macrodontia (TOM p107-108, DMR p454-455)
+
+| Feature | Microdontia | Macrodontia |
+| --- | --- | --- |
+| Size | Smaller than normal | Larger than normal |
+| True generalized cause | Pituitary dwarfism | Pituitary gigantism |
+| Relative type | Normal teeth, large jaw | Normal teeth, small jaw |
+| Effect | Spacing | Crowding, impaction |
+| Treatment | Crown and bridge | Orthodontics, extraction if impacted |
+
+
+##### True versus Relative Generalized (TOM p107-108)
+
+| Point | True | Relative |
+| --- | --- | --- |
+| Teeth | Abnormal size | Normal or nearly normal |
+| Jaw | Normal | Abnormal size |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three jaws side by side: normal teeth, small teeth with spaces and a peg lateral, large teeth crowded.
+
+
+### High-Yield Viva Voce Pearls
+- Define microdontia. (Answer: Teeth that are smaller than normal [TOM p107].)
+- How is microdontia inherited? (Answer: Autosomal dominant with incomplete penetrance [TOM p107].)
+- Conditions with true generalized microdontia? (Answer: Pituitary dwarfism, Down's syndrome and congenital heart disease [TOM p107].)
+- What is relative generalized microdontia? (Answer: Normal or slightly small teeth in jaws larger than normal [TOM p107].)
+- Which teeth are most often microdont? (Answer: Maxillary lateral incisors and third molars [TOM p108].)
+- What is a peg-shaped lateral? (Answer: A lateral incisor whose mesial and distal sides taper incisally to a cone [TOM p108].)
+- How do cusps change in microdont molars? (Answer: Lower molars go from five to four, upper from four to three [TOM p108, DMR p455].)
+- Synonyms of macrodontia? (Answer: Megadontia and megalodontia [TOM p108].)
+- Cause of true generalized macrodontia? (Answer: Pituitary gigantism [TOM p108, DMR p454].)
+- What does facial hemihypertrophy do to the teeth? (Answer: Half of the teeth, on one side, become large [TOM p108].)
+- Which lesion may go with macrodontia of a single tooth? (Answer: Hemangioma [DMR p454].)
+- Complications of macrodontia? (Answer: Crowding, malocclusion and impaction [TOM p108, DMR p454].)
+- How do you tell macrodontia from fusion? (Answer: In fusion a tooth is missing from the count [DMR p454].)
+- Which body measure goes with tooth size? (Answer: Body height [DMR p454].)
+- Management of a peg lateral? (Answer: Crown for esthetic rehabilitation [TOM p108].)
+
+
+---
+
+<a id='om_m06_gemination_fusion'></a>
+## Gemination, Twinning and Fusion
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Gemination: one germ tries to divide; bifid crown on a single root (TOM p108-109).
+- Fusion (synodontia): union of two germs at the level of dentin (TOM p109).
+- Count rule: gemination gives a normal count, fusion one tooth less (TOM p109, DMR p457).
+- Twinning: complete cleavage giving a mirror image extra tooth (TOM p109).
+- Both are more common in deciduous teeth (TOM p109, DMR p455, p457).
+
+> [!TIP]
+> **Clinical Pearl:** Count the big tooth as one. Full number: gemination. One short: fusion. The rule fails when a normal tooth fuses with a supernumerary (TOM p109, DMR p455, p457).
+
+> [!NOTE]
+> **Layman's Intuition — One Dough or Two:**
+> One dough ball pinched in the middle, or two balls pressed together. Count the balls left on the tray.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p147, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Describe gemination and fusion: etiology, clinical features, radiographic features, differential diagnosis and management.
+* **Short Notes (5 Marks each):** (a) Gemination (TB); (b) Fusion; (c) Twinning; (d) Differences between gemination and fusion.
+* **Brief Answers (2 Marks each):** (1) Define gemination; (2) Synonym of fusion; (3) At which tissue level does fusion occur; (4) Tooth count rule; (5) Which stage of growth is disturbed in gemination.
+
+### Say It Word for Word
+* **Gemination:** "It refers to the process whereby, single tooth germ invaginates resulting in incomplete formation of two teeth that may appear as bifid crown on single root." *(TOM p108)*
+* **Gemination (DMR):** "It is a rare anomaly where the tooth bud of a single tooth attempts to divide." *(DMR p456)*
+* **Twinning:** "It indicates cleavage of tooth germ, which results in formation of supernumerary teeth that are mirror image or near image of the tooth from which it have developed." *(TOM p109)*
+* **Fusion:** "It represents the embryonic union of normally separated tooth germs. It represents junction at the level of dentin between juxtaposed normal tooth germs." *(TOM p109)*
+* **Fusion (DMR):** "This results from the combining of adjacent tooth germs, before calcification." *(DMR p455)*
+
+
+#### 2. Etiology and Pathogenesis
+
+### Gemination
+* Occurs in the **proliferation stage** of the growth cycle of the tooth. Hereditary and familial tendency *(TOM p108)*.
+* May give an invagination of the crown with partial division or, rarely, complete division through crown and root *(DMR p456-457)*.
+* **Name:** DMR uses gemination and twinning as one heading *(p456)*; TOM keeps **twinning** for complete cleavage into an extra tooth *(p109)*.
+
+### Fusion *(TOM p109, DMR p455)*
+* **Genetic:** autosomal dominant with reduced penetrance.
+* **Physical:** force or pressure during development brings the germs into contact.
+* Two germs lie close, expand, touch and fuse to varying degrees. It is **total or partial** depending on the stage of odontogenesis and the proximity of the teeth.
+
+
+#### 3. Clinical Features
+
+### Gemination *(TOM p108-109, DMR p457)*
+* **Sex:** equal.
+* **Site:** deciduous mandibular incisors and permanent maxillary incisors. DMR: more common in primary teeth, incisor region.
+* **Crown:** bifid on a single root, wider than normal, with a **shallow groove** from the incisal edge to the cervical region.
+* **Number:** neither increased nor decreased.
+* Enamel or dentin may be **hypoplastic or hypocalcified**.
+* **Complications:** caries in hypoplastic areas and along the division, pulpal infection, malocclusion and periodontal disease.
+
+### Fusion *(TOM p109, DMR p455)*
+* **Sex:** 1:1. **Site:** anterior teeth; deciduous more than permanent.
+* May join a normal tooth and a supernumerary, such as a **mesiodens** or **distomolar**.
+* Tooth is **almost twice** the normal size, with or without a bifid crown; or a large crown with an incisocervical groove of varying depth.
+* Root canals may be **separate or fused**.
+* **Problems:** appearance, spacing, periodontal conditions and caries. Fewer teeth in the arch.
+* When deciduous teeth fuse, the permanent successor may be absent. If the **deciduous canine and lateral** fuse, the **permanent lateral** is missing *(DMR p455)*.
+
+
+#### 4. Radiographic Features and Differential Diagnosis
+
+### Gemination *(TOM p109, DMR p457)*
+* Cleft and invagination are outlined by **radiopaque enamel**, which makes them stand out.
+* **Pulp chamber:** single, enlarged, may be partly divided.
+* A geminated premolar (rare) may look like a **molar** with an enlarged crown and two roots.
+
+### Fusion *(TOM p109, DMR p456)*
+* The true nature and extent of the union are clearer on the film.
+* Unusual shape of the pulp chamber, root canal or crown.
+
+### Differential Diagnosis *(TOM p109, DMR p456-457)*
+* **Fusion:** two separate root canals, with one or two roots; a tooth is missing.
+* **Gemination:** enlarged, perhaps partly divided pulp chamber in a bifid crown; full complement of teeth.
+* **Macrodontia** is also considered in fusion.
+
+
+#### 5. Management
+
+### Gemination *(TOM p109, DMR p457)*
+1. **Reshape and restore** the crown after removing the affected structure.
+2. **Periodic disking** to reduce the mesiodistal width.
+3. Final **jacket crown** preparation.
+4. A deciduous tooth may be extracted. Otherwise keep under observation for complications.
+
+### Fusion *(TOM p109, DMR p456)*
+1. Study the morphology on a radiograph before **endodontic treatment**.
+2. Then reshape with a restoration that copies **two independent crowns**.
+3. **Extraction, separation outside the mouth and immediate replantation** is also possible.
+4. Deciduous teeth may be retained. Before extracting, **confirm the successor** on a film.
+
+**Must-draw:** Two rows: one germ splitting to a bifid crown on one root; two germs joining at dentin with two canals. Write the tooth count beside each. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Gemination versus Fusion (TOM p108-109, DMR p455-457)
+
+| Feature | Gemination | Fusion |
+| --- | --- | --- |
+| Origin | One germ divides | Two germs unite |
+| Tooth count | Normal | One less, unless a supernumerary is involved |
+| Root canal | Usually one | Separate or fused |
+| Pulp chamber | Single, enlarged | Unusual shape |
+| Size | Wide crown with groove | Almost twice normal |
+
+
+##### Gemination versus Twinning in TOM (TOM p108-109)
+
+| Point | Gemination | Twinning |
+| --- | --- | --- |
+| Division | Incomplete | Complete |
+| Result | Bifid crown on one root | Extra tooth, mirror image |
+| Tooth count | Normal | Increased |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two rows: one germ splitting to a bifid crown on one root; two germs joining at dentin with two canals. Write the tooth count beside each.
+
+
+### High-Yield Viva Voce Pearls
+- Define gemination. (Answer: A single tooth germ invaginates, giving incomplete formation of two teeth, seen as a bifid crown on a single root [TOM p108].)
+- At which stage does gemination occur? (Answer: Proliferation stage [TOM p108].)
+- Common sites of gemination? (Answer: Deciduous mandibular incisors and permanent maxillary incisors [TOM p108].)
+- Pulp chamber in gemination? (Answer: Single and enlarged, may be partly divided [TOM p109, DMR p457].)
+- What is twinning in TOM? (Answer: Cleavage of a germ into a supernumerary mirror image tooth [TOM p109].)
+- Synonym of fusion? (Answer: Synodontia [TOM p109, DMR p455].)
+- At which tissue level is fusion? (Answer: Dentin [TOM p109].)
+- When does fusion happen, in DMR? (Answer: Before calcification [DMR p455].)
+- How is fusion inherited? (Answer: Autosomal dominant with reduced penetrance [TOM p109].)
+- Tooth count in gemination and in fusion? (Answer: Normal in gemination, one less in fusion [TOM p109, DMR p457].)
+- When does the count rule fail? (Answer: When a normal tooth fuses with a supernumerary tooth [DMR p455].)
+- What happens if a deciduous canine and lateral fuse? (Answer: The permanent lateral incisor is missing [DMR p455].)
+- What may a geminated premolar look like? (Answer: A molar with a large crown and two roots [DMR p457].)
+- Why is caries common in these teeth? (Answer: Hypoplastic areas and division lines are susceptible [TOM p109].)
+- How is a fused tooth managed? (Answer: Endodontic treatment, then reshape as two crowns; or extract, separate and replant [TOM p109].)
+
+
+---
+
+<a id='om_m06_concrescence'></a>
+## Concrescence
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Roots of two or more teeth united by cementum below the cementoenamel junction (TOM p110).
+- Also called false gemination (TOM p110).
+- True: during development. Acquired: after development (TOM p110, DMR p456).
+- Maxillary second and third molars; often third molar with a supernumerary (TOM p110, DMR p456).
+- Films may not separate it from close or superimposed teeth (TOM p110, DMR p456).
+
+> [!TIP]
+> **Clinical Pearl:** Suspect it before extracting an upper molar whose roots seem to touch the next tooth; two teeth may come out together (inference from TOM p110-111, DMR p456).
+
+> [!NOTE]
+> **Layman's Intuition — Bricks Joined by Mortar:**
+> Two finished bricks stuck by mortar. Pull one and the other comes too.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Concrescence; (b) True and acquired concrescence.
+* **Brief Answers (2 Marks each):** (1) Define concrescence; (2) Synonym; (3) Commonest site; (4) Which tissue joins the teeth; (5) Why is it important before extraction.
+
+### Say It Word for Word
+* **Concrescence:** "It is a form of fusion that occurs after the root and other major parts involved in teeth are formed or when the roots of two or more teeth are united by cementum, below the cementoenamel junction" *(TOM p110)*
+* **Concrescence (DMR):** "It occurs when the roots of two or more teeth are united by cementum." *(DMR p456)*
+
+
+#### 2. Types and Etiology
+
+### Types *(TOM p110, DMR p456)*
+* **True concrescence:** the roots join **during** development.
+* **Acquired concrescence:** the roots join **after** development.
+
+### Etiology
+* **Developmental:** space restriction lets cementum extend between close roots *(TOM p110)*.
+* **Inflammatory:** root damage is repaired by cementum *(TOM p110)*.
+* **Trauma**, and overcrowding with resorption of interdental bone *(TOM p110)*.
+* **Distal inclination** of a molar crown brings cementum into contact *(TOM p110)*.
+* DMR: cause unknown; space restriction, local trauma, excessive occlusal force or local infection are suspected *(p456)*.
+
+
+#### 3. Clinical Features
+
+* **Sex:** 1:1. Primary or secondary teeth *(TOM p110, DMR p456)*.
+* **Site:** maxillary second and third molars *(TOM p110)*; maxillary molars, especially a third molar and a supernumerary *(DMR p456)*.
+* Usually **two teeth**, fused by cementum *(TOM p110)*.
+* Teeth may fail to erupt or erupt incompletely; malocclusion or impaction *(TOM p110)*.
+
+
+#### 4. Radiographic Features and Differential Diagnosis
+
+* The film shows the union and its extent *(TOM p110, DMR p456)*.
+* It cannot always separate concrescence from **teeth in close contact** or **superimposed** teeth. Take **additional projections at different angles** *(DMR p456)*.
+* **Fusion:** if the roots are joined it is hard to say whether by cementum or dentin *(TOM p110, DMR p456)*.
+
+
+#### 5. Management
+
+* It matters only when **extraction** is planned *(DMR p456)*.
+* Be careful during extraction, endodontic and periodontal treatment, as it is easily misread on the film *(TOM p110-111)*.
+
+**Must-draw:** Second and third maxillary molars with separate crowns, roots joined by a band of cementum. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Fusion versus Concrescence (TOM p109-110, DMR p455-456)
+
+| Feature | Fusion | Concrescence |
+| --- | --- | --- |
+| Tissue joined | Dentin | Cementum |
+| Time | Before calcification | After the roots form |
+| Crowns | Often joined or large | Separate |
+| Site | Anterior teeth | Maxillary molars |
+
+
+##### True versus Acquired Concrescence (TOM p110, DMR p456)
+
+| Point | True | Acquired |
+| --- | --- | --- |
+| Time | During development | After development |
+| Likely cause | Lack of space | Trauma, infection, repair |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Second and third maxillary molars with separate crowns, roots joined by a band of cementum.
+
+
+### High-Yield Viva Voce Pearls
+- Define concrescence. (Answer: Union of the roots of two or more teeth by cementum below the cementoenamel junction [TOM p110].)
+- Synonym of concrescence? (Answer: False gemination [TOM p110].)
+- What is true concrescence? (Answer: Roots joined during development [TOM p110, DMR p456].)
+- What is acquired concrescence? (Answer: Roots joined after development [TOM p110, DMR p456].)
+- Commonest site? (Answer: Maxillary second and third molars [TOM p110].)
+- Which pair does DMR stress? (Answer: A third molar and a supernumerary [DMR p456].)
+- Sex ratio? (Answer: 1:1 [TOM p110].)
+- Four suspected causes in DMR? (Answer: Space restriction, local trauma, excessive occlusal force and local infection [DMR p456].)
+- How does tilting of a molar cause it? (Answer: Distal inclination brings the cementum of two teeth into contact [TOM p110].)
+- Why is one film not enough? (Answer: Close contact and superimposition look the same [TOM p110, DMR p456].)
+- What extra films help? (Answer: Projections at different angles [DMR p456].)
+- How does it differ from fusion? (Answer: Union by cementum, not dentin [TOM p110, DMR p456].)
+- When is it clinically important? (Answer: When extraction is contemplated [DMR p456].)
+- How does it affect eruption? (Answer: Teeth may fail to erupt or erupt incompletely [TOM p110].)
+
+
+---
+
+<a id='om_m06_accessory_cusps'></a>
+## Talon's Cusp, Cusp of Carabelli, Bolk Cusp and Shovel-Shaped Incisors
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Talon's cusp: hyperplasia of the cingulum of an incisor, T-shaped (TOM p111, DMR p461).
+- Linked with Rubinstein-Taybi and Sturge-Weber syndromes (TOM p111).
+- The developmental groove beside it decays easily (TOM p111, DMR p461).
+- Carabelli: mesiopalatal cusp of upper molars; protostylid is the lower counterpart (TOM p111).
+- Bolk cusp: buccal surface of the mesiobuccal cusp (TOM p116).
+
+> [!TIP]
+> **Clinical Pearl:** A talon cusp on a film can pass for an unerupted supernumerary. Shift the tube and see whether it moves with the incisor (TOM p111, DMR p461).
+
+> [!NOTE]
+> **Layman's Intuition — Handle on a Spoon:**
+> An extra handle at the back of the spoon: it catches food where it joins and knocks against the plate.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe talon's cusp: definition, pathogenesis, clinical and radiographic features, differential diagnosis and management.
+* **Short Notes (5 Marks each):** (a) Talon's cusp; (b) Cusp of Carabelli; (c) Shovel-shaped incisor; (d) Paramolar tubercle.
+* **Brief Answers (2 Marks each):** (1) Syndromes with talon's cusp; (2) What is a protostylid; (3) Composition of a talon cusp; (4) Why a talon cusp decays; (5) Which lobe forms the talon cusp.
+
+### Say It Word for Word
+* **Talon's cusp:** "It projects lingually from cingulum area of maxillary and mandibular teeth or it is an anomalous hyperplasia of cingulum on the lingual surface of maxillary and mandibular incisors, resulting in the formation of supernumerary cusp." *(TOM p111)*
+* **Talons cusp (DMR):** "It is an anomalous hyperplasia of the cingulum of a maxillary or mandibular incisor." *(DMR p461)*
+* **Cusp of Carabelli:** "It is an accessory lingual cusp located on the mesiopalatal cusp of maxillary second deciduous molars and 1st, 2nd and 3rd permanent molars" *(TOM p111)*
+* **Shovel-shaped incisor:** "The shovel shape is manifested by the prominence of the mesial and distal marginal ridges which enclose a central fossa on the lingual surface of incisor teeth." *(TOM p115)*
+
+
+#### 2. Pathogenesis and Structure
+
+* **Focal proliferation** of tissue during development, or **exuberant development of the fourth lobe** (cingulum) *(TOM p111)*.
+* **Composition:** normal enamel and dentin; a pulp horn **may or may not** be present *(TOM p111, DMR p461)*.
+
+
+#### 3. Clinical Features of Talon's Cusp
+
+* **Sex and dentition:** either sex, both dentitions; a rare anomaly *(TOM p111, DMR p461)*.
+* **Site:** maxillary lateral or central incisor most often *(TOM p111)*.
+* **Appearance:** like an **eagle's talon**; **T-shaped** from the incisal edge, the top of the T being the incisal edge *(TOM p111, DMR p461)*.
+* **Size:** from a prominent cingulum to a cusp reaching the incisal edge *(DMR p461)*.
+* Blends smoothly with the tooth, except for a **deep developmental groove** *(TOM p111, DMR p461)*.
+* **Problems:** esthetics, caries, occlusal interference *(TOM p111)*.
+* **Syndromes:** Rubinstein-Taybi and Sturge-Weber *(TOM p111)*.
+
+
+#### 4. Radiographic Features and Differential Diagnosis
+
+* Superimposed on the incisor, with a **smooth outline** and a layer of normal enamel *(TOM p111, DMR p461)*.
+* Visible **before eruption**, when it may simulate a supernumerary tooth *(DMR p461)*.
+* The film **may not reveal a pulp horn** *(DMR p461)*.
+* **Supernumerary tooth:** separate it by the **tube shift**, parallax or buccal object technique *(TOM p111, DMR p461)*.
+
+
+#### 5. Management of Talon's Cusp
+
+1. **Prophylactic restoration** or sealing of the groove to avoid early caries *(TOM p111)*.
+2. **Periodic grinding** keeps the pulp vital. Coat the exposed dentin with a desensitizing agent such as **fluoride varnish** *(TOM p111)*.
+3. **Removal of the cusp followed by endodontic therapy**; pulpectomy can be done *(TOM p111)*.
+4. Resin crown, and in some cases extraction *(TOM p111)*.
+5. DMR: treat a large cusp for malocclusion or esthetics; endodontic treatment if the groove decays *(p461)*.
+
+
+#### 6. Other Accessory Cusps and Crown Shapes
+
+| Anomaly | What it is | Points |
+| :--- | :--- | :--- |
+| **Cusp of Carabelli** | Accessory lingual cusp on the mesiopalatal cusp of maxillary second deciduous molars and permanent first, second and third molars | Unilateral or bilateral; size varies widely *(TOM p111)* |
+| **Protostylid** | Similar accessory cusp, occasionally on a mandibular permanent or deciduous molar | *(TOM p111)* |
+| **Paramolar tubercle (Bolk cusp)** | Nodular elevation | Most often on the buccal surface of the mesiobuccal cusp, permanent and primary molars *(TOM p116)* |
+| **Shovel-shaped incisor** | Prominent mesial and distal marginal ridges around a central lingual fossa | More in maxillary teeth; often a short root *(TOM p115)* |
+
+**Must-draw:** Palatal view of an incisor with a T-shaped cusp and groove, beside an upper molar with a cusp of Carabelli. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Talon Cusp versus Dens Evaginatus (TOM p111, p114-115)
+
+| Feature | Talon's cusp | Dens evaginatus |
+| --- | --- | --- |
+| Teeth | Incisors | Premolars, molars |
+| Surface | Lingual, from the cingulum | Occlusal, between the cusps |
+| Shape | T-shaped | Tubercle or globule |
+| Danger | Caries in the groove | Wear or fracture exposes the pulp |
+
+
+##### Accessory Molar Cusps (TOM p111, p116)
+
+| Cusp | Jaw | Surface |
+| --- | --- | --- |
+| Carabelli | Maxilla | Mesiopalatal cusp |
+| Protostylid | Mandible | Accessory cusp of molars |
+| Bolk | Molars | Buccal surface of the mesiobuccal cusp |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Palatal view of an incisor with a T-shaped cusp and groove, beside an upper molar with a cusp of Carabelli.
+
+
+### High-Yield Viva Voce Pearls
+- Define talon's cusp. (Answer: Anomalous hyperplasia of the cingulum of an incisor forming a supernumerary cusp [TOM p111, DMR p461].)
+- Which lobe is overdeveloped? (Answer: The fourth lobe, the cingulum [TOM p111].)
+- Commonest tooth? (Answer: Maxillary lateral or central incisor [TOM p111].)
+- What shape is it? (Answer: T-shaped, like an eagle's talon [TOM p111].)
+- What forms the top of the T? (Answer: The incisal edge [DMR p461].)
+- Associated syndromes? (Answer: Rubinstein-Taybi and Sturge-Weber [TOM p111].)
+- What tissues does it contain? (Answer: Normal enamel and dentin, with or without a pulp horn [TOM p111, DMR p461].)
+- What may it mimic before eruption? (Answer: A supernumerary tooth [DMR p461].)
+- How do you separate the two? (Answer: Tube shift or buccal object technique [TOM p111, DMR p461].)
+- Why restore the groove early? (Answer: It is caries prone [TOM p111, DMR p461].)
+- Why grind the cusp in stages? (Answer: To maintain the vitality of the tooth [TOM p111].)
+- What is put on ground dentin? (Answer: A desensitizing agent such as fluoride varnish [TOM p111].)
+- Where is the cusp of Carabelli? (Answer: On the mesiopalatal cusp of maxillary molars [TOM p111].)
+- What is a protostylid? (Answer: An accessory cusp on a mandibular molar [TOM p111].)
+- What is a Bolk cusp? (Answer: A paramolar tubercle on the buccal surface of the mesiobuccal cusp [TOM p116].)
+- Describe a shovel-shaped incisor. (Answer: Prominent marginal ridges enclosing a central lingual fossa [TOM p115].)
+
+
+---
+
+<a id='om_m06_dilaceration'></a>
+## Dilaceration
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- A sharp bend or curve in the root or crown (TOM p111, DMR p458).
+- Mechanical trauma to the calcified part of a partly formed tooth (TOM p111, DMR p458).
+- Site: maxillary incisors in TOM (p112), permanent maxillary molars in DMR (p458).
+- Bend toward the film or tube: round opacity with a dark center, the bull's eye (DMR p458).
+- Makes extraction and root canal treatment difficult (TOM p113, DMR p459).
+
+> [!TIP]
+> **Clinical Pearl:** A bull's eye at the apex is a root bent straight at you, not a lesion. The ligament space forms the halo around it (TOM p112, DMR p458-459).
+
+> [!NOTE]
+> **Layman's Intuition — Bent Candle:**
+> Knock a candle while it is still being poured and the rest sets at an angle.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe dilaceration: etiology, clinical features, radiographic features, differential diagnosis and management.
+* **Short Notes (5 Marks each):** (a) Dilaceration; (b) Bull's eye appearance.
+* **Brief Answers (2 Marks each):** (1) Define dilaceration; (2) Cause; (3) What casts the dark center of the bull's eye; (4) Three differential diagnoses; (5) Problem at extraction.
+
+### Say It Word for Word
+* **Dilaceration:** "It refers to angulations or sharp bends or curve in the roots and crowns of the teeth." *(TOM p111)*
+* **Dilaceration (DMR):** "It is a disturbance in tooth formation that produces a sharp bend or curve in the tooth." *(DMR p458)*
+
+
+#### 2. Etiology
+
+* **Trauma:** a blow displaces the calcified portion of a partly formed tooth. The part formed afterwards grows in a different direction *(TOM p111, DMR p458)*.
+* **Developmental defect** in some cases *(TOM p111)*.
+
+
+#### 3. Clinical Features
+
+* **Sex:** equal *(TOM p112)*.
+* **Site:** maxillary incisors *(TOM p112)*; permanent maxillary molars *(DMR p458)*. Both kept.
+* The bend is anywhere: cervical, midway along the root or at the apex *(TOM p112)*.
+* A sharp angle may stop the tooth from erupting *(TOM p112, DMR p458)*.
+* **Crown** dilaceration is seen in the mouth; **root** dilaceration is not *(DMR p458)*.
+
+
+#### 4. Radiographic Features
+
+* **Mesial or distal bend:** clearly seen *(TOM p112, DMR p458)*.
+* **Buccal or lingual bend:** the ray runs along the bent part. It appears at the apical end as a **round opaque area with a dark center** (apical foramen and root canal): the **bull's eye appearance** *(TOM p112, DMR p458)*.
+* The ligament space around it is a **radiolucent halo**, and this part is **more opaque** than the rest of the root *(DMR p458-459)*.
+* In the maxilla the geometry of projection may hide the bend *(DMR p459)*.
+* Faulty resorption of the deciduous tooth may delay eruption of the permanent one *(TOM p112)*.
+
+
+#### 5. Differential Diagnosis and Management
+
+### Differential Diagnosis
+* **Fused roots:** two different root canals are found *(TOM p112)*.
+* **Condensing osteitis:** the tooth is non-vital *(TOM p113)*.
+* **Dense bone island** *(DMR p459)*.
+* Take radiographs from **different angles** *(DMR p459)*.
+
+### Management *(TOM p113, DMR p459)*
+* Restore a dilacerated crown for esthetics and function, and to prevent caries and periodontal disease.
+* Expect a **difficult extraction** or root canal treatment.
+
+**Must-draw:** Left: root bent distally. Right: root bent toward the viewer, drawn as a bull's eye with a dark center and a halo. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Direction of the Bend and the Film (TOM p112, DMR p458)
+
+| Bend | What the film shows |
+| --- | --- |
+| Mesial or distal | The curve itself |
+| Buccal or lingual | Bull's eye with a radiolucent halo |
+
+
+##### Dilaceration versus Look-alikes (TOM p112-113, DMR p459)
+
+| Lesion | Clue |
+| --- | --- |
+| Fused roots | Two root canals |
+| Condensing osteitis | Non-vital tooth |
+| Dense bone island | Separates from the root when the angle is changed (extra) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Left: root bent distally. Right: root bent toward the viewer, drawn as a bull's eye with a dark center and a halo.
+
+
+### High-Yield Viva Voce Pearls
+- Define dilaceration. (Answer: Angulation, sharp bend or curve in the root or crown of a tooth [TOM p111].)
+- Main cause? (Answer: Mechanical trauma to the calcified portion of a partly formed tooth [TOM p111, DMR p458].)
+- Commonest site in TOM? (Answer: Maxillary incisors [TOM p112].)
+- Commonest site in DMR? (Answer: Permanent maxillary molars [DMR p458].)
+- Where along the tooth can the bend be? (Answer: Cervical part, midroot or apex [TOM p112].)
+- Which dilaceration is seen in the mouth? (Answer: Crown dilaceration [DMR p458].)
+- What is the bull's eye appearance? (Answer: A round opacity with a dark center, from a root bent buccally or lingually [DMR p458].)
+- What makes the dark center? (Answer: Apical foramen and root canal [DMR p458].)
+- What makes the halo? (Answer: Periodontal ligament space [TOM p112, DMR p458-459].)
+- Why is the bent segment more opaque? (Answer: The ray passes along its length [DMR p458-459].)
+- How do fused roots differ? (Answer: Two different root canals are seen [TOM p112].)
+- How does condensing osteitis differ? (Answer: The tooth is non-vital [TOM p113].)
+- How is the diagnosis confirmed? (Answer: Films from different angles [DMR p459].)
+- Clinical importance? (Answer: Difficult extraction and root canal treatment [TOM p113, DMR p459].)
+
+
+---
+
+<a id='om_m06_dens_invaginatus'></a>
+## Dens in Dente (Dens Invaginatus)
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Infolding of the outer tooth surface into its interior before calcification (TOM p113).
+- Synonyms: dens invaginatus, dilated composite odontome, gestant odontome (TOM p113).
+- Maxillary lateral incisor, then central; often bilateral (TOM p113, DMR p460).
+- Coronal type is lined by enamel, radicular type by cementum (TOM p113, DMR p459).
+- Radicular type: inverted open umbrella (TOM p114).
+
+> [!TIP]
+> **Clinical Pearl:** A deep pit on an upper lateral with a dead pulp and no caries: fine canals run from the pit to the pulp (DMR p460).
+
+> [!NOTE]
+> **Layman's Intuition — Sock Pushed In:**
+> Push a finger into the toe of a sock and the outside goes inside. Dirt in that pocket is hard to wash out.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p147, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Describe dens in dente: etiopathogenesis, classification, clinical features, radiographic features and management.
+* **Short Notes (5 Marks each):** (a) Dens in dente (TB); (b) Radicular dens invaginatus; (c) Theories of dens invaginatus.
+* **Brief Answers (2 Marks each):** (1) Synonyms of dens in dente; (2) Oehlers' types; (3) Inverted open umbrella; (4) Lining of the two types; (5) Dilated odontome.
+
+### Say It Word for Word
+* **Dens in dente:** "Infolding of the outer surface of the tooth into its interior surface occurs. It is a developmental variation which is thought to arise as a result of an invagination in the surface of crown before calcification." *(TOM p113)*
+* **Coronal dens invaginatus:** "It is anomalous infolding of enamel organ into dental papilla. It results in the folding of hard tissue within the tooth, characterized by enamel lining the fold and covering the dentin peripheral to it" *(TOM p113)*
+* **Radicular dens invaginatus:** "It is a result of invagination of Hertwig's epithelial root sheath, resulting in accentuation of normal longitudinal root grooves. It is lined by cementum." *(TOM p113)*
+
+
+#### 2. Etiopathogenesis
+
+*(TOM p113)*
+
+| Theory | Author | Idea |
+| :--- | :--- | :--- |
+| **Focal growth retardation** | Kronfeld | Part of the enamel organ stays behind while the rest grows around it |
+| **Active proliferation** | Swanson and McCarthy | Inner epithelium proliferates apically into the dental papilla, as a sort of adenoma |
+| **Continued differentiation** | Rabinowitch | Some cells of the inner enamel epithelium go on differentiating |
+| **Increased pressure** | Study | Vessels are squeezed at the narrowing entrance; venous pressure and transudation expand the invagination |
+| **Local causes** | | Infection or trauma of the deciduous predecessor, pressure on the growing tooth |
+
+
+#### 3. Classification
+
+### First: by Site *(TOM p113, DMR p459)*
+* **Coronal:** enamel organ folds into the dental papilla; fold lined by **enamel**.
+* **Radicular:** Hertwig's root sheath folds in; lined by **cementum**. The sheath may bud off a sac, leaving a circumscribed cementum defect.
+* **Dilated odontome:** the most extreme form *(DMR p459)*.
+
+### Second: Oehlers (Printed Ohler) *(TOM p113)*
+* **Type I:** limited to the crown.
+* **Type II:** extends to the cementoenamel junction.
+* **Type III:** extends beyond the cementoenamel junction; common in the second premolar, into the periapical tissue or the periodontal ligament.
+
+### Third: Aguilo et al *(TOM p113)*
+
+| Type | Crown | Root |
+| :--- | :--- | :--- |
+| **I** | Large, bifid, incisal notch, bifid pulp chamber | Single |
+| **II** | Large, no groove | Large, single wide canal |
+| **III** | Two fused crowns, vertical groove, separate chambers | Single, conical |
+| **IV** | Two fused crowns, vertical groove | Two fused roots; cervical parts joined along the pulp chamber |
+
+*This third scheme describes double teeth (gemination and fusion), although the book prints it here. Kept as printed and marked doubtful.*
+
+
+#### 4. Clinical Features
+
+### Coronal *(TOM p113, DMR p460)*
+* Children and adolescents; more in **females**.
+* **Site:** permanent maxillary lateral, then central. TOM next lists the lower incisor or cuspid; DMR next lists premolars and canine, seldom posterior teeth. Frequently **bilateral**.
+* Cingulum may be greatly magnified, up to the incisal edge; labial face bulbous; crown conical or irregular.
+* **Mild:** deep pit in the cingulum. **Moderate:** enamel pocket with dentin around it; food packs in, causing caries and pulp infection. **Severe:** invagination nearly to the apex.
+* **Fine canals** join the invagination and the pulp, so pulp disease can occur **without caries** *(DMR p460)*.
+
+### Radicular *(TOM p113-114)*
+* Rare, usually **unilateral**. Mandibular first premolar, upper lateral incisor, second molar.
+* Crown small, short and conical with a tiny orifice at its summit; prominent lingual marginal ridge.
+* Cavity separated from the pulp chamber by a thin wall and opens to the mouth by a narrow constriction.
+
+
+#### 5. Radiographic Features
+
+### Coronal *(TOM p114, DMR p460)*
+* Seen on the film even **before eruption**.
+* Infolded enamel is **more radiopaque** than the surrounding tooth; small and superficial to large and deep.
+* An additional cavity may be separate from the pulp chamber or join it.
+* Extensive type: malformed crown, wide apical foramen.
+* **Dilated odontome:** circular or oval tooth with a **radiolucent interior**.
+
+### Radicular *(TOM p114, DMR p460)*
+* Poorly defined, slightly radiolucent structure running lengthwise in the root.
+* **Inverted open umbrella:** saucer-shaped root expansion with a short nipple-like crown as the handle. The expanded part is up to **2 cm** across.
+* Wide apical foramen; always an area of **rarefying osteitis** at the apex.
+
+
+#### 6. Diagnosis and Management
+
+* **Diagnosis:** the infolding is seen clinically and on the film. It is so characteristic that confusion is unlikely *(TOM p114, DMR p460)*.
+
+### Management *(TOM p114, DMR p460)*
+1. **Early identification** and **fissure sealant** in deep pits, with periodic review. Prophylaxis can give the tooth a normal life span.
+2. **Root canal treatment** for pulp necrosis. If the root end is open: **apexification with calcium hydroxide**.
+3. **Surgery** when endodontics fails or the anatomy prevents it; intentional replantation with retrograde surgery is also proposed.
+4. **Extraction.**
+
+**Must-draw:** Oehlers' types I, II and III in a lateral incisor, with the inverted umbrella of the radicular type alongside. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Coronal versus Radicular Type (TOM p113-114)
+
+| Feature | Coronal | Radicular |
+| --- | --- | --- |
+| Origin | Enamel organ | Hertwig's root sheath |
+| Lining | Enamel | Cementum |
+| Side | Often bilateral | Usually unilateral |
+| Site | Maxillary lateral incisor | Mandibular first premolar |
+| Film | Dense infolded enamel | Inverted open umbrella |
+
+
+##### Dens Invaginatus versus Dens Evaginatus (TOM p113-115)
+
+| Feature | Invaginatus | Evaginatus |
+| --- | --- | --- |
+| Direction | Folding in | Folding out |
+| Teeth | Upper incisors | Premolars |
+| Sign | Deep pit | Tubercle |
+| Pulp at risk from | Pit and fine canals | Wear or fracture of the tubercle |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Oehlers' types I, II and III in a lateral incisor, with the inverted umbrella of the radicular type alongside.
+
+
+### High-Yield Viva Voce Pearls
+- Synonyms of dens in dente? (Answer: Dens invaginatus, dilated composite odontome and gestant odontome [TOM p113].)
+- When does the invagination form? (Answer: Before calcification [TOM p113].)
+- Kronfeld's theory? (Answer: Focal growth retardation of part of the enamel organ [TOM p113].)
+- Swanson and McCarthy's theory? (Answer: Active proliferation of the inner epithelium into the papilla [TOM p113].)
+- Rabinowitch's theory? (Answer: Continued differentiation of some inner enamel epithelium cells [TOM p113].)
+- Oehlers type I, II and III? (Answer: Limited to the crown, up to the CEJ, and beyond the CEJ [TOM p113].)
+- Commonest tooth? (Answer: Permanent maxillary lateral incisor [TOM p113, DMR p460].)
+- What lines each type? (Answer: Enamel in coronal, cementum in radicular [TOM p113, DMR p459].)
+- Why may the pulp die without caries? (Answer: Fine canals run from the invagination to the pulp [DMR p460].)
+- What is the inverted open umbrella? (Answer: Radicular type: expanded saucer-like root with a short conical crown [TOM p114].)
+- How wide can the expanded root be? (Answer: As much as 2 cm [TOM p114].)
+- What is a dilated odontome? (Answer: The most extreme form, round or oval with a radiolucent interior [DMR p459-460].)
+- Why is the infolding easy to see? (Answer: Its enamel is more radiopaque than the tooth around it [TOM p114, DMR p460].)
+- First line of prevention? (Answer: Fissure sealant with periodic review [TOM p114].)
+- Treatment of a necrotic tooth with an open apex? (Answer: Apexification with calcium hydroxide [TOM p114].)
+
+
+---
+
+<a id='om_m06_dens_evaginatus'></a>
+## Dens Evaginatus
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Accessory cusp or enamel globule on the occlusal surface of a premolar (TOM p114).
+- Leong's premolar, evaginated odontome, occlusal enamel pearl (TOM p114, DMR p460).
+- Persons of Mongoloid ancestry, as the book puts it (TOM p115).
+- Dentin core with a slender pulp horn (DMR p460).
+- Wear or fracture exposes the pulp (TOM p115, DMR p460).
+
+> [!TIP]
+> **Clinical Pearl:** A caries-free premolar with a periapical lesion and a small worn facet with a black pit in the center: the tubercle has gone, the pulp horn went with it (DMR p460).
+
+> [!NOTE]
+> **Layman's Intuition — Tent Pole:**
+> The pole holds up a small peak in the cloth. Cut the peak and the pole, the pulp horn, is exposed.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Dens evaginatus; (b) Leong's premolar.
+* **Brief Answers (2 Marks each):** (1) Define dens evaginatus; (2) Synonyms; (3) Why does the pulp die; (4) Appearance after wear; (5) Tuberculated appearance.
+
+### Say It Word for Word
+* **Dens evaginatus:** "Dens evaginatus is a developmental condition that appears clinically as an accessory cusp or globules of enamel on occlusal surface between buccal and lingual cusps of premolar." *(TOM p114)*
+* **Dens evaginatus (DMR):** "This is the result of an outfolding of the enamel organ, which results in an enamel covered tubercle, usually in or near the middle of the occlusal surface of a premolar or occasionally a molar." *(DMR p460)*
+
+
+#### 2. Pathogenesis
+
+* Proliferation and evagination of an area of **inner enamel epithelium** and the odontogenic mesenchyme beneath it into the dental organ, early in development *(TOM p114)*.
+
+
+#### 3. Clinical Features
+
+* **Site:** premolars and molars, unilateral or bilateral *(TOM p115)*; more often **bilateral in the mandible**, canine rarely *(DMR p460)*.
+* **Race:** Mongoloid ancestry *(TOM p115)*.
+* **Appearance:** tubercle or **polyp** in the central groove or on the lingual ridge of the buccal cusp *(TOM p115, DMR p460)*.
+* **Composition:** enamel, dentin and cementum *(TOM p115)*; dentin core with a very slender pulp horn *(DMR p460)*.
+* **After wear:** small circular facet with a **small black pit** in the center *(DMR p460)*.
+* **Effects:** incomplete eruption, displacement, pulp exposure and infection after wear or fracture *(TOM p115)*. Rarely a microscopic communication infects the pulp *(DMR p460)*.
+
+
+#### 4. Radiographic Features and Diagnosis
+
+* **Dentin core covered by opaque enamel**; fine pulp horns may be seen *(TOM p115, DMR p460)*.
+* **Tuberculated appearance** of the occlusal surface *(TOM p115)*.
+* After exposure: **open apical foramen and periapical radiolucency** *(DMR p460)*.
+* The look is characteristic unless the tubercle has worn down to the occlusal surface *(DMR p460)*.
+
+
+#### 5. Management
+
+1. If it interferes with occlusion, **remove the tubercle** under aseptic conditions, then **indirect pulp capping with calcium hydroxide** or fluoride *(TOM p115, DMR p460)*.
+2. **Composite reinforcement** protects the cusp from fracture *(TOM p115)*.
+3. If the pulp is exposed: **root canal therapy** *(TOM p115)*.
+
+**Must-draw:** Section of a premolar with a central tubercle: enamel cap, dentin core and slender pulp horn; beside it the worn facet with a black pit. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Tubercle Intact versus Worn (TOM p115, DMR p460)
+
+| Point | Intact | Worn or fractured |
+| --- | --- | --- |
+| Mouth | Polyp-like tubercle | Circular facet with a black pit |
+| Film | Dentin core under enamel | Open apex, periapical radiolucency |
+| Treatment | Grind, cap, reinforce | Root canal therapy |
+
+
+##### TOM versus DMR (TOM p115, DMR p460)
+
+| Point | TOM | DMR |
+| --- | --- | --- |
+| Distribution | Unilateral or bilateral | More often bilateral in the mandible |
+| Origin | Evagination of inner enamel epithelium | Outfolding of the enamel organ |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Section of a premolar with a central tubercle: enamel cap, dentin core and slender pulp horn; beside it the worn facet with a black pit.
+
+
+### High-Yield Viva Voce Pearls
+- Define dens evaginatus. (Answer: An accessory cusp or globule of enamel on the occlusal surface between the cusps of a premolar [TOM p114].)
+- Synonyms? (Answer: Leong's premolar, evaginated odontome and occlusal enamel pearl [TOM p114, DMR p460].)
+- Which cells evaginate? (Answer: Inner enamel epithelium with the mesenchyme below [TOM p114].)
+- Which race is mentioned? (Answer: Persons of Mongoloid ancestry [TOM p115].)
+- Which teeth are affected? (Answer: Premolars, sometimes molars, rarely canines [TOM p115, DMR p460].)
+- Which jaw in DMR? (Answer: Mandible, usually bilateral [DMR p460].)
+- What is inside the tubercle? (Answer: Dentin core and a slender pulp horn [DMR p460].)
+- What does a worn tubercle look like? (Answer: A small circular facet with a small black pit [DMR p460].)
+- What is the tuberculated appearance? (Answer: The look of the occlusal surface on the film [TOM p115].)
+- Film sign of pulp exposure? (Answer: Open apical foramen with periapical radiolucency [DMR p460].)
+- What follows grinding? (Answer: Indirect pulp capping with calcium hydroxide, or fluoride [TOM p115].)
+- Why reinforce with composite? (Answer: To protect the cusp from fracture [TOM p115].)
+- Treatment after pulp exposure? (Answer: Root canal therapy [TOM p115].)
+
+
+---
+
+<a id='om_m06_taurodontism'></a>
+## Taurodontism
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Body of the tooth enlarged at the expense of the roots (TOM p115).
+- Described in 1913 by Sir Arthur Keith; bull tooth (TOM p115).
+- Hertwig's root sheath fails to invaginate at the proper level (TOM p115).
+- Hypo-, meso- and hypertaurodont (TOM p115).
+- Down's, Klinefelter and tricho-dento-osseous syndromes (TOM p115, DMR p458).
+
+> [!TIP]
+> **Clinical Pearl:** The crown looks normal in the mouth. This is a radiographic diagnosis: a tall rectangular pulp chamber with the furcation far down (TOM p115, DMR p457).
+
+> [!NOTE]
+> **Layman's Intuition — Tall Hall, Short Legs:**
+> A table with a very deep drawer and tiny legs: from above it looks like any other table.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Taurodontism; (b) Classification of taurodontism.
+* **Brief Answers (2 Marks each):** (1) Meaning of taurodont; (2) Who described it; (3) Four associated syndromes; (4) Cause; (5) How a developing molar differs.
+
+### Say It Word for Word
+* **Taurodontism:** "In this, body of tooth is enlarged at the expense of root." *(TOM p115)*
+* **Taurodontism (DMR):** "These teeth have a longitudinally enlarged pulp chamber. The crown is of normal shape and size, but the body is enlarged and the roots are short." *(DMR p457)*
+
+
+#### 2. Etiology and Classification
+
+### Etiology *(TOM p115)*
+* **Hereditary** trait.
+* **Developmental:** failure of **Hertwig's epithelial root sheath** to invaginate at the proper horizontal level.
+* **Mutation:** odontoblastic deficiency while root dentin forms.
+
+### Classification *(TOM p115)*
+
+| Type | Degree | Pulpal floor |
+| :--- | :--- | :--- |
+| **Hypotaurodont** | Mild | Slightly displaced apically |
+| **Mesotaurodont** | Moderate | About the middle of the root |
+| **Hypertaurodont** | Severe | At the apex |
+
+The name joins *tauro* (bull) and *dont* (tooth); the teeth resemble those of cud-chewing animals.
+
+
+#### 3. Clinical Features
+
+* Young people; no sex predilection *(TOM p115)*.
+* Primary or permanent dentition. **Molars**, less in premolars. Single or multiple, unilateral or bilateral, any combination of quadrants *(TOM p115, DMR p457)*.
+* TOM calls the tooth rectangular, without the taper toward the root *(p115)*. DMR: the features lie below the alveolar margin and are **not recognizable clinically** *(p457)*.
+* **Associated conditions:** epidermolysis bullosa, otodental dysplasia, dyskeratosis congenita *(TOM p115)*.
+* **Syndromes:** Klinefelter, Rapp-Hodgkin, Down's (trisomy 21), tricho-dento-osseous *(TOM p115, DMR p458)*.
+
+
+#### 4. Radiographic Features and Differential Diagnosis
+
+* **Pulp chamber:** very large, **rectangular**, with greater apico-occlusal height; **no constriction at the cervix** *(TOM p115)*.
+* **Roots and canals** very short; crown normal *(TOM p115, DMR p458)*.
+* **Increased distance from the cementoenamel junction to the furcation** *(TOM p115, DMR p457)*.
+* **Developing molar:** wide apical foramina, incomplete roots and dental papilla *(TOM p115, DMR p458)*.
+
+
+#### 5. Management
+
+* No treatment is needed *(TOM p116, DMR p458)*.
+* Take care when planning an **extraction** *(DMR p458)*.
+
+**Must-draw:** Four molars in a row: normal, hypo-, meso- and hypertaurodont, with the pulpal floor marked in each. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Taurodont versus Developing Molar (TOM p115, DMR p457-458)
+
+| Feature | Taurodont | Developing molar |
+| --- | --- | --- |
+| Roots | Short but complete | Incomplete |
+| Apical foramen | Closed | Wide |
+| Pulp chamber | Tall, rectangular | Large, as roots are still forming |
+
+
+##### Three Degrees of Taurodontism (TOM p115)
+
+| Type | Pulpal floor |
+| --- | --- |
+| Hypo | Slightly low |
+| Meso | Middle of the root |
+| Hyper | At the apex |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four molars in a row: normal, hypo-, meso- and hypertaurodont, with the pulpal floor marked in each.
+
+
+### High-Yield Viva Voce Pearls
+- Who described taurodontism and when? (Answer: Sir Arthur Keith in 1913 [TOM p115].)
+- What does the name mean? (Answer: Bull tooth [TOM p115].)
+- Basic fault? (Answer: Hertwig's root sheath does not invaginate at the proper horizontal level [TOM p115].)
+- Classify taurodontism. (Answer: Hypotaurodont, mesotaurodont and hypertaurodont [TOM p115].)
+- Where is the pulpal floor in hypertaurodont? (Answer: At the apex [TOM p115].)
+- Which teeth are affected? (Answer: Molars mostly, less in premolars [TOM p115, DMR p457].)
+- Name four syndromes. (Answer: Klinefelter, Rapp-Hodgkin, Down's and tricho-dento-osseous [TOM p115].)
+- Name three associated conditions. (Answer: Epidermolysis bullosa, otodental dysplasia and dyskeratosis congenita [TOM p115].)
+- Shape of the pulp chamber? (Answer: Rectangular, without cervical constriction [TOM p115, DMR p457].)
+- Which distance is increased? (Answer: Cementoenamel junction to furcation [TOM p115, DMR p457].)
+- Why is it missed in the mouth? (Answer: The body and roots lie below the alveolar margin [DMR p457].)
+- How does a developing molar differ? (Answer: Wide apical foramina and incomplete roots [TOM p115, DMR p458].)
+- Treatment? (Answer: None [TOM p116, DMR p458].)
+
+
+---
+
+<a id='om_m06_roots_enamel_pearl'></a>
+## Supernumerary Roots and Enamel Pearl
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Extra roots: third molars, also mandibular canines (TOM p116, DMR p461-462).
+- An unseen root breaks at extraction or keeps infection going after root canal treatment (TOM p116, DMR p462).
+- Enamel pearl: button of enamel on the root, at the furcation (TOM p116).
+- Size 1 or 2 mm in TOM (p116), 1.3 mm in DMR (p462); about 3 percent of people (DMR p463).
+- Cervical enamel extension may lead to a buccal bifurcation cyst (TOM p116).
+
+> [!TIP]
+> **Clinical Pearl:** Change the vertical angle: a pulp stone stays in the chamber, an enamel pearl moves away from it (TOM p117, DMR p463).
+
+> [!NOTE]
+> **Layman's Intuition — Hidden Third Leg:**
+> Lift a stool that has a hidden leg nailed to the floor and that leg snaps.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Enamel pearl; (b) Supernumerary roots; (c) Cervical enamel extension.
+* **Brief Answers (2 Marks each):** (1) Synonyms of enamel pearl; (2) Origin of enamel pearl; (3) Two differential diagnoses of enamel pearl; (4) How to detect an extra root; (5) Importance of an extra root.
+
+### Say It Word for Word
+* **Supernumerary roots:** "Teeth that are normally single-rooted exhibit two roots." *(TOM p116)*
+* **Enamel pearl:** "Pearls or droplets are described as small buttons or nodules of enamel, usually about 1 mm or 2 mm in diameter, that form on the root, or at bifurcation or trifurcation of multirooted teeth." *(TOM p116)*
+* **Enamel pearl (DMR):** "Is a small globule of enamel 1.3 mm in diameter which occurs on the roots of molars." *(DMR p462)*
+
+
+#### 2. Supernumerary Roots
+
+### Clinical Features *(TOM p116, DMR p461-462)*
+* Maxillary and mandibular molars, particularly **third molars**. DMR: any tooth; **mandibular canines** often have two roots.
+* Slender outgrowths at the center of the furcation *(TOM p116)*.
+
+### Radiographic Features
+* Mesial and distal apices are seen side by side *(TOM p116)*.
+* **Labial and lingual** apices superimpose as a **bulbous root** that mimics hypercementosis *(TOM p116)*.
+* **Clue:** the pulp canal seems to end short of a blunt, square apex, and **two fine channels** run on from it. This proves two apices and excludes hypercementosis *(TOM p116)*.
+* Confirm with the **parallax (buccal object)** technique *(DMR p462)*.
+
+### Management
+* The extra root may **break off during extraction** or cause **endodontic failure** if unrecognized *(TOM p116)*; a root left behind or not filled leads to **persistent infection** *(DMR p462)*.
+
+
+#### 3. Enamel Pearl: Origin and Clinical Features
+
+* **Synonyms:** enameloma, ectopic enamel, enamel drop, droplet or nodule *(TOM p116, DMR p462)*.
+* **Origin:** local activity of **Hertwig's epithelium** before it becomes the rests of Malassez *(TOM p116)*, before it loses its enamel-forming potential *(DMR p462)*. Many authors take it as a **hamartoma** *(DMR p462, figure legend)*.
+* **Prevalence:** about **3 percent** *(DMR p463)*.
+* **Site:** trifurcation of maxillary molars (mesial or distal aspect), then bifurcation of mandibular molars (buccal or lingual aspect) *(TOM p116)*; usually third molars *(DMR p463)*. Just apical to the cementoenamel junction *(DMR p463)*.
+* **Content:** core of dentin, rarely a pulp horn *(TOM p116, DMR p463)*.
+* Symptom-free, but may cause a **periodontal pocket** *(DMR p463)*.
+
+### Cervical Enamel Extension *(TOM p116)*
+Enamel on the buccal root surface over the bifurcation. It causes local loss of attachment with furcation involvement, and may lead to a **buccal bifurcation cyst**.
+
+
+#### 4. Enamel Pearl: Radiographic Features, Differential Diagnosis and Management
+
+* **Smooth, round, well defined opacity** as dense as enamel *(TOM p116, DMR p463)*. The dentin core gives a small **radiolucent shadow in the center** *(DMR p463)*.
+
+### Differential Diagnosis *(TOM p117, DMR p463)*
+
+| Look-alike | How to separate |
+| :--- | :--- |
+| **Calculus** | Verified clinically |
+| **Pulp stone** | Increased vertical angulation moves the pearl away from the pulp chamber |
+| **Superimposed roots at the furcation** | Repeat at a slightly different horizontal angle |
+
+### Management
+* Maintain oral hygiene; remove the mass only if it causes periodontal problems *(TOM p117, DMR p463)*. Treat the pulp horn if present, and remember the pearl before an extraction *(DMR p463)*.
+
+**Must-draw:** Maxillary molar with an enamel pearl at the furcation, and a lower molar with a slender third root. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Enamel Pearl versus Pulp Stone (TOM p117, DMR p463, p480)
+
+| Feature | Enamel pearl | Pulp stone |
+| --- | --- | --- |
+| Place | On the root, at the furcation | In the pulp chamber or canal |
+| Density | As enamel, small lucent center | Radiopaque |
+| Change of vertical angle | Moves away from the chamber | Stays in the chamber |
+
+
+##### Superimposed Extra Root versus Hypercementosis (TOM p116)
+
+| Feature | Two roots superimposed | Hypercementosis |
+| --- | --- | --- |
+| Apex | Blunt, square | Bulbous, rounded |
+| Canal | Two fine channels from its end | Single canal |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Maxillary molar with an enamel pearl at the furcation, and a lower molar with a slender third root.
+
+
+### High-Yield Viva Voce Pearls
+- Which teeth commonly have extra roots? (Answer: Molars, especially third molars [TOM p116].)
+- Which single-rooted tooth often has two roots? (Answer: Mandibular canine [DMR p461].)
+- When does an extra root look bulbous? (Answer: When labial and lingual roots are superimposed [TOM p116].)
+- Which sign proves two apices? (Answer: Two fine channels from the blunt end of the canal [TOM p116].)
+- Which technique confirms an extra root? (Answer: Parallax or buccal object technique [DMR p462].)
+- Synonyms of enamel pearl? (Answer: Enameloma, ectopic enamel, enamel drop and enamel nodule [TOM p116, DMR p462].)
+- Origin of an enamel pearl? (Answer: Hertwig's epithelial root sheath [TOM p116, DMR p462].)
+- How common is it? (Answer: About 3 percent of the population [DMR p463].)
+- Commonest site? (Answer: Trifurcation of maxillary molars [TOM p116].)
+- Aspect in maxillary and mandibular molars? (Answer: Mesial or distal in upper, buccal or lingual in lower [TOM p116, DMR p463].)
+- Why is there a lucent spot in the center? (Answer: It is the dentin core [DMR p463].)
+- How do you rule out a pulp stone? (Answer: Change the vertical angulation; the pearl moves away from the chamber [DMR p463].)
+- What can a cervical enamel extension cause? (Answer: Furcation involvement and buccal bifurcation cyst [TOM p116].)
+- When is a pearl removed? (Answer: Only if it causes periodontal problems [TOM p117, DMR p463].)
+
+
+---
+
+<a id='om_m06_globodontia'></a>
+## Globodontia (Otodental Syndrome)
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Bulbous fused posterior teeth without cusps or grooves (TOM p117).
+- Triad: globodontia, high frequency hearing loss, eye coloboma (TOM p117).
+- Autosomal dominant, with sporadic cases (TOM p117).
+- Canines and molars, both dentitions (TOM p117).
+- Film: globular dense crown, short roots, taurodontism (TOM p117).
+
+> [!TIP]
+> **Clinical Pearl:** Clover-leaf molars in a child call for a hearing test and an eye examination (inference from TOM p117).
+
+> [!NOTE]
+> **Layman's Intuition — Molar Like a Balloon:**
+> Draw a face on a balloon and blow it up: all the lines disappear.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Globodontia; (b) Otodental syndrome.
+* **Brief Answers (2 Marks each):** (1) Define globodontia; (2) Synonyms of otodental syndrome; (3) Type of hearing loss; (4) Eye signs; (5) Inheritance.
+
+### Say It Word for Word
+* **Globodontia:** "The term globodontia refers to the enlarged bulbous fused malformed posterior teeth with almost no discernible cusps or grooves." *(TOM p117)*
+
+
+#### 2. Definition and Inheritance
+
+* **Synonyms:** otodental syndrome, otodental dysplasia, familial otodentodysplasia *(TOM p117)*.
+* The syndrome joins the dental picture of globodontia with **sensorineural high frequency hearing loss** and **eye coloboma** *(TOM p117)*.
+* **Autosomal dominant**, although sporadic cases are reported *(TOM p117)*.
+
+
+#### 3. Clinical Features
+
+*(TOM p117)*
+
+| Part | Finding |
+| :--- | :--- |
+| **Teeth** | Canines and molars of both dentitions; round, globular or **clover leaf** crowns; the relation of cusps to the major groove is lost |
+| **Age** | Onset in the fourth decade, but can be seen in early childhood |
+| **Gingiva** | Inflamed and enlarged around erupting teeth |
+| **Eruption** | Marked delay in both dentitions; primary teeth may be shed late |
+| **Decay** | Prone to caries |
+| **Occlusion** | Posterior bilateral cross-bite, anterior open bite |
+| **Hearing** | Sensorineural, high frequency, progressive, bilateral loss |
+| **Eye** | Iris transillumination defects to severe chorioretinal coloboma; microcornea, microphthalmos, lens opacity, lens coloboma |
+| **Skin** | Several small, deeply pigmented nevi on face and scalp |
+| **Ears** | Protuberant; ear abscesses in some |
+| **Stature** | Constitutional short stature |
+
+
+#### 4. Radiographic Features and Management
+
+* Globular tooth with **increased radiopacity**; **short roots** with **taurodontism** *(TOM p117)*.
+* **Diagnosis** is clinical, from the globular crown *(TOM p117)*.
+* **Management:** regular follow-up, scheduled extractions and finally orthodontic treatment *(TOM p117)*.
+
+**Must-draw:** Clover-leaf molar from above, a globular molar with short roots in section, and small sketches of ear and eye. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Globodontia versus Fusion (TOM p109, p117)
+
+| Feature | Globodontia | Fusion |
+| --- | --- | --- |
+| Teeth | Canines and molars | Anterior teeth |
+| Crown | Globular, no cusps | Large, with or without a groove |
+| General signs | Hearing loss, coloboma | None |
+
+
+##### Three Parts of Otodental Syndrome (TOM p117)
+
+| Part | Finding |
+| --- | --- |
+| Teeth | Globodontia |
+| Ear | High frequency sensorineural loss |
+| Eye | Coloboma |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Clover-leaf molar from above, a globular molar with short roots in section, and small sketches of ear and eye.
+
+
+### High-Yield Viva Voce Pearls
+- Define globodontia. (Answer: Enlarged bulbous fused malformed posterior teeth with almost no cusps or grooves [TOM p117].)
+- Synonyms of the syndrome? (Answer: Otodental dysplasia and familial otodentodysplasia [TOM p117].)
+- Inheritance? (Answer: Autosomal dominant; sporadic cases occur [TOM p117].)
+- Which teeth are affected? (Answer: Canines and molars [TOM p117].)
+- Shape of the crown? (Answer: Globular or clover leaf [TOM p117].)
+- Type of hearing loss? (Answer: Sensorineural, high frequency, progressive and bilateral [TOM p117].)
+- Main eye defect? (Answer: Coloboma [TOM p117].)
+- Other eye signs? (Answer: Microcornea, microphthalmos and lens opacity [TOM p117].)
+- Effect on eruption? (Answer: Marked delay; primary teeth are shed late [TOM p117].)
+- Which malocclusions? (Answer: Posterior bilateral cross-bite and anterior open bite [TOM p117].)
+- Skin finding? (Answer: Small deeply pigmented nevi on face and scalp [TOM p117].)
+- Radiographic picture? (Answer: Globular dense crown, short roots and taurodontism [TOM p117].)
+- Management? (Answer: Follow-up, scheduled extraction, then orthodontics [TOM p117].)
+
+
+---
+
+<a id='om_m06_hypercementosis'></a>
+## Hypercementosis and Cementicles
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Excess cementum on the root; cementum hyperplasia, exostosis of root (TOM p118).
+- Loss of antagonist, inflammation, repair, Paget's disease, hyperpituitarism (TOM p118, DMR p480-481).
+- Premolars, bilateral and symmetrical; teeth are vital (TOM p118).
+- Lamina dura and ligament space surround the extra cementum (TOM p118, DMR p481).
+- The bulbous root makes extraction difficult (TOM p118, DMR p481).
+
+> [!TIP]
+> **Clinical Pearl:** Trace the ligament space. If it runs outside the opaque mass, the mass belongs to the root (DMR p481). In an elderly man, think of Paget's disease (DMR p481).
+
+> [!NOTE]
+> **Layman's Intuition — Club in the Sand:**
+> A stick slides out of sand. A club, thick at the bottom, does not.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p147, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Describe hypercementosis: types, etiology, clinical and radiographic features, differential diagnosis and management.
+* **Short Notes (5 Marks each):** (a) Hypercementosis (TB); (b) Cementicles; (c) Causes of generalized hypercementosis.
+* **Brief Answers (2 Marks each):** (1) Define hypercementosis; (2) Why not at the inflamed apex; (3) Cemental spikes; (4) Ligament space in hypercementosis; (5) Types of cementicles.
+
+### Say It Word for Word
+* **Hypercementosis:** "It is characterized by deposition of excessive amount of cementum on the root surface." *(TOM p118)*
+* **Hypercementosis (DMR):** "It is the excessive deposition of cementum on the tooth roots." *(DMR p480)*
+* **Cementicles:** "These are small, spherical particles of cementum that may lie free in the periodontal ligament adjacent to the cementum surface." *(DMR p481)*
+
+
+#### 2. Types and Etiology
+
+### Types *(TOM p118)*
+* **Localized:** single tooth; a reaction to inflammation, usually periapical osteitis, or to loss of the antagonist.
+* **Generalized:** many or all teeth, with increasing age; also in diseases such as **Paget's disease**.
+
+### Etiology *(TOM p118, DMR p480-481)*
+
+| Cause | How |
+| :--- | :--- |
+| **Loss of antagonist** | The tooth elongates; the periodontium keeps the ligament at its normal width |
+| **Inflammation** | Not at the inflamed apex, where cementoblasts are lost, but some distance above it, where they are stimulated |
+| **Trauma repair** | Occlusal trauma causes mild resorption, repaired by cementum; fractured roots are joined and covered |
+| **Hyperocclusion, fracture, supraeruption** | DMR list |
+| **Paget's disease** | Excess cementum and loss of lamina dura |
+| **Others** | Hyperpituitarism (gigantism, acromegaly), calcinosis, thyroid goiter, vitamin A deficiency, cleidocranial dysostosis, rheumatic fever |
+
+
+#### 3. Clinical Features
+
+* **Adults** *(TOM p118)*. **Premolars**, often bilateral and symmetrical; permanent more than deciduous; one or more roots.
+* No change in sensitivity; teeth are **vital and not tender to percussion** unless the periapex is infected *(TOM p118)*. DMR: no signs or symptoms *(p481)*. *(A DMR figure legend, p482, says it most frequently involves nonvital teeth. Both kept.)*
+* **Difficult extraction.** Severe cases **fuse adjacent teeth** *(TOM p118)*.
+* Roots thicker, with rounded apices *(TOM p118)*.
+* **Cemental spikes:** small outgrowths in excessive occlusal trauma, from cementum laid down in groups of ligament fibers *(TOM p118)*.
+
+
+#### 4. Radiographic Features and Differential Diagnosis
+
+* **Thick, blunt root with a rounded, bulbous apex** *(TOM p118, DMR p481)*.
+* Uneven deposit gives a **localized protuberance** *(TOM p118, DMR p481)*.
+* Outline smooth, sometimes irregular; cementum is **slightly more radiolucent than dentin** *(DMR p481)*.
+* **Lamina dura and normal ligament space follow the new outline** *(TOM p118, DMR p481)*.
+
+### Differential Diagnosis *(TOM p118, DMR p481)*
+* **Enostosis, mature cemental dysplasia:** the ligament space does not surround them.
+* **Multirooted or dilacerated root:** take films from different angles.
+* **Fused root:** lacks the lower density of cementum.
+
+
+#### 5. Management
+
+* Treat the primary cause. Usually **no treatment** *(TOM p118, DMR p481)*.
+* Diagnose it **before extraction**; surgical extraction is often needed to avoid fracture of bone or harm to the next tooth *(TOM p118)*.
+
+
+#### 6. Cementicles
+
+*(DMR p481)*
+* **Free, attached (sessile) or embedded** in relation to the root surface.
+* No signs or symptoms.
+* **Film:** opacities along the root surface. Size is printed as **0.2 to 0.3 inches**; this looks like a misprint for millimeters. Kept as printed and marked doubtful.
+
+**Must-draw:** Premolar with a club-shaped root; ligament space and lamina dura drawn outside the added cementum. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Localized versus Generalized (TOM p118)
+
+| Point | Localized | Generalized |
+| --- | --- | --- |
+| Teeth | One | Many or all |
+| Cause | Periapical inflammation, lost antagonist | Age, Paget's disease |
+
+
+##### Hypercementosis versus Mature Cemental Dysplasia (DMR p481)
+
+| Point | Hypercementosis | Mature cemental dysplasia |
+| --- | --- | --- |
+| Ligament space | Around the mass | Not around the mass |
+| Relation | Part of the root | In bone near the root |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Premolar with a club-shaped root; ligament space and lamina dura drawn outside the added cementum.
+
+
+### High-Yield Viva Voce Pearls
+- Define hypercementosis. (Answer: Deposition of excessive cementum on the root surface [TOM p118].)
+- Synonyms? (Answer: Cementum hyperplasia and exostosis of root [TOM p118].)
+- Which bone disease causes it? (Answer: Paget's disease, osteitis deformans [TOM p118, DMR p481].)
+- Which endocrine disorder causes it? (Answer: Hyperpituitarism [TOM p118, DMR p481].)
+- Why does a lost antagonist cause it? (Answer: The tooth elongates and the periodontium keeps the ligament width normal [TOM p118].)
+- Why is there none at the inflamed apex? (Answer: The cementoblasts there are lost [TOM p118].)
+- Which teeth are affected? (Answer: Premolars, bilateral and symmetrical [TOM p118].)
+- Is the tooth vital? (Answer: Yes, and not tender to percussion [TOM p118].)
+- What are cemental spikes? (Answer: Small outgrowths of cementum from excessive occlusal trauma [TOM p118].)
+- How does the root look on a film? (Answer: Thick and blunt with a bulbous apex [TOM p118, DMR p481].)
+- Density compared with dentin? (Answer: Slightly more radiolucent [DMR p481].)
+- Main differentiating sign? (Answer: Periodontal ligament space around the mass [DMR p481].)
+- Importance before extraction? (Answer: Surgical extraction may be needed [TOM p118].)
+- What are cementicles? (Answer: Small spherical particles of cementum in the periodontal ligament [DMR p481].)
+- Types of cementicles? (Answer: Free, attached or sessile, and embedded [DMR p481].)
+
+
+---
+
+<a id='om_m06_missing_teeth'></a>
+## Missing Teeth: Anodontia, Hypodontia, Oligodontia
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Hypodontia: one or a few missing. Oligodontia: six or more. Anodontia: all (TOM p118-119, DMR p452).
+- True, false (extracted) and pseudo (unerupted) (TOM p118-119).
+- Third molar, second premolar, maxillary lateral incisor (TOM p119, DMR p453).
+- 3 to 10 percent of people, third molars excluded (DMR p452).
+- Ectodermal dysplasia is the classic syndrome (TOM p119, DMR p453).
+
+> [!TIP]
+> **Clinical Pearl:** A tooth is developmentally missing only when it is absent in the mouth and on the film, with no history of extraction (DMR p452).
+
+> [!NOTE]
+> **Layman's Intuition — Empty Seats:**
+> Empty seat: never booked, already left, or stuck outside the door. True, false and pseudo.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Classify and describe congenital absence of teeth: etiology, clinical features, radiographic features and management.
+* **Short Notes (5 Marks each):** (a) Anodontia; (b) Oligodontia; (c) Hypodontia; (d) Pseudoanodontia.
+* **Brief Answers (2 Marks each):** (1) Define oligodontia; (2) Commonest missing teeth; (3) Three syndromes with missing teeth; (4) False anodontia; (5) When is a tooth called developmentally missing.
+
+### Say It Word for Word
+* **Anodontia:** "It is complete lack of tooth development" *(TOM p118)*
+* **Hypodontia:** "It is lack of development of one or more teeth" *(TOM p118)*
+* **Oligodontia:** "it is lack of development of six or more teeth" *(TOM p119)*
+* **Developmentally missing tooth:** "A tooth may be considered to be developmentally missing when it cannot be discerned clinically or radiographically and no history exists of its extraction." *(DMR p452)*
+
+
+#### 2. Classification
+
+*(TOM p118-119, DMR p452)*
+
+| Type | Meaning |
+| :--- | :--- |
+| **True** | Congenital absence: anodontia (all), hypodontia (one or more), oligodontia (six or more) |
+| **False** | Teeth lost by extraction |
+| **Pseudo** | Multiple unerupted teeth in the jaw |
+
+* DMR: hypodontia is **one or few** teeth, oligodontia **numerous** teeth, anodontia **all** teeth *(p452)*.
+
+
+#### 3. Etiology
+
+* **Genetic syndromes:** hereditary ectodermal dysplasia, cleidocranial dysplasia, craniofacial dysostosis, Book syndrome, Coffin-Lowry syndrome, otodental dysplasia *(TOM p119)*.
+* **Evolutionary trend** toward fewer teeth *(TOM p119)*.
+* **X-ray radiation** harming the tooth bud *(TOM p119)*.
+* Faulty formation of the **dental lamina** (orofaciodigital syndrome), failure of the germ to develop, lack of space *(DMR p452)*.
+
+
+#### 4. Clinical and Radiographic Features
+
+### Clinical Features
+* **Sex and race:** more in women and in Mongoloids than whites *(TOM p119)*; more in Asians and native Americans *(DMR p452)*.
+* **Prevalence:** **3 to 10 percent** in the permanent dentition, third molars excluded *(DMR p452)*. Rare in deciduous teeth, where the maxillary incisor is affected *(DMR p452)*.
+* **Order of missing teeth:** third molar, second premolar, maxillary lateral, mandibular central incisor *(DMR p453)*. TOM lists third molar, maxillary lateral incisor and second premolar *(p119)*.
+* Unilateral or bilateral.
+* **With it:** microdontia, reduced alveolar development, increased freeway space, retained primary teeth *(TOM p119)*.
+
+### Radiographic Features *(DMR p453)*
+* **Identify and count** the teeth present.
+* Do not decide too early: eruption may be delayed by years, especially the **mandibular second premolar**. Some teeth show development a year after the tooth on the other side.
+
+### Differential Diagnosis
+* **Ectodermal dysplasia:** absence of at least **two ectodermal structures** (sweat glands, hair, skin, nails, teeth), with conical and small teeth *(DMR p453)*.
+
+
+#### 5. Management
+
+* **Orthodontic treatment**, as malocclusion is common; mild cases may need only this *(TOM p119, DMR p453)*.
+* **Fixed prosthesis and resin bonded bridges** *(TOM p119)*.
+* Severe cases: restorative, **implant** and prosthetic procedures. Remember the psychological distress *(DMR p453)*.
+
+**Must-draw:** Three arches with outlined gaps: hypodontia, oligodontia and anodontia, and a fourth with teeth buried in bone for pseudoanodontia. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three Degrees of Missing Teeth (TOM p118-119, DMR p452)
+
+| Term | TOM | DMR |
+| --- | --- | --- |
+| Hypodontia | One or more | One or few |
+| Oligodontia | Six or more | Numerous |
+| Anodontia | All | All |
+
+
+##### True, False and Pseudo (TOM p118-119)
+
+| Type | Tooth in the jaw | History |
+| --- | --- | --- |
+| True | None | No extraction |
+| False | None | Extracted |
+| Pseudo | Present, unerupted | No extraction |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three arches with outlined gaps: hypodontia, oligodontia and anodontia, and a fourth with teeth buried in bone for pseudoanodontia.
+
+
+### High-Yield Viva Voce Pearls
+- Define anodontia. (Answer: Complete lack of tooth development [TOM p118].)
+- Define oligodontia. (Answer: Lack of development of six or more teeth [TOM p119].)
+- Define hypodontia. (Answer: Lack of development of one or more teeth [TOM p118].)
+- What is false anodontia? (Answer: Absence because the teeth were extracted [TOM p119].)
+- What is pseudoanodontia? (Answer: Multiple unerupted teeth in the jaw [TOM p119].)
+- Commonest missing tooth? (Answer: Third molar [TOM p119, DMR p453].)
+- Which tooth comes next in DMR? (Answer: Second premolar, then maxillary lateral incisor [DMR p453].)
+- Prevalence without third molars? (Answer: 3 to 10 percent [DMR p452].)
+- Which deciduous tooth may be missing? (Answer: Maxillary incisor [DMR p452].)
+- Which races have it more? (Answer: Mongoloid, Asian and native American [TOM p119, DMR p452].)
+- Four associated findings? (Answer: Microdontia, reduced alveolar development, increased freeway space and retained primary teeth [TOM p119].)
+- How does radiation cause it? (Answer: It harms the developing tooth bud [TOM p119].)
+- Which tooth is known for late development? (Answer: Mandibular second premolar [DMR p453].)
+- Name two rare syndromes in the TOM list. (Answer: Book syndrome and Coffin-Lowry syndrome [TOM p119].)
+- Management? (Answer: Orthodontics, fixed or resin bonded bridges, implants in severe cases [TOM p119, DMR p453].)
+
+
+---
+
+<a id='om_m06_ectodermal_dysplasia'></a>
+## Hereditary Ectodermal Dysplasia
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- X-linked recessive, with partial or complete absence of teeth (DMR p453).
+- Males more affected (DMR p454).
+- Hypotrichosis, hypohidrosis or anhidrosis, saddle nose (DMR p454).
+- Truncated or cone-shaped teeth (DMR p454).
+- Heat intolerance, as sweat glands are absent (DMR p454).
+
+> [!TIP]
+> **Clinical Pearl:** A boy with sparse blond hair, a dry skin and pointed incisors who cannot bear hot weather. Patients look like siblings (DMR p454).
+
+> [!NOTE]
+> **Layman's Intuition — Car Without a Radiator:**
+> Without sweat glands the body overheats like an engine without its radiator.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Hereditary ectodermal dysplasia; (b) Oral findings in ectodermal dysplasia.
+* **Brief Answers (2 Marks each):** (1) Inheritance; (2) Triad; (3) Why hyperpyrexia occurs; (4) Shape of teeth; (5) Management.
+
+### Say It Word for Word
+* **Ectodermal dysplasia:** "It is an X-linked, recessive inherited disorder, associated with partial or complete absence of teeth." *(DMR p453)*
+
+
+#### 2. Definition
+
+* Hereditary **hypohidrotic (anhidrotic)** ectodermal dysplasia: X-linked recessive *(DMR p453)*.
+* At least **two ectodermally derived structures** are absent: sweat glands, hair, skin, nails, teeth *(DMR p453)*.
+* TOM names it first among syndromes with missing teeth *(p119)* and as a cause of impaction *(p132)*.
+
+
+#### 3. Clinical Features
+
+*(DMR p454)*
+
+| Part | Finding |
+| :--- | :--- |
+| **Sex** | Males more |
+| **Hair** | Fine, scanty and blond on scalp and eyebrows |
+| **Skin** | Dry and scaly, no sweat glands; no perspiration, hyperpyrexia, intolerance to warmth |
+| **Face** | Saddle nose, marked supraorbital and frontal bossing, protuberant lips; patients resemble siblings |
+| **Teeth** | Oligodontia or partial absence; truncated or cone shaped, both dentitions |
+| **Alveolus** | Not developed where teeth are absent, so vertical dimension is reduced |
+| **Palate** | High arch; clefts are common |
+| **Salivary glands** | Sometimes hypoplastic: xerostomia, dry cracked lips, angular cheilitis |
+
+
+#### 4. Radiographic Features and Management
+
+* The film confirms **missing and present teeth** *(DMR p454)*. Incisors are tapering and pointed *(DMR p453, figure legend)*.
+* **Management:** prosthetic rehabilitation with supplementary **mouth wetting agents** *(DMR p454)*.
+
+**Must-draw:** Face with scanty hair, frontal bossing and saddle nose; beside it an arch with a few conical teeth. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Ectodermal Dysplasia versus Isolated Oligodontia (DMR p452-454)
+
+| Feature | Ectodermal dysplasia | Isolated oligodontia |
+| --- | --- | --- |
+| Hair and sweat glands | Reduced or absent | Normal (extra) |
+| Tooth shape | Conical, small | Often normal (extra) |
+| Sex | Males more | Not specific |
+
+
+##### Cause and Effect (DMR p454)
+
+| Missing structure | Result |
+| --- | --- |
+| Sweat glands | Hyperpyrexia |
+| Teeth | Low vertical dimension, protuberant lips |
+| Salivary glands | Dry mouth, angular cheilitis |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Face with scanty hair, frontal bossing and saddle nose; beside it an arch with a few conical teeth.
+
+
+### High-Yield Viva Voce Pearls
+- Inheritance of hypohidrotic ectodermal dysplasia? (Answer: X-linked recessive [DMR p453].)
+- Which sex is more affected? (Answer: Males [DMR p454].)
+- Three main features? (Answer: Hypotrichosis, hypohidrosis or anhidrosis, and saddle nose [DMR p454].)
+- How many ectodermal structures must be absent? (Answer: At least two [DMR p453].)
+- Name the ectodermal structures. (Answer: Sweat glands, hair, skin, nails and teeth [DMR p453].)
+- Why do patients get high fever? (Answer: They cannot perspire [DMR p454].)
+- Shape of the teeth? (Answer: Truncated or cone shaped [DMR p454].)
+- Why is the vertical dimension low? (Answer: The alveolar process does not develop without teeth [DMR p454].)
+- Describe the forehead. (Answer: Pronounced supraorbital and frontal bossing [DMR p454].)
+- Describe the hair. (Answer: Fine, scanty and blond [DMR p454].)
+- Palatal findings? (Answer: High arch and often a cleft [DMR p454].)
+- Why angular cheilitis? (Answer: Hypoplastic salivary glands cause xerostomia and dry lips [DMR p454].)
+- Management? (Answer: Prosthetic rehabilitation with mouth wetting agents [DMR p454].)
+
+
+---
+
+<a id='om_m06_supernumerary'></a>
+## Supernumerary Teeth
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Teeth in excess of 20 deciduous or 32 permanent; hyperdontia (TOM p119).
+- Prevalence 0.1 to 3.6 percent (TOM p120) or 1 to 4 percent (DMR p450).
+- Male to female 2:1; permanent dentition more (TOM p120).
+- Mesiodens, distomolar, paramolar, peridens (TOM p120).
+- Multiple extra teeth: cleidocranial dysplasia, Gardner's syndrome (TOM p121, DMR p452).
+
+> [!TIP]
+> **Clinical Pearl:** An upper central incisor that has not erupted while its partner has: take a film and look for a mesiodens (TOM p120, DMR p450-451).
+
+> [!NOTE]
+> **Layman's Intuition — Extra Passenger:**
+> One extra passenger on a full bench pushes others out of place or keeps somebody standing.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define supernumerary teeth. Describe their etiology, types, clinical and radiographic features, effects and management.
+* **Short Notes (5 Marks each):** (a) Mesiodens; (b) Classification of supernumerary teeth; (c) Theories of supernumerary teeth.
+* **Brief Answers (2 Marks each):** (1) Define hyperdontia; (2) Paramolar and distomolar; (3) Syndromes with supernumerary teeth; (4) Supplemental tooth; (5) Peridens.
+
+### Say It Word for Word
+* **Supernumerary tooth:** "It is defined as any tooth or tooth substance in the excess of the usual configuration of twenty deciduous or thirty two permanent teeth." *(TOM p119)*
+* **Supernumerary teeth (DMR):** "These are teeth that develop in addition to the normal complement." *(DMR p449)*
+* **Peridens:** "Supernumerary teeth that erupt ectopically, either buccally or lingually to the normal arch are referred as peridens" *(TOM p120)*
+
+
+#### 2. Pathogenesis and Etiology
+
+*(TOM p119-120)*
+* **Phylogenetic reversion theory:** now discarded.
+* **Dichotomy theory:** the tooth bud splits to form two teeth.
+* **Hyperactivity of the dental lamina:** a third bud arises from the lamina near the permanent bud.
+* **Hereditary:** autosomal **dominant** with syndromes; autosomal **recessive** when supernumerary teeth occur alone. Commoner in relatives of affected children.
+
+
+#### 3. Types
+
+### By Form *(TOM p120, DMR p449)*
+* **Supplemental:** normal anatomy.
+* **Rudimentary:** dysmorphic; conical or tuberculated.
+* **Odontome-like.**
+
+### By Location *(TOM p120, DMR p449-450)*
+
+| Type | Place | Points |
+| :--- | :--- | :--- |
+| **Mesiodens** | Between the maxillary central incisors | Small, cone-shaped crown, short root; single or paired, erupted, impacted or inverted; delays eruption, displaces or resorbs roots |
+| **Distomolar (distodens)** | Distal to the third molar | Smaller than normal, very abnormal crown |
+| **Paramolar** | Buccal or lingual to a maxillary molar, or between the molars | Small, rudimentary. DMR: any extra tooth in the molar area |
+| **Peridens** | Buccal or lingual to the arch | Erupts ectopically |
+| **Intranasal tooth** | Nasal cavity | Very rare |
+
+
+#### 4. Clinical Features and Effects
+
+* **Prevalence:** 0.1 to 3.6 percent *(TOM p120)*; 1 to 4 percent *(DMR p450)*.
+* **Sex and race:** males, 2:1 *(TOM p120)*; Asians and native Americans *(DMR p450)*.
+* **Dentition:** permanent more than deciduous *(TOM p120, DMR p450)*.
+* **Site:** anterior maxilla, then mandibular premolar region *(TOM p121)*. DMR: **single** ones in the anterior maxilla and maxillary molar region, **multiple** ones in the mandibular premolar region *(p450)*. *(TOM p120 also says "more often in mandible", against its own site line.)*
+* **Effects:** block or misdirect eruption, crowding, root resorption, malformed teeth, **cyst formation** *(TOM p121)*.
+* **Syndromes:** cleidocranial dysplasia, orofaciodigital, Down's, Laband's, Sturge-Weber, Gardner's *(TOM p121)*.
+
+
+#### 5. Radiographic Features and Differential Diagnosis
+
+* **Films:** panoramic, periapical and occlusal *(TOM p121)*. A mesiodens is best placed by **horizontal localization**; an occlusal film alone does not localize it precisely *(DMR p451)*.
+* Normal looking, conical or grossly deformed; usually **smaller** than normal *(DMR p450)*.
+* The film shows position and number, and any cyst *(TOM p121)*.
+* **Consider:** cleidocranial dysostosis and Gardner's syndrome *(DMR p452)*.
+
+
+#### 6. Management
+
+* **Surgical extraction** depends on the effect on the normal dentition, position, number and the likely complications of surgery *(TOM p121, DMR p452)*.
+
+**Must-draw:** Occlusal view of the arches marking mesiodens, paramolar, distomolar and peridens. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Supernumerary Teeth by Location (TOM p120, DMR p449-450)
+
+| Type | Location | Shape |
+| --- | --- | --- |
+| Mesiodens | Maxillary midline | Conical |
+| Paramolar | Beside the molars | Rudimentary |
+| Distomolar | Behind the third molar | Abnormal, small |
+| Peridens | Outside the arch | Variable |
+
+
+##### Supplemental versus Rudimentary (TOM p120)
+
+| Point | Supplemental | Rudimentary |
+| --- | --- | --- |
+| Shape | Normal anatomy | Conical or tuberculated |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Occlusal view of the arches marking mesiodens, paramolar, distomolar and peridens.
+
+
+### High-Yield Viva Voce Pearls
+- Define supernumerary tooth. (Answer: Any tooth in excess of 20 deciduous or 32 permanent teeth [TOM p119].)
+- Synonym? (Answer: Hyperdontia [TOM p119].)
+- Which theory has been discarded? (Answer: Phylogenetic reversion [TOM p119].)
+- State the dichotomy theory. (Answer: The tooth bud splits to form two teeth [TOM p119].)
+- State the dental lamina theory. (Answer: A third bud arises from a hyperactive dental lamina [TOM p120].)
+- Inheritance with and without a syndrome? (Answer: Dominant with syndromes, recessive when alone [TOM p120].)
+- What is a supplemental tooth? (Answer: A supernumerary with normal morphology [TOM p120, DMR p449].)
+- What is a mesiodens? (Answer: An extra tooth between the maxillary central incisors, usually conical [TOM p120, DMR p450].)
+- Where is a distomolar? (Answer: Distal to the third molar [TOM p120, DMR p450].)
+- Where is a paramolar? (Answer: Buccal or lingual to a maxillary molar or between molars [TOM p120].)
+- What is a peridens? (Answer: An extra tooth erupting buccal or lingual to the arch [TOM p120, DMR p450].)
+- Sex ratio? (Answer: Male to female 2:1 [TOM p120].)
+- Where are multiple supernumeraries common? (Answer: Mandibular premolar region [DMR p450].)
+- Name four syndromes. (Answer: Cleidocranial dysplasia, Gardner's, orofaciodigital and Down's [TOM p121].)
+- Effects on normal teeth? (Answer: Blocked eruption, crowding, root resorption, malformation and cysts [TOM p121].)
+- How is a mesiodens localized? (Answer: Horizontal localization technique [DMR p451].)
+
+
+---
+
+<a id='om_m06_natal_teeth'></a>
+## Natal and Neonatal Teeth; Post-permanent Dentition
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Natal: present at birth. Neonatal: within 30 days (TOM p121, DMR p463).
+- Hypermobile, as roots are poorly formed (TOM p121).
+- Riga-Fede ulcer on the ventral tongue (TOM p122).
+- Danger of aspiration: remove very mobile teeth (TOM p121).
+- Extraction after 10 days of life (TOM p123).
+
+> [!TIP]
+> **Clinical Pearl:** Most are normal primary teeth that came early. If the tooth is firm and feeding is normal, leave it and round the edge (TOM p121, p123).
+
+> [!NOTE]
+> **Layman's Intuition — Guest Who Came Early:**
+> He is an invited guest, only too early. Send him away only if he makes trouble.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Natal and neonatal teeth; (b) Riga-Fede disease; (c) Post-permanent dentition.
+* **Brief Answers (2 Marks each):** (1) Define natal teeth; (2) Define neonatal teeth; (3) Synonyms of pre-deciduous dentition; (4) Mature and immature types; (5) When to extract.
+
+### Say It Word for Word
+* **Natal and neonatal teeth:** "Natal teeth are the teeth which are present at the time of birth and neonatal teeth are the teeth which are present within 30 days after the birth." *(TOM p121)*
+* **Post-permanent dentition:** "Persons who have all the permanent teeth extracted and yet have subsequently erupted teeth, particularly after insertion of complete denture come in this category." *(TOM p123)*
+
+
+#### 2. Synonyms, Etiology and Types
+
+* **Synonyms:** congenital teeth, fetal deciduous teeth, dentitio praecox (printed "proceox" and "procoex"), pre-deciduous dentition *(TOM p121, p123)*.
+* **Etiology:** hereditary superficial position of the germ; eruption hastened by fever or hormonal stimulation *(TOM p121)*.
+
+| Type *(TOM p121)* | Structure | Prognosis |
+| :--- | :--- | :--- |
+| **Mature** | Fully developed, like primary teeth | Relatively good |
+| **Immature** | Incomplete | Poor |
+
+
+#### 3. Clinical Features
+
+* Conical or normal in size and shape; **opaque yellow-brown** *(TOM p121)*.
+* **Hypermobile**; seem attached to a small mass of soft tissue. They become stable in a short time *(TOM p121)*.
+* **Danger:** displacement and aspiration of a very mobile tooth *(TOM p121)*.
+* **Riga-Fede ulcer:** ulcer of the **ventral tongue** from the sharp incisal edge; it interferes with suckling and risks nutritional deficiency *(TOM p122)*. DMR prints "Rir-Fede disease" *(p463)*.
+* **Syndromes:** Ellis-van Creveld syndrome and cleft palate *(TOM p122)*.
+
+
+#### 4. Radiographic Features and Management
+
+* No root substance; teeth very small *(TOM p122)*.
+
+### Management *(TOM p123, DMR p463)*
+1. **Retain** the tooth if there is no problem.
+2. **Round** the sharp incisal edge.
+3. **Extract** for inconvenience in suckling, interference with breastfeeding or traumatic injury, **after 10 days of life**.
+
+
+#### 5. Post-permanent Dentition
+
+* Teeth that erupt after all permanent teeth were extracted, particularly after complete dentures are inserted. Possibly from a bud of dental lamina **beyond the permanent germs** *(TOM p123)*.
+
+**Must-draw:** Infant's lower jaw with two small incisors and an ulcer on the under surface of the tongue. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Natal versus Neonatal (TOM p121, DMR p463)
+
+| Point | Natal | Neonatal |
+| --- | --- | --- |
+| Time | Present at birth | Within 30 days of birth |
+
+
+##### Keep or Extract (TOM p121, p123)
+
+| Finding | Action |
+| --- | --- |
+| Firm, feeding normal | Retain |
+| Sharp edge, tongue ulcer | Round the edge |
+| Very mobile, aspiration risk | Extract |
+| Trouble with suckling | Extract after 10 days |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Infant's lower jaw with two small incisors and an ulcer on the under surface of the tongue.
+
+
+### High-Yield Viva Voce Pearls
+- Define natal teeth. (Answer: Teeth present at birth [TOM p121].)
+- Define neonatal teeth. (Answer: Teeth that appear within 30 days of birth [TOM p121, DMR p463].)
+- Synonyms of pre-deciduous dentition? (Answer: Congenital teeth, fetal deciduous teeth and dentitio praecox [TOM p121].)
+- Hereditary cause? (Answer: Superficial position of the tooth germ [TOM p121].)
+- Other cause? (Answer: Eruption hastened by fever or hormonal stimulation [TOM p121].)
+- Mature and immature types? (Answer: Mature are fully formed with good prognosis, immature are incomplete with poor prognosis [TOM p121].)
+- Color of the teeth? (Answer: Opaque yellow-brown [TOM p121].)
+- Why are they mobile? (Answer: Limited root development [TOM p121].)
+- What is Riga-Fede ulcer? (Answer: Ulcer of the ventral tongue from sharp natal teeth [TOM p122].)
+- Its danger to the baby? (Answer: Poor suckling and nutritional deficiency [TOM p122].)
+- Associated syndrome? (Answer: Ellis-van Creveld syndrome [TOM p122].)
+- What does the film show? (Answer: No root substance [TOM p122].)
+- Earliest time for extraction? (Answer: After 10 days of life [TOM p123].)
+- What is post-permanent dentition? (Answer: Teeth erupting after all permanent teeth were extracted [TOM p123].)
+
+
+---
+
+<a id='om_m06_amelogenesis_imperfecta'></a>
+## Amelogenesis Imperfecta
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Hereditary defect of enamel; dentin and pulp are normal (TOM p123).
+- Hypoplastic: matrix. Hypocalcified: mineralization. Hypomaturation: crystal maturation (TOM p123).
+- Enamel thin and hard; or soft and cheesy; or chipping and mottled (TOM p123-124).
+- Snow-capped teeth: dipped in white paint (TOM p124).
+- Film: square crown, thin cap, absent contacts (TOM p125, DMR p466).
+
+> [!TIP]
+> **Clinical Pearl:** Use an explorer. Hard thin enamel: hypoplastic. Enamel that is pierced under firm pressure: hypomaturation. Enamel scraped off like cheese: hypocalcified (TOM p123-124).
+
+> [!NOTE]
+> **Layman's Intuition — Three Bad Paint Jobs:**
+> Too little paint, paint that never dried, and paint that dried but flakes.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p147, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Classify teeth anomalies. Write in detail about amelogenesis imperfecta (TB).
+* **Short Notes (5 Marks each):** (a) Classification of amelogenesis imperfecta; (b) Hypoplastic type; (c) Snow-capped teeth; (d) Radiographic features of amelogenesis imperfecta.
+* **Brief Answers (2 Marks each):** (1) Synonyms; (2) Three stages of enamel formation affected; (3) Enamel agenesis; (4) Moth eaten appearance; (5) Difference from dentinogenesis imperfecta.
+
+### Say It Word for Word
+* **Amelogenesis imperfecta:** "It is a developmental disturbance that interferes with normal enamel formation." *(DMR p464)*
+* **Amelogenesis imperfecta (TOM):** "It represents group of hereditary defects of enamel associated with any other generalized defect. It is an ectodermal disease and mesodermal component is normal." *(TOM p123)*
+
+
+#### 2. Synonyms, Inheritance and Classification
+
+* **Synonyms:** hereditary enamel dysplasia, hereditary brown enamel, hereditary brown opalescent teeth *(TOM p123)*.
+* *(The TOM definition prints "associated with any other generalized defect"; "unassociated" is probably meant. Marked doubtful.)*
+* Usually **all teeth in both dentitions**. Most forms are autosomal dominant or recessive, two are X-linked; at least **14 variants** *(DMR p464)*.
+
+### TOM Reference *(TOM p123)*
+
+| Type | Fault | Subtypes |
+| :--- | :--- | :--- |
+| **Hypoplastic** | Defective formation of matrix | **Autosomal dominant:** generalized pitted, localized pitted, diffuse smooth, diffuse rough. **Autosomal recessive:** localized pitted, enamel agenesis. **X-linked dominant** |
+| **Hypocalcification** | Defective mineralization of formed matrix | Autosomal dominant, autosomal recessive |
+| **Hypomaturation** | Enamel crystal lattice stays immature | Autosomal dominant, autosomal recessive, snow-capped teeth |
+
+### DMR Reference *(DMR p464)*
+Hypoplastic, hypomaturation, hypocalcified, and **hypomaturation-hypocalcified with taurodontism**.
+
+
+#### 3. Hypoplastic Type
+
+Enamel does not reach its normal thickness *(TOM p123, DMR p465)*. DMR: dentin shows through, **yellowish brown**; crown squarish and undersized, contacts lost, low cusps soon attrited, anterior open bite *(p465)*.
+
+| Subtype *(TOM p123-124)* | Features |
+| :--- | :--- |
+| **Generalized pitted** | Thin enamel, no mesiodistal contact, pinpoint to pinhead pits at random; hard, yellow-white, stains black after exposure |
+| **Localized pitted** | Horizontal rows of depressions or one large area with hypocalcification beside and below it; buccal surface, middle third; incisal and occlusal surfaces spared |
+| **Diffuse smooth** | Thin, hard, glossy; **1/4 to 1/8** of normal thickness; yellow, or opaque white to translucent brown; missing incisally, chalky interproximally; delayed eruption with resorption in the alveolus |
+| **Diffuse rough** | Hard, rough, granular; chips rather than abrades; 1/4 to 1/8 thickness; white to yellow-white; no contacts; thicker cervically; anterior open bite |
+| **Recessive localized pitted** | More severe than the dominant type; all teeth in both dentitions |
+| **Enamel agenesis** | No enamel; yellow, rough like **ground glass**; teeth widely spaced, many missing, anterior open bite |
+| **X-linked dominant, males** | Diffuse, thin, smooth, shiny enamel; open contacts; brown to yellow-brown |
+| **X-linked dominant, females** | Furrows of thin enamel alternate with bands of normal thickness |
+
+
+#### 4. Hypocalcified and Hypomaturation Types
+
+### Hypocalcified *(TOM p124, DMR p465-466)*
+* The **more common** variety *(DMR)*. Matrix normal, mineral poor. Thickness normal at eruption, with occasional hypoplasia of the middle third of the labial surface.
+* **Cheesy** enamel: scraped off with an instrument, removed even by a prophylaxis instrument, penetrated by an explorer.
+* Dull, lusterless, opaque white, honey, yellowish orange or brown. It takes up food stains and turns dark brown.
+* Lost soon after eruption, leaving dentin crowns worn to the gingiva.
+* Sensitive dentin, anterior open bite, **rapid calculus**.
+
+### Hypomaturation *(TOM p124, DMR p465)*
+* Near normal thickness but **soft**: an explorer point pierces it under firm pressure; it **chips** from normal dentin. Mottled; clear, cloudy white, yellow or brown.
+* **First subtype (printed as autosomal dominant):** more in males; permanent teeth mottled yellow-white, darkening with stain; primary teeth of males **ground glass** white; contacts intact.
+* **Autosomal recessive, pigmented type:** milky to shiny **agar-brown** enamel, stains more; chips around restorations; much calculus with pigment; teeth may resorb in the alveolus.
+* **Snow-capped teeth:** maxillary more than mandibular, both dentitions; opaque white enamel on the incisal or occlusal part with a sharp junction, as if **dipped into white paint**.
+
+### Hypomaturation-Hypocalcified *(DMR p466)*
+* Mottled yellow and brown enamel as opaque as dentin. In the hypocalcified-hypomaturation form the enamel is **thinner**.
+
+
+#### 5. Radiographic Features and Differential Diagnosis
+
+* **Square crown** without mesial and distal contours *(TOM p125, DMR p466)*.
+* Normal enamel cap missing; thin opaque layer; low or absent cusps, worn into serrations; little contrast between enamel and dentin *(TOM p125)*.
+* **Hypoplastic:** pits show as sharply localized **mottled density** *(TOM p125, DMR p466)*.
+* **Hypocalcified:** **moth-eaten** appearance *(TOM p125)*; normal thickness, density **less than dentin** *(DMR p466)*.
+* **Hypomaturation:** normal thickness, density **equal to dentin** *(DMR p466)*. TOM prints "less radiolucent than normal" *(p125)*, which does not fit; marked doubtful.
+* Advanced abrasion obliterates the pulp chamber *(TOM p125, DMR p466)*.
+
+### Differential Diagnosis
+* **Dentinogenesis imperfecta:** bulbous crown, narrow roots, enamel of relatively normal density, pulp obliterated **without** marked abrasion *(TOM p125, DMR p466)*.
+
+
+#### 6. Management
+
+*(TOM p125, DMR p466)*
+1. **Crowns or facial veneers** for esthetics and function.
+2. **Desensitizing agent** for exposed dentin.
+3. **Overdenture** when crown length is not enough for restoration.
+
+**Must-draw:** Three crowns in section: hypoplastic with a thin pitted cap, hypocalcified with a moth-eaten cap, hypomaturation with a mottled cap; add a snow-capped incisor. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three Types of Amelogenesis Imperfecta (TOM p123-125, DMR p465-466)
+
+| Feature | Hypoplastic | Hypocalcified | Hypomaturation |
+| --- | --- | --- | --- |
+| Stage | Matrix | Mineralization | Crystal maturation |
+| Thickness | Thin | Normal at eruption | Normal |
+| Hardness | Hard | Cheesy, lost early | Softer, chips |
+| Density on film | Thin opaque layer | Less than dentin | Same as dentin |
+
+
+##### Amelogenesis versus Dentinogenesis Imperfecta (TOM p125, DMR p466)
+
+| Feature | Amelogenesis | Dentinogenesis |
+| --- | --- | --- |
+| Tissue | Enamel | Dentin |
+| Crown | Square | Bulbous, narrow neck |
+| Pulp | Normal unless worn | Obliterated |
+| Roots | Normal | Short, narrow |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three crowns in section: hypoplastic with a thin pitted cap, hypocalcified with a moth-eaten cap, hypomaturation with a mottled cap; add a snow-capped incisor.
+
+
+### High-Yield Viva Voce Pearls
+- Synonyms of amelogenesis imperfecta? (Answer: Hereditary enamel dysplasia, hereditary brown enamel and hereditary brown opalescent teeth [TOM p123].)
+- Which germ layer is affected? (Answer: Ectoderm; the mesodermal part is normal [TOM p123].)
+- Name the three TOM types. (Answer: Hypoplastic, hypocalcification and hypomaturation [TOM p123].)
+- Which fourth type does DMR add? (Answer: Hypomaturation-hypocalcified with taurodontism [DMR p464].)
+- Fault in each type? (Answer: Matrix formation, mineralization and crystal maturation [TOM p123].)
+- Subtypes of dominant hypoplastic type? (Answer: Generalized pitted, localized pitted, diffuse smooth and diffuse rough [TOM p123].)
+- How thin is smooth hypoplastic enamel? (Answer: 1/4 to 1/8 of normal [TOM p123].)
+- What is enamel agenesis? (Answer: Complete lack of enamel; yellow, rough, widely spaced teeth [TOM p124].)
+- X-linked type in females? (Answer: Furrows of thin enamel alternating with normal bands [TOM p124].)
+- Consistency of hypocalcified enamel? (Answer: Cheesy [TOM p124].)
+- Why do these patients need regular scaling? (Answer: They form calculus rapidly [TOM p124].)
+- What are snow-capped teeth? (Answer: Opaque white incisal or occlusal enamel, as if dipped in white paint [TOM p124].)
+- What color is the pigmented hypomaturation type? (Answer: Milky to shiny agar brown [TOM p124].)
+- Radiographic look of the hypocalcified type? (Answer: Moth-eaten, less dense than dentin [TOM p125, DMR p466].)
+- Density of hypomaturation enamel? (Answer: Same as dentin [DMR p466].)
+- Shape of the crown on a film? (Answer: Square, without contours [TOM p125, DMR p466].)
+- How many variants are known? (Answer: At least 14 [DMR p464].)
+- Treatment if crowns are too short? (Answer: Overdenture [TOM p125].)
+
+
+---
+
+<a id='om_m06_dentinogenesis_imperfecta'></a>
+## Dentinogenesis Imperfecta
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Hereditary opalescent dentin, Capdepont's teeth; autosomal dominant (TOM p125).
+- Shields type I with osteogenesis imperfecta, II alone, III Brandywine (TOM p125).
+- Amber, blue to brown teeth that wear down fast (TOM p125, DMR p467).
+- Bulbous crown, cervical constriction, short roots, obliterated pulp (TOM p126, DMR p467-468).
+- Shell teeth in type III: normal enamel, very thin dentin, huge pulp (TOM p126).
+
+> [!TIP]
+> **Clinical Pearl:** Enamel is lost because the dentinoenamel junction is not scalloped. Once the enamel goes, the soft dentin wears to the gum (TOM p125, DMR p467).
+
+> [!NOTE]
+> **Layman's Intuition — Tiles on Soft Plaster:**
+> Good tiles fall when the plaster behind is weak and smooth.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe dentinogenesis imperfecta: classification, clinical features, radiographic features, differential diagnosis and management.
+* **Short Notes (5 Marks each):** (a) Shields classification; (b) Shell teeth; (c) Brandywine type; (d) Radiographic features of dentinogenesis imperfecta.
+* **Brief Answers (2 Marks each):** (1) Synonyms; (2) Inheritance; (3) Type associated with osteogenesis imperfecta; (4) Why enamel is lost; (5) Flame-shaped pulp.
+
+### Say It Word for Word
+* **Dentinogenesis imperfecta:** "It is a developmental disturbance primarily of the dentin, with the enamel also being thinner. It is an autosomal dominant disturbance of high penetrance and occurs with equal frequency in males and females." *(DMR p467)*
+
+
+#### 2. Classification
+
+*(TOM p125; the book prints "Shield")*
+
+| Shields | Witkop | Features |
+| :--- | :--- | :--- |
+| **Type I** | Dentinogenesis imperfecta | Always with **osteogenesis imperfecta** |
+| **Type II** | Hereditary opalescent dentin | No osteogenesis imperfecta |
+| **Type III** | Brandywine type | **Shell teeth**, multiple pulp exposures |
+
+* **DMR has two types** *(p467)*: **Type I** with osteogenesis imperfecta, small underdeveloped roots and pulp chambers, primary teeth worse; **Type II** in dentin only, with no skeletal defect, and may show **enlarged pulp chambers in primary teeth**. DMR shows shell teeth as a form of the disease *(p467-468, figure legends)*.
+* Variable expressivity *(TOM p125)*; high penetrance *(DMR p467)*.
+
+
+#### 3. Clinical Features
+
+### Type I *(TOM p125)*
+* **General:** multiple fractures, hyperextensible joints, **blue sclera**, progressive deafness.
+* **Deciduous** teeth worse than permanent.
+* **Color:** blue to brownish violet to yellowish brown, with **amber translucency**. DMR: yellow to blue-gray, depending on **transmitted or reflected light** *(p467)*.
+* **Rapid attrition:** enamel is lost as the **scalloping of the dentinoenamel junction is absent**. The crown wears to the gingiva; exposed dentin stains dark brown to black *(TOM p125, DMR p467)*.
+* Teeth short; incisors squarish; posterior crowns bulbous with a sudden narrow neck, called **dumpy**.
+* Some have anterior open bite *(DMR p467)*.
+
+### Type II *(TOM p125)*
+Same features, somewhat **more severe**, without osteogenesis imperfecta.
+
+### Type III *(TOM p126)*
+Both dentitions; enamel of normal thickness, **very thin dentin**; opalescent, **bell-shaped** crowns with multiple pulp exposures.
+
+
+#### 4. Radiographic Features
+
+* **Bulbous crown with cervical constriction**; crown size normal *(TOM p126, DMR p467)*.
+* Marked attrition; roots **short and slender** *(DMR p467)*.
+* **Pulp:** partial or complete obliteration, before or after eruption. Large chambers early in development are quickly filled. Canals absent or thread-like *(TOM p126, DMR p468)*.
+* **Flame-shaped pulp:** narrow radicular pulp, bulbous chamber ending in a point *(TOM p126)*.
+* **Periapical radiolucency in a sound tooth**, perhaps by microscopic communication of residual pulp with the mouth *(TOM p126, DMR p468)*; ligament space widened *(TOM p126)*.
+* Bone of the jaws is normal *(DMR p468)*.
+* **Shell teeth:** normal enamel, extremely thin dentin, enormous pulp, very short roots *(TOM p126)*.
+
+
+#### 5. Differential Diagnosis
+
+* **Dentin dysplasia:** crown of normal size, shape and proportion *(DMR p468)*.
+* **Amelogenesis imperfecta:** square crown; pulp obliterated only with marked abrasion *(TOM p125)*.
+
+
+#### 6. Management
+
+* **Crowns:** cast metal posteriorly, jacket crowns anteriorly *(TOM p126)*.
+* **Overdenture**, with the teeth covered by **fluoride-releasing glass ionomer cement** *(TOM p126)*.
+* **Children 5 to 15 years:** do not extract; crowns only if root support is good, or overdentures to prevent alveolar resorption *(DMR p468)*.
+* **Adults:** extraction with replacement *(DMR p468)*.
+
+**Must-draw:** Section of a molar with a bulbous crown, narrow neck, filled pulp and short roots; beside it a shell tooth with a huge pulp. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Shields Types (TOM p125-126)
+
+| Feature | I | II | III |
+| --- | --- | --- | --- |
+| Osteogenesis imperfecta | Always | No | Not stated |
+| Witkop name | Dentinogenesis imperfecta | Hereditary opalescent dentin | Brandywine type |
+| Pulp | Obliterated | Obliterated | Enormous |
+| Special sign | Blue sclera, fractures | More severe teeth | Shell teeth, pulp exposures |
+
+
+##### Dentinogenesis Imperfecta versus Dentin Dysplasia (TOM p127, DMR p468, p470)
+
+| Feature | Dentinogenesis imperfecta | Dentin dysplasia |
+| --- | --- | --- |
+| Crown | Bulbous, constricted neck | Normal |
+| Roots | Short, narrow | Normal or almost none |
+| Pulp of type II | Obliterated | Thistle tube |
+| Periapical lesions | Occasional | More common |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Section of a molar with a bulbous crown, narrow neck, filled pulp and short roots; beside it a shell tooth with a huge pulp.
+
+
+### High-Yield Viva Voce Pearls
+- Synonyms? (Answer: Hereditary opalescent dentin and Capdepont's teeth [TOM p125].)
+- Inheritance? (Answer: Autosomal dominant [TOM p125, DMR p467].)
+- Shields type I? (Answer: Always with osteogenesis imperfecta [TOM p125].)
+- Shields type II? (Answer: Hereditary opalescent dentin without osteogenesis imperfecta [TOM p125].)
+- Shields type III? (Answer: Brandywine type with shell teeth and pulp exposures [TOM p125].)
+- How many types does DMR give? (Answer: Two [DMR p467].)
+- Why is the enamel lost? (Answer: The normal scalloping of the dentinoenamel junction is absent [TOM p125].)
+- Color of the teeth? (Answer: Blue to brownish violet to yellowish brown, with amber translucency [TOM p125].)
+- Why does the color seem to change? (Answer: It depends on transmitted or reflected light [DMR p467].)
+- General signs of type I? (Answer: Fractures, hyperextensible joints, blue sclera and deafness [TOM p125].)
+- Crown shape on the film? (Answer: Bulbous, due to cervical constriction [TOM p126, DMR p467].)
+- What happens to the pulp? (Answer: Partial or complete obliteration [TOM p126, DMR p468].)
+- What is a flame-shaped pulp? (Answer: Narrow root pulp with a bulbous chamber ending in a point [TOM p126].)
+- Describe shell teeth. (Answer: Normal enamel, extremely thin dentin and enormous pulp [TOM p126].)
+- Rule for children aged 5 to 15? (Answer: Do not extract [DMR p468].)
+- Material used to cover teeth under an overdenture? (Answer: Fluoride-releasing glass ionomer cement [TOM p126].)
+
+
+---
+
+<a id='om_m06_osteogenesis_imperfecta'></a>
+## Osteogenesis Imperfecta
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Brittle bone disease, Lobstein disease (DMR p468).
+- Inborn error in synthesis of type I collagen; autosomal dominant (DMR p468-469).
+- Congenital or Vrolik's type; tarda or Lobstein's type (DMR p469).
+- Blue sclera, deafness, fractures, wormian bones (DMR p469).
+- Dentinogenesis imperfecta in about 25 percent (DMR p469).
+
+> [!TIP]
+> **Clinical Pearl:** Opalescent teeth in a child: look at the sclera and ask about fractures before you extract anything (inference from TOM p125, DMR p469).
+
+> [!NOTE]
+> **Layman's Intuition — Concrete Without Steel:**
+> Collagen is the steel rod in concrete. With bad rods the pillar cracks under a small load.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Osteogenesis imperfecta; (b) Oral manifestations of osteogenesis imperfecta.
+* **Brief Answers (2 Marks each):** (1) Synonyms; (2) Basic defect; (3) Vrolik's and Lobstein's types; (4) Wormian bones; (5) Frequency of dentinogenesis imperfecta.
+
+### Say It Word for Word
+* **Osteogenesis imperfecta:** "It is a hereditary disorder characterized by osseous fractures." *(DMR p468)*
+
+
+#### 2. Pathogenesis and Types
+
+* Inborn error in the synthesis of **type I collagen**, giving brittle bone. **Autosomal dominant** *(DMR p468-469)*.
+
+### By Age *(DMR p469)*
+* **Congenital (Vrolik's):** present at birth.
+* **Tarda (Lobstein's), osteopsathyrosis:** recognized later in life.
+
+### Clinical Types *(DMR p469)*
+
+| Type | Features |
+| :--- | :--- |
+| **Neonatal lethal** | Multiple fractures in infants; seldom survive |
+| **Severe nonlethal** | Evident in late childhood; fracture on minimum trauma, rapid healing, marked deformity, dwarfing |
+| **Moderate and deforming** | Dentinogenesis imperfecta and blue sclera |
+| **Mild and nondeforming** | Clinically normal, but fractures easily |
+
+* In this chapter TOM mentions the disease only as the partner of dentinogenesis imperfecta type I *(p125)*; the bone disease itself is in the TOM Chapter 31 topic.
+
+
+#### 3. Clinical Features
+
+*(DMR p469)*
+* **Blue sclera, deafness**, abnormal electric reaction of muscle, tendency to **capillary bleeding**.
+* Wormian bones (in the skull sutures), progressive osteopenia.
+* **Teeth:** dentinogenesis imperfecta in about **25 percent**; enamel hypoplasia sometimes. Deciduous teeth poorly calcified, waxy, faint **dirty pink**, **half the normal size**, globular crowns, short roots.
+* **Class III malocclusion**; more impacted first and second molars.
+* Chin **sharply pointed**: softened bone flattens the sides of the mandible.
+
+
+#### 4. Radiographic Features and Management
+
+*(DMR p469)*
+* **Wormian bones**, skeletal deformities, progressive osteopenia.
+* Osteoporotic bone, less dense, with fewer trabeculae.
+* **Management:** no known treatment.
+
+**Must-draw:** Child outline with fractures, blue sclera, wormian bones in the skull and a globular tooth. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Vrolik's versus Lobstein's Type (DMR p469)
+
+| Point | Vrolik's | Lobstein's |
+| --- | --- | --- |
+| Other name | Congenital | Tarda, osteopsathyrosis |
+| Time | At birth | Later in life |
+
+
+##### Dentinogenesis Imperfecta Alone versus with Bone Disease (TOM p125, DMR p467, p469)
+
+| Point | Alone (type II) | With osteogenesis imperfecta (type I) |
+| --- | --- | --- |
+| Bone | Normal | Fractures |
+| Sclera | Normal (extra) | Blue |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Child outline with fractures, blue sclera, wormian bones in the skull and a globular tooth.
+
+
+### High-Yield Viva Voce Pearls
+- Synonyms? (Answer: Brittle bone disease and Lobstein disease [DMR p468].)
+- Basic defect? (Answer: Error in synthesis of type I collagen [DMR p468-469].)
+- Inheritance? (Answer: Autosomal dominant [DMR p469].)
+- What is Vrolik's type? (Answer: Congenital type, present at birth [DMR p469].)
+- What is Lobstein's type? (Answer: Tarda type, recognized later; osteopsathyrosis [DMR p469].)
+- Name the four clinical types. (Answer: Neonatal lethal, severe nonlethal, moderate and deforming, mild and nondeforming [DMR p469].)
+- Which clinical type has dentinogenesis imperfecta? (Answer: Moderate and deforming [DMR p469].)
+- How often is dentinogenesis imperfecta present? (Answer: About 25 percent [DMR p469].)
+- What are wormian bones? (Answer: Small bones in the skull sutures [DMR p469].)
+- Describe the deciduous teeth. (Answer: Dirty pink, waxy, half normal size, globular crowns and short roots [DMR p469].)
+- Common malocclusion? (Answer: Class III [DMR p469].)
+- Why is the chin pointed? (Answer: Softened bone flattens the sides of the mandible [DMR p469].)
+- Bone on the film? (Answer: Osteoporotic with fewer trabeculae [DMR p469].)
+- Treatment? (Answer: None known [DMR p469].)
+
+
+---
+
+<a id='om_m06_dentin_dysplasia'></a>
+## Dentin Dysplasia
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Rare autosomal dominant disturbance of dentin with abnormal pulp shape (TOM p126-127).
+- Type I radicular: normal crowns, short roots, rootless teeth (TOM p127).
+- Type II coronal: thistle tube pulp and pulp stones (TOM p127, DMR p470).
+- Type I pulp is filled before eruption; type II after, at 5 to 6 years (DMR p470).
+- Histology: lava flowing around boulders (TOM p127).
+
+> [!TIP]
+> **Clinical Pearl:** Mobile teeth with good gums and no caries, and lesions at the apex: take a film for rootless teeth (TOM p127).
+
+> [!NOTE]
+> **Layman's Intuition — Tree Without Roots:**
+> The tree looks healthy, but one push and it falls.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p147, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Describe dentin dysplasia: classification, clinical features, radiographic features, differential diagnosis and management.
+* **Short Notes (5 Marks each):** (a) Dentin dysplasia (TB); (b) Rootless teeth; (c) Thistle tube pulp; (d) Differences from dentinogenesis imperfecta.
+* **Brief Answers (2 Marks each):** (1) Inheritance; (2) Shields and Witkop names; (3) Chevron pulp; (4) Lava flowing around boulders; (5) Systemic diseases with similar changes.
+
+### Say It Word for Word
+* **Dentin dysplasia:** "It is a rare disturbance of dentin formation, characterized by normal but atypical dentin formation, with abnormal pulp morphology." *(TOM p126-127)*
+* **Dentin dysplasia (DMR):** "It is a rare autosomal dominant trait that resembles dentinogenesis imperfecta." *(DMR p469)*
+
+
+#### 2. Classification
+
+*(TOM p127, DMR p469)*
+
+| Shields (clinical) | Witkop (radiological) | Other names |
+| :--- | :--- | :--- |
+| **Type I:** dentin dysplasia | **Radicular** dentin dysplasia | Rootless teeth, nonopalescent and opalescent dentin |
+| **Type II:** anomalous dysplasia | **Coronal** dentin dysplasia | |
+
+* **Systemic diseases with similar changes:** calcinosis cutis, vitaminosis D, tumoral calcinosis *(TOM p127)*.
+
+
+#### 3. Clinical Features
+
+### Type I, Radicular *(TOM p127, DMR p469)*
+* Crowns of **normal size, shape and consistency** in both dentitions.
+* Color normal, sometimes slightly amber *(TOM)*; bluish brown translucency *(DMR)*.
+* **Mobility, drifting, malalignment and early exfoliation**, even with minor trauma.
+
+### Type II, Coronal *(TOM p127, DMR p469)*
+* **Primary teeth** look like dentinogenesis imperfecta: yellow, brown, bluish gray-amber; they abrade rapidly.
+* **Permanent teeth** normal in color. Root size normal.
+
+
+#### 4. Radiographic Features
+
+### Radicular *(TOM p127, DMR p470)*
+* Roots **short, sharp, conical**; primary roots are thin **spicules**.
+* Pulp chamber and canals obliterated **before eruption**; the remnant is **half-moon, crescent or chevron (V) shaped**.
+* **Multiple periapical radiolucencies** in non-carious teeth; about **20 percent** of teeth. They are cysts or granulomas *(DMR)*.
+
+### Coronal *(TOM p127, DMR p470)*
+* Obliteration **after eruption**, at least 5 to 6 years *(DMR)*.
+* **Thistle tube** pulp chamber in anterior teeth and premolars: a large chamber extending into the root.
+* Molar chambers fill with hypertrophic dentin and become **flame shaped** *(DMR)*.
+* **Multiple pulp stones.** Roots normal.
+
+
+#### 5. Diagnosis and Differential Diagnosis
+
+* **Clinical clue:** unusual mobility without periodontal disease *(TOM p127)*.
+* **Histology:** normal tubule formation is blocked, so new dentin forms around the obstacle: **lava flowing around boulder** *(TOM p127)*.
+
+### From Dentinogenesis Imperfecta *(TOM p127, DMR p470)*
+* The two form a **continuum**; both have altered color and occluded pulps.
+* Type II dysplasia: pulp does not fill before eruption; **thistle tube** in single-rooted teeth.
+* Crowns **normal** in dysplasia, bulbous with a cervical constriction in imperfecta.
+* Roots normal or practically absent in dysplasia, short and narrow in imperfecta.
+* Periapical rarefaction with non-carious teeth is more common in dysplasia.
+
+
+#### 6. Management
+
+* **Meticulous oral hygiene** to avoid early loss *(TOM p127)*.
+* **Retrograde endodontic treatment** for periapical disease with short roots; **periapical curettage** when inflamed *(TOM p127)*.
+* **Type I:** prosthetic replacement is about the only treatment *(DMR p470)*.
+* **Type II:** crowns to prevent abrasion; attend to esthetics *(DMR p470)*.
+
+**Must-draw:** Type I molar with stub roots, chevron pulp and apical radiolucencies; type II incisor with a thistle tube pulp and stones. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Type I versus Type II (TOM p127, DMR p469-470)
+
+| Feature | Type I radicular | Type II coronal |
+| --- | --- | --- |
+| Roots | Short, conical, or absent | Normal |
+| Primary teeth | Normal color | Amber, like opalescent dentin |
+| Pulp obliterated | Before eruption | After eruption |
+| Pulp shape | Crescent, chevron | Thistle tube, flame |
+| Other sign | Periapical radiolucencies | Pulp stones |
+
+
+##### Dentin Dysplasia versus Dentinogenesis Imperfecta (TOM p127, DMR p470)
+
+| Feature | Dentin dysplasia | Dentinogenesis imperfecta |
+| --- | --- | --- |
+| Crown | Normal | Bulbous |
+| Neck | Normal | Constricted |
+| Roots | Normal or none | Short, narrow |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Type I molar with stub roots, chevron pulp and apical radiolucencies; type II incisor with a thistle tube pulp and stones.
+
+
+### High-Yield Viva Voce Pearls
+- Define dentin dysplasia. (Answer: Rare disturbance with normal but atypical dentin formation and abnormal pulp morphology [TOM p126-127].)
+- Inheritance? (Answer: Autosomal dominant [TOM p127, DMR p469].)
+- Witkop's names for the types? (Answer: Radicular and coronal [TOM p127].)
+- Synonym of type I? (Answer: Rootless teeth [TOM p127].)
+- Shields' name for type II? (Answer: Anomalous dysplasia [TOM p127].)
+- Which systemic diseases show similar features? (Answer: Calcinosis cutis, vitaminosis D and tumoral calcinosis [TOM p127].)
+- Why are type I teeth mobile? (Answer: The roots are very short [TOM p127].)
+- Pulp shape in type I? (Answer: Crescent, half-moon or chevron [TOM p127].)
+- Pulp shape in type II? (Answer: Thistle tube [TOM p127, DMR p470].)
+- When does the pulp fill in each type? (Answer: Before eruption in type I, after in type II [DMR p470].)
+- How many type I teeth have periapical radiolucency? (Answer: About 20 percent [DMR p470].)
+- Histological picture? (Answer: Lava flowing around boulders [TOM p127].)
+- Which type has multiple pulp stones? (Answer: Type II [TOM p127, DMR p470].)
+- How do the crowns differ from dentinogenesis imperfecta? (Answer: Normal in dysplasia, bulbous in imperfecta [TOM p127, DMR p470].)
+- Treatment of type I in DMR? (Answer: Prosthetic replacement [DMR p470].)
+
+
+---
+
+<a id='om_m06_regional_odontodysplasia'></a>
+## Regional Odontodysplasia (Ghost Teeth)
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Localized arrest in tooth development; enamel and dentin both faulty (TOM p127).
+- Synonyms: odontogenic dysplasia, ghost teeth (TOM p127); odontogenesis imperfecta (DMR p470).
+- Maxillary central, lateral, canine; girls more (TOM p127).
+- Film: ghost teeth, large pulp, thin shell (TOM p128, DMR p471).
+- No family history (DMR p472).
+
+> [!TIP]
+> **Clinical Pearl:** Several bad teeth side by side in one quadrant and all the rest normal. Inherited defects do not pick a quadrant (TOM p127-128, DMR p471-472).
+
+> [!NOTE]
+> **Layman's Intuition — Faded Print in One Corner:**
+> One corner of the page came out faint; the rest of the print is sharp.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Regional odontodysplasia; (b) Ghost teeth.
+* **Brief Answers (2 Marks each):** (1) Synonyms; (2) Suggested causes; (3) Why abscess is frequent; (4) Commonest site; (5) Difference from shell teeth of dentinogenesis imperfecta.
+
+### Say It Word for Word
+* **Regional odontodysplasia:** "It is an unusual development anomaly in which ectodermal and mesodermal tooth component are affected. It is a localized arrest in tooth development. In this condition, all the elements of tooth are hypocalcified and hypoplastic." *(TOM p127)*
+
+
+#### 2. Etiology
+
+* **Uncertain** *(TOM p127)*. Suggested: trauma, infection, local ischemia, local vascular defect, genetic transmission, local somatic mutation, activation of latent viruses.
+* Affects epithelial (enamel) and mesenchymal (dentin) tissue *(TOM p127)*.
+
+
+#### 3. Clinical Features
+
+* **Girls** more than boys. Deciduous and permanent teeth *(TOM p127)*. If primary teeth are affected, their successors usually are too *(DMR p471)*.
+* **Site:** maxilla more; central incisor, lateral, canine. One or several teeth in **one quadrant**; may cross the midline *(TOM p127, DMR p471)*.
+* Small, irregular, rough, **mottled brown** teeth *(TOM p127-128, DMR p471)*.
+* Prone to caries and fracture *(TOM p128, DMR p471)*.
+* **Periapical abscess** is frequent: discontinuous epithelium of the follicle may not fuse with the oral epithelium, letting microorganisms in *(TOM p128)*.
+* **Delayed or failed eruption:** cementum laid on the crown may retard it *(TOM p128)*.
+* **Gingival swelling** near the tooth, from calcification in the soft tissue *(TOM p128)*.
+* **With it:** vascular nevi, hemangioma, hydrocephalus, epidermal nevus syndrome *(TOM p128)*.
+
+
+#### 4. Radiographic Features and Differential Diagnosis
+
+* **Ghost teeth:** marked loss of density *(TOM p128, DMR p471)*. Unerupted ones look as if they are resorbing.
+* **Shell teeth:** sometimes only a shell of enamel *(TOM p128)*. Enamel may be too thin to see *(DMR p471)*.
+* **Large pulp chamber, wide canals, short ill-defined roots**; pulp calcification in some *(TOM p128, DMR p471)*.
+
+### Dentinogenesis Imperfecta (Shell Teeth) *(TOM p128, DMR p471-472)*
+* Family history; all primary teeth involved; enamel is not hypoplastic.
+* Odontodysplasia: few teeth, hypoplastic enamel, no hereditary history.
+
+
+#### 5. Management
+
+* **TOM:** many advise **early extraction** and prosthetic replacement; in some cases root canal treatment to save the tooth *(p128)*.
+* **DMR:** **retain** teeth as far as possible with newer restorative materials; remove and replace severely damaged permanent teeth with pulp disease *(p472)*. Both views kept.
+
+**Must-draw:** Quadrant with three faint, thin-walled teeth with wide pulps beside normal teeth. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Ghost Teeth versus Shell Teeth of Dentinogenesis Imperfecta (TOM p128, DMR p471-472)
+
+| Feature | Regional odontodysplasia | Dentinogenesis imperfecta |
+| --- | --- | --- |
+| Family history | No | Yes |
+| Teeth | Few, one quadrant | All primary teeth |
+| Enamel | Hypoplastic | Not hypoplastic |
+
+
+##### Management in the Two Books (TOM p128, DMR p472)
+
+| Book | Advice |
+| --- | --- |
+| TOM | Early extraction and prosthesis; root canal treatment in some |
+| DMR | Retain with restorations; remove if badly damaged |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Quadrant with three faint, thin-walled teeth with wide pulps beside normal teeth.
+
+
+### High-Yield Viva Voce Pearls
+- Synonyms? (Answer: Odontogenic dysplasia and ghost teeth; odontogenesis imperfecta in DMR [TOM p127, DMR p470].)
+- Which tissues are affected? (Answer: Ectodermal and mesodermal parts of the tooth [TOM p127].)
+- Etiology? (Answer: Uncertain; trauma, infection, ischemia, vascular defect, mutation and latent viruses are suggested [TOM p127].)
+- Which sex? (Answer: Girls more than boys [TOM p127].)
+- Commonest teeth? (Answer: Maxillary central incisor, lateral incisor and canine [TOM p127, DMR p471].)
+- Pattern of distribution? (Answer: One or several teeth in one quadrant [TOM p127].)
+- Color? (Answer: Mottled brown [TOM p127, DMR p471].)
+- Why is abscess frequent? (Answer: Gaps in the follicular epithelium let microorganisms in [TOM p128].)
+- Why is eruption delayed? (Answer: Cementum forms on the crown [TOM p128].)
+- Cause of the gingival swelling? (Answer: Calcification in adjacent soft tissue [TOM p128].)
+- Associated conditions? (Answer: Vascular nevi, hemangioma, hydrocephalus and epidermal nevus syndrome [TOM p128].)
+- Why are they called ghost teeth? (Answer: Marked reduction in radiographic density [TOM p128].)
+- Pulp and roots on the film? (Answer: Large pulp, wide canals and short roots [TOM p128, DMR p471].)
+- How does it differ from dentinogenesis imperfecta? (Answer: Few teeth, hypoplastic enamel and no family history [TOM p128, DMR p472].)
+
+
+---
+
+<a id='om_m06_enamel_hypoplasia'></a>
+## Enamel Hypoplasia: Types, Causes and Management
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Incomplete or defective formation of organic enamel matrix (TOM p129).
+- Eight environmental types (TOM p129).
+- Vitamins A, C, D, calcium and phosphorus; teeth formed in the first year (TOM p129).
+- Horizontal rows of pits mark the time of the illness (TOM p129).
+- Neonatal line in premature or low birth weight babies (TOM p129).
+
+> [!TIP]
+> **Clinical Pearl:** Pits lie in a horizontal row because all the enamel being laid down at that time suffered together. The level of the row dates the illness (TOM p129).
+
+> [!NOTE]
+> **Layman's Intuition — Rings of a Tree:**
+> A dry year leaves a thin ring. An illness leaves a row of pits.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define enamel hypoplasia. Describe its types, causes and management.
+* **Short Notes (5 Marks each):** (a) Types of environmental enamel hypoplasia; (b) Nutritional hypoplasia; (c) Management of hypoplastic teeth; (d) Calcium sucrose phosphate gel.
+* **Brief Answers (2 Marks each):** (1) Define enamel hypoplasia; (2) Vitamins involved; (3) Three exanthematous diseases; (4) Hypoplasia of hypocalcemia; (5) Birth injury and the teeth.
+
+### Say It Word for Word
+* **Enamel hypoplasia:** "It is an incomplete or defective formation of organic enamel matrix." *(TOM p129)*
+
+
+#### 2. Classification
+
+### By Severity *(TOM p129)*
+* **Mild:** a few small grooves, pits and fissures.
+* **Moderate:** rows of deep pits arranged horizontally.
+* **Severe:** a considerable part of the enamel is absent.
+
+### Environmental Types *(TOM p129)*
+1. Nutritional deficiency
+2. Exanthematous disease
+3. Syphilitic
+4. Hypocalcemia
+5. Birth injury
+6. Turner's hypoplasia
+7. Dental fluorosis
+8. Tetracycline hypoplasia
+
+*Types 3, 6, 7 and 8 have their own topics.*
+
+
+#### 3. Causes and Appearance
+
+*(TOM p129)*
+
+| Type | Cause and mechanism | Appearance |
+| :--- | :--- | :--- |
+| **Nutritional** | Deficiency of vitamins **A, C, D**, calcium and phosphorus. Lack of vitamin D causes a rickets-like failure of matrix calcification. Two-thirds occur in infancy or early childhood | **Horizontal rows of pits** on teeth forming in the **first year**; pits pick up stain |
+| **Exanthematous** | Measles, chickenpox, scarlet fever; prolonged high temperature harms ameloblasts | Pitting |
+| **Hypocalcemia** | Tetany with low blood calcium, printed as **6 to 8 mg per mL** | Usually the **pitting** variety |
+| **Birth injury, prenatal** | Gastrointestinal or metabolic disorder in fetal life, probably 2nd and 3rd trimesters | Incisal two-thirds of maxillary primary incisors |
+| **Birth injury, neonatal** | Premature birth, low birth weight, traumatic birth | Wide band or line of enamel on primary teeth |
+
+*The calcium unit is printed per mL; per 100 mL is the usual unit. Marked doubtful.*
+
+
+#### 4. Management: General
+
+*(TOM p131)*
+1. **Restoration**, confined to the affected area. These teeth decay more easily.
+2. **Chrome steel crown** in severe hypoplasia; severe forms need composite or a **full ceramic crown**.
+3. **Bleaching with 30 percent hydrogen peroxide**, helped by microabrasion or grinding of the surface.
+4. **Desensitizing paste** for exposed dentin.
+
+### Calcium Sucrose Phosphate Gel, Step by Step *(TOM p131)*
+1. Clean with **pumice and glycerin**; rinse with water.
+2. Apply **37 percent phosphoric acid** for **1.5 or 2 minutes**. Repeat.
+3. Apply **2 percent sodium fluoride** for **4 minutes**.
+4. Place a thick layer of **40 percent calcium sucrose gel**.
+5. No rinsing or eating for **30 minutes**.
+
+
+#### 5. Management by Region
+
+*(TOM p131-132)*
+
+| Region | Situation | Treatment |
+| :--- | :--- | :--- |
+| **Posterior** | Sensitive, minimal wear | Desensitizing agent |
+| | Mildly hypoplastic molar | Pit and fissure sealant; review every 6 months |
+| | More demineralized | Remove affected enamel, composite |
+| | Next stage | Reduction and crown |
+| | Severe | Extraction may be needed |
+| **Anterior** | Sensitive | Desensitizing agent |
+| | Esthetic concern | Porcelain veneer or crown |
+
+**Must-draw:** Incisors with a horizontal row of pits and a time scale showing which part of the crown forms in the first year. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Environmental Hypoplasia versus Amelogenesis Imperfecta (TOM p123, p129)
+
+| Feature | Environmental | Amelogenesis imperfecta |
+| --- | --- | --- |
+| Cause | Illness, deficiency, trauma | Hereditary |
+| Teeth | Those forming at the time | All teeth, usually both dentitions |
+| Pattern | Horizontal row of pits | Whole crown or type-specific |
+
+
+##### Prenatal versus Neonatal Injury (TOM p129)
+
+| Point | Prenatal | Neonatal |
+| --- | --- | --- |
+| Cause | Fetal metabolic or gut disorder | Prematurity, low weight, traumatic birth |
+| Mark | Incisal two-thirds of upper primary incisors | Wide band or line |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Incisors with a horizontal row of pits and a time scale showing which part of the crown forms in the first year.
+
+
+### High-Yield Viva Voce Pearls
+- Define enamel hypoplasia. (Answer: Incomplete or defective formation of organic enamel matrix [TOM p129].)
+- Name the eight environmental types. (Answer: Nutritional, exanthematous, syphilitic, hypocalcemic, birth injury, Turner's, fluorosis and tetracycline [TOM p129].)
+- Moderate hypoplasia looks like? (Answer: Rows of deep pits arranged horizontally [TOM p129].)
+- Which deficiencies cause it? (Answer: Vitamins A, C and D, calcium and phosphorus [TOM p129].)
+- Which teeth suffer in nutritional hypoplasia? (Answer: Teeth formed within the first year after birth [TOM p129].)
+- Why are the pits in rows? (Answer: They mark matrix being formed at the time of the illness [TOM p129].)
+- Three exanthematous diseases? (Answer: Measles, chickenpox and scarlet fever [TOM p129].)
+- How do they harm enamel? (Answer: Prolonged high temperature affects ameloblasts [TOM p129].)
+- Which variety occurs in hypocalcemia? (Answer: Pitting [TOM p129].)
+- Prenatal hypoplasia affects which teeth? (Answer: Incisal two-thirds of maxillary primary incisors [TOM p129].)
+- What marks premature birth? (Answer: A wide band or line of enamel on primary teeth [TOM p129].)
+- Acid used before the gel? (Answer: 37 percent phosphoric acid for 1.5 or 2 minutes [TOM p131].)
+- Fluoride step? (Answer: 2 percent sodium fluoride for 4 minutes [TOM p131].)
+- Gel strength and instruction? (Answer: 40 percent calcium sucrose; no rinsing or eating for 30 minutes [TOM p131].)
+- Bleaching agent? (Answer: 30 percent hydrogen peroxide [TOM p131].)
+- Care of a mildly hypoplastic molar? (Answer: Fissure sealant and review every 6 months [TOM p131].)
+
+
+---
+
+<a id='om_m06_turners'></a>
+## Turner's Hypoplasia
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Local hypoplasia of one permanent tooth, Turner's tooth (TOM p129, DMR p472).
+- Periapical infection of, or trauma to, its deciduous predecessor (TOM p129, DMR p472).
+- Premolars most; anterior teeth less (TOM p129, DMR p472).
+- Brown spot to severe pitting; may hold cementum (TOM p130).
+- Mild hypomineralization may not show on the film (DMR p472).
+
+> [!TIP]
+> **Clinical Pearl:** One bad premolar in a clean mouth: ask about an abscess of the baby molar above it (TOM p129, DMR p472).
+
+> [!NOTE]
+> **Layman's Intuition — Leak From the Flat Above:**
+> The leak upstairs, an infected baby molar, spoils only the ceiling directly below.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Turner's hypoplasia; (b) Turner's tooth.
+* **Brief Answers (2 Marks each):** (1) Define Turner's tooth; (2) Two causes; (3) Commonest tooth and why; (4) Radiographic appearance; (5) Difference from radiation caries.
+
+### Say It Word for Word
+* **Turner's hypoplasia:** "localized type of hypoplasia is caused by local infection or trauma, called as 'turner's hypoplasia' and that tooth is called as 'turner's tooth'" *(TOM p129)*
+* **Turner's hypoplasia (DMR):** "This is used to describe a permanent tooth with a local hypoplastic defect in the crown." *(DMR p472)*
+
+
+#### 2. Pathogenesis
+
+* **Local infection:** a carious deciduous tooth causes periapical infection while the permanent crown is forming, and disturbs its **ameloblastic layer** *(TOM p129, DMR p472)*.
+* **Trauma:** a deciduous tooth driven into the alveolus disturbs the permanent bud. Result: yellow or brown stain, usually **labial**, or a true pit *(TOM p129)*.
+* The result is hypoplasia or, as DMR prints, "hypermineralization" *(p472)*; its features describe **hypomineralization**. Marked doubtful.
+
+
+#### 3. Clinical Features
+
+* **Site:** permanent **premolars**, since deciduous molars are the most often carious teeth *(TOM p129)*; mandibular premolars *(DMR p472)*.
+* **Anterior teeth** less often: their crowns form before periapical lesions develop in the deciduous anterior region *(TOM p129)*.
+* **Range:** mild brown discoloration to severe pitting and irregular crown *(TOM p130, DMR p472)*.
+* The defect may contain **cementum**, stained yellowish brown *(TOM p130)*.
+
+
+#### 4. Radiographic Features, Differential Diagnosis and Management
+
+* Hypoplastic area: **ill-defined radiolucent** region of the crown *(DMR p472)*.
+* Hypomineralized spot may **not be apparent**. It may mineralize by contact with saliva *(DMR p472)*.
+* **Radiation caries:** history of radiation, many teeth *(DMR p472)*.
+* **Management:** restore esthetics and function if root support is good *(DMR p472)*.
+
+**Must-draw:** Carious deciduous molar with a periapical lesion lying over the crown of the developing premolar; beside it the erupted pitted premolar. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Turner's versus Systemic Hypoplasia (TOM p129-130)
+
+| Feature | Turner's | Systemic |
+| --- | --- | --- |
+| Teeth | One | Several, symmetrical in time |
+| Cause | Local infection or trauma | Fever, deficiency |
+| Pattern | Irregular pit or stain | Horizontal rows |
+
+
+##### Infection versus Trauma (TOM p129)
+
+| Cause | Usual tooth | Result |
+| --- | --- | --- |
+| Infection | Premolar | Hypoplastic crown |
+| Trauma | Anterior tooth (extra) | Labial stain or pit |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Carious deciduous molar with a periapical lesion lying over the crown of the developing premolar; beside it the erupted pitted premolar.
+
+
+### High-Yield Viva Voce Pearls
+- Define Turner's tooth. (Answer: A permanent tooth with local hypoplasia from infection of or trauma to its predecessor [TOM p129, DMR p472].)
+- Two causes? (Answer: Local infection and trauma [TOM p129].)
+- Which cell layer is harmed? (Answer: Ameloblastic layer of the permanent bud [TOM p129].)
+- Commonest teeth? (Answer: Permanent premolars [TOM p129, DMR p472].)
+- Why premolars? (Answer: Deciduous molars above them are most often carious [TOM p129].)
+- Why are anterior teeth spared? (Answer: Their crowns form before deciduous periapical lesions develop [TOM p129].)
+- Effect of trauma? (Answer: Yellow or brown labial stain or a pit [TOM p129].)
+- What may fill the defect? (Answer: Cementum [TOM p130].)
+- Range of appearance? (Answer: Mild brown discoloration to severe pitting [TOM p130].)
+- How does hypoplasia look on the film? (Answer: An ill-defined radiolucent region [DMR p472].)
+- Why may a hypomineralized spot be missed? (Answer: Too little difference in radiopacity [DMR p472].)
+- How does radiation caries differ? (Answer: History of radiation and many teeth involved [DMR p472].)
+- Management? (Answer: Restore if root support is good [DMR p472].)
+
+
+---
+
+<a id='om_m06_syphilitic_teeth'></a>
+## Teeth of Congenital Syphilis
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Hutchinson's incisors and mulberry (Moon's) molars (TOM p129, DMR p472).
+- Screwdriver or barrel-shaped, notched upper central incisor (TOM p118, p129).
+- First molar with globular occlusal enamel, narrow occlusally (TOM p129, DMR p473).
+- 30 percent of affected people have these teeth (DMR p472).
+- Seen on films 4 to 5 years before eruption (DMR p473).
+
+> [!TIP]
+> **Clinical Pearl:** The normal incisor widens toward the edge. The syphilitic one narrows toward the edge and carries a notch (TOM p129, DMR p472).
+
+> [!NOTE]
+> **Layman's Intuition — Screwdriver and Berry:**
+> The front tooth is a notched screwdriver, the molar a berry.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Hutchinson's incisors; (b) Mulberry molar; (c) Dental signs of congenital syphilis.
+* **Brief Answers (2 Marks each):** (1) Shape of Hutchinson's incisor; (2) Cause of the notch; (3) Moon's molar; (4) Frequency; (5) When can they be seen on a film.
+
+### Say It Word for Word
+* **Mulberry molar:** "It is a characteristic syphilitic lesion of posterior teeth in which hyperplastic enamel develops with spherical aggregates or globules on the surface of dentin." *(TOM p117)*
+* **Moon's molar:** "It is syphilitic lesion of posterior teeth. First molar is commonly involved. Cusp of teeth show exaggerated rounded or nodular shapes." *(TOM p117)*
+* **Hutchinson's incisor:** "Center of the incisal edge shows typical notching. An affected tooth is screwdriver-shaped, with tapering marginal ridges converging toward the incisor edge." *(TOM p118)*
+
+
+#### 2. Cause
+
+* Direct infection of the developing tooth; the **spirochete has been found in the tooth germ** *(DMR p472)*.
+* **30 percent** of affected people develop hypoplasia of permanent incisors and first molars; primary teeth rarely *(DMR p472)*.
+
+
+#### 3. Hutchinson's Incisors
+
+* **Teeth:** maxillary central incisor, then maxillary lateral and mandibular central *(DMR p472-473)*.
+* **Shape:** screwdriver; mesial and distal surfaces taper from the middle of the crown to the **incisal edge**, not toward the cervix. May be **barrel-shaped** *(TOM p118, p129, DMR p472)*.
+* **Notch** in the incisal edge, from absence of the **central tubercle or calcification center** *(TOM p129)*.
+
+
+#### 4. Mulberry and Moon's Molars
+
+* **First molar.** Irregular crown; the enamel of the occlusal third is a mass of **globules** instead of cusps *(TOM p129, DMR p473)*.
+* Crown **narrower at the occlusal surface** than at the cervical margin; smaller, constricted occlusal third *(TOM p129, DMR p473)*.
+* **Moon's molar:** rounded or nodular cusps, narrow mesiodistally, squarish cusp outline from loss of occlusal angulation *(TOM p117)*.
+* **Names:** TOM describes them apart on p117 but uses mulberry, Moon's and **Fournier's** molar for the same tooth on p129. DMR treats mulberry and Moon's as one *(p472)*.
+* Enamel is called **hyperplastic** in TOM p117 and **hypoplastic** in DMR p473. Both kept.
+
+
+#### 5. Radiographic Features and Management
+
+* The changed shape is seen on the film *(DMR p473)*.
+* Crowns form at about **1 year**, so films may show it **4 to 5 years before eruption** *(DMR p473)*.
+* **Management:** esthetic correction of the defects *(DMR p473)*.
+
+**Must-draw:** Notched screwdriver incisor next to a normal incisor, and a first molar with a berry-like occlusal surface. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Hutchinson's Incisor versus Normal Incisor (TOM p118, p129)
+
+| Feature | Hutchinson's | Normal |
+| --- | --- | --- |
+| Widest part | Middle or cervical part | Near the incisal edge (extra) |
+| Incisal edge | Notched | Straight |
+
+
+##### Mulberry versus Moon's Molar in TOM p117
+
+| Feature | Mulberry | Moon's |
+| --- | --- | --- |
+| Surface | Globules of enamel | Rounded, nodular cusps |
+| Shape | Berry-like | Narrow mesiodistally, squarish cusp |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Notched screwdriver incisor next to a normal incisor, and a first molar with a berry-like occlusal surface.
+
+
+### High-Yield Viva Voce Pearls
+- Which teeth are affected in congenital syphilis? (Answer: Permanent incisors and first molars [TOM p129, DMR p472].)
+- Shape of Hutchinson's incisor? (Answer: Screwdriver or barrel shape with an incisal notch [TOM p118].)
+- Cause of the notch? (Answer: Absence of the central tubercle or calcification center [TOM p129].)
+- Where does the crown taper? (Answer: Toward the incisal edge, not the cervix [TOM p129].)
+- Which incisor is most often affected? (Answer: Maxillary central incisor [DMR p472-473].)
+- Describe a mulberry molar. (Answer: Occlusal enamel in a mass of globules instead of cusps [TOM p129].)
+- Describe Moon's molar. (Answer: First molar with rounded nodular cusps, narrow mesiodistally [TOM p117].)
+- Third name for the same molar? (Answer: Fournier's molar [TOM p129].)
+- How many affected people show these teeth? (Answer: 30 percent [DMR p472].)
+- Are primary teeth affected? (Answer: Rarely [DMR p472].)
+- Proof of direct infection? (Answer: The spirochete has been found in the tooth germ [DMR p472].)
+- When can films show the change? (Answer: 4 to 5 years before the teeth erupt [DMR p473].)
+- Treatment? (Answer: Esthetic correction of the hypoplastic defects [DMR p473].)
+
+
+---
+
+<a id='om_m06_fluorosis'></a>
+## Dental Fluorosis
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Mottled enamel from fluoride above 1 ppm during tooth formation (TOM p130).
+- Acts on ameloblasts, matrix and maturation; amelogenin is retained (TOM p130).
+- Permanent dentition worse than primary (TOM p130).
+- Scores 0 to 9 by appearance (TOM p130).
+- Severe form: pits, brown stain, fracture, corroded look (TOM p130).
+
+> [!TIP]
+> **Clinical Pearl:** Dry the tooth before scoring. Thin white lines along the perikymata show only on a wiped, dry surface (TOM p130).
+
+> [!NOTE]
+> **Layman's Intuition — Too Much Salt:**
+> A little salt helps the dish, too much spoils it. Fluoride is the same.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe dental fluorosis: pathogenesis, classification, clinical and radiographic features and management.
+* **Short Notes (5 Marks each):** (a) Mottled enamel; (b) Clinical scores of dental fluorosis; (c) Pathogenesis of fluorosis.
+* **Brief Answers (2 Marks each):** (1) Level of fluoride that causes mottling; (2) Snow-capping; (3) Score 5; (4) Why fluorosed teeth stain; (5) Radiographic picture of the severe form.
+
+### Say It Word for Word
+* **Dental fluorosis:** "Drinking water that contains in excess of 1 PPM (part per million) fluoride can affect the ameloblasts during the tooth formation stage and can cause the clinical entity called as 'mottled enamel'." *(TOM p130)*
+
+
+#### 2. Pathogenesis
+
+*(TOM p130)*
+
+| Stage | Effect |
+| :--- | :--- |
+| **Formative** | Ameloblasts disturbed; higher fluoride interferes with calcification of matrix |
+| **Matrix formation** | Less matrix, altered composition, altered ion transport |
+| **Maturation** | **Amelogenin proteins are retained**, leaving hypomineralized enamel |
+
+
+#### 3. Classification
+
+### General *(TOM p130)*
+* **Questionable:** occasional white flecks or spots.
+* **Mild:** white opaque areas over more of the surface.
+* **Moderate and severe:** pitting, brown staining, sometimes a corroded look.
+
+### Clinical Scores *(TOM p130)*
+
+| Score | Appearance |
+| :--- | :--- |
+| **0** | Normal translucency of glossy creamy-white enamel after wiping and drying |
+| **1** | Thin white opaque lines along the perikymata; sometimes snow-capping of cusps |
+| **2** | Lines more pronounced, merging into small cloudy areas |
+| **3** | Cloudy areas spread over many parts, white lines between |
+| **4** | Entire surface markedly opaque or chalky white |
+| **5** | Opaque, with round pits under **2 mm** in diameter |
+| **6** | Pits merge into bands under **2 mm** in vertical height |
+| **7** | Outermost enamel lost irregularly, **less than half** the surface |
+| **8** | Outermost enamel lost over **more than half**; the rest is opaque |
+| **9** | Most outer enamel lost, shape changed; cervical rim of opaque enamel |
+
+
+#### 4. Clinical Features
+
+* Primary teeth less severely affected than permanent *(TOM p130)*.
+* **Yellow to brown stain**, from coloring agents of food and medicine and from breakdown of the extra protein in hypomineralized enamel *(TOM p130)*.
+* Moderate to severe: tendency to **wear or fracture**; white patches become striated, pitted and mottled *(TOM p130)*.
+
+
+#### 5. Radiographic Features
+
+*(TOM p131)*
+* **Mild:** a pit on the mesial or distal border is visible; on the labial or lingual surface it is unnoticed or a slight darkness.
+* **Moderate:** rounded dark shadows crossing the tooth in **straight lines**.
+* **Severe:** crown markedly **shriveled**; small spikes of tooth on a short stunted base.
+* **Other:** enlarged pulp chamber and marrow spaces.
+
+
+#### 6. Management
+
+* **Bleaching solution for fluoride stains** *(TOM p145)*: anesthetic ether **0.2 mL**; hydrochloric acid 30 percent, **1 mL** (etches); hydrogen peroxide 30 percent, **1 mL** (bleaches).
+* Otherwise as for enamel hypoplasia: restoration, microabrasion with 30 percent hydrogen peroxide, calcium sucrose phosphate gel, sealants, veneers and crowns *(TOM p131-132)*.
+
+**Must-draw:** Ten incisors in a row numbered 0 to 9, from glossy to lost outer enamel with a cervical rim. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Mild, Moderate and Severe on the Film (TOM p131)
+
+| Form | Film |
+| --- | --- |
+| Mild | Pit at the proximal border |
+| Moderate | Rows of round dark shadows |
+| Severe | Shriveled crown, spikes on a stunted base |
+
+
+##### Scores That Are Often Confused (TOM p130)
+
+| Score | Key |
+| --- | --- |
+| 5 | Separate pits under 2 mm |
+| 6 | Pits merged into bands |
+| 7 | Less than half of the surface lost |
+| 8 | More than half lost |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Ten incisors in a row numbered 0 to 9, from glossy to lost outer enamel with a cervical rim.
+
+
+### High-Yield Viva Voce Pearls
+- Fluoride level that causes mottling? (Answer: More than 1 ppm in drinking water [TOM p130].)
+- Which cells are affected? (Answer: Ameloblasts [TOM p130].)
+- Which protein is retained in the maturation phase? (Answer: Amelogenin [TOM p130].)
+- Which dentition is worse? (Answer: Permanent [TOM p130].)
+- What are the lines of score 1? (Answer: Thin white opaque lines along the perikymata [TOM p130].)
+- Score 4? (Answer: Entire surface markedly opaque or chalky white [TOM p130].)
+- Score 5? (Answer: Round pits less than 2 mm in diameter [TOM p130].)
+- Score 6? (Answer: Pits merge into bands under 2 mm in height [TOM p130].)
+- Score 7 versus 8? (Answer: Outer enamel lost over less than half, or more than half [TOM p130].)
+- Score 9? (Answer: Major loss of outer enamel, changed shape and a cervical rim of opaque enamel [TOM p130].)
+- Why do these teeth turn brown? (Answer: Food and medicine stains and breakdown of extra protein [TOM p130].)
+- Moderate form on a film? (Answer: Rounded dark shadows in straight lines across the tooth [TOM p131].)
+- Severe form on a film? (Answer: Shriveled crown with small spikes on a stunted base [TOM p131].)
+- What happens to the pulp chamber? (Answer: It may be enlarged [TOM p131].)
+- Bleaching solution? (Answer: Ether 0.2 mL, hydrochloric acid 30 percent 1 mL and hydrogen peroxide 30 percent 1 mL [TOM p145].)
+
+
+---
+
+<a id='om_m06_eruption_time'></a>
+## Premature and Delayed Eruption; Premature Exfoliation
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Premature: before the normal time; often lower deciduous centrals (TOM p132).
+- Causes: family, thyroid, adrenal and gonads, early loss of deciduous teeth (TOM p132).
+- Delayed: rickets, cretinism, cleidocranial dysplasia, fibromatosis gingivae (TOM p132).
+- Premature exfoliation: Papillon-Lefevre syndrome, hypophosphatasia (TOM p135-136).
+- Alveolar bone loss lies behind early shedding (TOM p136).
+
+> [!TIP]
+> **Clinical Pearl:** Baby teeth lost early, with bone loss and no trauma, point to a general disease. Refer before replacing them (inference from TOM p135-136).
+
+> [!NOTE]
+> **Layman's Intuition — Train Time Table:**
+> Trains run early, late, or leave the station too soon. Look for the fault in the whole line.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Premature eruption; (b) Delayed eruption; (c) Premature exfoliation.
+* **Brief Answers (2 Marks each):** (1) Endocrine causes of premature eruption; (2) Systemic causes of delayed eruption; (3) Local cause of delayed eruption; (4) Syndrome with premature exfoliation; (5) Two blood or metabolic disorders with early tooth loss.
+
+### Say It Word for Word
+* **Premature eruption:** "The eruption of teeth may occur before their normal eruption time." *(TOM p132)*
+
+
+#### 2. Premature Eruption
+
+*(TOM p132)*
+* **Etiology:** familial; endocrine (**thyroid, adrenals, gonads**; adrenogenital syndrome).
+* **Site:** one or two teeth, mostly deciduous mandibular central incisors.
+* Well formed and normal, but may be **mobile**.
+* Early loss of deciduous teeth may bring permanent teeth in early.
+* DMR places **natal and neonatal teeth** here: inconvenience in suckling, soft tissue trauma; extract or round the edge *(p463)*.
+
+
+#### 3. Delayed Eruption
+
+*(TOM p132)*
+* **Systemic:** rickets, cretinism, cleidocranial dysplasia.
+* **Local:** fibromatosis gingivae, where dense tissue blocks eruption.
+* **Features:** partly impacted permanent teeth, deviated eruption path, pseudoanodontia.
+* **Management:** extract the primary tooth and keep a **space maintainer** until the permanent tooth erupts.
+
+
+#### 4. Premature Exfoliation
+
+*(TOM p135-136)*
+
+| Group | Causes |
+| :--- | :--- |
+| **Syndrome** | Papillon-Lefevre |
+| **Hereditary** | Familial juvenile periodontitis, familial fibrous dysplasia |
+| **Listed as nutritional** | Hypophosphatasia, cyclic neutropenia (printed so) |
+| **Others** | Histiocytosis, acrodynia |
+
+* **Features:** widespread loss of alveolar bone; loosening, migration and spontaneous loss of teeth.
+* **Management:** none, except to correct the cause.
+
+**Must-draw:** Time line with the normal eruption date in the middle, causes of early eruption on the left and of delay on the right. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Premature versus Delayed Eruption (TOM p132)
+
+| Point | Premature | Delayed |
+| --- | --- | --- |
+| Endocrine link | Thyroid, adrenal, gonads | Cretinism |
+| Local cause | Early loss of the deciduous tooth | Fibromatosis gingivae |
+| Management | As for natal teeth | Extract primary tooth, space maintainer |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Time line with the normal eruption date in the middle, causes of early eruption on the left and of delay on the right.
+
+
+### High-Yield Viva Voce Pearls
+- Which teeth usually erupt early? (Answer: Deciduous mandibular central incisors [TOM p132].)
+- Which glands alter eruption? (Answer: Thyroid, adrenals and gonads [TOM p132].)
+- Which syndrome gives early eruption? (Answer: Adrenogenital syndrome [TOM p132].)
+- When do permanent teeth erupt early? (Answer: After premature loss of deciduous teeth [TOM p132].)
+- Systemic causes of delay? (Answer: Rickets, cretinism and cleidocranial dysplasia [TOM p132].)
+- Local cause of delay? (Answer: Fibromatosis gingivae [TOM p132].)
+- Which false picture may delayed eruption give? (Answer: Pseudoanodontia [TOM p132].)
+- Management of delayed eruption? (Answer: Extract the primary tooth and use a space maintainer [TOM p132].)
+- Syndrome with premature exfoliation? (Answer: Papillon-Lefevre syndrome [TOM p135].)
+- Hereditary causes of premature exfoliation? (Answer: Familial juvenile periodontitis and familial fibrous dysplasia [TOM p135].)
+- Two more causes? (Answer: Hypophosphatasia and cyclic neutropenia [TOM p136].)
+- What is lost before the tooth? (Answer: Supporting alveolar bone [TOM p136].)
+- Management of premature exfoliation? (Answer: Correct the etiological factor [TOM p136].)
+
+
+---
+
+<a id='om_m06_impacted_teeth'></a>
+## Embedded and Impacted Teeth
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Embedded: no eruptive force. Impacted: a physical barrier (TOM p132, DMR p464).
+- Third molars, then maxillary canines (TOM p132, DMR p464).
+- Winter: mesioangular, distoangular, vertical, horizontal (TOM p132-133).
+- Risks: dentigerous cyst, pocket, root resorption, pain, trismus (TOM p132).
+- Surgical exposure with orthodontics for a canine; removal if symptomatic (TOM p134).
+
+> [!TIP]
+> **Clinical Pearl:** Name it by the crown. The way the crown points gives the impaction its name (TOM p132-133).
+
+> [!NOTE]
+> **Layman's Intuition — Car Behind a Wall:**
+> Embedded: the engine does not start. Impacted: the engine runs, but a wall is in front.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define embedded and impacted teeth. Describe the etiology, clinical features, Winter's classification, complications and management.
+* **Short Notes (5 Marks each):** (a) Winter's classification of impacted mandibular third molars; (b) Effects of impacted teeth; (c) Causes of impaction.
+* **Brief Answers (2 Marks each):** (1) Embedded versus impacted; (2) Commonest impacted teeth; (3) Systemic diseases with impaction; (4) Mesioangular impaction; (5) Complications of surgical removal.
+
+### Say It Word for Word
+* **Embedded teeth:** "Embedded teeth are those which are unerupted, usually because of lack of eruptive force." *(TOM p132)*
+* **Impacted teeth:** "Impacted teeth are those which are prevented from erupting by some physical barrier in eruption path." *(TOM p132)*
+
+
+#### 2. Etiology
+
+*(TOM p132)*
+* **Lack of space:** crowding; early loss of deciduous teeth with closure of the space.
+* **Rotation** of the tooth bud: wrong direction.
+* **Systemic disease:** osteopetrosis, ectodermal dysplasia, cleidocranial dysostosis, rickets, cretinism.
+* **Overlying cyst or tumor.**
+* **Trauma.**
+
+
+#### 3. Clinical Features and Effects
+
+* **Site:** maxillary and mandibular third molars and maxillary canines, then premolars and supernumerary teeth *(TOM p132)*. Mandibular third molars more than maxillary *(DMR p464)*.
+
+### Effects *(TOM p132)*
+1. **Dentigerous cyst** and destruction of bone.
+2. Periodontal pocket and infection.
+3. **Resorption of roots** of adjacent teeth.
+4. Periodic pain and **trismus** when infected.
+5. Referred pain.
+6. Other cysts and tumors.
+
+
+#### 4. Winter's Classification of the Mandibular Third Molar
+
+*(TOM p132-133)*
+
+| Type | Position |
+| :--- | :--- |
+| **Mesioangular** | Oblique; crown points mesially, usually touching the distal surface of the second molar |
+| **Distoangular** | Oblique; crown points distally to the ramus, roots near the distal root of the second molar |
+| **Vertical** | Normal vertical position, blocked by the second molar or the anterior border of the ramus |
+| **Horizontal** | Horizontal to the body of the mandible; crown may or may not touch the second molar |
+
+The diagram in the book also shows **inverted** and **transverse** impaction *(TOM p133, Fig 6.62)*.
+
+The film shows the extent and type of impaction; Winter's lines help to plan surgery *(DMR p464)*. If a **large follicular cyst** is present, advise **CT** before surgery *(DMR p464, figure legend)*.
+
+
+#### 5. Management
+
+* **Surgical exposure** with orthodontic treatment, as for maxillary canines *(TOM p134)*.
+* **Surgical removal** when the tooth causes problems *(TOM p134, DMR p464)*.
+* **Complications:** transient or permanent sensory loss, alveolitis, trismus, infection, fracture, periodontal injury, injury to adjacent teeth *(TOM p134)*.
+
+**Must-draw:** Four sketches of the lower third molar against the second molar and ramus: mesioangular, distoangular, vertical and horizontal. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Embedded, Impacted and Submerged (TOM p132, p134, DMR p464)
+
+| Term | Reason | Position |
+| --- | --- | --- |
+| Embedded | No eruptive force | Unerupted |
+| Impacted | Physical barrier | Unerupted or partly erupted |
+| Submerged | Ankylosis | Below the plane of occlusion |
+
+
+##### Winter's Four Positions (TOM p132-133)
+
+| Type | Crown points |
+| --- | --- |
+| Mesioangular | To the second molar, oblique |
+| Distoangular | To the ramus, oblique |
+| Vertical | Upward |
+| Horizontal | Forward, lying flat |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four sketches of the lower third molar against the second molar and ramus: mesioangular, distoangular, vertical and horizontal.
+
+
+### High-Yield Viva Voce Pearls
+- Define embedded tooth. (Answer: Unerupted because of lack of eruptive force [TOM p132, DMR p464].)
+- Define impacted tooth. (Answer: Prevented from erupting by a physical barrier [TOM p132, DMR p464].)
+- Commonest impacted teeth? (Answer: Third molars and maxillary canines [TOM p132, DMR p464].)
+- Main local cause? (Answer: Lack of space from crowding or early loss of deciduous teeth [TOM p132].)
+- Systemic diseases with impaction? (Answer: Osteopetrosis, ectodermal dysplasia, cleidocranial dysostosis, rickets and cretinism [TOM p132].)
+- Who classified third molar impactions? (Answer: Winter [TOM p132].)
+- Describe mesioangular impaction. (Answer: Oblique tooth with the crown pointing mesially to the second molar [TOM p132].)
+- Describe distoangular impaction. (Answer: Crown points distally to the ramus [TOM p133].)
+- What blocks a vertical impaction? (Answer: Second molar or the anterior border of the ramus [TOM p133].)
+- Which cyst goes with impacted teeth? (Answer: Dentigerous cyst [TOM p132].)
+- Effect on neighboring teeth? (Answer: Root resorption and periodontal pockets [TOM p132].)
+- Treatment for an impacted maxillary canine? (Answer: Surgical exposure with orthodontic treatment [TOM p134].)
+- Complications of surgery? (Answer: Sensory loss, alveolitis, trismus, infection, fracture and periodontal injury [TOM p134].)
+- When is CT advised in DMR? (Answer: When a large follicular cyst accompanies the tooth [DMR p464].)
+
+
+---
+
+<a id='om_m06_third_molar_assessment'></a>
+## Radiographic Assessment of the Impacted Mandibular Third Molar
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Look at angulation, crown, root, canal, depth, bone and ramus (TOM p133-134).
+- Tramlines are the two thin opaque walls of the inferior dental canal (TOM p133).
+- Lost, narrowed, diverted tramlines or a dark band show contact (TOM p133).
+- Winter's lines: white, amber, red (TOM p133).
+- Red line 5 mm or more: difficult extraction (TOM p133-134).
+
+> [!TIP]
+> **Clinical Pearl:** White for the teeth, amber for the bone, red for the danger. The red line is measured from the amber line down to the elevator point (TOM p133).
+
+> [!NOTE]
+> **Layman's Intuition — Digging Near a Pipe:**
+> Before digging, measure the depth and find where the pipe runs. Red line and tramlines.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p147, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Describe the radiographic assessment of an impacted mandibular third molar.
+* **Short Notes (5 Marks each):** (a) Tramlines (TB); (b) Winter's lines; (c) Assessment of depth of an impacted third molar.
+* **Brief Answers (2 Marks each):** (1) What are tramlines; (2) Meaning of loss of tramlines; (3) White, amber and red lines; (4) Critical length of the red line; (5) Second molar root method.
+
+### Say It Word for Word
+* **Tramlines:** "The normal radiographic appearance of canal is too thin radiopaque line called as 'tramlines', which is evident across the root" *(TOM p133)*
+* **Red line:** "The third line or red line is a perpendicular dropped from the white line to the point of application of elevator, but it is measured from the amber line to this point of application of elevator." *(TOM p133)*
+
+
+#### 2. What to Examine
+
+*(TOM p133-134)*
+
+| Part | Look for |
+| :--- | :--- |
+| **General** | Angulation, depth in alveolar bone, buccal or lingual obliquity |
+| **Crown** | Size, shape, extent of caries, severity of resorption |
+| **Root** | Number, shape, curvature (favorable or not), stage of development |
+| **Canal** | Relation of apices to the inferior dental canal; roots may be grooved or, rarely, tunneled |
+| **Bone** | Position of the ascending ramus (access), amount of overlying bone, texture and density, old pericoronal infection |
+
+
+#### 3. Tramlines
+
+The normal canal shows as **two thin radiopaque lines** across the root *(the book prints "too thin radiopaque line")* *(TOM p133)*.
+
+| Sign | Meaning *(TOM p133)* |
+| :--- | :--- |
+| **Loss of tramlines** | Root and canal are in contact |
+| **Narrowing of tramlines** | Lingual aspect of the root is grooved |
+| **Change in direction at the apex** | Apex is grooved |
+| **Radiolucent band across the root** | Root is tunneled by the canal |
+
+
+#### 4. Winter's Lines
+
+Three imaginary lines on a **geometrically accurate periapical radiograph** *(TOM p133-134)*.
+
+1. **White line:** along the **occlusal surfaces** of the erupted first and second molars.
+2. **Amber line:** along the **crest of the interdental bone** between first and second molars, extended distally along the internal oblique ridge. It shows the margin of alveolar bone around the tooth.
+3. **Red line:** perpendicular from the white line to the **point of application of the elevator**, measured from the amber line. It gives the **depth** in the mandible.
+
+**Rule:** red line of **5 mm or more** means a sufficiently difficult extraction.
+
+
+#### 5. Second Molar Root Method
+
+* Divide the second molar root horizontally into **three parts**. Draw a horizontal line from the point of application of the elevator to the second molar *(TOM p134)*.
+
+| Point lies opposite | Extraction |
+| :--- | :--- |
+| **Coronal third** | Easy |
+| **Middle third** | Moderate |
+| **Apical third** | Difficult |
+
+**Must-draw:** Mesioangular third molar beside the second molar with white, amber and red lines; below it four small roots showing the tramline signs. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Winter's Lines (TOM p133-134)
+
+| Line | Drawn along | Tells |
+| --- | --- | --- |
+| White | Occlusal surfaces of the molars | Level of occlusion |
+| Amber | Crest of interdental bone | Margin of bone |
+| Red | Perpendicular to the elevator point | Depth; 5 mm or more is difficult |
+
+
+##### Four Tramline Signs (TOM p133)
+
+| Sign | Root and canal |
+| --- | --- |
+| Lost | Contact |
+| Narrowed | Lingual groove |
+| Diverted | Groove at the apex |
+| Dark band | Tunnel |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Mesioangular third molar beside the second molar with white, amber and red lines; below it four small roots showing the tramline signs.
+
+
+### High-Yield Viva Voce Pearls
+- What are tramlines? (Answer: The two thin radiopaque lines of the inferior dental canal [TOM p133].)
+- Loss of tramlines means? (Answer: Root and canal are in contact [TOM p133].)
+- Narrowing of tramlines means? (Answer: Lingual aspect of the root is grooved by the canal [TOM p133].)
+- Change in direction at the apex means? (Answer: The apex is grooved [TOM p133].)
+- A radiolucent band across the root means? (Answer: The canal tunnels through the root [TOM p133].)
+- Two methods to assess depth? (Answer: Winter's lines and the second molar root method [TOM p133].)
+- Where is the white line? (Answer: Along the occlusal surfaces of the first and second molars [TOM p133].)
+- Where is the amber line? (Answer: Along the interdental bone crest between the molars, extended distally along the internal oblique ridge [TOM p133].)
+- Where is the red line? (Answer: Perpendicular from the white line to the elevator point, measured from the amber line [TOM p133].)
+- Critical length of the red line? (Answer: 5 mm or more [TOM p134].)
+- Which film is needed for Winter's lines? (Answer: A geometrically accurate periapical radiograph [TOM p133].)
+- Elevator point opposite the middle third? (Answer: Moderate difficulty [TOM p134].)
+- What do you note in the roots? (Answer: Number, shape, curvature and stage of development [TOM p133].)
+- Why look at the ramus? (Answer: It decides the access to the tooth [TOM p134].)
+
+
+---
+
+<a id='om_m06_ankylosis'></a>
+## Ankylosis (Submerged Teeth)
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Fusion of cementum or dentin with alveolar bone (TOM p134).
+- Submerged teeth lie below the plane of occlusion (DMR p464).
+- Mandibular deciduous first molar most often (TOM p134).
+- Solid sound on percussion, no mobility (TOM p134).
+- Film: break in the periodontal ligament space (TOM p134).
+
+> [!TIP]
+> **Clinical Pearl:** Tap it and compare. A solid note instead of the normal dull, cushioned one means no ligament (TOM p134).
+
+> [!NOTE]
+> **Layman's Intuition — Post Set in Cement:**
+> A post in loose soil gives a dull sound and moves a little. A post in cement rings and stays.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Ankylosis of teeth; (b) Submerged teeth; (c) Infraocclusion.
+* **Brief Answers (2 Marks each):** (1) Define ankylosis; (2) Commonest tooth; (3) Percussion sound; (4) Radiographic sign; (5) Effects on the permanent tooth.
+
+### Say It Word for Word
+* **Submerged teeth:** "Submerged teeth are deciduous teeth that have undergone variable degree of root resorption and then have become ankylosed to bone." *(TOM p134)*
+* **Ankylosis:** "Ankylosis occurs due to anatomic fusion of cementum or dentin with alveolar bone." *(TOM p134)*
+* **Submerged teeth (DMR):** "Submerged teeth are those which, lie below the plane of occlusion." *(DMR p464)*
+
+
+#### 2. Etiology
+
+*(TOM p134)*
+* Regarded as an interruption in the **rhythm of eruption**.
+* **Familial** pattern; local change in metabolism.
+* **Trauma:** breaks the ligament, the natural barrier that keeps osteoblasts from laying bone on cementum.
+* **Infection**; abnormal **tongue pressure**.
+* Chemical and thermal irritation, local failure of bone growth, injury.
+* Unerupted permanent teeth may be ankylosed by **enostosis of enamel**.
+
+
+#### 3. Clinical Features
+
+*(TOM p134)*
+* **Age:** second decade.
+* **Site:** mandibular deciduous **first molars**, then anterior teeth. One ankylosed tooth makes others more likely.
+* **Infraocclusion:** the tooth sinks below the occlusal level.
+* **No mobility**, even after root resorption.
+* **Percussion:** solid sound, against the dull cushioned sound of a normal tooth.
+* **Effects:** exfoliation and replacement prevented, malocclusion, local periodontal disturbance, caries.
+
+
+#### 4. Radiographic Features and Management
+
+* **Break in the continuity** of the ligament space marks the area of ankylosis *(TOM p134)*.
+* Look for the permanent successor; it may be absent *(DMR p464, figure legend)*.
+* **Management:** observe; surgical excision if required *(TOM p134)*.
+
+**Must-draw:** Deciduous molar below the occlusal line, its root joined to bone where the ligament line is broken. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Ankylosed versus Normal Tooth (TOM p134)
+
+| Test | Ankylosed | Normal |
+| --- | --- | --- |
+| Percussion | Solid sound | Dull, cushioned sound |
+| Mobility | None | Physiologic |
+| Ligament space | Broken or absent | Continuous |
+| Level | Below occlusion | At occlusion |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Deciduous molar below the occlusal line, its root joined to bone where the ligament line is broken.
+
+
+### High-Yield Viva Voce Pearls
+- Define ankylosis. (Answer: Anatomic fusion of cementum or dentin with alveolar bone [TOM p134].)
+- What are submerged teeth? (Answer: Deciduous teeth ankylosed after some root resorption, lying below the occlusal plane [TOM p134, DMR p464].)
+- Commonest tooth? (Answer: Mandibular deciduous first molar [TOM p134].)
+- Decade? (Answer: Second [TOM p134].)
+- Sound on percussion? (Answer: Solid [TOM p134].)
+- Why is it not mobile? (Answer: There is no ligament between tooth and bone [TOM p134].)
+- How does trauma cause it? (Answer: It breaks the ligament that keeps osteoblasts off the cementum [TOM p134].)
+- How may an unerupted permanent tooth be ankylosed? (Answer: By enostosis of enamel [TOM p134].)
+- What is infraocclusion? (Answer: Tooth lies below the level of occlusion [TOM p134].)
+- Radiographic sign? (Answer: Break in the continuity of the periodontal ligament space [TOM p134].)
+- Effect on the successor? (Answer: Delayed eruption of the permanent tooth [TOM p134].)
+- Management? (Answer: Observation, surgical excision if required [TOM p134].)
+
+
+---
+
+<a id='om_m06_transposition_ectopic'></a>
+## Transposition, Eruption Sequestrum and Ectopic Eruption
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Transposition: two teeth have exchanged positions (TOM p134, DMR p463).
+- Permanent canine: with the lateral incisor in TOM (p134), first premolar in DMR (p463).
+- Eruption sequestrum: spicule of dead bone over an erupting permanent molar (TOM p135).
+- Ectopic eruption: tooth erupts at the wrong place; boys more (TOM p135).
+- Permanent first molar may lock against the primary second molar (TOM p135).
+
+> [!TIP]
+> **Clinical Pearl:** A sliver of bone on the gum over an erupting molar in a child needs no surgery in most cases. It comes away by itself (TOM p135).
+
+> [!NOTE]
+> **Layman's Intuition — Wrong Seats:**
+> Two people swapped seats, one is sitting on another, and one left a crumb on the chair.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Transposition; (b) Eruption sequestrum; (c) Ectopic eruption.
+* **Brief Answers (2 Marks each):** (1) Tooth most often transposed; (2) Does transposition occur in primary teeth; (3) Site of eruption sequestrum; (4) Causes of ectopic eruption; (5) Appliance for ectopic first molar.
+
+### Say It Word for Word
+* **Transposition:** "Tooth may be found occupying an unusual position in relation to other teeth, in the dental arch, i.e. two teeth apparently exchanging their position." *(TOM p134)*
+* **Eruption sequestrum:** "It is a tiny irregular spicule of nonviable bone overlying the crown of an erupting permanent molar." *(TOM p135)*
+* **Ectopic eruption:** "In this condition, eruption of the teeth does not occur at normal location." *(TOM p135)*
+
+
+#### 2. Transposition
+
+* **Permanent canine** most often: with the **lateral incisor** *(TOM p134)*; with the **first premolar** *(DMR p463; also the TOM figures 6.68 and 6.69)*. Both kept.
+* The **second premolar** may lie between the first and second molars *(TOM p134, DMR p463)*.
+* Central with lateral incisor is rare. **Not in the primary dentition** *(TOM p134)*.
+* **Film:** unusual sequence of teeth *(TOM p134, DMR p463)*.
+* **Management:** alter the teeth prosthetically for function and esthetics *(TOM p135, DMR p463)*; orthodontics may bring them to the correct place *(DMR p463)*.
+
+
+#### 3. Eruption Sequestrum
+
+*(TOM p135)*
+* As a molar erupts it may separate a small **corkscrew-like** piece of bone. If the spicule is large or eruption is fast, it is not fully resorbed.
+* Lies over the **central occlusal fossa**, within soft tissue. As cusps emerge it sequestrates through the mucosa and is lost.
+* **Symptoms:** slight soreness, from compression and movement of the spicule on chewing.
+* **Film:** tiny irregular opacity over the central fossa, **separate from the tooth**.
+* **Management:** remove the spicule if necessary.
+
+
+#### 4. Ectopic Eruption
+
+*(TOM p135)*
+* **Etiology:** large teeth; small or posteriorly placed maxilla; abnormal angulation; delayed calcification.
+* **Boys** more than girls. The tooth is often **lingual** to its normal place.
+* The permanent first molar erupts into the roots of the **primary second molar** and may destroy its distal root. It may become **hopelessly locked** and cause premature exfoliation.
+* **Management:** **brass looped wires** in the contact area.
+
+**Must-draw:** Three panels: canine and premolar exchanged, spicule over a molar fossa, first molar locked under the primary second molar. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three Eruption Faults (TOM p134-135)
+
+| Point | Transposition | Eruption sequestrum | Ectopic eruption |
+| --- | --- | --- | --- |
+| Problem | Two teeth exchanged | Bone spicule over crown | Wrong location |
+| Tooth | Permanent canine | Permanent molar | Permanent first molar |
+| Treatment | Prosthetic, orthodontic | Remove if needed | Brass wire |
+
+
+##### Partner of the Transposed Canine (TOM p134, DMR p463)
+
+| Book | Partner |
+| --- | --- |
+| TOM text | Lateral incisor |
+| DMR and TOM figures | First premolar |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three panels: canine and premolar exchanged, spicule over a molar fossa, first molar locked under the primary second molar.
+
+
+### High-Yield Viva Voce Pearls
+- Define transposition. (Answer: Two teeth have exchanged positions in the arch [TOM p134, DMR p463].)
+- Tooth most often involved? (Answer: Permanent canine [TOM p134].)
+- Its partner in each book? (Answer: Lateral incisor in TOM, first premolar in DMR [TOM p134, DMR p463].)
+- Does it occur in primary teeth? (Answer: No [TOM p134].)
+- Which transposition is rare? (Answer: Central with lateral incisor [TOM p134, DMR p463].)
+- What is an eruption sequestrum? (Answer: A spicule of nonviable bone over an erupting permanent molar [TOM p135].)
+- Where does the spicule lie? (Answer: Over the central occlusal fossa, within soft tissue [TOM p135].)
+- Symptoms? (Answer: Slight soreness on chewing [TOM p135].)
+- Film appearance? (Answer: Tiny irregular opacity separate from the tooth [TOM p135].)
+- Why is the spicule not resorbed? (Answer: It is large or eruption is fast [TOM p135].)
+- Causes of ectopic eruption? (Answer: Large teeth, small or posterior maxilla, abnormal angulation and delayed calcification [TOM p135].)
+- Which root may be destroyed? (Answer: Distal root of the primary second molar [TOM p135].)
+- Treatment of ectopic eruption? (Answer: Brass looped wires in the contact area [TOM p135].)
+- Which sex has more ectopic eruption? (Answer: Boys [TOM p135].)
+
+
+---
+
+<a id='om_m06_attrition'></a>
+## Attrition
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Physiologic wear from tooth-to-tooth contact (TOM p136, DMR p473).
+- Pathological when it causes functional, esthetic or sensitivity problems (TOM p136).
+- Palatal cusps of upper and buccal cusps of lower teeth wear most (TOM p136, DMR p474).
+- First sign: a small polished facet (TOM p136).
+- Freeway space may stay normal by dentoalveolar compensation (TOM p137).
+
+> [!TIP]
+> **Clinical Pearl:** Worn teeth do not always mean lost vertical dimension. The alveolus may have grown to compensate, so measure before you build up (TOM p137).
+
+> [!NOTE]
+> **Layman's Intuition — Two Millstones:**
+> Stone on stone: both faces become flat.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe attrition: types, etiology, clinical and radiographic features and management.
+* **Short Notes (5 Marks each):** (a) Physiological and pathological attrition; (b) Dentoalveolar compensation; (c) Splints in bruxism.
+* **Brief Answers (2 Marks each):** (1) Define attrition; (2) First sign; (3) Cusps most worn; (4) Pulp changes; (5) Occupational attrition.
+
+### Say It Word for Word
+* **Attrition:** "It is the physiologic wearing away of teeth because of tooth-to-tooth contact, as in mastication." *(TOM p136)*
+* **Attrition (DMR):** "It is the physiological wearing away of the dentition resulting from occlusal contacts between the maxillary and mandibular teeth." *(DMR p473)*
+
+
+#### 2. Types and Etiology
+
+* **Physiological:** normal aging and mastication. It keeps a good crown-root ratio and gains **1 cm** of intercoronal space, which helps third molars erupt *(TOM p136)*.
+* **Pathological:** abnormal occlusion, chewing pattern or tooth structure *(TOM p136)*; excessive, as from bruxism *(DMR p474)*.
+
+### Causes of Pathological Attrition *(TOM p136)*
+* **Abnormal occlusion:** malocclusion and crowding; tooth loss, which loads the remaining teeth; premature contact in edge-to-edge bite.
+* **Abnormal chewing habits:** bruxism; chronic chewing of coarse, abrasive food or tobacco.
+* **Occupation:** abrasive dust in the mouth.
+* **Structural defect:** amelogenesis and dentinogenesis imperfecta.
+* DMR: depends on abrasive diet, salivary factors, mineralization and emotional tension *(p473-474)*.
+
+
+#### 3. Clinical Features
+
+* **99 percent** of young adults *(DMR p474)*. **Men** more, from greater masticatory force *(TOM p136, DMR p474)*.
+* **Surfaces:** occlusal, incisal and proximal only. Severe wear is seldom seen in primary teeth *(TOM p136)*.
+* **Most worn:** palatal cusps of maxillary and buccal cusps of mandibular posterior teeth *(TOM p136, DMR p474)*.
+* **First sign:** small polished **facet** on a cusp tip or ridge; slight flattening of an incisal edge *(TOM p136)*. Lower incisal edges become pitted *(DMR p474)*.
+* Similar facets at **contact points**, from slight mobility in the socket *(TOM p137)*.
+* Exposed dentin turns brown. Cusps flatten; the **dental arch shortens**; secondary dentin forms *(TOM p137)*.
+* **Pathological:** severe loss, faster and less uniform *(TOM p137, DMR p474)*.
+
+### Dentoalveolar Compensation *(TOM p137)*
+Occlusal wear should reduce occlusal face height and increase the freeway space, with forward posturing. Often both stay unchanged as the alveolus compensates. This decides whether **crown lengthening** is needed before restoration.
+
+
+#### 4. Radiographic Features
+
+* Short crown, flat planes, loss of incisal or occlusal enamel; neighbors show the same pattern *(TOM p137, DMR p474)*.
+* **Pulp chamber and canals narrowed** by secondary dentin, up to obliteration *(TOM p137, DMR p474)*.
+* **Widened ligament space** if mobile; some alveolar bone loss; occasional **hypercementosis** *(TOM p137, DMR p474)*.
+
+
+#### 5. Management
+
+* Decide by wear for age, etiology, symptoms and the patient's wish *(TOM p137)*.
+
+| Splint *(TOM p137)* | Use |
+| :--- | :--- |
+| **Soft bite guard** | Breaks the habit or simply protects the teeth |
+| **Localized occlusal interference splint** | Breaks the habit; easily worn by day |
+| **Stabilization splint** | Ideal occlusion reduces bruxism; helps record centric relation |
+
+* **Night guard** in bruxism *(TOM p137)*; mouth guard *(DMR p474)*.
+* Correct malocclusion, stop tobacco chewing, avoid coarse food *(TOM p137)*.
+* Treat sensitivity, esthetics, function and lost vertical space *(TOM p137)*.
+
+**Must-draw:** Molar before and after attrition: flat facets on the functional cusps, exposed dentin and a narrowed pulp. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Physiological versus Pathological Attrition (TOM p136-137, DMR p474)
+
+| Feature | Physiological | Pathological |
+| --- | --- | --- |
+| Cause | Aging, mastication | Bruxism, malocclusion, weak tooth |
+| Speed | Slow, uniform | Fast, uneven |
+| Problem | None | Function, esthetics, sensitivity |
+
+
+##### Three Splints (TOM p137)
+
+| Splint | Main use |
+| --- | --- |
+| Soft guard | Protects teeth |
+| Localized interference | Breaks habit by day |
+| Stabilization | Ideal occlusion, centric record |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Molar before and after attrition: flat facets on the functional cusps, exposed dentin and a narrowed pulp.
+
+
+### High-Yield Viva Voce Pearls
+- Define attrition. (Answer: Physiologic wearing of teeth from tooth-to-tooth contact [TOM p136].)
+- When is it pathological? (Answer: When it causes functional, esthetic or sensitivity problems [TOM p136].)
+- One benefit of attrition? (Answer: Gains 1 cm of space and helps third molar eruption [TOM p136].)
+- Which surfaces wear? (Answer: Occlusal, incisal and proximal [TOM p136, DMR p473].)
+- Which cusps wear most? (Answer: Upper palatal and lower buccal [TOM p136, DMR p474].)
+- First clinical sign? (Answer: Small polished facet on a cusp tip or ridge [TOM p136].)
+- Why do contact points wear? (Answer: Teeth move slightly in their sockets [TOM p137].)
+- How often is it seen in young adults? (Answer: In 99 percent [DMR p474].)
+- Why more in men? (Answer: Greater masticatory forces [TOM p136].)
+- Why does the arch shorten? (Answer: Mesiodistal diameters are reduced [TOM p137].)
+- What is dentoalveolar compensation? (Answer: Freeway space and facial height stay the same despite wear [TOM p137].)
+- Pulp change on the film? (Answer: Narrowing by secondary dentin [TOM p137, DMR p474].)
+- Which structural defects predispose? (Answer: Amelogenesis and dentinogenesis imperfecta [TOM p136].)
+- Which splint records centric relation? (Answer: Stabilization splint [TOM p137].)
+- What does the ligament space show? (Answer: Widening if the tooth is mobile [TOM p137, DMR p474].)
+
+
+---
+
+<a id='om_m06_abrasion'></a>
+## Abrasion
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Pathological wear by external agents (TOM p137).
+- Horizontal brushing: V or wedge at the cementoenamel junction (TOM p138, DMR p474).
+- Left side in right-handed people (TOM p138, DMR p475).
+- Film: well-defined semilunar radiolucency (TOM p138, DMR p475).
+- Pulp is rarely exposed, as secondary dentin keeps pace (TOM p138, DMR p475).
+
+> [!TIP]
+> **Clinical Pearl:** Sharp margin and hard polished floor: abrasion. When the lesion turns round and shallow, acid is helping (TOM p138).
+
+> [!NOTE]
+> **Layman's Intuition — Rope Over a Ledge:**
+> A rope pulled to and fro cuts a sharp groove in the stone.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe abrasion of teeth: etiology, clinical and radiographic features, differential diagnosis and management.
+* **Short Notes (5 Marks each):** (a) Toothbrush injury; (b) Dental floss injury; (c) Demastication.
+* **Brief Answers (2 Marks each):** (1) Define abrasion; (2) Side affected in a right-handed person; (3) Occupational abrasion; (4) Shape on the film; (5) Ritual abrasion.
+
+### Say It Word for Word
+* **Abrasion:** "It is the pathological wearing away of tooth substance through abnormal mechanical process caused by external agents." *(TOM p137)*
+* **Abrasion (DMR):** "This is the nonphysiological wearing of teeth by the contact with foreign substances." *(DMR p474)*
+
+
+#### 2. Etiology
+
+*(TOM p138, DMR p474)*
+
+| Cause | Surface or example |
+| :--- | :--- |
+| **Horizontal brushing** | Cervical area |
+| **Abrasive dentifrice** | Incisal surface, as printed in TOM |
+| **Habit** | Pipe smoking (incisal edges of upper and lower anteriors), opening bobby or hair pins |
+| **Occupation** | Nails, pins or thread held by carpenters, shoemakers, tailors |
+| **Floss, toothpicks** | Proximal cervical area |
+| **Denture clasps** | DMR list |
+| **Ritual abrasion** | Mainly in Africa |
+
+* **Demastication:** wear quickened by chewing an abrasive substance between opposing teeth; has features of both attrition and abrasion *(TOM p138)*.
+
+
+#### 3. Toothbrush Injury
+
+* **Mechanism:** back and forth movement with heavy pressure. The bristles form a wedge between crown and root *(TOM p138, DMR p474)*.
+* **Site:** labial and buccal surfaces of maxillary premolars, canines and incisors; upper **premolars first** *(DMR p474-475)*. Exposed root surfaces *(TOM p138)*. **Left side** in a right-handed person, and vice versa.
+* **Shape:** V or wedge-shaped ditch at the cementoenamel junction, limited coronally by enamel *(TOM p138)*.
+* **Signs:** sharp angle at depth and at the enamel edge; smooth, hard, **highly polished** dentin. Rounder and shallower if erosion is added *(TOM p138)*.
+* **Sensitivity** from exposed dentin *(TOM p138, DMR p475)*.
+* **Secondary dentin** protects the pulp *(TOM p138, DMR p475)*.
+
+
+#### 4. Floss and Toothpick Injury
+
+* Cervical part of proximal surfaces, just above the gingiva *(TOM p138, DMR p475)*.
+* **Distal** grooves are deeper than mesial: pulling the floss forward gives more pressure than pushing it back *(TOM p138, DMR p475)*.
+
+
+#### 5. Radiographic Features and Differential Diagnosis
+
+* **Toothbrush:** radiolucent defect at the cervical level, well-defined **semilunar** shape with borders of **increasing density**. Pulp partly or fully sclerosed in severe cases *(TOM p138-139, DMR p475)*.
+* **Floss:** **narrow semilunar** radiolucency in the interproximal cervical area *(TOM p139, DMR p475)*.
+* **Cervical caries** may look the same; inspect clinically *(DMR p475)*.
+
+
+#### 6. Management
+
+1. Change tooth cleaning habits.
+2. Remove the cause.
+3. Restore for esthetics and to prevent further wear.
+*(TOM p139, DMR p475)*
+
+**Must-draw:** Premolar with a sharp V notch at the neck and a brush beside it; film view with a semilunar radiolucency. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Toothbrush versus Floss Injury (TOM p138-139, DMR p474-475)
+
+| Feature | Toothbrush | Floss |
+| --- | --- | --- |
+| Surface | Labial, buccal cervical | Proximal cervical |
+| Shape | V or wedge | Narrow groove |
+| Worse side | Left in right-handers | Distal surface |
+
+
+##### Abrasion versus Cervical Caries (TOM p138, DMR p475)
+
+| Feature | Abrasion | Caries |
+| --- | --- | --- |
+| Floor | Hard, polished | Soft (extra) |
+| Check | Clinical inspection | Clinical inspection |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Premolar with a sharp V notch at the neck and a brush beside it; film view with a semilunar radiolucency.
+
+
+### High-Yield Viva Voce Pearls
+- Define abrasion. (Answer: Pathological wear of tooth substance by an abnormal mechanical process from external agents [TOM p137].)
+- What is demastication? (Answer: Wear hastened by chewing an abrasive substance between the teeth [TOM p138].)
+- Shape of toothbrush abrasion? (Answer: V or wedge at the cementoenamel junction [TOM p138, DMR p474].)
+- Side affected in a right-handed person? (Answer: Left [TOM p138, DMR p475].)
+- First teeth affected? (Answer: Upper premolars [DMR p475].)
+- How does the exposed dentin look? (Answer: Highly polished [TOM p138].)
+- What does a rounded shallow lesion suggest? (Answer: An element of erosion [TOM p138].)
+- Why is the pulp rarely exposed? (Answer: Secondary dentin keeps pace with the wear [TOM p138, DMR p475].)
+- Site of floss injury? (Answer: Cervical part of the proximal surface, just above the gingiva [TOM p138, DMR p475].)
+- Why is the distal groove deeper? (Answer: Pulling forward gives more pressure than pushing back [DMR p475].)
+- Shape on the film? (Answer: Semilunar radiolucency with borders of increasing density [TOM p138, DMR p475].)
+- Lesion it may simulate? (Answer: Cervical caries [DMR p475].)
+- Which workers get it? (Answer: Carpenters, shoemakers and tailors [TOM p138].)
+- Where is ritual abrasion seen? (Answer: Mainly in Africa [TOM p138].)
+- Management? (Answer: Modify habits, remove the cause and restore [TOM p139, DMR p475].)
+
+
+---
+
+<a id='om_m06_erosion'></a>
+## Erosion
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Loss of tooth by a chemical process without bacteria (TOM p139, DMR p475).
+- Intrinsic: reflux and vomiting, lingual surfaces (TOM p139, DMR p475).
+- Extrinsic: acidic drinks and citrus, labial surfaces (TOM p139, DMR p475).
+- Smooth, shallow, polished, scooped depression; cupping of dentin (TOM p139).
+- Pink spot when enamel and dentin are thin (TOM p139, DMR p475).
+
+> [!TIP]
+> **Clinical Pearl:** The surface tells the source. Palatal loss on upper teeth: ask, kindly and in private, about vomiting (from TOM p139, DMR p475).
+
+> [!NOTE]
+> **Layman's Intuition — Sugar Cube in the Rain:**
+> Edges melt away smoothly; nobody rubbed them.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe dental erosion: types, etiology, clinical and radiographic features and management.
+* **Short Notes (5 Marks each):** (a) Intrinsic and extrinsic erosion; (b) Erosion in anorexia nervosa and chronic vomiting; (c) Management of erosion.
+* **Brief Answers (2 Marks each):** (1) Define erosion; (2) Acid in chronic vomiting; (3) Cupping; (4) Two medicines causing erosion; (5) Occupations at risk.
+
+### Say It Word for Word
+* **Erosion:** "It is the loss of tooth substance by chemical process that does not involve known bacterial action." *(TOM p139)*
+* **Erosion (DMR):** "It is a result of chemical action not involving bacteria." *(DMR p475)*
+
+
+#### 2. Types and Etiology
+
+* **Intrinsic:** gastroesophageal reflux, vomiting. **Extrinsic:** acidic beverages, citrus fruits *(TOM p139)*.
+
+| Cause *(TOM p139)* | Detail |
+| :--- | :--- |
+| **Local acidosis** | In periodontal tissue damaged by traumatogenic occlusion |
+| **Chronic vomiting** | Gastric **hydrochloric acid** dissolves lingual enamel; alcoholism, peptic ulcer, gastritis, pregnancy, drug side effect |
+| **Anorexia nervosa** | Vomiting after bouts of uncontrolled eating between periods of starvation |
+| **Food and drink** | Carbonated drinks, lemon juice, most fruits and juices |
+| **Occupation** | Manufacture of lead batteries, sanitary cleaners, soft drinks |
+| **Swimming pool** | Poorly monitored pH |
+| **Medication** | Chewable vitamin C, aspirin tablets |
+
+
+#### 3. Clinical Features
+
+* **Site:** labial and buccal surfaces, gingival third of anterior teeth; sometimes proximal. Several teeth *(TOM p139)*; incisors more *(DMR p475)*.
+* **Extrinsic** acid: labial and buccal. **Intrinsic** acid: lingual and palatal *(TOM p139, DMR p475)*.
+* **Lesion:** shallow, broad, smooth, highly polished, scooped-out depression near the cementoenamel junction; **no chalkiness** *(TOM p139)*.
+* **Palatal lesion:** central exposed dentin with a border of unaffected enamel *(TOM p139)*.
+* **Cupping** in dentin *(TOM p139)*. **Pink spot:** pulp color through thin enamel and dentin *(TOM p139, DMR p475)*.
+* Hypersensitivity; secondary dentin. Severe cases damage dentin or pulp *(TOM p139)*.
+
+
+#### 4. Radiographic Features and Differential Diagnosis
+
+* Radiolucent defect of the crown; margins well-defined or diffuse *(TOM p139, DMR p475)*.
+* **Abrasion:** erosion has **more rounded** edges *(DMR p475)*.
+* **Restorations stand above** the remaining tooth surface *(DMR p475)*.
+
+
+#### 5. Management
+
+*(TOM p139, DMR p475)*
+1. **Diet advice**; **sugar-free chewing gum**.
+2. **Fluoride mouthwash.**
+3. Modify brushing.
+4. **Glass ionomer** restoration, to prevent more damage and pulp exposure.
+5. Refer to a **physician** for vomiting.
+
+**Must-draw:** Upper incisor in section with palatal loss from gastric acid, another with a labial scooped lesion from drinks, and a cupped molar cusp. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Intrinsic versus Extrinsic Erosion (TOM p139, DMR p475)
+
+| Feature | Intrinsic | Extrinsic |
+| --- | --- | --- |
+| Acid | Gastric hydrochloric acid | Food, drinks, work |
+| Surface | Lingual, palatal | Labial, buccal |
+| Action | Refer to physician | Diet advice |
+
+
+##### Erosion versus Abrasion (TOM p138-139, DMR p475)
+
+| Feature | Erosion | Abrasion |
+| --- | --- | --- |
+| Agent | Acid | Friction |
+| Shape | Broad, shallow, scooped | V or wedge |
+| Edge | Rounded | Sharp |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Upper incisor in section with palatal loss from gastric acid, another with a labial scooped lesion from drinks, and a cupped molar cusp.
+
+
+### High-Yield Viva Voce Pearls
+- Define erosion. (Answer: Loss of tooth substance by a chemical process without known bacterial action [TOM p139].)
+- Intrinsic causes? (Answer: Gastroesophageal reflux and vomiting [TOM p139].)
+- Extrinsic causes? (Answer: Acidic beverages and citrus fruits [TOM p139].)
+- Which acid acts in vomiting? (Answer: Gastric hydrochloric acid [TOM p139].)
+- Which surface does vomiting affect? (Answer: Lingual or palatal [TOM p139, DMR p475].)
+- Which surface does diet affect? (Answer: Labial and buccal [TOM p139, DMR p475].)
+- Which psychiatric illness causes it? (Answer: Anorexia nervosa [TOM p139].)
+- Two medicines? (Answer: Chewable vitamin C and aspirin [TOM p139].)
+- Occupations at risk? (Answer: Makers of lead batteries, sanitary cleaners and soft drinks [TOM p139].)
+- Describe the lesion. (Answer: Shallow, broad, smooth, polished, scooped-out depression [TOM p139].)
+- Is the surface chalky? (Answer: No [TOM p139].)
+- Cause of the pink spot? (Answer: Pulp color through thin enamel and dentin [TOM p139, DMR p475].)
+- How do edges differ from abrasion? (Answer: More rounded [DMR p475].)
+- What do old fillings show? (Answer: Their margins project above the tooth [DMR p475].)
+- Restorative material? (Answer: Glass ionomer cement [TOM p139].)
+
+
+---
+
+<a id='om_m06_abfraction'></a>
+## Abfraction and Comparison of Tooth Wear
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Loss of tooth from flexure under occlusal stress; stress lesion (TOM p139).
+- Eccentric force concentrates at the cervical margin (TOM p139).
+- Deep, narrow V notch on single teeth (TOM p140, DMR p475).
+- Bite guard and bonded restoration (TOM p140).
+- Four wear lesions: attrition, abrasion, erosion, abfraction (TOM p136-140).
+
+> [!TIP]
+> **Clinical Pearl:** One tooth with a deep notch, and its neighbors spared: check it in lateral movement. A brush does not pick one tooth (TOM p139, DMR p475).
+
+> [!NOTE]
+> **Layman's Intuition — Bending a Wire:**
+> Bend a wire to and fro and it breaks at the bend, not where you hold it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Compare attrition, abrasion, erosion and abfraction.
+* **Short Notes (5 Marks each):** (a) Abfraction; (b) Non-carious cervical lesions.
+* **Brief Answers (2 Marks each):** (1) Define abfraction; (2) Synonym; (3) Mechanism; (4) Shape; (5) How it differs from abrasion.
+
+### Say It Word for Word
+* **Abfraction:** "It is the loss of tooth structure that results from flexure which is caused by occlusal stresses." *(TOM p139)*
+* **Abfraction (DMR):** "It is the loss of tooth surface at the cervical areas due to tensile and compressive forces on the natural dentition." *(DMR p475)*
+
+
+#### 2. Causes and Mechanism
+
+*(TOM p139)*
+* **Eccentric force** on a tooth concentrates at the **cervical fulcrum**. The tooth flexes, fatigues and loses the overlying structure.
+* Loss depends on the **size, duration, direction, frequency and location** of the forces.
+* **Occlusal restorations** may weaken resistance to stress.
+* **Erosion and abrasion** predispose.
+
+
+#### 3. Clinical and Radiographic Features
+
+* **Site:** buccal or labial cervical area of **single teeth** with excursive interference or eccentric load *(TOM p139, DMR p475)*.
+* **Shape:** deep, narrow V notch with sharp line angles; **occlusal** abfraction may be a circular invagination *(TOM p140)*.
+* **Film:** cervical radiolucent defect, semilunar, with borders of increasing density; pulp partly or fully obliterated in severe cases *(DMR p475)*.
+* **Abrasion** involves more teeth and has a history of faulty brushing *(DMR p475)*.
+
+
+#### 4. Management
+
+* **Bite guard** controls progress *(TOM p140)*.
+* Restore deep notches with **bonded tooth-colored material** *(TOM p140)*.
+
+
+#### 5. The Four Kinds of Tooth Wear
+
+| Feature | Attrition | Abrasion | Erosion | Abfraction |
+| :--- | :--- | :--- | :--- | :--- |
+| **Agent** | Tooth on tooth | Foreign object | Acid | Flexure under load |
+| **Site** | Occlusal, incisal, proximal | Cervical, buccal | Labial or palatal | Cervical, single tooth |
+| **Shape** | Flat facet | V or wedge, sharp | Shallow, scooped, rounded | Deep, narrow V |
+| **Clue** | Matching facets | Brushing, habit | Diet, vomiting | Eccentric contact |
+| **Treatment** | Splint, night guard | Change the habit | Diet, fluoride | Bite guard |
+
+*(TOM p136-140, DMR p473-475)*
+
+**Must-draw:** Four premolars side by side with the agent and typical shape: facet, wedge, scoop and deep notch with an eccentric force arrow. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Abfraction versus Abrasion (TOM p138-140, DMR p475)
+
+| Feature | Abfraction | Abrasion |
+| --- | --- | --- |
+| Teeth | Single | Several |
+| Cause | Occlusal stress | Brushing |
+| Notch | Deep, narrow | Wider wedge |
+| History | Interference | Faulty brushing |
+
+
+##### Attrition, Erosion and Abfraction (TOM p136-140)
+
+| Lesion | Agent | Mark |
+| --- | --- | --- |
+| Attrition | Tooth contact | Facet |
+| Erosion | Acid | Scooped depression |
+| Abfraction | Flexure | V notch |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four premolars side by side with the agent and typical shape: facet, wedge, scoop and deep notch with an eccentric force arrow.
+
+
+### High-Yield Viva Voce Pearls
+- Define abfraction. (Answer: Loss of tooth structure from flexure caused by occlusal stresses [TOM p139].)
+- Synonym? (Answer: Stress lesion [TOM p139, DMR p475].)
+- Where does stress concentrate? (Answer: At the cervical margin of the tooth [TOM p139].)
+- Which forces act, in DMR? (Answer: Tensile and compressive [DMR p475].)
+- Which teeth are affected? (Answer: Single teeth with excursive interference or eccentric load [TOM p139, DMR p475].)
+- Shape of the lesion? (Answer: Deep, narrow V-shaped notch with sharp line angles [TOM p140].)
+- Form of an occlusal abfraction? (Answer: Circular invagination [TOM p140].)
+- Predisposing factors? (Answer: Erosion and abrasion [TOM p139].)
+- What role may a filling play? (Answer: An occlusal restoration weakens resistance to stress [TOM p139].)
+- How does abrasion differ? (Answer: More teeth and a history of faulty brushing [DMR p475].)
+- How is progress controlled? (Answer: Bite guard [TOM p140].)
+- How is a deep notch restored? (Answer: Bonded tooth-colored filling [TOM p140].)
+- Agent in each wear lesion? (Answer: Tooth contact, foreign object, acid and flexure [TOM p136-139].)
+
+
+---
+
+<a id='om_m06_external_resorption'></a>
+## External Resorption
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Lytic process in cementum, or cementum and dentin, of the root (TOM p140).
+- Odontoclasts lie in the periodontal ligament (TOM p140).
+- Infection, replantation, cysts and tumors, orthodontic force, impacted teeth (TOM p140, DMR p477).
+- Blunt or square apex; irregular lateral defect (TOM p140, DMR p478).
+- Remove the cause early (TOM p140, DMR p479).
+
+> [!TIP]
+> **Clinical Pearl:** Shift the tube. An internal lesion stays with the canal; an external one moves away from it (TOM p140).
+
+> [!NOTE]
+> **Layman's Intuition — Bark Eaten From Outside:**
+> Insects eat a trunk from outside; the hollow within stays in the center.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe resorption of teeth. Write in detail about external resorption.
+* **Short Notes (5 Marks each):** (a) Causes of external root resorption; (b) Invasive cervical resorption; (c) Differentiation of external from internal resorption.
+* **Brief Answers (2 Marks each):** (1) Define external resorption; (2) Cells responsible; (3) Effect of a cyst on roots; (4) Appearance of the apex; (5) SLOB technique.
+
+### Say It Word for Word
+* **Resorption of teeth:** "It is a chronic progressive damage or loss of tooth structure due to the action of cells, called odontoclasts." *(TOM p140)*
+* **External resorption:** "It is a lytic process occurring in the cementum or cementum and dentin of the roots of teeth." *(TOM p140)*
+* **Resorption (DMR):** "It is the removal of tooth structure by osteoclasts (odontoclasts)." *(DMR p475)*
+
+
+#### 2. Types and Etiology
+
+* **Physiological:** roots of deciduous teeth. **Pathological:** permanent teeth, external or internal *(TOM p140)*.
+* **External resorption:** at the apex or lateral root surface. **External-internal:** so severe that it reaches the pulp *(TOM p140)*.
+* It may also affect the **crown of an unerupted tooth**; a single tooth, several, or rarely all *(DMR p477)*.
+
+| Cause *(TOM p140, DMR p477)* | How |
+| :--- | :--- |
+| **Periapical infection** | Granuloma; early raggedness or blunting of the apex |
+| **Replanted or implanted teeth** | Root replaced by bone (ankylosis); gradually exfoliated |
+| **Cysts and tumors** | **Pressure**; connective tissue between forms osteoclasts; apex flat or scalloped |
+| **Orthodontic and occlusal force** | Multiple areas; bone first, then lacunae in cementum, then dentin |
+| **Impacted teeth** | Mesioangular or horizontal third molar resorbs the second molar root; its own crown or root may resorb |
+| **Overextended root filling** | Sides of the root go; bone may embrace the filling, which holds the crown |
+| **Idiopathic** | Burrowing type, single or multiple erupted teeth |
+| **Others** | Trauma, grafting of alveolar clefts, hormonal imbalance, intracoronal bleaching, Paget's disease, periodontal treatment |
+
+
+#### 3. Clinical Features
+
+* **Site:** upper incisors, upper and lower premolars *(TOM p140)*; mandibular teeth, mostly central incisors, canines and premolars *(DMR p477)*. Both kept.
+* **Asymptomatic** until much structure is lost *(TOM p140, DMR p477)*.
+* A tooth without a root becomes **mobile**. With **ankylosis** it is immobile, in infraocclusion, with a high percussion sound *(TOM p140)*.
+
+
+#### 4. Radiographic Features
+
+* **Apex:** smooth; the cone is replaced by a **blunt or square** end *(TOM p140, DMR p478)*. The canal looks wide at the apex *(DMR p478)*.
+* **Bone and lamina dura** follow the shortened root and look normal. With a periapical inflammatory lesion the **lamina dura is lost** *(TOM p140, DMR p478)*.
+* **Lateral:** irregular, one side more; an unerupted neighbor is a common cause *(TOM p140, DMR p478)*.
+* **Whole tooth:** a completely embedded maxillary canine or third molar *(DMR p478)*.
+* **External-internal (invasive cervical resorption):** eccentric notch, uneven areas like trabeculae; extends apically into the pulp or coronally under the enamel *(TOM p140)*.
+
+
+#### 5. Differential Diagnosis
+
+*(TOM p140)*
+
+| Look-alike | How to separate |
+| :--- | :--- |
+| **Internal resorption** | Well-demarcated ballooning of the canal. By **SLOB**, external resorption shifts away from the pulp when the angle changes |
+| **Incomplete root** | Canal walls **diverge**; in resorption they converge |
+| **Short root** | Conical apex; canal and foramen not visible at the extreme apex |
+| **Apicoectomy** | Root filling and history |
+| **Foreshortened image** | Canal and foramen not seen at the apical end |
+
+
+#### 6. Management
+
+* **Remove the cause** early; the most important step *(TOM p140, DMR p479)*.
+* **Apicoectomy** to save the tooth *(TOM p140)*.
+* **Curettage and filling** of a broad lateral defect *(TOM p140)*.
+
+**Must-draw:** Three roots: blunt square apex with intact lamina dura, irregular lateral defect beside an impacted tooth, and invasive cervical resorption. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### External versus Internal Resorption (TOM p140-142, DMR p476-478)
+
+| Feature | External | Internal |
+| --- | --- | --- |
+| Cells lie in | Periodontal ligament | Pulp |
+| Outline | Ragged, scooped from outside | Smooth, ballooned canal |
+| Tube shift | Moves away from the canal | Stays with the canal |
+| Clinical sign | Mobility, late | Pink spot |
+
+
+##### Resorbed Apex versus Incomplete Root (TOM p140)
+
+| Feature | Resorbed apex | Incomplete root |
+| --- | --- | --- |
+| Canal walls | Converge | Diverge |
+| Apex | Blunt or square | Wide open |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three roots: blunt square apex with intact lamina dura, irregular lateral defect beside an impacted tooth, and invasive cervical resorption.
+
+
+### High-Yield Viva Voce Pearls
+- Define resorption of teeth. (Answer: Chronic progressive loss of tooth structure by odontoclasts [TOM p140].)
+- Where are odontoclasts in external resorption? (Answer: In the periodontal ligament [TOM p140].)
+- What is external-internal resorption? (Answer: External resorption severe enough to involve the pulp [TOM p140].)
+- How does a cyst resorb a root? (Answer: By pressure on tissue that forms osteoclasts [TOM p140].)
+- What happens to a replanted root? (Answer: It is resorbed and replaced by bone, giving ankylosis [TOM p140].)
+- Which impacted tooth harms the second molar? (Answer: Mesioangular or horizontal lower third molar [TOM p140].)
+- Teeth most affected in each book? (Answer: Upper incisors and premolars in TOM; lower incisors, canines and premolars in DMR [TOM p140, DMR p477].)
+- Shape of the resorbed apex? (Answer: Blunt or square [TOM p140, DMR p478].)
+- Lamina dura around it? (Answer: Normal, unless a periapical inflammatory lesion is the cause [TOM p140, DMR p478].)
+- Synonym of external-internal resorption? (Answer: Invasive cervical resorption [TOM p140].)
+- How does an incomplete root differ? (Answer: Its canal walls diverge [TOM p140].)
+- What does tube shift show? (Answer: External resorption moves away from the pulp [TOM p140].)
+- Which bone disease can cause it? (Answer: Paget's disease [TOM p140].)
+- Which teeth resorb completely in bone? (Answer: Embedded maxillary canine and third molar [DMR p478].)
+- Most important treatment? (Answer: Remove the cause [TOM p140, DMR p479].)
+
+
+---
+
+<a id='om_m06_internal_resorption'></a>
+## Internal Resorption
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Starts in the pulp and resorbs the dentin around it (TOM p141, DMR p476).
+- Males, fourth and fifth decades; permanent teeth (TOM p141, DMR p476).
+- Pink tooth of Mummery (TOM p141).
+- Film: round or oval, sharp, homogeneous, continuous with the pulp (TOM p141, DMR p476-477).
+- Remove the pulp and it stops; extract if perforated (TOM p142).
+
+> [!TIP]
+> **Clinical Pearl:** A pink spot in a symptom-free crown is hyperplastic pulp shining through. Take the pulp out before it perforates (TOM p141-142).
+
+> [!NOTE]
+> **Layman's Intuition — Hollowed From Inside:**
+> White ants hollow the beam from within while the paint looks perfect.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe internal resorption: etiology, mechanism, types, clinical and radiographic features, differential diagnosis and management.
+* **Short Notes (5 Marks each):** (a) Pink tooth of Mummery; (b) Types of internal resorption; (c) Internal granuloma.
+* **Brief Answers (2 Marks each):** (1) Define internal resorption; (2) Mechanism in one line; (3) Age and sex; (4) Difference from caries on the film; (5) Treatment.
+
+### Say It Word for Word
+* **Internal resorption:** "It is a condition starting in the pulp, in which the pulp chamber or the root canals or both, of the tooth expand by resorption of the surrounding dentin." *(TOM p141)*
+* **Internal resorption (DMR):** "It occurs with the pulp chamber or canal and involves the resorption of the surrounding dentin, resulting in the enlargement of the pulp space at the cost of tooth structure." *(DMR p476)*
+
+
+#### 2. Etiology and Mechanism
+
+* **Idiopathic.**
+* **Inflammatory** hyperplasia of the pulp (pulp polyp).
+* **Pulp treatment:** direct and indirect pulp capping, pulpotomy.
+* **Others:** acute trauma, enamel invagination *(TOM p141, DMR p476)*.
+* The condition may be **transient, self-limiting or progressive** *(DMR p476)*.
+
+### Mechanism *(TOM p141)*
+1. Precipitating factor
+2. Vascular changes in the pulp
+3. Inflammation and granulation tissue
+4. Metaplasia of connective tissue and macrophages
+5. Multinucleated giant cells like odontoclasts
+6. Resorption of the inner wall
+
+
+#### 3. Types
+
+*(TOM p141)*
+* **Internal inflammatory resorption:** intense inflammation; dentin replaced by inflamed granulation tissue.
+* **Internal replacement (metaplastic) resorption:** no inflammatory reaction; walls replaced by bone or cementum-like bone.
+
+
+#### 4. Clinical Features
+
+* **Fourth and fifth decades**, males *(TOM p141, DMR p476)*.
+* **Teeth:** central incisor, lateral, premolar, canine, third molar in falling order *(TOM p141)*; central incisors, first and second molars *(DMR p476)*. Both kept. Permanent more than primary; may be multiple.
+* **Asymptomatic**, found on routine films *(TOM p141)*.
+* **Pink tooth of Mummery:** pink area of the crown from hyperplastic pulp in the resorbed area *(TOM p141)*; pink spot *(DMR p476)*.
+* **Crown:** dark shadow from pulp necrosis; perforation with bleeding tissue; infectious pulpitis *(TOM p141, DMR p476)*.
+* **Root:** silent; weakens and **fractures**. Pulp may reach the ligament space and open into a periodontal pocket or sulcus *(TOM p141, DMR p476)*.
+
+
+#### 5. Radiographic Features and Differential Diagnosis
+
+* Enlarged canal, **symmetrical or eccentric**; any shape: round, oval, pear, inverted or irregular *(TOM p141)*.
+* **Continuous with the image of the pulp** *(DMR p476)*.
+* **Homogeneous**, without trabeculae, opaque foci or pulp stones *(TOM p141, DMR p477)*.
+* **Margins sharp**, smooth or slightly scalloped *(TOM p141, DMR p477)*.
+
+### Differential Diagnosis
+* **Caries:** more diffuse margins; enamel involved, with an outer opening *(TOM p142)*. In buccal or lingual caries the pulp walls can be separated from the lesion *(DMR p477)*.
+* **External resorption** *(TOM p142, DMR p477)*.
+
+
+#### 6. Management
+
+* **Extirpation of the pulp with routine endodontic treatment**, or retrograde filling, stops the process *(TOM p142)*.
+* **Extraction** if perforated *(TOM p142)*. Choice depends on the stage *(DMR p477)*.
+
+**Must-draw:** Incisor in section with an oval enlargement of the canal, and a crown with a pink spot. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Inflammatory versus Replacement Type (TOM p141)
+
+| Feature | Inflammatory | Replacement |
+| --- | --- | --- |
+| Pulp reaction | Intense inflammation | None |
+| Dentin replaced by | Granulation tissue | Bone or cementum-like bone |
+
+
+##### Internal Resorption versus Caries (TOM p142, DMR p477)
+
+| Feature | Internal resorption | Caries |
+| --- | --- | --- |
+| Margins | Sharp | Diffuse |
+| Enamel | Usually intact | Involved, with an opening |
+| Pulp outline | Part of the lesion | Separate from the lesion |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Incisor in section with an oval enlargement of the canal, and a crown with a pink spot.
+
+
+### High-Yield Viva Voce Pearls
+- Define internal resorption. (Answer: Expansion of the pulp chamber or canal by resorption of the surrounding dentin [TOM p141].)
+- Where are the odontoclasts? (Answer: In the pulp [TOM p140].)
+- What is pink tooth of Mummery? (Answer: Pink area of the crown from hyperplastic pulp showing through [TOM p141].)
+- Age and sex? (Answer: Fourth and fifth decades, males [TOM p141, DMR p476].)
+- Commonest tooth in TOM? (Answer: Central incisor [TOM p141].)
+- Which pulp treatments may start it? (Answer: Pulp capping and pulpotomy [TOM p141, DMR p476].)
+- Two types? (Answer: Inflammatory and replacement or metaplastic [TOM p141].)
+- What replaces dentin in the metaplastic type? (Answer: Bone or cementum-like bone [TOM p141].)
+- Usual symptom? (Answer: None; found on routine films [TOM p141].)
+- Danger in the root? (Answer: Weakening and fracture [TOM p141, DMR p476].)
+- Inside of the lesion on a film? (Answer: Homogeneous, no trabeculae [TOM p141, DMR p477].)
+- Its margins? (Answer: Sharp, smooth or slightly scalloped [TOM p141, DMR p477].)
+- How does caries differ? (Answer: Diffuse margins with an opening in enamel [TOM p142].)
+- Treatment? (Answer: Remove the pulp and fill the canal [TOM p142].)
+- When is it extracted? (Answer: When perforation has occurred [TOM p142].)
+
+
+---
+
+<a id='om_m06_discoloration'></a>
+## Discoloration of Teeth: Classification and Causes from Within
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Any change or departure from normal tooth color (TOM p142).
+- Extrinsic: on the surface. Intrinsic: within enamel and dentin (TOM p142).
+- Erythroblastosis fetalis: green to brown, chlorodontia (TOM p143).
+- Porphyria: erythrodontia, red fluorescence (TOM p143).
+- Teeth darken with age (TOM p142).
+
+> [!TIP]
+> **Clinical Pearl:** Scale first. What comes off was extrinsic; what stays was laid down while the tooth formed or came from the pulp (from TOM p142-145).
+
+> [!NOTE]
+> **Layman's Intuition — Stain on Glass or in Glass:**
+> A stain on the pane wipes off. Colored glass does not.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p147, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Discuss in detail various causes of discoloration of teeth (TB).
+* **Short Notes (5 Marks each):** (a) Intrinsic discoloration; (b) Erythroblastosis fetalis and teeth; (c) Porphyria; (d) Classification of discoloration.
+* **Brief Answers (2 Marks each):** (1) Define discoloration; (2) Chlorodontia; (3) Erythrodontia; (4) Teeth in cyanotic heart disease; (5) Oxalosis.
+
+### Say It Word for Word
+* **Discoloration:** "Discoloration defined as any change in color or any departure from normal color." *(TOM p142)*
+
+
+#### 2. Types and Classification
+
+* **Normal color:** yellowish to grayish white, by enamel translucency. Darker with age: more dentin, loss of enamel, stain *(TOM p142)*.
+
+### Types *(TOM p142)*
+* **Extrinsic:** exogenous pigment on the surface: stains, restorative material, Nasmyth membrane, tea, tobacco, iron, medication, chromogenic bacteria.
+* **Intrinsic:** within enamel and dentin: amelogenesis and dentinogenesis imperfecta, fluorosis, porphyria, trauma, medication, ochronosis, hyperbilirubinemia.
+
+### Classification *(TOM p142)*
+
+| Group | Members |
+| :--- | :--- |
+| **Change of structure or thickness only** | Dentinogenesis imperfecta, fluorosis, enamel opacities; aging; obliterated pulp chamber; internal resorption; initial enamel caries |
+| **Agent taken up during formation** | Erythroblastosis fetalis, neonatal hepatitis, congenital defect of the bile duct, tetracycline, congenital heart disease |
+| **After eruption, endogenous** | Necrosis of pulp, hemorrhage of pulp |
+| **After eruption, exogenous** | Amelogenesis imperfecta, Turner tooth, caries, denuded dentin, attrition, abrasion, erosion (as printed) |
+
+
+#### 3. Blood and Bile Pigments
+
+### Erythroblastosis Fetalis *(TOM p143)*
+* Hemolytic anemia of the newborn. An **Rh-negative mother** is immunized by Rh-positive fetal cells, or by an earlier transfusion. Her **anti-Rh agglutinin** crosses to the infant and destroys its red cells.
+* **Bilirubin and biliverdin** are deposited: green, bluish green to yellow-brown or gray, called **chlorodontia**.
+* The color fades, especially in anterior teeth. Transient; corrected when permanent teeth erupt.
+
+### Others *(TOM p143)*
+* **Neonatal hepatitis:** yellowish brown primary teeth from bile pigment in enamel and dentin.
+* **Congenital defect of the bile duct:** green primary teeth.
+
+
+#### 4. Metabolic and Cardiac Causes
+
+* **Porphyria:** autosomal recessive (as printed). Porphyrin in blood, urine, teeth and bone. Red, brown or pinkish teeth, **erythrodontia**. **Red fluorescence** under ultraviolet light, from affinity for calcium phosphate *(TOM p143)*.
+* **Cyanotic congenital heart disease:** maxillary incisors milky or bluish violet, from mouth breathing or poorly oxygenated blood *(TOM p143)*.
+* **Oxalosis:** autosomal recessive; oxalate in the kidney; **slate gray** intrinsic stain in odontoblasts, tubules and pulp *(TOM p143-144)*.
+
+
+#### 5. Local Cause
+
+* **Obliteration of the pulp chamber:** by trauma, especially in the formative phase. Tooth darker than normal; **maxillary incisors** *(TOM p143)*.
+
+**Must-draw:** Row of incisors colored for erythroblastosis, porphyria, hepatitis, cyanotic heart disease and oxalosis, each labeled. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Extrinsic versus Intrinsic Stain (TOM p142, p145)
+
+| Feature | Extrinsic | Intrinsic |
+| --- | --- | --- |
+| Place | On the surface | Within enamel and dentin |
+| Examples | Tea, tobacco, bacteria | Tetracycline, fluorosis, porphyria |
+| Treatment | Scaling and polishing | Bleaching, veneers |
+
+
+##### Color as a Clue (TOM p143-144)
+
+| Condition | Color |
+| --- | --- |
+| Erythroblastosis fetalis | Green to yellow-brown |
+| Porphyria | Red, brown, pinkish |
+| Bile duct defect | Green |
+| Neonatal hepatitis | Yellowish brown |
+| Cyanotic heart disease | Milky or bluish violet |
+| Oxalosis | Slate gray |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Row of incisors colored for erythroblastosis, porphyria, hepatitis, cyanotic heart disease and oxalosis, each labeled.
+
+
+### High-Yield Viva Voce Pearls
+- Define discoloration. (Answer: Any change in color or departure from normal color [TOM p142].)
+- What decides normal tooth color? (Answer: Translucency of enamel [TOM p142].)
+- Why do teeth darken with age? (Answer: More dentin, loss of enamel and staining [TOM p142].)
+- Four intrinsic causes? (Answer: Amelogenesis imperfecta, fluorosis, porphyria and tetracycline [TOM p142].)
+- What is chlorodontia? (Answer: Green discoloration in erythroblastosis fetalis [TOM p143].)
+- Which pigments cause it? (Answer: Bilirubin and biliverdin [TOM p143].)
+- Mechanism of erythroblastosis fetalis? (Answer: Anti-Rh agglutinin from an Rh-negative mother destroys fetal red cells [TOM p143].)
+- Is that stain permanent? (Answer: No, it corrects with the permanent teeth [TOM p143].)
+- What is erythrodontia? (Answer: Red or brown teeth in porphyria [TOM p143].)
+- Ultraviolet sign of porphyria? (Answer: Red fluorescence [TOM p143].)
+- Teeth in congenital bile duct defect? (Answer: Green primary teeth [TOM p143].)
+- Teeth in neonatal hepatitis? (Answer: Yellowish brown [TOM p143].)
+- Teeth in cyanotic heart disease? (Answer: Milky or bluish violet maxillary incisors [TOM p143].)
+- Color in oxalosis? (Answer: Slate gray [TOM p143].)
+- Endogenous causes after eruption? (Answer: Necrosis and hemorrhage of the pulp [TOM p142].)
+- Effect of an obliterated pulp chamber? (Answer: Tooth looks darker than normal [TOM p143].)
+
+
+---
+
+<a id='om_m06_tetracycline'></a>
+## Tetracycline Staining and Hypoplasia
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Forms a tetracycline calcium orthophosphate complex (TOM p131, p143).
+- Minimum dose for discoloration: 21 mg per kg body weight (TOM p143).
+- Golden fluorescence in ultraviolet light, stronger in dentin (TOM p143).
+- Avoid in pregnancy and until 8 years (TOM p131).
+- Doxycycline: no change in color (TOM p143).
+
+> [!TIP]
+> **Clinical Pearl:** The band marks the age at which the drug was taken. Yellow in a new tooth, brown after sunlight (TOM p131, p143).
+
+> [!NOTE]
+> **Layman's Intuition — Date Stamp:**
+> The band is a stamp showing when the drug was taken.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Tetracycline staining of teeth; (b) Tetracycline hypoplasia.
+* **Brief Answers (2 Marks each):** (1) Complex formed; (2) Dose; (3) Fluorescence; (4) Color with each drug; (5) Age limit.
+
+### Say It Word for Word
+* **Tetracycline staining:** "Discoloration of either deciduous or permanent teeth may occur as a result of prophylactic or therapeutic regimen instituted for pregnant females or infants." *(TOM p143)*
+
+
+#### 2. Mechanism
+
+* During mineralization the drug reacts with calcium to form a **calcium orthophosphate complex** in tooth tissue *(TOM p131, p143)*.
+* **Minimum dose** that stains: **21 mg/kg body weight** *(TOM p143)*.
+
+
+#### 3. Clinical Features
+
+* Discoloration, varying hypocalcification and **enamel hypoplasia** in primary and permanent teeth *(TOM p131, p143)*.
+* **Light yellow to brown** after eruption and exposure to **sunlight** *(TOM p131)*.
+* **Bands** match the part of the tooth forming at the time; more intense toward the dentinoenamel junction *(TOM p143)*.
+* **Golden fluorescence** in ultraviolet light, more in **dentin** than enamel *(TOM p143)*.
+
+| Drug *(TOM p143)* | Color |
+| :--- | :--- |
+| **Chlortetracycline** | Gray-brown |
+| **Oxytetracycline** | Yellow |
+| **Demeclocycline** | Yellow |
+| **Doxycycline** | No change |
+
+
+#### 4. Prevention and Management
+
+* Do not give it in **pregnancy** or until the child is **8 years** old *(TOM p131)*.
+* For the hypoplasia: bleaching, composite, veneers or crowns, as for enamel hypoplasia *(TOM p131-132)*.
+
+**Must-draw:** Incisor with yellow-brown bands beside the same tooth glowing gold under ultraviolet light, with the drug and color list. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Tetracycline versus Porphyria (TOM p143)
+
+| Feature | Tetracycline | Porphyria |
+| --- | --- | --- |
+| Color | Yellow to brown, in bands | Red, brown, pinkish |
+| Ultraviolet light | Golden | Red |
+| Cause | Drug | Inborn error |
+
+
+##### Tetracycline versus Fluorosis (TOM p130-131, p143)
+
+| Feature | Tetracycline | Fluorosis |
+| --- | --- | --- |
+| Pattern | Bands by time of dose | Opaque lines, clouds, pits |
+| Cause | Drug in formation years | Fluoride above 1 ppm |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Incisor with yellow-brown bands beside the same tooth glowing gold under ultraviolet light, with the drug and color list.
+
+
+### High-Yield Viva Voce Pearls
+- Which complex is formed? (Answer: Tetracycline calcium orthophosphate [TOM p131, p143].)
+- Minimum dose that stains? (Answer: 21 mg per kg body weight [TOM p143].)
+- When is the drug deposited? (Answer: During mineralization [TOM p143].)
+- Fluorescence? (Answer: Golden in ultraviolet light [TOM p143].)
+- Which tissue fluoresces more? (Answer: Dentin [TOM p143].)
+- Where are bands most intense? (Answer: Toward the dentinoenamel junction [TOM p143].)
+- What turns yellow to brown? (Answer: Exposure to sunlight [TOM p131].)
+- Color with chlortetracycline? (Answer: Gray-brown [TOM p143].)
+- Color with oxytetracycline? (Answer: Yellow [TOM p143].)
+- Which tetracycline causes no change? (Answer: Doxycycline [TOM p143].)
+- Until what age is it avoided? (Answer: 8 years [TOM p131].)
+- Why avoid it in pregnancy? (Answer: It stains the forming teeth of the child [TOM p131, p143].)
+- Other enamel effect? (Answer: Enamel hypoplasia [TOM p143].)
+
+
+---
+
+<a id='om_m06_stains_management'></a>
+## Discoloring Agents, Stains by Color and Management
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Tobacco tar enters pits and fissures (TOM p144).
+- Black bacterial stain is ferric sulfide (TOM p144).
+- 8 percent stannous fluoride: black. Chlorhexidine: yellowish brown (TOM p144).
+- Green stain: upper incisors of young boys (TOM p144).
+- Scale and polish extrinsic stain with fine pumice (TOM p145).
+
+> [!TIP]
+> **Clinical Pearl:** Green stain sits on weak enamel. After you polish it off, look for decalcification beneath (TOM p144).
+
+> [!NOTE]
+> **Layman's Intuition — Tea Mug:**
+> The brown film inside a tea mug scrubs off, and comes back if the habit stays.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the extrinsic stains of teeth and their management.
+* **Short Notes (5 Marks each):** (a) Green stain; (b) Black stain; (c) Chlorhexidine stain; (d) Chromogenic bacteria; (e) Bleaching of fluoride stains.
+* **Brief Answers (2 Marks each):** (1) Composition of black bacterial stain; (2) Bacteria of orange stain; (3) Stain of stannous fluoride; (4) Brown stain; (5) Bleaching solution.
+
+### Say It Word for Word
+* **Extrinsic discoloration:** "It occurs due to surface accumulation of exogenous pigments like stains, restorative material, nasmyth membrane, tea, tobacco, iron, medication and chromogenic bacteria." *(TOM p142)*
+
+
+#### 2. Discoloring Agents
+
+* **List** *(TOM p143)*: food and drink, tobacco, betel nut, restorative materials, medicaments (silver nitrate, tin, iron, iodine), blood pigments (hemosiderin, bilirubin, biliverdin), products of decomposition.
+
+| Agent *(TOM p144)* | Stain |
+| :--- | :--- |
+| **Beverages** | Lingual surfaces |
+| **Chlorophyll-rich food** | Green |
+| **Tobacco** | Yellowish brown to black; **tar** dissolves in saliva and enters pits and fissures |
+| **Amalgam** | Black to gray in dentinal tubules; deep lingual metal in an incisor shows gray labially |
+| **Silver nitrate** | Brownish, with black silver particles in tubules |
+| **Iodine, iron** | Black |
+| **Copper, nickel** | Green |
+| **8 percent stannous fluoride** | Black |
+| **Chlorhexidine** | Yellowish brown, interproximal, near the gingival margin |
+
+### Chromogenic Bacteria *(TOM p144)*
+* Green, brown, black or orange. **Bacillus** group: orange. **Actinomyces:** black.
+* Black is **ferric sulfide**: bacterial hydrogen sulfide with iron of saliva or crevicular fluid.
+
+
+#### 3. Stains by Color
+
+*(TOM p144-145)*
+
+| Stain | Place | Cause and nature |
+| :--- | :--- | :--- |
+| **Black** | Thin line about **1 mm** above the gingival margin, facial and lingual | Silver, iron, lead; firmly attached; removed by abrasives but **recurs** |
+| **Green** | Thick deposit, cervical third of the facial surface of maxillary incisors in young children; **boys** more | Poor hygiene; chromogenic bacteria or fungi, or bacteria on enamel cuticle remnants; enamel beneath may be decalcified |
+| **Orange** | Facial and lingual surfaces of incisors; infrequent | Unknown, perhaps chromogenic bacteria; poor hygiene; **easier to remove** than green |
+| **Brown** | Lingual of lower incisors, buccal of maxillary molars; non-smokers too | Thin tenacious film; **salivary mucin** altered by bacterial enzymes; lighter than tobacco stain |
+
+
+#### 4. Management
+
+* **Extrinsic:** scaling, and polishing with paste of fine powdered **pumice** *(TOM p145)*.
+* **Intrinsic, fluoride stains:** bleaching solution *(TOM p145)*:
+ 1. Anesthetic ether **0.2 mL**
+ 2. Hydrochloric acid 30 percent, **1 mL**, etches the enamel surface
+ 3. Hydrogen peroxide 30 percent, **1 mL**, bleaches enamel
+
+**Must-draw:** Four pairs of incisors: black line near the gum, green cervical band, orange patch and brown film, with causes below. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Green versus Orange Stain (TOM p144-145)
+
+| Feature | Green | Orange |
+| --- | --- | --- |
+| Frequency | Common in children (extra) | Infrequent |
+| Site | Facial, maxillary incisors | Facial and lingual, incisors |
+| Removal | Brushing and abrasive | Easier than green |
+
+
+##### Stannous Fluoride versus Chlorhexidine (TOM p144)
+
+| Agent | Color | Place |
+| --- | --- | --- |
+| 8 percent stannous fluoride | Black | Not stated |
+| Chlorhexidine | Yellowish brown | Interproximal, near the gingiva |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four pairs of incisors: black line near the gum, green cervical band, orange patch and brown film, with causes below.
+
+
+### High-Yield Viva Voce Pearls
+- What does tar in tobacco do? (Answer: Dissolves in saliva and enters pits and fissures [TOM p144].)
+- What is black bacterial stain made of? (Answer: Ferric sulfide [TOM p144].)
+- Where does its iron come from? (Answer: Saliva or gingival crevicular fluid [TOM p144].)
+- Which bacteria stain orange? (Answer: Bacillus group [TOM p144].)
+- Which bacteria stain black? (Answer: Actinomyces [TOM p144].)
+- Stain of 8 percent stannous fluoride? (Answer: Black [TOM p144].)
+- Stain of chlorhexidine? (Answer: Yellowish brown near the gingival margin [TOM p144].)
+- Which metals stain green? (Answer: Copper and nickel [TOM p144].)
+- Where is the black line? (Answer: About 1 mm above the gingival margin [TOM p144].)
+- Site of green stain? (Answer: Cervical third of the facial surface of maxillary incisors in children [TOM p144].)
+- Which sex has more green stain? (Answer: Boys [TOM p144].)
+- What lies beneath green stain? (Answer: Sometimes decalcified enamel [TOM p144].)
+- Origin of brown stain? (Answer: Salivary mucin altered by bacterial enzymes [TOM p145].)
+- Which stain is easier to remove than green? (Answer: Orange [TOM p145].)
+- Treatment of extrinsic stain? (Answer: Scaling and polishing with fine pumice [TOM p145].)
+- Role of hydrochloric acid in the bleach? (Answer: Etches the enamel surface [TOM p145].)
+
+
+---
+
+<a id='om_m06_pulp_calcification'></a>
+## Dentinal Sclerosis, Secondary Dentin, Pulp Stones and Pulpal Sclerosis
+**Category:** Oral Medicine: Developmental Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Dentinal sclerosis: calcified tubules, transparent dentin (DMR p479).
+- Secondary dentin: laid down after primary dentin is complete (DMR p479).
+- Pulp stones: only the larger ones, 15 to 25 percent, are seen (DMR p480).
+- Pulpal sclerosis: diffuse; 66 percent at 10 to 20 years, 90 percent at 50 to 70 (DMR p480).
+- No treatment, but root canal work is harder (DMR p480).
+
+> [!TIP]
+> **Clinical Pearl:** A chamber that looks completely filled still holds a trace of pulp. Do not take it as pulp-free (DMR p479).
+
+> [!NOTE]
+> **Layman's Intuition — Scale in a Water Pipe:**
+> Scale on the wall narrows the pipe, a lump blocks it, and fine grit clouds it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the regressive changes of dentin and pulp and their radiographic features.
+* **Short Notes (5 Marks each):** (a) Secondary dentin; (b) Pulp stones; (c) Pulpal sclerosis; (d) Dentinal sclerosis.
+* **Brief Answers (2 Marks each):** (1) Transparent dentin; (2) Tertiary dentin; (3) Percentage of pulp stones seen on films; (4) Pulp stone versus secondary dentin; (5) Clinical importance.
+
+### Say It Word for Word
+* **Dentinal sclerosis:** "Also called transparent dentine, it is a regressive alteration in the tooth substance that is characterized by the calcification of the dentinal tubules, due to injury and/or aging process." *(DMR p479)*
+* **Secondary dentin:** "It is that which is deposited in the pulp chamber after the formation of primary dentin has been completed, and is a normal aging process (stimulated due to chewing or mild trauma)." *(DMR p479)*
+* **Pulp stones:** "These are foci of calcification in the dental pulp." *(DMR p480)*
+* **Pulpal sclerosis:** "It is another form of calcification, which is a diffuse process, of unknown origin." *(DMR p480)*
+
+
+#### 2. Dentinal Sclerosis
+
+* More calcified and **harder** than normal dentin. A **translucent zone** in transmitted light *(DMR p479)*.
+
+
+#### 3. Secondary Dentin
+
+*(DMR p479)*
+* **Causes:** aging, chewing, mild trauma; also progressive caries, trauma, erosion, abrasion, attrition and restorative procedures.
+* **Tertiary dentin:** dentin started by stimuli other than normal aging and function.
+* **Clinical:** reduces sensitivity.
+* **Film:** cannot be told from primary dentin; seen as a **smaller pulp chamber and canals**.
+* **Aging:** generalized, even reduction. **Specific stimulus:** begins next to the stimulus and changes the shape of the chamber.
+* A trace of pulp remains even if the chamber looks obliterated.
+* **Differential diagnosis:** pulp stone, round or oval within the space. **No treatment.**
+
+
+#### 4. Pulp Stones
+
+*(DMR p480)*
+* Not clinically discernible. Only the larger stones, **15 to 25 percent**, show on films.
+* Round or oval opacities in the chamber or canal; some take its shape. **One dense mass or several small ones.**
+* All teeth, more in **molars**.
+* Films cannot separate **free** from **adherent** denticles *(figure legend)*.
+* **Differential diagnosis:** pulpal sclerosis. **No treatment.**
+
+
+#### 5. Pulpal Sclerosis
+
+*(DMR p480)*
+* Histologically in **66 percent** of teeth at **10 to 20 years**, and **90 percent** at **50 to 70 years**.
+* Clinically silent.
+* **Film:** generalized, ill-defined collection of **fine radiopacities** through large areas of chamber and canals.
+* **Differential diagnosis:** small pulp stones.
+* No treatment, but it may make **endodontic treatment** difficult.
+
+**Must-draw:** Four molars in section: normal, narrowed by secondary dentin, with a round pulp stone, and with diffuse specks. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Pulp Stone, Secondary Dentin and Pulpal Sclerosis (DMR p479-480)
+
+| Feature | Pulp stone | Secondary dentin | Pulpal sclerosis |
+| --- | --- | --- | --- |
+| Form | Round or oval body | Layer on the wall | Diffuse fine specks |
+| Film | Opacity within the pulp | Smaller pulp space | Ill-defined opacities |
+| Treatment | None | None | None |
+
+
+##### Aging versus Local Stimulus (DMR p479)
+
+| Point | Aging | Local stimulus |
+| --- | --- | --- |
+| Site | Generalized, even | Next to the stimulus |
+| Name | Secondary dentin | Tertiary dentin |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four molars in section: normal, narrowed by secondary dentin, with a round pulp stone, and with diffuse specks.
+
+
+### High-Yield Viva Voce Pearls
+- Synonym of dentinal sclerosis? (Answer: Transparent dentin [DMR p479].)
+- What is calcified in it? (Answer: Dentinal tubules [DMR p479].)
+- How does it look in transmitted light? (Answer: A translucent zone [DMR p479].)
+- Define secondary dentin. (Answer: Dentin laid down in the pulp chamber after primary dentin is complete [DMR p479].)
+- What is tertiary dentin? (Answer: Dentin started by stimuli other than aging and function [DMR p479].)
+- Clinical effect of secondary dentin? (Answer: Reduced sensitivity [DMR p479].)
+- How is it recognized on a film? (Answer: By a smaller pulp chamber and canals [DMR p479].)
+- Pattern with a specific stimulus? (Answer: It begins next to the stimulus and alters the chamber shape [DMR p479].)
+- Define pulp stones. (Answer: Foci of calcification in the dental pulp [DMR p480].)
+- How many are seen on films? (Answer: 15 to 25 percent, the larger ones [DMR p480].)
+- Where are they common? (Answer: Molars [DMR p480].)
+- How common is pulpal sclerosis at 10 to 20 years? (Answer: 66 percent of teeth [DMR p480].)
+- And at 50 to 70 years? (Answer: 90 percent [DMR p480].)
+- Radiographic look of pulpal sclerosis? (Answer: Ill-defined collection of fine radiopacities [DMR p480].)
+- Clinical importance? (Answer: Difficult endodontic treatment [DMR p480].)
 
 
 ---
@@ -100274,6 +105158,32 @@ Head not centred - ramus and posterior teeth **unequally magnified**: the side *
 | **Renal threshold** | 160 to 180 mg/dL | Raised in kidney disease (TOM p101) |
 | **Calcium** | 8.6 to 10.6 mg/dL; tetany under 7 | Ca x P 30 to 40 (TOM p100, p102) |
 | **Uric acid in gout** | 8 to 15 mg/dL | TMJ tophi (TOM p102) |
+
+
+#### 48. Oral Medicine Chapter 6: Teeth Anomalies
+
+| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Microdont molars** | Lower 5 to 4 cusps, upper 4 to 3 | Peg lateral is the common single tooth (TOM p108, DMR p455) |
+| **Gemination or fusion** | Normal count; one tooth less | Fusion joins at dentin, concrescence at cementum (TOM p108-110) |
+| **Dilaceration** | Upper incisors (TOM); upper molars (DMR) | Bull's eye when bent toward the film or tube (TOM p112, DMR p458) |
+| **Dens in dente** | Maxillary lateral incisor | Coronal: enamel lining; radicular: cementum, open umbrella (TOM p113-114) |
+| **Leong's premolar** | Dens evaginatus | Worn tubercle exposes the pulp (TOM p114-115) |
+| **Taurodontism** | Keith, 1913; hypo, meso, hyper | Hertwig's root sheath fails to invaginate (TOM p115) |
+| **Enamel pearl** | 1 or 2 mm (TOM); 1.3 mm (DMR) | About 3 percent of people (TOM p116, DMR p462-463) |
+| **Oligodontia** | Six or more teeth missing | Third molar, second premolar, upper lateral (TOM p118-119) |
+| **Supernumerary teeth** | 0.1 to 3.6 (TOM) or 1 to 4 percent (DMR) | Male to female 2:1 (TOM p120, DMR p450) |
+| **Natal and neonatal** | At birth; within 30 days | Extract after 10 days of life (TOM p121, p123) |
+| **Amelogenesis imperfecta** | Hypoplastic, hypocalcified, hypomaturation | Matrix, mineral, crystal (TOM p123) |
+| **Dentinogenesis imperfecta** | I with bone disease, II alone, III Brandywine | Shell teeth in type III (TOM p125-126) |
+| **Dentin dysplasia** | I rootless; II thistle tube | Lava flowing around boulders (TOM p127) |
+| **Fluorosis** | Above 1 ppm; scores 0 to 9 | Permanent teeth worse (TOM p130) |
+| **Congenital syphilis** | 30 percent have the teeth | On films 4 to 5 years before eruption (DMR p472-473) |
+| **Red line of Winter** | 5 mm or more: difficult | White occlusal, amber bone, red depth (TOM p133-134) |
+| **Internal resorption** | Fourth and fifth decades, males | Pink tooth of Mummery (TOM p141) |
+| **Tetracycline** | 21 mg per kg; avoid until 8 years | Golden fluorescence (TOM p131, p143) |
+| **Fluoride stain bleach** | Ether 0.2, HCl 30% 1, H2O2 30% 1 mL | Black bacterial stain is ferric sulfide (TOM p144-145) |
+| **Pulpal sclerosis** | 66 percent at 10 to 20, 90 percent at 50 to 70 years | Pulp stones seen in 15 to 25 percent (DMR p480) |
 
 
 ### High-Yield Viva Voce Pearls

@@ -13547,3 +13547,548 @@ LAYMAN_ANALOGIES.update({
 })
 
 FLASHCARDS.update(_cards25(_chapters_of("om_investigations")))
+
+
+# ---------------------------------------------------------------- TOM Chapter 6 with DMR Chapter 23 (teeth anomalies)
+
+_RDN = "#e7d8b1"
+
+
+def _crn06(x, y, n=14, e=20, h=54, col="#f8fafc", notch=0, root=0, over=""):
+    """Upper front tooth from the front. n, e: half widths at neck and edge; root: length upward."""
+    t, b = y - h / 2, y + h / 2
+    r = _path(f"M{x - n + 1} {t + 2} L{x - 4} {t - root} Q{x} {t - root - 7} {x + 4} {t - root} L{x + n - 1} {t + 2} Z", "#64748b", 1.2, _RDN) if root else ""
+    m = f"L{x - notch} {b} Q{x} {b - 1.8 * notch} {x + notch} {b} " if notch else ""
+    r += _path(f"M{x - n} {t} Q{x - e - 2} {y} {x - e} {b - 5} Q{x - e} {b} {x - e + 5} {b} {m}L{x + e - 5} {b} Q{x + e} {b} {x + e} {b - 5} Q{x + e + 2} {y} {x + n} {t} Q{x} {t - 7} {x - n} {t} Z", "#64748b", 1.4, col)
+    return r + over
+
+
+def _can06(x, y, h=54, root=44, w=4, col="#ef4444"):
+    """Pulp of _crn06."""
+    return _path(f"M{x - w} {y + 4} Q{x} {y + 12} {x + w} {y + 4} L{x + 1.5} {y - h / 2 - root + 6} H{x - 1.5} Z", "#991b1b", 1, col)
+
+
+def _mol06(x, y, f=4, root=56, pw=12, neck=31, ena="#f8fafc", ew=5, den=_DEN, pulp="#ef4444", top=-26, over="", cusp=True):
+    """Lower molar in section. f: level of the furcation and pulp floor; neck: half width at the neck."""
+    c = f"Q{x - 18} {y - 60} {x} {y - 48} Q{x + 18} {y - 60} {x + 36} {y - 48}" if cusp else f"L{x + 36} {y - 48}"
+    r = _path(f"M{x - 36} {y - 48} {c} L{x + neck} {y - 10} L{x + neck * 0.8:.0f} {y + root} H{x + neck * 0.42:.0f} L{x + 5} {y + min(f + 9, root - 3)} H{x - 5} L{x - neck * 0.42:.0f} {y + root} H{x - neck * 0.8:.0f} L{x - neck} {y - 10} Z", "#94a3b8", 1.5, den)
+    if pulp and pw:
+        k = neck * 0.6
+        r += _path(f"M{x - pw} {y + top} H{x + pw} L{x + pw} {y + f - 4} L{x + k + 1.5:.0f} {y + root - 4} H{x + k - 1.5:.0f} L{x + pw * 0.45:.0f} {y + f} H{x - pw * 0.45:.0f} L{x - k + 1.5:.0f} {y + root - 4} H{x - k - 1.5:.0f} L{x - pw} {y + f - 4} Z", "#991b1b", 1, pulp)
+    if ew:
+        r += _path(f"M{x - neck} {y - 12} L{x - 36} {y - 48} {c} L{x + neck} {y - 12}", ena, ew)
+    return r + over
+
+
+def _occ06(x, y, r=30, over="", col="#f8fafc"):
+    """Molar seen from the occlusal surface."""
+    return _path(f"M{x - r} {y - r * 0.6} Q{x - r} {y - r} {x - r * 0.5} {y - r * 0.92} Q{x} {y - r * 0.75} {x + r * 0.5} {y - r * 0.92} Q{x + r} {y - r} {x + r} {y - r * 0.6} L{x + r} {y + r * 0.6} Q{x + r} {y + r} {x + r * 0.5} {y + r * 0.92} Q{x} {y + r * 0.75} {x - r * 0.5} {y + r * 0.92} Q{x - r} {y + r} {x - r} {y + r * 0.6} Z M{x - r * 0.6} {y} H{x + r * 0.6} M{x} {y - r * 0.6} V{y + r * 0.6}", "#64748b", 1.6, col) + over
+
+
+def _apx06(x, y, end="round", over="", w=15, l=62):
+    """Single root in bone, neck at the top. end: round, blunt, open."""
+    e = {"round": f"L{x + 5} {y + l - 32} Q{x} {y + l - 24} {x - 5} {y + l - 32}", "blunt": f"L{x + 9} {y + l - 48} H{x - 9}", "open": f"L{x + 13} {y + l - 40} L{x + 7} {y + l - 40} L{x + 4} {y - 30} H{x - 4} L{x - 7} {y + l - 40} L{x - 13} {y + l - 40}"}[end]
+    return _bone(x - 60, y - 34, 120, 100) + _path(f"M{x - w} {y - 34} Q{x - w - 6} {y - 62} {x} {y - 60} Q{x + w + 6} {y - 62} {x + w} {y - 34} {e} Z", "#94a3b8", 1.5, "#e2e8f0") + over
+
+
+def _svg_m06_class():
+    def tree(items, col):
+        return lambda x, y: "".join(f'<rect x="{x - 160}" y="{y - 94 + 38 * i}" width="320" height="31" rx="7" fill="#13223e" stroke="{col}" stroke-width="1.5"/>' + _t(x - 150, y - 74 + 38 * i, a, col, 12, "start", "700") + _t(x + 150, y - 74 + 38 * i, b, _WHT, 10, "end") for i, (a, b) in enumerate(items))
+    return _m12("DENTAL ANOMALIES (TOM p107, DMR p449)", [
+        ("DEVELOPMENTAL: during formation", tree((("NUMBER", "missing, supernumerary"), ("SIZE", "microdontia, macrodontia"), ("SHAPE", "fusion, gemination, dens, taurodont"), ("ERUPTION", "impaction, transposition"), ("STRUCTURE", "amelogenesis, dentinogenesis")), "#93c5fd"), []),
+        ("ACQUIRED: after formation", tree((("WEAR", "attrition, abrasion, erosion"), ("RESORPTION", "internal, external"), ("PULP", "secondary dentin, stones, sclerosis"), ("CEMENTUM", "hypercementosis"), ("COLOR (TOM)", "extrinsic, intrinsic")), "#fbbf24"), [])],
+        [("Infection, injury, hormones", _WHT), ("Nutrition, respiration, drugs", _WHT), ("Maternal, embryonic, genetic", _WHT)],
+        [("Hypercementosis: shape in TOM, acquired in DMR", _YEL)], cap=10, art=200)
+
+
+def _svg_m06_size():
+    def jaw(ws, es=None):
+        def d(x, y):
+            tot, r = sum(2 * w + 5 for w in ws), f'<rect x="{x - 105}" y="{y - 44}" width="210" height="26" rx="10" fill="{_GUM}" stroke="#be185d"/>'
+            p = x - tot / 2
+            for i, w in enumerate(ws):
+                gap = 105 * 2 / len(ws)
+                c = x - 105 + gap * (i + 0.5)
+                r += _crn06(round(c), y + 2, w * 0.7, (es or {}).get(i, w), 50)
+            return r
+        return d
+    return _m12("SIZE OF TEETH (TOM p107-108, DMR p454-455)", [
+        ("NORMAL", jaw([13, 15, 20, 20, 15, 13]), [("Tooth size goes with body height", _WHT)]),
+        ("MICRODONTIA", jaw([9, 9, 13, 13, 9, 9], {1: 3, 4: 3}), [("Spaces; peg-shaped laterals", _YEL), ("Pituitary dwarfism, Down's", _WHT)]),
+        ("MACRODONTIA", jaw([17, 18, 25, 25, 18, 17]), [("Crowding, impaction", _RED), ("Pituitary gigantism", _WHT)])],
+        [("Lower molar: 5 to 4 cusps", _WHT), ("Upper molar: 4 to 3 cusps", _WHT), ("Relative type: the jaw is odd", _YEL)],
+        [("Hemihypertrophy enlarges the teeth of one side; a hemangioma may enlarge a single tooth", _WHT)], cap=48, art=120)
+
+
+def _svg_m06_gemfus():
+    germ = lambda x, y, c="#f9a8d4": _oval(x, y, 17, 17, c, "#be185d")
+    gem = lambda x, y: germ(x - 95, y) + _line(x - 95, y - 17, x - 95, y - 2, "#7f1d1d") + _arr(x - 70, y, x - 42, y) + _crn06(x + 10, y + 16, 18, 27, 54, notch=6, root=40) + _path(f"M{x + 10} {y + 38} V{y + 2}", "#64748b", 2) + _path(f"M{x + 1} {y + 26} L{x + 6} {y + 6} L{x + 9} {y - 44} H{x + 11} L{x + 14} {y + 6} L{x + 19} {y + 26} L{x + 10} {y + 14} Z", "#991b1b", 1, "#ef4444") + _t(x + 84, y + 6, "count", _WHT, 11) + _t(x + 84, y + 28, "NORMAL", _GRN, 15, weight="700")
+    fus = lambda x, y: germ(x - 108, y) + germ(x - 82, y, "#a7f3d0") + _arr(x - 60, y, x - 34, y) + _crn06(x - 3, y + 16, 12, 17, 54, root=40) + _crn06(x + 23, y + 16, 12, 17, 54, root=40, col="#d1fae5") + _can06(x - 3, y + 16, root=40) + _can06(x + 23, y + 16, root=40) + _t(x + 92, y + 6, "count", _WHT, 11) + _t(x + 92, y + 28, "ONE LESS", _RED, 15, weight="700")
+    return _m12("GEMINATION AND FUSION (TOM p108-109, DMR p455-457)", [("GEMINATION: ONE GERM DIVIDES", gem, [("Bifid crown, single root, single large pulp", _YEL)]), ("FUSION: TWO GERMS JOIN AT DENTIN", fus, [("Separate or fused canals, almost twice the size", _YEL)])],
+        [("Twinning: complete split, extra tooth", _WHT), ("Fusion = synodontia", _WHT), ("Both: more in deciduous teeth", _WHT)],
+        [("Count the large tooth as one. The rule fails if a supernumerary has fused", _RED)], cap=32, art=170)
+
+
+def _svg_m06_concr():
+    def roots(x, y):
+        up = lambda a: _path(f"M{x + a - 28} {y + 16} Q{x + a - 34} {y + 54} {x + a - 14} {y + 56} L{x + a} {y + 50} L{x + a + 14} {y + 56} Q{x + a + 34} {y + 54} {x + a + 28} {y + 16} L{x + a + 20} {y - 52} Q{x + a + 14} {y - 60} {x + a + 9} {y - 52} L{x + a} {y - 6} L{x + a - 9} {y - 52} Q{x + a - 14} {y - 60} {x + a - 20} {y - 52} Z", "#94a3b8", 1.5, "#e2e8f0")
+        r = _bone(x - 100, y - 74, 200, 82) + up(-33) + up(33)
+        return r + _path(f"M{x - 14} {y - 50} Q{x} {y - 60} {x + 14} {y - 50} L{x + 7} {y + 2} H{x - 7} Z", "#b45309", 1.5, "#f59e0b") + _lb30(x, y, [(10, -30, "cementum", "#fbbf24", 1)], 104)
+    def two(x, y):
+        return "".join(_box(x - 140, y - 62 + 46 * i, 280, 36, s, c, 11.5) for i, (s, c) in enumerate((("TRUE: joined during development", "#38bdf8"), ("ACQUIRED: joined after development", "#fbbf24"), ("Close, superimposed, or joined? Change the angle", "#fca5a5"))))
+    return _m12("CONCRESCENCE (TOM p110-111, DMR p456)", [("UPPER SECOND AND THIRD MOLARS", roots, [("Crowns separate, roots joined below the CEJ", _YEL)]), ("TYPES AND FILM", two, [])],
+        [("False gemination", _WHT), ("Lack of space, trauma, infection", _WHT), ("Often a third molar and a supernumerary", _WHT)],
+        [("Matters most at extraction", _RED)], cap=30, art=170)
+
+
+def _svg_m06_cusps():
+    tal = lambda x, y: _crn06(x, y, 22, 32, 92) + _path(f"M{x - 25} {y + 36} H{x + 25} M{x} {y + 36} V{y - 20}", "#f59e0b", 11) + _path(f"M{x - 12} {y - 20} Q{x} {y - 42} {x + 12} {y - 20}", "#dc2626", 3)
+    car = lambda x, y: _occ06(x, y, 40) + _oval(x - 38, y + 24, 12, 10, "#fbbf24", "#92400e", 2) + _t(x - 38, y + 52, "mesiopalatal", _YEL, 10.5)
+    bol = lambda x, y: _occ06(x, y, 40) + _oval(x - 22, y - 40, 11, 9, "#38bdf8", "#0c4a6e", 2) + _t(x - 22, y - 56, "buccal", "#7dd3fc", 10.5)
+    sho = lambda x, y: _crn06(x, y, 20, 32, 92) + _path(f"M{x - 25} {y + 40} Q{x - 25} {y} {x - 15} {y - 34} M{x + 25} {y + 40} Q{x + 25} {y} {x + 15} {y - 34}", "#cbd5e1", 9) + _oval(x, y + 4, 11, 26, "#94a3b8", "none", 0)
+    return _m12("ACCESSORY CUSPS AND SHOVEL INCISOR (TOM p111, p115-116; DMR p461)", [("TALON'S CUSP", tal, [("T shape; groove decays", _YEL)]), ("CARABELLI", car, [("Upper molars", _WHT)]), ("BOLK CUSP", bol, [("Mesiobuccal cusp", _WHT)]), ("SHOVEL SHAPE", sho, [("Marginal ridges, central fossa", _WHT)])],
+        [("Rubinstein-Taybi, Sturge-Weber", _YEL), ("Protostylid: lower molar", _WHT), ("Tube shift: not a supernumerary", _WHT)],
+        [("Seal the groove, grind in steps, coat with fluoride varnish", _GRN)], cap=34, art=150)
+
+
+def _svg_m06_dilac():
+    side = lambda x, y: _bone(x - 80, y - 72, 160, 96) + _path(f"M{x - 15} {y + 24} L{x - 11} {y - 20} Q{x - 6} {y - 46} {x + 34} {y - 58} L{x + 40} {y - 48} Q{x + 10} {y - 32} {x + 15} {y + 24} L{x + 20} {y + 66} H{x - 20} Z", "#94a3b8", 1.5, "#e2e8f0") + _path(f"M{x} {y + 40} L{x} {y - 16} Q{x + 4} {y - 40} {x + 35} {y - 52}", "#ef4444", 3)
+    eye = lambda x, y: _bone(x - 80, y - 72, 160, 96) + _path(f"M{x - 15} {y + 24} L{x - 13} {y - 30} H{x + 13} L{x + 15} {y + 24} L{x + 20} {y + 66} H{x - 20} Z", "#94a3b8", 1.5, "#cbd5e1") + _oval(x, y - 34, 23, 23, "#0b1329", "none", 0) + _oval(x, y - 34, 17, 17, "#ffffff") + _oval(x, y - 34, 5, 5, "#0b1329", "none", 0) + _lb30(x, y, [(18, -50, "ligament", "#93c5fd", 1), (4, -34, "foramen", _YEL, 1)], 70)
+    how = lambda x, y: _crn06(x, y + 24, 12, 17, 44) + _arr(x - 56, y + 30, x - 22, y + 24, "#ef4444", 4) + _path(f"M{x - 11} {y} L{x - 9} {y - 14} H{x + 11} L{x + 11} {y}", "#94a3b8", 1.5, _RDN) + _path(f"M{x - 9} {y - 16} L{x - 38} {y - 54} M{x + 11} {y - 16} L{x - 24} {y - 60}", "#fbbf24", 2.5, "none", "5,4") + _t(x + 44, y - 40, "later part", _YEL, 11)
+    return _m12("DILACERATION (TOM p111-113, DMR p458-459)", [("TRAUMA TO A PARTLY FORMED TOOTH", how, [("Later root grows in a new direction", _WHT)]), ("BENT MESIALLY OR DISTALLY", side, [("Curve is seen", _WHT)]), ("BENT TOWARD YOU", eye, [("Bull's eye appearance", _YEL)])],
+        [("TOM: upper incisors", _WHT), ("DMR: upper molars", _WHT), ("Difficult extraction", _RED)],
+        [("Exclude fused roots, condensing osteitis and a dense bone island by changing the angle", _WHT)], cap=34, art=160)
+
+
+def _svg_m06_dens():
+    def t(depth):
+        def d(x, y):
+            r = _crn06(x, y + 26, 16, 23, 56, _DEN, root=62)
+            r += _path(f"M{x - 16} {y - 2} Q{x - 25} {y + 26} {x - 22} {y + 52} H{x + 22} Q{x + 25} {y + 26} {x + 16} {y - 2}", "#f8fafc", 5)
+            r += _path(f"M{x - 12} {y + 22} L{x - 3} {y - 58} H{x + 3} L{x + 12} {y + 22} Z", "#991b1b", 1, "#ef4444")
+            return r + _path(f"M{x - 5} {y + 54} L{x - 5} {y + 54 - depth} Q{x} {y + 44 - depth} {x + 5} {y + 54 - depth} L{x + 5} {y + 54}", "#f8fafc", 4, "#0b1329") + _line(x - 40, y - 2, x + 40, y - 2, "#fbbf24", True)
+        return d
+    umb = lambda x, y: _path(f"M{x - 52} {y - 30} Q{x} {y + 6} {x + 52} {y - 30} Q{x + 44} {y + 20} {x + 9} {y + 30} L{x + 7} {y + 52} Q{x} {y + 60} {x - 7} {y + 52} L{x - 9} {y + 30} Q{x - 44} {y + 20} {x - 52} {y - 30} Z", "#e2e8f0", 2, _DEN) + _path(f"M{x - 2} {y + 54} L{x - 4} {y + 4} Q{x} {y - 6} {x + 4} {y + 4} L{x + 2} {y + 54} Z", "#f59e0b", 2, "#0b1329") + _oval(x, y - 44, 44, 17, "#0b1329", "#fca5a5", 1.5) + _t(x, y - 40, "osteitis", _RED, 10)
+    return _m12("DENS IN DENTE (TOM p113-114, DMR p459-460)", [("TYPE I", t(22), [("Within the crown", _WHT)]), ("TYPE II", t(56), [("To the CEJ", _WHT)]), ("TYPE III", t(98), [("Beyond the CEJ", _RED)]), ("RADICULAR", umb, [("Inverted open umbrella", _YEL)])],
+        [("Upper lateral incisor", _YEL), ("Often bilateral", _WHT), ("Coronal: enamel; root: cementum", _WHT), ("Fine canals reach the pulp", _RED)],
+        [("Seal the pit early. Dead pulp: root canal treatment; open apex: calcium hydroxide", _GRN)], cap=36, art=170)
+
+
+def _svg_m06_evag():
+    pre = lambda x, y, top: _path(f"M{x - 30} {y - 20} Q{x - 32} {y - 48} {x - 17} {y - 46} L{x - 8} {y - 32} {top} L{x + 8} {y - 32} L{x + 17} {y - 46} Q{x + 32} {y - 48} {x + 30} {y - 20} L{x + 21} {y + 6} L{x + 7} {y + 66} H{x - 7} L{x - 21} {y + 6} Z", "#f8fafc", 4, _DEN)
+    a = lambda x, y: pre(x, y, f"L{x - 6} {y - 54} Q{x} {y - 66} {x + 6} {y - 54}") + _path(f"M{x - 9} {y - 12} L{x - 1} {y - 54} H{x + 1} L{x + 9} {y - 12} L{x + 3} {y + 60} H{x - 3} Z", "#991b1b", 1, "#ef4444") + _lb30(x, y, [(5, -58, "enamel", "#f8fafc", 1), (2, -42, "pulp horn", _RED, 1)], 56)
+    b = lambda x, y: pre(x, y, f"L{x} {y - 32}") + _path(f"M{x - 9} {y - 12} L{x} {y - 30} L{x + 9} {y - 12} L{x + 3} {y + 60} H{x - 3} Z", "#1c1917", 1, "#44403c") + _oval(x, y + 72, 20, 12, "#0b1329", "#fca5a5", 2)
+    c = lambda x, y: _occ06(x, y, 44) + _oval(x, y, 13, 13, "#fde68a", "#92400e", 2) + _oval(x, y, 4, 4, "#1c1917", "none", 0)
+    return _m12("DENS EVAGINATUS (TOM p114-115, DMR p460)", [("TUBERCLE", a, [("Dentin core, slender pulp horn", _WHT)]), ("WORN OR FRACTURED", b, [("Pulp dies: apical radiolucency", _RED)]), ("WORN FACET FROM ABOVE", c, [("Small black pit in the center", _YEL)])],
+        [("Leong's premolar", _YEL), ("Lower premolars, often bilateral", _WHT), ("Mongoloid ancestry (TOM)", _WHT)],
+        [("Grind and cap with calcium hydroxide, or reinforce with composite", _GRN)], cap=34, art=175)
+
+
+def _svg_m06_tauro():
+    def m(f, pw=13, root=62):
+        return lambda x, y: _mol06(x, y, f, root, pw, 31) + _line(x - 48, y + f, x + 48, y + f, "#fbbf24", True)
+    return _m12("TAURODONTISM (TOM p115, DMR p457-458)", [("NORMAL", m(0, 11), [("Floor near the neck", _WHT)]), ("HYPO: mild", m(14), [("Floor slightly low", _WHT)]), ("MESO: moderate", m(32, 15), [("Middle of the root", _YEL)]), ("HYPER: severe", m(52, 17), [("Floor at the apex", _RED)])],
+        [("Keith, 1913: bull tooth", _YEL), ("Root sheath fails to turn in", _WHT), ("Molars", _WHT), ("CEJ to furcation: long", _WHT)],
+        [("Down's, Klinefelter, Rapp-Hodgkin and tricho-dento-osseous syndromes. No treatment", _WHT)], cap=34, art=150)
+
+
+def _svg_m06_pearl():
+    p = lambda x, y: _mol06(x, y, 6, 62, 11, 31) + _oval(x, y + 24, 10, 10, "#ffffff", "#38bdf8", 2) + _oval(x, y + 24, 3.5, 3.5, "#a16207", "none", 0) + _lb30(x, y, [(10, 24, "enamel pearl", "#7dd3fc", 1)], 60)
+    r3 = lambda x, y: _path(f"M{x - 4} {y + 8} Q{x + 2} {y + 34} {x - 2} {y + 54} Q{x + 6} {y + 56} {x + 8} {y + 48} Q{x + 10} {y + 26} {x + 6} {y + 8} Z", "#fbbf24", 2, "#f59e0b") + _mol06(x, y, 2, 62, 11, 33) + _path(f"M{x - 5} {y + 12} Q{x} {y + 34} {x - 2} {y + 54} H{x + 5} Q{x + 8} {y + 34} {x + 5} {y + 12} Z", "#fbbf24", 2, "#fde68a") + _lb30(x, y, [(4, 40, "extra root", _YEL, 1)], 60)
+    f = lambda x, y: _apx06(x, y, "blunt") + _path(f"M{x} {y - 46} V{y} M{x} {y} L{x - 5} {y + 12} M{x} {y} L{x + 5} {y + 12}", "#ef4444", 2.5)
+    return _m12("ENAMEL PEARL AND EXTRA ROOTS (TOM p116-117, DMR p461-463)", [("ENAMEL PEARL", p, [("Furcation; dentin core gives a lucent center", _WHT)]), ("SUPERNUMERARY ROOT", r3, [("Slender, from the furcation", _WHT)]), ("TWO ROOTS SUPERIMPOSED", f, [("Two fine channels: not hypercementosis", _YEL)])],
+        [("Pearl: 3 percent", _WHT), ("1 or 2 mm (TOM); 1.3 mm (DMR)", _WHT), ("Pulp stone stays in the chamber", _YEL)],
+        [("Cervical enamel extension: furcation involvement, buccal bifurcation cyst", _RED)], cap=34, art=155)
+
+
+def _svg_m06_globo():
+    clov = lambda x, y: "".join(_oval(x + a, y + b, 26, 26, "#f8fafc", "#94a3b8", 2) for a, b in ((-20, -18), (20, -18), (-20, 20), (20, 20))) + _oval(x, y, 20, 20, "#f8fafc", "none", 0)
+    glob = lambda x, y: _path(f"M{x - 22} {y + 58} L{x - 26} {y + 24} H{x + 26} L{x + 22} {y + 58} H{x + 10} L{x + 6} {y + 48} H{x - 6} L{x - 10} {y + 58} Z", "#94a3b8", 1.5, _DEN) + _oval(x, y - 14, 46, 42, "#f8fafc", "#94a3b8", 2) + _path(f"M{x - 14} {y - 24} H{x + 14} V{y + 40} H{x - 14} Z", "#991b1b", 1, "#ef4444")
+    tri = lambda x, y: "".join(f'<rect x="{x - 105}" y="{y - 62 + 44 * i}" width="210" height="35" rx="8" fill="#13223e" stroke="{c}" stroke-width="2"/>' + _t(x, y - 40 + 44 * i, s, c, 12.5) for i, (s, c) in enumerate((("TEETH: globodontia", _YEL), ("EAR: high frequency loss", "#7dd3fc"), ("EYE: coloboma", _RED))))
+    return _m12("GLOBODONTIA, OTODENTAL SYNDROME (TOM p117)", [("FROM ABOVE", clov, [("Clover leaf, no cusps or grooves", _WHT)]), ("SECTION", glob, [("Dense globe, short roots, taurodont", _WHT)]), ("SYNDROME", tri, [])],
+        [("Autosomal dominant", _WHT), ("Canines and molars", _WHT), ("Delayed eruption", _WHT), ("Nevi, short stature", _WHT)],
+        [("Follow up, scheduled extraction, then orthodontics", _GRN)], cap=34, art=145)
+
+
+def _svg_m06_hyperc():
+    a = lambda x, y: _bone(x - 80, y - 34, 160, 106) + _path(f"M{x - 17} {y - 34} L{x - 30} {y + 26} Q{x - 32} {y + 58} {x} {y + 58} Q{x + 32} {y + 58} {x + 30} {y + 26} L{x + 17} {y - 34}", "#f8fafc", 9, "none") + _path(f"M{x - 17} {y - 34} L{x - 30} {y + 26} Q{x - 32} {y + 58} {x} {y + 58} Q{x + 32} {y + 58} {x + 30} {y + 26} L{x + 17} {y - 34} Z", "#0b1329", 4, "#d6b98c") + _tooth(x, y - 30, 70, s=1.35) + _lb30(x, y, [(24, 34, "cementum", "#fdba74", 1), (32, 14, "ligament", "#93c5fd", 1), (-36, 40, "lamina dura", _WHT, -1)], 60)
+    c = lambda x, y: _bone(x - 80, y - 34, 160, 106) + _tooth(x, y - 30, 70, s=1.35) + "".join(_oval(x + p, y + q, 6, 6, "#fde68a", "#92400e") for p, q in ((28, -14), (-25, 14))) + _oval(x + 12, y + 8, 6, 6, "#fde68a", "#92400e") + _lb30(x, y, [(34, -14, "free", _YEL, 1), (18, 8, "attached", _YEL, 1)], 84)
+    why = lambda x, y: "".join(_box(x - 108, y - 66 + 27 * i, 216, 22, s, k, 11) for i, (s, k) in enumerate((("lost antagonist", "#60a5fa"), ("inflammation, above the apex", "#fbbf24"), ("occlusal trauma, fracture", "#fbbf24"), ("Paget's disease", "#fca5a5"), ("gigantism, acromegaly", "#fca5a5"))))
+    return _m12("HYPERCEMENTOSIS AND CEMENTICLES (TOM p118, DMR p480-481)", [("CLUB-SHAPED ROOT", a, [("Ligament runs outside the mass", _YEL)]), ("CEMENTICLES", c, [("Free, attached or embedded", _WHT)]), ("CAUSES", why, [])],
+        [("Premolars, bilateral", _WHT), ("Vital, not tender", _GRN), ("Less dense than dentin", _WHT)],
+        [("Plan a surgical extraction", _RED)], cap=30, art=155)
+
+
+def _arch06(x, y, miss=(), col="#f1f5f9", ghost=False, extra=""):
+    """Upper arch seen from below, 14 teeth numbered from the left; missing ones are dashed."""
+    r = _path(f"M{x - 70} {y + 60} Q{x - 74} {y - 62} {x} {y - 64} Q{x + 74} {y - 62} {x + 70} {y + 60} Q{x} {y + 30} {x - 70} {y + 60} Z", "#be185d", 1, "#9d5c74")
+    pts = [(-58, 48), (-59, 26), (-56, 5), (-49, -14), (-38, -31), (-24, -43), (-8, -49)]
+    pts += [(-a, b) for a, b in reversed(pts)]
+    for i, (a, b) in enumerate(pts):
+        k = 11 if i in (0, 1, 12, 13) else 8
+        if i in miss:
+            r += f'<ellipse cx="{x + a}" cy="{y + b}" rx="{k}" ry="{k - 1}" fill="{"#64748b" if ghost else "none"}" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="3,3"/>'
+        else:
+            r += _oval(x + a, y + b, k, k - 1, col, "#64748b", 1)
+    return r + extra
+
+
+def _svg_m06_missing():
+    return _m12("MISSING TEETH (TOM p118-119, DMR p452-453)", [("HYPODONTIA", lambda x, y: _arch06(x, y, (5, 8)), [("One or a few", _WHT)]), ("OLIGODONTIA", lambda x, y: _arch06(x, y, (0, 2, 3, 5, 8, 10, 11, 13)), [("Six or more (TOM)", _YEL)]), ("ANODONTIA", lambda x, y: _arch06(x, y, range(14)), [("All", _RED)]), ("PSEUDO", lambda x, y: _arch06(x, y, (2, 3, 4, 9, 10, 11), ghost=True), [("Unerupted, in the jaw", _WHT)])],
+        [("Third molar first", _YEL), ("then second premolar", _WHT), ("then upper lateral", _WHT), ("3 to 10 percent", _WHT)],
+        [("False anodontia: teeth were extracted. Count on a film before you name it", _WHT)], cap=34, art=145)
+
+
+def _svg_m06_ecto():
+    face = lambda x, y: _oval(x, y, 46, 58, _SKN, "#7c2d12", 2) + "".join(_line(x + a, y - 56, x + a * 1.2, y - 70, "#fde68a") for a in (-26, -13, 0, 13, 26)) + _path(f"M{x - 30} {y - 28} Q{x} {y - 42} {x + 30} {y - 28}", "#7c2d12", 2) + _dots([(x - 17, y - 10), (x + 17, y - 10)], 4, "#1e293b") + _path(f"M{x - 7} {y - 6} Q{x} {y + 2} {x - 10} {y + 12} Q{x} {y + 18} {x + 10} {y + 12}", "#7c2d12", 2) + _oval(x, y + 34, 18, 8, "#e11d48", "#7f1d1d") + _lb30(x, y, [(24, -64, "scanty blond hair", _YEL, 1), (24, -32, "frontal bossing", _WHT, 1), (8, 4, "saddle nose", _WHT, 1), (18, 34, "protuberant lips", _RED, 1)], 60)
+    teeth = lambda x, y: f'<rect x="{x - 110}" y="{y - 50}" width="220" height="32" rx="12" fill="{_GUM}" stroke="#be185d"/>' + "".join(_crn06(x + a, y + 2, 9, 2.5, 46) for a in (-70, -16, 34, 84))
+    return _m12("HEREDITARY ECTODERMAL DYSPLASIA (DMR p453-454)", [("FACE", face, []), ("TEETH", teeth, [("Few, cone shaped; ridge undeveloped, low vertical dimension", _YEL)])],
+        [("X-linked recessive, males", _YEL), ("No sweat: high fever", _RED), ("High palate, clefts", _WHT), ("Dry mouth", _WHT)],
+        [("Prosthesis and mouth wetting agents", _GRN)], cap=30, art=165)
+
+
+def _svg_m06_super():
+    up = lambda x, y: _arch06(x, y, extra=_oval(x, y - 56, 5, 7, "#ef4444") + _oval(x - 73, y + 30, 7, 7, "#38bdf8") + _oval(x + 58, y + 66, 7, 6, "#fbbf24") + _oval(x + 32, y - 6, 7, 7, "#a7f3d0") + _lb30(x, y, [(4, -60, "mesiodens", _RED, 1), (-78, 30, "paramolar", "#7dd3fc", -1), (64, 66, "distomolar", _YEL, 1), (38, -6, "peridens", _GRN, 1)], 88))
+    form = lambda x, y: _crn06(x - 90, y, 13, 19, 52, root=36) + _t(x - 90, y + 48, "supplemental", _WHT, 11) + _crn06(x, y, 13, 3, 52, root=26) + _t(x, y + 48, "conical", _WHT, 11) + _path(f"M{x + 72} {y - 24} Q{x + 64} {y + 22} {x + 76} {y + 24} Q{x + 83} {y + 14} {x + 90} {y + 25} Q{x + 97} {y + 14} {x + 104} {y + 24} Q{x + 116} {y + 22} {x + 108} {y - 24} Z", "#64748b", 1.4, "#f8fafc") + _t(x + 90, y + 48, "tuberculated", _WHT, 11)
+    return _m12("SUPERNUMERARY TEETH (TOM p119-121, DMR p449-452)", [("BY LOCATION", up, []), ("BY FORM", form, [("Usually smaller than normal", _WHT)])],
+        [("Male 2 : female 1", _WHT), ("0.1 to 3.6 or 1 to 4 percent", _WHT), ("Multiple: lower premolars", _YEL), ("Dental lamina overactive", _WHT)],
+        [("Many extra teeth: think of cleidocranial dysplasia and Gardner's syndrome", _RED)], cap=26, art=165)
+
+
+def _svg_m06_natal():
+    jaw = lambda x, y: _path(f"M{x - 84} {y + 58} Q{x - 86} {y - 50} {x} {y - 54} Q{x + 86} {y - 50} {x + 84} {y + 58} Z", "#be185d", 2, _GUM) + _path(f"M{x - 52} {y + 58} Q{x - 54} {y - 16} {x} {y - 20} Q{x + 54} {y - 16} {x + 52} {y + 58} Z", "#9f1239", 1.5, _TNG) + "".join(f'<rect x="{x + a}" y="{y - 60}" width="17" height="24" rx="5" fill="#fde68a" stroke="#92400e"/>' for a in (-19, 2)) + _oval(x, y - 6, 17, 8, "#fef08a", "#dc2626", 3) + _lb30(x, y, [(20, -50, "sharp, mobile teeth", _YEL, 1), (18, -6, "Riga-Fede ulcer", _RED, 1)], 98)
+    what = lambda x, y: "".join(_box(x - 145, y - 66 + 37 * i, 290, 30, s, c, 11.5) for i, (s, c) in enumerate((("No trouble: keep the tooth", "#34d399"), ("Sharp edge: round it", "#fbbf24"), ("Very mobile: aspiration risk, extract", "#ef4444"), ("Trouble in suckling: extract after 10 days", "#fb923c"))))
+    return _m12("NATAL AND NEONATAL TEETH (TOM p121-123, DMR p463)", [("LOWER JAW OF AN INFANT", jaw, []), ("WHAT TO DO", what, [])],
+        [("Natal: at birth", _YEL), ("Neonatal: within 30 days", _YEL), ("Mature: good prognosis", _WHT), ("Immature: poor", _WHT)],
+        [("Ellis-van Creveld syndrome, cleft palate.   Film: no root substance", _WHT)], cap=12, art=165)
+
+
+def _svg_m06_ai():
+    pit = lambda x, y: _mol06(x, y, ew=2.5, over=_dots([(x - 34, y - 34), (x - 20, y - 53), (x + 18, y - 53), (x + 34, y - 30)], 2.6, "#1c1917"))
+    cal = lambda x, y: _mol06(x, y, ew=0) + _path(f"M{x - 32} {y - 14} L{x - 36} {y - 48} Q{x - 18} {y - 60} {x} {y - 48} Q{x + 18} {y - 60} {x + 36} {y - 48} L{x + 32} {y - 14}", "#c2843a", 6, "none", "9,6")
+    mat = lambda x, y: _mol06(x, y, ena="#e9dcc0", ew=7, over=_dots([(x - 34, y - 36), (x - 24, y - 53), (x + 8, y - 51), (x + 24, y - 54), (x + 34, y - 26)], 3.2, "#b98a4b"))
+    snow = lambda x, y: _crn06(x, y, 24, 36, 100, "#e8d6a8") + _path(f"M{x - 37} {y + 16} L{x - 36} {y + 45} Q{x - 36} {y + 50} {x - 31} {y + 50} H{x + 31} Q{x + 36} {y + 50} {x + 36} {y + 45} L{x + 37} {y + 16} Z", "#cbd5e1", 1, "#ffffff")
+    return _m12("AMELOGENESIS IMPERFECTA (TOM p123-125, DMR p464-466)", [("HYPOPLASTIC", pit, [("Matrix fault", _YEL), ("Thin, hard, pitted", _WHT)]), ("HYPOCALCIFIED", cal, [("Mineral fault", _YEL), ("Cheesy, moth-eaten", _WHT)]), ("HYPOMATURATION", mat, [("Crystal fault", _YEL), ("Mottled, chips off", _WHT)]), ("SNOW-CAPPED", snow, [("Dipped in white paint", _WHT)])],
+        [("Ectodermal; dentin normal", _WHT), ("At least 14 variants", _WHT), ("Square crown, open contacts", _WHT)],
+        [("Density on film: hypomaturation equals dentin, hypocalcified is less than dentin", _GRN)], cap=48, art=140)
+
+
+def _svg_m06_di():
+    bulb = lambda x, y: _path(f"M{x - 38} {y - 40} Q{x - 20} {y - 58} {x} {y - 46} Q{x + 20} {y - 58} {x + 38} {y - 40} Q{x + 46} {y - 10} {x + 18} {y + 4} L{x + 15} {y + 40} H{x + 7} L{x} {y + 14} L{x - 7} {y + 40} H{x - 15} L{x - 18} {y + 4} Q{x - 46} {y - 10} {x - 38} {y - 40} Z", "#94a3b8", 2, "#9c7a5b") + _path(f"M{x} {y - 26} V{y + 2}", "#ef4444", 1.5) + _lb30(x, y, [(20, 4, "narrow neck", _YEL, 1), (4, -16, "pulp filled", _RED, 1), (12, 34, "short root", _WHT, 1)], 60)
+    flame = lambda x, y: _mol06(x, y, 6, 50, 0, 25, over=_path(f"M{x} {y - 44} Q{x + 18} {y - 18} {x + 5} {y + 2} H{x - 5} Q{x - 18} {y - 18} {x} {y - 44} Z", "#991b1b", 1, "#ef4444"))
+    shell = lambda x, y: _path(f"M{x - 38} {y - 46} Q{x - 18} {y - 58} {x} {y - 46} Q{x + 18} {y - 58} {x + 38} {y - 46} L{x + 32} {y - 4} L{x + 26} {y + 20} H{x - 26} L{x - 32} {y - 4} Z", _DEN, 4, "#ef4444") + _path(f"M{x - 34} {y - 8} L{x - 41} {y - 47} Q{x - 18} {y - 63} {x} {y - 50} Q{x + 18} {y - 63} {x + 41} {y - 47} L{x + 34} {y - 8}", "#f8fafc", 5)
+    return _m12("DENTINOGENESIS IMPERFECTA (TOM p125-126, DMR p467-468)", [("BULBOUS CROWN", bulb, [("Types I and II", _YEL)]), ("FLAME-SHAPED PULP", flame, [("Bulbous chamber, point to the cusp", _WHT)]), ("SHELL TOOTH", shell, [("Type III, Brandywine: huge pulp, thin dentin", _YEL)])],
+        [("I: with osteogenesis imperfecta", _RED), ("II: teeth only", _WHT), ("Amber, blue to brown", _WHT)],
+        [("No scalloping at the dentinoenamel junction, so enamel is lost and dentin wears to the gum", _WHT)], cap=36, art=140)
+
+
+def _svg_m06_oi():
+    sk = lambda x, y: _face(x, y - 4, 1.1) + "".join(_oval(x + a, y + b, 6, 4, "#f8fafc", "#334155", 1.2) for a, b in ((-20, -58), (-8, -63), (5, -62), (18, -57))) + _oval(x - 15, y - 14, 9, 6, "#60a5fa", "#dbeafe", 1.5) + _oval(x + 15, y - 14, 9, 6, "#60a5fa", "#dbeafe", 1.5) + _lb30(x, y, [(22, -58, "wormian bones", _WHT, 1), (22, -14, "blue sclera", "#93c5fd", 1), (6, 48, "pointed chin", _WHT, 1)], 56)
+    bone = lambda x, y: _path(f"M{x - 80} {y - 10} L{x - 4} {y - 16} L{x + 4} {y + 8} L{x - 78} {y + 16} Z", "#94a3b8", 2, "#e2e8f0") + _path(f"M{x + 10} {y - 24} L{x + 82} {y + 2} L{x + 74} {y + 26} L{x + 6} {y + 2} Z", "#94a3b8", 2, "#e2e8f0") + _path(f"M{x - 2} {y - 34} L{x + 8} {y - 12} L{x} {y - 4} L{x + 10} {y + 18}", "#ef4444", 3)
+    tooth = lambda x, y: _crn06(x - 46, y, 15, 21, 56, root=44) + _t(x - 46, y + 48, "normal", _WHT, 11) + _oval(x + 46, y + 8, 14, 15, "#e8b4a6", "#7c2d12", 1.5) + _path(f"M{x + 39} {y - 4} L{x + 43} {y - 20} H{x + 49} L{x + 53} {y - 4} Z", "#7c2d12", 1.2, _RDN) + _t(x + 46, y + 48, "waxy, dirty pink", _RED, 11)
+    return _m12("OSTEOGENESIS IMPERFECTA (DMR p468-469)", [("HEAD", sk, []), ("BRITTLE BONE", bone, [("Type I collagen fault", _YEL)]), ("DECIDUOUS TOOTH", tooth, [("Half size, globular crown, short root", _WHT)])],
+        [("Vrolik's: at birth", _WHT), ("Lobstein's: later", _WHT), ("Teeth affected in 25 percent", _YEL), ("Class III", _WHT)],
+        [("Deafness, capillary bleeding, progressive osteopenia", _RED)], cap=34, art=150)
+
+
+def _svg_m06_dd():
+    one = lambda x, y: _bone(x - 70, y - 12, 140, 84) + "".join(_oval(x + a, y + 40, 15, 14, "#0b1329", "#fca5a5", 1.5) for a in (-15, 15)) + _mol06(x, y, 6, 26, 0, 30) + _path(f"M{x - 16} {y - 18} L{x} {y - 8} L{x + 16} {y - 18}", "#ef4444", 4) + _lb30(x, y, [(16, -18, "chevron pulp", _RED, 1), (30, 42, "radiolucency", _RED, 1)], 60)
+    two = lambda x, y: _crn06(x, y + 24, 17, 24, 56, root=68) + _path(f"M{x - 10} {y + 40} Q{x - 14} {y + 10} {x - 4} {y - 4} L{x - 2} {y - 62} H{x + 2} L{x + 4} {y - 4} Q{x + 14} {y + 10} {x + 10} {y + 40} Z", "#991b1b", 1, "#ef4444") + _dots([(x - 3, y + 26), (x + 5, y + 12), (x, y + 2)], 4, "#ffffff") + _lb30(x, y, [(10, 14, "thistle tube", _YEL, 1), (4, 28, "pulp stones", _WHT, 1)], 56)
+    lava = lambda x, y: f'<rect x="{x - 90}" y="{y - 60}" width="180" height="116" rx="8" fill="#7c4a1e"/>' + "".join(_path(f"M{x - 88} {y - 48 + 17 * i} Q{x - 40} {y - 58 + 17 * i} {x} {y - 48 + 17 * i} T{x + 88} {y - 48 + 17 * i}", "#fdba74", 2) for i in range(7)) + "".join(_oval(x + a, y + b, 19, 14, "#57534e", "#fef3c7", 2) for a, b in ((-46, -22), (8, 14), (52, -28), (-38, 34)))
+    return _m12("DENTIN DYSPLASIA (TOM p126-127, DMR p469-470)", [("TYPE I: RADICULAR", one, [("Rootless; filled before eruption", _YEL)]), ("TYPE II: CORONAL", two, [("Roots normal; filled after eruption", _YEL)]), ("HISTOLOGY", lava, [("Lava flowing around boulders", _WHT)])],
+        [("Crowns normal in shape", _GRN), ("Type I: mobile, drifting teeth", _RED), ("Molar pulp: flame shaped", _WHT)],
+        [("Dentinogenesis imperfecta has a bulbous crown with a constricted neck instead", _WHT)], cap=34, art=160)
+
+
+def _svg_m06_ghost():
+    def q(x, y):
+        r = f'<rect x="{x - 300}" y="{y - 74}" width="600" height="146" rx="8" fill="#020617"/>' + _path(f"M{x - 300} {y - 74} H{x + 300} V{y + 8} H{x - 300} Z", "#334155", 1, "#475569")
+        for i in range(8):
+            c = x - 262 + 75 * i
+            if 2 <= i <= 4:
+                r += _path(f"M{c - 12} {y - 4} L{c - 9} {y - 30} H{c + 9} L{c + 12} {y - 4} Q{c + 22} {y + 28} {c + 15} {y + 44} L{c} {y + 38} L{c - 15} {y + 46} Q{c - 22} {y + 28} {c - 12} {y - 4} Z", "#94a3b8", 1.6, "#0f172a", "4,3")
+            else:
+                r += _crn06(c, y + 24, 15, 21, 52, "#f1f5f9", root=48) + _can06(c, y + 24, 52, 48, 3.5, "#334155")
+        return r + _t(x - 262 + 225, y + 64, "GHOST TEETH: faint, thin shell, wide pulp, short roots", _YEL, 12)
+    return _m12("REGIONAL ODONTODYSPLASIA (TOM p127-128, DMR p470-472)", [("ONE QUADRANT ON THE FILM", q, [])],
+        [("Girls; maxillary incisors, canine", _WHT), ("Eruption delayed or fails", _WHT), ("Abscess frequent", _RED), ("No family history", _GRN)],
+        [("TOM: many extract early.   DMR: keep the teeth as far as possible", _WHT)], cap=12, art=170)
+
+
+def _svg_m06_ehypo():
+    rows = lambda x, y: "".join(_crn06(x + a, y, w * 0.7, w, 80, over=_dots([(x + a - w + 6 + (2 * w - 12) * i / 4, y + 4 + 10 * j) for i in range(5) for j in range(2)], 2.8, "#92400e")) for a, w in ((-66, 21), (-20, 23), (28, 23), (74, 21)))
+    ind = lambda x, y: "".join(_box(x - 150, y - 74 + 30 * i, 300, 25, s, c, 11) for i, (s, c) in enumerate((("Vitamins A, C, D, calcium, phosphorus", "#34d399"), ("Measles, chickenpox, scarlet fever", "#fb923c"), ("Low blood calcium: pits", "#60a5fa"), ("Prenatal: incisal two-thirds, upper incisors", "#f9a8d4"), ("Premature birth: neonatal line", "#f9a8d4"))))
+    return _m12("ENAMEL HYPOPLASIA (TOM p129-132)", [("ROWS OF PITS", rows, [("Enamel forming at the time of the illness", _YEL)]), ("CAUSES", ind, [])],
+        [("Mild: grooves", _WHT), ("Moderate: rows of pits", _WHT), ("Severe: enamel absent", _RED)],
+        [("Gel: phosphoric acid 37 percent, 1.5 or 2 min, twice; NaF 2 percent, 4 min; calcium sucrose 40 percent; 30 min no food", _GRN)], cap=30, art=165)
+
+
+def _svg_m06_turner():
+    a = lambda x, y: _bone(x - 90, y - 14, 180, 92) + _path(f"M{x - 22} {y + 52} Q{x - 26} {y + 22} {x - 12} {y + 20} L{x} {y + 28} L{x + 12} {y + 20} Q{x + 26} {y + 22} {x + 22} {y + 52} Z", "#64748b", 1.5, "#f8fafc") + _oval(x, y + 20, 22, 10, "#b91c1c", "#fca5a5", 1.5) + _molar21(x, y - 22, "#f1f5f9") + _oval(x + 8, y - 44, 11, 8, _CAR, "none", 0) + _lb30(x, y, [(18, -44, "caries", "#d6a77a", 1), (22, 18, "infection", _RED, 1), (22, 42, "premolar germ", _WHT, 1)], 96)
+    b = lambda x, y: _path(f"M{x - 34} {y - 4} Q{x - 40} {y - 48} {x - 16} {y - 50} L{x} {y - 38} L{x + 16} {y - 50} Q{x + 40} {y - 48} {x + 34} {y - 4} L{x + 10} {y + 66} Q{x} {y + 74} {x - 10} {y + 66} Z", "#64748b", 2, "#f1f5f9") + _rag(x + 6, y - 20, 20, 15, "#b45309", "#78350f") + _dots([(x - 2, y - 22), (x + 12, y - 14), (x + 8, y - 26)], 3, "#451a03")
+    return _m12("TURNER'S TOOTH (TOM p129-130, DMR p472)", [("BEFORE: DECIDUOUS MOLAR INFECTED", a, [("Ameloblasts of the permanent bud are harmed", _WHT)]), ("AFTER: PREMOLAR ERUPTS", b, [("Brown spot to pits; may hold cementum", _YEL)])],
+        [("One tooth only", _YEL), ("Lower premolars", _WHT), ("Or trauma: labial stain or pit", _WHT)],
+        [("Radiation caries: many teeth and a history of radiation", _WHT)], cap=30, art=170)
+
+
+def _svg_m06_syph():
+    n = lambda x, y: _crn06(x, y, 20, 30, 92)
+    h = lambda x, y: _path(f"M{x - 24} {y - 46} Q{x - 40} {y - 6} {x - 19} {y + 46} L{x - 9} {y + 46} Q{x} {y + 26} {x + 9} {y + 46} L{x + 19} {y + 46} Q{x + 40} {y - 6} {x + 24} {y - 46} Q{x} {y - 55} {x - 24} {y - 46} Z", "#64748b", 1.6, "#f8fafc")
+    m = lambda x, y: _path(f"M{x - 42} {y + 46} Q{x - 50} {y + 8} {x - 28} {y - 18} H{x + 28} Q{x + 50} {y + 8} {x + 42} {y + 46} Z", "#64748b", 1.6, "#f1f5f9") + "".join(_oval(x + a, y + b, 9, 8, "#f1f5f9", "#64748b", 1.4) for a, b in ((-26, -12), (-9, -10), (9, -12), (26, -11), (-19, -25), (-2, -27), (16, -25)))
+    return _m12("TEETH OF CONGENITAL SYPHILIS (TOM p117-118, p129; DMR p472-473)", [("NORMAL INCISOR", n, [("Widens toward the edge", _WHT)]), ("HUTCHINSON'S INCISOR", h, [("Screwdriver or barrel, notched edge", _YEL)]), ("MULBERRY MOLAR", m, [("Globules for cusps; narrow on top", _YEL)])],
+        [("30 percent of patients", _WHT), ("Upper central incisor", _WHT), ("First permanent molar", _WHT), ("Primary teeth: rare", _WHT)],
+        [("Visible on films 4 to 5 years before eruption", _GRN)], cap=34, art=135)
+
+
+def _svg_m06_fluor():
+    def s(k):
+        def d(x, y):
+            col = "#f8f3e6" if k < 4 else "#ffffff"
+            o = ""
+            if k in (1, 2, 3): o += "".join(_path(f"M{x - 19} {y - 24 + 10 * i} Q{x} {y - 28 + 10 * i} {x + 19} {y - 24 + 10 * i}", "#94a3b8", 1 + 0.6 * k) for i in range(6))
+            if k in (2, 3): o += "".join(_oval(x + a, y + b, 3 + 2.4 * k, 2 + 2 * k, "#cbd5e1", "none", 0) for a, b in ((-8, -12), (8, 6), (-6, 20)))
+            if k == 5: o += _dots([(x - 9, y - 16), (x + 6, y - 6), (x - 5, y + 6), (x + 10, y + 16), (x - 11, y + 22)], 3, "#78350f")
+            if k == 6: o += "".join(_line(x - 12, y - 12 + 13 * i, x + 13, y - 12 + 13 * i, "#78350f") + _dots([(x - 12 + 6 * j, y - 12 + 13 * i) for j in range(5)], 2.6, "#78350f") for i in range(3))
+            if k == 7: o += _rag(x + 3, y + 16, 13, 10, "#b98a4b", "#78350f")
+            if k == 8: o += _rag(x, y + 8, 18, 21, "#b98a4b", "#78350f")
+            if k == 9: return _path(f"M{x - 14} {y - 33} Q{x - 18} {y - 8} {x - 13} {y + 24} L{x - 3} {y + 18} L{x + 6} {y + 27} L{x + 13} {y + 18} Q{x + 18} {y - 8} {x + 14} {y - 33} Z", "#78350f", 1.4, "#a9793c") + _path(f"M{x - 15} {y - 30} Q{x} {y - 36} {x + 15} {y - 30}", "#ffffff", 8)
+            return _crn06(x, y, 15, 21, 66, col, over=o)
+        return d
+    p = _open14(450, "DENTAL FLUOROSIS: SCORES 0 TO 9 (TOM p130)")
+    caps = ("Glossy, translucent", "Thin white lines", "Lines merge, clouds", "Clouds spread", "All chalky white", "Pits under 2 mm", "Bands of pits", "Under half lost", "Over half lost", "Cervical rim left")
+    for r in range(2):
+        for i in range(5):
+            k = 5 * r + i
+            x = 24 + 172 * i
+            p.append(_panel(x, 50 + 164 * r, 164, 156, f"SCORE {k}") + s(k)(x + 82, 50 + 164 * r + 72) + _t(x + 82, 50 + 164 * r + 142, caps[k], _YEL if k in (5, 9) else _WHT, 11.5))
+    _strip(p, 384, [("Above 1 ppm in water", _RED), ("Amelogenin retained in maturation", _WHT), ("Permanent teeth worse", _WHT), ("Dry the tooth, then score", _GRN)])
+    return "".join(p) + _t(450, 440, "Bleach: ether 0.2 mL, HCl 30 percent 1 mL, H2O2 30 percent 1 mL (TOM p145)", _GRN, 11) + "</svg>"
+
+
+def _svg_m06_erupt():
+    def d(x, y):
+        r = _path(f"M{x - 380} {y} H{x + 380}", "#94a3b8", 5) + _oval(x, y, 13, 13, "#34d399") + _t(x, y - 26, "NORMAL TIME", _GRN, 13, weight="700") + _t(x - 250, y - 82, "TOO EARLY", _YEL, 14, weight="700") + _t(x + 250, y - 82, "TOO LATE", "#7dd3fc", 14, weight="700")
+        for k, ls, c in ((-250, ("familial", "thyroid, adrenals, gonads", "deciduous tooth lost early"), _YEL), (250, ("rickets, cretinism", "cleidocranial dysplasia", "fibromatosis gingivae"), "#7dd3fc")):
+            r += "".join(_t(x + k, y - 58 + 18 * i, s, _WHT, 12) for i, s in enumerate(ls)) + _oval(x + k, y, 9, 9, c)
+        return r + _box(x - 370, y + 50, 740, 34, "LOST TOO EARLY: Papillon-Lefevre, hypophosphatasia, cyclic neutropenia, histiocytosis, acrodynia", "#ef4444", 12)
+    return _m12("ERUPTION AND SHEDDING AT THE WRONG TIME (TOM p132, p135-136)", [("TIME LINE", d, [])],
+        [("Early: lower deciduous centrals", _WHT), ("Late: pseudoanodontia", _WHT), ("Early loss: alveolar bone gone", _RED)],
+        [("Delayed: extract the primary tooth and keep a space maintainer", _GRN)], cap=12, art=190)
+
+
+def _m3_06(x, y, a, dx=34, dy=0, col="#fde68a"):
+    """Lower second molar with the third molar turned by a degrees, ramus on the right."""
+    r = _path(f"M{x - 80} {y - 4} H{x + 40} Q{x + 62} {y - 14} {x + 66} {y - 60} H{x + 88} V{y + 68} H{x - 80} Z", "#94a3b8", 1.5, "#475569") + _molar21(x - 34, y - 4)
+    return r + f'<g transform="translate({x + dx} {y + dy}) rotate({a})">' + _molar21(0, 0, col) + "</g>"
+
+
+def _svg_m06_impact():
+    return _m12("WINTER: IMPACTED LOWER THIRD MOLAR (TOM p132-133)", [("MESIOANGULAR", lambda x, y: _m3_06(x, y, -45, 26, 12), [("Crown to the second molar", _YEL)]), ("DISTOANGULAR", lambda x, y: _m3_06(x, y, 40, 28, 14), [("Crown to the ramus", _WHT)]), ("VERTICAL", lambda x, y: _m3_06(x, y, 0, 22, 14), [("Upright but blocked", _WHT)]), ("HORIZONTAL", lambda x, y: _m3_06(x, y, -90, 28, 22), [("Lies flat", _WHT)])],
+        [("Embedded: no eruptive force", _WHT), ("Impacted: a barrier", _YEL), ("Figure adds: inverted, transverse", _WHT)],
+        [("Dentigerous cyst, pocket, resorbed second molar root, pain and trismus", _RED)], cap=34, art=150)
+
+
+def _svg_m06_winter():
+    def w(x, y):
+        s = 1.5
+        r = _path(f"M{x - 175} {y - 14} H{x + 60} Q{x + 100} {y - 26} {x + 108} {y - 88} H{x + 150} V{y + 92} H{x - 175} Z", "#94a3b8", 1.5, "#475569")
+        r += f'<g transform="translate({x - 120} {y - 14}) scale({s})">' + _molar21(0, 0) + f'</g><g transform="translate({x - 38} {y - 14}) scale({s})">' + _molar21(0, 0) + f'</g><g transform="translate({x + 50} {y + 12}) rotate(-45) scale({s})">' + _molar21(0, 0, "#fde68a") + "</g>"
+        r += _path(f"M{x - 165} {y - 56} H{x + 95}", "#ffffff", 3) + _path(f"M{x - 165} {y - 12} H{x + 75}", "#f59e0b", 3) + _path(f"M{x + 22} {y - 56} V{y - 12}", "#ef4444", 2, "none", "4,3") + _path(f"M{x + 22} {y - 12} V{y + 24}", "#ef4444", 4) + _oval(x + 22, y + 24, 4, 4, "#ef4444", "none", 0)
+        return r + _t(x - 165, y - 64, "white: occlusal surfaces", "#ffffff", 11, "start") + _t(x - 110, y + 84, "amber: bone crest", "#fbbf24", 12) + _t(x + 22, y + 84, "red: depth", "#fca5a5", 12)
+    def tr(x, y):
+        r = ""
+        for i, (n, c) in enumerate((("LOST", "contact"), ("NARROW", "lingual groove"), ("DIVERTED", "groove at apex"), ("DARK BAND", "tunnel"))):
+            a, b = x - 140 + 94 * i, y - 20
+            r += _path(f"M{a - 13} {b - 56} L{a - 6} {b + 38} Q{a} {b + 46} {a + 6} {b + 38} L{a + 13} {b - 56} Z", "#94a3b8", 1.5, "#e2e8f0")
+            ls = {0: ("M%d 14 h28 M%d 14 h28", "M%d 32 h28 M%d 32 h28"), 1: ("M%d 14 h28 q14 8 28 0 h28", "M%d 32 h28 q14 -8 28 0 h28"), 2: ("M%d 34 h24 q18 26 36 0 h24", "M%d 50 h24 q18 24 36 0 h24"), 3: ("M%d 14 h84", "M%d 32 h84")}[i]
+            if i == 3: r += f'<rect x="{a - 9}" y="{b + 14}" width="18" height="18" fill="#0b1329"/>'
+            for q in ls:
+                q = q % (a - 42, a + 14) if q.count("%d") == 2 else q % (a - 42)
+                r += f'<g transform="translate(0 {b})">' + _path(q, "#fbbf24", 2.5) + "</g>"
+            r += _t(a, y + 58, n, _YEL, 10.5, weight="700") + _t(a, y + 74, c, _WHT, 10.5)
+        return r
+    return _m12("WINTER'S LINES AND TRAMLINES (TOM p133-134)", [("THREE LINES", w, []), ("TRAMLINES OVER THE ROOT", tr, [])],
+        [("Red line 5 mm or more: difficult", _RED), ("Coronal third: easy", _GRN), ("Middle: moderate", _YEL), ("Apical: difficult", _RED)],
+        [("The thirds are those of the second molar root, opposite the point where the elevator is applied", _WHT)], cap=12, art=210)
+
+
+def _svg_m06_ank():
+    def d(x, y):
+        r = _bone(x - 250, y - 4, 500, 84) + _path(f"M{x - 250} {y - 42} H{x + 250}", "#fbbf24", 2, "none", "7,5") + _t(x + 254, y - 48, "occlusal line", _YEL, 11, "end")
+        r += "".join(_path(f"M{x + a - 24} {y - 4 + b} L{x + a - 19} {y + 38 + b} M{x + a + 24} {y - 4 + b} L{x + a + 19} {y + 38 + b}", "#0b1329", 4) + _molar21(x + a, y - 10 + b) for a, b in ((-150, 0), (150, 0)))
+        r += _path(f"M{x - 16} {y + 34} L{x - 20} {y + 48} L{x - 10} {y + 58} L{x - 4} {y + 44}", "#fbbf24", 3, "#94a3b8") + _molar21(x, y + 16, "#fde68a") + _lb30(x, y, [(-24, 50, "fused with bone", _YEL, -1), (22, -6, "infraocclusion", "#fde68a", 1)], 42)
+        return r
+    return _m12("ANKYLOSIS, SUBMERGED TOOTH (TOM p134, DMR p464)", [("LOWER DECIDUOUS MOLAR", d, [])],
+        [("Solid sound", _YEL), ("No mobility", _WHT), ("Ligament line broken", _WHT), ("Successor blocked", _RED)],
+        [("Trauma or infection breaks the ligament that keeps osteoblasts off the cementum", _WHT)], cap=12, art=170)
+
+
+def _svg_m06_transp():
+    def tr(x, y):
+        r = _path(f"M{x - 118} {y - 50} H{x + 118} V{y - 16} H{x - 118} Z", "#be185d", 1, _GUM)
+        for a, w, e, c, n in ((-92, 17, 18, "#f8fafc", "1"), (-50, 13, 13, "#f8fafc", "2"), (-10, 15, 14, "#7dd3fc", "4"), (32, 17, 5, "#fbbf24", "3"), (78, 16, 15, "#f8fafc", "5")):
+            r += _crn06(x + a, y + 10, w * 0.75, e, 54, c) + _t(x + a, y + 56, n, _WHT, 12)
+        return r
+    seq = lambda x, y: _bone(x - 76, y - 6, 152, 72) + _path(f"M{x - 80} {y - 6} Q{x} {y - 40} {x + 80} {y - 6} V{y + 6} H{x - 80} Z", "#be185d", 1, _GUM) + _molar21(x, y + 18) + _path(f"M{x - 9} {y - 24} l6 -7 l6 5 l7 -4 l-3 9 l-9 3 Z", "#92400e", 1.2, "#fde68a") + _t(x, y - 46, "dead bone spicule", _YEL, 11)
+    ect = lambda x, y: _bone(x - 90, y - 6, 180, 78) + _molar21(x - 26, y - 6, "#fde68a") + f'<g transform="translate({x + 24} {y + 14}) rotate(-32)">' + _molar21(0, 0) + "</g>" + _t(x - 34, y - 48, "primary 2nd", _YEL, 10.5) + _t(x + 46, y - 48, "permanent 1st", _WHT, 10.5) + _oval(x - 6, y + 10, 7, 9, "#ef4444", "none", 0)
+    return _m12("TRANSPOSITION, SEQUESTRUM, ECTOPIC ERUPTION (TOM p134-135, DMR p463)", [("TRANSPOSITION", tr, [("Canine and first premolar exchanged", _WHT)]), ("ERUPTION SEQUESTRUM", seq, [("Over the central fossa, usually shed", _WHT)]), ("ECTOPIC ERUPTION", ect, [("Locked; root resorbed. Brass wire", _RED)])],
+        [("TOM text: canine with lateral", _WHT), ("DMR: canine with premolar", _WHT), ("Not in primary teeth", _WHT)],
+        [("Ectopic: large teeth, small or posterior maxilla, abnormal angulation, delayed calcification", _WHT)], cap=34, art=145)
+
+
+def _svg_m06_attr():
+    a = lambda x, y: _mol06(x, y, 2, 56, 13, 31)
+    b = lambda x, y: _mol06(x, y, 2, 56, 8, 31, ew=0, top=-14, cusp=False, over=_path(f"M{x - 31} {y - 12} L{x - 36} {y - 48} M{x + 31} {y - 12} L{x + 36} {y - 48}", "#f8fafc", 5) + _path(f"M{x - 34} {y - 48} H{x + 34}", "#78350f", 4))
+    c = lambda x, y: _path(f"M{x - 40} {y - 60} H{x + 40} V{y - 28} L{x + 24} {y - 2} L{x + 2} {y - 22} L{x - 24} {y - 6} L{x - 40} {y - 28} Z", "#64748b", 1.5, "#f8fafc") + _path(f"M{x - 32} {y + 60} H{x + 48} V{y + 30} L{x + 28} {y + 6} L{x + 6} {y + 26} L{x - 14} {y + 2} L{x - 32} {y + 26} Z", "#64748b", 1.5, "#e2e8f0") + _oval(x - 22, y - 3, 9, 4, "#ef4444", "none", 0) + _oval(x + 27, y + 7, 9, 4, "#ef4444", "none", 0) + _t(x - 74, y - 34, "palatal", _RED, 11) + _t(x + 78, y + 22, "buccal", _RED, 11)
+    return _m12("ATTRITION (TOM p136-137, DMR p473-474)", [("UNWORN", a, []), ("WORN", b, [("Flat, brown dentin; pulp narrowed", _YEL)]), ("CUSPS THAT WEAR", c, [("Upper palatal, lower buccal", _RED)])],
+        [("First sign: polished facet", _YEL), ("Bruxism, malocclusion, weak enamel", _WHT), ("Seen in 99 percent (DMR)", _WHT)],
+        [("Soft guard, localized interference splint, stabilization splint, night guard", _GRN)], cap=34, art=145)
+
+
+def _prm06(x, y, cut="", over=""):
+    """Premolar seen from the side with a defect drawn in the panel colour."""
+    return _path(f"M{x - 26} {y - 2} Q{x - 36} {y - 40} {x - 16} {y - 56} L{x} {y - 46} L{x + 16} {y - 56} Q{x + 36} {y - 40} {x + 26} {y - 2} L{x + 9} {y + 62} Q{x} {y + 70} {x - 9} {y + 62} Z", "#94a3b8", 1.6, "#f1f5f9") + _path(f"M{x - 26} {y - 2} Q{x} {y + 6} {x + 26} {y - 2}", "#a16207", 1.5) + (_path(cut, _PANEL, 1.6, _PANEL) if cut else "") + over
+
+
+def _svg_m06_abra():
+    a = lambda x, y: _prm06(x, y, f"M{x - 32} {y - 10} L{x - 8} {y + 3} L{x - 25} {y + 13} L{x - 40} {y + 4} Z") + f'<rect x="{x - 122}" y="{y - 8}" width="50" height="14" rx="4" fill="#38bdf8"/>' + "".join(_line(x - 72, y - 6 + 3 * i, x - 40, y - 6 + 3 * i, "#e2e8f0") for i in range(5)) + _arr(x - 98, y + 34, x - 50, y + 34) + _arr(x - 50, y + 34, x - 98, y + 34)
+    f = lambda x, y: _molar21(x - 26, y - 4) + _molar21(x + 26, y - 4) + _path(f"M{x - 5} {y - 6} q-9 7 0 14 M{x + 5} {y - 6} q6 7 0 14", "#ef4444", 3) + _path(f"M{x - 4} {y - 64} V{y + 6}", "#7dd3fc", 2)
+    x1 = lambda x, y: f'<rect x="{x - 90}" y="{y - 70}" width="180" height="140" rx="6" fill="#020617"/>' + _prm06(x, y - 2) + _path(f"M{x - 22} {y - 4} Q{x} {y - 14} {x + 22} {y - 4} Q{x} {y + 22} {x - 22} {y - 4} Z", "#ffffff", 2.5, "#1e293b")
+    return _m12("ABRASION (TOM p137-139, DMR p474-475)", [("TOOTHBRUSH", a, [("Sharp V or wedge, polished floor", _YEL)]), ("FLOSS", f, [("Distal groove deeper than mesial", _WHT)]), ("ON THE FILM", x1, [("Semilunar, dense borders", _WHT)])],
+        [("Left side in right-handers", _YEL), ("Upper premolars first", _WHT), ("Pipe, pins, nails, thread", _WHT)],
+        [("Secondary dentin keeps pace, so the pulp is rarely exposed", _GRN)], cap=34, art=155)
+
+
+def _svg_m06_eros():
+    def sec(x, y, lab):
+        r = _path(f"M{x - 15} {y - 12} Q{x - 24} {y + 18} {x - 4} {y + 58} H{x + 4} Q{x + 22} {y + 22} {x + 15} {y - 12} L{x + 4} {y - 66} H{x - 4} Z", "#f8fafc", 3, _DEN) + _path(f"M{x - 4} {y + 14} L{x - 1.5} {y - 58} H{x + 1.5} L{x + 5} {y + 14} Z", "#991b1b", 1, "#ef4444")
+        return r + (_path(f"M{x - 25} {y + 2} Q{x - 6} {y + 10} {x - 15} {y + 40} L{x - 32} {y + 30} Z", _PANEL, 1, _PANEL) if lab else _path(f"M{x + 25} {y} Q{x + 8} {y + 12} {x + 12} {y + 44} L{x + 32} {y + 34} Z", _PANEL, 1, _PANEL))
+    ext = lambda x, y: sec(x, y, True) + "".join(_drop03(x - 52 + 12 * i, y + 8 + 12 * i, 1, "#fbbf24") for i in range(3)) + _t(x - 66, y - 20, "drinks, citrus", _YEL, 11)
+    inn = lambda x, y: sec(x, y, False) + "".join(_drop03(x + 52 - 12 * i, y + 8 + 12 * i, 1, "#84cc16") for i in range(3)) + _t(x + 64, y - 20, "gastric acid", "#bef264", 11)
+    cup = lambda x, y: _mol06(x, y, over=_path(f"M{x - 30} {y - 56} Q{x - 19} {y - 34} {x - 8} {y - 54} Z M{x + 8} {y - 54} Q{x + 19} {y - 34} {x + 30} {y - 56} Z", "#a16207", 1.5, _PANEL))
+    return _m12("EROSION (TOM p139, DMR p475)", [("EXTRINSIC: LABIAL", ext, [("Acid food and drink", _YEL)]), ("INTRINSIC: PALATAL", inn, [("Vomiting, reflux, anorexia nervosa", "#bef264")]), ("CUPPING", cup, [("Dentin scooped out of the cusps", _WHT)])],
+        [("No bacteria", _WHT), ("Smooth, not chalky", _WHT), ("Pink spot: pulp shows", _RED), ("Old fillings stand proud", _WHT)],
+        [("Diet advice, fluoride mouthwash, glass ionomer; physician for vomiting", _GRN)], cap=34, art=150)
+
+
+def _svg_m06_wear():
+    at = lambda x, y: _prm06(x, y, f"M{x - 34} {y - 62} H{x + 34} V{y - 38} H{x - 34} Z") + _line(x - 26, y - 38, x + 26, y - 38, "#78350f")
+    ab = lambda x, y: _prm06(x, y, f"M{x - 34} {y - 12} L{x - 9} {y + 2} L{x - 25} {y + 14} L{x - 42} {y + 4} Z")
+    er = lambda x, y: _prm06(x, y, f"M{x - 34} {y - 36} Q{x - 10} {y - 14} {x - 28} {y + 4} L{x - 42} {y - 10} Z")
+    af = lambda x, y: _prm06(x, y, f"M{x - 32} {y - 5} L{x + 2} {y + 2} L{x - 27} {y + 6} L{x - 40} {y + 2} Z") + _arr(x + 58, y - 78, x + 22, y - 54, "#ef4444", 4)
+    return _m12("FOUR KINDS OF TOOTH WEAR (TOM p136-140, DMR p473-475)", [("ATTRITION", at, [("Tooth on tooth", _YEL), ("Flat facet", _WHT)]), ("ABRASION", ab, [("Foreign object", _YEL), ("Sharp wedge", _WHT)]), ("EROSION", er, [("Acid", _YEL), ("Shallow scoop", _WHT)]), ("ABFRACTION", af, [("Flexure, eccentric load", _YEL), ("Deep narrow V, single tooth", _WHT)])],
+        [("Splint", _GRN), ("Change the habit", _GRN), ("Diet, fluoride", _GRN), ("Bite guard", _GRN)],
+        [("Abfraction = stress lesion. Restore a deep notch with bonded tooth-colored material", _WHT)], cap=50, art=160)
+
+
+def _svg_m06_extres():
+    bl = lambda x, y: _apx06(x, y, "blunt", _path(f"M{x - 19} {y - 32} L{x - 14} {y + 19} H{x + 14} L{x + 19} {y - 32}", "#f8fafc", 2.5) + _path(f"M{x} {y - 48} V{y + 13}", "#ef4444", 4))
+    la = lambda x, y: _apx06(x, y, over=_rag(x + 15, y - 6, 9, 13, "#475569", "#fca5a5") + f'<g transform="translate({x + 42} {y + 16}) rotate(-60) scale(0.7)">' + _molar21(0, 0, "#fde68a") + "</g>" + _path(f"M{x} {y - 48} V{y + 22}", "#ef4444", 3))
+    ce = lambda x, y: _apx06(x, y, over=_path(f"M{x} {y - 48} V{y + 22}", "#ef4444", 4) + _rag(x - 9, y - 32, 9, 14, "#1e293b", "#fca5a5"))
+    op = lambda x, y: _apx06(x, y, "open")
+    return _m12("EXTERNAL RESORPTION (TOM p140, DMR p477-479)", [("APEX", bl, [("Blunt or square end", _YEL)]), ("LATERAL", la, [("Beside an impacted tooth", _WHT)]), ("INVASIVE CERVICAL", ce, [("Outside to inside", _RED)]), ("NOT THIS: OPEN APEX", op, [("Canal walls diverge", _GRN)])],
+        [("Cyst, tumor: pressure", _WHT), ("Orthodontic force", _WHT), ("Replanted: ankylosis", _WHT), ("Periapical infection", _WHT)],
+        [("Tube shift: an external defect moves away from the canal.   Remove the cause", _GRN)], cap=36, art=150)
+
+
+def _svg_m06_intres():
+    a = lambda x, y: _apx06(x, y, over=_path(f"M{x} {y - 50} V{y + 22}", "#ef4444", 4) + _oval(x, y - 10, 9, 13, "#ef4444", "#7f1d1d"))
+    b = lambda x, y: _crn06(x, y, 24, 36, 100, over=_oval(x + 4, y - 4, 17, 20, "#fb7185", "none", 0) + _oval(x + 4, y - 4, 25, 28, "none", "#fecdd3", 3))
+    steps = lambda x, y: "".join(f'<rect x="{x - 122}" y="{y - 74 + 25 * i}" width="244" height="21" rx="6" fill="#13223e" stroke="{c}"/>' + _t(x, y - 59 + 25 * i, s, c, 11) for i, (s, c) in enumerate((("irritant, trauma, pulp capping", _WHT), ("vascular change in the pulp", _WHT), ("granulation tissue", _YEL), ("metaplasia: macrophages", _YEL), ("giant cells like odontoclasts", _RED), ("dentin wall resorbed", _RED))))
+    return _m12("INTERNAL RESORPTION (TOM p141-142, DMR p476-477)", [("IN THE ROOT", a, [("Ballooned canal, sharp margin", _YEL)]), ("PINK TOOTH OF MUMMERY", b, [("Hyperplastic pulp shows through", _RED)]), ("MECHANISM", steps, [])],
+        [("Males, 4th and 5th decades", _WHT), ("No symptoms", _WHT), ("Homogeneous, no trabeculae", _WHT)],
+        [("Take out the pulp and it stops. Perforated: extract", _GRN)], cap=34, art=155)
+
+
+def _svg_m06_color():
+    it = (("NORMAL", "#f5efdc", "yellowish to grayish white"), ("ERYTHROBLASTOSIS", "#7fae8c", "green: chlorodontia"), ("PORPHYRIA", "#b4574d", "red-brown: erythrodontia"), ("HEPATITIS", "#b98a3c", "yellowish brown"), ("HEART DISEASE", "#aab4dd", "milky, bluish violet"), ("OXALOSIS", "#7b8794", "slate gray"))
+    return _m12("DISCOLORATION FROM WITHIN (TOM p142-144)", [(n, (lambda c: lambda x, y: _crn06(x, y, 22, 32, 92, c))(c), [(s, _WHT)]) for n, c, s in it],
+        [("Extrinsic: on the surface", _WHT), ("Intrinsic: in enamel and dentin", _YEL), ("Porphyria glows red in ultraviolet light", _RED)],
+        [("Erythroblastosis: Rh-negative mother, bilirubin and biliverdin; corrected by the permanent teeth", _GRN)], cap=48, art=120)
+
+
+def _svg_m06_tetra():
+    band = lambda cs, base: lambda x, y: _crn06(x, y, 26, 38, 110, base, over="".join(_path(f"M{x - 35} {y - 26 + 22 * i} Q{x} {y - 18 + 22 * i} {x + 35} {y - 26 + 22 * i}", c, 10) for i, c in enumerate(cs)))
+    uv = lambda x, y: f'<rect x="{x - 90}" y="{y - 68}" width="180" height="136" rx="8" fill="#1e1b4b"/>' + _glow(x, y, 56, 64, "#facc15", 0.35) + band(("#facc15", "#fde047", "#facc15"), "#a16207")(x, y)
+    drugs = lambda x, y: "".join(f'<rect x="{x - 110}" y="{y - 62 + 33 * i}" width="24" height="24" rx="5" fill="{c}" stroke="#e2e8f0"/>' + _t(x - 76, y - 45 + 33 * i, s, _WHT, 12.5, "start") for i, (s, c) in enumerate((("Chlortetracycline: gray-brown", "#7c6f5e"), ("Oxytetracycline: yellow", "#eab308"), ("Demeclocycline: yellow", "#eab308"), ("Doxycycline: no change", "#f8fafc"))))
+    return _m12("TETRACYCLINE (TOM p131, p143)", [("ORDINARY LIGHT", band(("#d6a93a", "#a16207", "#c48a2b"), "#f3e8c8"), [("Bands date the dose", _YEL)]), ("ULTRAVIOLET LIGHT", uv, [("Golden, more in dentin", _YEL)]), ("DRUG AND COLOR", drugs, [])],
+        [("Calcium orthophosphate complex", _WHT), ("21 mg per kg body weight", _RED), ("Sunlight turns it brown", _WHT)],
+        [("Avoid in pregnancy and until 8 years of age", _RED)], cap=32, art=155)
+
+
+def _svg_m06_stain():
+    def two(over):
+        return lambda x, y: _crn06(x - 32, y + 4, 21, 29, 92) + _crn06(x + 32, y + 4, 21, 29, 92) + over(x, y) + _path(f"M{x - 72} {y - 60} H{x + 72} V{y - 42} Q{x + 32} {y - 26} {x} {y - 42} Q{x - 32} {y - 26} {x - 72} {y - 42} Z", "#be185d", 1, _GUM)
+    bk = two(lambda x, y: "".join(_path(f"M{x + k - 24} {y - 24} Q{x + k} {y - 14} {x + k + 24} {y - 24}", "#0c0a09", 3) for k in (-32, 32)))
+    gr = two(lambda x, y: "".join(_path(f"M{x + k - 23} {y - 30} H{x + k + 23} L{x + k + 26} {y - 8} Q{x + k} {y + 2} {x + k - 26} {y - 8} Z", "none", 0, "#4d7c0f") for k in (-32, 32)))
+    og = two(lambda x, y: "".join(_oval(x + k, y - 14, 20, 11, "#f97316", "none", 0) for k in (-32, 32)))
+    br = two(lambda x, y: "".join(_path(f"M{x + k - 22} {y - 32} H{x + k + 22} L{x + k + 28} {y + 32} H{x + k - 28} Z", "none", 0, "#92400e88") for k in (-32, 32)))
+    return _m12("STAINS BY COLOR (TOM p144-145)", [("BLACK", bk, [("Line 1 mm above the gum; ferric sulfide; recurs", _WHT)]), ("GREEN", gr, [("Upper incisors, young boys", "#bef264")]), ("ORANGE", og, [("Bacillus group; easy to remove", "#fdba74")]), ("BROWN", br, [("Altered salivary mucin film", _WHT)])],
+        [("Stannous fluoride 8 percent: black", _WHT), ("Chlorhexidine: yellowish brown", _YEL), ("Tobacco: tar in pits", _WHT)],
+        [("Extrinsic: scaling and fine pumice.   Fluoride stain: ether, hydrochloric acid, hydrogen peroxide", _GRN)], cap=48, art=140)
+
+
+def _svg_m06_pulp():
+    n = lambda x, y: _mol06(x, y, 4, 58, 14)
+    s = lambda x, y: _mol06(x, y, 4, 58, 14, pulp="#b08d4f") + _path(f"M{x - 5} {y - 14} H{x + 5} L{x + 5} {y - 2} L{x + 20} {y + 52} H{x + 18} L{x + 2} {y + 2} H{x - 2} L{x - 18} {y + 52} H{x - 20} L{x - 5} {y - 2} Z", "#991b1b", 1, "#ef4444")
+    p = lambda x, y: n(x, y) + _oval(x, y - 12, 9, 8, "#ffffff", "#475569", 1.5) + _oval(x + 15, y + 26, 2.6, 6, "#ffffff", "#475569", 1)
+    d = lambda x, y: n(x, y) + _dots([(x - 9 + 6 * i, y - 22 + 7 * j) for i in range(4) for j in range(4)] + [(x + k * (10 + 3 * i), y + 12 + 12 * i) for i in range(4) for k in (-1, 1)], 1.7, "#ffffff")
+    return _m12("AGING OF DENTIN AND PULP (DMR p479-480)", [("NORMAL PULP", n, []), ("SECONDARY DENTIN", s, [("A trace always remains", _YEL)]), ("PULP STONE", p, [("15 to 25 percent are seen", _WHT)]), ("PULPAL SCLEROSIS", d, [("Diffuse fine specks", _WHT)])],
+        [("Sclerosis at 10 to 20 years: 66 percent", _WHT), ("At 50 to 70 years: 90 percent", _YEL), ("Transparent dentin: tubules calcified", _WHT)],
+        [("No treatment, but root canal work is harder", _RED)], cap=36, art=150)
+
+
+REGISTRY.update({"om_m06_" + k: v for k, v in {
+    "classification": _svg_m06_class, "microdontia_macrodontia": _svg_m06_size, "gemination_fusion": _svg_m06_gemfus, "concrescence": _svg_m06_concr, "accessory_cusps": _svg_m06_cusps,
+    "dilaceration": _svg_m06_dilac, "dens_invaginatus": _svg_m06_dens, "dens_evaginatus": _svg_m06_evag, "taurodontism": _svg_m06_tauro, "roots_enamel_pearl": _svg_m06_pearl,
+    "globodontia": _svg_m06_globo, "hypercementosis": _svg_m06_hyperc, "missing_teeth": _svg_m06_missing, "ectodermal_dysplasia": _svg_m06_ecto, "supernumerary": _svg_m06_super,
+    "natal_teeth": _svg_m06_natal, "amelogenesis_imperfecta": _svg_m06_ai, "dentinogenesis_imperfecta": _svg_m06_di, "osteogenesis_imperfecta": _svg_m06_oi, "dentin_dysplasia": _svg_m06_dd,
+    "regional_odontodysplasia": _svg_m06_ghost, "enamel_hypoplasia": _svg_m06_ehypo, "turners": _svg_m06_turner, "syphilitic_teeth": _svg_m06_syph, "fluorosis": _svg_m06_fluor,
+    "eruption_time": _svg_m06_erupt, "impacted_teeth": _svg_m06_impact, "third_molar_assessment": _svg_m06_winter, "ankylosis": _svg_m06_ank, "transposition_ectopic": _svg_m06_transp,
+    "attrition": _svg_m06_attr, "abrasion": _svg_m06_abra, "erosion": _svg_m06_eros, "abfraction": _svg_m06_wear, "external_resorption": _svg_m06_extres, "internal_resorption": _svg_m06_intres,
+    "discoloration": _svg_m06_color, "tetracycline": _svg_m06_tetra, "stains_management": _svg_m06_stain, "pulp_calcification": _svg_m06_pulp}.items()})
+
+LAYMAN_ANALOGIES.update({"om_m06_" + k: {"title": t, "analogy": a} for k, t, a in (
+    ("classification", "Factory or Road", "A car can leave the factory with a fault or be damaged on the road. Developmental and acquired are the same two questions."),
+    ("microdontia_macrodontia", "Chairs in a Room", "Small chairs leave gaps, big chairs jam the door. If the chairs are normal, look at the size of the room."),
+    ("gemination_fusion", "One Dough or Two", "One dough ball pinched in the middle, or two balls pressed together. Count the balls left on the tray."),
+    ("concrescence", "Bricks Joined by Mortar", "Two finished bricks stuck by mortar. Pull one and the other comes too."),
+    ("accessory_cusps", "Handle on a Spoon", "An extra handle at the back of the spoon: it catches food where it joins and knocks against the plate."),
+    ("dilaceration", "Bent Candle", "Knock a candle while it is still being poured and the rest sets at an angle."),
+    ("dens_invaginatus", "Sock Pushed In", "Push a finger into the toe of a sock and the outside goes inside. Dirt in that pocket is hard to wash out."),
+    ("dens_evaginatus", "Tent Pole", "The pole holds up a small peak in the cloth. Cut the peak and the pole, the pulp horn, is exposed."),
+    ("taurodontism", "Tall Hall, Short Legs", "A table with a very deep drawer and tiny legs: from above it looks like any other table."),
+    ("roots_enamel_pearl", "Hidden Third Leg", "Lift a stool that has a hidden leg nailed to the floor and that leg snaps."),
+    ("globodontia", "Molar Like a Balloon", "Draw a face on a balloon and blow it up: all the lines disappear."),
+    ("hypercementosis", "Club in the Sand", "A stick slides out of sand. A club, thick at the bottom, does not."),
+    ("missing_teeth", "Empty Seats", "Empty seat: never booked, already left, or stuck outside the door. True, false and pseudo."),
+    ("ectodermal_dysplasia", "Car Without a Radiator", "Without sweat glands the body overheats like an engine without its radiator."),
+    ("supernumerary", "Extra Passenger", "One extra passenger on a full bench pushes others out of place or keeps somebody standing."),
+    ("natal_teeth", "Guest Who Came Early", "He is an invited guest, only too early. Send him away only if he makes trouble."),
+    ("amelogenesis_imperfecta", "Three Bad Paint Jobs", "Too little paint, paint that never dried, and paint that dried but flakes."),
+    ("dentinogenesis_imperfecta", "Tiles on Soft Plaster", "Good tiles fall when the plaster behind is weak and smooth."),
+    ("osteogenesis_imperfecta", "Concrete Without Steel", "Collagen is the steel rod in concrete. With bad rods the pillar cracks under a small load."),
+    ("dentin_dysplasia", "Tree Without Roots", "The tree looks healthy, but one push and it falls."),
+    ("regional_odontodysplasia", "Faded Print in One Corner", "One corner of the page came out faint; the rest of the print is sharp."),
+    ("enamel_hypoplasia", "Rings of a Tree", "A dry year leaves a thin ring. An illness leaves a row of pits."),
+    ("turners", "Leak From the Flat Above", "The leak upstairs, an infected baby molar, spoils only the ceiling directly below."),
+    ("syphilitic_teeth", "Screwdriver and Berry", "The front tooth is a notched screwdriver, the molar a berry."),
+    ("fluorosis", "Too Much Salt", "A little salt helps the dish, too much spoils it. Fluoride is the same."),
+    ("eruption_time", "Train Time Table", "Trains run early, late, or leave the station too soon. Look for the fault in the whole line."),
+    ("impacted_teeth", "Car Behind a Wall", "Embedded: the engine does not start. Impacted: the engine runs, but a wall is in front."),
+    ("third_molar_assessment", "Digging Near a Pipe", "Before digging, measure the depth and find where the pipe runs. Red line and tramlines."),
+    ("ankylosis", "Post Set in Cement", "A post in loose soil gives a dull sound and moves a little. A post in cement rings and stays."),
+    ("transposition_ectopic", "Wrong Seats", "Two people swapped seats, one is sitting on another, and one left a crumb on the chair."),
+    ("attrition", "Two Millstones", "Stone on stone: both faces become flat."),
+    ("abrasion", "Rope Over a Ledge", "A rope pulled to and fro cuts a sharp groove in the stone."),
+    ("erosion", "Sugar Cube in the Rain", "Edges melt away smoothly; nobody rubbed them."),
+    ("abfraction", "Bending a Wire", "Bend a wire to and fro and it breaks at the bend, not where you hold it."),
+    ("external_resorption", "Bark Eaten From Outside", "Insects eat a trunk from outside; the hollow within stays in the center."),
+    ("internal_resorption", "Hollowed From Inside", "White ants hollow the beam from within while the paint looks perfect."),
+    ("discoloration", "Stain on Glass or in Glass", "A stain on the pane wipes off. Colored glass does not."),
+    ("tetracycline", "Date Stamp", "The band is a stamp showing when the drug was taken."),
+    ("stains_management", "Tea Mug", "The brown film inside a tea mug scrubs off, and comes back if the habit stays."),
+    ("pulp_calcification", "Scale in a Water Pipe", "Scale on the wall narrows the pipe, a lump blocks it, and fine grit clouds it."),
+)})
+
+FLASHCARDS.update(_cards25(_chapters_of("om_teeth_anomalies")))
