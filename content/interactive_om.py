@@ -1331,3 +1331,43 @@ PAIRS.extend([
     {"id": "comp_m25_line_suture", "title": "Fracture Line versus Suture (TOM p700)", "table": [["Fracture", "No white borders", "Often one side"], ["Suture", "White line on each side", "Usually both sides"]]},
     {"id": "comp_m25_union", "title": "Non-union versus Fibrous Union (TOM p700)", "table": [["Non-union", "Rounded sclerosed ends", "Infection, poor immobilization"], ["Fibrous union", "Fibrous tissue between ends", "Pseudoarthrosis"]]},
 ])
+
+
+# ---- TOM Chapter 26 with DMR Chapter 32 (soft tissue calcifications)
+PRESETS.update({
+    "om_m26_classification": {"title": "Groups of Soft Tissue Calcification (TOM p703-708, DMR p790-800)", "types": [
+        {"name": "Dystrophic", "badge": "Damaged tissue", "hemodynamics": "Serum calcium normal", "summary": "Lymph nodes, tonsil, cysticercosis and arteries."},
+        {"name": "Idiopathic", "badge": "Normal tissue", "hemodynamics": "Serum calcium normal", "summary": "Sialolith, phlebolith, laryngeal cartilage, rhinolith and antrolith."},
+        {"name": "Metastatic", "badge": "Normal tissue", "hemodynamics": "Serum calcium or phosphate raised", "summary": "Both books list stylohyoid ossification, osteoma cutis and myositis ossificans here."},
+    ]},
+    "om_m26_arterial": {"title": "Arterial Calcification (DMR p794-795)", "types": [
+        {"name": "Monckeberg's", "badge": "Media", "hemodynamics": "Peripheral vascular disease", "summary": "Pipe stem or tram track; ring in cross section."},
+        {"name": "Atherosclerotic plaque", "badge": "Intima", "hemodynamics": "Cerebral emboli", "summary": "Irregular vertical opacities beside C3-C4."},
+    ]},
+    "om_m26_stylohyoid": {"title": "Eagle's and Stylohyoid Syndromes (DMR p801)", "types": [
+        {"name": "Eagle's syndrome", "badge": "Neck trauma", "hemodynamics": "Glossopharyngeal nerve", "summary": "Pharyngeal pain after an event such as tonsillectomy."},
+        {"name": "Stylohyoid syndrome", "badge": "No trauma", "hemodynamics": "Sympathetic tissue of the carotid wall", "summary": "Carotidynia, vertigo and syncope; more prevalent."},
+    ]},
+    "om_m26_myositis_localized": {"title": "Myositis Ossificans (TOM p710-711, DMR p802-804)", "types": [
+        {"name": "Localized", "badge": "Trauma", "hemodynamics": "One muscle, often the masseter", "summary": "Rest, then excision when stationary."},
+        {"name": "Progressive", "badge": "Child under 6", "hemodynamics": "Neck and back, then limbs", "summary": "Petrified man; no effective treatment."},
+    ]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m26_coral", "title": "Coral Below the Angle", "clue": "Symptomless mobile hard lump in the neck; film shows an irregular cauliflower opacity below the angle of the mandible.", "diagnosis": "Calcified lymph node.", "viva_pearl": "Tuberculosis is the classic cause (TOM p704)."},
+    {"id": "spot_m26_ramus", "title": "Speckled Ramus", "clue": "Panoramic film with small dots over the middle of the ramus where the tongue shadow crosses; bad breath and repeated sore throats.", "diagnosis": "Tonsilloliths.", "viva_pearl": "A PA or open Towne's view puts them medial to the ramus (TOM p705)."},
+    {"id": "spot_m26_rice", "title": "Rice in the Muscles", "clue": "Seizures; many small elliptical opacities in the muscles of the face and neck.", "diagnosis": "Cysticercosis.", "viva_pearl": "The living larva is not visible on a film (DMR p794)."},
+    {"id": "spot_m26_target", "title": "Targets in the Cheek", "clue": "Bluish cheek swelling that blanches on pressure; film shows several rings with dark centers.", "diagnosis": "Phleboliths in a hemangioma.", "viva_pearl": "In the head and neck they always indicate a hemangioma (DMR p798)."},
+    {"id": "spot_m26_c4", "title": "Ragged Line Beside C3-C4", "clue": "Diabetic patient; vertical irregular opacities beside the greater cornu of the hyoid on a panoramic film.", "diagnosis": "Calcified carotid plaque.", "viva_pearl": "Refer for cerebrovascular and cardiovascular workup (DMR p795)."},
+    {"id": "spot_m26_yawn", "title": "Pain on Yawning", "clue": "Throat pain on yawning years after tonsillectomy; a hard point is felt over the tonsil.", "diagnosis": "Eagle's syndrome.", "viva_pearl": "Glossopharyngeal nerve is impinged (DMR p801)."},
+    {"id": "spot_m26_washer", "title": "Washers Over the Roots", "clue": "Old acne scars; tiny ring opacities over the roots that move off the bone when the cheek is blown out.", "diagnosis": "Osteoma cutis.", "viva_pearl": "The dark center is fatty marrow (TOM p709)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m26_groups", "title": "Dystrophic versus Metastatic Calcification (DMR p790, p800)", "table": [["Dystrophic", "Dead or damaged tissue", "Serum calcium normal"], ["Metastatic", "Normal tissue", "Serum calcium or phosphate raised"]]},
+    {"id": "comp_m26_node_stone", "title": "Calcified Node versus Sialolith (TOM p704, DMR p792)", "table": [["Calcified node", "Irregular, cauliflower", "No pain"], ["Sialolith", "Smooth outline", "Painful"]]},
+    {"id": "comp_m26_trit_plaque", "title": "Triticeous Cartilage versus Carotid Plaque (DMR p795, p799)", "table": [["Triticeous cartilage", "Single, uniform", "No treatment"], ["Plaque", "Multiple, irregular", "Refer"]]},
+    {"id": "comp_m26_rhinoliths", "title": "True versus False Rhinolith (TOM p707)", "table": [["True", "Endogenous nidus", "Clot, mucus, bacteria"], ["False", "Exogenous nidus", "Bead, pebble, food"]]},
+    {"id": "comp_m26_mo_sarcoma", "title": "Myositis Ossificans versus Osteogenic Sarcoma (DMR p803-804)", "table": [["Myositis ossificans", "Dark band from the bone", "Pseudotrabeculae"], ["Osteogenic sarcoma", "Joined to the bone", "Bone destruction"]]},
+])

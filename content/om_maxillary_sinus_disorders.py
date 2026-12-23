@@ -3,7 +3,7 @@
 TOM Reference Chapter 24 (Disorders of Maxillary Sinus, PDF p662-680) merged with
 DMR Reference Chapter 31 (Disorders of the Maxillary Sinus, PDF p767-789).
 Every fact carries its book and PDF page. Where the books differ, both versions are kept.
-Antroliths in DMR are described in its Chapter 32, which belongs to a later batch.
+Antroliths in DMR are described in its Chapter 32: see om_soft_tissue_calcifications.py.
 
 Topics
  1. Development of the Maxillary Sinus and Other Paranasal Sinuses
@@ -1583,7 +1583,7 @@ Avoid **irrigation, vigorous mouthwashing and frequent hard nose blowing**. In m
 | **Margin** | Ragged or smooth |
 | **Shape** | Round, oval or irregular; attached to the sinus wall |
 
-Tomography is useful for solid masses such as antroliths in the walls or roof *(DMR p770)*. DMR describes antroliths in its Chapter 32 (soft tissue calcifications), which is a later batch."""),
+Tomography is useful for solid masses such as antroliths in the walls or roof *(DMR p770)*. DMR describes antroliths in its Chapter 32: see the topic **Rhinoliths and Antroliths**."""),
         _sec("5. Differential Diagnosis and Management", """### Tell Apart *(TOM p678, DMR p779, p786)*
 * **Root fragment:** pulp canal seen; moves when the head position changes. Enamel may show.
 * **Osteoma, mycolith, odontoma, teeth** are in DMR's list for a dense mass.

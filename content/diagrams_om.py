@@ -8830,3 +8830,275 @@ def _chapters_of(name):
 
 
 FLASHCARDS.update(_cards25(_chapters_of("om_traumatic_injuries")))
+
+
+# ---------------------------------------------------------------- TOM Chapter 26 with DMR Chapter 32 (soft tissue calcifications)
+
+_CA = "#f8fafc"
+
+
+def _neck26(cx, cy, over="", cervical=True):
+    """Side view: mandible, hyoid and upper cervical spine, about 260 by 160 units."""
+    r = _jaw16(cx - 44, cy - 26, 0.9) + _teeth16(cx - 44, cy - 30, (-66, -48, -30, -12, 6))
+    r += _path(f"M{cx - 16} {cy + 40} Q{cx + 4} {cy + 46} {cx + 22} {cy + 38} L{cx + 58} {cy + 26}", "#cbd5e1", 7) + _t(cx - 34, cy + 58, "hyoid", "#94a3b8", 9.5)
+    if cervical:
+        for i, n in enumerate(("C2", "C3", "C4")):
+            y = cy - 32 + 33 * i
+            r += f'<rect x="{cx + 88}" y="{y}" width="30" height="28" rx="5" fill="#475569" stroke="#94a3b8"/>' + _t(cx + 103, y + 18, n, "#e2e8f0", 9.5)
+    return r + over
+
+
+def _rot26(x, y, rx, ry, a, col=_CA, stroke="#94a3b8"):
+    return f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" transform="rotate({a} {x} {y})" fill="{col}" stroke="{stroke}" stroke-width="1"/>'
+
+
+def _tgt26(x, y, r=12):
+    """Phlebolith: rings with a radiolucent center."""
+    return _oval(x, y, r, r, _CA, "#94a3b8", 1) + _oval(x, y, r * 0.72, r * 0.72, "#475569", "none", 0) + _oval(x, y, r * 0.52, r * 0.52, _CA, "none", 0) + _oval(x, y, r * 0.24, r * 0.24, "#0b1329", "none", 0)
+
+
+def _svg_m26_classification():
+    def pic(fill, level, pts, col):
+        def f(cx, cy):
+            r = _cells(cx - 72, cy - 62, 6, 4, fill) + _dots([(cx + a, cy + b) for a, b in pts], 4.5, _CA)
+            r += f'<rect x="{cx - 72}" y="{cy + 38}" width="144" height="13" rx="6" fill="#0b1329" stroke="#94a3b8"/><rect x="{cx - 72}" y="{cy + 38}" width="{level}" height="13" rx="6" fill="{col}"/>'
+            return r + _t(cx, cy + 66, "serum calcium", "#94a3b8", 9.5)
+        return f
+    return _m12("THREE GROUPS OF SOFT TISSUE CALCIFICATION (TOM p703-708, DMR p790-800)", [
+        ("DYSTROPHIC", pic("#1f2937", 70, [(-40, -40), (-28, -30), (-14, -42), (-20, -18), (-36, -14), (0, -26)], "#10b981"), [("Damaged or dead tissue", _YEL), "Nodes, tonsil, cysticercosis, arteries"]),
+        ("IDIOPATHIC", pic("#24406f", 70, [(20, -36), (28, -26), (16, -22)], "#10b981"), [("Normal tissue, normal blood", _YEL), "Sialolith, phlebolith, laryngeal cartilage, rhinolith"]),
+        ("METASTATIC", pic("#24406f", 138, [(-50, -40), (-20, -20), (10, -44), (34, -16), (54, -40), (-50, -6), (50, 2)], "#ef4444"), [("Normal tissue, raised calcium", _YEL), "Stylohyoid ligament, osteoma cutis, myositis ossificans"])],
+        [("Seen in 4 percent of panoramic films", _WHT), ("Add a view at right angles", _GRN), ("Mostly an incidental finding", _WHT)],
+        [("Metastatic deposits: kidney, lungs, gastric mucosa, media of vessels; bilateral and symmetrical", _WHT)], cap=72, art=150)
+
+
+def _svg_m26_general():
+    grains = [(-34, -8), (-26, 6), (-12, -18), (-4, 2), (8, 14), (18, -10), (28, 4), (-18, 20), (2, -28), (34, -14), (12, -2)]
+    return _m12("GENERAL DYSTROPHIC CALCIFICATION (TOM p703, DMR p791)", [
+        ("DYING TISSUE", lambda x, y: _muc(x, y - 56, 180, 112) + _cells(x - 72, y - 34, 6, 4, "#1f2937") + _dots([(x + a, y + b) for a, b in grains], 3.5, _CA), ["Chronic inflammation or necrosis", ("Phosphatase up, alkaline, no oxygen", _YEL)]),
+        ("ON THE FILM", lambda x, y: _bone(x - 110, y - 60, 220, 120) + _cyst(x, y, 62, 42) + _dots([(x + a, y + b) for a, b in grains], 2.6, _CA), ["Old, chronically inflamed cyst", ("Fine grains, rarely above 0.5 cm", _YEL)]),
+        ("IN THE MOUTH", lambda x, y: _muc(x, y + 6, 180, 50) + _dome(x, y + 8, 46, 40) + _dots([(x + a * 0.6, y - 6 + b * 0.4) for a, b in grains], 3, "#64748b"), ["Gingiva, tongue, cheek, nodes", ("Usually no symptoms; solid mass", _WHT)])],
+        [("Most frequent pathologic calcification", _YEL), ("Serum calcium is normal", _GRN), ("Margins irregular or indistinct", _WHT)],
+        [("Also in tuberculosis, arteriosclerosis, scars and areas of fatty degeneration", _WHT)], cap=66)
+
+
+def _svg_m26_nodes():
+    nodes = lambda x, y: _blob(x + 48, y + 6, 13, "#94a3b8", _CA, 1) + _blob(x + 62, y + 36, 10, "#94a3b8", _CA, 1) + _blob(x + 72, y + 62, 8, "#94a3b8", _CA, 1)
+
+    def close(x, y):
+        r = _blob(x - 76, y - 14, 34, "#94a3b8", _CA, 1.5) + _path(f"M{x - 100} {y - 22} L{x - 84} {y - 10} L{x - 90} {y + 8} M{x - 76} {y - 40} L{x - 70} {y - 16} L{x - 52} {y - 8} M{x - 74} {y + 14} L{x - 64} {y}", "#475569", 2.5)
+        r += _rot26(x + 14, y - 14, 34, 14, -8) + "".join(_tgt26(x + 90 + a, y - 14 + b, 11) for a, b in ((-10, -22), (18, -6), (-6, 16)))
+        return r + _t(x - 76, y + 44, "NODE", _YEL, 11) + _t(x + 14, y + 44, "SIALOLITH", _YEL, 11) + _t(x + 94, y + 44, "PHLEBOLITHS", _YEL, 11) + _t(x - 76, y + 60, "cauliflower", _WHT) + _t(x + 14, y + 60, "smooth, painful", _WHT) + _t(x + 94, y + 60, "small, rings", _WHT)
+    return _m12("CALCIFIED LYMPH NODES (TOM p703-704, DMR p791-792)", [
+        ("SITE ON THE FILM", lambda x, y: _neck26(x, y, nodes(x, y)), [("Behind or below the angle; a row is lymph node chaining", _YEL), "Hard, mobile, round or oblong, no symptoms"]),
+        ("THREE LOOK-ALIKES", close, ["Node: mass of coral, patchy with dark gaps", "Sialography helps to exclude a sialolith"])],
+        [("Tuberculosis is the classic cause", _YEL), ("TOM: remove large nodes", _GRN), ("DMR: usually none; find the cause", _GRN)],
+        [("Also: BCG, sarcoidosis, cat-scratch, fungal infection, treated lymphoma, calcifying metastases", _WHT)], cap=56, art=170)
+
+
+def _svg_m26_tonsil():
+    pts = [(28, -34), (36, -24), (24, -20), (34, -10), (42, -30), (26, -6), (40, -14)]
+
+    def front(x, y):
+        r = _oval(x, y - 10, 92, 74, "#24406f", "#94a3b8")
+        for k in (-1, 1):
+            r += _path(f"M{x + k * 74} {y - 50} L{x + k * 60} {y - 50} L{x + k * 56} {y + 26} L{x + k * 68} {y + 26} Z", "#cbd5e1", 1.5, "#475569")
+        r += _path(f"M{x - 68} {y + 26} Q{x - 40} {y + 72} {x} {y + 72} Q{x + 40} {y + 72} {x + 68} {y + 26} L{x + 56} {y + 26} Q{x + 30} {y + 54} {x} {y + 54} Q{x - 30} {y + 54} {x - 56} {y + 26} Z", "#cbd5e1", 1.5, "#475569")
+        return r + _dots([(x + 30 + a, y - 14 + b) for a, b in ((0, 0), (8, 8), (-4, 12), (6, -8), (2, 20))], 4, _CA) + _oval(x + 33, y - 8, 17, 26, "none", "#fca5a5", 1.5) + _t(x - 6, y - 26, "tonsil", _RED)
+    return _m12("TONSILLOLITHS (TOM p704-705, DMR p792-793)", [
+        ("PANORAMIC FILM", lambda x, y: _neck26(x, y, _path(f"M{x - 110} {y - 60} Q{x - 40} {y - 84} {x + 16} {y - 50} Q{x + 40} {y - 30} {x + 44} {y + 10}", "#fca5a5", 2, "none", "5,4") + _dots([(x - 26 + a, y - 4 + b) for a, b in pts], 3.6, _CA) + _t(x - 74, y - 80, "dorsum of tongue", _RED)), [("Speckled dots over the middle of the ramus", _YEL), "As white as cortical bone"]),
+        ("FROM THE FRONT (PA, OPEN TOWNE'S)", front, [("Stones lie medial to the ramus", _GRN), "A dense bone island would lie inside the ramus"])],
+        [("Recurrent tonsillitis", _WHT), ("20 to 68 years", _WHT), ("Large: pain, fetor, dysphagia", _RED), ("Remove large stones", _GRN)],
+        [("Nidus: dead bacteria and pus in enlarged crypts. Size in the books: 0.5 to 14.5 cm", _WHT)], cap=56, art=170)
+
+
+def _svg_m26_cysticercosis():
+    rice = [(-110, 28, 20), (-80, 34, -10), (-46, 32, 12), (-18, 30, -20), (14, -10, 80), (6, 10, 70), (20, 4, 95), (10, -30, 85), (72, 0, 60), (70, 44, 75), (-60, 48, 5)]
+
+    def path(x, y):
+        r = _oval(x - 84, y - 40, 9, 9, "#fde68a", "#b45309") + _arr(x - 70, y - 38, x - 42, y - 26)
+        r += _path(f"M{x - 38} {y - 52} Q{x - 40} {y - 24} {x - 24} {y - 6} Q{x + 4} {y + 14} {x + 22} {y - 10} Q{x + 30} {y - 36} {x + 2} {y - 34} Q{x - 18} {y - 34} {x - 22} {y - 54} Z", "#fca5a5", 1.8, "#7f1d1d")
+        r += _rot26(x - 2, y - 14, 9, 4, 20, "#fde68a") + _arr(x + 16, y + 4, x + 34, y + 28)
+        r += f'<rect x="{x - 90}" y="{y + 32}" width="180" height="22" rx="11" fill="#991b1b" stroke="#fca5a5"/>' + "".join(_rot26(x + a, y + 43, 9, 4, 0, "#fde68a") for a in (-60, -10, 40))
+        return r + _t(x - 84, y - 58, "egg", _YEL) + _t(x + 58, y - 34, "stomach", _RED) + _t(x, y + 70, "blood and lymph", _RED)
+    return _m12("CYSTICERCOSIS: TAENIA SOLIUM (TOM p705, DMR p793-794)", [
+        ("ROUTE", path, ["Larva hatches and spreads to brain, muscle, skin, heart"]),
+        ("FILM", lambda x, y: _neck26(x, y, "".join(_rot26(x + a, y + b, 8, 3.4, c) for a, b, c in rice)), [("Many grains of rice in the muscles", _YEL), "A living larva is not visible"])],
+        [("Dead larva calcifies in 3 months", _YEL), ("Seizures, hydrocephalus", _RED), ("Anthelmintic early", _GRN)],
+        [("Nodules: masseter, suprahyoid muscles, cheek, lip. A sialolith is not multiple", _WHT)], cap=50, art=170)
+
+
+def _svg_m26_arterial():
+    def ring(plaque):
+        def f(x, y):
+            r = _oval(x, y, 58, 58, "#7f1d1d", "#fca5a5", 2) + _oval(x, y, 44, 44, "#b91c1c", "#fca5a5", 1.2) + _oval(x, y, 32, 32, "#0b1329", "#fecaca", 2)
+            if plaque:
+                r += _path(f"M{x - 31} {y - 8} Q{x - 2} {y - 22} {x - 2} {y + 6} Q{x - 6} {y + 26} {x - 22} {y + 23} Q{x - 34} {y + 8} {x - 31} {y - 8} Z", "#fbbf24", 1.2, "#a16207") + _dots([(x - 22, y - 2), (x - 12, y + 4), (x - 20, y + 12), (x - 12, y - 8)], 3.6, _CA)
+                return r + _t(x, y + 74, "calcium in the intima", _YEL)
+            r += _oval(x, y, 44, 44, "none", _CA, 6)
+            return r + _t(x, y + 74, "calcium in the media", _YEL)
+        return f
+    art = lambda x, y: _path(f"M{x + 58} {y + 80} Q{x + 78} {y + 50} {x + 66} {y + 28} Q{x + 58} {y} {x + 66} {y - 40}", "#b91c1c", 9) + _dots([(x + 73, y + 34), (x + 69, y + 24), (x + 75, y + 46), (x + 65, y + 14)], 4, _CA)
+    return _m12("ARTERIAL CALCIFICATION (TOM p705-706, DMR p794-795)", [
+        ("MONCKEBERG'S", ring(False), [("Side: pipe stem, tram track. End: ring", _YEL), "Check occlusive disease, hyperparathyroidism"]),
+        ("PLAQUE", ring(True), [("Cause of cerebral emboli", _RED), "Starts at the carotid bifurcation"]),
+        ("PANORAMIC FILM", lambda x, y: _neck26(x, y, art(x, y)), [("Beside the hyoid and C3-C4", _YEL), ("Refer: vascular workup", _GRN)])],
+        [("Diabetes, Sturge-Weber", _WHT), ("No symptoms at first", _WHT), ("Stroke risk", _RED)],
+        [("Mimic: triticeous cartilage is single, smooth and uniform", _WHT)], cap=66, art=170)
+
+
+def _svg_m26_sialoliths():
+    def gland(x, y):
+        r = _path(f"M{x + 60} {y - 10} Q{x + 130} {y - 30} {x + 138} {y + 20} Q{x + 130} {y + 64} {x + 80} {y + 56} Q{x + 44} {y + 40} {x + 60} {y - 10} Z", "#fca5a5", 1.8, "#7c2d12")
+        r += _path(f"M{x + 74} {y + 14} Q{x + 40} {y + 40} {x + 20} {y + 10} Q{x - 20} {y - 40} {x - 130} {y - 46}", "#fde68a", 9) + _path(f"M{x + 74} {y + 14} Q{x + 40} {y + 40} {x + 20} {y + 10} Q{x - 20} {y - 40} {x - 130} {y - 46}", "#7c2d12", 4)
+        r += _rot26(x - 82, y - 42, 14, 5, 10) + _rot26(x + 12, y - 2, 11, 5, 58) + _blob(x + 92, y + 18, 12, "#94a3b8", _CA, 1)
+        return r + _t(x - 82, y - 60, "distal duct: half", _YEL, 11) + _t(x - 72, y + 16, "proximal duct: 20 percent", _YEL, 11) + _t(x + 92, y + 74, "gland: 30 percent", _YEL, 11) + _t(x - 128, y - 28, "narrow orifice", _WHT)
+
+    def bars(x, y):
+        r = ""
+        for i, (n, v, c) in enumerate((("Submandibular", 83, "#3b82f6"), ("Parotid", 10, "#10b981"), ("Sublingual", 7, "#f59e0b"))):
+            yy = y - 54 + 42 * i
+            r += _t(x - 60, yy + 14, n, _WHT, 10.5, "end") + f'<rect x="{x - 50}" y="{yy}" width="{v * 1.7:.0f}" height="20" rx="4" fill="{c}"/>' + _t(round(x - 38 + v * 1.7), yy + 14, f"{v} percent", _WHT, 10.5, "start")
+        return r
+    return _m12("SIALOLITHS (DMR p795-797)", [
+        ("WHARTON'S DUCT RUNS LONG AND UPHILL", gland, [("Viscous saliva, high mineral content, dependent gland", _YEL), "Duct stone: cylindrical. Hilus stone: large, irregular"]),
+        ("WHICH GLAND", bars, ["Radiolucent: under 20 percent submandibular, 40 percent parotid"])],
+        [("Occlusal view, half exposure", _GRN), ("Pain and swelling at meals", _YEL), ("No sialography if stone is in distal duct", _RED)],
+        [("Treatment: sialogogues, extracorporeal shock wave lithotripsy or surgical removal", _WHT)], cap=56, art=150)
+
+
+def _svg_m26_phleboliths():
+    vein = lambda x, y: f'<rect x="{x - 90}" y="{y - 30}" width="180" height="60" rx="26" fill="#1e3a8a" stroke="#93c5fd" stroke-width="2"/>' + _oval(x - 44, y, 20, 18, "#991b1b", "#fca5a5") + _arr(x - 18, y, x + 8, y) + _tgt26(x + 42, y, 22) + _t(x - 44, y + 50, "thrombus", _RED) + _t(x + 42, y + 50, "phlebolith", _YEL)
+    return _m12("PHLEBOLITHS (TOM p706, DMR p797-799)", [
+        ("CLOT TO STONE", vein, ["Slow flow; mineral starts at the core", "Calcium phosphate and carbonate"]),
+        ("CHEEK FILM", lambda x, y: _neck26(x, y, _glow(x - 46, y - 22, 52, 34, "#a21caf", 0.35) + "".join(_tgt26(x + a, y + b, r) for a, b, r in ((-76, -30, 9), (-52, -8, 11), (-30, -34, 8), (-16, -10, 9), (-58, -44, 7))), cervical=False), [("Target or bull's eye, random cluster", _YEL), "Up to 6 mm, smooth; sausage from the side"]),
+        ("SIALOLITHS", lambda x, y: _neck26(x, y, "".join(_rot26(x + a, y + b, 9, 4, 14) for a, b in ((-76, -8), (-50, -1), (-24, 6))), cervical=False), ["Usually one; if several, in one line"])],
+        [("Head and neck: always a hemangioma", _RED), ("Pressure blanches it", _YEL), ("Bruit: cavernous type", _YEL)],
+        [("Swelling changes with posture or a Valsalva maneuver. Treat the underlying cause", _WHT)], cap=62, art=150)
+
+
+def _svg_m26_laryngeal():
+    def neck(x, y):
+        r = _rot26(x + 64, y + 42, 9, 4, 84, _CA) + _path(f"M{x + 62} {y + 84} L{x + 66} {y + 64} L{x + 72} {y + 84}", "#cbd5e1", 3, "#94a3b8")
+        return _neck26(x, y, r + _line(x + 58, y + 43, x + 26, y + 54, _YEL) + _t(x + 2, y + 66, "triticeous", _YEL) + _line(x + 62, y + 78, x + 42, y + 80, _YEL) + _t(x + 10, y + 84, "thyroid", _YEL))
+
+    def comp(x, y):
+        r = _rot26(x - 60, y - 14, 34, 13, 86, _CA) + "".join(_blob(x + 60 + a, y + b, s, "#94a3b8", _CA, 1) for a, b, s in ((-6, -50, 9), (8, -26, 12), (-4, 0, 8), (6, 22, 10)))
+        return r + _t(x - 60, y + 44, "7 to 9 mm by 2 to 4 mm", _WHT) + _t(x + 60, y + 50, "vertical, ragged", _WHT) + _t(x - 60, y + 62, "CARTILAGE", _GRN, 11) + _t(x + 60, y + 66, "PLAQUE", _RED, 11)
+    return _m12("LARYNGEAL CARTILAGE OR CAROTID PLAQUE? (DMR p795, p799)", [
+        ("LANDMARKS", neck, [("Below the greater cornu, beside the top of C4", _YEL), "Thyroid cornu: only the top 2 to 3 mm on a panoramic film"]),
+        ("COMPARE", comp, ["Cartilage: one, smooth, uniform", ("Plaque: several, irregular; refer the patient", _RED)])],
+        [("Triticeous: grain of wheat", _YEL), ("Hyaline cartilage, calcifies with age", _WHT), ("No treatment", _GRN)],
+        [("It lies in the lateral thyrohyoid ligament", _WHT)], cap=56, art=176)
+
+
+def _svg_m26_rhinolith():
+    def front(x, y):
+        r = _path(f"M{x} {y - 74} L{x - 34} {y + 40} Q{x} {y + 54} {x + 34} {y + 40} Z", "#e2e8f0", 1.8, "#0b1329") + _path(f"M{x} {y - 62} V{y + 42}", "#cbd5e1", 3)
+        for k in (-1, 1):
+            r += _path(f"M{x + k * 48} {y - 20} L{x + k * 116} {y - 24} L{x + k * 104} {y + 36} Q{x + k * 74} {y + 54} {x + k * 52} {y + 30} Z", "#e2e8f0", 1.8, "#0b1329")
+            r += _path(f"M{x + k * 26} {y + 6} Q{x + k * 8} {y + 4} {x + k * 12} {y + 20}", "#f9a8d4", 5)
+        r += _blob(x + 18, y + 34, 9, "#94a3b8", _CA, 1) + _blob(x - 78, y + 26, 10, "#94a3b8", _CA, 1)
+        return r + _line(x + 24, y + 40, x + 44, y + 64, _YEL) + _t(x + 62, y + 76, "rhinolith", _YEL, 11) + _line(x - 78, y + 38, x - 78, y + 62, _YEL) + _t(x - 78, y + 76, "antrolith", _YEL, 11)
+
+    def cut(x, y):
+        return _oval(x, y - 6, 62, 54, "#a8a29e", "#e7e5e4", 2) + _oval(x, y - 6, 48, 41, "#78716c", "#e7e5e4", 1.2) + _oval(x, y - 6, 34, 28, "#a8a29e", "#e7e5e4", 1.2) + _oval(x, y - 6, 17, 14, "#38bdf8", "#0b1329", 1.5) + _t(x, y - 2, "nidus", "#0b1329", 10) + _t(x, y + 68, "layers of mineral salts", _YEL)
+    return _m12("RHINOLITH AND ANTROLITH (TOM p706-708, DMR p799-800)", [
+        ("SITES FROM THE FRONT", front, [("Rhinolith: inferior meatus. Antrolith: above the sinus floor", _YEL), "PA skull locates a rhinolith; CT shows a hyperdense mass"]),
+        ("CUT STONE", cut, ["False: bead, pebble, food, cherry pit", "True: bacteria, clot, mucus, sequestrum"])],
+        [("One-sided block, epistaxis", _RED), ("Greyish brown or greenish black", _WHT), ("Remove surgically", _GRN)],
+        [("Complications: otitis media, sinusitis, septal and palatal perforation, dacryocystitis", _WHT)], cap=56, art=170)
+
+
+def _svg_m26_stylohyoid():
+    sty = lambda x, y: _path(f"M{x + 50} {y - 74} L{x + 62} {y - 70} L{x + 48} {y - 14} L{x + 43} {y - 16} Z", "#94a3b8", 1, _CA) + _path(f"M{x + 45} {y - 11} L{x + 36} {y + 8}", _CA, 5) + _path(f"M{x + 34} {y + 13} L{x + 24} {y + 32}", _CA, 4)
+    nerve = lambda x, y: _path(f"M{x + 74} {y - 74} Q{x + 58} {y - 30} {x + 20} {y - 8}", "#fbbf24", 2.5) + _t(x + 84, y - 52, "IX", _YEL, 11)
+
+    def synd(x, y):
+        r = f'<rect x="{x - 128}" y="{y - 66}" width="118" height="120" rx="8" fill="#101a33" stroke="#f59e0b"/><rect x="{x + 10}" y="{y - 66}" width="118" height="120" rx="8" fill="#101a33" stroke="#3b82f6"/>'
+        r += _t(x - 69, y - 46, "EAGLE'S", "#fbbf24", 11, weight="700") + _t(x + 69, y - 46, "STYLOHYOID", "#93c5fd", 11, weight="700")
+        r += _wrap(x - 69, y - 24, ["Neck trauma: yes (tonsillectomy)", "Glossopharyngeal nerve", "Pharyngeal pain"], 19, 10, 14, 5)
+        return r + _wrap(x + 69, y - 24, ["Neck trauma: no", "Sympathetic tissue of the carotid", "Vertigo, syncope", "More prevalent"], 19, 10, 14, 5)
+    return _m12("OSSIFIED STYLOHYOID LIGAMENT (TOM p708-709, DMR p800-801)", [
+        ("SIDE VIEW", lambda x, y: _neck26(x, y, nerve(x, y) + sty(x, y)), [("Thick base, tapering, 0.5 to 2.5 cm, joint-like gaps", _YEL), "From the skull base toward the lesser horn of the hyoid"]),
+        ("TWO SYNDROMES (DMR)", synd, ["TOM uses Eagle's for any ossification with discomfort"])],
+        [("Hard point over the tonsil", _YEL), ("Pain: swallow, turn, yawn", _RED), ("Amputate the process", _GRN)],
+        [("Commonly bilateral. TMJ dysfunction has no ligament ossification on film", _WHT)], cap=56, art=170)
+
+
+def _svg_m26_osteoma_cutis():
+    skin = lambda x, y: f'<rect x="{x - 90}" y="{y - 40}" width="180" height="96" fill="#b98a72"/><rect x="{x - 90}" y="{y + 26}" width="180" height="30" fill="#fde68a"/>' + _path(f"M{x - 90} {y - 40} H{x - 24} Q{x} {y - 22} {x + 24} {y - 40} H{x + 90}", "#f5d0b9", 9) + _oval(x, y + 2, 26, 14, "#fbbf24", _CA, 8) + _arr(x + 60, y - 66, x + 22, y - 6, "#cbd5e1", 2) + _t(x + 62, y - 70, "needle", _WHT)
+
+    def front(x, y):
+        r = _oval(x, y, 74, 62, "#5b6b86", "#cbd5e1") + _oval(x, y - 6, 40, 52, "#475569", "#cbd5e1")
+        return r + "".join(_oval(x + a, y + b, 5, 5, "#5b6b86", _CA, 3) for a, b in ((-62, 4), (-56, 24), (-60, -14), (60, 8), (56, -10))) + _t(x, y + 4, "jaws", "#e2e8f0") + _arr(x - 44, y - 2, x - 78, y - 2, "#38bdf8", 2) + _arr(x + 44, y - 2, x + 78, y - 2, "#38bdf8", 2)
+    ring = lambda x, y: _oval(x, y - 6, 40, 40, "#0b1329", _CA, 17) + _t(x, y - 2, "marrow", _YEL) + _t(x, y + 62, "washer or doughnut", _YEL)
+    return _m12("OSTEOMA CUTIS (TOM p709, DMR p801-802)", [
+        ("SKIN SECTION", skin, ["Bone in the dermis under an old acne scar", ("Needle meets stone", _YEL)]),
+        ("CHEEKS BLOWN OUT, 60 kVp", front, ["Lesions move clear of the jaws", "Skin lesions lie outside mucosal ones"]),
+        ("ON THE FILM", ring, ["0.1 mm to 5 cm; single or many", ("Snowflake: calcified cystic acne", _WHT)])],
+        [("Face, lip; tongue in the mouth", _WHT), ("Miliary: dozens to hundreds", _YEL), ("Cosmetic removal only", _GRN)],
+        [("Excision, or erbium:YAG laser with tretinoin cream", _WHT)], cap=64, art=150)
+
+
+def _svg_m26_myositis_localized():
+    def jaw(x, y):
+        r = _jaw16(x - 20, y, 1.15) + _teeth16(x - 20, y - 5, (-80, -60, -40, -20, 2))
+        r += _path(f"M{x + 32} {y - 62} L{x + 64} {y - 58} L{x + 58} {y + 44} L{x + 14} {y + 44} Z", "#0b1329", 7, "#7f1d1d") + _path(f"M{x + 32} {y - 62} L{x + 64} {y - 58} L{x + 58} {y + 44} L{x + 14} {y + 44} Z", _CA, 2)
+        for i in range(5):
+            r += _path(f"M{x + 37 + 5 * i} {y - 52 + 2 * i} L{x + 22 + 7 * i} {y + 38}", "#e2e8f0", 1.6, "none", "14,5")
+        return r + _line(x + 66, y + 10, x + 88, y + 26, _YEL) + _t(x + 104, y + 40, "dark band", _YEL) + _t(x + 98, y - 40, "masseter", _RED)
+
+    def time(x, y):
+        r = ""
+        for i, (n, op) in enumerate((("3 to 4 weeks", 0.25), ("2 months", 0.5), ("5 to 6 months", 0.95))):
+            cx = x - 88 + 88 * i
+            r += _oval(cx, y - 6, 30, 48, "#7f1d1d", "#fca5a5", 1.2) + _glow(cx, y - 6, 22, 38, _CA, op if i != 1 else 0.12)
+            if i == 1:
+                r += "".join(_path(f"M{cx - 14 + 7 * k} {y - 36} Q{cx - 8 + 7 * k} {y - 6} {cx - 14 + 7 * k} {y + 24}", _CA, 1.4) for k in range(5))
+            r += _t(cx, y + 60, n, _YEL)
+        return r
+    return _m12("LOCALIZED MYOSITIS OSSIFICANS (TOM p710, DMR p802-804)", [
+        ("MASSETER ON THE FILM", jaw, [("Streaks along the fibers: pseudotrabeculae", _YEL), "Rim whiter than the center"]),
+        ("MATURATION", time, ["Faint, then lacy or feathery, then dense", "Afterwards it may shrink"])],
+        [("Injury, bleeding, scar, cartilage, bone", _WHT), ("Mass at 2 to 3 weeks", _YEL), ("Rest; excise when stationary", _GRN)],
+        [("Osteogenic sarcoma is joined to the bone and destroys it: no dark band", _RED)], cap=56, art=160)
+
+
+def _svg_m26_myositis_progressive():
+    def body(x, y):
+        r = _oval(x, y - 66, 13, 15, "#5b6b86", "#cbd5e1") + _path(f"M{x - 8} {y - 52} H{x + 8} L{x + 10} {y - 44} L{x + 34} {y - 38} L{x + 46} {y + 16} L{x + 37} {y + 18} L{x + 24} {y - 18} L{x + 22} {y + 16} L{x + 20} {y + 80} H{x + 6} L{x} {y + 26} L{x - 6} {y + 80} H{x - 20} L{x - 22} {y + 16} L{x - 24} {y - 18} L{x - 37} {y + 18} L{x - 46} {y + 16} L{x - 34} {y - 38} L{x - 10} {y - 44} Z", "#cbd5e1", 1.4, "#5b6b86")
+        r += "".join(_path(f"M{x + a} {y + b} L{x + c} {y + d}", _CA, 5) for a, b, c, d in ((-5, -52, -7, -34), (5, -52, 7, -34), (-26, -32, -10, -20), (26, -32, 10, -20), (-10, -14, -8, 8), (10, -14, 8, 8)))
+        return r + _t(x - 72, y - 46, "1. neck", _YEL) + _t(x + 80, y - 24, "2. upper back", _YEL) + _t(x - 78, y + 20, "3. limbs", _YEL) + _arr(x + 40, y - 6, x + 50, y + 22) + _arr(x - 40, y - 6, x - 50, y + 22)
+    jaw = lambda x, y: _jaw16(x - 6, y, 1.1) + _teeth16(x - 6, y - 5, (-76, -58, -40, -22, -4)) + _path(f"M{x + 44} {y - 76} L{x + 74} {y - 72} L{x + 68} {y + 38} L{x + 28} {y + 38} Z", "#94a3b8", 1, _CA) + _t(x - 40, y - 48, "jaw fixed", _RED, 11)
+    return _m12("PROGRESSIVE MYOSITIS OSSIFICANS (TOM p710-711, DMR p804)", [
+        ("SPREAD", body, ["Starts before 6 years, boys more", ("Painful, hot swelling, then a firm mass", _YEL)]),
+        ("MASSETER", jaw, ["Structureless bone replaces the muscle", "Coarse striae: new bone"])],
+        [("Small first metatarsal", _YEL), ("Petrified man", _RED), ("Death: 3rd or 4th decade", _RED), ("No effective treatment", _GRN)],
+        [("Calcinosis can resorb; this bone never disappears. Usual cause of death: respiratory embarrassment", _WHT)], cap=54, art=176)
+
+
+REGISTRY.update({
+    "om_m26_classification": _svg_m26_classification, "om_m26_general_dystrophic": _svg_m26_general, "om_m26_lymph_nodes": _svg_m26_nodes, "om_m26_tonsilloliths": _svg_m26_tonsil, "om_m26_cysticercosis": _svg_m26_cysticercosis,
+    "om_m26_arterial": _svg_m26_arterial, "om_m26_sialoliths": _svg_m26_sialoliths, "om_m26_phleboliths": _svg_m26_phleboliths, "om_m26_laryngeal": _svg_m26_laryngeal, "om_m26_rhinolith": _svg_m26_rhinolith,
+    "om_m26_stylohyoid": _svg_m26_stylohyoid, "om_m26_osteoma_cutis": _svg_m26_osteoma_cutis, "om_m26_myositis_localized": _svg_m26_myositis_localized, "om_m26_myositis_progressive": _svg_m26_myositis_progressive,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m26_classification": {"title": "Scale in the Pipes", "analogy": "Scale on a rusty pipe is dystrophic. Scale on a good pipe with good water is idiopathic. Scale on every pipe because the water is too hard is metastatic."},
+    "om_m26_general_dystrophic": {"title": "Salt on a Dried Pond", "analogy": "Where the water has gone still and dried, white salt is left behind. Dead tissue collects calcium in the same way."},
+    "om_m26_lymph_nodes": {"title": "Old Battlefield Bunkers", "analogy": "After a long fight with tuberculosis the guard posts are filled with concrete. They are hard and quiet, and the fight is over."},
+    "om_m26_tonsilloliths": {"title": "Pebbles in a Sponge", "analogy": "The holes of a sponge trap dirt. If it is never washed out, the dirt sets into grit."},
+    "om_m26_cysticercosis": {"title": "Rice Thrown Over Cloth", "analogy": "One throw scatters many grains, all of one shape. A single stone in a pipe looks quite different."},
+    "om_m26_arterial": {"title": "Lined Pipe or Blocked Pipe", "analogy": "Monckeberg's stiffens the wall like a metal lining. Plaque grows into the bore, and a piece can break off and travel."},
+    "om_m26_sialoliths": {"title": "Long Uphill Drain", "analogy": "Thick water in a long uphill pipe with a small outlet leaves sediment. The submandibular duct is that pipe."},
+    "om_m26_phleboliths": {"title": "Pearl in a Slow Stream", "analogy": "A grain rests in still water and gains layer after layer. Many pearls mean a wide, slow pool: the hemangioma."},
+    "om_m26_laryngeal": {"title": "One Grain of Wheat", "analogy": "A single smooth grain beside the path belongs there. A line of broken gravel does not."},
+    "om_m26_rhinolith": {"title": "A Bead That Became a Stone", "analogy": "Leave a bead in hard water and it grows a crust. A bead in a child's nose does the same over years."},
+    "om_m26_stylohyoid": {"title": "Rope Turned to Bone", "analogy": "A soft rope from the skull to the hyoid lets the throat move. When it turns to bone, each swallow rubs against a stick."},
+    "om_m26_osteoma_cutis": {"title": "Buttons Under the Skin", "analogy": "Each lesion is a small ring of bone, like a button sewn beneath an old scar."},
+    "om_m26_myositis_localized": {"title": "Bruise That Sets Like Plaster", "analogy": "Blood in a torn muscle should drain away. Here it sets, first as soft plaster and then as bone."},
+    "om_m26_myositis_progressive": {"title": "Slowly Turning to Stone", "analogy": "Each bout of swelling leaves another muscle as bone, until the body is held like a statue."},
+})
+
+FLASHCARDS.update(_cards25(_chapters_of("om_soft_tissue_calcifications")))

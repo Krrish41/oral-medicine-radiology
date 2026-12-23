@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32).
 """
 
 CHAPTERS = [
@@ -746,6 +746,28 @@ CHAPTERS = [
 | **Fracture healing** | Wider at 2 weeks, mineral at 5 to 6 weeks | Callus is rare (DMR p841) |
 | **Non-union** | Eburnation | Infection, poor immobilization (TOM p700) |
 | **Dry socket** | Focal osteomyelitis, clot lost | Zinc oxide eugenol pack (TOM p700-701) |"""
+            },
+            {
+                "title": "32. Oral Medicine Chapter 26: Soft Tissue Calcifications (with Radiology Chapter 32)",
+                "content": """| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Dystrophic** | Dead tissue, normal serum calcium | Nodes, tonsil, cysticercosis, arteries (TOM p703, DMR p790) |
+| **Idiopathic** | Normal tissue, normal serum calcium | Sialolith, phlebolith, rhinolith (TOM p706) |
+| **Metastatic** | Normal tissue, raised serum calcium | Kidney, lungs, gastric mucosa, vessel media (TOM p708) |
+| **Soft tissue opacity** | 4 percent of panoramic films | Add a right-angled view (DMR p790) |
+| **Calcified node** | Mass of coral, cauliflower | Tuberculosis; painless, mobile (TOM p704) |
+| **Tonsillolith** | Speckled dots over mid-ramus | Open Towne's: medial to the ramus (TOM p705) |
+| **Cysticercosis** | Taenia solium; grains of rice | Calcifies in 3 months (DMR p793-794) |
+| **Monckeberg's** | Media; pipe stem, tram track | Think of hyperparathyroidism (DMR p794) |
+| **Carotid plaque** | Intima; beside C3-C4 | Refer: stroke risk (DMR p795) |
+| **Sialolith** | 83, 10 and 7 percent | Occlusal view at half exposure (DMR p796) |
+| **Phlebolith** | Target; up to 6 mm | Always a hemangioma in head and neck (DMR p798) |
+| **Triticeous cartilage** | Grain of wheat, 7 to 9 by 2 to 4 mm | Not a plaque: single, uniform (DMR p799) |
+| **Rhinolith** | False: exogenous; true: endogenous | Septal and palatal perforation (TOM p707) |
+| **Eagle's syndrome** | Neck trauma, nerve IX | No trauma: stylohyoid syndrome (DMR p801) |
+| **Osteoma cutis** | Washer or doughnut | Acne scars; 60 kVp, cheek blown out (DMR p802) |
+| **Localized myositis ossificans** | Pseudotrabeculae, dark band | Excise when stationary (TOM p710) |
+| **Progressive myositis ossificans** | Petrified man, before 6 years | Death in 3rd or 4th decade (TOM p711) |"""
             }
         ]
     }
