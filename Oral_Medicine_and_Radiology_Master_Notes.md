@@ -737,133 +737,144 @@
 732. [Calcium and Magnesium](#om_m36_calcium_magnesium) - *Oral Medicine: Systemic Diseases*
 733. [Sodium and Potassium](#om_m36_sodium_potassium) - *Oral Medicine: Systemic Diseases*
 734. [Malabsorption Syndrome (Sprue, Celiac Disease)](#om_m36_malabsorption_syndrome) - *Oral Medicine: Systemic Diseases*
-735. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-736. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-737. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-738. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-739. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-740. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-741. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-742. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-743. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-744. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-745. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-746. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-747. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-748. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-749. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-750. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-751. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-752. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-753. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-754. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-755. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-756. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-757. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-758. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-759. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-760. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-761. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-762. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-763. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-764. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-765. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-766. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-767. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-768. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-769. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-770. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-771. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-772. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-773. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-774. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-775. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-776. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-777. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-778. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-779. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-780. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-781. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-782. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-783. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
-784. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
-785. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
-786. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
-787. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
-788. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
-789. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
-790. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
-791. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
-792. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
-793. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
-794. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
-795. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
-796. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
-797. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
-798. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
-799. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
-800. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
-801. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
-802. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
-803. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
-804. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
-805. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
-806. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
-807. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
-808. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
-809. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
-810. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
-811. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
-812. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
-813. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
-814. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
-815. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
-816. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
-817. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
-818. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
-819. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
-820. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
-821. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
-822. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
-823. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
-824. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
-825. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
-826. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
-827. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
-828. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
-829. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
-830. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
-831. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
-832. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
-833. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
-834. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
-835. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
-836. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
-837. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
-838. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
-839. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
-840. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
-841. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
-842. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
-843. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
-844. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
-845. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
-846. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
-847. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
-848. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
-849. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
-850. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
-851. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
-852. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
-853. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
-854. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
-855. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
-856. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
-857. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
-858. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
-859. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
-860. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
-861. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+735. [Antibiotics: Definitions and Classification](#om_m37_classification) - *Oral Medicine: Drugs*
+736. [Indications, Routes and Antibiotic Prophylaxis](#om_m37_prophylaxis) - *Oral Medicine: Drugs*
+737. [Choosing the Appropriate Antibiotic](#om_m37_choosing) - *Oral Medicine: Drugs*
+738. [Administration, Effectiveness and Failure of Antibiotic Therapy](#om_m37_administration) - *Oral Medicine: Drugs*
+739. [Penicillins](#om_m37_penicillins) - *Oral Medicine: Drugs*
+740. [Cephalosporins](#om_m37_cephalosporins) - *Oral Medicine: Drugs*
+741. [Agents Acting on the Cell Membrane: Polymyxins and Polyenes](#om_m37_membrane_agents) - *Oral Medicine: Drugs*
+742. [Metronidazole and Other Nitroimidazoles](#om_m37_nitroimidazoles) - *Oral Medicine: Drugs*
+743. [Quinolones](#om_m37_quinolones) - *Oral Medicine: Drugs*
+744. [Local Antimicrobial Therapy in Periodontitis](#om_m37_local_therapy) - *Oral Medicine: Drugs*
+745. [Antibiotic Dosage, Toxicity and Special Patients](#om_m37_dose_tables) - *Oral Medicine: Drugs*
+746. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+747. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+748. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+749. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+750. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+751. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+752. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+753. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+754. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+755. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+756. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+757. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+758. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+759. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+760. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+761. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+762. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+763. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+764. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+765. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+766. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+767. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+768. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+769. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+770. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+771. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+772. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+773. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+774. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+775. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+776. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+777. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+778. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+779. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+780. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+781. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+782. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+783. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+784. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+785. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+786. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+787. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+788. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+789. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+790. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+791. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+792. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+793. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+794. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
+795. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
+796. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
+797. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
+798. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
+799. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
+800. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
+801. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
+802. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
+803. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
+804. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
+805. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
+806. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
+807. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
+808. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
+809. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
+810. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
+811. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
+812. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
+813. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
+814. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
+815. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
+816. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
+817. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
+818. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
+819. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
+820. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
+821. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
+822. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
+823. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
+824. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
+825. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
+826. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
+827. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
+828. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
+829. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
+830. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
+831. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
+832. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
+833. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
+834. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
+835. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
+836. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
+837. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
+838. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
+839. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
+840. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
+841. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
+842. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
+843. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
+844. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
+845. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
+846. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
+847. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
+848. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
+849. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
+850. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
+851. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
+852. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
+853. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
+854. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
+855. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
+856. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
+857. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
+858. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
+859. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
+860. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
+861. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
+862. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
+863. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
+864. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
+865. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
+866. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
+867. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
+868. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
+869. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
+870. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
+871. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
+872. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -97511,6 +97522,1573 @@ Low **blood calcium**. **Vitamin B12 and folic acid**; careful diet with vitamin
 
 ---
 
+<a id='om_m37_classification'></a>
+## Antibiotics: Definitions and Classification
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Antibiotic: a product of microorganisms that inhibits or kills others at high dilution, Waksman and Woodruff 1942 (TOM p938).
+- Bactericidal kills, bacteriostatic stops growth (TOM p939).
+- Classified by structure, mechanism, organism, spectrum, action, source and susceptibility (TOM p939).
+- Cell wall: penicillin, cephalosporin, bacitracin, vancomycin, cycloserine (TOM p939).
+- Ribosome: aminoglycosides, tetracycline, chloramphenicol, macrolide, lincomycin (TOM p939).
+
+> [!TIP]
+> **Clinical Pearl:** Remember five targets: wall, membrane, ribosome, nucleic acid, folate pathway (TOM p939).
+
+> [!NOTE]
+> **Layman's Intuition — Five Ways to Close a Factory:**
+> Break the wall, tear the gate, jam the machines, burn the plans or cut off the raw material.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define antibiotic. Classify antimicrobial drugs and add a note on their mechanisms of action.
+* **Short Notes (5 Marks each):** (a) Classification of antibiotics by mechanism of action; (b) Bactericidal versus bacteriostatic drugs; (c) Antibiotics useful for orofacial infections.
+* **Brief Answers (2 Marks each):** (1) Chemotherapy; (2) First miracle drug; (3) Two narrow-spectrum antibiotics; (4) Two beta-lactam antibiotics; (5) Two antimalignancy antibiotics.
+
+### Say It Word for Word
+* **Antibiotics:** "Antibiotics are chemical substances produced by microorganisms (fungi, actinomycetes, bacteria) that suppress the growth of other microorganisms and may eventually destroy them." *(TOM p938)*
+* **Antibiotic (Waksman and Woodruff, 1942):** "a chemical substance produced by microorganisms, which at a high dilution can inhibit the growth and/or multiplication or kill another microorganism." *(TOM p938)*
+* **Chemotherapy:** "the use of chemical compounds in the treatment of infections, so as to destroy offending organisms or parasites without damaging the host tissues." *(TOM p938-939)*
+
+
+#### 2. Background
+
+### History and Purpose *(TOM p938)*
+* **Alexander Fleming, 1929:** penicillin, the first "miracle drug", saved lives from pneumonia, wound sepsis and bacteremia. Most odontogenic infections are caused by penicillin-sensitive organisms.
+* **Purpose:** to aid the host defenses in controlling and eliminating microbes that have temporarily overwhelmed them. The drug targets an organism whose physiology differs from the host's.
+* Unit dose, interval and duration are **not yet precisely established** for most specific infections, because each is a unique host-parasite interaction.
+
+### What Decides the Outcome *(TOM p938)*
+
+| On the microbe's side | On the drug's and host's side |
+| :--- | :--- |
+| Nature and virulence of the organism | Ability of the antibiotic to penetrate the site |
+| Density, growth phase, ease of developing resistance | Possibility of surgical drainage |
+| Glycocalyx, which interferes with diffusion | Postantibiotic effect, adverse reactions |
+| Site of infection | Efficiency of the host defenses |
+
+**Bactericidal** agents destroy the organism; **bacteriostatic** agents inhibit its growth *(TOM p939)*.
+
+
+#### 3. Classification by Chemical Structure
+
+### Fifteen Groups *(TOM p939)*
+
+| Group | Drugs |
+| :--- | :--- |
+| **Sulfonamides and related** | Sulfadiazine and others; sulfones, dapsone (DDS); para-aminosalicylic acid (PAS) |
+| **Diaminopyrimidines** | Trimethoprim, pyrimethamine |
+| **Beta-lactams** | Penicillin, cephalosporin |
+| **Tetracyclines** | Oxytetracycline, doxycycline |
+| **Nitrobenzene derivative** | Chloramphenicol |
+| **Aminoglycosides** | Streptomycin, gentamicin, neomycin |
+| **Macrolides** | Erythromycin, oleandomycin |
+| **Polypeptides** | Polymyxin B, colistin, bacitracin, tyrothricin |
+| **Nitrofurans** | Nitrofurantoin, furazolidone |
+| **Nitroimidazoles** | Metronidazole, tinidazole |
+| **Quinolones** | Nalidixic acid, cinoxacin, rosoxacin |
+| **Nicotinic acid derivatives** | Isoniazid, pyrazinamide, ethionamide |
+| **Polyenes** | Nystatin, amphotericin B, hamycin |
+| **Imidazoles** | Miconazole, ketoconazole, clotrimazole |
+| **Others** | Rifampin, clindamycin, spectinomycin, vancomycin, lincomycin, sodium fusidate, cycloserine, viomycin, ethambutol, thiacetazone, clofazimine, griseofulvin |
+
+
+#### 4. Classification by Mechanism
+
+### Where the Drug Hits *(TOM p939)*
+
+| Mechanism | Drugs |
+| :--- | :--- |
+| **Cell wall synthesis** | Penicillin, cephalosporin, bacitracin, vancomycin, cycloserine |
+| **Damage to cytoplasmic membrane** | Polypeptides: polymyxins, colistin, bacitracin. Polyenes: amphotericin B, nystatin, hamycin |
+| **Protein synthesis and ribosome function** | Aminoglycosides, tetracycline, chloramphenicol, macrolide, lincomycin |
+| **Transcription or translation of genetic information** (misreading of mRNA code) | Quinolones, metronidazole, rifampin, ethambutol |
+| **Antimetabolite action** | Sulfonamides, sulfones, PAS, trimethoprim |
+| **Binding to viral enzymes for DNA synthesis** | Vidarabine, acyclovir |
+
+(Bacitracin is printed under both wall and membrane.)
+
+
+#### 5. Other Classifications
+
+### By Organism *(TOM p939)*
+
+| Class | Drugs |
+| :--- | :--- |
+| Antibacterial | Penicillin, aminoglycosides, erythromycin |
+| Antifungal | Griseofulvin, amphotericin B, miconazole |
+| Antiviral | Idoxuridine, acyclovir, amantadine |
+| Antiprotozoal | Chloroquine, pyrimethamine, metronidazole, diloxanide |
+| Antihelminthic | Mebendazole, piperazine, pyrantel, niclosamide |
+
+### By Spectrum *(TOM p939)*
+* **Narrow:** penicillin G, streptomycin, erythromycin.
+* **Broad:** tetracycline, chloramphenicol.
+
+### By Type of Action *(TOM p939)*
+* **Primarily bacteriostatic:** sulfonamides, tetracycline, chloramphenicol, erythromycin, ethambutol.
+* **Primarily bactericidal:** penicillins, cephalosporins, aminoglycosides, polypeptides, rifampin, cotrimoxazole, vancomycin, nalidixic acid, isoniazid.
+* Static drugs may become cidal at higher concentration (**sulfonamides, erythromycin**); cidal drugs may be only static in some conditions (**cotrimoxazole, streptomycin**).
+
+### By Source *(TOM p939)*
+
+| Source | Drugs |
+| :--- | :--- |
+| Fungi | Penicillin, cephalosporin, griseofulvin |
+| Bacteria | Polymyxin B, colistin, bacitracin, tyrothricin |
+| Actinomycetes | Aminoglycosides, tetracyclines, chloramphenicol, macrolides, polyenes |
+| Entirely chemical | Chloramphenicol |
+
+### By Susceptible Organism *(TOM p939)*
+
+| Effective against | Drugs |
+| :--- | :--- |
+| Gram-positive | Systemic: penicillins, macrolides. Topical: bacitracin |
+| Gram-negative | Systemic: streptomycin and other aminoglycosides |
+| Both | Systemic: ampicillin, amoxicillin, cephalosporins. Topical: neomycin, framycetin |
+| Both, with **rickettsiae and chlamydia** | Tetracyclines, chloramphenicol |
+| Acid-fast bacilli | Streptomycin, rifampin, kanamycin |
+| Protozoa | Tetracycline |
+| Fungi | Nystatin, amphotericin B, griseofulvin |
+| Malignancy | Actinomycin D, mitomycin |
+
+
+#### 6. Viva Pearls & Must-Draw
+
+### Useful for Orofacial Infections *(TOM p939)*
+Penicillins; cephalosporins; erythromycins; clindamycin and lincomycin; metronidazole; aminoglycosides; newer beta-lactams (**carbapenems, monobactams**); fluoroquinolones (ciprofloxacin); sulfonamides and trimethoprim.
+
+**Must-draw:** Bacterial cell with five arrows: wall, membrane, ribosome, DNA, folate pathway; name two drugs on each. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Bactericidal versus Bacteriostatic Drugs (TOM p939, p941)
+
+| Point | Bactericidal | Bacteriostatic |
+| --- | --- | --- |
+| Effect | Kills | Inhibits growth |
+| Host defense | Less reliance | Must finish the work |
+| Speed | Faster | Slower |
+| After the drug has gone | Bacteria are dead | Growth resumes |
+| Examples | Penicillin, cephalosporin | Tetracycline, erythromycin |
+
+
+##### Narrow versus Broad Spectrum (TOM p939, p941)
+
+| Point | Narrow | Broad |
+| --- | --- | --- |
+| Examples | Penicillin G, streptomycin, erythromycin | Tetracycline, chloramphenicol |
+| Superinfection | Less risk | More risk |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Bacterial cell with five arrows: wall, membrane, ribosome, DNA, folate pathway; name two drugs on each.
+
+
+### High-Yield Viva Voce Pearls
+- Define an antibiotic? (Answer: A chemical substance from microorganisms that at high dilution inhibits or kills another microorganism [TOM p938].)
+- Who formally defined the term antibiotic, and when? (Answer: Waksman and Woodruff in 1942 [TOM p938].)
+- First miracle drug? (Answer: Penicillin [TOM p938].)
+- Define chemotherapy? (Answer: Use of chemical compounds to destroy infecting organisms without damaging the host [TOM p938].)
+- Bactericidal versus bacteriostatic? (Answer: Destroys the organism versus inhibits its growth [TOM p939].)
+- Three drugs acting on the cell wall? (Answer: Penicillin, cephalosporin and vancomycin [TOM p939].)
+- Three drugs acting on the ribosome? (Answer: Aminoglycosides, tetracycline and chloramphenicol [TOM p939].)
+- How do sulfonamides act? (Answer: As antimetabolites [TOM p939].)
+- Two polyenes? (Answer: Nystatin and amphotericin B [TOM p939].)
+- Three narrow-spectrum drugs? (Answer: Penicillin G, streptomycin and erythromycin [TOM p939].)
+- Two broad-spectrum drugs? (Answer: Tetracycline and chloramphenicol [TOM p939].)
+- Name an antibiotic made entirely by a chemical method? (Answer: Chloramphenicol [TOM p939].)
+- Which antibiotics come from fungi? (Answer: Penicillin, cephalosporin and griseofulvin [TOM p939].)
+- Antibiotics for rickettsiae and chlamydia? (Answer: Tetracyclines and chloramphenicol [TOM p939].)
+- Two antimalignancy antibiotics? (Answer: Actinomycin D and mitomycin [TOM p939].)
+- Two newer beta-lactam groups? (Answer: Carbapenems and monobactams [TOM p939].)
+
+
+---
+
+<a id='om_m37_prophylaxis'></a>
+## Indications, Routes and Antibiotic Prophylaxis
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Take 1 hour before or 2 hours after a meal (TOM p940).
+- Over one third of antibiotics are used for prophylaxis (TOM p940).
+- Tissue level at the time of contamination: four times the MIC; stop within 4 hours (TOM p940).
+- AHA 2002: amoxicillin 2 g one hour before; children 50 mg/kg (TOM p947).
+- Penicillin allergy: clindamycin 600 mg (TOM p947).
+
+> [!TIP]
+> **Clinical Pearl:** Prophylaxis works only if the drug is in the tissue before the first cut, and it is stopped soon after the last stitch (TOM p940).
+
+> [!NOTE]
+> **Layman's Intuition — Umbrella Before the Rain:**
+> Open it before the first drop and fold it soon after the rain stops. Opening it late does not dry you.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p949, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) Route of drug administration (TB); (b) Principles of prophylactic antibiotics; (c) AHA prophylaxis regimen; (d) Indications for antibiotics.
+* **Long Essay (15 Marks):** Discuss prophylactic antibiotics in dentistry.
+* **Brief Answers (2 Marks each):** (1) Drugs reducing tetracycline absorption; (2) Two advantages of prophylaxis; (3) Prophylaxis in penicillin allergy; (4) MIC multiple for prophylaxis; (5) Time limit after surgery.
+
+
+#### 2. Routes of Administration
+
+### Four Routes *(TOM p939)*
+Topical or local, oral, intramuscular, intravenous. Route and time of administration decide the concentration at the site of infection.
+
+### Food and Other Drugs *(TOM p939-940)*
+* With few exceptions food **decreases** absorption. Some drugs are acid unstable and are almost completely inactivated when gastric secretion is high.
+* Rule: **no sooner than 1 hour before, or at least 2 hours after, a meal**.
+* **Tetracycline** absorption falls with milk, antacids with divalent and trivalent metallic cations, and iron salts.
+
+
+#### 3. Indications
+
+### Therapeutic *(TOM p940)*
+* Lowered host response: **diabetes mellitus, immunoglobulin deficiency, malnutrition, alcoholism**.
+* Acute, severe, rapidly spreading infection.
+* Pericoronitis, osteomyelitis, fracture, soft tissue wound, odontogenic infection.
+
+### Prophylactic *(TOM p940)*
+* More than **one third** of use. To prevent postoperative wound infection, and **endocarditis** in high-risk patients having any procedure likely to cause gingival bleeding.
+
+
+#### 4. Prophylaxis: For and Against
+
+### Advantages and Disadvantages *(TOM p940)*
+
+| Advantages | Disadvantages |
+| :--- | :--- |
+| Prevents infection | May not reduce infection |
+| Less morbidity and mortality | More resistant bacteria |
+| Shorter hospital stay | Delayed onset of infection |
+| Lower cost; less total antibiotic use | Adverse effect on surgical technique |
+| Fewer resistant bacteria, because the course is short | |
+
+Most effective method: **"short term administrations of a narrow spectrum antibiotics"**.
+
+### Seven Principles *(TOM p940)*
+1. The operation must carry a risk of significant contamination and a high incidence of infection.
+2. The likely organism must be known.
+3. Its susceptibility must be known.
+4. The drug must be **in the tissue at the time of contamination**, and continued **not more than 4 hours** after contamination ends.
+5. Dose enough to reach **four times the MIC**.
+6. Time it correctly.
+7. Use the **shortest effective** exposure.
+
+
+#### 5. Prophylactic Regimens
+
+### AHA 2002 as Given in the Book *(TOM p947)*
+
+| Situation | Adult | Child | When |
+| :--- | :--- | :--- | :--- |
+| Oral | **Amoxicillin 2 g** | 50 mg/kg | **1 hour** before |
+| IV or IM | **Ampicillin 2 g** | 50 mg/kg | **Half an hour** before |
+| Allergic to penicillin | **Clindamycin 600 mg** | 50 mg/kg (as printed) | Oral 1 hour; IV or IM half an hour before |
+| Others | **Clarithromycin 500 mg** | 15 mg/kg | |
+| Others | **Azithromycin 500 mg** | 15 mg/kg | |
+
+(The clindamycin child dose is printed as 50 mg/kg; published AHA tables give 20 mg/kg. That comparison is extra, not from this book, and the current guideline should be checked before use.)
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Therapy** aims at 3 to 4 times the MIC, **prophylaxis** at 4 times *(TOM p940-941)*.
+
+**Must-draw:** Time line of prophylaxis: oral dose at minus 1 hour, IV at minus half an hour, incision at zero, stop within 4 hours; dotted line at 4 x MIC. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Therapeutic versus Prophylactic Use (TOM p940)
+
+| Point | Therapeutic | Prophylactic |
+| --- | --- | --- |
+| When | Infection present | Before contamination |
+| Length | Until the organism is eradicated | Not over 4 hours after contamination |
+| Example | Osteomyelitis | Endocarditis risk |
+
+
+##### Oral versus Parenteral Prophylaxis (TOM p947)
+
+| Point | Oral | IV or IM |
+| --- | --- | --- |
+| Drug | Amoxicillin 2 g | Ampicillin 2 g |
+| Time before | 1 hour | Half an hour |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Time line of prophylaxis: oral dose at minus 1 hour, IV at minus half an hour, incision at zero, stop within 4 hours; dotted line at 4 x MIC.
+
+
+### High-Yield Viva Voce Pearls
+- Four routes of administration? (Answer: Topical, oral, intramuscular and intravenous [TOM p939].)
+- When should oral antibiotics be taken around meals? (Answer: At least 1 hour before or 2 hours after [TOM p940].)
+- What lowers tetracycline absorption? (Answer: Milk, antacids with metallic cations and iron salts [TOM p940].)
+- Which patients have a decreased host response? (Answer: Diabetics, alcoholics, the malnourished and those with immunoglobulin deficiency [TOM p940].)
+- What fraction of antibiotics is used for prophylaxis? (Answer: More than one third [TOM p940].)
+- Level needed for prophylaxis? (Answer: Four times the MIC [TOM p940].)
+- How long after contamination may it continue? (Answer: Not more than 4 hours [TOM p940].)
+- Three disadvantages of prophylaxis? (Answer: Resistant bacteria, delayed infection and adverse effect on surgical technique [TOM p940].)
+- Which spectrum is preferred for prophylaxis? (Answer: Narrow [TOM p940].)
+- Adult oral AHA dose? (Answer: Amoxicillin 2 g one hour before [TOM p947].)
+- Child oral dose? (Answer: 50 mg/kg one hour before [TOM p947].)
+- Adult parenteral dose? (Answer: Ampicillin 2 g half an hour before [TOM p947].)
+- Adult dose in penicillin allergy? (Answer: Clindamycin 600 mg [TOM p947].)
+- Two other choices at 500 mg? (Answer: Clarithromycin and azithromycin [TOM p947].)
+- When is endocarditis prophylaxis needed? (Answer: High-risk patient and a procedure likely to cause gingival bleeding [TOM p940].)
+
+
+---
+
+<a id='om_m37_choosing'></a>
+## Choosing the Appropriate Antibiotic
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Know the organism: 70 percent of odontogenic infections are mixed, 25 percent pure anaerobic (TOM p940).
+- Early cellulitis: Streptococcus; chronic abscess: anaerobes (TOM p940).
+- Narrowest spectrum, least toxic, bactericidal, proven, affordable (TOM p941).
+- Ask about allergy and other drugs (TOM p941).
+- Culture when treatment fails or the host is weak (TOM p940).
+
+> [!TIP]
+> **Clinical Pearl:** Cellulitis is aerobic, abscess is anaerobic; the disease moves from one to the other as oxygen falls (TOM p940).
+
+> [!NOTE]
+> **Layman's Intuition — Right Key for the Lock:**
+> A master key opens too many doors. Find the lock, then take the one key that fits.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss the principles for choosing the appropriate antibiotic.
+* **Short Notes (5 Marks each):** (a) Microbiology of odontogenic infection; (b) Indications for culture and sensitivity; (c) Advantages of bactericidal drugs; (d) Empirical therapy.
+* **Brief Answers (2 Marks each):** (1) MIC; (2) Fusobacterium with Streptococcus milleri; (3) Why narrow spectrum; (4) Drug with no activity against Streptococcus; (5) When is a newer antibiotic justified.
+
+
+#### 2. Identify the Organism
+
+### Laboratory or Empirical *(TOM p940)*
+The organism is identified by isolation from pus, blood or tissue, or empirically from knowledge of the infection. Therapy is **initial** or **definitive** accordingly. Initial empirical therapy is allowed if:
+1. The site and features of the infection are well defined.
+2. The circumstances leading to it are well known.
+3. The organisms that commonly cause it are known.
+
+### Flora of Odontogenic Infection *(TOM p940)*
+
+| Finding | Figure |
+| :--- | :--- |
+| Mixed aerobic and anaerobic | About **70 percent** |
+| Pure anaerobic | **25 percent** |
+| Viridans streptococci among the aerobes | About **85 percent** |
+| Anaerobic gram-positive cocci (*Strep. intermedius*, *Peptostreptococcus*) | About one third of all infections |
+| Gram-negative rods (*Porphyromonas, Prevotella, Fusobacterium*) | **50 percent** |
+
+***Fusobacterium* is the most virulent**; with *Strep. milleri* it causes the most aggressive infections.
+
+### Stage and Flora *(TOM p940)*
+1. **Cellulitis:** aerobic, early stage by *Streptococcus*.
+2. **More severe:** mixed.
+3. **Controlled, chronic, well-circumscribed abscess:** aerobes die in the hypoxic, acidotic environment; almost always **anaerobes**. Anti-anaerobic activity is then the main goal.
+
+### When to Culture *(TOM p940)*
+Compromised defenses; no improvement after **3 days** of antibiotic; postoperative wound infection; recurrent infection; suspected actinomycosis; osteomyelitis.
+
+
+#### 3. Sensitivity
+
+### Drug against Bug *(TOM p941)*
+
+| Drug | *Streptococcus* | Major anaerobes |
+| :--- | :--- | :--- |
+| **Penicillin** | Excellent | Excellent |
+| **Erythromycin** | Very effective | Very effective on *Peptostreptococcus*; the book adds *Fusobacterium* |
+| **Clindamycin** | Very good | Very good for all five groups |
+| **Cephalexin** | Moderate | Good, five groups |
+| **Metronidazole** | **None** | Excellent, five groups |
+
+* Sensitivity must be found when initial therapy fails and in postoperative wound infection.
+* *Streptococcus* varies little in sensitivity. ***Staphylococcus* must be treated with susceptibility information**: penicillin G only if the test supports it, otherwise a penicillinase-resistant penicillin.
+* Tests give the **MIC** and so the plasma level needed.
+
+
+#### 4. Other Principles
+
+### Choose *(TOM p941)*
+
+| Principle | Reason |
+| :--- | :--- |
+| **Specific, narrow spectrum** | Broad drugs make uninvolved bacteria resistant; narrow drugs lower the risk of superinfection |
+| **Least toxic** | Some antibiotics also injure human cells; watch for toxicity and teach the patient to report it |
+| **Patient's drug history** | A past allergy or toxic effect is likely to recur: identify the drug and the reaction, choose another; check interactions |
+| **Bactericidal** | Less reliance on host resistance; kills by itself; works faster; more flexible dosage intervals |
+| **Proven history of success** | Long clinical observation shows success, failure and adverse reactions |
+| **Cost** | Consider compliance and maximum effectiveness |
+
+### Newer Antibiotics *(TOM p941)*
+Only when they offer a clear advantage: active where no other drug works (as **methicillin** was for penicillinase-producing *Staphylococcus*), or active at lower concentration, which reduces cost and toxicity. Reserve them for infections with proven sensitivity. Resistance grows with wide use and is slowed by limiting use.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Static drugs work only while present:** growth resumes when they are eliminated *(TOM p941)*.
+
+**Must-draw:** Three stages along an oxygen scale: cellulitis with cocci, mixed infection, abscess with anaerobic rods; under each the drug aim. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Cellulitis versus Chronic Abscess (TOM p940)
+
+| Point | Early cellulitis | Chronic abscess |
+| --- | --- | --- |
+| Flora | Streptococcus, aerobic | Anaerobes only |
+| Spread | Advancing | Well circumscribed |
+| Drug must cover | Streptococcus | Anaerobes |
+
+
+##### Penicillin versus Metronidazole (TOM p941)
+
+| Target | Penicillin | Metronidazole |
+| --- | --- | --- |
+| Streptococcus | Excellent | None |
+| Anaerobes | Excellent | Excellent |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three stages along an oxygen scale: cellulitis with cocci, mixed infection, abscess with anaerobic rods; under each the drug aim.
+
+
+### High-Yield Viva Voce Pearls
+- What percent of odontogenic infections is mixed? (Answer: About 70 percent [TOM p940].)
+- Pure anaerobic infections? (Answer: 25 percent [TOM p940].)
+- Main aerobe? (Answer: Viridans streptococci, about 85 percent of aerobes [TOM p940].)
+- Most virulent anaerobe? (Answer: Fusobacterium [TOM p940].)
+- Its aggressive partner? (Answer: Streptococcus milleri [TOM p940].)
+- Three main gram-negative rods? (Answer: Porphyromonas, Prevotella and Fusobacterium [TOM p940].)
+- Organism of early cellulitis? (Answer: Streptococcus [TOM p940].)
+- Why do aerobes die in a chronic abscess? (Answer: The environment is hypoxic and acidotic [TOM p940].)
+- Four situations for culture? (Answer: Weak host, no response in 3 days, recurrent infection and osteomyelitis [TOM p940].)
+- Which organism must be treated by susceptibility test? (Answer: Staphylococcus [TOM p941].)
+- Metronidazole and Streptococcus? (Answer: No activity [TOM p941].)
+- Why prefer a narrow spectrum? (Answer: Less resistance and less superinfection [TOM p941].)
+- Four advantages of bactericidal drugs? (Answer: Less reliance on the host, kill by themselves, faster and flexible intervals [TOM p941].)
+- Why was methicillin reserved? (Answer: For penicillinase-producing Staphylococcus with proven sensitivity [TOM p941].)
+- What slows resistance? (Answer: Limiting the use of the drug [TOM p941].)
+
+
+---
+
+<a id='om_m37_administration'></a>
+## Administration, Effectiveness and Failure of Antibiotic Therapy
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Aim: 3 to 4 times the MIC at the site (TOM p941).
+- Interval: four half-lives; 95 percent gone at five (TOM p941).
+- Parenteral 5 to 6 days before changing to oral; mild cases 2 to 3 (TOM p942).
+- Avoid combinations except in life-threatening infection, synergy or to prevent resistance (TOM p942).
+- Response begins by the second day (TOM p942).
+
+> [!TIP]
+> **Clinical Pearl:** Antibiotics do not drain pus: pus, dead tissue and foreign bodies need surgery (TOM p942).
+
+> [!NOTE]
+> **Layman's Intuition — Keeping the Tank Full:**
+> Refill before the level drops below the mark, but do not let it overflow.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss the principles of administration of antibiotics and the causes of failure of treatment.
+* **Short Notes (5 Marks each):** (a) Mechanisms of bacterial resistance; (b) Combination antibiotic therapy; (c) Antibiotic associated colitis; (d) Superinfection.
+* **Brief Answers (2 Marks each):** (1) Define MIC; (2) Usual dosage interval; (3) Biotransformation; (4) Treatment of pseudomembranous colitis; (5) Vertical transfer.
+
+### Say It Word for Word
+* **MIC:** "Lowest concentration needed to inhibit visible growth of an organism on media after 18-24 hours of incubation" *(TOM p942)*
+* **Biotransformation:** "Alteration of a drug within a living organism is known as biotransformation." *(TOM p942)*
+* **Superinfection:** "when the flora is altered or eliminated by an antibiotic, the pathogenic bacteria resistant to the antibiotic may cause secondary infection or superinfection." *(TOM p943)*
+
+
+#### 2. Principles of Administration
+
+### Proper Dose *(TOM p941)*
+* At the site of infection: **3 to 4 times the MIC**. More does not help and brings toxicity.
+* Higher doses may be justified when the site is cut off from blood (**abscess, non-vital tissue**), with surgery.
+* **Subtherapeutic** levels mask the infection without killing; it recurs when the drug is stopped.
+
+### Proper Interval *(TOM p941-942)*
+* Usual interval: **4 x half-life**. At **5 x half-life, 95 percent** is excreted.
+* Example: cefazolin half-life about 2 hours, so every **8 hours**.
+* **Renal disease:** lengthen the interval, or plasma levels become toxic.
+
+### Proper Route *(TOM p942)*
+* Some infections need parenteral drugs for an adequate serum level. **Oral** absorption is the most variable; most are taken fasting.
+* Long-term parenteral therapy: **IV**, since repeated IM is poorly accepted.
+* Do not change to oral for at least **5 to 6 days**; in mild infection after **2 to 3 days**.
+
+### Combination *(TOM p942)*
+Avoid as a routine: it depresses normal flora and favors resistant bacteria. **Indications:**
+1. Life-threatening infection of unknown cause.
+2. To increase the bactericidal effect on a specific organism.
+3. To prevent rapid emergence of resistant bacteria.
+4. Empiric therapy when odontogenic infection reaches the **lateral and retropharyngeal spaces** with aerobes and anaerobes.
+
+
+#### 3. What Affects the Result
+
+### Factors *(TOM p942)*
+
+| Factor | Effect |
+| :--- | :--- |
+| **Age of infection** | Old, established infection grows slowly; both static and cidal drugs work less |
+| **Size or extent** | More bacteria need a higher concentration |
+| **Type** | Pus, necrotic tissue, foreign body and avascular abscess need **prompt surgery** too |
+| **Resistance** | See the table below |
+| **Compliance** | Early stopping favors resistant organisms; vital with bacteriostatic drugs |
+| **Concentration at the site** | Must exceed the MIC |
+| **Metabolism and excretion** | Decide how long the level lasts and so the interval |
+
+### Six Mechanisms of Resistance *(TOM p942)*
+
+| Mechanism | Example |
+| :--- | :--- |
+| Decreased permeability of the membrane | Ampicillin |
+| Inactivation by bacterial enzyme | Beta-lactamase on some penicillins |
+| Altered receptor site | Erythromycin, ribosomal binding site |
+| Alternative metabolic pathway | Sulfonamide |
+| Increased elimination from the cell | Fluoroquinolones |
+| Mutation, passed to the next generation (**vertical transfer**) | Spontaneous, **not caused by exposure** to the antibiotic |
+
+### Fate of the Drug *(TOM p942)*
+1. Metabolic degradation by enzymes (oxidation, reduction, hydrolysis).
+2. Spontaneous change into other substances.
+3. Excretion unchanged.
+
+**Kidney:** penicillins, cephalosporins, aminoglycosides, polymyxins. **Liver:** the others, to varying degree.
+
+
+#### 4. Monitoring and Failure
+
+### Response *(TOM p942)*
+Begins by the **second day** as a feeling of well-being. Objective signs: fall in temperature, swelling and pain, and less trismus. Continue until the bacteria are eradicated.
+
+### If It Fails, Check *(TOM p942-943)*
+Route, dose, compliance, correct antibiotic; consider surgery.
+
+| Cause of failure | Details |
+| :--- | :--- |
+| Surgery | Inadequate |
+| Host | Depressed defenses |
+| Foreign body | Present |
+| Antibiotic | Not reaching the infection, dose inadequate, wrong bacterial diagnosis, wrong drug |
+
+
+#### 5. Adverse Reactions
+
+### Hypersensitivity and Toxicity *(TOM p943)*
+* **15 to 20 percent** of hospitalized patients have adverse reactions.
+* Hypersensitivity can occur with all, commonest with **penicillins and cephalosporins**: type I anaphylaxis; milder edema, urticaria, itching; or delayed, with only low-grade fever. Treatment of anaphylaxis must be rapid and intense.
+* Toxicity rises with the level: avoid excessive dose.
+
+### Antibiotic Associated Colitis *(TOM p943)*
+
+| Point | Details |
+| :--- | :--- |
+| **Drugs** | Almost all except **aminoglycosides**; commonest are **clindamycin, ampicillin-amoxicillin, cephalosporins** |
+| **Cause** | Toxins of ***Clostridium difficile*** overgrowing in altered flora: pseudomembranous colitis |
+| **Features** | Profuse watery diarrhea, may be bloody; cramps, pain, fever, leukocytosis |
+| **Treatment** | Stop the antibiotic; give an anticlostridial drug such as **vancomycin** |
+
+### Superinfection *(TOM p943)*
+Oral **candidiasis**, mainly from penicillins; secondary **pneumonia** in hospital with broad-spectrum drugs. Follow up regularly.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Second day without improvement:** think of surgery before a second antibiotic *(TOM p942)*.
+
+**Must-draw:** Curve of plasma level against time: MIC line, therapeutic band at 3 to 4 x MIC, toxic zone above, doses at every 4 half-lives. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Allergy versus Toxicity (TOM p943)
+
+| Point | Allergy | Toxicity |
+| --- | --- | --- |
+| Dose related | No (extra) | Yes |
+| Typical drugs | Penicillin, cephalosporin | Those that injure human cells |
+| Prevention | History | Avoid excess dose |
+
+
+##### Primary Drug Failure versus Surgical Failure (TOM p942-943)
+
+| Point | Drug | Surgical |
+| --- | --- | --- |
+| Fault | Wrong drug, dose or route | Pus or foreign body left |
+| Answer | Culture, change drug | Drain or remove |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Curve of plasma level against time: MIC line, therapeutic band at 3 to 4 x MIC, toxic zone above, doses at every 4 half-lives.
+
+
+### High-Yield Viva Voce Pearls
+- Therapeutic concentration at the site? (Answer: 3 to 4 times the MIC [TOM p941].)
+- Define MIC? (Answer: Lowest concentration that inhibits visible growth after 18 to 24 hours of incubation [TOM p942].)
+- Usual dosage interval? (Answer: Four times the half-life [TOM p941].)
+- How much drug is gone after five half-lives? (Answer: 95 percent [TOM p941].)
+- Interval for cefazolin? (Answer: 8 hours [TOM p941].)
+- Change in renal disease? (Answer: Longer intervals [TOM p942].)
+- How long before changing from parenteral to oral? (Answer: 5 to 6 days, or 2 to 3 in mild infection [TOM p942].)
+- Danger of a subtherapeutic dose? (Answer: It masks the infection, which later recurs [TOM p941].)
+- Three indications for combination therapy? (Answer: Life-threatening infection of unknown cause, synergy and prevention of resistance [TOM p942].)
+- How do bacteria resist fluoroquinolones? (Answer: By expelling the drug [TOM p942].)
+- How do they resist erythromycin? (Answer: By changing the ribosomal binding site [TOM p942].)
+- Is mutation caused by exposure to the drug? (Answer: No, it is spontaneous [TOM p942].)
+- When does response begin? (Answer: By the second day [TOM p942].)
+- Organism of pseudomembranous colitis? (Answer: Clostridium difficile [TOM p943].)
+- Which group does not cause antibiotic colitis? (Answer: Aminoglycosides [TOM p943].)
+- Treatment of antibiotic colitis? (Answer: Stop the drug and give vancomycin [TOM p943].)
+- Common oral superinfection? (Answer: Candidiasis [TOM p943].)
+- Which antibiotics leave mainly by the kidney? (Answer: Penicillins, cephalosporins, aminoglycosides and polymyxins [TOM p942].)
+
+
+---
+
+<a id='om_m37_penicillins'></a>
+## Penicillins
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Nucleus 6-APA: thiazolidine ring fused with a beta-lactam ring (TOM p943).
+- Commercial source: Penicillium chrysogenum (TOM p943).
+- Amoxicillin 250 to 500 mg three times daily; blood level twice that of ampicillin (TOM p944).
+- Allergy in 0.6 to 10 percent, Idsoe (TOM p944).
+- Do not mix with aminoglycosides (TOM p944).
+
+> [!TIP]
+> **Clinical Pearl:** Allergy to one penicillin is allergy to all, with a raised risk for cephalosporins (TOM p944).
+
+> [!NOTE]
+> **Layman's Intuition — Square Block in the Wall:**
+> The square ring slips into the bacterial wall in place of a brick, and the wall falls. An enzyme that breaks the square makes it useless.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Classify penicillins. Describe their action, dose, uses in dentistry and adverse reactions.
+* **Short Notes (5 Marks each):** (a) Amoxicillin; (b) Penicillinase-resistant penicillins; (c) Penicillin allergy; (d) Extended-spectrum penicillins.
+* **Brief Answers (2 Marks each):** (1) 6-APA; (2) Augmentin; (3) Penicillin V; (4) Dose of cloxacillin; (5) Rash of ampicillin.
+
+
+#### 2. Source and Structure
+
+### Chemistry *(TOM p943)*
+* First extracted in **1928** from ***Penicillium notatum***; a mutant of ***P. chrysogenum*** gives the highest yield and is used commercially.
+* Beta-lactam family: penicillin, cephalosporin, cephamycin, monobactams, carbapenems.
+* **Nucleus: 6-aminopenicillanic acid (6-APA)** = thiazolidine ring + beta-lactam ring; the beta-lactam ring is essential for activity.
+* The **acyl side chain** decides stability to gastric acid and to **penicillinase (beta-lactamase)**, and absorption.
+* Beta-lactamase producers: *Staphylococcus aureus, Pseudomonas, Enterobacter*.
+* First identified: benzyl penicillin (G). Phenoxyacetic acid added to the culture gives **phenoxymethyl penicillin (V)**. Penicillins are bactericidal.
+
+
+#### 3. Classification
+
+### Five Groups *(TOM p943)*
+
+| Group | Drugs |
+| :--- | :--- |
+| **Natural** | Penicillin G (benzyl), procaine penicillin G, benzathine penicillin |
+| **Semisynthetic, acid resistant** | Phenoxymethyl penicillin (V), phenoxyethyl penicillin (phenethicillin) |
+| **Semisynthetic, penicillinase resistant** | Acid labile: methicillin, nafcillin, cloxacillin, dicloxacillin. Acid resistant: flucloxacillin |
+| **Gram-positive and gram-negative** | Ampicillin, amoxicillin |
+| **Extended spectrum** | Carboxypenicillins: carbenicillin, ticarcillin. Ureidopenicillin: piperacillin. Amidinopenicillin: mecillinam |
+| **With beta-lactamase inhibitor** | Amoxicillin + clavulanic acid (**Augmentin**); ticarcillin + clavulanic acid (**Timentin**) |
+
+
+#### 4. Common Drugs
+
+### Three to Compare *(TOM p943-944)*
+
+| Point | Cloxacillin | Ampicillin | Amoxicillin |
+| :--- | :--- | :--- | :--- |
+| **Activity** | Penicillinase resistant; weaker than penicillin G, so combined with ampicillin or amoxicillin | Gram-positive and negative; better than benzyl penicillin on gram-negative, less on gram-positive cocci; destroyed by penicillinase | Broad; advantages over ampicillin |
+| **Absorption** | Food interferes; high level in kidney and liver; **90 to 95 percent** protein bound | Incomplete; food does not interfere; peak 2 hours oral, 1 hour IM | Food does not interfere; blood level **twice** that of ampicillin |
+| **Dose** | 0.5 to 1 g four times daily, then 250 mg four times daily, 1 hour before or 2 hours after meals; IM or slow IV 250 to 500 mg 4 to 6 hourly | **250 to 500 mg 6 hourly**; up to 1 g four times daily; high IM or IV dose in meningitis and bacterial endocarditis | **250 to 500 mg three times daily**; also IV, IM |
+| **Adverse** | | Maculopapular rash, not urticarial; diarrhea | Less rash and diarrhea |
+
+
+#### 5. Newer Penicillins
+
+### Points on Each *(TOM p944)*
+
+| Drug | Points |
+| :--- | :--- |
+| **Azlocillin** | Acyl ampicillin, more potent in vitro than carboxypenicillins; *Pseudomonas aeruginosa* and **enterococci** |
+| **Dicloxacillin** | Narrow; gram-positive, including beta-lactamase producers; capsules 250, 500 mg; vials 500, 1000 mg |
+| **Flucloxacillin** | Narrow; interchangeable with dicloxacillin; capsules 250, 500 mg, suspension 125 or 250 mg in 5 mL, vials 250, 500, 1000 mg; the book says it is no longer recommended against beta-lactamase producers |
+| **Mecillinam** | Binds **penicillin binding protein 2**; gram-negative only; urinary infection, typhoid, paratyphoid |
+| **Nafcillin** | Beta-lactamase resistant; staphylococci |
+| **Oxacillin** | Penicillinase resistant; oxacillin-resistant *S. aureus* is emerging |
+| **Piperacillin** | Ureidopenicillin, with tazobactam; *Pseudomonas*, anaerobes; **not oral**; IV every 6 or 8 hours |
+| **Ticarcillin** | Carboxypenicillin, with clavulanate; *Pseudomonas*; not oral; **3.5 g four times daily** |
+
+
+#### 6. Allergy and Interactions
+
+### Adverse Reactions *(TOM p944)*
+* Among the **least toxic** antibiotics; **hypersensitivity** is by far the commonest reaction: **0.6 to 10 percent (Idsoe)**.
+* Rash, urticaria, fever, bronchospasm, vasculitis, serum sickness, exfoliative dermatitis, anaphylaxis. Mild: head and neck rash, facial swelling. Severe: swollen, tender joints. IV gives the more severe reactions; anaphylaxis can kill.
+* Penicillin G in solution becomes **more allergenic** (breakdown products, polymers): use **freshly prepared** solutions.
+* Broad-spectrum drugs alter flora: superinfection, fungal infection, pseudomembranous colitis.
+
+### Interaction *(TOM p944)*
+Not with **aminoglycosides**: penicillin may inactivate them.
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **Clavulanic acid** guards the beta-lactam ring from the enzyme *(TOM p943)*.
+
+**Must-draw:** 6-APA nucleus: five-sided thiazolidine ring joined to the square beta-lactam ring, side chain at the left, arrow of beta-lactamase breaking the square. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Ampicillin versus Amoxicillin (TOM p943-944)
+
+| Point | Ampicillin | Amoxicillin |
+| --- | --- | --- |
+| Absorption | Incomplete | Twice the blood level |
+| Dose | 250 to 500 mg, 6 hourly | 250 to 500 mg, three times daily |
+| Rash and diarrhea | Common | Less |
+
+
+##### Penicillin G versus Penicillin V (TOM p943)
+
+| Point | G | V |
+| --- | --- | --- |
+| Name | Benzyl | Phenoxymethyl |
+| Origin | Natural | Semisynthetic |
+| Gastric acid | Unstable (implied) | Resistant |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** 6-APA nucleus: five-sided thiazolidine ring joined to the square beta-lactam ring, side chain at the left, arrow of beta-lactamase breaking the square.
+
+
+### High-Yield Viva Voce Pearls
+- Nucleus of penicillin? (Answer: 6-aminopenicillanic acid [TOM p943].)
+- Two rings of the nucleus? (Answer: Thiazolidine and beta-lactam [TOM p943].)
+- Which ring is essential for activity? (Answer: The beta-lactam ring [TOM p943].)
+- Mold used commercially? (Answer: Penicillium chrysogenum [TOM p943].)
+- What does the side chain decide? (Answer: Stability to gastric acid and penicillinase [TOM p943].)
+- Three natural penicillins? (Answer: Penicillin G, procaine penicillin and benzathine penicillin [TOM p943].)
+- Two acid-resistant penicillins? (Answer: Penicillin V and phenethicillin [TOM p943].)
+- What is Augmentin? (Answer: Amoxicillin with clavulanic acid [TOM p943].)
+- What is Timentin? (Answer: Ticarcillin with clavulanic acid [TOM p943].)
+- Dose of amoxicillin? (Answer: 250 to 500 mg three times daily [TOM p944].)
+- Dose of ampicillin? (Answer: 250 to 500 mg 6 hourly [TOM p943].)
+- Type of rash with ampicillin? (Answer: Maculopapular [TOM p943].)
+- Why is cloxacillin given with ampicillin? (Answer: To enhance synergism, as it is weak but penicillinase resistant [TOM p943].)
+- Frequency of penicillin allergy? (Answer: 0.6 to 10 percent [TOM p944].)
+- Why use fresh solutions of penicillin G? (Answer: It becomes more allergenic on standing [TOM p944].)
+- Penicillins against Pseudomonas? (Answer: Piperacillin, ticarcillin and azlocillin [TOM p944].)
+- Which penicillin binds PBP2? (Answer: Mecillinam [TOM p944].)
+- Which drugs should not be combined with penicillin? (Answer: Aminoglycosides [TOM p944].)
+
+
+---
+
+<a id='om_m37_cephalosporins'></a>
+## Cephalosporins
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- From Cephalosporium acremonium, Brotzu 1945; nucleus 7-ACA (TOM p944).
+- Bactericidal: block cell wall synthesis (TOM p944).
+- Later generations: less gram-positive, more gram-negative action (TOM p945).
+- Cefepime is fourth, ceftobiprole fifth generation (TOM p945).
+- Some newer ones react with alcohol (TOM p945).
+
+> [!TIP]
+> **Clinical Pearl:** Cephalexin for minor gram-positive infection, third generation for gram-negative bacilli (TOM p945).
+
+> [!NOTE]
+> **Layman's Intuition — Five Phone Models:**
+> Each new model does more of one thing and loses a little of the old.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p949, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) Cephalosporin (TB); (b) Generations of cephalosporins; (c) Adverse reactions of cephalosporins.
+* **Long Essay (15 Marks):** Classify cephalosporins and describe their activity, doses and adverse reactions.
+* **Brief Answers (2 Marks each):** (1) Source of cephalosporin; (2) First cephalosporin in practice; (3) Effect of probenecid; (4) Dose of cefadroxil; (5) Two fourth and fifth generation drugs.
+
+
+#### 2. Source and Action
+
+### Basics *(TOM p944)*
+* **Prof. G. Brotzu, 1945**, isolated the fungus ***Cephalosporium acremonium***.
+* Nucleus: **7-aminocephalosporanic acid**, close to 6-APA.
+* Wide range against gram-positive and gram-negative bacteria; **inhibit cell wall synthesis; bactericidal**.
+* Oral or IV (IM is painful). Eliminated mainly by the **kidney**; **probenecid** blocks tubular secretion and raises the plasma level.
+
+
+#### 3. Generations
+
+### Five Generations *(TOM p945)*
+
+| Generation | Activity | Examples |
+| :--- | :--- | :--- |
+| **First** | Penicillin-sensitive and resistant staphylococci, pneumococci, streptococci, common gram-negatives; **not anaerobes** | **Cephalothin** (first in practice), cephacetrile, cefazolin, cephaloglycin (first oral), cephalexin (more stable, better absorbed), cephatrizine (more gram-negative action) |
+| **Second** | Wide range of gram-negative bacilli, especially beta-lactamase producers; less on wound pathogens | Cefaclor, cefuroxime (generation not stated in the book) |
+| **Third** | Poor on gram-positive cocci; best on gram-negative bacilli | Ceftazidime, cefsulodin, **ceftriaxone (once a day)** |
+| **Fourth** | Resists some beta-lactamases; streptococci, methicillin-sensitive staphylococci; serious gram-negative infection including CNS | **Cefepime 2 g IV twice daily** |
+| **Fifth** | Severe infection | **Ceftobiprole** |
+
+
+#### 4. Doses
+
+### Individual Drugs *(TOM p945)*
+
+| Drug | Feature | Dose |
+| :--- | :--- | :--- |
+| **Cefazolin** | Higher, longer blood level; half-life 2 hours | 0.25 g 8 hourly (mild), 1 g 6 hourly (severe), IM or IV |
+| **Cephalexin** | Oral; gram-positive cocci, *E. coli*, *Klebsiella* | 0.25 to 1 g, 6 to 8 hourly; child 25 to 100 mg/kg/day |
+| **Cefadroxil** | Good tissue penetration, sustained action | 0.5 to 1 g twice daily |
+| **Cefaclor** | Oral; *H. influenzae*, *E. coli* | 125 to 250 mg daily (as printed) |
+| **Cefuroxime** | Ampicillin-resistant *H. influenzae*; good CSF level | 0.75 to 1.5 g IM 8 hourly |
+| **Cefixime** | Oral; enterobacteria | 200 to 400 mg twice daily |
+| **Ceftobiprole** | IV only; not licensed in children | 500 mg every 8 hours |
+
+
+#### 5. Adverse Reactions
+
+### Watch For *(TOM p944-945)*
+* **Allergy:** rash, fever, serum sickness, rarely anaphylaxis.
+* Eosinophilia, neutropenia, transient splenomegaly, raised SGOT.
+* **Disulfiram-like** effect with alcohol (some newer drugs).
+* Tables add: GI upset, raised SGPT, candidiasis; contraindicated in renal failure *(TOM p947)*; cephaloridine with ethacrynic acid or furosemide is nephrotoxic *(TOM p948)*.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Anaerobes:** the first generation is said not to be effective *(TOM p945)*, yet cephalexin is called good against five anaerobic groups *(TOM p941)*.
+
+**Must-draw:** Staircase of five generations with one drug on each step; gram-positive bar falling and gram-negative bar rising. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### First versus Third Generation (TOM p945)
+
+| Point | First | Third |
+| --- | --- | --- |
+| Gram-positive cocci | Good | Poor |
+| Gram-negative bacilli | Common ones | More active |
+| Example | Cephalexin | Ceftriaxone |
+
+
+##### Penicillin versus Cephalosporin (TOM p943-944)
+
+| Point | Penicillin | Cephalosporin |
+| --- | --- | --- |
+| Nucleus | 6-APA | 7-ACA |
+| Source | Penicillium | Cephalosporium acremonium |
+| Action | Cell wall | Cell wall |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Staircase of five generations with one drug on each step; gram-positive bar falling and gram-negative bar rising.
+
+
+### High-Yield Viva Voce Pearls
+- Who isolated the source fungus? (Answer: Prof. G. Brotzu in 1945 [TOM p944].)
+- Name the fungus? (Answer: Cephalosporium acremonium [TOM p944].)
+- Nucleus? (Answer: 7-aminocephalosporanic acid [TOM p944].)
+- Mechanism? (Answer: Inhibit bacterial cell wall synthesis [TOM p944].)
+- First cephalosporin in medical practice? (Answer: Cephalothin [TOM p945].)
+- First orally active one? (Answer: Cephaloglycin [TOM p945].)
+- Third generation drug given once a day? (Answer: Ceftriaxone [TOM p945].)
+- A fourth generation drug and its dose? (Answer: Cefepime, 2 g IV twice daily [TOM p945].)
+- A fifth generation drug? (Answer: Ceftobiprole [TOM p945].)
+- Dose of cephalexin? (Answer: 0.25 to 1 g every 6 to 8 hours [TOM p945].)
+- Dose of cefadroxil? (Answer: 0.5 to 1 g twice daily [TOM p945].)
+- Dose of cefixime? (Answer: 200 to 400 mg twice daily [TOM p945].)
+- Effect of probenecid? (Answer: Raises the plasma level by blocking tubular secretion [TOM p944].)
+- Effect with alcohol? (Answer: Disulfiram-like reaction with some newer drugs [TOM p945].)
+- Half-life of cefazolin? (Answer: 2 hours [TOM p945].)
+- Which route is painful? (Answer: Intramuscular [TOM p944].)
+
+
+---
+
+<a id='om_m37_membrane_agents'></a>
+## Agents Acting on the Cell Membrane: Polymyxins and Polyenes
+**Category:** Oral Medicine: Drugs | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Membrane damage is usually lethal, but not selective (TOM p945).
+- Polymyxins: antibacterial; polyenes: antifungal (TOM p945).
+- Polyenes bind sterols; the membrane leaks (TOM p945).
+- Reversible binding: static, potassium loss; irreversible: cidal (TOM p945).
+- Host cholesterol explains the toxicity (TOM p945).
+
+> [!TIP]
+> **Clinical Pearl:** Fungi have sterols, so do we: that is why amphotericin hurts the patient as well (TOM p945).
+
+> [!NOTE]
+> **Layman's Intuition — Punching Holes in a Bucket:**
+> The bucket empties. Our own cells are buckets of a similar make, so they leak too.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe antimicrobial agents that act on the cell membrane.
+* **Short Notes (5 Marks each):** (a) Polyenes; (b) Amphotericin B; (c) Toxic effects of systemic polyenes.
+* **Brief Answers (2 Marks each):** (1) Two classes of membrane agents; (2) Use of polymyxins; (3) Sterol binding; (4) Forms of amphotericin B; (5) Local use of nystatin.
+
+
+#### 2. Role of the Membrane
+
+### Why It Matters *(TOM p945)*
+The cytoplasmic membrane has selective permeability and controls entry and exit by specific transport. It serves DNA replication and cell wall synthesis. Damage is usually lethal, but these antibiotics lack selective toxicity and are **equally destructive to bacterial and mammalian cells**.
+
+
+#### 3. Two Classes
+
+### Polymyxins and Polyenes *(TOM p945)*
+
+| Class | Active against | Use |
+| :--- | :--- | :--- |
+| **Polymyxins** | Bacteria | Only gram-negative bacteria resistant to multiple antibiotics, because of host toxicity |
+| **Polyenes** | Yeasts and fungi; no antibacterial action except some *Mycoplasma* | Candidal infection |
+
+### Action of Polyenes *(TOM p945)*
+Bind to **sterols** of the plasma membrane, alter permeability, essential metabolites leak, the cell dies.
+
+| Binding | Effect |
+| :--- | :--- |
+| **Reversible** | Growth inhibited; **potassium lost** (fungistatic) |
+| **Irreversible**, at high concentration | Cell death (fungicidal) |
+
+
+#### 4. Toxicity and Use
+
+### Toxic Effects *(TOM p945)*
+Mammalian membranes contain **cholesterol**: headache, fever, chills, muscle and joint pain, nausea, vomiting, **nephrotoxicity, neurotoxicity, hepatotoxicity**, allergy.
+
+### Use *(TOM p945)*
+* Parenteral only in **serious** infection.
+* **Amphotericin B:** lotion, cream or ointment for skin candidiasis; **lozenges** for oral candidiasis.
+* **Nystatin:** paint or lozenges locally.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* Full antifungal drugs are in TOM Chapter 46 *(TOM p1000)*.
+
+**Must-draw:** Membrane of the fungus with sterol studs; polyene molecules form a pore and potassium ions leak out. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Polymyxins versus Polyenes (TOM p945)
+
+| Point | Polymyxins | Polyenes |
+| --- | --- | --- |
+| Target | Bacteria | Fungi |
+| Example | Polymyxin B, colistin | Amphotericin B, nystatin |
+
+
+##### Two Types of Sterol Binding (TOM p945)
+
+| Point | Fungistatic | Fungicidal |
+| --- | --- | --- |
+| Binding | Reversible | Irreversible |
+| Dose | Low | High |
+| Effect | Potassium loss | Cell death |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Membrane of the fungus with sterol studs; polyene molecules form a pore and potassium ions leak out.
+
+
+### High-Yield Viva Voce Pearls
+- Two classes acting on the membrane? (Answer: Polymyxins and polyenes [TOM p945].)
+- Why are they toxic? (Answer: They do not show selective toxicity [TOM p945].)
+- When are polymyxins used? (Answer: Gram-negative bacteria resistant to multiple antibiotics [TOM p945].)
+- What do polyenes bind? (Answer: Sterols of the plasma membrane [TOM p945].)
+- Result of binding? (Answer: Leakage of essential metabolites and cell death [TOM p945].)
+- Which ion is lost first? (Answer: Potassium [TOM p945].)
+- Is fungistatic binding reversible? (Answer: Yes [TOM p945].)
+- Why are human cells affected? (Answer: They contain cholesterol [TOM p945].)
+- Three organ toxicities? (Answer: Kidney, nerve and liver [TOM p945].)
+- Form of amphotericin B for oral candidiasis? (Answer: Lozenges [TOM p945].)
+- Local forms of nystatin? (Answer: Paint and lozenges [TOM p945].)
+- Do polyenes kill bacteria? (Answer: No, except some Mycoplasma [TOM p945].)
+
+
+---
+
+<a id='om_m37_nitroimidazoles'></a>
+## Metronidazole and Other Nitroimidazoles
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Active only against anaerobes and protozoa (TOM p945).
+- Reduced at the 5-nitro position; products damage DNA (TOM p945).
+- 80 percent absorbed; urine turns red-brown (TOM p946).
+- No alcohol during therapy and one day after (TOM p946).
+- 200 to 400 mg three times daily (TOM p946).
+
+> [!TIP]
+> **Clinical Pearl:** Metronidazole with amoxicillin is the pair for Aa-associated periodontitis (TOM p946).
+
+> [!NOTE]
+> **Layman's Intuition — Trap That Works Only in the Dark:**
+> Only cells living without oxygen spring the trap and are cut by it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the mechanism, uses in dentistry, dose, adverse effects and interactions of metronidazole.
+* **Short Notes (5 Marks each):** (a) Metronidazole; (b) Metronidazole and alcohol; (c) Nitroimidazoles in periodontitis.
+* **Brief Answers (2 Marks each):** (1) Five nitroimidazoles; (2) Color of urine; (3) Interaction with warfarin; (4) Two severe rare reactions; (5) Dose of tinidazole.
+
+
+#### 2. Drugs and Mechanism
+
+### Group *(TOM p945)*
+Metronidazole, nimorazole, tinidazole, secnidazole, ornidazole.
+
+### Mechanism *(TOM p945)*
+1. The drug enters an **anaerobic** organism.
+2. It is **reduced at the 5-nitro position**; aerobes lack this pathway.
+3. Short-lived cytotoxic intermediates react with **DNA**.
+4. The cell dies.
+
+The mechanism is called not clear; the older theory of a pathway found only in obligate anaerobes has been replaced by this one. Mammalian liver microsomes can also reduce the drug, which may explain **carcinogenicity in rodents**.
+
+
+#### 3. Uses and Kinetics
+
+### Use in Dentistry *(TOM p945-946)*
+* Obligate anaerobes of the mouth, bowel and female genital tract.
+* **Periodontitis:** high activity on gram-negative anaerobic bacilli.
+* With **amoxicillin or Augmentin**: juvenile and adult periodontitis, and ***A. actinomycetemcomitans*** associated disease.
+* Table 37.1: ulcerative gingivitis, periodontitis, **ANUG** *(TOM p947)*.
+
+### Kinetics *(TOM p946)*
+Rapid, almost complete (**80 percent**) absorption from the small bowel; food has no effect; metabolized in the **liver**; metabolites in urine give a **deep red-brown color**. Crosses the placenta and enters milk.
+
+
+#### 4. Dose and Safety
+
+### Dose *(TOM p946-947)*
+
+| Drug | Dose |
+| :--- | :--- |
+| **Metronidazole tablet** | **200 or 400 mg three times daily** |
+| **IV** | 500 mg three times daily |
+| **Suspension** | 200 mg per 5 mL |
+| **Tinidazole, secnidazole, ornidazole** | Longer half-life; **500 mg twice daily** for periodontal infection |
+
+### Adverse Reactions *(TOM p946)*
+* Common: nausea, anorexia, abdominal pain, **metallic taste**; glossitis *(TOM p947)*.
+* Rare, severe: **epileptic seizures, peripheral neuropathy**.
+* Tumors in animals, not in clinical practice; still **not in pregnancy or nursing**. Also avoided in neurological disease (printed neuralgic) and blood dyscrasias *(TOM p947)*.
+
+### Interactions *(TOM p946)*
+
+| With | Effect |
+| :--- | :--- |
+| **Alcohol** | **Antabuse-like** reaction from acetaldehyde: cramps, nausea, vomiting, headache, flushing. Avoid until at least **one day** after |
+| **Disulfiram within 2 weeks** | Toxic psychosis in alcoholics |
+| **Warfarin, coumarins** | Anticoagulant effect increased |
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **It misses *Streptococcus*** *(TOM p941)*; so it is not used alone in early cellulitis (inference).
+
+**Must-draw:** Anaerobic cell: drug enters, 5-nitro group is reduced, sparks break the DNA; beside it a crossed-out glass of alcohol. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Metronidazole versus Tinidazole (TOM p946)
+
+| Point | Metronidazole | Tinidazole |
+| --- | --- | --- |
+| Half-life | Shorter | Longer |
+| Dose | 200 to 400 mg three times daily | 500 mg twice daily |
+
+
+##### Metronidazole versus Ciprofloxacin (TOM p945-946)
+
+| Point | Metronidazole | Ciprofloxacin |
+| --- | --- | --- |
+| Anaerobes | Excellent | Most resistant |
+| Gram-negative aerobes | No action | Excellent |
+| Target | DNA, by reduced products | DNA gyrase |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Anaerobic cell: drug enters, 5-nitro group is reduced, sparks break the DNA; beside it a crossed-out glass of alcohol.
+
+
+### High-Yield Viva Voce Pearls
+- Name four nitroimidazoles? (Answer: Metronidazole, tinidazole, secnidazole and ornidazole [TOM p945].)
+- Which organisms does it act on? (Answer: Anaerobes and protozoa [TOM p945].)
+- Where is the drug reduced? (Answer: At the 5-nitro position [TOM p945].)
+- What do its products damage? (Answer: DNA [TOM p945].)
+- Oral absorption? (Answer: About 80 percent [TOM p946].)
+- Does food matter? (Answer: No [TOM p946].)
+- Color of the urine? (Answer: Deep red-brown [TOM p946].)
+- Tablet dose? (Answer: 200 to 400 mg three times daily [TOM p946].)
+- IV dose? (Answer: 500 mg three times daily [TOM p946].)
+- Dose of tinidazole in periodontal infection? (Answer: 500 mg twice daily [TOM p946].)
+- Cause of the alcohol reaction? (Answer: Accumulation of acetaldehyde [TOM p946].)
+- How long after therapy must alcohol be avoided? (Answer: At least one day [TOM p946].)
+- Effect on warfarin? (Answer: Potentiates it [TOM p946].)
+- Two rare severe reactions? (Answer: Epileptic seizures and peripheral neuropathy [TOM p946].)
+- Partner drugs in periodontitis? (Answer: Amoxicillin or Augmentin [TOM p946].)
+- Use in pregnancy? (Answer: Not given [TOM p946].)
+
+
+---
+
+<a id='om_m37_quinolones'></a>
+## Quinolones
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Synthetic, so not true antibiotics; prototype nalidixic acid, 1964 (TOM p946).
+- Block DNA gyrase (TOM p946).
+- Ciprofloxacin: first oral broad-spectrum drug good for Pseudomonas (TOM p946).
+- Most anaerobes are resistant (TOM p946).
+- Not in pregnancy, nursing or before puberty (TOM p946).
+
+> [!TIP]
+> **Clinical Pearl:** Not a routine dental drug: oral flora resist it and it is costly (TOM p946).
+
+> [!NOTE]
+> **Layman's Intuition — Rope That Cannot Be Coiled:**
+> A long rope must be coiled to fit in the box. Block the man who coils it and the box cannot be closed.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe quinolones: mechanism, uses, dose, adverse effects and interactions.
+* **Short Notes (5 Marks each):** (a) Ciprofloxacin; (b) Drug interactions of quinolones; (c) Why quinolones are not routine in dentistry.
+* **Brief Answers (2 Marks each):** (1) Prototype quinolone; (2) DNA gyrase; (3) Effect on theophylline; (4) Dose of ofloxacin; (5) Contraindications.
+
+
+#### 2. Drugs and Mechanism
+
+### Group *(TOM p946)*
+1,8-naphthyridine derivatives, **synthetic**. **Nalidixic acid (1964)** is the prototype. Second generation: ciprofloxacin (fluorinated carboxylic derivative), norfloxacin, ofloxacin, pefloxacin, amifloxacin, lomefloxacin, levofloxacin, gatifloxacin.
+
+### Mechanism *(TOM p946)*
+* **DNA gyrase** coils the long bacterial chromosome to fit the cell. Quinolones block it, so the DNA loses its spatial arrangement and cannot be transcribed.
+* Bactericidal only when RNA and protein synthesis continue: protein is made, DNA is not, and **cell division stops**.
+
+
+#### 3. Ciprofloxacin
+
+### Activity *(TOM p946)*
+* First **oral** broad-spectrum agent with good activity on ***Pseudomonas aeruginosa***.
+* Excellent on gram-negatives, including those resistant to third generation cephalosporins, broad penicillins and newer aminoglycosides; good on gram-positives; useful in mixed infection.
+* **Most anaerobes are resistant.**
+* No cross-reaction with most antibiotics; **additive** with beta-lactams, aminoglycosides, clindamycin, metronidazole.
+* Table 37.1 indications: osteomyelitis, ANUG, joint infection, recurrent periodontitis *(TOM p947)*.
+
+
+#### 4. Dose and Safety
+
+### Dose *(TOM p946)*
+
+| Drug | Oral | IV |
+| :--- | :--- | :--- |
+| **Ciprofloxacin** | **250 or 500 mg twice daily** | 200 or 400 mg twice daily over 30 to 60 minutes |
+| **Ofloxacin** | 200 to 400 mg once daily, morning | 200 to 400 mg once or twice daily |
+| **Lomefloxacin** | 400 mg once daily | 400 mg |
+| **Pefloxacin** | 400 mg twice daily | 400 mg twice daily over 1 hour |
+| **Sparfloxacin** | 200 to 400 mg once or twice daily | |
+
+### Adverse Reactions *(TOM p946-947)*
+Well tolerated. Rarely nausea, headache, vomiting, diarrhea, **photosensitivity**, rash; table adds arthritis and restlessness. Enters milk, may cross the placenta: **not in pregnancy or nursing except severe infection; not before puberty**; table adds the elderly.
+
+### Interactions *(TOM p946)*
+
+| With | Effect |
+| :--- | :--- |
+| **Theophylline, caffeine** | Their metabolism is blocked: toxicity |
+| **Antacids with Mg, Al, Ca; zinc multivitamins; iron** | Less ciprofloxacin absorbed |
+| **Warfarin, coumarins** | Effect increased |
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Resistance does develop**, so routine use is discouraged *(TOM p946)*.
+
+**Must-draw:** Long loop of DNA being coiled by gyrase; a quinolone blocks the enzyme and the loop lies open; side box of three interactions. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Nalidixic Acid versus Ciprofloxacin (TOM p946)
+
+| Point | Nalidixic acid | Ciprofloxacin |
+| --- | --- | --- |
+| Generation | Prototype, 1964 | Second, fluorinated |
+| Target | DNA gyrase | DNA gyrase |
+
+
+##### True Antibiotic versus Synthetic Antibacterial (TOM p938, p946)
+
+| Point | Antibiotic | Quinolone |
+| --- | --- | --- |
+| Made by | Microorganisms | Chemist |
+| Example | Penicillin | Ciprofloxacin |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Long loop of DNA being coiled by gyrase; a quinolone blocks the enzyme and the loop lies open; side box of three interactions.
+
+
+### High-Yield Viva Voce Pearls
+- Why are quinolones not true antibiotics? (Answer: They are synthetic [TOM p946].)
+- Prototype and year? (Answer: Nalidixic acid, 1964 [TOM p946].)
+- Target enzyme? (Answer: DNA gyrase [TOM p946].)
+- Function of the enzyme? (Answer: Coils the long chromosome to fit into the cell [TOM p946].)
+- Are they bactericidal? (Answer: Yes, if RNA and protein synthesis continue [TOM p946].)
+- Special organism covered by ciprofloxacin? (Answer: Pseudomonas aeruginosa [TOM p946].)
+- Anaerobes and ciprofloxacin? (Answer: Most are resistant [TOM p946].)
+- Oral dose of ciprofloxacin? (Answer: 250 or 500 mg twice daily [TOM p946].)
+- Oral dose of ofloxacin? (Answer: 200 to 400 mg once daily [TOM p946].)
+- Skin reaction to light? (Answer: Photosensitivity [TOM p946].)
+- Three patients who should not receive it? (Answer: Pregnant women, nursing mothers and prepubertal children [TOM p946].)
+- Effect on theophylline? (Answer: Its metabolism is inhibited, so toxicity [TOM p946].)
+- What lowers its absorption? (Answer: Antacids, zinc and iron [TOM p946].)
+- Effect on warfarin? (Answer: Enhanced [TOM p946].)
+- Two reasons against routine dental use? (Answer: Resistance of oral flora and cost [TOM p946].)
+
+
+---
+
+<a id='om_m37_local_therapy'></a>
+## Local Antimicrobial Therapy in Periodontitis
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Key pathogens: Aa, T. forsythia, P. gingivalis (TOM p946).
+- Local delivery spares the rest of the body (TOM p946).
+- Personal or professional; non-sustained or sustained (TOM p947).
+- Irrigants should kill within 5 minutes (TOM p947).
+- Serum protein may inactivate chlorhexidine in the pocket (TOM p947).
+
+> [!TIP]
+> **Clinical Pearl:** Substantivity is the difference: povidone-iodine washes away, tetracycline sticks to the root (TOM p947).
+
+> [!NOTE]
+> **Layman's Intuition — Watering One Pot:**
+> Rain wets the whole garden; a can waters only the pot that is dry.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p949, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) Local antimicrobial therapy in dentistry (TB); (b) Subgingival irrigation; (c) Key periodontal pathogens.
+* **Long Essay (15 Marks):** Discuss local antimicrobial therapy in periodontitis with its classification and agents.
+* **Brief Answers (2 Marks each):** (1) Substantivity; (2) Non-sustained delivery; (3) Agent that kills in 5 minutes; (4) Systemic versus local delivery; (5) Two agents potentiated by hydrogen peroxide.
+
+
+#### 2. Organisms
+
+### Periodontal Pathogens *(TOM p946)*
+
+| Evidence | Organisms |
+| :--- | :--- |
+| **Key** | *Actinobacillus actinomycetemcomitans* (Aa), *Tannerella forsythensis*, *Porphyromonas gingivalis* |
+| **Moderate** | *Prevotella intermedia, Campylobacter rectus, Peptostreptococcus micros, Fusobacterium nucleatum, Eubacterium nodatum, Streptococcus intermedius*, spirochetes |
+| **Recently associated** | Yeasts, staphylococci, enterococci, *Pseudomonas*, enteric rods, cytomegalovirus, Epstein-Barr virus type 1 |
+
+Clinical improvement correlates with how far the subgingival pathogens are reduced.
+
+
+#### 3. Systemic versus Local
+
+### Two Ways *(TOM p946-947)*
+* **Systemic:** absorbed from the bowel, reaches oral tissue, gingival crevicular fluid and saliva. Reaches **all** sites, but with adverse effects elsewhere.
+* **Local:** placed directly in the subgingival site; little effect elsewhere.
+
+### Classification of Local Delivery *(TOM p947)*
+
+| Applied by | Non-sustained | Sustained |
+| :--- | :--- | :--- |
+| **Patient at home** | Home oral irrigation | None developed to date |
+| **Professional** | Pocket irrigation | Controlled-release device |
+
+* Non-sustained: agents **without substantivity**, such as **povidone-iodine**.
+* Sustained: agents that bind the root (**aqueous tetracycline**) or **fibers, gels, films** in the pocket.
+
+
+#### 4. Agents
+
+### Kill Time *(TOM p947)*
+
+| Agent | Concentration | Time |
+| :--- | :--- | :--- |
+| **Iodine** | 0.25 to 0.5 percent | Within 5 minutes |
+| **Chlorhexidine** | 0.5 to 2 percent | Needs 5 minutes |
+| **Stannous fluoride** | 0.5 to 20 percent (as printed) | Needs 5 minutes |
+| **Metronidazole, amoxicillin** | | **60 minutes or more** |
+
+* Agents that kill **within 5 minutes** are preferred for irrigation.
+* **Hydrogen peroxide potentiates** povidone-iodine and bicarbonate.
+* **Chlorhexidine** may be inactivated by binding serum proteins, which are raised in crevicular fluid.
+
+### Other Topical Agents *(TOM p947)*
+1.64 percent stannous fluoride gel, 3 percent hydrogen peroxide, 1 percent chloramine-T, 1.25 percent amine fluoride gel, sodium bicarbonate tooth powder, povidone-iodine.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Chlorhexidine suspension in Table 37.1:** 0.2 percent w/v; burning, candidiasis, bad taste, staining *(TOM p947)*.
+
+**Must-draw:** Two pockets side by side: an irrigating needle washing the pocket, and a fiber left in the pocket releasing drug. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Systemic versus Local Therapy (TOM p946-947)
+
+| Point | Systemic | Local |
+| --- | --- | --- |
+| Reach | All periodontal sites | One site |
+| Side effects | Whole body | Minimal elsewhere |
+
+
+##### Non-sustained versus Sustained Delivery (TOM p947)
+
+| Point | Non-sustained | Sustained |
+| --- | --- | --- |
+| Substantivity | Absent | Present, or a device |
+| Example | Povidone-iodine irrigation | Tetracycline, fibers, gels |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two pockets side by side: an irrigating needle washing the pocket, and a fiber left in the pocket releasing drug.
+
+
+### High-Yield Viva Voce Pearls
+- Three key periodontal pathogens? (Answer: Aa, Tannerella forsythensis and Porphyromonas gingivalis [TOM p946].)
+- Two viruses associated with periodontitis? (Answer: Cytomegalovirus and Epstein-Barr virus [TOM p946].)
+- Advantage of systemic therapy? (Answer: Reaches all periodontal sites [TOM p946].)
+- Advantage of local therapy? (Answer: Little effect on non-oral sites [TOM p946].)
+- Two ways of applying local therapy? (Answer: Personal and professional [TOM p947].)
+- Example of non-sustained delivery? (Answer: Pocket irrigation with povidone-iodine [TOM p947].)
+- Drug substantive to root surfaces? (Answer: Aqueous tetracycline [TOM p947].)
+- Three forms placed in the pocket? (Answer: Fibers, gels and films [TOM p947].)
+- Sustained delivery for home use? (Answer: None developed to date [TOM p947].)
+- Ideal kill time for an irrigant? (Answer: Within 5 minutes [TOM p947].)
+- Contact time of metronidazole? (Answer: 60 minutes or more [TOM p947].)
+- Useful strength of iodine? (Answer: 0.25 to 0.5 percent [TOM p947].)
+- What potentiates povidone-iodine? (Answer: Hydrogen peroxide [TOM p947].)
+- Why may chlorhexidine fail in a pocket? (Answer: It binds serum proteins [TOM p947].)
+- Strength of stannous fluoride gel? (Answer: 1.64 percent [TOM p947].)
+
+
+---
+
+<a id='om_m37_dose_tables'></a>
+## Antibiotic Dosage, Toxicity and Special Patients
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Young: age x adult dose / (age + 12) (TOM p947).
+- Clarke: weight in kg x adult dose / 150, as printed (TOM p947).
+- Safe in pregnancy: penicillins, cephalosporins, erythromycin (TOM p947-948).
+- Never in children: chloramphenicol, tetracycline (TOM p948).
+- Tetracycline stains teeth; chloramphenicol stops the marrow (TOM p947-948).
+
+> [!TIP]
+> **Clinical Pearl:** Before writing a dose ask four things: age, pregnancy, liver, kidney (TOM p947-948).
+
+> [!NOTE]
+> **Layman's Intuition — Tailor's Tape:**
+> The same cloth is cut by age or by weight, never by guess.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Tabulate the antibiotics commonly used in dentistry with dose, indications, contraindications and adverse effects.
+* **Short Notes (5 Marks each):** (a) Antibiotics in pregnancy; (b) Toxic effects of antibiotics; (c) Calculation of the child's dose; (d) Unfavorable drug interactions.
+* **Brief Answers (2 Marks each):** (1) Young's formula; (2) Drugs avoided in liver disorders; (3) Antibiotics contraindicated in children; (4) Tetracycline and teeth; (5) Ampicillin and the contraceptive pill.
+
+
+#### 2. Summary Chart
+
+### Table 37.1 *(TOM p947)*
+
+| Drug | Form | Dose | Indications | Contraindications | Adverse effects |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Tetracycline** | Capsule, injection, ointment | 1 to 2 g daily in 4 doses | Juvenile, chronic and refractory periodontitis, desquamative gingivitis | Pregnancy, children below 8 | GI disturbance, tooth discoloration, enamel hypoplasia |
+| **Clindamycin** | Tablet, capsule, injection | 150 to 300 mg 6 hourly | Anaerobic streptococci, *Clostridium*, refractory periodontitis | Hypersensitivity, infancy | Urticaria, diarrhea, abdominal pain, jaundice, liver abnormality |
+| **Erythromycin** | Tablet | 250 to 500 mg 8 hourly | Refractory periodontitis | Hypersensitivity | Mild epigastric pain, diarrhea, allergy |
+| **Metronidazole** | Tablet, suspension, injection | 200 to 400 mg three times daily; 200 mg per 5 mL | Ulcerative gingivitis, periodontitis, ANUG | Neurological disease (printed neuralgic), blood dyscrasias, pregnancy | Anorexia, nausea, metallic taste, glossitis |
+| **Ciprofloxacin** | Tablet, injection | 250 to 500 mg 12 hourly | Osteomyelitis, ANUG, joint infection, recurrent periodontitis | Hypersensitivity, children, elderly | Diarrhea, vomiting, abdominal pain, arthritis, restlessness |
+| **Penicillin, amoxicillin, ampicillin** | Capsule, syrup | 250 mg to 1 g three times daily; 125 mg per mL (as printed) | Refractory periodontitis | Hypersensitivity, pregnancy (see below) | Rash, urticaria, GI upset, diarrhea |
+| **Cefotaxime, cefaclor, cefixime** | Capsule, injection, syrup | 2 to 6 g daily in 2 or 3 doses; 4 g then 2 g IV | Gram-negative anaerobes, osteomyelitis | Hypersensitivity, renal failure | GI upset, allergy, raised SGPT, candidiasis |
+| **Chlorhexidine** | Suspension | 0.2 percent w/v | Oral hygiene, bacterial infection | Allergy | Burning, candidiasis, bad taste, staining |
+
+
+#### 3. Children
+
+### Formulas *(TOM p947)*
+* **Young:** child's dose = **(age x adult dose) / (age + 12)**
+* **Clarke:** child's dose = **(body weight in kg x adult dose) / 150**. The book prints kg; the usual rule uses pounds with 150 (extra).
+
+### Table 37.2: Daily Dose *(TOM p948)*
+
+| Drug | mg/kg/day | Route and doses |
+| :--- | :--- | :--- |
+| Amoxicillin | 20 to 25 | Oral, 3 |
+| Ampicillin | 25 to 50 | Oral, IM, IV, 4 |
+| Cephalothin | 80 to 160 | Oral, IM, IV, 6 |
+| Cephalexin | 25 to 50 | Oral, 4 |
+| Chloramphenicol | 75 to 100 | IV, 4 |
+| Clindamycin | 10 to 20 | Oral, IM, IV, 3 to 4 |
+| Cloxacillin | 50 to 100 | Oral, number missing |
+| Dicloxacillin | 12.5 to 50 | Oral, 2 |
+| Doxycycline | 5.0 | Oral, 2 |
+| Erythromycin | 30 to 50 | Oral, 4 |
+| Gentamicin | 6.0 | IM, 3 |
+| Metronidazole | 30 to 40 | Oral |
+| Minocycline | 4.0 mg on day 1, then 4.0 | 2 |
+| Penicillin G | 100,000 U | IM, IV, 3 |
+| Penicillin V | 50 | Oral, 3 to 4 |
+| Streptomycin | 20 to 40 | IM, 3 |
+| Tobramycin | 3 to 5 | IM, 3 |
+| Vancomycin | 50 | IV, 4 |
+
+**Contraindicated in children:** chloramphenicol, tetracycline *(TOM p948)*. The same page still lists a child dose for chloramphenicol, doxycycline and minocycline.
+
+
+#### 4. Pregnancy and Liver
+
+### Safe in Pregnancy *(TOM p947-948)*
+Penicillins, cephalosporins, erythromycin. (Table 37.1 on the same page lists pregnancy as a contraindication to penicillin; the two disagree.)
+
+### Avoid in Liver Disorders *(TOM p947)*
+Erythromycin estolate, tetracycline, ampicillin, chloramphenicol, metronidazole, clindamycin.
+
+
+#### 5. Toxicity and Interactions
+
+### Table 37.3 *(TOM p948)*
+
+| System | Drug and effect |
+| :--- | :--- |
+| **Blood** | Chloramphenicol: aplastic anemia, leukopenia. Carbenicillin, ticarcillin: less platelet aggregation |
+| **Nervous system** | Tobramycin: deafness. Gentamicin, vancomycin: vertigo. Penicillin, cephalosporin: myoclonic seizures |
+| **Gastrointestinal** | Tetracycline, erythromycin: hepatitis. Clindamycin: diarrhea, pseudomembranous colitis |
+| **Kidney (tubular necrosis)** | Penicillin, amphotericin B, cephaloridine, aminoglycosides |
+
+### Table 37.4 *(TOM p948)*
+
+| Antibiotic | With | Effect |
+| :--- | :--- | :--- |
+| Aminoglycoside | Ethacrynic acid | More ototoxicity |
+| Cephaloridine | Ethacrynic acid, furosemide | Nephrotoxicity |
+| Tetracycline | Coumarin | More anticoagulation |
+| Tetracycline | Antacids | Absorption blocked |
+| Bactericidal drug | Bacteriostatic drug | Less effective |
+| Ampicillin | Estrogen-containing pill | Pill less effective |
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Worked example (extra):** age 6, adult dose 500 mg: 6 x 500 / 18 = about 167 mg by Young's formula.
+
+**Must-draw:** Four patient cards: child, pregnant woman, liver, kidney, each with the drugs to avoid; both dose formulas written below. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Young's versus Clarke's Formula (TOM p947)
+
+| Point | Young | Clarke |
+| --- | --- | --- |
+| Uses | Age | Body weight |
+| Divide by | Age + 12 | 150 |
+
+
+##### Safe versus Avoided (TOM p947-948)
+
+| Patient | Safe | Avoid |
+| --- | --- | --- |
+| Pregnancy | Penicillin, cephalosporin, erythromycin | Tetracycline, metronidazole |
+| Child | Penicillins | Chloramphenicol, tetracycline |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four patient cards: child, pregnant woman, liver, kidney, each with the drugs to avoid; both dose formulas written below.
+
+
+### High-Yield Viva Voce Pearls
+- Young's formula? (Answer: Age x adult dose divided by age + 12 [TOM p947].)
+- Clarke's formula? (Answer: Body weight x adult dose divided by 150 [TOM p947].)
+- Safe antibiotics in pregnancy? (Answer: Penicillins, cephalosporins and erythromycin [TOM p947-948].)
+- Two antibiotics contraindicated in children? (Answer: Chloramphenicol and tetracycline [TOM p948].)
+- Below what age is tetracycline avoided? (Answer: 8 years [TOM p947].)
+- Dental effects of tetracycline? (Answer: Discoloration and enamel hypoplasia [TOM p947].)
+- Adult dose of clindamycin? (Answer: 150 to 300 mg 6 hourly [TOM p947].)
+- Adult dose of erythromycin? (Answer: 250 to 500 mg 8 hourly [TOM p947].)
+- Child dose of amoxicillin? (Answer: 20 to 25 mg/kg/day in 3 doses [TOM p948].)
+- Blood effect of chloramphenicol? (Answer: Aplastic anemia and leukopenia [TOM p948].)
+- Antibiotic causing deafness? (Answer: Tobramycin [TOM p948].)
+- Two antibiotics causing vertigo? (Answer: Gentamicin and vancomycin [TOM p948].)
+- Antibiotics causing tubular necrosis? (Answer: Penicillin, amphotericin B, cephaloridine and aminoglycosides [TOM p948].)
+- Ampicillin and birth control pills? (Answer: The pill becomes less effective [TOM p948].)
+- Cidal with static drug? (Answer: Decreased effectiveness [TOM p948].)
+- Four drugs avoided in liver disorders? (Answer: Erythromycin estolate, tetracycline, metronidazole and clindamycin [TOM p947].)
+
+
+---
+
 <a id='rad_r01_discovery_and_pioneers'></a>
 ## Discovery of X-rays and the Pioneers of Dental Radiology
 **Category:** Radiology: Physics and Biology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
@@ -120473,6 +122051,25 @@ The radiologist should be **closely involved** in office implant imaging, and th
 | **Bone quality** | Lekholm and Zarb types 1-4; Klemetti C1-C3 | QCT modality of choice, DXA gold standard (DMR p933-934) |
 | **Failing implant** | Halo along the entire length | One side: wrong angulation; crest: plaque or loading (DMR p939) |
 | **Dose** | Panoramic 6.7 microsievert, 0.21 per million; full mouth 0.5 per million | Sites raise tomography dose, arches raise CT dose (DMR p940) |
+
+
+#### TOM Chapter 37: Antibiotics
+
+| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Antibiotic** | Waksman and Woodruff 1942: inhibits or kills at high dilution | Penicillin: Fleming 1929 (TOM p938) |
+| **Mechanism** | Wall, membrane, ribosome, nucleic acid, antimetabolite | Wall: penicillin, cephalosporin, vancomycin (TOM p939) |
+| **Oral dose timing** | 1 hour before or 2 hours after food | Tetracycline: no milk, antacid, iron (TOM p939-940) |
+| **Odontogenic flora** | Mixed 70 percent, anaerobic 25 percent | Cellulitis aerobic, abscess anaerobic (TOM p940) |
+| **Level and interval** | 3 to 4 x MIC; every 4 half-lives | Prophylaxis 4 x MIC, stop within 4 hours (TOM p940-941) |
+| **AHA 2002** | Amoxicillin 2 g, 1 hour before; child 50 mg/kg | Allergy: clindamycin 600 mg; ampicillin 2 g IV or IM half an hour before (TOM p947) |
+| **Colitis** | Clostridium difficile; clindamycin, ampicillin, cephalosporin | Vancomycin (TOM p943) |
+| **Penicillin** | 6-APA; allergy 0.6 to 10 percent | Amoxicillin 250 to 500 mg three times daily (TOM p943-944) |
+| **Cephalosporin** | 7-ACA, Brotzu 1945 | Cefepime fourth, ceftobiprole fifth (TOM p944-945) |
+| **Metronidazole** | 200 to 400 mg three times daily; anaerobes | No alcohol; red-brown urine (TOM p945-946) |
+| **Ciprofloxacin** | 250 to 500 mg twice daily; DNA gyrase | Not in pregnancy or before puberty (TOM p946) |
+| **Child dose** | Young: age x dose / (age + 12) | Clarke: weight x dose / 150 (TOM p947) |
+| **Special patients** | Pregnancy: penicillin, cephalosporin, erythromycin | Child: no chloramphenicol, no tetracycline (TOM p947-948) |
 
 
 ### High-Yield Viva Voce Pearls

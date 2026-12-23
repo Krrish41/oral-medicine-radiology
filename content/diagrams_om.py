@@ -14463,3 +14463,166 @@ LAYMAN_ANALOGIES.update({"om_m07_" + k: {"title": t, "analogy": a} for k, t, a i
 )})
 
 FLASHCARDS.update(_cards25(_chapters_of("om_developmental_defects")))
+
+
+# ---- BEGIN TOM Chapter 37
+# ---------------------------------------------------------------- TOM Chapter 37 (antibiotics)
+
+def _caps37(x, y, a="#ef4444", b="#f8fafc", r=0, s=1.0):
+    """Capsule, two halves."""
+    return f'<g transform="translate({x} {y}) rotate({r}) scale({s})"><path d="M0 -11 H-22 A11 11 0 0 0 -22 11 H0 Z" fill="{a}"/><path d="M0 -11 H22 A11 11 0 0 1 22 11 H0 Z" fill="{b}"/><rect x="-33" y="-11" width="66" height="22" rx="11" fill="none" stroke="#94a3b8" stroke-width="1.5"/></g>'
+
+
+def _bac37(x, y, w=120, h=56, over="", wall="#fbbf24"):
+    """Bacterial cell: wall, membrane, DNA loop, ribosomes."""
+    return (f'<rect x="{x - w / 2}" y="{y - h / 2}" width="{w}" height="{h}" rx="{h / 2}" fill="#1e3a5f" stroke="{wall}" stroke-width="5"/><rect x="{x - w / 2 + 6}" y="{y - h / 2 + 6}" width="{w - 12}" height="{h - 12}" rx="{h / 2 - 6}" fill="none" stroke="#38bdf8" stroke-width="2"/>'
+            + _path(f"M{x - 26} {y} q8 -14 16 0 t16 0 t16 0", "#f472b6", 2.5) + _dots([(x - 34, y + 9), (x + 34, y - 9), (x + 6, y + 13), (x - 12, y - 13)], 3, "#a7f3d0") + over)
+
+
+def _cocci37(x, y, n=5, col="#a78bfa"):
+    return "".join(f'<circle cx="{x - (n - 1) * 6 + 12 * i}" cy="{y + (3 if i % 2 else -3)}" r="6.5" fill="{col}" stroke="#ede9fe"/>' for i in range(n))
+
+
+def _rods37(x, y, col="#fb7185"):
+    return "".join(f'<rect x="{x + a}" y="{y + b}" width="28" height="9" rx="4.5" fill="{col}" stroke="#ffe4e6" transform="rotate({r} {x + a + 14} {y + b + 4})"/>' for a, b, r in ((-46, -12, 20), (-8, 8, -30), (18, -16, 50), (-34, 18, -10)))
+
+
+def _kv37(x, y, rows, w=190, gap=24, size=11):
+    """Two-column list: (left, right, colour)."""
+    y0 = y - gap * (len(rows) - 1) / 2
+    return "".join(_t(x - w / 2, y0 + gap * i, a, c, size, "start", "700") + _t(x + w / 2, y0 + gap * i, b, _WHT, size, "end") for i, (a, b, c) in enumerate(rows))
+
+
+def _svg_m37_classification():
+    p = _open14(470, "WHERE ANTIBIOTICS ACT (TOM p939)")
+    p.append(_bac37(450, 240, 330, 150))
+    for x, y, x2, y2, h, d, c in ((140, 90, 300, 190, "1. CELL WALL", "Penicillin, cephalosporin, vancomycin, bacitracin", "#fbbf24"), (140, 350, 312, 276, "2. MEMBRANE", "Polymyxin, amphotericin B, nystatin", "#38bdf8"), (760, 90, 480, 226, "3. NUCLEIC ACID", "Quinolone, metronidazole, rifampin", "#f472b6"), (760, 350, 490, 256, "4. RIBOSOME", "Aminoglycoside, tetracycline, chloramphenicol, macrolide", "#a7f3d0")):
+        p.append(f'<rect x="{x - 116}" y="{y - 26}" width="232" height="74" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(x, y - 4, h, c, 12, weight="700") + _wrap(x, y + 16, [d], 38, 10.5, 15) + _arr(x + (118 if x < 450 else -118), y + 10, x2, y2, c))
+    p.append(_box(300, 366, 300, 40, "5. FOLATE PATHWAY: sulfonamide, trimethoprim", "#fb923c", 11) + _arr(450, 364, 450, 318, "#fb923c"))
+    p.append(_t(450, 440, "Cidal: penicillin, cephalosporin, aminoglycoside.   Static: tetracycline, erythromycin, sulfonamide", _WHT, 12))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m37_prophylaxis():
+    p = _open14(420, "PROPHYLAXIS ON A TIME LINE (TOM p940, p947)")
+    p.append(_line(70, 300, 850, 300, "#e2e8f0") + _line(70, 300, 70, 80, "#e2e8f0") + _t(30, 74, "tissue level", _WHT, 11, "start"))
+    p.append(_line(70, 160, 850, 160, _YEL, True) + _t(846, 152, "4 x MIC", _YEL, 12, "end") + _line(70, 265, 850, 265, _RED, True) + _t(846, 258, "MIC", _RED, 12, "end"))
+    p.append(_path("M150 300 Q250 296 330 130 Q400 84 480 120 Q600 170 700 296", "#34d399", 4))
+    for x, a, b, c in ((150, "-1 hour", "ORAL amoxicillin 2 g", "#34d399"), (270, "-1/2 hour", "IV, IM ampicillin 2 g", "#38bdf8"), (410, "0", "INCISION", _RED), (560, "end", "contamination ends", _WHT), (720, "+4 hours", "STOP by now", _YEL)):
+        p.append(_line(x, 292, x, 310, c) + _t(x, 328, a, c, 12, weight="700") + _t(x, 346, b, c, 10.5))
+    p.append(_t(450, 384, "Child 50 mg/kg.   Penicillin allergy: clindamycin 600 mg, clarithromycin or azithromycin 500 mg", _WHT, 12))
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m37_choosing():
+    return _m12("FLORA CHANGES AS OXYGEN FALLS (TOM p940-941)", [
+        ("1. CELLULITIS", lambda x, y: _oval(x, y, 92, 50, "#7f1d1d", "#fca5a5") + _cocci37(x - 20, y - 14) + _cocci37(x + 20, y + 16), [("Aerobic Streptococcus", _YEL), ("Aim: penicillin", _GRN)]),
+        ("2. SPREADING", lambda x, y: _oval(x, y, 92, 50, "#5b1a2e", "#fca5a5") + _cocci37(x - 26, y - 18, 4) + _rods37(x + 16, y + 10), [("Mixed flora, 70 percent", _YEL), ("Aim: cover both", _GRN)]),
+        ("3. CHRONIC ABSCESS", lambda x, y: _oval(x, y, 78, 48, "#713f12", "#fde68a", 5) + _rods37(x, y), [("Anaerobes only", _YEL), ("Aim: drain, metronidazole", _GRN)])],
+        [("Narrow spectrum", _WHT), ("Least toxic", _WHT), ("Bactericidal", _WHT), ("Proven record", _WHT), ("Cost", _WHT)], [("Culture: weak host, no response in 3 days, recurrent or postoperative infection, osteomyelitis, actinomycosis", _YEL)], cap=48, art=120)
+
+
+def _svg_m37_administration():
+    p = _open14(420, "PLASMA LEVEL AND DOSAGE INTERVAL (TOM p941)")
+    p.append('<rect x="80" y="70" width="780" height="50" fill="#7f1d1d" opacity="0.55"/><rect x="80" y="120" width="780" height="60" fill="#14532d" opacity="0.7"/>')
+    p.append(_t(850, 100, "TOXIC: no extra benefit", _RED, 12, "end", "700") + _t(850, 140, "THERAPEUTIC: 3 to 4 x MIC", _GRN, 12, "end", "700") + _line(80, 250, 860, 250, _YEL, True) + _t(850, 243, "MIC", _YEL, 12, "end") + _line(80, 310, 860, 310, "#e2e8f0") + _line(80, 310, 80, 60, "#e2e8f0"))
+    d = "M80 310 "
+    for i in range(4):
+        x = 80 + 170 * i
+        d += f"Q{x + 24} 120 {x + 46} 126 Q{x + 90} 170 {x + 170} 236 "
+        p.append(_caps37(x + 4, 330, r=0, s=0.6) + (_t(x + 88, 334, "4 half-lives", "#93c5fd", 11)))
+    p.append(_path(d, "#38bdf8", 4))
+    p.append(_t(450, 366, "Below the MIC the infection is masked, not killed.   95 percent of the drug is gone at 5 half-lives", _WHT, 12) + _t(450, 392, "Renal disease: longer interval.   Pus, dead tissue, foreign body: surgery", _YEL, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m37_penicillins():
+    def nuc(x, y):
+        r = f'<rect x="{x - 34}" y="{y - 22}" width="44" height="44" fill="#7f1d1d" stroke="{_RED}" stroke-width="3"/>' + _path(f"M{x + 10} {y - 22} L{x + 52} {y - 32} L{x + 76} {y} L{x + 52} {y + 32} L{x + 10} {y + 22} Z", "#93c5fd", 3, "#1e3a5f")
+        return r + _line(x - 34, y - 22, x - 76, y - 40, _GRN) + _t(x - 84, y - 48, "side chain", _GRN, 11) + _t(x - 12, y + 4, "B", _RED, 14, weight="700") + _t(x + 42, y + 5, "A", "#93c5fd", 14, weight="700") + _path(f"M{x - 60} {y + 46} L{x - 40} {y + 18} L{x - 46} {y + 34} L{x - 22} {y + 6}", _YEL, 3) + _t(x - 30, y + 60, "beta-lactamase breaks B", _YEL, 11)
+    return _m12("PENICILLIN: NUCLEUS AND FAMILY (TOM p943-944)", [("6-APA", nuc, [("A thiazolidine, B beta-lactam ring", _WHT)]),
+        ("FAMILY", lambda x, y: _kv37(x, y, [("Natural", "G, procaine, benzathine", _YEL), ("Acid resistant", "V, phenethicillin", _GRN), ("Enzyme resistant", "cloxacillin, methicillin", _RED), ("Both Gram types", "ampicillin, amoxicillin", "#93c5fd"), ("Extended", "piperacillin, ticarcillin", "#c4b5fd"), ("+ clavulanic acid", "Augmentin, Timentin", "#fdba74")], 340), [])],
+        [("Amoxicillin 250 to 500 mg x 3", _GRN), ("Allergy 0.6 to 10 percent", _RED), ("Not with aminoglycosides", _YEL)], [("Allergy to one is allergy to all; the risk with cephalosporins is raised", _WHT)], cap=26, art=170)
+
+
+def _svg_m37_cephalosporins():
+    p = _open14(440, "FIVE GENERATIONS OF CEPHALOSPORINS (TOM p945)")
+    for i, (n, d, gp, gn) in enumerate((("FIRST", "Cephalexin, cefazolin, cephalothin", 90, 35), ("SECOND", "Beta-lactamase producers", 60, 60), ("THIRD", "Ceftriaxone, ceftazidime", 25, 90), ("FOURTH", "Cefepime 2 g IV x 2", 60, 95), ("FIFTH", "Ceftobiprole 500 mg IV 8 hourly", None, None))):
+        x, h = 40 + 166 * i, 60 + 26 * i
+        p.append(f'<rect x="{x}" y="{330 - h}" width="156" height="{h}" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5"/>' + _t(x + 78, 354, n, _YEL, 12, weight="700") + _wrap(x + 78, 352 - h, [d], 24, 10.5, 14))
+        if gp:
+            p.append(f'<rect x="{x + 42}" y="{320 - h - gp}" width="26" height="{gp}" fill="#a78bfa"/><rect x="{x + 86}" y="{320 - h - gn}" width="26" height="{gn}" fill="#fb7185"/>')
+        else:
+            p.append(_t(x + 78, 300 - h, "severe", _RED, 11) + _t(x + 78, 314 - h, "infection", _RED, 11))
+    p.append('<rect x="60" y="372" width="14" height="14" fill="#a78bfa"/><rect x="260" y="372" width="14" height="14" fill="#fb7185"/>' + _t(82, 384, "gram-positive action", _WHT, 11, "start") + _t(282, 384, "gram-negative action", _WHT, 11, "start") + _t(840, 384, "Bars are schematic", "#94a3b8", 11, "end") + _t(450, 416, "Nucleus 7-ACA.   Brotzu 1945.   Inhibit cell wall synthesis.   Leave by the kidney; probenecid raises the level", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m37_membrane_agents():
+    def mem(x, y, pore=False):
+        r = ""
+        for i in range(-6, 7):
+            if pore and abs(i) < 1:
+                continue
+            r += _dots([(x + 19 * i, y - 16), (x + 19 * i, y + 16)], 6, "#38bdf8") + _line(x + 19 * i, y - 10, x + 19 * i, y + 10, "#7dd3fc") + (f'<rect x="{x + 19 * i + 6}" y="{y - 12}" width="7" height="12" fill="#fbbf24"/>' if i % 2 and not (pore and i == -1) else "")
+        if pore:
+            r += f'<rect x="{x - 15}" y="{y - 22}" width="8" height="44" rx="3" fill="#f472b6"/><rect x="{x + 7}" y="{y - 22}" width="8" height="44" rx="3" fill="#f472b6"/>' + _arr(x, y + 44, x, y - 40, _RED) + _t(x + 22, y - 38, "K+ leaks out", _RED, 12, "start")
+        return r
+    return _m12("POLYENES PUNCH THE FUNGAL MEMBRANE (TOM p945)", [("NORMAL MEMBRANE", lambda x, y: mem(x, y), [("Yellow: sterols", _YEL)]), ("WITH POLYENE", lambda x, y: mem(x, y, True), [("Pink: amphotericin B or nystatin bound to sterols", "#f9a8d4")])],
+        [("Reversible: fungistatic", _GRN), ("Irreversible: fungicidal", _RED), ("Polymyxins: gram-negative", _YEL)], [("Host membranes hold cholesterol: fever, chills, kidney, nerve and liver damage", _RED)], cap=26, art=120)
+
+
+def _svg_m37_nitroimidazoles():
+    glass = lambda x, y: _path(f"M{x - 26} {y - 38} H{x + 26} L{x + 6} {y} V{y + 32} H{x + 22} M{x - 6} {y} L{x - 26} {y - 38} M{x - 6} {y} V{y + 32} H{x - 22}", "#e2e8f0", 3) + _path(f"M{x - 20} {y - 26} H{x + 20} L{x + 4} {y - 4} H{x - 4} Z", "none", 0, "#b45309") + _path(f"M{x - 44} {y - 44} L{x + 44} {y + 40}", "#ef4444", 6)
+    return _m12("METRONIDAZOLE (TOM p945-946)", [("1. ENTERS", lambda x, y: _bac37(x, y) + _caps37(x - 66, y - 48, r=35, s=0.7) + _arr(x - 48, y - 36, x - 30, y - 18), [("Anaerobe or protozoon", _WHT)]),
+        ("2. REDUCED", lambda x, y: _bac37(x, y) + _t(x, y - 44, "5-nitro group reduced", _YEL, 12), [("Aerobes lack this step", _WHT)]),
+        ("3. DNA BREAKS", lambda x, y: _bac37(x, y, over=_path(f"M{x - 6} {y - 22} L{x + 6} {y - 4} L{x - 4} {y + 2} L{x + 8} {y + 22}", _YEL, 4)), [("Cytotoxic products", _RED)]),
+        ("NO ALCOHOL", glass, [("Antabuse-like reaction", _RED)])],
+        [("200 to 400 mg x 3", _GRN), ("Red-brown urine", _YEL), ("Metallic taste", _WHT), ("More warfarin effect", _RED)], [("With amoxicillin or Augmentin for Aa-associated periodontitis.   Not in pregnancy", _WHT)], cap=30, art=120)
+
+
+def _svg_m37_quinolones():
+    coil = lambda x, y: _path(f"M{x - 60} {y} " + "".join("q10 -34 20 0 t0 0 q-6 22 4 0 " for _ in range(5)), "#f472b6", 4) + _oval(x - 2, y + 26, 28, 13, "#14532d", "#34d399", 2) + _t(x - 2, y + 30, "gyrase", _GRN, 11)
+    opn = lambda x, y: _path(f"M{x - 88} {y - 20} Q{x - 40} {y - 60} {x} {y - 20} T{x + 88} {y - 20}", "#f472b6", 4) + _oval(x, y + 26, 28, 13, "#3f3f46", "#a1a1aa", 2) + _t(x, y + 30, "gyrase", "#d4d4d8", 11) + _path(f"M{x - 26} {y + 10} L{x + 26} {y + 42} M{x + 26} {y + 10} L{x - 26} {y + 42}", "#ef4444", 4)
+    return _m12("QUINOLONES BLOCK DNA GYRASE (TOM p946)", [("NORMAL", coil, [("DNA coiled to fit the cell", _GRN)]), ("WITH CIPROFLOXACIN", opn, [("DNA lies open; no division", _RED)]),
+        ("INTERACTIONS", lambda x, y: _kv37(x, y, [("Theophylline", "toxicity", _RED), ("Caffeine", "toxicity", _RED), ("Antacid, zinc, iron", "less absorbed", _YEL), ("Warfarin", "more effect", _RED)], 236, 28), [])],
+        [("250 to 500 mg x 2", _GRN), ("Pseudomonas: yes", _GRN), ("Anaerobes: mostly no", _RED), ("Photosensitivity", _YEL)], [("Not in pregnancy, nursing or before puberty.   Nalidixic acid 1964 is the prototype", _WHT)], cap=28, art=130)
+
+
+def _svg_m37_local_therapy():
+    def pk(x, y, kind):
+        r = _tooth(x - 20, y - 22, 86, s=1.7) + _path(f"M{x + 22} {y - 26} Q{x + 40} {y - 34} {x + 66} {y - 20} V{y + 70} H{x + 4} L{x + 12} {y + 30} Z", "#fda4af", 2, "#be5a70")
+        if kind:
+            return r + _path(f"M{x + 78} {y - 66} L{x + 30} {y - 40} L{x + 10} {y + 6}", "#cbd5e1", 4) + _dots([(x + 6, y + 14), (x + 12, y + 20), (x + 4, y + 24)], 3, "#38bdf8") + _t(x + 66, y - 74, "syringe", _WHT, 11)
+        return r + _path(f"M{x + 14} {y - 24} q-8 10 -2 18 q8 10 -2 18 q-6 8 0 16", _YEL, 5) + "".join(_arr(x + 14, y + a, x + 34, y + a, "#fde68a", 1.5) for a in (-8, 8, 24))
+    return _m12("LOCAL ANTIMICROBIAL DELIVERY (TOM p947)", [("NON-SUSTAINED", lambda x, y: pk(x, y, True), [("Irrigation: povidone-iodine", _WHT), ("Washes away, no substantivity", _RED)]), ("SUSTAINED", lambda x, y: pk(x, y, False), [("Fiber, gel, film, aqueous tetracycline", _WHT), ("Slow release at the root", _GRN)]),
+        ("KILL TIME", lambda x, y: _kv37(x, y, [("Iodine 0.25-0.5 %", "within 5 min", _GRN), ("Chlorhexidine", "5 min", _YEL), ("Stannous fluoride", "5 min", _YEL), ("Metronidazole", "60 min", _RED), ("Amoxicillin", "60 min", _RED)], 236, 27), [("Ideal irrigant: under 5 minutes", _YEL)])],
+        [("Aa", _RED), ("T. forsythensis", _RED), ("P. gingivalis", _RED), ("Peroxide boosts iodine", _GRN)], [("Serum protein in the pocket binds chlorhexidine", _WHT)], cap=50, art=160)
+
+
+def _svg_m37_dose_tables():
+    ch = lambda x, y: _person(x, y + 14, 0.75, "#1d4ed8")
+    pr = lambda x, y: _person(x, y, 1.0, "#9d174d") + _oval(x + 10, y - 2, 16, 19, "#9d174d", "#f9a8d4", 2)
+    return _m12("FOUR PATIENTS, FOUR WARNINGS (TOM p947-948)", [("CHILD", ch, [("No tetracycline", _RED), ("No chloramphenicol", _RED)]), ("PREGNANCY", pr, [("Safe: penicillin, cephalosporin, erythromycin", _GRN)]),
+        ("LIVER", lambda x, y: _liver35(x, y, 1.0), [("Avoid erythromycin estolate, tetracycline, ampicillin, clindamycin, metronidazole, chloramphenicol", _RED)]), ("KIDNEY", lambda x, y: _kid30(x, y, 1.2), [("Longer interval; aminoglycosides, amphotericin B: tubular necrosis", _RED)])],
+        [("Young: age x adult dose / (age + 12)", _YEL), ("Clarke: weight x adult dose / 150", _YEL)], [("Tobramycin: deafness.   Gentamicin, vancomycin: vertigo.   Chloramphenicol: aplastic anemia.   Clindamycin: colitis", _WHT)], cap=66, art=140)
+
+
+REGISTRY.update({"om_m37_" + k: v for k, v in {"classification": _svg_m37_classification, "prophylaxis": _svg_m37_prophylaxis, "choosing": _svg_m37_choosing, "administration": _svg_m37_administration, "penicillins": _svg_m37_penicillins, "cephalosporins": _svg_m37_cephalosporins, "membrane_agents": _svg_m37_membrane_agents, "nitroimidazoles": _svg_m37_nitroimidazoles, "quinolones": _svg_m37_quinolones, "local_therapy": _svg_m37_local_therapy, "dose_tables": _svg_m37_dose_tables}.items()})
+LAYMAN_ANALOGIES.update({"om_m37_" + k: {"title": t, "analogy": a} for k, t, a in (
+    ('classification', 'Five Ways to Close a Factory', 'Break the wall, tear the gate, jam the machines, burn the plans or cut off the raw material.'),
+    ('prophylaxis', 'Umbrella Before the Rain', 'Open it before the first drop and fold it soon after the rain stops. Opening it late does not dry you.'),
+    ('choosing', 'Right Key for the Lock', 'A master key opens too many doors. Find the lock, then take the one key that fits.'),
+    ('administration', 'Keeping the Tank Full', 'Refill before the level drops below the mark, but do not let it overflow.'),
+    ('penicillins', 'Square Block in the Wall', 'The square ring slips into the bacterial wall in place of a brick, and the wall falls. An enzyme that breaks the square makes it useless.'),
+    ('cephalosporins', 'Five Phone Models', 'Each new model does more of one thing and loses a little of the old.'),
+    ('membrane_agents', 'Punching Holes in a Bucket', 'The bucket empties. Our own cells are buckets of a similar make, so they leak too.'),
+    ('nitroimidazoles', 'Trap That Works Only in the Dark', 'Only cells living without oxygen spring the trap and are cut by it.'),
+    ('quinolones', 'Rope That Cannot Be Coiled', 'A long rope must be coiled to fit in the box. Block the man who coils it and the box cannot be closed.'),
+    ('local_therapy', 'Watering One Pot', 'Rain wets the whole garden; a can waters only the pot that is dry.'),
+    ('dose_tables', "Tailor's Tape", 'The same cloth is cut by age or by weight, never by guess.'),
+)})
+FLASHCARDS.update(_cards25(_chapters_of("om_antibiotics")))
+# ---- END TOM Chapter 37

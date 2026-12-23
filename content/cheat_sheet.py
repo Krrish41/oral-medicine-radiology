@@ -1366,6 +1366,24 @@ CHAPTERS = [
 | **Bone quality** | Lekholm and Zarb types 1-4; Klemetti C1-C3 | QCT modality of choice, DXA gold standard (DMR p933-934) |
 | **Failing implant** | Halo along the entire length | One side: wrong angulation; crest: plaque or loading (DMR p939) |
 | **Dose** | Panoramic 6.7 microsievert, 0.21 per million; full mouth 0.5 per million | Sites raise tomography dose, arches raise CT dose (DMR p940) |"""
+            },
+            {
+                "title": "TOM Chapter 37: Antibiotics",
+                "content": """| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Antibiotic** | Waksman and Woodruff 1942: inhibits or kills at high dilution | Penicillin: Fleming 1929 (TOM p938) |
+| **Mechanism** | Wall, membrane, ribosome, nucleic acid, antimetabolite | Wall: penicillin, cephalosporin, vancomycin (TOM p939) |
+| **Oral dose timing** | 1 hour before or 2 hours after food | Tetracycline: no milk, antacid, iron (TOM p939-940) |
+| **Odontogenic flora** | Mixed 70 percent, anaerobic 25 percent | Cellulitis aerobic, abscess anaerobic (TOM p940) |
+| **Level and interval** | 3 to 4 x MIC; every 4 half-lives | Prophylaxis 4 x MIC, stop within 4 hours (TOM p940-941) |
+| **AHA 2002** | Amoxicillin 2 g, 1 hour before; child 50 mg/kg | Allergy: clindamycin 600 mg; ampicillin 2 g IV or IM half an hour before (TOM p947) |
+| **Colitis** | Clostridium difficile; clindamycin, ampicillin, cephalosporin | Vancomycin (TOM p943) |
+| **Penicillin** | 6-APA; allergy 0.6 to 10 percent | Amoxicillin 250 to 500 mg three times daily (TOM p943-944) |
+| **Cephalosporin** | 7-ACA, Brotzu 1945 | Cefepime fourth, ceftobiprole fifth (TOM p944-945) |
+| **Metronidazole** | 200 to 400 mg three times daily; anaerobes | No alcohol; red-brown urine (TOM p945-946) |
+| **Ciprofloxacin** | 250 to 500 mg twice daily; DNA gyrase | Not in pregnancy or before puberty (TOM p946) |
+| **Child dose** | Young: age x dose / (age + 12) | Clarke: weight x dose / 150 (TOM p947) |
+| **Special patients** | Pregnancy: penicillin, cephalosporin, erythromycin | Child: no chloramphenicol, no tetracycline (TOM p947-948) |"""
             }
         ]
     }
