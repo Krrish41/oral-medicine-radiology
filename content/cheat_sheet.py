@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35).
 """
 
 CHAPTERS = [
@@ -651,6 +651,41 @@ CHAPTERS = [
 | **Anterior bite plate** | One or two weeks | Longer may raise the bite (TOM p620) |
 | **Stabilization splint** | 12 to 18 hours a day, 4 to 6 months | Relaxation splint up to 4 weeks (DMR p763) |
 | **Arthrocentesis** | Two 18 or 19 gauge needles, Ringer lactate | Superior compartment (DMR p763) |"""
+            },
+            {
+                "title": "29. Oral Medicine Chapter 23 with DMR Chapter 35: Salivary Gland Disorders",
+                "content": """| Item | Value | Highest-Yield Note |
+|---|---|---|
+| **Buds** | Parotid, submandibular 6th week; sublingual 8th | Oral ectoderm (TOM p625) |
+| **Parotid** | About 15 grams | Split by the facial nerve (TOM p625) |
+| **Stensen's duct** | 5 cm; 1 to 2 mm wide | Opposite the upper second molar (TOM p625, DMR p873) |
+| **Wharton's duct** | 5 cm; 3 to 4 mm wide | Sublingual papilla, thin wall (TOM p626, DMR p873) |
+| **Saliva** | 1.5 L a day; 70, 25, 5 percent | pH 6.7 to 7.4 (TOM p626) |
+| **Resting flow** | 0.3 to 0.4 mL per minute | Lashley cup for the parotid (TOM p627) |
+| **Sialography** | Not in acute infection or contrast allergy | Tree in winter, bush in winter (DMR p873-874) |
+| **Technetium scan** | 10 to 20 mCi pertechnetate | Hot: Warthin's tumor, oncocytoma (DMR p878) |
+| **Accessory parotid lobe** | Up to 20 percent | Commonest anomaly (TOM p630) |
+| **Stafne's defect** | 1 to 3 cm, below the canal | No treatment (TOM p631) |
+| **Atropine** | 0.4 mg every 4 to 6 hours | Sialorrhea; not in asthma, glaucoma (TOM p632) |
+| **Pilocarpine** | 5 mg TDS, acts 3 hours | Xerostomia; not in asthma (TOM p633) |
+| **Sialolith** | Submandibular 83, parotid 10, sublingual 7 percent | Pain at meals; occlusal view (TOM p634) |
+| **Mucocele** | Lower lip, 5 to 10 mm | No epithelial lining (TOM p638) |
+| **Ranula** | Beside the frenum, translucent | Plunging type enters the neck (TOM p639-640) |
+| **Sialosis** | Bilateral, painless | Potassium up, sodium down (TOM p641-642) |
+| **Mumps** | Incubation 2 to 3 weeks | Orchitis in 20 percent of adult males (TOM p642) |
+| **Acute bacterial** | Staphylococcus aureus, Streptococcus viridans | Postoperative type at 5 to 7 days (TOM p643-644) |
+| **Kuttner's disease** | Hard submandibular mass | Chronic sclerosing sialadenitis (TOM p645) |
+| **Sjogren's syndrome** | 90 percent females; HLA-B8, DR3 | Snowstorm; lower lip biopsy (TOM p646-647) |
+| **Schirmer test** | Under 5 mm in 5 minutes | Table 23.1 prints 8 mm (TOM p647) |
+| **Heerfordt's syndrome** | Uveitis, parotids, facial palsy | Sarcoidosis (TOM p648) |
+| **Malignant share** | Parotid 20, submandibular 50 to 60, minor 60 to 75, sublingual 90 percent | Smaller gland, bigger danger (DMR p893) |
+| **Pleomorphic adenoma** | Parotid 90 (TOM) or 80 percent (DMR) | Ball in hand; cold scan (TOM p650-651, DMR p889-891) |
+| **Warthin's tumor** | Men 5:1, 6th decade, 1 to 3 cm | Lower pole, doughy (TOM p652) |
+| **Canalicular adenoma** | Upper lip | Double row of cells (TOM p652) |
+| **Hemangioma** | 85 percent in the parotid; infants | Phlebolith with a radiolucent center (DMR p893) |
+| **Mucoepidermoid carcinoma** | One-third of malignant salivary tumors | Central type above the canal (TOM p654-656) |
+| **Adenoid cystic carcinoma** | Recurs in 60 to 92 percent | Swiss cheese; along nerves (TOM p657, DMR p896) |
+| **Necrotizing sialometaplasia** | Crater 1 to 3 cm on the palate | Heals in 6 to 12 weeks (TOM p659) |"""
             }
         ]
     }

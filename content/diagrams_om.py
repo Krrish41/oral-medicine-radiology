@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, analogies and flashcards for Part A (Oral Medicine, TOM Reference).
 Merged into the registries of diagrams_data.py. Zero textbook images, radiographs or Unicode emojis.
-Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27), 14, 15, 16 (with DMR Reference Chapter 24), 17, 18 (with DMR Reference Chapter 21) and 21 (with DMR Reference Chapter 22), 19, 20, 22 (with DMR Reference Chapter 30).
+Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27), 14, 15, 16 (with DMR Reference Chapter 24), 17, 18 (with DMR Reference Chapter 21) and 21 (with DMR Reference Chapter 22), 19, 20, 22 (with DMR Reference Chapter 30), 23 (with DMR Reference Chapter 35).
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -7434,4 +7434,604 @@ FLASHCARDS.update({
     "om_m22_mpds_management": [{"q": "First step in managing MPDS?", "a": "Education and reassurance of the patient (TOM p619)."}, {"q": "Principle of voluntary resistance?", "a": "Reciprocal muscle inhibition (TOM p619)."}, {"q": "What is a Lucia jig?", "a": "A smooth acrylic rim on the lingual of the upper incisors that disoccludes posterior teeth (TOM p620)."}, {"q": "What is stress impasse III?", "a": "Severe symptoms resulting in TMJ damage (TOM p620)."}, {"q": "Name three surgical procedures used.", "a": "Eminectomy, menisectomy and high condylectomy (TOM p620)."}],
     "om_m22_drugs_splints_arthrocentesis": [{"q": "For how long are NSAIDs given?", "a": "14 to 21 days (DMR p762)."}, {"q": "Dose of ibuprofen?", "a": "200 to 600 mg three times a day (DMR p762)."}, {"q": "Dose of ultrasound?", "a": "0.7 to 1 watt per square cm for 10 minutes on alternate days (DMR p762)."}, {"q": "How long is a relaxation splint used?", "a": "Up to 4 weeks (DMR p763)."}, {"q": "Which drugs are given after arthrocentesis?", "a": "Naproxen sodium 275 mg thrice daily and diazepam at bedtime for 2 weeks (DMR p763)."}],
     "om_m22_pain_trismus": [{"q": "Define trismus.", "a": "Motor disturbance of the trigeminal nerve producing muscle spasm with difficulty in opening the mouth (DMR p765)."}, {"q": "Four types of TMJ arthralgic pain?", "a": "Disc attachment, retrodiscal, capsular and arthritic (DMR p763)."}, {"q": "When does capsular pain occur?", "a": "Whenever translation stretches the capsule (DMR p765)."}, {"q": "Seven groups of causes of trismus?", "a": "Traumatic, inflammatory, neoplastic, cystic, systemic, developmental and miscellaneous (DMR p764)."}, {"q": "Which oral premalignant condition is in the miscellaneous group?", "a": "Oral submucous fibrosis (DMR p764)."}],
+})
+
+
+# ---------------------------------------------------------------- TOM Chapter 23 with DMR Chapter 35 (salivary gland disorders)
+
+_BR23 = [(-22, 6, -8, -30, 1), (-8, -30, -18, -50, 0), (-8, -30, 8, -52, 0), (4, 0, 30, -34, 1), (30, -34, 26, -56, 0), (30, -34, 50, -46, 0), (20, -4, 58, -16, 1), (58, -16, 76, -30, 0),
+         (58, -16, 80, -8, 0), (14, -2, 46, 22, 1), (46, 22, 74, 18, 0), (46, 22, 58, 44, 0), (-6, 2, 8, 34, 1), (8, 34, -6, 54, 0), (8, 34, 26, 54, 0)]
+_TIP23 = [(-18, -50), (8, -52), (26, -56), (50, -46), (76, -30), (80, -8), (74, 18), (58, 44), (-6, 54), (26, 54)]
+
+
+def _duct23(x, y, w=3.5, d="M -84 14 Q -40 4 20 -4"):
+    return _path(_pt22(d, x, y), "#f8fafc", w)
+
+
+def _tree23(x, y, w=3.5, fine=True, br=1.0):
+    """Parotid sialogram drawn as a branching tree, mouth on the left."""
+    r = _field(x, y, 184, 126, "#1e293b") + _duct23(x, y, w)
+    for a, b, c, d, main in _BR23:
+        if main or fine:
+            r += _path(f"M{x + a} {y + b} L{x + c} {y + d}", "#e2e8f0", (2.2 if main else 1.2) * br)
+    return r
+
+
+def _bush23(x, y):
+    """Submandibular sialogram: wide duct, short abrupt branches."""
+    r = _field(x, y, 184, 126, "#1e293b") + _path(f"M{x - 80} {y - 34} Q{x - 20} {y - 30} {x + 10} {y + 2}", "#f8fafc", 7)
+    for a, b in ((34, -22), (46, -2), (44, 22), (24, 38), (0, 40), (-16, 24)):
+        r += _path(f"M{x + 10} {y + 2} L{x + a} {y + b}", "#e2e8f0", 2)
+        for k in (-7, 7):
+            r += _path(f"M{x + a} {y + b} L{x + round(a * 1.25) + k} {y + round(b * 1.25) + abs(k) - 4}", "#e2e8f0", 1.1)
+    return r
+
+
+def _pg23(cx, cy, s=1.0, fill="#fbbf24", op=0.85):
+    """Parotid gland on the left-facing profile of _prof."""
+    d = "M 8 -14 Q -12 -8 -16 10 Q -14 30 4 42 Q 18 48 26 36 Q 26 24 18 18 Q 6 14 8 -14 Z"
+    toks = [t if t[0].isalpha() else str(float(t) * s) for t in d.split()]
+    return f'<path d="{_pt22(" ".join(toks), cx, cy)}" fill="{fill}" stroke="#78350f" stroke-width="1.2" opacity="{op}"/>'
+
+
+def _floor23(x, y, over="", skin=True):
+    """Frontal section: tongue above, mandible on both sides, mylohyoid sling, glands."""
+    r = _path(_pt22("M -92 -50 L -92 30 Q -60 62 0 62 Q 60 62 92 30 L 92 -50", x, y), "#cbd5e1", 1.2, "#3b1f35") if skin else ""
+    r += _path(_pt22("M -46 -14 Q -54 -58 0 -58 Q 54 -58 46 -14 Q 20 -2 0 -4 Q -20 -2 -46 -14 Z", x, y), "#881337", 1.2, _TNG)
+    r += "".join(_path(_pt22(f"M {k * 58} -34 L {k * 74} -34 L {k * 76} 22 L {k * 62} 22 Z", x, y), "#cbd5e1", 1.2, "#94a3b8") + _tooth(x + k * 66, y - 34, 14, s=0.6) for k in (-1, 1))
+    r += _path(_pt22("M -62 6 Q -30 22 0 30 Q 30 22 62 6", x, y), "#ef4444", 4)
+    r += "".join(_oval(x + k * 44, y + 2, 11, 7, "#f59e0b", "#78350f", 1) + _oval(x + k * 50, y + 34, 15, 11, "#fbbf24", "#78350f", 1) for k in (-1, 1))
+    return r + over
+
+
+def _ax23(x, y, over=""):
+    """Axial section through the right parotid: face to the left, ear side at the bottom."""
+    r = _field(x, y, 190, 126, "#1e293b")
+    r += _path(_pt22("M -46 -8 Q 0 -20 30 -52 Q 58 -40 70 0 Q 74 34 44 50 Q 0 56 -44 34 Q -58 14 -46 -8 Z", x, y), "#cbd5e1", 1.2, "#64748b")
+    r += f'<rect x="{x - 62}" y="{y - 22}" width="56" height="17" rx="7" fill="#e2e8f0" stroke="#475569"/><rect x="{x - 78}" y="{y - 2}" width="66" height="18" rx="8" fill="#9f1239" stroke="#4c0519"/>'
+    return r + over
+
+
+def _oc23(x, y, kind):
+    """Small microscope fields for salivary tumors."""
+    r = _field(x, y, 176, 122, "#3b1f35")
+    if kind == "cribriform":
+        for a, b, q in ((-44, -20, 34), (40, -26, 28), (34, 34, 26)):
+            r += _oval(x + a, y + b, q, q * 0.8, "#7c3aed", "#ddd6fe", 1.2) + _dots([(x + a + i * q // 3, y + b + j * q // 3) for i in (-1, 0, 1) for j in (-1, 0, 1)], q / 9 + 1.4, "#fce7f3")
+        return r + _oval(x - 40, y + 36, 22, 12, "#fde047", "#713f12", 1.5) + _t(x - 40, y + 40, "nerve", "#422006", 9.5)
+    if kind == "acinic":
+        for a, b in ((-50, -28), (0, -34), (50, -26), (-28, 14), (26, 16), (-60, 40), (64, 40), (0, 46)):
+            r += "".join(_oval(x + a + round(13 * _m23.cos(i)), y + b + round(11 * _m23.sin(i)), 7, 6.5, "#a78bfa", "#312e81", 1) for i in (0, 1.05, 2.1, 3.14, 4.2, 5.25))
+        return r
+    if kind == "warthin":
+        r += _oval(x, y - 4, 76, 48, "#fce7f3", "#e2e8f0", 1.2)
+        for a in (-48, -16, 16, 48):
+            r += f'<rect x="{x + a - 11}" y="{y - 10}" width="22" height="58" rx="10" fill="#4338ca" stroke="#f9a8d4" stroke-width="4"/>' + _oval(x + a, y + 18, 6, 9, "#a5b4fc", "none", 0)
+        return r
+    if kind == "onco":
+        return r + "".join(_oval(x - 66 + c * 27, y - 40 + q * 27, 12, 11, "#f472b6", "#831843", 1) + _oval(x - 66 + c * 27, y - 40 + q * 27, 3.5, 3.5, "#312e81", "none", 0) for c in range(6) for q in range(4))
+    if kind == "muco":
+        r += "".join(_oval(x + a, y + b, 20, 15, "#bae6fd", "#0369a1", 1.5) for a, b in ((-52, -28), (-6, -34), (-40, 22)))
+        r += "".join(f'<rect x="{x + 28 + c * 18}" y="{y - 28 + q * 18}" width="16" height="16" rx="3" fill="#f9a8d4" stroke="#9d174d"/>' for c in range(3) for q in range(4))
+        return r + _dots([(x - 6 + i * 7, y + 18 + (i % 3) * 9) for i in range(5)] + [(x - 12 + i * 8, y + 46) for i in range(4)], 3.4, "#818cf8")
+    if kind == "basal":
+        for a, b in ((-46, -22), (32, -26), (-30, 32), (48, 30)):
+            r += _oval(x + a, y + b, 34, 21, "#4338ca", "#c7d2fe", 2) + _dots([(x + a - 18 + i * 12, y + b - 6 + (i % 2) * 12) for i in range(4)], 3, "#c7d2fe")
+        return r + f'<rect x="{x - 84}" y="{y - 58}" width="168" height="116" rx="8" fill="none" stroke="#fbbf24" stroke-width="3"/>'
+    if kind == "canal":
+        for j in (-34, 6, 44):
+            for k in (-6, 6):
+                r += _dots([(x - 78 + i * 12, y + j + k + round(7 * _m23.sin(i * 0.9)) * (1 if k > 0 else -1)) for i in range(14)], 4, "#a78bfa")
+        return r
+    if kind == "myo":
+        for i in range(18):
+            a, b = -72 + (i % 6) * 26, -40 + (i // 6) * 34
+            r += _path(f"M{x + a} {y + b} Q{x + a + 10} {y + b - 9} {x + a + 22} {y + b} Q{x + a + 10} {y + b + 9} {x + a} {y + b} Z", "#9d174d", 1, "#f9a8d4") + _oval(x + a + 11, y + b, 4, 2, "#312e81", "none", 0)
+        return r
+    r += _oval(x, y, 68, 48, "#0b1329", "#f9a8d4", 4) + _path(f"M{x} {y + 46} V{y - 8}", "#f9a8d4", 5)
+    return r + "".join(_path(f"M{x} {y + b} Q{x + k * 18} {y + b - 4} {x + k * 34} {y + b - 18}", "#f9a8d4", 6) for b in (34, 14, -6) for k in (-1, 1))
+
+
+import math as _m23
+
+
+def _svg_m23_gland_anatomy():
+    p = _open14(470, "THE THREE MAJOR SALIVARY GLANDS (TOM p625-626)")
+    p.append(_panel(24, 50, 500, 350, "SIDE VIEW, LEFT CHEEK CUT AWAY"))
+    x, y, s = 290, 226, 2.15
+    p.append(_prof(x, y, s) + _pg23(x, y, s) + _path(f"M{x - 34} {y + 18} Q{x - 62} {y + 14} {x - 74} {y + 30}", "#fde68a", 5))
+    for a, b in ((-70, -40), (-88, -4), (-82, 52), (-58, 84), (-20, -70)):
+        p.append(_path(f"M{x + 20} {y + 30} Q{x - 16} {y + (b + 20) // 2} {x + a} {y + b}", "#fef08a", 1.8, dash="6,3"))
+    p.append(_oval(x - 36, y + 92, 30, 14, "#f59e0b", "#78350f", 1.2) + _path(f"M{x - 62} {y + 86} Q{x - 80} {y + 72} {x - 88} {y + 60}", "#fde68a", 4) + _oval(x - 74, y + 66, 17, 6, "#fb923c", "#78350f", 1))
+    for tx, ty, a, b, s1, c in ((464, 226, x + 40, y + 60, "PAROTID", _YEL), (96, 190, x - 72, y + 26, "Stensen's duct", _WHT), (92, 120, x - 70, y - 40, "facial nerve", "#fef08a"), (96, 268, x - 82, y + 64, "sublingual", "#fdba74"), (100, 356, x - 60, y + 94, "SUBMANDIBULAR", _YEL), (96, 312, x - 78, y + 74, "Wharton's duct", _WHT)):
+        p.append(_t(tx, ty, s1, c, 11, weight="700") + _line(tx + (-38 if tx > 400 else 46), ty - 4, a, b, "#64748b", "3,3"))
+    p.append(_panel(536, 50, 340, 350, "WHAT TO SAY"))
+    p.append(_wrap(706, 94, [("PAROTID: 6th week, about 15 grams, inverted flattened pyramid, split by the facial nerve", _YEL), "Stensen's duct: about 5 cm, over masseter, through buccinator, opposite the upper second molar",
+                             ("SUBMANDIBULAR: 6th week, digastric triangle", _YEL), "Wharton's duct: about 5 cm, thin wall, between mylohyoid and hyoglossus, sublingual papilla",
+                             ("SUBLINGUAL: 8th week, floor of the mouth above mylohyoid", "#fdba74")], 46, 11.5, 18, 14))
+    _strip(p, 412, [("Parotid 25 percent", _YEL), ("Submandibular 70 percent", "#f59e0b"), ("Sublingual 5 percent", "#fb923c")])
+    return "".join(p) + '</svg>'
+
+
+def _svg_m23_minor_glands():
+    p = _open14(440, "WHERE THE MINOR SALIVARY GLANDS LIE (TOM p626)")
+    p.append(_panel(24, 50, 420, 326, "PALATE, LIPS AND CHEEK") + _palate17(234, 206))
+    p.append(_lips17(234, 328, s=0.9))
+    p.append(_dots([(210 + i * 12, 192 + j * 12) for i in range(5) for j in range(3)], 3, "#fbbf24") + _dots([(200, 326), (216, 344), (250, 344), (268, 326)], 3.5, "#38bdf8") + _dots([(234, 160)], 4, "#a78bfa") + _dots([(172, 262), (296, 262)], 4.5, "#fb923c") + _dots([(154, 200), (314, 200)], 4.5, "#10b981"))
+    for tx, ty, s, c in ((94, 160, "incisive", "#a78bfa"), (374, 176, "palatine: mucus", _YEL), (84, 204, "buccal", _GRN), (92, 268, "retromolar", "#fb923c"), (380, 268, "glossopalatine: mucus", "#fb923c"), (374, 332, "labial: mixed", "#38bdf8")):
+        p.append(_t(tx, ty, s, c, 11, weight="700"))
+    p.append(_panel(456, 50, 420, 326, "TONGUE") + _tng(640, 212, 2.1))
+    p.append(_dots([(560 + i * 20, 176 - (i if i < 5 else 8 - i) * 9 + 8) for i in range(9)], 4, "#38bdf8") + _dots([(566, 106), (600, 98), (680, 98), (714, 106)], 5, "#fbbf24") + _oval(626, 314, 8, 11, "#10b981", "#064e3b", 1) + _oval(654, 314, 8, 11, "#10b981", "#064e3b", 1))
+    p.append(_t(810, 104, "posterior lingual:", _YEL, 11, weight="700") + _t(810, 119, "purely mucus", _WHT, 11) + _t(812, 172, "von Ebner:", "#38bdf8", 11, weight="700") + _t(812, 187, "serous", _WHT, 11) + _t(794, 306, "Blandin and Nuhn:", _GRN, 11, weight="700") + _t(794, 321, "chiefly mucus,", _WHT, 11) + _t(794, 336, "on the under surface", _WHT, 11))
+    p.append(_t(450, 402, "Their job is to keep the mucosa moist; they do not really supply saliva for food", _WHT, 11.5) + _t(450, 424, "A firm lump over any dot may be a minor gland tumor", _YEL, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m23_saliva():
+    p = _open14(420, "SALIVA: SHARE, NUMBERS AND COLLECTORS (TOM p626-627)")
+    p.append(_panel(24, 50, 270, 300, "SHARE OF EACH GLAND"))
+    cx, cy, r, a0 = 159, 192, 84, -90
+    for v, c, s in ((70, "#f59e0b", "SMG 70"), (25, "#fbbf24", "Parotid 25"), (5, "#38bdf8", "SL 5")):
+        a1 = a0 + v * 3.6
+        f = lambda q, k=r: (cx + k * _m23.cos(_m23.radians(q)), cy + k * _m23.sin(_m23.radians(q)))
+        (x0, y0), (x1, y1) = f(a0), f(a1)
+        p.append(f'<path d="M{cx} {cy} L{x0:.1f} {y0:.1f} A{r} {r} 0 {1 if v > 50 else 0} 1 {x1:.1f} {y1:.1f} Z" fill="{c}" stroke="#0b1329" stroke-width="2"/>')
+        tx, ty = f((a0 + a1) / 2, 50 if v > 6 else 100)
+        p.append(_t(round(tx), round(ty) + 4, s, "#0b1329" if v > 6 else "#38bdf8", 11, weight="700"))
+        a0 = a1
+    p.append(_t(159, 306, "About 1.5 liters a day", _WHT, 11.5) + _t(159, 326, "DMR p868: 90 and 10 percent split", "#94a3b8", 10.5))
+    p.append(_panel(304, 50, 300, 300, "LASHLEY CUP, 1916 (PAROTID)"))
+    p.append(f'<rect x="334" y="100" width="22" height="160" fill="#f9a8d4" stroke="#9d174d"/>' + _path("M334 180 H300", "#f9a8d4", 6) + _path("M356 128 H400 V232 H356", "#cbd5e1", 4) + _path("M356 156 H382 V204 H356", "#38bdf8", 4) + _path("M400 142 H470", "#cbd5e1", 4) + _path("M382 180 H500", "#38bdf8", 4) + _oval(488, 142, 20, 15, "#ef4444", "#7f1d1d", 1.5) + f'<rect x="500" y="172" width="22" height="56" rx="6" fill="#0b1329" stroke="#38bdf8" stroke-width="2"/><rect x="502" y="198" width="18" height="28" fill="#7dd3fc"/>')
+    p.append(_t(345, 280, "cheek", "#f9a8d4", 10.5) + _t(488, 118, "bulb: suction", _RED, 10.5) + _t(560, 206, "saliva", "#7dd3fc", 10.5) + _t(454, 312, "Outer ring holds, inner ring collects", _WHT, 11) + _t(454, 332, "Schneyer's segregator: other two glands", _YEL, 11))
+    p.append(_panel(614, 50, 262, 300, "NUMBERS TO KNOW") + _wrap(745, 98, [("99.5 percent water", "#7dd3fc"), "0.5 percent solid", ("pH 6.7 to 7.4", _YEL), "Specific gravity 1.002 to 1.012", ("Resting flow 0.3 to 0.4 mL per minute", _GRN), ("Stimulated flow in 15 minutes = 0.78 x age + 5.6", _YEL)], 32, 12, 18, 14))
+    p.append(_t(450, 384, "Whole saliva: spit. Parotid saliva: cup on Stensen's duct. Submandibular and sublingual: segregator.", _WHT, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m23_examination():
+    p = _open14(440, "EXAMINING A SWOLLEN GLAND (TOM p628, DMR p869-870)")
+    p.append(_panel(24, 50, 330, 310, "BIMANUAL PALPATION, FRONTAL SECTION"))
+    p.append(_floor23(189, 190) + _path("M150 92 Q148 150 156 184", "#fcd9b8", 15) + _arr(134, 300, 138, 244, "#fcd9b8", 6))
+    p.append(_t(232, 92, "finger inside", "#fcd9b8", 11) + _t(244, 292, "other hand outside", "#fcd9b8", 11) + _t(189, 322, "Gland: stays still. Node: slips sideways.", _YEL, 11.5) + _t(189, 342, "Parotid: milk from behind forwards", _WHT, 11))
+    p.append(_panel(366, 50, 510, 310, "WHAT DOES THE SWELLING DO?"))
+    for i, (a, b, c) in enumerate((("Comes up at meals", "Obstruction: stone or stricture", "#38bdf8"), ("Discrete mass", "Tumor or cyst", "#f59e0b"), ("Diffuse, both sides, no pain", "Sialosis: diabetes, liver, alcohol", "#10b981"), ("Diffuse with dry eyes and mouth", "Sjogren's syndrome", "#a78bfa"), ("Acute, painful, pus or fever", "Infection: bacterial or mumps", "#fbbf24"), ("Rapid, rock hard, facial palsy, older age", "Malignancy", "#ef4444"))):
+        y = 88 + i * 43
+        p.append(_box(380, y, 228, 32, a, c, 10.5) + _arr(611, y + 16, 634, y + 16) + _box(638, y, 226, 32, b, c, 10.5))
+    p.append(_t(450, 390, "The smaller the gland, the greater the chance that its tumor is malignant (DMR p870)", _YEL, 11.5) + _t(450, 414, "First question: does it swell at meals?", _WHT, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m23_classification():
+    p = _open14(450, "EIGHT GROUPS OF SALIVARY GLAND DISORDERS (TOM p629, DMR p867)")
+    p.append(_box(300, 50, 300, 36, "SALIVARY GLAND DISORDERS", _YEL, 13))
+    items = (("DEVELOPMENTAL", "Aberrancy, aplasia, atresia, accessory lobe, Stafne's defect", "#38bdf8"), ("FUNCTIONAL", "Sialorrhea, xerostomia", "#10b981"), ("OBSTRUCTIVE", "Sialolith, mucus plug, stricture", "#f59e0b"), ("CYSTS", "Mucocele, ranula, duct cyst", "#22d3ee"),
+             ("ASYMPTOMATIC ENLARGEMENT", "Sialosis, allergic, malnutrition", "#a78bfa"), ("INFECTION", "Mumps, CMV, acute and chronic bacterial", "#fbbf24"), ("AUTOIMMUNE", "Sjogren's, Mikulicz's disease", "#f472b6"), ("NEOPLASMS", "Benign and malignant", "#ef4444"))
+    p.append(_line(450, 86, 450, 256, "#64748b", ""))
+    for i, (a, b, c) in enumerate(items):
+        x, y = 24 + (i % 4) * 216, 118 + (i // 4) * 158
+        p.append(_line(x + 102, y - 16, 450, y - 16, "#64748b", "") + _line(x + 102, y - 16, x + 102, y, "#64748b", ""))
+        p.append(f'<rect x="{x}" y="{y}" width="204" height="102" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.8"/>' + _t(x + 102, y + 26, a, c, 11.5, weight="700") + _wrap(x + 102, y + 50, [b], 30, 11, 16))
+    p.append(_t(450, 406, "Ducts: sialogram. Function: technetium scan. Solid or cystic: ultrasound. Stone or bone: CT. Tumor: MRI.", _YEL, 11.5) + _t(450, 430, "DMR adds lymphoepithelial and branchial cysts, Frey's syndrome and salivary fistula", _WHT, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m23_sialography():
+    return _m12("NORMAL SIALOGRAMS (DMR p872-874)",
+                [("PAROTID", _tree23, [("Tree in winter", _YEL), "Duct 1 to 2 mm, tapers gradually"]), ("SUBMANDIBULAR", _bush23, [("Bush in winter", _YEL), "Duct 3 to 4 mm, narrows abruptly"]),
+                 ("THE METHOD", lambda x, y: f'<rect x="{x - 90}" y="{y - 40}" width="70" height="22" rx="4" fill="#0b1329" stroke="#cbd5e1" stroke-width="2"/><rect x="{x - 62}" y="{y - 37}" width="40" height="16" fill="#7dd3fc"/>' + _path(f"M{x - 20} {y - 29} Q{x + 10} {y - 29} {x + 22} {y}", "#7dd3fc", 3) + _path(f"M{x + 22} {y} Q{x + 40} {y + 20} {x + 64} {y + 24}", "#fde68a", 8) + _oval(x + 74, y + 30, 20, 26, "#fbbf24", "#78350f", 1.2) + _path(f"M{x + 14} {y - 40} L{x + 26} {y + 34}", "#f9a8d4", 6), ["Contrast is instilled backwards into the duct", ("Plain film first", _GRN)])],
+                [("Not in active infection", "#ef4444"), ("Not in contrast allergy", "#ef4444"), ("Not with a stone in the distal duct", "#f59e0b")],
+                [("Oil contrast: dense, but may leave granuloma. Water contrast: diluted by saliva, poor peripheral filling (DMR p873)", _WHT)])
+
+
+def _svg_m23_signs():
+    def stone(x, y):
+        return _tree23(x, y, 3) + _path(_pt22("M -46 7 Q -20 2 20 -4", x, y), "#f8fafc", 9) + _oval(x - 48, y + 8, 9, 5, "#1e293b", "#fbbf24", 1.6)
+    def saus(x, y):
+        r = _field(x, y, 184, 126, "#1e293b") + _duct23(x, y, 3)
+        return r + "".join(_oval(x + a, y + b, 11, 7, "#f8fafc", "none", 0) for a, b in ((-70, 11), (-44, 7), (-18, 2), (8, -2))) + "".join(_path(f"M{x + a} {y + b} L{x + c} {y + d}", "#e2e8f0", 2.4) for a, b, c, d, m in _BR23 if m)
+    snow = lambda x, y: _tree23(x, y, 3, False, 0.6) + _dots([(x + a, y + b) for a, b in _TIP23 + [(18, -20), (40, 0), (60, 32), (4, 18), (-24, -30), (66, -44), (36, 40), (-20, 34), (44, -22), (22, 22)]], 4)
+    return _m12("FOUR PATHOLOGICAL SIALOGRAMS (DMR p874-876)",
+                [("STONE", stone, [("Filling defect", _YEL), "Duct is wide behind it"]), ("SIALODOCHITIS", saus, [("Sausage link", _YEL), "Main duct: narrow, wide, narrow"]), ("SJOGREN'S, SIALADENITIS", snow, [("Dots and blobs", _YEL), "Main duct usually normal"]), ("TUMOR", _ball23, [("Ball in hand", _YEL), "Ducts bend round the mass"])],
+                [("Balloon catheter: dilates", "#10b981"), ("Dormia basket: pulls out stones", "#38bdf8"), ("Emptying film: retention", "#f59e0b")],
+                [("Sialadenitis: the acinus is dilated. Sjogren's: the dye leaks through a weak duct wall and stays (DMR p875)", _WHT)])
+
+
+def _ball23(x, y):
+    r = _field(x, y, 184, 126, "#1e293b") + _path(f"M{x - 86} {y + 14} Q{x - 60} {y + 12} {x - 42} {y + 4}", "#f8fafc", 3.5) + _oval(x + 18, y, 30, 27, "#334155", "#64748b", 1)
+    for k, sw in ((36, 2.6), (44, 2), (52, 1.5)):
+        r += _path(f"M{x - 42} {y + 4} Q{x - 30} {y - k} {x + 18} {y - k} Q{x + 50} {y - k} {x + 58} {y - 16}", "#e2e8f0", sw) + _path(f"M{x - 42} {y + 4} Q{x - 24} {y + k} {x + 18} {y + k} Q{x + 50} {y + k} {x + 60} {y + 18}", "#e2e8f0", sw)
+    return r
+
+
+def _svg_m23_scintigraphy():
+    p = _open14(430, "SCINTIGRAPHY AND ULTRASOUND (DMR p876-878)")
+    p.append(_panel(24, 50, 340, 300, "TIME ACTIVITY CURVE") + _path("M60 90 V300 H346", "#94a3b8", 1.5) + _path("M60 296 L84 250 Q150 150 240 118 L250 116 Q258 220 300 250 L340 262", "#38bdf8", 3) + _line(84, 90, 84, 300, "#64748b") + _line(250, 90, 250, 300, "#64748b"))
+    p.append(_t(72, 82, "1", _YEL, 12, weight="700") + _t(166, 104, "2 concentration", _YEL, 11, weight="700") + _t(302, 104, "3 washout", _YEL, 11, weight="700") + _t(268, 134, "lemon", _GRN, 11, "start") + _t(204, 320, "time", "#94a3b8", 10.5) + _t(194, 340, "1 = flow phase, 15 to 20 seconds", _WHT, 11))
+    p.append(_panel(374, 50, 250, 300, "PERTECHNETATE SCAN") + _face(499, 180, 1.35, "#1e293b") + _glow(444, 206, 15, 24, "#38bdf8", 0.8) + _glow(554, 206, 15, 24, "#38bdf8", 0.8) + _glow(476, 246, 11, 8, "#38bdf8", 0.7) + _glow(522, 246, 11, 8, "#38bdf8", 0.7) + _oval(554, 226, 11, 11, "#fde047", "#ef4444", 2.5))
+    p.append(_t(499, 296, "Hot nodule that stays after lemon:", _WHT, 11) + _t(499, 316, "Warthin's tumor or oncocytoma", _YEL, 11.5, weight="700") + _t(499, 336, "Most other tumors are cold", "#7dd3fc", 11))
+    p.append(_panel(634, 50, 242, 300, "ULTRASOUND") + _path("M680 88 H830 L862 250 H648 Z", "#475569", 1, "#1e293b") + _oval(755, 144, 14, 6, "#f8fafc", "#cbd5e1", 1) + '<path d="M741 150 H769 L776 250 H734 Z" fill="#020617"/>' + _t(755, 124, "stone", _YEL, 10.5) + _t(755, 216, "shadow", "#94a3b8", 10.5))
+    p.append(_wrap(755, 280, [("No radiation; solid or cystic", _GRN), "The ramus hides the deep lobe"], 34, 11, 17) + _t(450, 382, "Tc 99m pertechnetate, 10 to 20 mCi: the test of function. Ultrasound: the test of structure.", _WHT, 11.5) + _t(450, 406, "Both may be done in acute infection, when a sialogram may not", _GRN, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m23_ct_mri():
+    p = _open14(440, "AXIAL ANATOMY OF THE PAROTID AND CHOICE OF SCAN (DMR p879-881)")
+    p.append(_panel(24, 50, 470, 320, "AXIAL SECTION, FACE TO THE LEFT"))
+    x, y = 270, 206
+    p.append(_path(f"M{x - 60} {y - 20} Q{x - 10} {y - 50} {x + 60} {y - 100} Q{x + 130} {y - 70} {x + 140} {y + 10} Q{x + 130} {y + 80} {x + 40} {y + 96} Q{x - 50} {y + 92} {x - 90} {y + 66} Q{x - 20} {y + 40} {x - 60} {y - 20} Z", "#cbd5e1", 1.5, "#64748b"))
+    p.append(f'<rect x="{x - 130}" y="{y - 26}" width="122" height="30" rx="13" fill="#e2e8f0" stroke="#475569"/><rect x="{x - 170}" y="{y + 12}" width="142" height="32" rx="14" fill="#9f1239" stroke="#4c0519"/>')
+    p.append(_t(x - 70, y - 6, "ramus", "#0b1329", 11, weight="700") + _t(x - 100, y + 32, "masseter", "#fecdd3", 11, weight="700") + _path(f"M{x + 120} {y + 26} Q{x + 40} {y + 20} {x - 10} {y + 52} L{x - 60} {y + 62}", "#fde047", 3, dash="7,4") + _oval(x + 14, y + 18, 10, 9, "#2563eb", "#dbeafe", 1.5) + _oval(x + 58, y + 62, 24, 18, "#f59e0b", "#78350f", 2))
+    p.append(_t(x + 66, y - 40, "DEEP LOBE", _WHT, 11, weight="700") + _t(x + 86, y - 2, "facial nerve", "#fde047", 10.5) + _t(x + 58, y + 66, "mass", "#0b1329", 10.5) + _t(x - 14, y + 84, "SUPERFICIAL", _WHT, 10.5, weight="700") + _t(116, 296, "retromandibular vein", "#93c5fd", 10.5) + _line(168, 290, x + 6, y + 24, "#64748b", "3,3"))
+    p.append(_t(258, 350, "The nerve plane divides the superficial lobe from the deep lobe", _WHT, 11))
+    p.append(_panel(506, 50, 370, 320, "WHICH SCAN?") + _wrap(691, 94, [("CT: bone, calcified stones, inflammation", "#38bdf8"), "Ionizing; restorations scatter", ("MRI: tumors before surgery", _GRN), "Not with pacemaker, metal clips or claustrophobia", ("T1 and T2: parotid is brighter than muscle and darker than fat", _YEL), ("Dark on both: calcification, fast blood flow, fibrous tissue", _YEL), ("Neither shows function", _RED)], 46, 11.5, 18, 12))
+    p.append(_t(450, 400, "Signal void in a parotid mass means calcification and favors pleomorphic adenoma (DMR p880, p891)", _YEL, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m23_developmental():
+    p = _open14(440, "DEVELOPMENTAL DISORDERS (TOM p629-630)")
+    p.append(_panel(24, 50, 420, 330, "ACCESSORY LOBE AND FISTULA OPENINGS"))
+    x, y, s = 246, 206, 2.0
+    p.append(_prof(x, y, s) + _pg23(x, y, s) + _path(f"M{x - 32} {y + 18} L{x - 72} {y + 26}", "#fde68a", 4) + _oval(x - 52, y + 10, 14, 8, "#fb923c", "#78350f", 1.2) + _oval(x + 52, y + 4, 5, 5, "#ef4444", "#fff", 1.2) + _oval(x + 8, y - 6, 5, 5, "#ef4444", "#fff", 1.2))
+    for tx, ty, a, b, q, c in ((92, 178, x - 60, y + 6, "accessory lobe", "#fdba74"), (94, 262, x - 66, y + 28, "Stensen's duct", _WHT), (394, 300, x + 54, y + 8, "behind the pinna", _RED), (100, 116, x + 6, y - 8, "in front of tragus", _RED)):
+        p.append(_t(tx, ty, q, c, 10.5, weight="700") + _line(tx + (46 if tx < 200 else -46), ty + (4 if tx < 200 else -12), a, b, "#64748b", "3,3"))
+    p.append(_t(234, 364, "Accessory lobe: commonest anomaly, up to 20 percent", _YEL, 11.5))
+    p.append(_panel(456, 50, 420, 330, "THE OTHERS"))
+    for i, (a, b, c) in enumerate((("ABERRANCY", "Gland tissue where it is not normally found", "#38bdf8"), ("APLASIA", "Gland absent: dry mouth, caries. Gruber, 1885", "#ef4444"), ("HYPERPLASIA", "Palatal lump like a tumor: excise for microscopy", "#f59e0b"), ("ATRESIA", "Newborn, swelling within 2 or 3 days", "#a78bfa"), ("ACCESSORY DUCTS AND LOBES", "Extra tissue on the masseter", "#fb923c"))):
+        p.append(_oval(484, 104 + i * 54, 9, 9, c, "none", 0) + _t(504, 101 + i * 54, a, c, 11.5, "start", "700") + _t(504, 119 + i * 54, b, _WHT, 11, "start"))
+    p.append(_t(450, 412, "Rampant caries and a dry mouth in a child who takes no drugs: count the glands on imaging", _YEL, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m23_stafne():
+    lat = lambda x, y: _mand22(x, y) + _path(_pt22("M 52 -8 Q 30 14 -60 14", x, y), "#fde047", 2.5, dash="6,3") + _oval(x + 38, y + 32, 15, 9, "#0b1329", "#f8fafc", 3)
+    cross = lambda x, y: _path(_pt22("M -20 -54 Q 0 -60 18 -54 L 24 -10 L 14 14 Q 4 22 14 36 L 8 56 Q -14 58 -24 44 Z", x, y), "#f8fafc", 4, "#475569") + _oval(x - 2, y + 2, 5, 5, "#fde047", "#713f12", 1) + _oval(x + 30, y + 24, 20, 15, "#fbbf24", "#78350f", 1.3) + _t(x + 68, y + 28, "gland", _YEL, 10.5) + _t(x - 44, y + 5, "canal", "#fde047", 10.5) + _t(x + 52, y - 38, "lingual", "#94a3b8", 10.5)
+    rad = lambda x, y: _tooth(x, y - 14, 46, s=1.5) + _oval(x, y + 48, 17, 13, "#0b1329", "#e2e8f0", 1.6) + _oval(x, y - 30, 6, 6, "#1e293b", "none", 0)
+    return _m12("STAFNE'S DEFECT, THE STATIC BONE CAVITY (TOM p631)",
+                [("ON THE FILM", lat, [("Below the canal, near the angle", _YEL), "Round or ovoid, 1 to 3 cm"]), ("CROSS SECTION", cross, ["Gland tissue lies in a dent of the lingual plate", ("Thick wall gives a dense border", _YEL)]), ("NOT THIS: RADICULAR CYST", rad, [("Attached to a carious tooth", _RED), "Stafne: tooth is sound"])],
+                [("Described by Stafne, 1942", "#38bdf8"), ("Asymptomatic", "#10b981"), ("No treatment", "#10b981")],
+                [("Synonyms: static bone cavity, lingual mandibular bone cavity, latent bone cyst", _WHT)])
+
+
+def _svg_m23_sialorrhea():
+    return _flow16("SIALORRHEA: CLIMB THE LADDER SLOWLY (TOM p631-632)",
+                   [("OBSERVE", "Infants: poor swallowing, not overproduction", "#38bdf8"), ("ORAL MOTOR TRAINING", "At least six months before any surgery", "#10b981"), ("BIOFEEDBACK", "Teaches the patient to swallow", "#10b981"),
+                    ("LOCAL FACTORS", "Remove what irritates the mouth", "#fbbf24"), ("ATROPINE", "0.4 mg every 4 to 6 hours", "#f59e0b"), ("SURGERY", "Duct relocation, gland removal, neurectomy", "#ef4444")],
+                   [("Atropine: not in asthma, glaucoma or synechia", _RED), ("Causes: lithium, cholinergic agonists, mercury and other metals. Driven by the parasympathetic system.", _WHT)])
+
+
+def _svg_m23_xerostomia():
+    p = _open14(450, "XEROSTOMIA: CAUSES AROUND A DRY MOUTH (TOM p632-633)")
+    p.append(_mouth19(450, 212, _tng(450, 230, 0.9, "#c2566e", False) + "".join(_path(f"M{450 + a} {214 + b} L{450 + a + c} {214 + b + d}", "#4c0519", 1.6) for a, b, c, d in ((-22, -6, 14, 6), (10, -2, 14, -6), (-26, 18, 16, 4), (8, 20, 18, 2), (-10, 34, 18, 4))) + _glow(424, 236, 7, 5, "#f8fafc", 0.9) + _glow(472, 250, 6, 5, "#f8fafc", 0.9), 104) + _dots([(424, 180), (446, 180), (468, 180)], 3.5, "#713f12"))
+    for x, y, a, b, c in ((24, 60, "DRUGS", "About 500; mostly antimuscarinic", "#ef4444"), (24, 170, "RADIATION", "Parotid first; serous before mucus", "#f59e0b"), (24, 280, "SYSTEMIC DISEASE", "Sjogren's, diabetes, dehydration", "#a78bfa")):
+        p.append(f'<rect x="{x}" y="{y}" width="280" height="82" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.6"/>' + _t(x + 140, y + 30, a, c, 12.5, weight="700") + _t(x + 140, y + 55, b, _WHT, 11) + _arr(x + 284, y + 41, 338, 190 + (y - 170) // 4, c))
+    for y, a, b, c in ((60, "MUCOSA", "Dry, pale, thin; tongue blade sticks", "#f9a8d4"), (170, "TEETH AND TONGUE", "More caries; fissured tongue; candida", "#fbbf24"), (280, "SALIVA LEFT", "Foamy, thick and ropey", "#7dd3fc")):
+        p.append(f'<rect x="596" y="{y}" width="280" height="82" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.6"/>' + _t(736, y + 30, a, c, 12.5, weight="700") + _t(736, y + 55, b, _WHT, 11) + _arr(562, 190 + (y - 170) // 4, 592, y + 41, c))
+    p.append(_t(450, 312, "CAUSES on the left", _WHT, 11) + _t(450, 330, "SIGNS on the right", _WHT, 11) + _t(450, 400, "Xerostomia is a feeling of dryness: a sign of salivary gland dysfunction", _YEL, 12) + _t(450, 426, "First question to ask: which medicines do you take?", _GRN, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m23_xero_mgmt():
+    return _flow16("XEROSTOMIA CARE IN FOUR MOVES (TOM p633)",
+                   [("REMOVE THE CAUSE", "Stop or change the drug", "#ef4444"), ("STIMULATE", "Sugar-free gum and candy, no citric acid", "#10b981"), ("SUBSTITUTE", "Carboxymethyl or hydroxyethyl cellulose solutions", "#38bdf8"), ("PROTECT", "Guard the teeth from caries", "#fbbf24")],
+                   [("Pilocarpine 5 mg three times a day, lasts 3 hours, not in asthma", _YEL), ("Bromhexine 8 mg TDS; anethole trithione 25 mg, 1 to 2 tablets TDS", _WHT), ("Substitutes are viscous, costly and give no protection", _RED)], per=4)
+
+
+def _svg_m23_sialolith():
+    p = _open14(440, "SIALOLITHIASIS (TOM p633-634)")
+    p.append(_panel(24, 50, 300, 320, "STONE IN WHARTON'S DUCT") + _oval(246, 230, 52, 40, "#fbbf24", "#78350f", 1.5) + _path("M204 214 Q170 180 148 172", "#fde68a", 17) + _path("M136 166 Q104 150 70 146", "#fde68a", 6) + _oval(142, 168, 13, 8, "#f8fafc", "#64748b", 1.5) + _oval(142, 168, 7, 4, "none", "#94a3b8", 1))
+    p.append(_t(74, 130, "orifice", _WHT, 10.5) + _t(138, 144, "stone", _YEL, 11, weight="700") + _t(230, 168, "dilated duct", "#fde68a", 10.5) + _t(246, 234, "gland swells", "#422006", 11, weight="700") + _wrap(174, 308, [("Pain and swelling at meals that settle afterwards", _YEL)], 40, 11.5, 17))
+    p.append(_panel(334, 50, 262, 320, "TWO-SWAB TEST") + _tng(465, 196, 1.5, mid=False))
+    p.append(f'<rect x="374" y="190" width="52" height="24" rx="10" fill="#7dd3fc" stroke="#e2e8f0"/><rect x="504" y="190" width="52" height="24" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>' + _t(400, 206, "wet", "#0b1329", 11, weight="700") + _t(530, 206, "dry", "#0b1329", 11, weight="700") + _wrap(465, 312, ["Lemon on the tongue, a swab on each side", ("The dry side has the stone", _YEL)], 44, 11, 17))
+    p.append(_panel(606, 50, 270, 320, "WHERE STONES FORM"))
+    for i, (a, v, c) in enumerate((("Submandibular", 83, "#f59e0b"), ("Parotid", 10, "#fbbf24"), ("Sublingual", 7, "#38bdf8"))):
+        p.append(_t(622, 104 + i * 58, f"{a} {v} percent", c, 11.5, "start", "700") + f'<rect x="622" y="{112 + i * 58}" width="{round(v * 2.8)}" height="18" rx="4" fill="{c}"/>')
+    p.append(_wrap(741, 296, [("Hydroxyapatite with octacalcium phosphate, in concentric shells", _WHT)], 38, 11, 17))
+    p.append(_t(450, 404, "Stone in the duct hurts more than a stone in the gland", _WHT, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m23_sialo_rad():
+    occ = lambda x, y: _path(_pt22("M -70 56 Q -76 -56 0 -58 Q 76 -56 70 56 L 48 56 Q 50 -32 0 -34 Q -50 -32 -48 56 Z", x, y), "#cbd5e1", 1.5, "#475569") + f'<g transform="rotate(68 {x - 28} {y + 14})">' + _oval(x - 28, y + 14, 19, 7, "#f8fafc", "#cbd5e1", 1.5) + _oval(x - 28, y + 14, 12, 3.5, "none", "#94a3b8", 1) + '</g>'
+    phleb = lambda x, y: "".join(_oval(x + a, y + b, 13, 13, "#cbd5e1", "#f8fafc", 2) + _oval(x + a, y + b, 8, 8, "none", "#64748b", 1.5) + _oval(x + a, y + b, 3.5, 3.5, "#0b1329", "none", 0) for a, b in ((-34, -16), (20, -30), (6, 24)))
+    node = lambda x, y: "".join(_oval(x + a, y + b, 13, 11, "#e2e8f0", "#94a3b8", 1) for a, b in ((-22, 0), (-8, -17), (12, -16), (24, 2), (10, 16), (-10, 15), (0, 0)))
+    tons = lambda x, y: _dots([(x + a, y + b) for a, b in ((-20, -26), (-4, -34), (12, -20), (-12, -8), (8, 0), (22, -6), (-22, 12), (0, 18), (16, 24), (-6, 34))], 3.6)
+    return _m12("SIALOLITH AND ITS LOOK-ALIKES (TOM p634-637, DMR p882-883)",
+                [("SIALOLITH", occ, [("Oval or cigar, smooth, laminated", _YEL), "Mandibular occlusal view"]), ("PHLEBOLITH", phleb, [("Round, laminated, dark center", _YEL), "Often many"]), ("CALCIFIED NODE", node, [("Cauliflower outline", _YEL)]), ("TONSILLOLITH", tons, [("Many small specks", _YEL)])],
+                [("Only the sialolith swells at meals", "#ef4444"), ("Radiolucent stone: filling defect", "#38bdf8"), ("Parotid: film in buccal vestibule", "#f59e0b")],
+                [("Near the orifice: incise over the stone. In the gland: remove the gland (TOM p637)", _GRN), ("Take two films at right angles: a root may hide a stone (DMR p871, p883)", _WHT)])
+
+
+def _svg_m23_obstruction():
+    def base(x, y):
+        return _oval(x + 62, y, 28, 40, "#fbbf24", "#78350f", 1.3) + _path(f"M{x + 40} {y} H{x - 84}", "#fde68a", 13)
+    return _m12("OBSTRUCTION WITHOUT A STONE, AND FISTULA (TOM p637-638, DMR p885)",
+                [("MUCUS PLUG", lambda x, y: base(x, y) + _oval(x - 34, y, 14, 6, "#a3e635", "#365314", 1.2), [("Sialolith not yet mineralized", _YEL), "Nothing on the plain film"]),
+                 ("STRICTURE", lambda x, y: base(x, y) + f'<path d="M{x - 52} {y - 8} Q{x - 34} {y + 3} {x - 16} {y - 8} Z M{x - 52} {y + 8} Q{x - 34} {y - 3} {x - 16} {y + 8} Z" fill="#7f1d1d"/>', [("Scar narrows the duct", _YEL), "Lacrimal probes, then ductoplasty"]),
+                 ("DENTURE FLANGE", lambda x, y: base(x, y) + f'<rect x="{x - 72}" y="{y + 9}" width="22" height="52" rx="6" fill="#f9a8d4" stroke="#9d174d"/>' + _arr(x - 40, y + 44, x - 40, y + 14, "#ef4444"), [("Presses on the duct from outside", _YEL), "So can muscle, tumor or node"]),
+                 ("EXTERNAL FISTULA", lambda x, y: base(x, y) + _path(f"M{x - 20} {y} L{x - 20} {y - 46}", "#38bdf8", 4) + f'<rect x="{x - 88}" y="{y - 56}" width="120" height="9" fill="#d6a07a"/>' + _dots([(x - 20, y - 62), (x - 30, y - 60), (x - 10, y - 60)], 3, "#7dd3fc"), [("Cheek is wet only at meals", _YEL), "Skin is excoriated"])],
+                [("Sialodochitis: sausage-string duct", "#f59e0b"), ("Papilla: ulcerative or fibrotic block", "#ef4444"), ("Internal fistula: opens in the mouth", "#10b981")],
+                [("Swelling at meals and no stone on any film: think of these", _WHT)])
+
+
+def _svg_m23_mucocele():
+    ext = lambda x, y: _muc(x, y - 10, 184, 72) + _dome(x, y - 8, 46, 40, "#60a5fa") + _oval(x, y + 6, 40, 20, "#7dd3fc", "none", 0) + _oval(x - 24, y + 48, 16, 9, "#fbbf24", "#78350f", 1) + _path(f"M{x - 16} {y + 42} L{x - 6} {y + 30}", "#fde68a", 4) + _path(f"M{x - 4} {y + 24} L{x + 2} {y + 16}", "#ef4444", 3, dash="2,2") + _dots([(x - 20, y), (x + 4, y - 14), (x + 18, y + 4), (x - 6, y + 8)], 3, "#1e3a8a")
+    ret = lambda x, y: _muc(x, y - 10, 184, 72) + _dome(x, y - 8, 42, 34, "#f9a8d4") + _oval(x, y + 6, 34, 22, "#7dd3fc", "#be185d", 5) + _path(f"M{x + 20} {y - 24} L{x + 12} {y - 10}", "#fde68a", 4) + _oval(x + 18, y - 21, 6, 4, "#f8fafc", "#64748b", 1) + _oval(x - 24, y + 48, 16, 9, "#fbbf24", "#78350f", 1) + _path(f"M{x - 16} {y + 42} L{x - 8} {y + 28}", "#fde68a", 4)
+    lip = lambda x, y: _lips17(x, y - 4) + _oval(x + 28, y + 16, 13, 11, "#60a5fa", "#dbeafe", 1.5)
+    return _m12("MUCOCELE AND SALIVARY DUCT CYST (TOM p638-641, DMR p888)",
+                [("EXTRAVASATION: MUCOCELE", ext, [("Torn duct, no epithelial lining", _YEL), "Not a true cyst"]), ("RETENTION: DUCT CYST", ret, [("Blocked duct, epithelial lining", _YEL), "True cyst, older patients"]), ("USUAL PLACE", lip, [("Lower lip, bluish dome, 5 to 10 mm", "#7dd3fc"), "Young patients"])],
+                [("Remove the feeding glands too", "#10b981"), ("T1 dark, T2 bright", "#38bdf8"), ("No enhancement inside", "#a78bfa")],
+                [("A firm lump of the UPPER lip: think of a tumor first (extra)", _RED)])
+
+
+def _svg_m23_ranula():
+    sim = lambda x, y: _floor23(x, y, _oval(x + 26, y - 4, 27, 17, "#38bdf8", "#dbeafe", 1.5))
+    plu = lambda x, y: _floor23(x, y, _oval(x + 26, y - 4, 20, 13, "#38bdf8", "#dbeafe", 1.5) + _path(f"M{x + 28} {y + 6} L{x + 28} {y + 30}", "#38bdf8", 10) + _oval(x + 24, y + 44, 30, 16, "#38bdf8", "#dbeafe", 1.5))
+    der = lambda x, y: _floor23(x, y, _oval(x, y + 6, 24, 16, "#fde68a", "#713f12", 1.5))
+    return _m12("RANULA (TOM p639-640)",
+                [("SIMPLE", sim, [("Above the mylohyoid (red)", "#7dd3fc"), "Blue dome, one side of the frenum"]), ("PLUNGING", plu, [("Passes into the neck", "#7dd3fc"), "Bidigital palpation"]), ("NOT THIS: DERMOID", der, [("Midline, does not glow", _YEL)])],
+                [("Looks like a frog's belly", "#10b981"), ("Fluctuant, brilliantly translucent", "#38bdf8"), ("T1 low, T2 very high", "#a78bfa")],
+                [("Mucocele of the floor of the mouth, from the sublingual or submandibular ducts", _WHT)])
+
+
+def _jowl23(x, y, col="#fbbf24", both=True, s=0.95):
+    return _face(x, y, s) + "".join(_glow(x + k * 45 * s, y + 20 * s, 14 * s, 26 * s, col, 0.75) for k in ((-1, 1) if both else (1,)))
+
+
+def _svg_m23_sialosis():
+    leaf = lambda x, y: _tree23(x, y, 2.5, True, 0.8)
+    rash = lambda x, y: _jowl23(x, y) + _dots([(x - 26, y + 20), (x - 14, y + 26), (x + 16, y + 22), (x + 26, y + 12), (x - 4, y - 40), (x + 12, y - 36)], 3, "#ef4444") + _glow(x - 17, y - 13, 9, 6, "#ef4444", 0.6) + _glow(x + 17, y - 13, 9, 6, "#ef4444", 0.6)
+    return _m12("SIALOSIS AND ALLERGIC SIALADENITIS (TOM p641-642)",
+                [("SIALOSIS", _jowl23, [("Both parotids, painless, recurrent", _YEL), "More in females"]), ("SIALOGRAM", leaf, [("Leafless tree (TOM)", _YEL), "DMR uses this for a normal gland"]), ("ALLERGIC", rash, [("Drug, rash, conjunctivitis", _RED), "Self-limiting"])],
+                [("Cirrhosis, alcoholism", "#f59e0b"), ("Diabetes, thyroid, ovary", "#38bdf8"), ("Anorexia nervosa", "#a78bfa"), ("Potassium up, sodium down", "#10b981")],
+                [("Not a tumor and not an inflammation: treat the cause", _WHT)])
+
+
+def _svg_m23_mumps():
+    p = _open14(430, "MUMPS (TOM p642-643)")
+    p.append(_panel(24, 50, 300, 310, "BOY OF 5 TO 15 YEARS") + _jowl23(174, 176, "#f59e0b", s=1.35) + _path("M108 168 L96 152", "#fde047", 3) + _path("M240 168 L252 152", "#fde047", 3))
+    p.append(_t(174, 292, "Ear lobules pushed up", "#fde047", 11.5) + _t(174, 314, "Rubbery, no pus, red puffy papilla", _WHT, 11) + _t(174, 336, "Second side follows in 24 to 48 hours", _YEL, 11))
+    p.append(_panel(334, 50, 262, 310, "TIME LINE"))
+    for i, (a, b, c) in enumerate((("Day 0", "Infected saliva, paramyxovirus", "#38bdf8"), ("2 to 3 weeks", "Incubation ends, fever", "#fbbf24"), ("Then", "One parotid, then the other", "#f59e0b"), ("Later", "Look for complications", "#ef4444"))):
+        p.append(_oval(362, 108 + i * 62, 8, 8, c, "none", 0) + (_line(362, 118 + i * 62, 362, 160 + i * 62, "#64748b", "") if i < 3 else "") + _t(382, 104 + i * 62, a, c, 11.5, "start", "700") + _t(382, 121 + i * 62, b, _WHT, 11, "start"))
+    p.append(_panel(606, 50, 270, 310, "COMPLICATIONS") + _person(664, 206, 1.7) + _glow(664, 124, 11, 11, "#a78bfa", 0.8) + _glow(664, 190, 13, 7, "#f59e0b", 0.9) + _glow(664, 234, 10, 8, "#ef4444", 0.9))
+    p.append(_t(726, 122, "brain, ear", "#c4b5fd", 11, "start") + _t(726, 198, "pancreas", "#fbbf24", 11, "start") + _t(726, 236, "testis: orchitis in", _RED, 11, "start") + _t(726, 252, "20 percent of men", _RED, 11, "start"))
+    p.append(_t(450, 390, "Vaccine at 12 to 15 months, again at 4 to 5 years", _GRN, 12) + _t(450, 414, "Clear saliva with fever: mumps. Pus: bacteria.", _YEL, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m23_acute():
+    p = _open14(440, "ACUTE BACTERIAL SIALADENITIS (TOM p643-644)")
+    p.append(_panel(24, 50, 420, 320, "ONE HOT, TENDER PAROTID"))
+    x, y, s = 246, 206, 2.0
+    p.append(_prof(x, y, s) + _glow(x + 4, y + 34, 56, 66, "#ef4444", 0.35) + _pg23(x, y, s, "#ef4444") + _path(f"M{x - 32} {y + 18} L{x - 72} {y + 26}", "#fde68a", 5) + _dots([(x - 78, y + 28), (x - 86, y + 34), (x - 78, y + 40)], 4, "#fef08a"))
+    p.append(_t(94, 262, "pus at the duct", "#fef08a", 11, weight="700") + _t(80, 160, "red, warm skin", _RED, 11) + _arr(x + 30, y + 84, x + 40, y + 126, "#f59e0b") + _t(x + 122, y + 122, "neck spaces", "#f59e0b", 10.5) + _arr(x + 46, y + 8, x + 100, y - 14, "#f59e0b") + _t(x + 140, y - 24, "ear canal", "#f59e0b", 10.5) + _arr(x - 6, y + 60, x - 70, y + 104, "#f59e0b") + _t(x - 104, y + 120, "skin", "#f59e0b", 10.5))
+    p.append(_panel(456, 50, 420, 320, "WHY, WHO, WHAT TO DO") + _wrap(666, 94, [("Germs climb the duct when flow is low or blocked", _WHT), ("Penicillin resistant Staphylococcus aureus, Streptococcus viridans", _YEL), ("After surgery: day 5 to 7", _YEL), ("Culture the pus", "#38bdf8"), ("Hydrate the patient", _GRN), ("Parenteral antibiotics at once", _GRN), ("Drain if it does not settle", _GRN)], 48, 12, 19, 13))
+    p.append(_t(450, 402, "NO sialogram in the acute stage (DMR p885)", _RED, 12.5, weight="700") + _t(450, 424, "An elderly dehydrated patient can die of it", _WHT, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m23_chronic():
+    ect = lambda x, y: _tree23(x, y, 10) + _dots([(x + a, y + b) for a, b in _TIP23], 6)
+    sau = lambda x, y: _field(x, y, 184, 126, "#1e293b") + _duct23(x, y, 3) + "".join(_oval(x + a, y + b, 13, 8, "#f8fafc", "none", 0) for a, b in ((-68, 11), (-36, 5), (-4, 0), (24, -5)))
+    hard = lambda x, y: _floor23(x, y, _oval(x + 50, y + 34, 26, 18, "#a16207", "#fde68a", 2.5) + _oval(x + 40, y + 28, 5, 4, "#f8fafc", "#64748b", 1))
+    return _m12("CHRONIC SIALADENITIS: TWO FORMS (TOM p644-645)",
+                [("CHRONIC BACTERIAL", ect, [("Ectasias and a wide main duct", _YEL), "Parotid, child of 3 to 5 years"]), ("CHRONIC SCLEROSING", sau, [("Sausage link, no terminal branches", _YEL)]), ("KUTTNER'S DISEASE", hard, [("Hard submandibular mass", "#fbbf24"), "After stones and infection; feels like a tumor"])],
+                [("Streptococcus viridans, E. coli, Proteus", "#ef4444"), ("Intraductal erythromycin or tetracycline", "#10b981"), ("15 mg/mL", "#38bdf8")],
+                [("Minimal pain, one side, flecks of pus; last steps are duct ligation and gland removal", _WHT)])
+
+
+def _svg_m23_sjogren():
+    p = _open14(460, "SJOGREN'S SYNDROME: THE TRIAD (TOM p646)")
+    p.append(_path("M450 96 L250 330 L650 330 Z", "#a78bfa", 2.5, "#17203d"))
+    p.append(_oval(450, 100, 66, 40, "#101a33", "#38bdf8", 2) + _path("M414 100 Q450 74 486 100 Q450 126 414 100 Z", "#1e293b", 1.5, "#f8fafc") + _oval(450, 100, 11, 11, "#1e3a8a", "none", 0) + _path("M418 96 L436 100 M464 100 L484 96", "#ef4444", 1.6))
+    p.append(_oval(250, 326, 66, 56, "#101a33", "#ef4444", 2) + _tng(250, 328, 0.75, "#dc2626", False) + _path("M236 310 L262 316 M234 330 L264 334 M240 348 L260 346", "#7f1d1d", 2))
+    p.append(_oval(650, 326, 66, 56, "#101a33", "#fbbf24", 2) + "".join(_path(f"M{618 + i * 16} 366 L{614 + i * 18} 304", "#d6a07a", 9) + _oval(616 + i * 17, 334, 7, 7, "#ef4444", "#7f1d1d", 1) for i in range(5)))
+    p.append(_t(450, 160, "DRY EYES", "#38bdf8", 12.5, weight="700") + _t(250, 402, "DRY MOUTH, red lobulated tongue", _RED, 11.5, weight="700") + _t(650, 402, "RHEUMATOID ARTHRITIS", _YEL, 11.5, weight="700"))
+    p.append(_wrap(450, 214, [("PRIMARY = eyes + mouth", "#7dd3fc"), ("SECONDARY = plus a connective tissue disease", _YEL), "Lymphocytes round the ducts destroy the gland"], 34, 11.5, 17, 9))
+    p.append(_wrap(126, 100, [("Primary: HLA-B8, DR3", "#7dd3fc"), ("Secondary: HLA-B8, DR4, BW44", _YEL)], 30, 11.5, 17, 9) + _wrap(774, 100, [("About 90 percent are females", _WHT), "Henrik Sjogren, 1933", ("Severe cervical caries, clicking speech", _RED)], 28, 11.5, 17, 9))
+    p.append(_t(450, 438, "Sandy eyes, burning mouth and new cervical caries: do a Schirmer test before new crowns (scene is extra)", _WHT, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m23_sjogren_dx():
+    p = _open14(440, "SJOGREN'S SYNDROME: THE TESTS (TOM p647, DMR p887)")
+    p.append(_panel(24, 50, 270, 320, "SCHIRMER TEST") + _path("M70 130 Q159 76 248 130 Q159 178 70 130 Z", "#d6a07a", 3, "#f8fafc") + _oval(159, 128, 24, 24, "#1e3a8a", "none", 0) + '<rect x="196" y="140" width="20" height="130" fill="#fef9c3" stroke="#a16207"/><rect x="197" y="141" width="18" height="24" fill="#7dd3fc"/>' + "".join(_path(f"M216 {152 + i * 14} h7", "#cbd5e1", 1.2) + _t(238, 156 + i * 14, str(i * 5), "#cbd5e1", 9.5) for i in range(1, 8)))
+    p.append(_t(104, 222, "strip in the", _WHT, 11) + _t(104, 238, "lower lid", _WHT, 11) + _wrap(159, 300, [("Below 5 mm in 5 minutes (text)", _YEL), ("Below 8 mm (Table 23.1)", "#fdba74")], 40, 11.5, 17))
+    p.append(_panel(304, 50, 300, 320, "SIALOGRAM") + _tree23(454, 162, 3, False, 0.6) + _dots([(454 + a, 162 + b) for a, b in _TIP23 + [(18, -20), (40, 0), (60, 32), (4, 18), (-24, -30), (66, -44), (36, 40), (-20, 34), (44, -22), (22, 22), (-30, 26), (34, 12)]], 3.6))
+    p.append(_wrap(454, 252, [("Snowstorm with a normal main duct", _YEL), "Also cherry blossom, branchless fruit laden tree", ("Punctate under 1, globular 1 to 2, cavitary over 2 mm", "#7dd3fc")], 44, 11.5, 17, 8))
+    p.append(_panel(614, 50, 262, 320, "LIP BIOPSY") + _lips17(745, 136, s=1.1) + _path("M716 158 H774", "#fde047", 3) + _dots([(728, 166), (742, 168), (758, 166)], 4, "#fbbf24"))
+    p.append(_wrap(745, 214, [("Minor glands of the lower lip mirror the major glands", _YEL), "Safe and easy to reach", ("Rose Bengal stains the damaged cornea pink", "#f9a8d4")], 36, 11.5, 17, 10))
+    p.append(_t(450, 404, "HIV parotid: multiple cysts and diffuse cervical nodes, not dots (DMR p887)", _WHT, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m23_mikulicz():
+    mik = lambda x, y: _jowl23(x, y) + "".join(_glow(x + k * 26, y - 27, 11, 7, "#fbbf24", 0.85) for k in (-1, 1))
+    hee = lambda x, y: _jowl23(x, y) + "".join(_glow(x + k * 17, y - 13, 10, 7, "#ef4444", 0.65) for k in (-1, 1)) + _path(f"M{x + 8} {y + 29} Q{x + 18} {y + 36} {x + 22} {y + 44}", "#ef4444", 3)
+    rec = lambda x, y: _jowl23(x, y, "#fb923c", False)
+    return _m12("MIKULICZ, HEERFORDT AND RECURRENT PAROTITIS (TOM p648-649)",
+                [("MIKULICZ'S DISEASE, 1888", mik, [("Lacrimal and salivary glands, painless", _YEL), "Epimyoepithelial islands"]), ("HEERFORDT'S SYNDROME", hee, [("Uveitis, parotids, facial palsy", _RED), "A form of sarcoidosis"]), ("RECURRENT PAROTITIS", rec, [("Boys, onset at 3 to 4 years", "#fdba74"), "May stop at puberty"])],
+                [("Mikulicz: remove surgically", "#f59e0b"), ("Heerfordt: none or corticosteroid", "#10b981"), ("Uveitis comes first", "#ef4444")],
+                [("Red eyes with facial palsy and both parotids firm: sarcoid, not cancer (contrast is extra)", _WHT)])
+
+
+def _svg_m23_tumor_class():
+    p = _open14(440, "SALIVARY TUMORS: RISK AND SIZE (TOM p649-650, DMR p893)")
+    p.append(_panel(24, 50, 440, 310, "MALIGNANT SHARE BY GLAND (DMR p893)"))
+    for i, (a, v, s, c) in enumerate((("Parotid", 20, "20", "#10b981"), ("Submandibular", 60, "50 to 60", "#fbbf24"), ("Minor", 75, "60 to 75", "#f59e0b"), ("Sublingual", 90, "90", "#ef4444"))):
+        h = round(v * 2.1)
+        p.append(f'<rect x="{60 + i * 100}" y="{306 - h}" width="64" height="{h}" rx="4" fill="{c}"/>' + _t(92 + i * 100, 298 - h, s, c, 12, weight="700") + _t(92 + i * 100, 324, a, _WHT, 11))
+    p.append(_line(44, 306, 446, 306, "#94a3b8", "") + _t(244, 346, "percent; smaller gland, bigger danger", "#94a3b8", 10.5))
+    p.append(_panel(476, 50, 400, 310, "SPIRO T STAGES (TOM p649)"))
+    for x, r, a, b, c in ((536, 24, "T1", "0 to 3 cm", "#10b981"), (636, 42, "T2", "3.1 to 6 cm", "#fbbf24"), (782, 66, "T3", "over 6 cm", "#ef4444")):
+        p.append(_oval(x, 176, r, r, "#1e293b", c, 3) + _t(x, 181, a, c, 14, weight="700") + _t(x, 270, b, _WHT, 11.5))
+    p.append(_t(676, 300, "T3 also if fixed, ulcerated or with facial palsy", _RED, 11.5) + _t(676, 326, "Joint Committee: T1 2 cm or less, T2 2 to 4, T3 over 4 to 6 cm", "#94a3b8", 11))
+    p.append(_t(450, 390, "FIRM: pleomorphic, adenoid cystic, high grade mucoepidermoid. SOFT: Warthin, low grade mucoepidermoid.", _YEL, 11.5) + _t(450, 414, "Ill-defined margin, fat invasion and bone destruction suggest malignancy (DMR p895)", _WHT, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m23_pleomorphic():
+    lump = lambda x, y: _prof(x, y) + _blob(x + 6, y + 24, 17, "#78350f", "#fbbf24", 1.5)
+    dumb = lambda x, y: _ax23(x, y, _path(_pt22("M 4 -26 Q 34 -46 40 -20 Q 26 -10 22 4 Q 48 10 44 34 Q 14 44 -2 26 Q -6 12 8 0 Q 14 -12 4 -26 Z", x, y), "#78350f", 1.5, "#f59e0b") + _t(x - 34, y - 9, "ramus", "#0b1329", 9.5) + _oval(x + 62, y - 6, 9, 13, "#e2e8f0", "#475569", 1))
+    return _m12("PLEOMORPHIC ADENOMA (TOM p650-651, DMR p889-891)",
+                [("CLINICAL", lump, [("Slow, painless, rubbery, bosselated", _YEL), "Not fixed; women"]), ("DUMBBELL TUMOR", dumb, [("Squeezes between ramus and stylomandibular ligament", _YEL), "Superficial and deep parts"]), ("SIALOGRAM", _ball23, [("Ball in hand", _YEL), "Cold on the scan"])],
+                [("Commonest salivary tumor", "#fbbf24"), ("Parotid: 90 (TOM) or 80 percent (DMR)", "#38bdf8"), ("Remove the lobe with the tumor", "#10b981")],
+                [("Recurs in 5 to 30 percent (TOM p651) or nearly 50 percent (DMR p889)", _WHT), ("Sudden growth, pain or facial palsy: it has turned malignant", _RED)])
+
+
+def _svg_m23_warthin():
+    scan = lambda x, y: _prof(x, y, 1.0, "#1e293b") + _pg23(x, y, 1.0, "#38bdf8", 0.6) + _oval(x + 12, y + 36, 10, 9, "#fde047", "#ef4444", 2.5)
+    return _m12("WARTHIN'S TUMOR AND ONCOCYTOMA (TOM p652-653, DMR p891)",
+                [("WARTHIN: MICROSCOPE", lambda x, y: _oc23(x, y, "warthin"), [("Papillae in a cyst, germinal centers", _YEL)]), ("SCAN", scan, [("Hot nodule, lower pole", _YEL), "Both tumors are hot"]), ("ONCOCYTOMA: MICROSCOPE", lambda x, y: _oc23(x, y, "onco"), [("Rows of eosinophilic cells", _YEL)])],
+                [("Warthin: men 5 to 1, 1 to 3 cm", "#38bdf8"), ("Doughy, often both sides", "#fbbf24"), ("Oncocytoma: women, 3 to 5 cm", "#f472b6")],
+                [("Warthin's tumor is the second commonest benign salivary lesion; oncocytoma is under 1 percent", _WHT)])
+
+
+def _svg_m23_other_benign():
+    f = lambda k: lambda x, y: _oc23(x, y, k)
+    return _m12("FOUR LESS COMMON BENIGN TUMORS (TOM p652-653)",
+                [("BASAL CELL ADENOMA", f("basal"), [("Baseloid islands in a capsule", _YEL), "Parotid, women over 60"]), ("CANALICULAR ADENOMA", f("canal"), [("Double row strands, party wall", _YEL), "Upper lip, minor glands only"]), ("MYOEPITHELIOMA", f("myo"), [("Spindle or plasmacytoid cells", _YEL), "Parotid and palate"]), ("DUCTAL PAPILLOMA", f("pap"), [("Fronds inside a duct", _YEL), "Three types"])],
+                [("Intraductal papilloma", "#f9a8d4"), ("Inverted ductal papilloma", "#f9a8d4"), ("Sialadenoma papilliferum", "#f9a8d4")],
+                [("Upper lip nodule over 60 years: more likely canalicular adenoma than mucocele (comparison is extra)", _WHT)])
+
+
+def _svg_m23_hemangioma():
+    baby = lambda x, y: _face(x, y, 0.92, "#8b7a86") + _glow(x + 40, y + 24, 20, 28, "#4f46e5", 0.8) + _dots([(x + 32, y + 14), (x + 44, y + 28), (x + 38, y + 38)], 2.5, "#c7d2fe")
+    phleb = lambda x, y: "".join(_oval(x + a, y + b, r, r, "#cbd5e1", "#f8fafc", 2) + _oval(x + a, y + b, r * 0.35, r * 0.35, "#0b1329", "none", 0) for a, b, r in ((-36, -18, 17), (18, -28, 13), (4, 22, 20), (48, 14, 11)))
+    mri = lambda x, y: _ax23(x, y, _blob(x + 28, y + 8, 28, "#f8fafc", "#ffffff", 1.5))
+    return _m12("HEMANGIOMA OF THE PAROTID (TOM p659, DMR p893)",
+                [("INFANT", baby, [("Soft, blue skin, one side", "#a5b4fc"), "Female; 85 percent in the parotid"]), ("PHLEBOLITHS", phleb, [("Radiolucent center", _YEL), "Several, not in a duct"]), ("MRI, T2", mri, [("Very bright on T2", _WHT), "Like muscle on T1; enhances intensely"])],
+                [("Commonest non-epithelial tumor", "#a78bfa"), ("Sialolith: one, no dark center", "#f59e0b"), ("Wait first: may go by itself", "#10b981")],
+                [("A soft parotid swelling with a birthmark in a baby is a hemangioma", _YEL)])
+
+
+def _svg_m23_mucoepidermoid():
+    mand = lambda x, y: _mand22(x, y) + "".join(_oval(x + a, y + b, rx, ry, "#0b1329", "#f8fafc", 1.8) for a, b, rx, ry in ((-30, 10, 12, 9), (-10, 6, 11, 9), (8, 12, 10, 9), (-20, 22, 9, 6))) + _path(_pt22("M 52 -8 Q 34 34 -64 33", x, y), "#fde047", 2.5, dash="6,3")
+    pal = lambda x, y: _pal20(x, y, over=_oval(x + 24, y + 6, 14, 12, "#7c3aed", "#c4b5fd", 1.5))
+    return _m12("MUCOEPIDERMOID CARCINOMA (TOM p654-656, DMR p895)",
+                [("THREE CELL TYPES", lambda x, y: _oc23(x, y, "muco"), [("Mucus (blue), epidermoid (pink), intermediate (dots)", _YEL)]), ("PERIPHERAL", pal, [("Blue or red painless palatal lump", "#c4b5fd"), "Can pass for a mucocele: biopsy"]), ("CENTRAL", mand, [("Soap bubble or honeycomb above the canal", _YEL), "Premolar-molar, females"])],
+                [("One-third of malignant ones", "#fbbf24"), ("Low grade: like pleomorphic", "#10b981"), ("High grade: 50 percent recur", "#ef4444")],
+                [("Term from Stewart, Foote and Becker, 1945; 6 to 9 percent of salivary tumors", _WHT)])
+
+
+def _svg_m23_acinic_adenoid():
+    pal = lambda x, y: _pal20(x, y, over=_oval(x - 22, y + 4, 15, 12, "#be123c", "#fecdd3", 1.5))
+    return _m12("ACINIC CELL, ADENOID CYSTIC AND PLGA (TOM p656-657, DMR p896)",
+                [("ACINIC CELL TUMOR", lambda x, y: _oc23(x, y, "acinic"), [("Cells like normal acini", _YEL), "Tail of the parotid, women 2 to 1"]), ("ADENOID CYSTIC", lambda x, y: _oc23(x, y, "cribriform"), [("Swiss cheese; hugs the nerve", _RED), "Also called cylindroma"]), ("PLGA", pal, [("Palate, mean age 59, females", _YEL), "First described in 1984"])],
+                [("Acinic: 8 to 59 percent recur", "#fbbf24"), ("Adenoid cystic: 60 to 92 percent", "#ef4444"), ("Nerve spread: post-contrast MRI", "#38bdf8")],
+                [("Pain or facial weakness out of proportion to a small lump: think of adenoid cystic carcinoma", _WHT)])
+
+
+def _svg_m23_malignant_mixed():
+    p = _open14(440, "MALIGNANT MIXED TUMOR AND METASTASIS (TOM p658-659, DMR p895)")
+    p.append(_panel(24, 50, 380, 320, "SKIN CANCERS THAT DRAIN TO THE PAROTID"))
+    x, y, s = 214, 206, 2.0
+    p.append(_prof(x, y, s) + _pg23(x, y, s, "#64748b") + "".join(_oval(x + a, y + b, 8, 8, "#ef4444", "#fecaca", 1.5) for a, b in ((6, 18), (12, 48), (30, 62))))
+    for a, b, q, tx, ty in ((50, -104, "scalp", 92, -108), (-26, -56, "temple", -48, -76), (42, -14, "ear", 74, -26)):
+        p.append(_oval(x + a, y + b, 8, 6, "#111827", "#f59e0b", 2) + _arr(x + a, y + b + 10, x + 8 + a // 8, y + 8, "#f59e0b") + _t(x + tx, y + ty, q, "#fdba74", 11.5, weight="700"))
+    p.append(_t(214, 356, "Mostly melanoma and squamous carcinoma", _YEL, 11.5) + _panel(416, 50, 460, 320, "THREE MALIGNANT MIXED TYPES (DMR p895)"))
+    for i, (a, b, c) in enumerate((("CARCINOMA EX MIXED TUMOR", "Carcinoma grows inside an old benign tumor", "#f59e0b"), ("TRUE MALIGNANT MIXED TUMOR", "Both parts are malignant", "#ef4444"), ("METASTASIZING MIXED TUMOR", "Looks benign but spreads", "#a78bfa"))):
+        q = 88 + i * 74
+        p.append(f'<rect x="432" y="{q}" width="428" height="62" rx="8" fill="#0b1329" stroke="{c}" stroke-width="1.6"/>' + _t(646, q + 25, a, c, 12, weight="700") + _t(646, q + 46, b, _WHT, 11.5))
+    p.append(_t(646, 330, "About ten years older than the benign form", _YEL, 11.5) + _t(646, 350, "1 percent of parotid tumors, 7 percent of malignant ones", _WHT, 11))
+    p.append(_t(450, 402, "Old slow lump, sudden growth, pain, facial palsy: treat as malignant", _RED, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m23_sialometaplasia():
+    ulc = lambda x, y: _pal20(x, y, over=_oval(x + 22, y + 4, 17, 14, "#7f1d1d", "#fde68a", 2.5) + _oval(x + 22, y + 4, 9, 7, "#1c0a0a", "none", 0))
+    bone = lambda d, c: lambda x, y: _path(_pt22("M -84 40 L -84 -10 " + d + " L 84 -10 L 84 40 Z", x, y), c, 2.5, "#475569") + _path(f"M{x - 84} {y + 40} H{x + 84}", "#64748b", 2)
+    return _m12("NECROTIZING SIALOMETAPLASIA AND PALATAL TUMORS (TOM p659-660)",
+                [("CRATER ON THE PALATE", ulc, [("1 to 3 cm, deep, little pain", _YEL), "Males, 4th and 5th decades"]), ("BENIGN TUMOR AND BONE", bone("L -40 -10 Q 0 34 40 -10", "#f8fafc"), [("Saucer-like depression, smooth", _GRN)]), ("MALIGNANT TUMOR AND BONE", bone("L -42 -10 L -34 8 L -26 2 L -18 22 L -8 12 L 0 28 L 10 10 L 20 20 L 28 2 L 36 8 L 42 -10", "#ef4444"), [("Ragged defect", _RED)])],
+                [("Cause: ischemia of minor glands", "#ef4444"), ("Heals in 6 to 12 weeks", "#10b981"), ("Biopsy, do not resect", "#38bdf8")],
+                [("Minor gland tumors: posterior hard palate, women, often malignant (TOM p659-660, DMR p893)", _WHT)])
+
+
+REGISTRY.update({
+    "om_m23_gland_anatomy": _svg_m23_gland_anatomy, "om_m23_minor_glands": _svg_m23_minor_glands, "om_m23_saliva": _svg_m23_saliva, "om_m23_examination_enlargement": _svg_m23_examination,
+    "om_m23_classification_tests": _svg_m23_classification, "om_m23_plain_film_sialography": _svg_m23_sialography, "om_m23_sialographic_signs": _svg_m23_signs, "om_m23_ultrasound_scintigraphy": _svg_m23_scintigraphy,
+    "om_m23_ct_mri": _svg_m23_ct_mri, "om_m23_developmental": _svg_m23_developmental, "om_m23_stafne": _svg_m23_stafne, "om_m23_sialorrhea": _svg_m23_sialorrhea, "om_m23_xerostomia_features": _svg_m23_xerostomia,
+    "om_m23_xerostomia_management": _svg_m23_xero_mgmt, "om_m23_sialolithiasis_features": _svg_m23_sialolith, "om_m23_sialolithiasis_radiology": _svg_m23_sialo_rad, "om_m23_other_obstruction": _svg_m23_obstruction,
+    "om_m23_mucocele_duct_cyst": _svg_m23_mucocele, "om_m23_ranula": _svg_m23_ranula, "om_m23_sialosis_allergic": _svg_m23_sialosis, "om_m23_mumps_cmv": _svg_m23_mumps, "om_m23_acute_bacterial": _svg_m23_acute,
+    "om_m23_chronic_sialadenitis": _svg_m23_chronic, "om_m23_sjogren_features": _svg_m23_sjogren, "om_m23_sjogren_diagnosis": _svg_m23_sjogren_dx, "om_m23_mikulicz_uveoparotid": _svg_m23_mikulicz,
+    "om_m23_tumor_classification": _svg_m23_tumor_class, "om_m23_pleomorphic_adenoma": _svg_m23_pleomorphic, "om_m23_warthin_oncocytoma": _svg_m23_warthin, "om_m23_other_benign": _svg_m23_other_benign,
+    "om_m23_hemangioma": _svg_m23_hemangioma, "om_m23_mucoepidermoid": _svg_m23_mucoepidermoid, "om_m23_acinic_adenoid_adenocarcinoma": _svg_m23_acinic_adenoid,
+    "om_m23_malignant_mixed_metastatic": _svg_m23_malignant_mixed, "om_m23_necrotizing_sialometaplasia": _svg_m23_sialometaplasia,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m23_gland_anatomy": {"title": "Three Water Tanks", "analogy": "Three pairs of tanks feed one room. The biggest tank sits by the ear, but the middle one under the jaw does most of the daily work. Each has its own pipe and tap."},
+    "om_m23_minor_glands": {"title": "Drip Irrigation", "analogy": "Big pumps flood the field at mealtimes. The minor glands are the drip pipes that keep the soil damp all day."},
+    "om_m23_saliva": {"title": "Tap Water With a Pinch of Salt", "analogy": "Saliva is almost all water. The tiny half percent of solids does the digesting, buffering and guarding."},
+    "om_m23_examination_enlargement": {"title": "The Hosepipe Question", "analogy": "If a hose bulges only when the tap is opened, the end is blocked. A gland that swells only at meals is the same."},
+    "om_m23_classification_tests": {"title": "Map, Meter and Camera", "analogy": "A sialogram is the map of the pipes, the technetium scan is the flow meter, and MRI is the camera that shows the lump."},
+    "om_m23_plain_film_sialography": {"title": "Winter Trees", "analogy": "Fill a gland with dye and you see bare branches. The parotid is a tall tree in winter; the submandibular gland is a short bush."},
+    "om_m23_sialographic_signs": {"title": "Reading Shapes", "analogy": "Sausages mean a scarred pipe, snow means leaking ends, and a hand holding a ball means something solid is pushing the branches apart."},
+    "om_m23_ultrasound_scintigraphy": {"title": "Fill, Hold, Flush", "analogy": "Like testing a cistern: watch it fill, watch it hold, then pull the lemon chain and see if it empties."},
+    "om_m23_ct_mri": {"title": "Bone Expert and Flesh Expert", "analogy": "CT is the mason who knows hard things such as bone and stones. MRI is the butcher who knows soft tissue."},
+    "om_m23_developmental": {"title": "Building Errors", "analogy": "The builder can forget the tank, forget the pipe, build it in the wrong room or add an extra one."},
+    "om_m23_stafne": {"title": "Thumb Print in Clay", "analogy": "Press a thumb into the inside of a clay pot. From the front it looks like a hole, but nothing is missing inside the clay. The gland is the thumb."},
+    "om_m23_sialorrhea": {"title": "Overflowing Sink", "analogy": "A sink overflows when the tap is too open or the drain is slow. In most drooling children the drain, which is swallowing, is at fault."},
+    "om_m23_xerostomia_features": {"title": "River in Drought", "analogy": "When the river dries, the mud cracks, weeds grow and the banks crumble. In the mouth that is fissures, candida and caries."},
+    "om_m23_xerostomia_management": {"title": "Garden in a Dry Season", "analogy": "Find who closed the tap, pump what is left, bring water in buckets, and shade the plants."},
+    "om_m23_sialolithiasis_features": {"title": "Pebble in a Garden Hose", "analogy": "At mealtime the pump starts, the pebble blocks the hose and the pipe behind it swells and hurts. When the pump stops, it eases."},
+    "om_m23_sialolithiasis_radiology": {"title": "Pearl in Layers", "analogy": "A stone grows like a pearl, one shell over another. That is why the film shows rings."},
+    "om_m23_other_obstruction": {"title": "Blocked Without a Pebble", "analogy": "A hose can also be blocked by slime, by a kink or by someone standing on it. Those are the plug, the stricture and the denture flange."},
+    "om_m23_mucocele_duct_cyst": {"title": "Burst Pipe or Blocked Pipe", "analogy": "A burst pipe makes a puddle with no walls: the mucocele. A blocked pipe balloons but keeps its own wall: the duct cyst."},
+    "om_m23_ranula": {"title": "Frog's Belly Under the Tongue", "analogy": "A frog puffs out a thin, bluish, see-through belly. A ranula does the same under one side of the tongue."},
+    "om_m23_sialosis_allergic": {"title": "Overfed, Not Injured", "analogy": "The gland is like a cushion that has been overstuffed. It is bigger, but it is not hot, sore or cancerous."},
+    "om_m23_mumps_cmv": {"title": "Uninvited Guest With Luggage", "analogy": "The mumps virus first settles in the parotids, then may carry its bags to the testes, pancreas or brain."},
+    "om_m23_acute_bacterial": {"title": "Fish Swimming Upstream", "analogy": "A strong stream keeps fish out. When the saliva stream becomes weak, germs swim up the duct."},
+    "om_m23_chronic_sialadenitis": {"title": "Old Drain That Keeps Clogging", "analogy": "Each block and flood leaves the pipe wider and the wall more scarred until the tank turns to stone-hard scar."},
+    "om_m23_sjogren_features": {"title": "Guards Who Attack the Fountain", "analogy": "The body's own guards mistake the fountains for enemies and break them, so eyes and mouth run dry."},
+    "om_m23_sjogren_diagnosis": {"title": "Blotting Paper", "analogy": "Schirmer's strip is blotting paper hung on the eyelid. A dry eye barely wets it."},
+    "om_m23_mikulicz_uveoparotid": {"title": "Two Look-alike Neighbors", "analogy": "Both have full cheeks. One has puffy eyelids and no other trouble; the other has red eyes and a drooping face."},
+    "om_m23_tumor_classification": {"title": "Small Shop, Bigger Risk", "analogy": "The big shop has most of the customers but few thieves. The smallest shop has few customers, yet nearly all are thieves. That is the parotid and the sublingual gland."},
+    "om_m23_pleomorphic_adenoma": {"title": "Mixed Fruit Bag With a Thin Skin", "analogy": "Many tissues sit in one bag whose skin has bulges. If you only shell out the bag, a bulge stays and grows again."},
+    "om_m23_warthin_oncocytoma": {"title": "Warm Bulbs on the Scan", "analogy": "Most lumps are switched-off bulbs. These two stay lit because they hold the tracer and have no pipe to let it out."},
+    "om_m23_other_benign": {"title": "Rare Cousins", "analogy": "They belong to the same family as the mixed tumor, but each wears only one kind of clothes, so the microscope tells them apart."},
+    "om_m23_hemangioma": {"title": "Sponge Full of Blood", "analogy": "It is soft and blue like a wet sponge. Small pebbles with a hole in the middle may form inside its slow streams."},
+    "om_m23_mucoepidermoid": {"title": "Three Workers in One Factory", "analogy": "One worker makes mucus, one makes skin and one can become either. The more mucus workers, the calmer the factory."},
+    "om_m23_acinic_adenoid_adenocarcinoma": {"title": "Swiss Cheese on a Wire", "analogy": "Adenoid cystic carcinoma looks like cheese with holes and creeps along nerves the way ivy follows a wire."},
+    "om_m23_malignant_mixed_metastatic": {"title": "Quiet Neighbor Turns Violent", "analogy": "A lump that behaved for years suddenly grows, hurts and pulls down the face. Something inside has changed."},
+    "om_m23_necrotizing_sialometaplasia": {"title": "Burnt Patch on a Lawn", "analogy": "When water to one patch is cut off, the grass dies and leaves an ugly hole. Leave it alone and it grows back."},
+})
+
+FLASHCARDS.update({
+    "om_m23_gland_anatomy": [{"q": "When do the parotid and submandibular buds appear?", "a": "Sixth week (TOM p625)."}, {"q": "When does the sublingual bud appear?", "a": "Eighth week (TOM p625)."}, {"q": "Weight of the parotid?", "a": "About 15 grams (TOM p625)."}, {"q": "Where does Stensen's duct open?", "a": "Opposite the upper second molar (TOM p625)."}, {"q": "Which duct has the thinner wall?", "a": "Wharton's duct (TOM p626)."}],
+    "om_m23_minor_glands": [{"q": "Main job of the minor glands?", "a": "Keeping the oral mucosa moist (TOM p626)."}, {"q": "Which minor glands are serous?", "a": "Von Ebner's glands (TOM p626)."}, {"q": "Which glands are purely mucus?", "a": "Palatine, glossopalatine and posterior lingual (TOM p626)."}, {"q": "Where are the glands of Blandin and Nuhn?", "a": "Near the apex of the tongue on its inferior surface (TOM p626)."}, {"q": "What do labial glands contain?", "a": "Mucus tubules with serous demilunes (TOM p626)."}],
+    "om_m23_saliva": [{"q": "How much saliva is made daily?", "a": "About 1.5 liters (TOM p626)."}, {"q": "Which gland gives the largest share?", "a": "Submandibular, 70 percent (TOM p626)."}, {"q": "Normal pH of saliva?", "a": "6.7 to 7.4 (TOM p626)."}, {"q": "Resting flow rate?", "a": "0.3 to 0.4 mL per minute (TOM p627)."}, {"q": "Who developed the parotid cup?", "a": "Lashley, 1916 (TOM p627)."}],
+    "om_m23_examination_enlargement": [{"q": "Direction of milking the parotid?", "a": "From behind forwards (TOM p628)."}, {"q": "Gland or node: which one moves sideways?", "a": "The lymph node (TOM p628)."}, {"q": "Swelling at meals suggests?", "a": "Obstruction (DMR p870)."}, {"q": "Feel of a malignant gland tumor?", "a": "Rock hard (DMR p869)."}, {"q": "Gland size and cancer risk?", "a": "The smaller the gland, the greater the chance of malignancy (DMR p870)."}],
+    "om_m23_classification_tests": [{"q": "How many main groups of disorders are there?", "a": "Eight (TOM p629, DMR p867)."}, {"q": "Best test for the ducts?", "a": "Sialography (DMR p872)."}, {"q": "Best test for function?", "a": "Scintigraphy (DMR p877)."}, {"q": "Which test tells solid from cystic without radiation?", "a": "Ultrasonography (DMR p876)."}, {"q": "Best scan before tumor surgery?", "a": "MRI (DMR p880)."}],
+    "om_m23_plain_film_sialography": [{"q": "What is sialography?", "a": "Imaging of the ducts after contrast is instilled backwards into them (DMR p872)."}, {"q": "Two contraindications?", "a": "Active infection and allergy to contrast (DMR p873)."}, {"q": "Normal parotid appearance?", "a": "Tree in winter (DMR p873)."}, {"q": "Normal submandibular appearance?", "a": "Bush in winter (DMR p874)."}, {"q": "Normal width of the two main ducts?", "a": "Parotid 1 to 2 mm, submandibular 3 to 4 mm (DMR p873)."}],
+    "om_m23_sialographic_signs": [{"q": "Sign of a stone?", "a": "Filling defect with dilatation behind it (DMR p874)."}, {"q": "Sign of sialodochitis?", "a": "Sausage link appearance (DMR p874)."}, {"q": "Sign of an intrinsic tumor?", "a": "Ball in hand (DMR p875)."}, {"q": "What are the dots in sialadenitis?", "a": "Sialectasis of dilated acini (DMR p875)."}, {"q": "Which instrument pulls out a stone?", "a": "Dormia basket (DMR p876)."}],
+    "om_m23_ultrasound_scintigraphy": [{"q": "Tracer used in salivary scintigraphy?", "a": "Technetium 99m pertechnetate (DMR p877)."}, {"q": "Dose?", "a": "10 to 20 mCi (DMR p878)."}, {"q": "Three phases of the scan?", "a": "Flow, concentration and washout (DMR p878)."}, {"q": "Two hot tumors?", "a": "Warthin's tumor and oncocytoma (DMR p878)."}, {"q": "What hides the deep lobe on ultrasound?", "a": "The mandibular ramus (DMR p876)."}],
+    "om_m23_ct_mri": [{"q": "What is CT best for?", "a": "Bone, calcified stones and inflammatory disease (DMR p879)."}, {"q": "Scan of choice before tumor surgery?", "a": "MRI (DMR p880)."}, {"q": "Parotid signal on T1?", "a": "Brighter than muscle, darker than fat (DMR p880)."}, {"q": "What is dark on both T1 and T2?", "a": "Calcification, rapid blood flow and fibrous tissue (DMR p880)."}, {"q": "Do CT and MRI show function?", "a": "No (DMR p880-881)."}],
+    "om_m23_developmental": [{"q": "What is aberrancy?", "a": "Salivary tissue in a place where it is not normally found (TOM p629)."}, {"q": "Who first described aplasia?", "a": "Gruber, 1885 (TOM p629)."}, {"q": "Commonest anomaly?", "a": "Accessory parotid lobe, up to 20 percent (TOM p630)."}, {"q": "When does atresia show?", "a": "Within 2 or 3 days of birth (TOM p630)."}, {"q": "Why excise palatal hyperplasia?", "a": "It looks like a tumor, so it needs microscopy (TOM p630)."}],
+    "om_m23_stafne": [{"q": "Year of Stafne's description?", "a": "1942 (TOM p631)."}, {"q": "Site?", "a": "Below the mandibular canal near the angle (TOM p631)."}, {"q": "Size?", "a": "1 to 3 cm (TOM p631)."}, {"q": "Why is the border dense?", "a": "Rays pass tangentially through its thick wall (TOM p631)."}, {"q": "Treatment?", "a": "None (TOM p631)."}],
+    "om_m23_sialorrhea": [{"q": "Define sialorrhea.", "a": "Increased salivary secretion (TOM p631)."}, {"q": "Which nervous system drives it?", "a": "Parasympathetic (TOM p631)."}, {"q": "Why do infants drool?", "a": "Poor swallowing, not overproduction (TOM p631)."}, {"q": "Dose of atropine?", "a": "0.4 mg every 4 to 6 hours (TOM p632)."}, {"q": "How long is oral motor training tried?", "a": "At least six months before surgery (TOM p632)."}],
+    "om_m23_xerostomia_features": [{"q": "What is xerostomia?", "a": "Subjective dryness of the mouth (TOM p632)."}, {"q": "How many drugs can cause it?", "a": "About 500 (TOM p632)."}, {"q": "Most radiosensitive gland?", "a": "Parotid (TOM p632)."}, {"q": "Which acini go first after radiation?", "a": "Serous before mucus (TOM p632)."}, {"q": "What does the remaining saliva look like?", "a": "Foamy, thick and ropey (TOM p633)."}],
+    "om_m23_xerostomia_management": [{"q": "Dose of pilocarpine?", "a": "5 mg three times a day (TOM p633)."}, {"q": "Which disease excludes pilocarpine?", "a": "Asthma (TOM p633)."}, {"q": "Dose of bromhexine?", "a": "8 mg TDS (TOM p633)."}, {"q": "Base of saliva substitutes?", "a": "Carboxymethylcellulose or hydroxyethylcellulose (TOM p633)."}, {"q": "How long does pilocarpine act?", "a": "3 hours (TOM p633)."}],
+    "om_m23_sialolithiasis_features": [{"q": "Share of stones in the submandibular gland?", "a": "83 percent (TOM p634, DMR p882)."}, {"q": "Main mineral of a stone?", "a": "Hydroxyapatite (TOM p633)."}, {"q": "Typical symptom?", "a": "Pain and swelling at meals (TOM p634)."}, {"q": "What does a dry swab mean?", "a": "That duct is blocked (TOM p634)."}, {"q": "Which hurts more, duct or gland stone?", "a": "Duct stone (TOM p634)."}],
+    "om_m23_sialolithiasis_radiology": [{"q": "Film for a submandibular duct stone?", "a": "Mandibular occlusal view (TOM p634)."}, {"q": "Film for a parotid duct stone?", "a": "Periapical film in the buccal vestibule (TOM p634)."}, {"q": "Look of a calcified node?", "a": "Cauliflower (DMR p883)."}, {"q": "How is a radiolucent stone found?", "a": "As a filling defect on the sialogram (DMR p882)."}, {"q": "Treatment of a stone in the gland?", "a": "Excision of the gland (TOM p637)."}],
+    "om_m23_other_obstruction": [{"q": "What is a mucus plug?", "a": "An incompletely mineralized sialolith (TOM p637)."}, {"q": "Two types of papillary obstruction?", "a": "Acute ulcerative and chronic fibrotic (TOM p637)."}, {"q": "What dilates a stricture?", "a": "Lacrimal probes (TOM p637)."}, {"q": "Sialogram of sialodochitis?", "a": "Sausage-string duct (DMR p885)."}, {"q": "When does a parotid fistula leak?", "a": "During meals (TOM p638)."}],
+    "om_m23_mucocele_duct_cyst": [{"q": "Why is a mucocele not a true cyst?", "a": "It has no epithelial lining (TOM p638)."}, {"q": "Commonest site?", "a": "Lower lip (TOM p638)."}, {"q": "How is recurrence prevented?", "a": "Remove the feeding minor glands as well (TOM p638-639)."}, {"q": "Cause of a salivary duct cyst?", "a": "Obstruction of the duct (TOM p641)."}, {"q": "Cyst signal on MRI?", "a": "Low on T1, high on T2 (DMR p888)."}],
+    "om_m23_ranula": [{"q": "What is a ranula?", "a": "A mucocele of the floor of the mouth (TOM p639)."}, {"q": "What does it look like?", "a": "A blue dome like a frog's belly (TOM p639)."}, {"q": "Transillumination?", "a": "Brilliantly translucent (TOM p640)."}, {"q": "What is a plunging ranula?", "a": "One that extends into the neck (TOM p640)."}, {"q": "Which midline cyst is in the differential?", "a": "Sublingual dermoid, which does not transilluminate (TOM p640)."}],
+    "om_m23_sialosis_allergic": [{"q": "Nature of sialosis?", "a": "Non-neoplastic and non-inflammatory enlargement (TOM p641)."}, {"q": "Is it painful?", "a": "No (TOM p641)."}, {"q": "Name three linked diseases.", "a": "Cirrhosis, diabetes and thyroid insufficiency (TOM p641)."}, {"q": "Change in salivary ions?", "a": "Potassium up, sodium down (TOM p642)."}, {"q": "Course of allergic sialadenitis?", "a": "Self-limiting (TOM p642)."}],
+    "om_m23_mumps_cmv": [{"q": "Virus of mumps?", "a": "Paramyxovirus (TOM p642)."}, {"q": "Incubation period?", "a": "2 to 3 weeks (TOM p642)."}, {"q": "How often does orchitis occur?", "a": "In 20 percent of adult males (TOM p642)."}, {"q": "Age for vaccination?", "a": "12 to 15 months, repeated at 4 to 5 years (TOM p643)."}, {"q": "What happens to the ear lobule?", "a": "It is raised (TOM p642)."}],
+    "om_m23_acute_bacterial": [{"q": "Two usual organisms?", "a": "Staphylococcus aureus and Streptococcus viridans (TOM p643)."}, {"q": "Diagnostic sign at the duct?", "a": "Pus on milking (TOM p643-644)."}, {"q": "When does postoperative parotitis appear?", "a": "5 to 7 days after surgery (TOM p644)."}, {"q": "Is sialography allowed?", "a": "No, not in the acute stage (DMR p885)."}, {"q": "Route of antibiotics in severe cases?", "a": "Parenteral (TOM p644)."}],
+    "om_m23_chronic_sialadenitis": [{"q": "Usual age in children?", "a": "3 to 5 years (TOM p645)."}, {"q": "Sialogram of the chronic bacterial type?", "a": "Multiple ectasias with a dilated main duct (TOM p645)."}, {"q": "Intraductal antibiotic strength?", "a": "15 mg/mL (TOM p645)."}, {"q": "What is Kuttner's disease?", "a": "Chronic sclerosing sialadenitis of the submandibular gland (TOM p645)."}, {"q": "Three organisms?", "a": "Streptococcus viridans, E. coli and Proteus (TOM p644)."}],
+    "om_m23_sjogren_features": [{"q": "Parts of primary Sjogren's syndrome?", "a": "Dry eyes and dry mouth (TOM p646)."}, {"q": "What is added in the secondary form?", "a": "A connective tissue disease (TOM p646)."}, {"q": "Sex affected?", "a": "Females, about 90 percent (TOM p646)."}, {"q": "HLA types in primary disease?", "a": "B8 and DR3 (TOM p646)."}, {"q": "Look of the tongue?", "a": "Red and lobulated (TOM p646)."}],
+    "om_m23_sjogren_diagnosis": [{"q": "Classic sialogram?", "a": "Snowstorm (TOM p647)."}, {"q": "Positive Schirmer test?", "a": "Below 5 mm in 5 minutes in the text; Table 23.1 prints 8 mm (TOM p647)."}, {"q": "Site of biopsy?", "a": "Minor glands of the lower lip (TOM p647)."}, {"q": "What does Rose Bengal show?", "a": "Damaged cornea stained pink (TOM p647)."}, {"q": "Size of globular change?", "a": "1 to 2 mm (DMR p887)."}],
+    "om_m23_mikulicz_uveoparotid": [{"q": "Year of Mikulicz's report?", "a": "1888 (TOM p648)."}, {"q": "Biopsy finding in Mikulicz's disease?", "a": "Epimyoepithelial islands (TOM p648)."}, {"q": "Triad of Heerfordt's syndrome?", "a": "Uveitis, parotid swelling and facial palsy (TOM p648)."}, {"q": "It is a form of which disease?", "a": "Sarcoidosis (TOM p648)."}, {"q": "Which comes first, uveitis or parotid swelling?", "a": "Uveitis (TOM p648)."}],
+    "om_m23_tumor_classification": [{"q": "Malignant share in the parotid?", "a": "20 percent (DMR p893)."}, {"q": "Malignant share in the sublingual gland?", "a": "90 percent (DMR p893)."}, {"q": "Spiro T1?", "a": "0 to 3 cm (TOM p649)."}, {"q": "Name two soft tumors.", "a": "Warthin's tumor and low grade mucoepidermoid carcinoma (TOM p650)."}, {"q": "Three malignant signs on imaging?", "a": "Ill-defined margin, fat invasion and bone destruction (DMR p895)."}],
+    "om_m23_pleomorphic_adenoma": [{"q": "Commonest salivary gland tumor?", "a": "Pleomorphic adenoma (TOM p650)."}, {"q": "Who suggested the term?", "a": "Willis (TOM p650)."}, {"q": "Sialographic sign?", "a": "Ball in hand (TOM p651)."}, {"q": "Hot or cold on the scan?", "a": "Cold (DMR p891)."}, {"q": "Recurrence rate?", "a": "5 to 30 percent (TOM p651); nearly 50 percent (DMR p889)."}],
+    "om_m23_warthin_oncocytoma": [{"q": "Other name of Warthin's tumor?", "a": "Adenolymphoma (TOM p652)."}, {"q": "Sex ratio?", "a": "Men 5 to 1 (TOM p652)."}, {"q": "Site of Warthin's tumor?", "a": "Lower pole of the parotid (TOM p652)."}, {"q": "How common is oncocytoma?", "a": "Under 1 percent (TOM p653)."}, {"q": "Technetium scan in both?", "a": "Hot (DMR p878, p891)."}],
+    "om_m23_other_benign": [{"q": "Usual oral site of canalicular adenoma?", "a": "Upper lip (TOM p652)."}, {"q": "Its histological sign?", "a": "Double row of cells with party walls (TOM p652)."}, {"q": "Who gets basal cell adenoma?", "a": "Women over 60 (TOM p652)."}, {"q": "Two cell forms of myoepithelioma?", "a": "Spindle and plasmacytoid (TOM p653)."}, {"q": "Three ductal papillomas?", "a": "Intraductal, inverted and sialadenoma papilliferum (TOM p653)."}],
+    "om_m23_hemangioma": [{"q": "Commonest non-epithelial salivary tumor?", "a": "Hemangioma (DMR p893)."}, {"q": "Share in the parotid?", "a": "85 percent (DMR p893)."}, {"q": "Usual patient?", "a": "Female infant (DMR p893, TOM p659)."}, {"q": "Signal on T2?", "a": "Very bright (DMR p893)."}, {"q": "What marks a phlebolith?", "a": "Radiolucent center (DMR p893)."}],
+    "om_m23_mucoepidermoid": [{"q": "Three cell types?", "a": "Mucus, epidermoid and intermediate (TOM p654)."}, {"q": "Who named the tumor?", "a": "Stewart, Foote and Becker, 1945 (TOM p654)."}, {"q": "Share of malignant salivary tumors?", "a": "One-third (TOM p654)."}, {"q": "Look of the central type?", "a": "Soap bubble or honeycomb above the canal (TOM p656)."}, {"q": "Recurrence of the high grade type?", "a": "50 percent (DMR p895)."}],
+    "om_m23_acinic_adenoid_adenocarcinoma": [{"q": "Old name of adenoid cystic carcinoma?", "a": "Cylindroma (TOM p657)."}, {"q": "Its pattern?", "a": "Swiss cheese or cribriform (TOM p657)."}, {"q": "How does it spread?", "a": "Along nerve sheaths (DMR p896)."}, {"q": "Sex ratio of acinic cell tumor?", "a": "Women 2 to 1 (TOM p656)."}, {"q": "Site and mean age of PLGA?", "a": "Palate, 59 years (TOM p657)."}],
+    "om_m23_malignant_mixed_metastatic": [{"q": "Three malignant mixed types in DMR?", "a": "Carcinoma ex mixed, true malignant mixed and metastasizing mixed tumor (DMR p895)."}, {"q": "How much older are the patients?", "a": "About ten years older than with the benign form (TOM p658)."}, {"q": "Share of parotid tumors?", "a": "1 percent (TOM p658)."}, {"q": "Which cancers spread to the parotid?", "a": "Melanoma and squamous carcinoma (TOM p659)."}, {"q": "From which skin?", "a": "Scalp, temple and ear (TOM p659)."}],
+    "om_m23_necrotizing_sialometaplasia": [{"q": "Cause?", "a": "Ischemia of minor salivary glands (TOM p659)."}, {"q": "Size of the crater?", "a": "1 to 3 cm (TOM p659)."}, {"q": "Healing time?", "a": "Six to twelve weeks (TOM p659)."}, {"q": "Who is affected?", "a": "Males in the 4th and 5th decades (TOM p659)."}, {"q": "Commonest site of minor gland tumors?", "a": "Posterior hard palate (TOM p659-660)."}],
 })

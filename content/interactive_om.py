@@ -1180,3 +1180,49 @@ PAIRS.extend([
     {"id": "comp_m22_mpds_disc", "title": "MPDS versus Internal Derangement (TOM p613-619)", "table": [["MPDS", "Muscle tender, joint not tender, film normal", "Education, exercise, heat, splint"], ["Internal derangement", "Joint tender, reciprocal click, disc displaced on MRI", "Bite plane; surgery if it fails"]]},
     {"id": "comp_m22_gout_pseudo", "title": "Gout versus Pseudogout (DMR p743-744)", "table": [["Gout", "Urate; punched out bone", "Colchicine, diet"], ["Pseudogout", "Calcium pyrophosphate; fine even specks", "Remove deposits, colchicine"]]},
 ])
+# ---- TOM Chapter 23 with DMR Chapter 35 (salivary gland disorders)
+PRESETS.update({
+    "om_m23_sialographic_signs": {"title": "Pathological Sialograms (DMR p874-876)", "types": [
+        {"name": "Stone", "badge": "Filling defect", "hemodynamics": "Duct wide behind it", "summary": "Contrast is held on the emptying film."},
+        {"name": "Sialodochitis", "badge": "Sausage link", "hemodynamics": "Strictures and dilatations", "summary": "Main duct is affected; acini are normal."},
+        {"name": "Sjogren's syndrome", "badge": "Snowstorm", "hemodynamics": "Dye leaks from weak ducts", "summary": "Even dots, retention, thin few ducts."},
+        {"name": "Tumor", "badge": "Ball in hand", "hemodynamics": "Ducts displaced", "summary": "Underfilling where the mass sits."},
+    ]},
+    "om_m23_classification_tests": {"title": "Choose the Salivary Gland Test (DMR p871-881)", "types": [
+        {"name": "Sialography", "badge": "Ducts", "hemodynamics": "Contrast into the duct", "summary": "Not in acute infection or contrast allergy."},
+        {"name": "Scintigraphy", "badge": "Function", "hemodynamics": "Tc 99m pertechnetate", "summary": "Warthin's tumor and oncocytoma are hot."},
+        {"name": "Ultrasound", "badge": "Solid or cystic", "hemodynamics": "No radiation", "summary": "Stone gives an acoustic shadow."},
+        {"name": "CT", "badge": "Bone and stones", "hemodynamics": "Ionizing", "summary": "Also inflammatory disease."},
+        {"name": "MRI", "badge": "Soft tissue", "hemodynamics": "Before tumor surgery", "summary": "Not with a pacemaker or metal clips."},
+    ]},
+    "om_m23_xerostomia_management": {"title": "Drugs for a Dry Mouth (TOM p633)", "types": [
+        {"name": "Pilocarpine", "badge": "5 mg TDS", "hemodynamics": "Acts for 3 hours", "summary": "Not in asthma."},
+        {"name": "Bromhexine", "badge": "8 mg TDS", "hemodynamics": "Stimulant", "summary": "Needs gland tissue that still works (extra)."},
+        {"name": "Anethole trithione", "badge": "25 mg", "hemodynamics": "1 to 2 tablets TDS", "summary": "Stimulant."},
+        {"name": "Substitute", "badge": "Cellulose base", "hemodynamics": "Replaces lost saliva", "summary": "Viscous, costly, no protection."},
+    ]},
+    "om_m23_tumor_classification": {"title": "Malignant Share by Gland (DMR p893)", "types": [
+        {"name": "Parotid", "badge": "20 percent", "hemodynamics": "Largest gland", "summary": "Most tumors, lowest malignant share."},
+        {"name": "Submandibular", "badge": "50 to 60 percent", "hemodynamics": "Middle", "summary": "About half are malignant."},
+        {"name": "Minor glands", "badge": "60 to 75 percent", "hemodynamics": "Palate first", "summary": "Biopsy a firm palatal lump."},
+        {"name": "Sublingual", "badge": "90 percent", "hemodynamics": "Smallest major gland", "summary": "Rare, but nearly always malignant."},
+    ]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m23_meal", "title": "Lunch-hour Lump", "clue": "Man with a painful lump under the jaw that rises at lunch and settles by evening; one swab stays dry after lemon.", "diagnosis": "Sialolith in Wharton's duct.", "viva_pearl": "Submandibular gland has 83 percent of stones (TOM p634)."},
+    {"id": "spot_m23_stafne", "title": "Hole Below the Canal", "clue": "Panoramic film taken for a wisdom tooth shows a dense-bordered oval, 2 cm, below the canal near the angle. No symptoms.", "diagnosis": "Stafne's defect.", "viva_pearl": "No treatment (TOM p631)."},
+    {"id": "spot_m23_ranula", "title": "Frog Under the Tongue", "clue": "Blue, fluctuant dome on one side of the frenum that glows under a torch.", "diagnosis": "Ranula.", "viva_pearl": "Sublingual dermoid is midline and does not glow (TOM p640)."},
+    {"id": "spot_m23_snow", "title": "Snowstorm", "clue": "Woman with sandy eyes, burning mouth and cervical caries; the sialogram shows even dots round a normal main duct.", "diagnosis": "Sjogren's syndrome.", "viva_pearl": "Confirm with a lower lip biopsy (TOM p647)."},
+    {"id": "spot_m23_hot", "title": "Glowing Lump", "clue": "Man in his sixth decade with soft lumps at the lower pole of both parotids that stay hot after lemon.", "diagnosis": "Warthin's tumor.", "viva_pearl": "Oncocytoma is also hot (DMR p878)."},
+    {"id": "spot_m23_heerfordt", "title": "Red Eyes, Full Cheeks", "clue": "Patient of 30 with uveitis, then firm swelling of both parotids and facial palsy.", "diagnosis": "Heerfordt's syndrome (uveoparotid fever).", "viva_pearl": "A form of sarcoidosis (TOM p648)."},
+    {"id": "spot_m23_crater", "title": "Scary Hole That Heals", "clue": "Man of 45 with a deep 2 cm palatal crater under an old denture and hardly any pain.", "diagnosis": "Necrotizing sialometaplasia.", "viva_pearl": "Heals in six to twelve weeks (TOM p659)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m23_ducts", "title": "Stensen's Duct versus Wharton's Duct (TOM p625-626, DMR p873)", "table": [["Stensen's", "Thick wall; upper second molar", "Tree in winter, 1 to 2 mm"], ["Wharton's", "Thin wall; sublingual papilla", "Bush in winter, 3 to 4 mm"]]},
+    {"id": "comp_m23_mucocele", "title": "Mucocele versus Salivary Duct Cyst (TOM p638-641)", "table": [["Mucocele", "Torn duct, no lining, young, lower lip", "Excise with feeding glands"], ["Duct cyst", "Blocked duct, epithelial lining, older", "Conservative excision"]]},
+    {"id": "comp_m23_mumps_bact", "title": "Mumps versus Acute Bacterial Sialadenitis (TOM p642-644)", "table": [["Mumps", "Child, both sides, clear saliva", "Symptomatic care"], ["Bacterial", "Adult, one side, pus", "Antibiotics, fluids, drainage"]]},
+    {"id": "comp_m23_pleo_warthin", "title": "Pleomorphic Adenoma versus Warthin's Tumor (TOM p650-653, DMR p889-891)", "table": [["Pleomorphic", "Women, one side, firm, cold scan", "Remove lobe with tumor"], ["Warthin", "Men, often both sides, doughy, hot scan", "Superficial parotidectomy"]]},
+    {"id": "comp_m23_phleb_sialo", "title": "Phlebolith versus Sialolith (DMR p883, p893)", "table": [["Phlebolith", "Radiolucent center, often multiple", "Hemangioma"], ["Sialolith", "Layered or homogeneous, usually one", "Swelling at meals"]]},
+])
