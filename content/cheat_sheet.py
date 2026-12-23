@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31).
 """
 
 CHAPTERS = [
@@ -686,6 +686,40 @@ CHAPTERS = [
 | **Mucoepidermoid carcinoma** | One-third of malignant salivary tumors | Central type above the canal (TOM p654-656) |
 | **Adenoid cystic carcinoma** | Recurs in 60 to 92 percent | Swiss cheese; along nerves (TOM p657, DMR p896) |
 | **Necrotizing sialometaplasia** | Crater 1 to 3 cm on the palate | Heals in 6 to 12 weeks (TOM p659) |"""
+            },
+            {
+                "title": "30. Oral Medicine Chapter 24 with DMR Chapter 31: Maxillary Sinus Disorders",
+                "content": """| Item | Value | Highest-Yield Note |
+|---|---|---|
+| **Start of development** | 12 weeks (TOM); 17th day in utero (DMR) | First sinus to develop (TOM p662, DMR p767) |
+| **Size at birth** | No more than 8 mm | Half of adult size at 2 years (DMR p767, TOM p662) |
+| **Adult size** | 3.5 by 2.5 by 3.2 cm; about 15 ml | Pyramid, base medial (TOM p663, DMR p767) |
+| **Lining** | Pseudostratified ciliated columnar | Normal thickness about 1 mm (TOM p663, p665) |
+| **Opening** | Middle meatus, hiatus semilunaris | High up, so it drains poorly (TOM p662-663) |
+| **Nearest teeth** | First and second molars | Floor 1 cm below the nasal floor (TOM p663) |
+| **Best film** | Water's view | Coronal CT for the osteomeatal complex (DMR p770-771) |
+| **Proof puncture** | Inferior meatus | Aim at the tragus of the same ear (TOM p664) |
+| **Mucositis** | 10 to 15 times thicker | Over 3 mm is probably pathological (DMR p771) |
+| **Acute, subacute, chronic** | Under 2 weeks; to 3 months; over 3 months | Worse on stooping (DMR p773, TOM p666) |
+| **Dental share of sinusitis** | About 10 percent | Upper molars and premolars (DMR p771, TOM p666) |
+| **Allergic mucosa** | Lobulated | Infection: smooth and parallel (TOM p667) |
+| **Doxycycline** | 100 mg daily | Ephedrine drops 0.5 percent (TOM p667) |
+| **Pseudocyst** | 21 to 30 years, males 2:1 | Dome without a cortex, floor intact (TOM p668, DMR p776) |
+| **Mucocele** | 90 percent ethmoid and frontal | Round opaque sinus; proptosis (TOM p669) |
+| **Surgical ciliated cyst** | 4th and 5th decades | Contrast does not enter it (TOM p669-670) |
+| **Radicular cyst** | Halo appearance | Dentigerous: third molar to the orbit (TOM p670, DMR p783) |
+| **Saint's triad** | Polyposis, aspirin sensitivity, asthma | Antral polyp (TOM p671) |
+| **Antral papilloma** | Men of 20 to 25 years | 10 percent with carcinoma (TOM p671, DMR p778) |
+| **Osteoma** | Males 2:1, 2nd to 4th decades | Commonest mesenchymal sinus tumor (TOM p672) |
+| **Squamous cell carcinoma** | 80 to 90 percent of sinus cancers; 60 years | Lateral wall line lost (TOM p672-673) |
+| **Metastasis to the sinus** | Kidney, then breast or testicle | Rare (TOM p674) |
+| **Fungal pseudotumor** | Amphotericin B and rifampin | Diabetes, immune compromise (DMR p780) |
+| **Fibrous dysplasia** | Ground glass, orange peel | Roots not resorbed (DMR p785) |
+| **Root in the sinus** | Lamina dura lost | Present if still in the socket (TOM p675) |
+| **Blow-out fracture** | Hanging drop | Inferior rectus; diplopia on looking up (TOM p675) |
+| **Tuberosity fracture** | Lone upper third molar | Stop at once (TOM p675-676) |
+| **Oroantral opening** | Apices within 3 mm of the floor | Air blow test: bubbles (TOM p676-677) |
+| **Antrolith** | Laminated | No pulp canal; remove if symptomatic (TOM p678) |"""
             }
         ]
     }

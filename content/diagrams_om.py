@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, analogies and flashcards for Part A (Oral Medicine, TOM Reference).
 Merged into the registries of diagrams_data.py. Zero textbook images, radiographs or Unicode emojis.
-Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27), 14, 15, 16 (with DMR Reference Chapter 24), 17, 18 (with DMR Reference Chapter 21) and 21 (with DMR Reference Chapter 22), 19, 20, 22 (with DMR Reference Chapter 30), 23 (with DMR Reference Chapter 35).
+Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27), 14, 15, 16 (with DMR Reference Chapter 24), 17, 18 (with DMR Reference Chapter 21) and 21 (with DMR Reference Chapter 22), 19, 20, 22 (with DMR Reference Chapter 30), 23 (with DMR Reference Chapter 35), 24 (with DMR Reference Chapter 31).
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -8034,4 +8034,357 @@ FLASHCARDS.update({
     "om_m23_acinic_adenoid_adenocarcinoma": [{"q": "Old name of adenoid cystic carcinoma?", "a": "Cylindroma (TOM p657)."}, {"q": "Its pattern?", "a": "Swiss cheese or cribriform (TOM p657)."}, {"q": "How does it spread?", "a": "Along nerve sheaths (DMR p896)."}, {"q": "Sex ratio of acinic cell tumor?", "a": "Women 2 to 1 (TOM p656)."}, {"q": "Site and mean age of PLGA?", "a": "Palate, 59 years (TOM p657)."}],
     "om_m23_malignant_mixed_metastatic": [{"q": "Three malignant mixed types in DMR?", "a": "Carcinoma ex mixed, true malignant mixed and metastasizing mixed tumor (DMR p895)."}, {"q": "How much older are the patients?", "a": "About ten years older than with the benign form (TOM p658)."}, {"q": "Share of parotid tumors?", "a": "1 percent (TOM p658)."}, {"q": "Which cancers spread to the parotid?", "a": "Melanoma and squamous carcinoma (TOM p659)."}, {"q": "From which skin?", "a": "Scalp, temple and ear (TOM p659)."}],
     "om_m23_necrotizing_sialometaplasia": [{"q": "Cause?", "a": "Ischemia of minor salivary glands (TOM p659)."}, {"q": "Size of the crater?", "a": "1 to 3 cm (TOM p659)."}, {"q": "Healing time?", "a": "Six to twelve weeks (TOM p659)."}, {"q": "Who is affected?", "a": "Males in the 4th and 5th decades (TOM p659)."}, {"q": "Commonest site of minor gland tumors?", "a": "Posterior hard palate (TOM p659-660)."}],
+})
+
+
+# ---------------------------------------------------------------- TOM Chapter 24 with DMR Chapter 31 (maxillary sinus disorders)
+
+_AIR24 = "#0b1329"
+_SHP24 = "M -48 -26 L 38 -30 Q 66 -18 60 4 Q 42 32 10 34 Q -26 36 -46 20 Z"
+
+
+def _sin24(x, y, fill=_AIR24, over="", tooth=True, line="#f8fafc", sw=2):
+    """Frontal section of one maxillary sinus: orbit above, nose on the left, molar below."""
+    r = _path(_pt22("M -90 -64 L 84 -64 Q 92 0 58 48 L -58 48 L -90 38 Z", x, y), "#94a3b8", 1.2, "#475569")
+    r += _oval(x + 10, y - 48, 44, 14, "#1e3a5f", "#cbd5e1", 1.2) + f'<rect x="{x - 88}" y="{y - 40}" width="30" height="72" fill="{_AIR24}" stroke="#94a3b8"/>'
+    r += "".join(_oval(x - 78, y + b, 7, 5, "#f9a8d4", "none", 0) for b in (-22, 0, 20))
+    r += _path(_pt22(_SHP24, x, y), line, sw, fill) + _path(f"M{x - 59} {y - 17} H{x - 46}", _AIR24, 6)
+    if tooth:
+        r += _tooth(x + 8, y + 50, 15, up=True, s=0.75)
+    return r + over
+
+
+def _wat24(x, y, left=_AIR24, right=_AIR24, over=""):
+    """Water's view outline: orbits, nose and two sinuses."""
+    r = _oval(x, y, 78, 64, "#334155", "#94a3b8", 1.5)
+    for k, f in ((-1, left), (1, right)):
+        r += _oval(x + k * 32, y - 26, 21, 15, "#1e293b", "#e2e8f0", 1.5)
+        r += _path(_pt22(f"M {k * 14} -4 L {k * 52} -6 Q {k * 60} 10 {k * 40} 34 Q {k * 22} 38 {k * 14} 22 Z", x, y), "#f8fafc", 1.8, f)
+    return r + _path(_pt22("M -8 -18 L 8 -18 L 10 22 L -10 22 Z", x, y), "#cbd5e1", 1, "#1e293b") + _path(f"M{x} {y - 16} V{y + 20}", "#cbd5e1", 1.5) + over
+
+
+def _svg_m24_development():
+    p = _open14(410, "GROWTH OF THE MAXILLARY SINUS (TOM p662, DMR p767)")
+    p.append(_panel(24, 50, 440, 290, "FRONTAL OUTLINE, NOSE ON THE LEFT"))
+    p.append(_path("M70 90 H410 Q440 200 350 310 H70 Z", "#94a3b8", 1.5, "#334155") + _oval(260, 108, 110, 26, "#1e3a5f", "#cbd5e1", 1.5) + _t(260, 112, "orbit", _WHT, 11) + '<rect x="70" y="140" width="44" height="130" fill="#0b1329" stroke="#94a3b8"/>' + _t(92, 210, "nose", _WHT, 10.5))
+    p.append(_path("M124 148 L340 146 Q402 172 380 218 Q330 292 230 296 Q140 292 124 252 Z", "#f8fafc", 2, "#0f1d3d") + _path("M124 150 L318 148 Q352 176 330 214 Q280 258 200 262 Q136 256 124 236 Z", "#fbbf24", 1.8, "#13264d", "5,3") + _path("M124 152 L236 150 Q254 176 232 200 Q180 218 124 208 Z", "#38bdf8", 1.8, "#17346b") + _oval(138, 170, 11, 19, "#1d4ed8", "#a5b4fc", 1.8))
+    p.append(_t(168, 174, "birth", "#a5b4fc", 10.5) + _t(208, 194, "2 years", "#38bdf8", 11) + _t(270, 226, "9 years", _YEL, 11) + _t(330, 248, "adult", _WHT, 11) + _path("M112 156 H130", "#ef4444", 6) + _t(180, 142, "ostium stays high", _RED, 10.5))
+    p.append(_panel(476, 50, 400, 290, "DATES"))
+    for i, (a, b, c) in enumerate((("START", "12 weeks (TOM); 17th day (DMR)", "#a5b4fc"), ("BIRTH", "Slit, no more than 8 mm", "#a5b4fc"), ("2 YEARS", "Half of adult size", "#38bdf8"), ("9 YEARS", "Reaches zygoma and nasal floor", _YEL), ("15 YEARS", "Side growth stops; about 15 ml", _WHT))):
+        p.append(_oval(500, 98 + i * 50, 8, 8, c, "none", 0) + _t(518, 95 + i * 50, a, c, 11.5, "start", "700") + _t(518, 112 + i * 50, b, _WHT, 11, "start"))
+    p.append(_t(450, 368, "Down growth leaves the opening near the top: poor drainage by gravity", _YEL, 11.5) + _t(450, 392, "Ethmoid: 8 to 15 cells. Frontal: absent in 4 percent. Sphenoid ostium: 2 to 3 mm.", _WHT, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m24_anatomy():
+    p = _open14(450, "WALLS OF THE MAXILLARY SINUS (TOM p663, DMR p768)")
+    p.append(_panel(24, 50, 520, 330, "FRONTAL SECTION, NOSE ON THE LEFT"))
+    p.append(_path("M70 86 H470 Q500 200 400 330 H70 Z", "#94a3b8", 1.5, "#475569") + _oval(290, 112, 130, 28, "#1e3a5f", "#cbd5e1", 1.5) + '<rect x="70" y="140" width="66" height="136" fill="#0b1329" stroke="#94a3b8"/>' + "".join(_oval(90, b, 16, 11, "#f9a8d4", "none", 0) for b in (164, 206, 250)))
+    p.append(_path("M156 154 L388 148 Q452 172 436 214 Q390 284 280 290 Q180 290 156 258 Z", "#f9a8d4", 5, _AIR24) + _path("M134 176 H160", _AIR24, 11) + "".join(_tooth(a, 330, 46, up=True, s=1.1) for a in (244, 290, 336)))
+    p.append(_t(290, 116, "ROOF: orbit, infraorbital nerve", _WHT, 11, weight="700") + _t(290, 216, "air", "#7dd3fc", 12) + _t(218, 178, "ostium, middle meatus", _RED, 10.5) + _t(103, 294, "MEDIAL: nose", _WHT, 10.5) + _t(490, 288, "LATERAL:", _WHT, 10.5, weight="700") + _t(490, 303, "zygoma", _WHT, 10.5) + _t(290, 268, "FLOOR: 1 cm below the nose", _YEL, 10.5, weight="700") + _t(284, 372, "1st and 2nd molars are nearest", _YEL, 11))
+    p.append(_panel(556, 50, 320, 330, "KEY FACTS") + _wrap(716, 94, [("Antrum of Highmore; pyramid with a medial base", _WHT), ("3.5 high, 2.5 wide, 3.2 cm front to back", _YEL), ("Pseudostratified ciliated columnar epithelium", "#f9a8d4"), ("FRONT: canine fossa, way in for Caldwell-Luc", "#38bdf8"), ("BACK: pterygopalatine fossa", "#38bdf8"), ("Nerves: infraorbital and superior alveolar", _GRN), ("Lymph: submandibular nodes", _GRN)], 40, 11.5, 17, 12))
+    p.append(_t(450, 408, "Functions: lighter skull, resonance, insulation, air conditioning, water conservation, olfaction", _WHT, 11.5) + _t(450, 432, "The sinus and the upper molars share nerves, so one can hurt like the other (extra)", _YEL, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m24_examination():
+    p = _open14(430, "EXAMINING THE SINUS (TOM p663-664)")
+    p.append(_panel(24, 50, 274, 310, "TRANSILLUMINATION") + _face(161, 172, 1.45, "#1e293b") + _glow(135, 194, 21, 17, "#fde047", 0.85) + _oval(187, 194, 21, 17, "#0b1329", "#64748b", 1.5) + _glow(161, 220, 14, 7, "#fef08a", 0.95))
+    p.append(_t(161, 288, "Bright: air, or clear cyst fluid", _YEL, 11) + _t(161, 308, "Dark: pus, solid lesion, thick mucosa", "#94a3b8", 11) + _t(161, 334, "Compare below the inner third of the orbit", _WHT, 10.5))
+    p.append(_panel(308, 50, 284, 310, "PROOF PUNCTURE"))
+    p.append(_path("M330 90 H570 Q580 200 530 268 H330 Z", "#94a3b8", 1.5, "#475569") + '<rect x="330" y="104" width="78" height="150" fill="#0b1329" stroke="#94a3b8"/>' + _oval(386, 140, 20, 10, "#f9a8d4", "none", 0) + _oval(388, 190, 20, 12, "#f9a8d4", "none", 0) + _path("M416 122 L530 118 Q560 140 546 176 Q520 226 470 232 Q430 232 416 216 Z", "#f8fafc", 2, "#3f4d1f") + _path("M340 240 L450 192", "#38bdf8", 5) + _path("M450 192 L470 184", "#e2e8f0", 3))
+    p.append(_t(368, 162, "inferior", "#f9a8d4", 10) + _t(368, 174, "turbinate", "#f9a8d4", 10) + _t(490, 160, "pus", "#fef08a", 11) + _t(450, 288, "Below the inferior turbinate", _YEL, 11) + _t(450, 308, "Aim at the tragus of the same ear", _WHT, 11) + _t(450, 334, "Send for culture and cytology", _GRN, 11))
+    p.append(_panel(602, 50, 274, 310, "ORDER") + _wrap(739, 90, [("1. Look at the middle third of the face", _WHT), ("2. Press above the premolars: thinnest bone", _YEL), ("3. Look in the mouth: loose, numb, tender", _WHT), ("4. Rhinoscopy after a vasoconstrictor", _WHT), ("5. Nasendoscopy of the middle meatus", _WHT), ("6. Antroscopy: unclear blow-out fracture", "#38bdf8")], 34, 11.5, 16, 12))
+    p.append(_t(450, 390, "Large cyst with clear fluid: opaque on the film, bright on transillumination", _YEL, 11.5) + _t(450, 412, "Palatal ulcer without a cause that has not healed in 1 week: biopsy", _RED, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m24_imaging():
+    p = _open14(450, "IMAGING THE SINUS (TOM p664, DMR p770-771)")
+    p.append(_panel(24, 50, 280, 320, "WATER'S VIEW: BEST FILM"))
+    x, y = 164, 196
+    p.append(_oval(x, y, 122, 116, "#334155", "#94a3b8", 1.5) + _path(_pt22("M -34 -98 Q -8 -108 -2 -80 L -32 -74 Z", x, y), "#7dd3fc", 1.5, _AIR24) + _path(_pt22("M 30 -96 Q 10 -108 3 -80 L 36 -74 Z", x, y), "#7dd3fc", 1.5, _AIR24) + "".join(_oval(x + k * 52, y - 42, 34, 24, "#1e293b", "#e2e8f0", 1.5) + _path(_pt22(f"M {k * 24} -8 L {k * 84} -12 Q {k * 96} 16 {k * 66} 56 Q {k * 36} 62 {k * 24} 34 Z", x, y), "#fbbf24", 2, _AIR24) + "".join(_oval(x + k * 12, y - 58 + j * 16, 6, 7, _AIR24, "#a78bfa", 1.2) for j in range(3)) for k in (-1, 1)))
+    p.append(_t(x, y - 62, "frontal", "#7dd3fc", 9.5) + _t(x - 58, y + 26, "maxillary", _YEL, 10) + _t(x + 58, y + 26, "maxillary", _YEL, 10) + _t(x, y - 2, "ethmoid", "#c4b5fd", 9.5) + _t(164, 334, "Mouth open: sphenoid sinus also seen", _WHT, 11) + _t(164, 352, "Compare the two sides", _WHT, 11))
+    p.append(_panel(314, 50, 240, 320, "CORONAL CT") + _sin24(438, 160, _AIR24, _oval(384, 143, 15, 13, "none", "#ef4444", 2.5)))
+    p.append(_wrap(434, 252, [("Red ring: osteomeatal complex", _RED), "Best for bone and for the extent of chronic sinusitis", ("MRI: disease is bright on T2; air and cortex give no signal", "#7dd3fc")], 36, 11, 16, 9))
+    p.append(_panel(564, 50, 312, 320, "WHICH FILM FOR WHAT"))
+    for i, (a, b) in enumerate((("Periapical", "floor and molar roots"), ("Lateral occlusal", "root tips"), ("Panoramic", "floor, back wall, both sides"), ("Caldwell", "frontal, ethmoid, upper antrum"), ("Lateral skull", "sphenoid; sides overlap"), ("Submentovertex", "sphenoid; lateral, back borders"), ("Ultrasound", "fluid, thick lining, tumor"), ("Bone scan", "carcinoma in bone, delayed phase"))):
+        p.append(_t(580, 100 + i * 33, a, _YEL, 11, "start", "700") + _t(580, 115 + i * 33, b, _WHT, 10.5, "start"))
+    p.append(_t(450, 400, "MRI separates retained fluid from a soft tissue mass", _GRN, 11.5) + _t(450, 424, "A bone scan may show cancer in bone before the film does", _YEL, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m24_classification():
+    p = _open14(440, "CLASSIFICATION OF SINUS DISORDERS (TOM TABLE 24.3, p665)")
+    p.append(_box(300, 50, 300, 36, "MAXILLARY SINUS DISORDERS", _YEL, 13) + _line(450, 86, 450, 250, "#64748b", ""))
+    items = (("DEVELOPMENTAL", "Crouzon, Treacher Collins, Binder", "#38bdf8"), ("INFLAMMATORY", "Mucositis, sinusitis, empyema", "#fbbf24"), ("CYST", "Pseudocyst, mucocele, ciliated; dental cysts", "#22d3ee"), ("BENIGN TUMOR", "Polyp, papilloma, osteoma, ameloblastoma", "#10b981"),
+             ("MALIGNANT TUMOR", "Squamous cell carcinoma, invasion, metastasis", "#ef4444"), ("TRAUMATIC", "Root, contusion, fractures, oroantral fistula", "#f59e0b"), ("CALCIFICATION", "Antroliths", "#e2e8f0"), ("MISCELLANEOUS", "Fibrous dysplasia, pseudotumor", "#a78bfa"))
+    for i, (a, b, c) in enumerate(items):
+        x, y = 24 + (i % 4) * 216, 118 + (i // 4) * 152
+        p.append(_line(x + 102, y - 16, 450, y - 16, "#64748b", "") + _line(x + 102, y - 16, x + 102, y, "#64748b", ""))
+        p.append(f'<rect x="{x}" y="{y}" width="204" height="100" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.8"/>' + _t(x + 102, y + 28, a, c, 11.5, weight="700") + _wrap(x + 102, y + 52, [b], 30, 11, 16))
+    p.append(_t(450, 400, "Intrinsic: starts inside, no cortical line. Extrinsic: starts outside and pushes the sinus border in.", _YEL, 11.5) + _t(450, 424, "DMR adds specific infections and metabolic diseases (Table 31.1, p769)", _WHT, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m24_mucositis():
+    ab = lambda x, y: _oval(x + 8, y + 33, 8, 7, "#ef4444", "#7f1d1d", 1)
+    rib = lambda x, y: _path(_pt22("M -42 20 Q -20 34 10 32 Q 40 30 54 10 L 48 4 Q 34 14 10 12 Q -20 12 -42 8 Z", x, y), "none", 0, "#94a3b8")
+    return _m12("WHAT A SICK MOLAR DOES TO THE SINUS FLOOR (TOM p665, DMR p771, p781)",
+                [("NORMAL", lambda x, y: _sin24(x, y), [("Mucosa about 1 mm", _GRN), "Not seen on the film"]), ("MUCOSITIS", lambda x, y: _sin24(x, y, over=rib(x, y) + ab(x, y)), [("Grey ribbon, no cortex", _YEL), "10 to 15 times thicker"]), ("PERIOSTITIS", lambda x, y: _sin24(x, y, over=_path(_pt22("M -12 32 Q 8 4 30 30", x, y), "#f8fafc", 2.6, "#1e293b") + _path(_pt22("M -4 32 Q 8 14 22 31", x, y), "#f8fafc", 1.6) + ab(x, y)), [("Halo of new bone", _YEL), "Thin line, thick line or onion skin"])],
+                [("Over 3 mm: probably pathological", "#f59e0b"), ("Usually no symptoms", "#38bdf8"), ("Treat the tooth", "#10b981")],
+                [("The change is centered directly above the sick root and clears in days or weeks after treatment", _WHT)])
+
+
+def _svg_m24_sinusitis():
+    p = _open14(450, "MAXILLARY SINUSITIS: HOW IT STARTS AND HOW IT FEELS (TOM p666-667, DMR p771-774)")
+    p.append(_panel(24, 50, 400, 320, "THREE WAYS IN"))
+    p.append('<g transform="translate(-206 -152) scale(1.9)">' + _sin24(228, 184, _AIR24, _path(_pt22("M -46 6 L 60 6 Q 42 32 10 34 Q -26 36 -46 20 Z", 228, 184), "none", 0, "#a3a635") + _oval(236, 217, 6, 5, "#ef4444", "#7f1d1d", 0.8) + _path("M172 167 H184", "#ef4444", 5)) + '</g>')
+    p.append(_t(122, 356, "1 blocked ostium: cold, allergy, septum", _RED, 10.5) + _t(330, 356, "2 abscess  3 oroantral opening", _YEL, 10.5) + _t(240, 230, "pus level", "#0b1329", 11.5, weight="700"))
+    p.append(_panel(436, 50, 440, 320, "THREE TYPES"))
+    for i, (a, b, c, d) in enumerate((("ACUTE", "under 2 weeks", "Severe pain, worse on stooping; fever; discharge", "#ef4444"), ("SUBACUTE", "2 weeks to 3 months", "No pain; purulent discharge; night cough", "#f59e0b"), ("CHRONIC", "over 3 months", "Tired, stuffy on one side, headache", "#38bdf8"))):
+        y = 86 + i * 70
+        p.append(f'<rect x="452" y="{y}" width="408" height="58" rx="8" fill="#0b1329" stroke="{d}" stroke-width="1.6"/>' + _t(656, y + 23, f"{a}: {b}", d, 12, weight="700") + _t(656, y + 44, c, _WHT, 11))
+    p.append(_t(656, 316, "Hot, cold and sweet do not change sinus pain", _YEL, 11.5) + _t(656, 340, "Press the cheek with the thumb to find tenderness", _WHT, 11.5))
+    p.append(_t(450, 398, "About 10 percent of sinus inflammation comes from the teeth; common cold is the commonest cause of a blocked ostium", _WHT, 11) + _t(450, 424, "Watch the eye: spread to the orbit is the commonest complication", _RED, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m24_sinusitis_rad():
+    f = "#a8b3c4"
+    a = lambda x, y: _wat24(x, y, over=_path(_pt22("M 16 22 Q 24 38 40 34 L 50 22 Q 34 26 16 14 Z", x, y), "none", 0, f))
+    b = lambda x, y: _wat24(x, y, right=f, over=_path(_pt22("M 22 4 L 44 2 Q 48 12 36 26 Q 28 28 22 18 Z", x, y), "none", 0, _AIR24))
+    c = lambda x, y: _wat24(x, y, right=f, over=_oval(x + 20, y + 2, 5, 5, _AIR24, "none", 0))
+    d = lambda x, y: _wat24(x, y, right=f)
+    p = _open14(600, "SINUSITIS ON WATER'S VIEW (TOM p667, DMR p773-775)")
+    _cases(p, 50, 210, [("1 FLOOR", a, ["Localized thickening"]), ("2 ALL ROUND", b, ["Lining thick on every wall"]), ("3 ALL BUT THE OSTIUM", c, ["Small air space medially"]), ("4 COMPLETE", d, ["No air left"])], False, 130)
+    p.append(_panel(24, 274, 420, 206, "PROVE A FLUID LEVEL: TILT THE HEAD"))
+    for cx, rot, t in ((130, 0, "upright"), (330, 24, "tilted: level stays flat")):
+        sh = _pt22("M -48 -40 L 42 -44 Q 60 0 34 40 Q -10 52 -44 34 Z", cx, 376)
+        p.append(f'<clipPath id="m24c{rot}"><path d="{sh}" transform="rotate({rot} {cx} 376)"/></clipPath><path d="{sh}" transform="rotate({rot} {cx} 376)" fill="{_AIR24}" stroke="#f8fafc" stroke-width="2"/><rect x="{cx - 80}" y="384" width="160" height="60" fill="{f}" clip-path="url(#m24c{rot})"/>' + _t(cx, 454, t, _WHT, 11))
+    p.append(_t(234, 472, "Central ray horizontal; wait before the second film", _YEL, 10.5))
+    p.append(_panel(456, 274, 420, 206, "READ THE EDGE") + _path("M480 356 H640", "#cbd5e1", 3) + _path("M480 342 H640", f, 8) + _path("M690 356 H850", "#cbd5e1", 3) + _path("M690 354 Q710 318 732 352 Q752 312 776 352 Q800 322 820 352 Q836 336 850 354 Z", f, 1, f))
+    p.append(_t(560, 384, "INFECTION: smooth, parallel", _YEL, 11, weight="700") + _t(770, 384, "ALLERGY: lobulated", _YEL, 11, weight="700") + _wrap(666, 414, ["Chronic: wall is sclerotic or thick; opacity persists", ("Antral halo: remodeled floor over an infected tooth", "#7dd3fc"), ("Healing starts in the interior", _GRN)], 60, 11, 17, 4))
+    p.append(_t(450, 510, "MRI: inflamed mucosa enhances, fluid does not; dried mucus may be dark on all sequences", _WHT, 11.5) + _t(450, 534, "Empyema: sinus completely opaque, bone around it hazy; may lead to osteomyelitis", _RED, 11.5) + _t(450, 558, "Transillumination: the sick side is dark", _WHT, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m24_sinusitis_mgmt():
+    return _flow16("TREATING MAXILLARY SINUSITIS (TOM p667-668, DMR p775)",
+                   [("TREAT THE TOOTH", "Drain through the root canal or extract", "#ef4444"), ("ANTIBIOTIC", "Doxycycline 100 mg daily, or penicillin", "#f59e0b"), ("PAIN RELIEF", "Ibuprofen or nimesulide", "#fbbf24"),
+                    ("OPEN THE NOSE", "Ephedrine 0.5 percent drops; steam with menthol", "#38bdf8"), ("ANTRAL LAVAGE", "Trocar below the inferior turbinate, warm saline", "#a78bfa"), ("SURGERY", "Inferior or middle meatal antrostomy; endoscopic surgery", "#10b981")],
+                   [("Goals: control infection, promote drainage, relieve pain", _WHT), ("Xylometazoline 0.1 percent works too but has more rebound effect", _YEL)])
+
+
+def _svg_m24_pseudocyst():
+    dome = lambda x, y: _sin24(x, y, over=_path(_pt22("M -26 32 Q -26 -8 6 -8 Q 38 -8 36 28 Q 10 36 -26 32 Z", x, y), "none", 0, "#a8b3c4") + _path(_pt22("M -46 20 Q -26 36 10 34 Q 42 32 58 8", x, y), "#f8fafc", 2.2))
+    odo = lambda x, y: _sin24(x, y, over=_path(_pt22("M -26 38 Q -26 -6 8 -6 Q 42 -6 36 34 Q 10 42 -26 38 Z", x, y), "#f8fafc", 3.5, "#7b8798") + _tooth(x + 8, y + 50, 15, up=True, s=0.75))
+    pol = lambda x, y: _sin24(x, y, over=_path(_pt22("M -46 20 Q -26 36 10 34 Q 42 32 58 8 L 50 0 Q 36 18 10 20 Q -24 20 -44 8 Z", x, y), "none", 0, "#94a3b8") + "".join(_oval(x + a, y + b, r, r, "#cbd5e1", "none", 0) for a, b, r in ((-24, 6, 11), (4, 8, 14), (32, -2, 12), (40, -18, 9))))
+    return _m12("DOME IN THE SINUS: PSEUDOCYST OR NOT? (TOM p668-669, DMR p775-776, p783)",
+                [("PSEUDOCYST", dome, [("Smooth dome, NO white border", _YEL), "Floor line intact below it"]), ("ODONTOGENIC CYST", odo, [("White cortical border", _RED), "Floor pushed up; tooth involved"]), ("POLYPS", pol, [("Many, on a thick lining", _YEL), "More opaque, heterogeneous"])],
+                [("21 to 30 years, males 2 to 1", "#38bdf8"), ("Ruptures: yellow fluid from nose", "#fbbf24"), ("DMR: no treatment", "#10b981")],
+                [("No epithelial lining, so it is a false cyst. TOM removes large ones by Caldwell-Luc operation.", _WHT)])
+
+
+def _svg_m24_mucocele():
+    p = _open14(430, "SINUS MUCOCELE: A BALLOON WITH A BLOCKED NECK (TOM p669, DMR p776-777)")
+    p.append(_panel(24, 50, 440, 310, "WHERE IT PUSHES"))
+    p.append(_path("M60 84 H420 V336 H60 Z", "#94a3b8", 1, "#334155") + _oval(250, 112, 90, 24, "#1e3a5f", "#cbd5e1", 1.3) + '<rect x="60" y="140" width="52" height="130" fill="#0b1329" stroke="#94a3b8"/>' + _oval(244, 214, 88, 78, "#8fa3bd", "#f8fafc", 2.5) + '<rect x="140" y="172" width="26" height="14" rx="4" fill="#ef4444"/>' + "".join(_tooth(a, 326, 26, up=True, s=0.9) for a in (210, 250, 290)))
+    p.append(_t(244, 210, "MUCUS", "#0b1329", 14, weight="700") + _t(244, 228, "round, opaque sinus", "#0b1329", 11) + _arr(244, 160, 244, 128, "#fbbf24", 3) + _arr(178, 230, 118, 230, "#fbbf24", 3) + _arr(310, 230, 372, 230, "#fbbf24", 3) + _arr(272, 270, 272, 302, "#fbbf24", 3))
+    p.append(_t(250, 108, "ORBIT: diplopia, proptosis", _WHT, 10.5, weight="700") + _t(100, 300, "NOSE: blocked", _WHT, 10.5) + _t(376, 256, "CHEEK: swelling", _WHT, 10.5) + _t(370, 310, "TEETH: loose", _WHT, 10.5) + _t(122, 160, "blocked ostium", _RED, 10.5))
+    p.append(_panel(476, 50, 400, 310, "SINUS BY SINUS") + _wrap(676, 94, [("90 percent: ethmoid and frontal", _YEL), "Frontal: scalloped border becomes smooth", "Ethmoid: lamina papyracea pushed into the orbit", "Sphenoid: grows up like a pituitary tumor", "Maxillary: teeth displaced or resorbed", ("Infected: pyocele or mucopyocele", _RED), ("Caldwell-Luc, or endoscopic middle meatal antrostomy", _GRN)], 50, 12, 18, 13))
+    p.append(_t(450, 390, "After gadolinium only a thin peripheral rim enhances (DMR p777)", _WHT, 11.5) + _t(450, 412, "Mucocele thins and expands the wall; carcinoma eats it (comparison is extra)", _YEL, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m24_postop():
+    return _m12("POSTOPERATIVE MAXILLARY CYST (TOM p669-670, DMR p777)",
+                [("1 AT SURGERY", lambda x, y: _sin24(x, y, over=_path(f"M{x + 48} {y + 30} L{x + 74} {y + 20}", "#ef4444", 4) + _path(f"M{x + 52} {y + 22} L{x + 60} {y + 34}", "#f9a8d4", 4)), [("Sinus lining caught in the wound", "#f9a8d4"), "Caldwell-Luc or difficult extraction"]), ("2 YEARS LATER", lambda x, y: _sin24(x, y, over=_oval(x + 50, y + 24, 21, 16, "#1e293b", "#f8fafc", 4)), [("Cyst with a sclerotic border", _YEL), "Ciliated columnar lining"]), ("3 CONTRAST TEST", lambda x, y: _sin24(x, y, "#f8fafc", _oval(x + 50, y + 24, 21, 16, "#1e293b", "#94a3b8", 4)), [("Dye fills the sinus, not the cyst", _YEL), "So they do not communicate"])],
+                [("4th and 5th decades, males 2 to 1", "#38bdf8"), ("Range 21 to 72 years", "#a78bfa"), ("Enucleation", "#10b981")],
+                [("As it grows it thins and perforates the sinus wall, so it may look malignant", _RED)])
+
+
+def _svg_m24_odontogenic():
+    rad = lambda x, y: _sin24(x, y, over=_oval(x + 8, y + 20, 26, 22, "#64748b", "#f8fafc", 3) + _tooth(x + 8, y + 52, 14, up=True, s=0.75, col="#a16207"))
+    den = lambda x, y: _sin24(x, y, "#64748b", _path(_pt22("M -46 -16 Q 10 -40 58 -12", x, y), _AIR24, 6) + f'<g transform="rotate(150 {x + 34} {y - 14})">' + _tooth(x + 34, y - 14, 16, up=True, s=0.8) + '</g>', tooth=False)
+    ame = lambda x, y: _sin24(x, y, "#64748b", "".join(_oval(x + a, y + b, r, r * 0.85, "#475569", "#f8fafc", 1.8) for a, b, r in ((-26, -8, 15), (2, -12, 14), (30, -10, 16), (-14, 16, 14), (14, 14, 13), (40, 10, 11))))
+    return _m12("ODONTOGENIC LESIONS THAT PUSH INTO THE SINUS (TOM p670-672, DMR p781-783)",
+                [("RADICULAR CYST", rad, [("Halo: floor raised over a dead tooth", _YEL), "First molar, lateral incisor"]), ("DENTIGEROUS CYST", den, [("Third molar pushed to the orbit", _YEL), "Air left as a thin saddle"]), ("AMELOBLASTOMA", ame, [("Multilocular, thin wall eroded", _YEL), "Painless deformity, loose teeth"])],
+                [("White line: lesion is from outside", "#38bdf8"), ("Cyst wall: thick, no vessel marks", "#fbbf24"), ("Loculation: air, more radiolucent", "#a78bfa")],
+                [("Ameloblastoma is the commonest extrinsic tumor of the sinus and can reach the skull base", _WHT)])
+
+
+def _svg_m24_polyp():
+    def nose(x, y):
+        return _sin24(x, y, over=_path(_pt22("M -46 20 Q -26 36 10 34 Q 42 32 58 8 L 50 0 Q 36 18 10 20 Q -24 20 -44 8 Z", x, y), "none", 0, "#94a3b8") + _oval(x - 24, y + 2, 13, 12, "#cbd5e1", "none", 0) + _oval(x + 12, y + 6, 15, 13, "#cbd5e1", "none", 0) + _path(f"M{x - 34} {y - 12} Q{x - 52} {y - 22} {x - 66} {y - 12}", "#cbd5e1", 8) + _oval(x - 70, y - 2, 9, 14, "#cbd5e1", "none", 0))
+    roof = lambda x, y: _sin24(x, y, over=_path(_pt22("M -10 -28 Q -10 0 8 2 Q 26 0 26 -29 Z", x, y), "none", 0, "#cbd5e1"))
+    tri = lambda x, y: "".join(_oval(x + a, y + b, 34, 27, c, "#e2e8f0", 1.2) for a, b, c in ((0, -26, "#1d4ed8"), (-32, 20, "#b45309"), (32, 20, "#047857"))) + _t(x, y - 32, "polyps", "#ffffff", 11, weight="700") + _t(x - 36, y + 27, "aspirin", "#ffffff", 11, weight="700") + _t(x + 36, y + 27, "asthma", "#ffffff", 11, weight="700")
+    return _m12("ANTRAL POLYP (TOM p671, DMR p778)",
+                [("ANTROCHOANAL POLYP", nose, [("Slips through the ostium into the nose", _YEL), "4 to 6 percent"]), ("SAINT'S TRIAD", tri, [("Polyposis, aspirin sensitivity, asthma", _YEL)]), ("ROOF POLYP", roof, [("Can look like a blow-out fracture", _RED), "Ask about trauma"])],
+                [("Young persons", "#38bdf8"), ("T1 low to intermediate, T2 high", "#a78bfa"), ("Excise: endoscope or Caldwell-Luc", "#10b981")],
+                [("Thick mucosa nearby and many lesions point to polyp, not pseudocyst", _WHT), ("Bone destruction with opacity: take a biopsy", _RED)])
+
+
+def _svg_m24_papilloma():
+    pap = lambda x, y: _sin24(x, y, over=_path(_pt22("M -46 14 L -40 -6 L -32 0 L -26 -16 L -16 -6 L -8 -20 L 0 -6 L 10 -14 L 14 2 L 22 6 L 14 20 L 4 34 Q -26 36 -46 20 Z", x, y), "#cbd5e1", 1, "#94a3b8") + _path(f"M{x - 47} {y - 2} V{y + 20}", _AIR24, 4, dash="3,4"))
+    ost = lambda x, y: _sin24(x, y, over=_blob(x + 12, y + 2, 23, "#ffffff", "#f8fafc", 2))
+    return _m12("ANTRAL PAPILLOMA AND OSTEOMA (TOM p671-672, DMR p778-779)",
+                [("PAPILLOMA", pap, [("Warty, soft tissue density", _YEL), "Pressure erodes the wall; nose bleeds"]), ("OSTEOMA", ost, [("Bone-white, lobulated, sharp margin", _WHT), "Slow and silent"])],
+                [("Papilloma: men of 20 to 25", "#fbbf24"), ("10 percent linked to carcinoma", "#ef4444"), ("Osteoma: males 2 to 1", "#38bdf8")],
+                [("Both are removed by surgery. Papilloma can be proved only under the microscope.", _WHT), ("Osteoma look-alikes: antrolith, mycolith, tooth, odontoma", _YEL)])
+
+
+def _svg_m24_carcinoma():
+    p = _open14(480, "CARCINOMA OF THE ANTRUM: THE WALL DECIDES THE SIGN (TOM p672, DMR p779-780)")
+    p.append(_rag(450, 224, 96, 70, "#7f1d1d", "#fca5a5", 20) + _t(450, 220, "ANTRAL", "#fecaca", 13, weight="700") + _t(450, 238, "CARCINOMA", "#fecaca", 13, weight="700"))
+    for x, y, w, a, b, c, ar in ((300, 50, 300, "ROOF: ORBIT", "Diplopia, proptosis, cheek pain", "#38bdf8", (450, 150, 450, 128)), (24, 180, 266, "MEDIAL: NOSE", "Blocked nose, bleeding, epiphora", "#a78bfa", (350, 222, 296, 222)), (610, 116, 266, "LATERAL: CHEEK", "Facial and vestibular swelling", "#fbbf24", (536, 192, 606, 166)), (610, 246, 266, "POSTERIOR: PTERYGOID", "Trismus, stuffy ear, V2 and V3 pain", "#f59e0b", (536, 254, 606, 280)), (300, 330, 300, "FLOOR: MOUTH", "Loose or numb teeth, bad denture fit", "#ef4444", (450, 298, 450, 326))):
+        p.append(f'<rect x="{x}" y="{y}" width="{w}" height="74" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.8"/>' + _t(x + w // 2, y + 29, a, c, 12.5, weight="700") + _t(x + w // 2, y + 52, b, _WHT, 11.5) + _arr(*ar, c, 3))
+    p.append(_wrap(157, 318, [("Mean 60 years, males 2 to 1", _YEL), "Sinusitis, snuff, smoke, boot and shoe, nickel"], 42, 11.5, 17, 6) + _wrap(743, 356, [("Nodes: always (TOM), 10 percent (DMR)", _YEL)], 44, 11.5, 17))
+    p.append(_t(450, 436, "Unexplained opaque sinus after 40 years of age: investigate thoroughly (DMR p779)", _RED, 12.5) + _t(450, 460, "80 to 90 percent of cancers of the paranasal sinuses are squamous cell carcinoma", _WHT, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m24_carcinoma_rad():
+    late = lambda x, y: _wat24(x, y, over=_rag(x + 36, y + 14, 34, 28, "#a8b3c4", "#a8b3c4", 14))
+    early = lambda x, y: _wat24(x, y, over=_oval(x + 34, y + 16, 11, 10, "#a8b3c4", "none", 0) + _path(_pt22("M 52 -6 Q 60 10 42 32", x, y), "#334155", 4) + _path(_pt22("M 53 -6 Q 61 10 42 33", x, y), "#ef4444", 1.5, dash="3,4"))
+    pdl = lambda x, y: _tooth(x, y + 12, 60, up=True, s=1.5) + _path(_pt22("M -20 12 L -18 -10 L -23 -22 L -13 -44 L -4 -56 L 6 -54 L 14 -38 L 22 -24 L 17 -8 L 21 12", x, y), "#ef4444", 3.5, dash="6,3")
+    return _m12("ANTRAL CARCINOMA ON THE FILM (TOM p672-674, DMR p780)",
+                [("EARLY", early, [("Round, nonspecific opacity", _YEL), "Lateral wall line lost: sensitive sign"]), ("LARGE", late, [("Ragged destruction of the walls", _RED), "Even the zygomatic arch"]), ("AT THE TEETH", pdl, [("Irregular widening of the ligament space", _RED), "Bone lost round the roots"])],
+                [("CT: extent beyond the walls", "#38bdf8"), ("MRI: mucus or tumor", "#a78bfa"), ("Biopsy proves it", "#10b981")],
+                [("TOM: radiotherapy is the main mode. DMR: surgery with radiation.", _WHT), ("Metastasis to the sinus is rare: kidney, then breast or testicle", _YEL)])
+
+
+def _svg_m24_pseudotumor():
+    fun = lambda x, y: _sin24(x, y, over=_rag(x + 6, y - 4, 58, 36, "#4d5b2a", "#bef264", 18) + _dots([(x - 10, y - 6), (x + 14, y + 4), (x + 28, y - 12), (x - 22, y + 12)], 3, "#f8fafc"))
+    fib = lambda x, y: _sin24(x, y, "#a9b4c2", _path(_pt22("M -30 -14 L 24 -17 Q 40 -10 36 0 Q 26 14 6 16 Q -18 17 -29 8 Z", x, y), "#f8fafc", 1.5, _AIR24) + _dots([(x + a, y + b) for a, b in ((-38, -18), (-38, 0), (-36, 18), (-14, 26), (12, 26), (34, 18), (48, 0), (46, -16), (20, -24), (-8, -21))], 2, "#e2e8f0"))
+    return _m12("FUNGAL PSEUDOTUMOR AND FIBROUS DYSPLASIA (DMR p780, p785)",
+                [("FUNGAL PSEUDOTUMOR", fun, [("Mass that erodes the walls like cancer", _RED), "Diabetes, immune compromise"]), ("FIBROUS DYSPLASIA", fib, [("Ground glass bone shrinks the sinus", _YEL), "New bone runs parallel to the wall"])],
+                [("Debride; amphotericin B, rifampin", "#10b981"), ("Children and young adults", "#38bdf8"), ("Roots move but do not resorb", "#fbbf24")],
+                [("Paget's disease: older person, sinus not obliterated. Ossifying fibroma: definite border.", _WHT)])
+
+
+def _svg_m24_root():
+    sock = lambda x, y: _sin24(x, y, tooth=False, over=_path(_pt22("M -2 48 L 2 30 Q 8 24 14 30 L 18 48", x, y), "#f8fafc", 2.4, "#1e293b") + _path(_pt22("M 4 40 L 6 32 Q 8 29 10 32 L 12 40 Z", x, y), "#64748b", 1, "#f8fafc"))
+    sub = lambda x, y: _sin24(x, y, tooth=False, over=_path(_pt22("M -46 16 Q -30 30 -14 28 Q 6 4 30 26 Q 48 20 58 4", x, y), "#f9a8d4", 4) + f'<g transform="rotate(70 {x + 8} {y + 24})">' + _path(_pt22("M 3 32 L 6 20 Q 8 16 10 20 L 13 32 Z", x, y), "#64748b", 1, "#f8fafc") + '</g>')
+    free = lambda x, y: _sin24(x, y, tooth=False, over=f'<g transform="rotate(40 {x + 14} {y + 18})">' + _path(_pt22("M 8 28 L 12 12 Q 14 8 16 12 L 20 28 Z", x, y), "#64748b", 1, "#f8fafc") + _path(_pt22("M 14 26 L 14 14", x, y), "#1e293b", 1.4) + '</g>' + _path(_pt22("M 0 48 L 2 34 M 18 48 L 16 34", x, y), "#cbd5e1", 1.5))
+    return _m12("WHERE IS THE ROOT? (TOM p675, DMR p785-787)",
+                [("IN THE SOCKET", sock, [("Lamina dura is present", _GRN), "Only superimposed on the sinus"]), ("UNDER THE LINING", sub, [("Fixed; between bone and lining", _YEL), "Not in the lumen"]), ("FREE IN THE SINUS", free, [("Lamina dura is lost", _RED), "Lies on the floor; moves on tilting"])],
+                [("Two views: occlusal and Water's", "#38bdf8"), ("Bubbles: nose-blowing test", "#fbbf24"), ("Socket or Caldwell-Luc removal", "#10b981")],
+                [("Antrolith has no pulp canal; exostosis and bony septa may also mimic a root", _WHT)])
+
+
+def _svg_m24_blowout():
+    p = _open14(430, "BLOW-OUT FRACTURE AND SINUS CONTUSION (TOM p675, DMR p787)")
+    p.append(_panel(24, 50, 410, 310, "BLOW-OUT: HANGING DROP"))
+    p.append(_path("M70 86 H400 Q420 220 350 330 H70 Z", "#94a3b8", 1.2, "#475569") + _oval(236, 144, 108, 52, "#7c5a45", "#cbd5e1", 1.5) + _oval(236, 132, 38, 36, "#f8fafc", "#64748b", 1.5) + _oval(236, 126, 13, 13, "#1e3a8a", "none", 0) + _path("M120 206 H200 M276 206 H372 Q384 250 330 296 H150 Q118 280 120 206", "#f8fafc", 3, _AIR24))
+    p.append(_path("M202 188 Q210 212 222 246 Q238 276 254 246 Q266 212 274 188 Z", "#fbbf24", 1.5, "#fbbf24") + _path("M214 178 Q240 214 264 178", "#ef4444", 6) + _path("M200 206 L212 222 M276 206 L264 222", "#f8fafc", 3) + _arr(256, 82, 242, 104, "#ef4444", 4))
+    p.append(_t(268, 104, "blow", "#fca5a5", 11.5, "start", "700") + _t(318, 238, "tear drop:", _YEL, 11, weight="700") + _t(318, 253, "fat and muscle", _WHT, 10.5) + _t(134, 198, "inferior rectus", _RED, 10.5) + _t(160, 320, "maxillary sinus", "#7dd3fc", 11))
+    p.append(_panel(446, 50, 430, 310, "TELL THEM APART"))
+    p.append(_t(661, 94, "BLOW-OUT FRACTURE", _YEL, 12.5, weight="700") + _wrap(661, 116, ["Orbital floor breaks when orbital pressure rises", "Double vision on looking UP: inferior rectus is caught", "Enophthalmos after the edema goes and fat atrophies", "Opaque sinus with or without a fluid level"], 58, 11.5, 17, 4))
+    p.append(_t(661, 224, "SINUS CONTUSION", "#38bdf8", 12.5, weight="700") + _wrap(661, 246, ["Lining is torn or bruised; bone is not broken, or greenstick", "Bloody discharge, extreme tenderness", "Hazy sinus, fluid level, or a mass like a retention cyst", ("Clears rapidly, unlike sinusitis", _GRN)], 62, 11.5, 17, 4))
+    p.append(_t(450, 390, "A polyp on the antral roof can imitate the hanging drop (TOM p671)", _WHT, 11.5) + _t(450, 412, "Films inconclusive: fiberoptic antroscopy helps (TOM p664)", _WHT, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m24_fractures():
+    iso = lambda x, y: _sin24(x, y, over=_path(_pt22("M 38 -30 Q 66 -18 60 4 Q 54 16 44 22", x, y), "#fde047", 4) + _path(f"M{x + 56} {y - 10} L{x + 66} {y - 2}", "#ef4444", 3))
+    zyg = lambda x, y: _sin24(x, y, over=_path(_pt22("M -46 6 L 60 6 Q 42 32 10 34 Q -26 36 -46 20 Z", x, y), "none", 0, "#a8b3c4") + _path(_pt22("M 10 -62 L 16 -34 L 28 -22 L 48 6 L 44 30 L 60 46", x, y), "#ef4444", 3.5, dash="6,3") + _arr(x + 88, y - 12, x + 66, y - 6, "#fbbf24", 3))
+    tub = lambda x, y: _path(_pt22("M -84 -20 L 60 -26 Q 84 -10 78 20 Q 70 40 40 40 L -84 40 Z", x, y), "#cbd5e1", 1.5, "#475569") + _path(_pt22("M -56 -12 L 48 -16 Q 62 0 48 14 Q 0 26 -56 18 Z", x, y), "#f8fafc", 1.5, _AIR24) + _tooth(x + 44, y + 42, 22, up=True, s=0.95) + _path(_pt22("M 20 42 L 24 22 L 34 12 L 50 -4 L 64 -24", x, y), "#ef4444", 3.5, dash="6,3") + _arr(x + 70, y + 40, x + 82, y + 58, "#fbbf24", 3)
+    return _m12("THREE FRACTURES THAT INVOLVE THE SINUS (TOM p675-676, DMR p787-788)",
+                [("ISOLATED", iso, [("One wall, a bright line", _YEL), "Anterolateral wall is commonest"]), ("ZYGOMATIC COMPLEX", zyg, [("Through the orbital floor", _YEL), "Cloudy antrum or fluid level"]), ("TUBEROSITY", tub, [("Lone upper third molar", _YEL), "Bone moves with the tooth: STOP"])],
+                [("Line: medial to the suture", "#38bdf8"), ("Lining tears and bleeds", "#ef4444"), ("Antibiotic, nasal drops, inhalation", "#10b981")],
+                [("After a tuberosity fracture the aim is to prevent a chronic oroantral fistula", _WHT)])
+
+
+def _svg_m24_oaf():
+    gap = lambda x, y: _path(_pt22("M -2 50 L 0 28 L 16 28 L 18 50 Z", x, y), "none", 0, _AIR24)
+    fresh = lambda x, y: _sin24(x, y, tooth=False, over=gap(x, y) + _path(_pt22("M 8 58 L 8 10 Q 0 -14 -44 -17 L -66 -17", x, y), "#38bdf8", 3.5, dash="6,3") + _arr(x - 66, y - 17, x - 74, y + 12, "#38bdf8", 3))
+    clot = lambda x, y: _sin24(x, y, tooth=False, over=gap(x, y) + _path(_pt22("M -2 48 L 0 28 L 16 28 L 18 48 Z", x, y), "none", 0, "#991b1b"))
+    late = lambda x, y: _sin24(x, y, "#7c7f3a", tooth=False, over=gap(x, y) + _path(_pt22("M -1 48 L 1 28 M 19 48 L 17 28", x, y), "#f9a8d4", 3) + _path(_pt22("M 3 20 L 3 48 Q -6 66 8 66 Q 24 66 14 48 L 14 20 Z", x, y), "#9d174d", 1, "#f9a8d4"))
+    return _m12("OROANTRAL OPENING BECOMES A FISTULA (TOM p676, DMR p788-789)",
+                [("SAME DAY", fresh, [("Fluid runs from mouth to nose", "#7dd3fc"), "Cannot blow the cheek or smoke; nosebleed"]), ("CLOT PLUGS IT", clot, [("No symptoms for a time", _YEL), "Infection breaks the clot down"]), ("ESTABLISHED FISTULA", late, [("Lined track, pus, polyp on the crest", _RED), "Foul or salty taste, postnasal drip"])],
+                [("Apices within 3 mm of the floor", "#38bdf8"), ("Risk: a lone upper molar", "#f59e0b"), ("A dimple may be the only sign", "#a78bfa")],
+                [("Other causes: blind instrumentation, cyst surgery, trauma, tumor, osteomyelitis, gumma, implant denture, deep pocket", _WHT)])
+
+
+def _svg_m24_oaf_mgmt():
+    p = _open14(450, "PROVE IT, THEN CLOSE IT (TOM p677, DMR p789)")
+    p.append(_panel(24, 50, 270, 320, "AIR BLOW TEST") + _sin24(162, 160, over=_path("M160 210 L162 188 L178 188 L180 210 Z", "none", 0, _AIR24) + _oval(166, 200, 4, 4, "none", "#e2e8f0", 1.5) + _oval(174, 208, 5, 5, "none", "#e2e8f0", 1.5) + _oval(168, 218, 6, 6, "none", "#e2e8f0", 1.5) + _path("M88 176 Q92 146 116 143 Q160 150 168 184", "#fde047", 3, dash="6,3"), tooth=False))
+    p.append(_wrap(159, 256, [("Pinch the nose, open the mouth, blow", _YEL), "Bubbles in the socket: opening present", "Probe only with a blunt instrument", ("Film with a silver probe or gutta-percha", "#7dd3fc")], 42, 11.5, 17, 8))
+    p.append(_panel(304, 50, 270, 320, "FLAP CLOSURE, PALATE VIEW") + _palate17(439, 164) + _oval(496, 158, 9, 8, "#0b1329", "#ef4444", 2) + _path("M514 146 V172 M482 144 V174", "#f8fafc", 2) + _path("M484 146 L508 146 M484 158 L508 158 M484 170 L508 170", "#fde047", 2) + _path("M462 126 Q458 160 464 196", "#38bdf8", 3) + _path("M474 212 Q478 160 456 116", "#ef4444", 2, dash="4,3"))
+    p.append(_wrap(439, 256, [("Buccal and palatal flaps meet, no tension", _YEL), ("Blue: relaxing incision", "#38bdf8"), ("Red: palatine artery, keep away", _RED), "Lower the ridge, freshen the edges"], 44, 11.5, 17, 8))
+    p.append(_panel(584, 50, 292, 320, "SMALL OR LARGE?") + _t(730, 98, "SMALL", _GRN, 13, weight="700") + _wrap(730, 120, ["Protect the clot", "No irrigation, hard rinsing or nose blowing", "Most heal"], 40, 11.5, 17, 5) + _t(730, 206, "LARGE", _RED, 13, weight="700") + _wrap(730, 228, ["Close at once with flaps", "Nasal drops to shrink the mucosa"], 40, 11.5, 17, 5) + _t(730, 288, "BOTH", "#38bdf8", 13, weight="700") + _wrap(730, 310, ["Amoxicillin and decongestant for 1 week"], 42, 11.5, 17))
+    p.append(_t(450, 400, "Old fistula: cauterize granulation tissue and polyps; wash with warm salt water 3 or 4 times daily", _WHT, 11.5) + _t(450, 424, "Radiograph: break in the line of the sinus floor, which is not always visible", _YEL, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m24_antrolith():
+    ant = lambda x, y: _sin24(x, y, over="".join(_oval(x + 38, y - 4, r, r * 0.85, c, "#64748b", 1) for r, c in ((19, "#f8fafc"), (14, "#64748b"), (10, "#f8fafc"), (5, "#64748b"))))
+    root = lambda x, y: _sin24(x, y, tooth=False, over=f'<g transform="rotate(48 {x + 6} {y + 18})">' + _path(_pt22("M -2 34 L 4 10 Q 7 5 10 10 L 16 34 Z", x, y), "#64748b", 1, "#f8fafc") + _path(_pt22("M 7 32 L 7 12", x, y), "#1e293b", 1.8) + '</g>')
+    return _m12("ANTROLITH OR ROOT? (TOM p678, DMR p786)",
+                [("ANTROLITH", ant, [("Layers of white and dark", _YEL), "Attached to the wall"]), ("ROOT FRAGMENT", root, [("Pulp canal seen", _YEL), "Moves when the head is tilted"])],
+                [("Endogenous: root, bone, blood, mucus", "#38bdf8"), ("Exogenous: snuff, paper", "#f59e0b"), ("Remove if symptomatic", "#10b981")],
+                [("Usually silent; if it grows: bloodstained discharge, blocked nose, facial pain", _WHT)])
+
+
+REGISTRY.update({
+    "om_m24_development": _svg_m24_development, "om_m24_anatomy_functions": _svg_m24_anatomy, "om_m24_examination": _svg_m24_examination, "om_m24_imaging": _svg_m24_imaging, "om_m24_classification": _svg_m24_classification,
+    "om_m24_mucositis": _svg_m24_mucositis, "om_m24_sinusitis_features": _svg_m24_sinusitis, "om_m24_sinusitis_radiology": _svg_m24_sinusitis_rad, "om_m24_sinusitis_management": _svg_m24_sinusitis_mgmt, "om_m24_pseudocyst": _svg_m24_pseudocyst,
+    "om_m24_mucocele": _svg_m24_mucocele, "om_m24_postoperative_cyst": _svg_m24_postop, "om_m24_odontogenic_invasion": _svg_m24_odontogenic, "om_m24_polyp": _svg_m24_polyp, "om_m24_papilloma_osteoma": _svg_m24_papilloma,
+    "om_m24_carcinoma_features": _svg_m24_carcinoma, "om_m24_carcinoma_radiology": _svg_m24_carcinoma_rad, "om_m24_pseudotumor_fibrous": _svg_m24_pseudotumor, "om_m24_root_foreign_body": _svg_m24_root, "om_m24_contusion_blowout": _svg_m24_blowout,
+    "om_m24_other_fractures": _svg_m24_fractures, "om_m24_oaf_features": _svg_m24_oaf, "om_m24_oaf_management": _svg_m24_oaf_mgmt, "om_m24_antrolith": _svg_m24_antrolith,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m24_development": {"title": "A Room Dug From the Top", "analogy": "Workers dig a cellar deeper every year but leave the drain near the ceiling. Water that gets in cannot run out by itself."},
+    "om_m24_anatomy_functions": {"title": "The Room With Five Neighbors", "analogy": "The eye lives upstairs, the teeth downstairs, the nose next door, the cheek outside and the chewing muscles behind. Trouble in the room disturbs each neighbor in its own way."},
+    "om_m24_examination": {"title": "Torch in a Paper Lantern", "analogy": "An empty lantern glows. Fill it with mud and it stays dark. That is transillumination."},
+    "om_m24_imaging": {"title": "Photo, Slice and Water Finder", "analogy": "Water's view is the group photo, CT is the slice of bread, and MRI is the tool that tells water from meat."},
+    "om_m24_classification": {"title": "Sorting Trouble in a House", "analogy": "Built wrong, damp, blisters, harmless lumps, dangerous lumps, broken walls, stones and the rest. The sinus has the same eight boxes."},
+    "om_m24_mucositis": {"title": "Damp Patch on the Ceiling", "analogy": "A leaking pipe below makes a damp patch in the floor above it. Mend the pipe, which is the tooth, and the patch dries."},
+    "om_m24_sinusitis_features": {"title": "Blocked Bathroom", "analogy": "If the drain is shut or dirty water comes up from below, the room floods and smells. Bending forward makes the water press on the door."},
+    "om_m24_sinusitis_radiology": {"title": "Water in a Bottle", "analogy": "Tilt a half-filled bottle and the water line stays flat. Mud stuck to the wall does not move."},
+    "om_m24_sinusitis_management": {"title": "Close the Leak, Open the Drain", "analogy": "Stop the dirty water first, then unblock the drain, then rinse. Making a new door comes last."},
+    "om_m24_pseudocyst": {"title": "Blister Under Wallpaper", "analogy": "Fluid lifts the paper into a smooth dome. The wall behind stays whole, and one day the blister pops."},
+    "om_m24_mucocele": {"title": "Balloon in a Box", "analogy": "Keep blowing with the neck tied and the balloon bends the box outwards, toward the eye, nose and cheek."},
+    "om_m24_postoperative_cyst": {"title": "Seed Left in the Wound", "analogy": "A bit of lining is sewn into the wall like a seed. Years later it has grown its own small room with no door to the big one."},
+    "om_m24_odontogenic_invasion": {"title": "Neighbor Building Upwards", "analogy": "The neighbor below keeps raising his roof. Your room shrinks to a thin saddle, but his roof line can still be seen."},
+    "om_m24_polyp": {"title": "Grapes on a Wet Wall", "analogy": "Long-wet lining sags into soft grapes. One of them can hang through the door into the nose."},
+    "om_m24_papilloma_osteoma": {"title": "Cauliflower and Pebble", "analogy": "Papilloma is a soft cauliflower that pushes the wall. Osteoma is a white pebble that only matters when it blocks the door."},
+    "om_m24_carcinoma_features": {"title": "Fire in a Closed Room", "analogy": "Nobody sees the fire until it burns through a wall. The wall it burns tells you which neighbor will shout first."},
+    "om_m24_carcinoma_radiology": {"title": "Missing Pencil Line", "analogy": "The lateral wall is like a fine pencil line on the film. When a part of the line has been rubbed out, look for cancer."},
+    "om_m24_pseudotumor_fibrous": {"title": "Mold and Extra Plaster", "analogy": "Fungus is mold that eats the wall. Fibrous dysplasia is a mason who keeps adding plaster inside until the room is small."},
+    "om_m24_root_foreign_body": {"title": "Coin Through the Floorboards", "analogy": "A coin can be stuck in the crack, slip under the carpet or roll free in the cellar. You need to know which before you start digging."},
+    "om_m24_contusion_blowout": {"title": "Drawer That Falls Open", "analogy": "Hit the top of a full drawer and its thin bottom gives way, so the contents hang down. The eye socket does the same."},
+    "om_m24_other_fractures": {"title": "Three Cracks in One Box", "analogy": "One crack in one side, one across the corner, and one where a stubborn nail tore out the wood."},
+    "om_m24_oaf_features": {"title": "Hole in the Ceiling", "analogy": "Break through the ceiling and water from below reaches the room above. A plug may hide the hole for a few days."},
+    "om_m24_oaf_management": {"title": "Puncture Repair", "analogy": "Blow air, watch for bubbles, and patch the hole. A pinhole seals itself if you leave it alone."},
+    "om_m24_antrolith": {"title": "Scale on a Forgotten Pebble", "analogy": "Leave a pebble in hard water and it grows a coat, layer after layer. An antrolith grows the same way around a root tip."},
+})
+
+FLASHCARDS.update({
+    "om_m24_development": [{"q": "First paranasal sinus to develop?", "a": "Maxillary (DMR p767)."}, {"q": "Size at birth?", "a": "No more than 8 mm anteroposteriorly (DMR p767)."}, {"q": "Size at 2 years?", "a": "About half of adult size (TOM p662)."}, {"q": "Adult volume?", "a": "About 15 ml (DMR p767)."}, {"q": "When does lateral growth stop?", "a": "By the 15th year (DMR p767)."}],
+    "om_m24_anatomy_functions": [{"q": "Antrum of Highmore is?", "a": "The maxillary sinus (TOM p663)."}, {"q": "Lining epithelium?", "a": "Pseudostratified ciliated columnar (TOM p663)."}, {"q": "Where does it open?", "a": "Middle meatus, lower part of the hiatus semilunaris (TOM p663)."}, {"q": "Teeth nearest to it?", "a": "First and second molars (TOM p663)."}, {"q": "Three dimensions?", "a": "3.5, 2.5 and 3.2 cm (DMR p768)."}],
+    "om_m24_examination": [{"q": "Meaning of a dark sinus on transillumination?", "a": "Pus, solid lesion or thick mucosa (TOM p664)."}, {"q": "Route of proof puncture?", "a": "Inferior meatus (TOM p664)."}, {"q": "Aim of the trocar?", "a": "Tragus of the same ear (TOM p664)."}, {"q": "Thinnest facial wall of the sinus?", "a": "Above the premolars (TOM p663)."}, {"q": "Main use of antroscopy?", "a": "Orbital blow-out fracture that stays unclear (TOM p664)."}],
+    "om_m24_imaging": [{"q": "Best film for the maxillary sinuses?", "a": "Water's view (DMR p770)."}, {"q": "Best study for the osteomeatal complex?", "a": "Coronal CT (DMR p771)."}, {"q": "T2 signal of soft tissue disease?", "a": "High (DMR p771)."}, {"q": "Film for the sinus floor and roots?", "a": "Periapical (TOM p664)."}, {"q": "Bone scan phase for antral carcinoma?", "a": "Delayed phase (DMR p771)."}],
+    "om_m24_classification": [{"q": "Which TOM table is the fullest classification?", "a": "Table 24.3 (TOM p665)."}, {"q": "Intrinsic disease?", "a": "One that starts within the sinus (DMR p770)."}, {"q": "Three syndromes?", "a": "Crouzon, Treacher Collins and Binder (TOM p664)."}, {"q": "Binder syndrome means?", "a": "Maxillonasal dysplasia (TOM p664)."}, {"q": "Name a specific infection of the sinus.", "a": "Mucormycosis (DMR p769)."}],
+    "om_m24_mucositis": [{"q": "Normal mucosal thickness?", "a": "About 1 mm (TOM p665)."}, {"q": "Pathological thickness?", "a": "More than 3 mm (DMR p771)."}, {"q": "Look on the film?", "a": "Non-corticated band parallel to the wall (DMR p771)."}, {"q": "What is the periosteal halo?", "a": "New bone above an inflamed root (DMR p781)."}, {"q": "Treatment?", "a": "Remove the cause (TOM p666)."}],
+    "om_m24_sinusitis_features": [{"q": "Acute sinusitis lasts?", "a": "Less than two weeks (DMR p773)."}, {"q": "Chronic sinusitis lasts?", "a": "More than three months (DMR p773)."}, {"q": "Commonest cause of a blocked ostium?", "a": "Common cold (TOM p666)."}, {"q": "Effect of stooping?", "a": "Pain gets worse (TOM p666)."}, {"q": "Commonest complication?", "a": "Spread to the orbit (TOM p667)."}],
+    "om_m24_sinusitis_radiology": [{"q": "How many patterns of opacity?", "a": "Four (TOM p667)."}, {"q": "Lobulated mucosa suggests?", "a": "Allergy (TOM p667)."}, {"q": "Shape of a fluid level?", "a": "Horizontal and straight with a meniscus (DMR p774)."}, {"q": "Bone in chronic sinusitis?", "a": "Sclerotic or thick (DMR p774)."}, {"q": "Empyema is?", "a": "A cavity filled with pus (DMR p775)."}],
+    "om_m24_sinusitis_management": [{"q": "Dose of doxycycline?", "a": "100 mg daily (TOM p667)."}, {"q": "Strength of ephedrine drops?", "a": "0.5 percent (TOM p667)."}, {"q": "Which decongestant has more rebound?", "a": "Xylometazoline 0.1 percent (TOM p667)."}, {"q": "Fluid for antral lavage?", "a": "Warmed saline (TOM p668)."}, {"q": "Next step if lavage fails?", "a": "Antrostomy (TOM p668)."}],
+    "om_m24_pseudocyst": [{"q": "Typical shape?", "a": "Dome (TOM p668)."}, {"q": "Border?", "a": "Smooth but not corticated (DMR p776)."}, {"q": "Lining?", "a": "No epithelium (DMR p775)."}, {"q": "Age and sex?", "a": "21 to 30 years, males 2 to 1 (TOM p668)."}, {"q": "Treatment?", "a": "None in DMR p776; Caldwell-Luc for large ones in TOM p669."}],
+    "om_m24_mucocele": [{"q": "Cause of a sinus mucocele?", "a": "Blocked ostium (TOM p669)."}, {"q": "Commonest sinuses?", "a": "Ethmoid and frontal, 90 percent (TOM p669)."}, {"q": "Infected mucocele?", "a": "Pyocele or mucopyocele (TOM p669)."}, {"q": "Shape of the sinus?", "a": "More circular (DMR p777)."}, {"q": "Orbital signs?", "a": "Diplopia and proptosis (TOM p669)."}],
+    "om_m24_postoperative_cyst": [{"q": "Other name?", "a": "Surgical ciliated cyst (TOM p669)."}, {"q": "Origin?", "a": "Sinus lining trapped in the wound (TOM p669)."}, {"q": "Contrast test?", "a": "Dye in the sinus does not enter the cyst (TOM p670)."}, {"q": "Age group?", "a": "4th and 5th decades (TOM p669)."}, {"q": "Treatment?", "a": "Enucleation (TOM p670)."}],
+    "om_m24_odontogenic_invasion": [{"q": "Halo appearance?", "a": "Sinus floor raised by a radicular cyst (TOM p670)."}, {"q": "Saddle of air?", "a": "Remaining sinus over a large cyst or tumor (DMR p783)."}, {"q": "Tooth in a dentigerous cyst here?", "a": "Third molar (DMR p783)."}, {"q": "Commonest extrinsic tumor?", "a": "Ameloblastoma (TOM p672)."}, {"q": "Sign that a cyst is extrinsic?", "a": "Radiopaque line between cyst and sinus (DMR p783)."}],
+    "om_m24_polyp": [{"q": "Saint's triad?", "a": "Polyposis, aspirin sensitivity and asthma (TOM p671)."}, {"q": "Antrochoanal polyp?", "a": "One that passes through the ostium into the nose (TOM p671)."}, {"q": "Age?", "a": "Young persons (TOM p671)."}, {"q": "Mucosa near a polyp?", "a": "Thickened (DMR p778)."}, {"q": "Treatment?", "a": "Excision (TOM p671)."}],
+    "om_m24_papilloma_osteoma": [{"q": "Surface of a papilloma?", "a": "Warty (TOM p671)."}, {"q": "Carcinoma risk in papilloma?", "a": "10 percent (DMR p778)."}, {"q": "Commonest mesenchymal sinus tumor?", "a": "Osteoma (TOM p672)."}, {"q": "Commonest sites of osteoma?", "a": "Frontal and ethmoidal sinuses (TOM p672)."}, {"q": "Margins of osteoma?", "a": "Sharply defined (TOM p672)."}],
+    "om_m24_carcinoma_features": [{"q": "Mean age?", "a": "60 years (TOM p672)."}, {"q": "Sign of floor involvement?", "a": "Loose, numb teeth and ill-fitting denture (TOM p672)."}, {"q": "Sign of posterior wall involvement?", "a": "Trismus and stuffy ear (TOM p672)."}, {"q": "Sign of roof involvement?", "a": "Diplopia and proptosis (TOM p672)."}, {"q": "Workers at risk?", "a": "Boot and shoe, and nickel workers (TOM p672)."}],
+    "om_m24_carcinoma_radiology": [{"q": "Sensitive early sign?", "a": "Loss of the lateral wall line (TOM p673)."}, {"q": "Sign round the teeth?", "a": "Irregular widening of the ligament space (TOM p673)."}, {"q": "MRI helps to separate?", "a": "Mucus from tumor (DMR p780)."}, {"q": "Main treatment in TOM?", "a": "Radiotherapy (TOM p674)."}, {"q": "Commonest primary of sinus metastasis?", "a": "Kidney (TOM p674)."}],
+    "om_m24_pseudotumor_fibrous": [{"q": "Nature of a sinus pseudotumor?", "a": "Fungal disease (DMR p780)."}, {"q": "Antifungal used?", "a": "Amphotericin B with rifampin (DMR p780)."}, {"q": "Film look of fibrous dysplasia?", "a": "Ground glass or orange peel (DMR p785)."}, {"q": "Are roots resorbed?", "a": "No (DMR p785)."}, {"q": "Paget's disease and the sinus?", "a": "It does not obliterate the sinus (DMR p785)."}],
+    "om_m24_root_foreign_body": [{"q": "Lamina dura present means?", "a": "Root is in the socket (TOM p675)."}, {"q": "Where does a free root lie?", "a": "Near the sinus floor (DMR p786)."}, {"q": "Views for localization?", "a": "Lateral occlusal and Water's (DMR p786)."}, {"q": "Later complication?", "a": "Sinusitis (DMR p786)."}, {"q": "Surgical approach?", "a": "Caldwell-Luc through the canine fossa (TOM p675)."}],
+    "om_m24_contusion_blowout": [{"q": "Hanging drop appearance?", "a": "Blow-out fracture (TOM p675)."}, {"q": "Trapped muscle?", "a": "Inferior rectus (TOM p675)."}, {"q": "Diplopia is on looking?", "a": "Upward (TOM p675)."}, {"q": "Discharge in contusion?", "a": "Bloody (TOM p675)."}, {"q": "Bone in contusion?", "a": "Not fractured, or greenstick (DMR p787)."}],
+    "om_m24_other_fractures": [{"q": "Commonest isolated fracture site?", "a": "Anterolateral wall (TOM p675)."}, {"q": "Its film sign?", "a": "Bright line (TOM p675)."}, {"q": "Sinus in zygomatic complex fracture?", "a": "Cloudy or with a fluid level (TOM p675)."}, {"q": "Tooth linked to tuberosity fracture?", "a": "Lone upper third molar (TOM p675)."}, {"q": "Bone moves with the tooth?", "a": "Stop immediately (TOM p676)."}],
+    "om_m24_oaf_features": [{"q": "What is an oroantral fistula?", "a": "Pathological pathway between mouth and maxillary sinus (TOM p676)."}, {"q": "Commonest setting?", "a": "Extraction of an upper posterior tooth (TOM p676)."}, {"q": "Immediate sign on rinsing?", "a": "Water runs from the nose (TOM p676)."}, {"q": "Only sign of an old fistula may be?", "a": "A dimple on the ridge (TOM p676)."}, {"q": "Why delayed symptoms?", "a": "A clot plugs the defect first (TOM p676)."}],
+    "om_m24_oaf_management": [{"q": "Positive air blow test?", "a": "Bubbles in the socket (TOM p677)."}, {"q": "Radiographic sign?", "a": "Break in the sinus floor (TOM p677)."}, {"q": "Care of a small opening?", "a": "Protect the clot (TOM p677)."}, {"q": "Care of a large opening?", "a": "Immediate flap closure (TOM p677)."}, {"q": "Vessel to avoid?", "a": "Palatine artery (TOM p677)."}],
+    "om_m24_antrolith": [{"q": "What is an antrolith?", "a": "Calcific encrustation of an antral foreign body (TOM p678)."}, {"q": "Usual nidus?", "a": "Root tip (TOM p678)."}, {"q": "Inner structure?", "a": "Laminated (TOM p678)."}, {"q": "Difference from a root?", "a": "No pulp canal; does not move (TOM p678)."}, {"q": "When to remove?", "a": "When symptomatic (TOM p678)."}],
 })

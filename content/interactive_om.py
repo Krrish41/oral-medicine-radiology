@@ -1226,3 +1226,47 @@ PAIRS.extend([
     {"id": "comp_m23_pleo_warthin", "title": "Pleomorphic Adenoma versus Warthin's Tumor (TOM p650-653, DMR p889-891)", "table": [["Pleomorphic", "Women, one side, firm, cold scan", "Remove lobe with tumor"], ["Warthin", "Men, often both sides, doughy, hot scan", "Superficial parotidectomy"]]},
     {"id": "comp_m23_phleb_sialo", "title": "Phlebolith versus Sialolith (DMR p883, p893)", "table": [["Phlebolith", "Radiolucent center, often multiple", "Hemangioma"], ["Sialolith", "Layered or homogeneous, usually one", "Swelling at meals"]]},
 ])
+# ---- TOM Chapter 24 with DMR Chapter 31 (maxillary sinus disorders)
+PRESETS.update({
+    "om_m24_sinusitis_features": {"title": "Types of Maxillary Sinusitis (TOM p666-667, DMR p773-774)", "types": [
+        {"name": "Acute", "badge": "Under 2 weeks", "hemodynamics": "Severe pain, fever", "summary": "Worse on stooping; teeth tender."},
+        {"name": "Subacute", "badge": "2 weeks to 3 months", "hemodynamics": "No pain or toxemia", "summary": "Purulent discharge, cough, sore throat."},
+        {"name": "Chronic", "badge": "Over 3 months", "hemodynamics": "Low grade fever", "summary": "Tired, stuffy face; thick sclerotic wall."},
+    ]},
+    "om_m24_sinusitis_radiology": {"title": "Patterns of Sinus Opacity (TOM p667, DMR p774)", "types": [
+        {"name": "Floor only", "badge": "Localized", "hemodynamics": "Often dental", "summary": "Thick lining at the base of the sinus."},
+        {"name": "All round", "badge": "Generalized", "hemodynamics": "Whole wall", "summary": "Mucosa thick along every wall."},
+        {"name": "All but the ostium", "badge": "Nearly full", "hemodynamics": "Air at the medial wall", "summary": "Only the region of the ostium is clear."},
+        {"name": "Complete", "badge": "Full", "hemodynamics": "No air", "summary": "Completely radiopaque sinus."},
+    ]},
+    "om_m24_carcinoma_features": {"title": "Antral Carcinoma by the Wall Involved (TOM p672, DMR p779-780)", "types": [
+        {"name": "Medial", "badge": "Nose", "hemodynamics": "Obstruction, bleeding", "summary": "Epiphora if the lacrimal duct is blocked."},
+        {"name": "Floor", "badge": "Mouth", "hemodynamics": "Loose, numb teeth", "summary": "Swollen palate; denture does not fit."},
+        {"name": "Roof", "badge": "Orbit", "hemodynamics": "Diplopia, proptosis", "summary": "Pain over the cheek and upper teeth."},
+        {"name": "Lateral", "badge": "Cheek", "hemodynamics": "Swelling", "summary": "Hyperesthesia of maxillary teeth."},
+        {"name": "Posterior", "badge": "Pterygoid region", "hemodynamics": "Trismus", "summary": "Stuffy ear and referred pain."},
+    ]},
+    "om_m24_oaf_management": {"title": "Oroantral Opening: What to Do (TOM p677)", "types": [
+        {"name": "Test", "badge": "Air blow", "hemodynamics": "Pinched nose, open mouth", "summary": "Bubbles in the socket."},
+        {"name": "Small", "badge": "Protect the clot", "hemodynamics": "No rinsing or nose blowing", "summary": "Most heal normally."},
+        {"name": "Large", "badge": "Flap closure", "hemodynamics": "Buccal and palatal flaps", "summary": "Relaxing incision away from the palatine artery."},
+        {"name": "Old fistula", "badge": "Drain first", "hemodynamics": "Cauterize polyps", "summary": "Warm salt water 3 or 4 times daily."},
+    ]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m24_drop", "title": "Hanging Drop", "clue": "Player struck on the eye sees double on looking up; a tear-drop shadow hangs in the upper antrum.", "diagnosis": "Blow-out fracture of the orbital floor.", "viva_pearl": "Inferior rectus is trapped (TOM p675)."},
+    {"id": "spot_m24_dome", "title": "Dome Without a Border", "clue": "Man of 25, no symptoms; smooth dome on the sinus floor with no white margin and an intact floor line.", "diagnosis": "Antral pseudocyst.", "viva_pearl": "DMR advises no treatment (DMR p776)."},
+    {"id": "spot_m24_nose_water", "title": "Water Down the Nose", "clue": "After extraction of an upper first molar, water comes out of the nose on rinsing and the patient cannot smoke.", "diagnosis": "Oroantral opening.", "viva_pearl": "Bubbles on the air blow test (TOM p677)."},
+    {"id": "spot_m24_denture", "title": "Denture That No Longer Fits", "clue": "Shoe worker of 60 with numb loose upper teeth, one-sided nosebleed and a palatal ulcer.", "diagnosis": "Squamous cell carcinoma of the maxillary sinus.", "viva_pearl": "Loss of the lateral wall line is a sensitive sign (TOM p673)."},
+    {"id": "spot_m24_saint", "title": "Aspirin and a Blocked Nose", "clue": "Young asthmatic who reacts to aspirin has soft masses in the nose and both antra.", "diagnosis": "Antral polyposis with Saint's triad.", "viva_pearl": "Polyp through the ostium is antrochoanal (TOM p671)."},
+    {"id": "spot_m24_ground", "title": "Shrinking Sinus", "clue": "Girl of 13 with painless fullness of the posterior maxilla; the film shows ground glass bone in a small sinus.", "diagnosis": "Craniofacial fibrous dysplasia.", "viva_pearl": "Roots are displaced but not resorbed (DMR p785)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m24_pseudo_odonto", "title": "Antral Pseudocyst versus Odontogenic Cyst (TOM p669, DMR p776, p783)", "table": [["Pseudocyst", "Dome, no cortex, floor intact", "None, or Caldwell-Luc if large"], ["Odontogenic cyst", "Cortical line, floor raised, related tooth", "Treat the tooth and cyst (extra)"]]},
+    {"id": "comp_m24_mucocele_ca", "title": "Sinus Mucocele versus Carcinoma (TOM p669-674)", "table": [["Mucocele", "Round sinus, thin expanded wall", "Caldwell-Luc or endoscopic antrostomy"], ["Carcinoma", "Ragged destruction, loose teeth", "Radiotherapy, surgery"]]},
+    {"id": "comp_m24_contusion", "title": "Sinus Contusion versus Sinusitis (TOM p675)", "table": [["Contusion", "Blow, bloody discharge", "Resolves rapidly"], ["Sinusitis", "Cold or tooth, purulent discharge", "Antibiotic, drainage"]]},
+    {"id": "comp_m24_root_lith", "title": "Root Fragment versus Antrolith (TOM p678, DMR p786)", "table": [["Root", "Pulp canal, moves on tilting", "Socket or Caldwell-Luc removal"], ["Antrolith", "Layers, fixed to the wall", "Remove if symptomatic"]]},
+    {"id": "comp_m24_opening", "title": "Oroantral Opening versus Fistula (TOM p676-677)", "table": [["Opening", "Fresh, no pathological lining", "Protect the clot or close at once"], ["Fistula", "Dimple, foul taste, polyp", "Drainage, then closure"]]},
+])
