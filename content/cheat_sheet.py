@@ -1455,6 +1455,19 @@ CHAPTERS = [
 | **Adverse** | Moon face, osteoporosis, sugar, ulcer, cataract | HPA suppression, infection (TOM p980) |
 | **Avoid** | Herpes, TB, peptic ulcer, diabetes, first trimester | Cushing: absolute (TOM p980-981) |
 | **Dental cover** | Minor none; moderate double 8 hours before | Major 100 mg IM + 300 mg IV (TOM p981) |"""
+            },
+            {
+                "title": "TOM Chapter 43: Immunomodulators",
+                "content": """| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Cyclosporine** | Cyclophilin, then calcineurin; no IL-2 | Kidney, pressure, lipids, gums, hair (TOM p983) |
+| **Tacrolimus** | 100 times cyclosporine | High potassium, glucose; nerve (TOM p985) |
+| **Azathioprine** | 6-mercaptopurine | Marrow; aphthae, pemphigus, lichen planus (TOM p985) |
+| **Mycophenolate** | Purine synthesis, B and T | Neutropenia; pemphigus (TOM p985) |
+| **Methotrexate** | Folate antagonist | Oral ulcers, pneumonitis (TOM p985) |
+| **Antilymphocytic serum** | Horse; 1000 units/kg IM | Anaphylaxis, lymphoma (TOM p985-986) |
+| **Thalidomide** | TNF-alpha down; 100-300 mg at night | Teratogenic, neuropathy, DVT (TOM p986) |
+| **Levamisole** | Anthelmintic; T cells up | Agranulocytosis, mouth sores (TOM p986) |"""
             }
         ]
     }

@@ -15130,3 +15130,85 @@ LAYMAN_ANALOGIES.update({"om_m42_" + k: {"title": t, "analogy": a} for k, t, a i
 )})
 FLASHCARDS.update(_cards25(_chapters_of("om_corticosteroids")))
 # ---- END TOM Chapter 42
+
+
+# ---- BEGIN TOM Chapter 43
+# ---------------------------------------------------------------- TOM Chapter 43 (immunomodulators)
+
+def _ab43(x, y, a=0, s=1.0, col="#34d399"):
+    """Y-shaped antibody, stem end at (x, y)."""
+    return f'<g transform="translate({x} {y}) rotate({a}) scale({s})"><path d="M0 0 V-16 L-11 -30 M0 -16 L11 -30" fill="none" stroke="{col}" stroke-width="4"/></g>'
+
+
+def _tc43(x, y, r=40, n="T"):
+    return _oval(x, y, r, r, "#312e81", "#a78bfa", 2) + _t(x, y + 6, n, "#e2e8f0", 16, weight="700")
+
+
+def _svg_m43_overview():
+    p = _open14(430, "IMMUNOMODULATORS (TOM p983-986)")
+    for x, w, h, rows, c in ((24, 420, "IMMUNOSUPPRESSANTS: turn it down", [("Calcineurin inhibitor", "cyclosporine, tacrolimus"), ("Glucocorticoid", "prednisolone"), ("Cytotoxic", "azathioprine, methotrexate"), ("", "mycophenolate, sirolimus"), ("Antibody", "muromonab, basiliximab")], _RED), (456, 420, "IMMUNOSTIMULANTS: turn it up", [("Antibody response", "BCG, amantadine, tilorone"), ("Macrophage", "interferon, interleukin-2"), ("Cell mediated", "levamisole, thalidomide")], _GRN)):
+        p.append(_panel(x, 50, w, 220, h) + _kv37(x + w / 2, 172, [(a, b, c) for a, b in rows], 370, 32, 12))
+    for i, (a, b) in enumerate((("Lichen planus", "azathioprine, levamisole"), ("Pemphigus", "azathioprine, mycophenolate"), ("Aphthae", "thalidomide, levamisole"), ("Behcet, HIV aphthae", "thalidomide"))):
+        x = 24 + 215 * i
+        p.append(f'<rect x="{x}" y="286" width="206" height="54" rx="8" fill="{_PANEL}" stroke="#fbbf24" stroke-width="1.5"/>' + _t(x + 103, 308, a, _YEL, 12, weight="700") + _t(x + 103, 327, b, _WHT, 11))
+    p.append(_t(450, 370, "Used for autoimmune disease and to stop graft rejection", _WHT, 12) + _t(450, 396, "Steroid sparing: the second drug lets the steroid dose fall", _GRN, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m43_calcineurin():
+    p = _open14(430, "CALCINEURIN INHIBITORS CUT THE SIGNAL (TOM p983, p985)")
+    p.append(f'<rect x="24" y="56" width="560" height="200" rx="60" fill="{_PANEL}" stroke="#a78bfa" stroke-width="3"/>' + _t(304, 80, "T LYMPHOCYTE", "#c4b5fd", 12, weight="700"))
+    for i, (n, c) in enumerate((("Antigen", "#f472b6"), ("Calcineurin", "#38bdf8"), ("Cytokine gene", "#a78bfa"), ("Interleukin-2", "#34d399"))):
+        x = 50 + 132 * i
+        p.append(_box(x, 120, 112, 38, n, c, 12))
+        if i < 3:
+            p.append(_arr(x + 114, 139, x + 129, 139))
+    p.append(_stop41(238, 180, 13) + _t(238, 212, "cyclosporine + cyclophilin", _RED, 12, weight="700") + _t(238, 230, "tacrolimus", _RED, 12, weight="700") + _t(502, 186, "no growth factor,", _WHT, 12) + _t(502, 204, "no more T cells", _WHT, 12))
+    p.append(_panel(596, 56, 280, 200, "GUM HYPERTROPHY") + _gum21(736, 164, 16))
+    p.append(_box(24, 276, 278, 38, "Kidney, blood pressure, lipids", "#ef4444", 12) + _box(311, 276, 278, 38, "Hair and gum overgrowth", "#fbbf24", 12) + _box(598, 276, 278, 38, "Infection; EBV lymphoma", "#ef4444", 12))
+    p.append(_t(450, 346, "Cyclosporine: 11 amino acids, from the fungus Beauveria nivea; 20-50 percent absorbed", _WHT, 12) + _t(450, 372, "Tacrolimus: 100 times as potent; potassium and glucose rise, magnesium falls", _YEL, 12) + _t(450, 398, "Main use: kidney and other transplants.   Sirolimus: joint pain", _GRN, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m43_antiproliferative():
+    p = _open14(430, "STOPPING THE LYMPHOCYTE FROM DIVIDING (TOM p985)")
+    p.append(_tc43(120, 150, 46) + _arr(172, 150, 246, 150) + _t(208, 136, "purines", _WHT, 11) + _t(208, 172, "folate", _WHT, 11) + _tc43(300, 112, 34) + _tc43(300, 190, 34))
+    p.append(f'<rect x="204" y="96" width="9" height="28" fill="#ef4444"/><rect x="204" y="178" width="9" height="28" fill="#ef4444"/>' + _t(186, 74, "azathioprine,", _RED, 12, weight="700") + _t(186, 90, "mycophenolate", _RED, 12, weight="700") + _t(208, 226, "methotrexate", _RED, 12, weight="700") + _t(120, 224, "prednisolone:", _YEL, 12) + _t(120, 240, "less MHC", _YEL, 12))
+    p.append(_panel(356, 50, 520, 210, "ACTIVE FORM, HARM, ORAL USE"))
+    for i, (a, b, c, d) in enumerate((("Prednisolone", "sugar, bone, ulcer", "lichen planus, SJS", _YEL), ("Azathioprine", "marrow, liver", "aphthae, pemphigus, LP", "#38bdf8"), ("Methotrexate", "oral ulcers, lung", "pemphigus vulgaris", "#f472b6"), ("Mycophenolate", "neutropenia, gut", "pemphigus vulgaris", "#34d399"))):
+        y = 108 + 38 * i
+        p.append(_t(374, y, a, d, 13, "start", "700") + _t(500, y, b, _RED, 12, "start") + _t(660, y, c, _WHT, 12, "start"))
+    p.append(_box(24, 280, 420, 38, "Azathioprine becomes 6-mercaptopurine", "#38bdf8", 12) + _box(456, 280, 420, 38, "Mycophenolate mofetil becomes mycophenolic acid", "#34d399", 12))
+    p.append(_t(450, 350, "Mycophenolate stops B and T cells, so antibody falls too", _WHT, 12) + _t(450, 376, "Azathioprine is weaker than cyclosporine in grafts", _WHT, 12) + _t(450, 402, "All lower resistance to infection", _RED, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m43_antibodies():
+    horse = lambda x, y: _path(f"M{x - 62} {y + 50} V{y + 6} Q{x - 66} {y - 20} {x - 34} {y - 18} H{x + 20} Q{x + 36} {y - 40} {x + 40} {y - 62} L{x + 48} {y - 72} L{x + 54} {y - 60} L{x + 82} {y - 40} L{x + 76} {y - 28} L{x + 56} {y - 34} Q{x + 52} {y - 6} {x + 44} {y + 6} V{y + 50} H{x + 32} V{y + 14} H{x - 46} V{y + 50} Z M{x - 62} {y - 6} q-18 12 -12 40", "#94a3b8", 2, "#78593c") + _dots([(x + 58, y - 50)], 2.5, "#0b1329")
+    coat = lambda x, y: _tc43(x, y, 36) + "".join(_ab43(round(x + 40 * a), round(y + 40 * b), r, 0.8) for a, b, r in ((0, -1, 0), (0.87, -0.5, 60), (0.87, 0.5, 120), (0, 1, 180), (-0.87, 0.5, 240), (-0.87, -0.5, 300)))
+    mono = lambda x, y: _kv37(x, y, [("Muromonab", "T cell", _GRN), ("Basiliximab", "CD25", _GRN), ("Daclizumab", "CD25", _GRN), ("Others", "TNF, B cell", _WHT)], 200, 32, 12)
+    return _m12("ANTIBODIES AGAINST LYMPHOCYTES (TOM p984-986)", [("RAISED IN A HORSE", horse, [("Human thymus, node, spleen cells injected", _WHT)]), ("T CELL COATED, DESTROYED", coat, [("Histiocytes take its place", _WHT)]), ("MONOCLONAL: ONE TARGET", mono, [("Renal transplant, autoimmune disease", _GRN)])],
+        [("1000 units/kg IM", _YEL), ("With azathioprine + steroid", _WHT), ("Anaphylaxis, fever", _RED), ("Repeated IV: lymphoma", _RED)], [("Rescue in rejection crisis; other drugs can be reduced", _GRN)], cap=30, art=170)
+
+
+def _svg_m43_stimulants():
+    p = _open14(440, "THALIDOMIDE AND LEVAMISOLE (TOM p986)")
+    p.append(_panel(24, 50, 420, 290, "THALIDOMIDE") + _panel(456, 50, 420, 290, "LEVAMISOLE"))
+    p.append(_path("M84 96 a24 24 0 1 0 26 36 a20 20 0 0 1 -26 -36 Z", "#fbbf24", 1.5, "#fbbf24") + _t(92, 172, "100-300 mg", _WHT, 12) + _t(92, 188, "at bedtime", _WHT, 12) + _t(200, 116, "TNF-alpha", _WHT, 13) + _arr(200, 126, 200, 168, "#34d399", 4) + _person(344, 140, 0.75) + _oval(352, 142, 9, 10, "#f9a8d4") + _path("M304 88 L386 192", "#ef4444", 5) + _t(344, 206, "teratogenic", _RED, 12, weight="700"))
+    p.append(_kv37(234, 270, [("Uses", "aphthae, HIV aphthae, Behcet, lichen planus", _GRN), ("Harm", "neuropathy, vein thrombosis, sedation", _RED), ("Vessels", "COX-2 and PGE2 down: no angiogenesis", _YEL)], 390, 26, 12))
+    p.append(_tc43(530, 130, 26) + _arr(566, 130, 612, 130) + "".join(_tc43(a, b, 20) for a, b in ((640, 104), (640, 156), (684, 130))) + _t(600, 196, "T cell response restored", _GRN, 12, weight="700") + _t(786, 110, "originally", _WHT, 12) + _t(786, 126, "an anthelmintic", _WHT, 12) + _path("M752 154 q10 -14 20 0 t20 0 t20 0", "#fda4af", 6))
+    p.append(_kv37(666, 270, [("Uses", "aphthae, herpes, lichen planus, pemphigus", _GRN), ("Also", "erythema multiforme, candidiasis", _GRN), ("Harm", "agranulocytosis, mouth sores", _RED)], 390, 26, 12))
+    p.append(_t(450, 372, "Both: recurrent aphthous stomatitis and oral lichen planus", _YEL, 13, weight="700") + _t(450, 400, "Levamisole can heal mouth ulcers and can cause them", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+REGISTRY.update({"om_m43_" + k: v for k, v in {"overview": _svg_m43_overview, "calcineurin": _svg_m43_calcineurin, "antiproliferative": _svg_m43_antiproliferative, "antibodies": _svg_m43_antibodies, "stimulants": _svg_m43_stimulants}.items()})
+LAYMAN_ANALOGIES.update({"om_m43_" + k: {"title": t, "analogy": a} for k, t, a in (
+    ('overview', 'Volume Knob', 'Turn it down when the music hurts the owner of the house, up when nobody can hear the alarm.'),
+    ('calcineurin', 'Cutting the Phone Line', 'The T cell sees the enemy but cannot ring for more soldiers.'),
+    ('antiproliferative', 'Closing the Barracks', 'The order is heard, but no new soldiers can be trained.'),
+    ('antibodies', 'Wanted Poster', 'The antibody marks one face; everyone wearing it is removed.'),
+    ('stimulants', 'Fire Hose and Coach', 'Thalidomide sprays water on TNF; levamisole coaches a lazy team.'),
+)})
+FLASHCARDS.update(_cards25(_chapters_of("om_immunomodulators")))
+# ---- END TOM Chapter 43

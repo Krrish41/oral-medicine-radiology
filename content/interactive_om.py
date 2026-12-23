@@ -2071,3 +2071,22 @@ PAIRS.extend([
     {'id': 'comp_m42_hd', 'title': 'Hydrocortisone versus Dexamethasone (TOM p976)', 'table': [['Hydrocortisone', 'Short, potency 1'], ['Dexamethasone', 'Long, potency 25']]},
 ])
 # ---- END TOM Chapter 42
+
+
+# ---- BEGIN TOM Chapter 43
+PRESETS.update({
+    'om_m43_overview': {'title': 'Immunosuppressant Groups (TOM p984)', 'types': [{'name': 'Calcineurin inhibitor', 'badge': 'T cell signal', 'hemodynamics': 'Cyclosporine | Tacrolimus', 'summary': 'No interleukin-2.'}, {'name': 'Glucocorticoid', 'badge': 'Broad', 'hemodynamics': 'Prednisolone', 'summary': 'MHC and T cells.'}, {'name': 'Cytotoxic', 'badge': 'Cell division', 'hemodynamics': 'Azathioprine | Methotrexate | Mycophenolate', 'summary': 'Watch the blood count.'}, {'name': 'Antibody', 'badge': 'Targeted', 'hemodynamics': 'Muromonab | Basiliximab', 'summary': 'T cells or CD25.'}]},
+    'om_m43_stimulants': {'title': 'Immunostimulants by Effect (TOM p984)', 'types': [{'name': 'Humoral', 'badge': 'Antibody', 'hemodynamics': 'BCG | Amantadine', 'summary': 'More antibody.'}, {'name': 'Macrophage', 'badge': 'Phagocytosis', 'hemodynamics': 'Interferon | Interleukin-2', 'summary': 'Recombinant cytokines.'}, {'name': 'Cell mediated', 'badge': 'T cells', 'hemodynamics': 'Levamisole | Thalidomide', 'summary': 'Used in aphthae and lichen planus.'}]},
+})
+SPOTTERS.extend([
+    {'id': 'spot_m43_gum', 'title': 'Swollen Gums After a Transplant', 'clue': 'Kidney transplant patient with overgrown gums, more facial hair and raised blood pressure.', 'diagnosis': 'Cyclosporine effect.', 'viva_pearl': 'The kidney is also at risk (TOM p983).'},
+    {'id': 'spot_m43_thal', 'title': 'Numb Fingers, Healed Ulcers', 'clue': 'Major aphthae have healed on a bedtime tablet, but fingers and toes are now numb.', 'diagnosis': 'Thalidomide neuropathy.', 'viva_pearl': 'Also teratogenic and thrombogenic (TOM p986).'},
+    {'id': 'spot_m43_leva', 'title': 'Sore Throat, No Neutrophils', 'clue': 'Patient on an anthelmintic for recurrent aphthae develops fever and new mouth sores.', 'diagnosis': 'Levamisole agranulocytosis.', 'viva_pearl': 'Stop and check the count (effect TOM p986).'},
+    {'id': 'spot_m43_aza', 'title': 'Falling Blood Count', 'clue': 'Steroid-sparing tablet for pemphigus vulgaris; white cells and platelets fall.', 'diagnosis': 'Azathioprine myelosuppression.', 'viva_pearl': 'Active form is 6-mercaptopurine (TOM p985).'},
+])
+PAIRS.extend([
+    {'id': 'comp_m43_ct', 'title': 'Cyclosporine versus Tacrolimus (TOM p983, p985)', 'table': [['Cyclosporine', 'Gum and hair overgrowth'], ['Tacrolimus', '100 times more potent']]},
+    {'id': 'comp_m43_tl', 'title': 'Thalidomide versus Levamisole (TOM p986)', 'table': [['Thalidomide', 'TNF-alpha down'], ['Levamisole', 'T cells up']]},
+    {'id': 'comp_m43_am', 'title': 'Azathioprine versus Mycophenolate (TOM p985)', 'table': [['Azathioprine', 'Becomes 6-mercaptopurine'], ['Mycophenolate', 'Becomes mycophenolic acid']]},
+])
+# ---- END TOM Chapter 43

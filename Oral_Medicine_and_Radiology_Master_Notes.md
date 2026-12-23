@@ -779,133 +779,138 @@
 774. [Adverse Effects and Contraindications of Glucocorticoids](#om_m42_adverse) - *Oral Medicine: Drugs*
 775. [Mineralocorticoids: DOCA and Fludrocortisone](#om_m42_mineralo) - *Oral Medicine: Drugs*
 776. [Dental Care of the Patient on Steroids](#om_m42_dental) - *Oral Medicine: Drugs*
-777. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-778. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-779. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-780. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-781. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-782. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-783. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-784. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-785. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-786. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-787. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-788. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-789. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-790. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-791. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-792. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-793. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-794. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-795. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-796. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-797. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-798. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-799. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-800. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-801. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-802. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-803. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-804. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-805. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-806. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-807. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-808. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-809. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-810. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-811. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-812. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-813. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-814. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-815. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-816. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-817. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-818. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-819. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-820. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-821. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-822. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-823. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-824. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-825. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
-826. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
-827. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
-828. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
-829. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
-830. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
-831. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
-832. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
-833. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
-834. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
-835. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
-836. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
-837. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
-838. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
-839. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
-840. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
-841. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
-842. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
-843. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
-844. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
-845. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
-846. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
-847. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
-848. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
-849. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
-850. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
-851. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
-852. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
-853. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
-854. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
-855. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
-856. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
-857. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
-858. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
-859. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
-860. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
-861. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
-862. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
-863. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
-864. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
-865. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
-866. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
-867. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
-868. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
-869. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
-870. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
-871. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
-872. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
-873. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
-874. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
-875. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
-876. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
-877. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
-878. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
-879. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
-880. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
-881. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
-882. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
-883. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
-884. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
-885. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
-886. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
-887. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
-888. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
-889. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
-890. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
-891. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
-892. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
-893. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
-894. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
-895. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
-896. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
-897. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
-898. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
-899. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
-900. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
-901. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
-902. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
-903. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+777. [Immunomodulators: Concept and Classification](#om_m43_overview) - *Oral Medicine: Drugs*
+778. [Cyclosporine, Tacrolimus and Sirolimus](#om_m43_calcineurin) - *Oral Medicine: Drugs*
+779. [Prednisolone, Azathioprine, Methotrexate and Mycophenolate](#om_m43_antiproliferative) - *Oral Medicine: Drugs*
+780. [Monoclonal, Antilymphocytic and Antithymocytic Antibodies](#om_m43_antibodies) - *Oral Medicine: Drugs*
+781. [Thalidomide and Levamisole](#om_m43_stimulants) - *Oral Medicine: Drugs*
+782. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+783. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+784. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+785. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+786. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+787. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+788. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+789. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+790. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+791. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+792. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+793. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+794. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+795. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+796. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+797. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+798. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+799. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+800. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+801. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+802. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+803. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+804. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+805. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+806. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+807. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+808. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+809. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+810. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+811. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+812. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+813. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+814. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+815. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+816. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+817. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+818. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+819. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+820. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+821. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+822. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+823. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+824. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+825. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+826. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+827. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+828. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+829. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+830. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
+831. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
+832. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
+833. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
+834. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
+835. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
+836. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
+837. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
+838. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
+839. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
+840. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
+841. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
+842. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
+843. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
+844. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
+845. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
+846. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
+847. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
+848. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
+849. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
+850. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
+851. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
+852. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
+853. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
+854. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
+855. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
+856. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
+857. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
+858. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
+859. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
+860. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
+861. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
+862. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
+863. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
+864. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
+865. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
+866. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
+867. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
+868. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
+869. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
+870. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
+871. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
+872. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
+873. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
+874. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
+875. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
+876. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
+877. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
+878. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
+879. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
+880. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
+881. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
+882. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
+883. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
+884. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
+885. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
+886. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
+887. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
+888. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
+889. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
+890. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
+891. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
+892. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
+893. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
+894. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
+895. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
+896. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
+897. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
+898. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
+899. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
+900. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
+901. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
+902. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
+903. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
+904. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
+905. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
+906. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
+907. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
+908. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -103000,6 +103005,523 @@ Collapse with hypoglycemia and hypotension during stress. Give **hydrocortisone*
 
 ---
 
+<a id='om_m43_overview'></a>
+## Immunomodulators: Concept and Classification
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Two groups: immunosuppressants and immunostimulants (TOM p983).
+- Suppressants: calcineurin inhibitors, glucocorticoids, cytotoxic drugs, antibodies (TOM p984).
+- Uses: autoimmune disease and prevention of graft rejection (TOM p983).
+- Stimulants raise antibody, macrophage or cell mediated response (TOM p984).
+- In oral medicine they spare steroid (TOM p986).
+
+> [!TIP]
+> **Clinical Pearl:** Think of a second drug when a patient with pemphigus or lichen planus cannot come off steroid (steroid-sparing effect TOM p986; wording added).
+
+> [!NOTE]
+> **Layman's Intuition — Volume Knob:**
+> Turn it down when the music hurts the owner of the house, up when nobody can hear the alarm.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define and classify immunomodulators. Discuss their use in oral mucosal disease.
+* **Short Notes (5 Marks each):** (a) Classification of immunosuppressants; (b) Immunostimulants; (c) Steroid-sparing drugs.
+* **Brief Answers (2 Marks each):** (1) Immunosuppressant defined; (2) Calcineurin inhibitors; (3) Autoimmune disease; (4) Limits of immunomodulators; (5) Three modes of immunostimulation.
+
+### Say It Word for Word
+* **Immunosuppressants:** "Drugs which are used to suppress the immunity are called immunosuppressants." *(TOM p983)*
+* **Immunomodulators:** "Immunomodulators weaken or modulate the activity of the immune system that, in turn, decreases the inflammatory response." *(TOM p983)*
+
+
+#### 2. Concept
+
+### Why Suppress Immunity? *(TOM p983)*
+* Immunity rests on telling **self from not-self**. When the body fails to recognize or tolerate its own antigens, it harms itself: **autoimmune disease**, such as rheumatoid arthritis and systemic lupus erythematosus.
+* Suppressants help there and **prevent rejection of organ transplants**.
+* **Main difficulty:** the immune network is linked; changing one part disturbs the whole, so specificity is lost.
+
+
+#### 3. Immunosuppressants
+
+### Table 43.1 *(TOM p984)*
+
+| Group | Drugs |
+| :--- | :--- |
+| **Calcineurin inhibitors** | Cyclosporine, tacrolimus |
+| **Glucocorticoids** | Prednisolone and others |
+| **Cytotoxic, antiproliferative** | Azathioprine, methotrexate, mycophenolate mofetil, sirolimus |
+| **T cell depleting antibodies** | Muromonab, antilymphocytic and antithymocytic antibodies |
+| **Anti-CD25 antibodies** | Basiliximab, daclizumab |
+
+
+#### 4. Immunostimulants
+
+### Table 43.2 *(TOM p984)*
+They enhance immunological and nonspecific host defenses *(TOM p983)*.
+
+| Effect | Drugs |
+| :--- | :--- |
+| **More humoral antibody** | Amantadine, tilorone, BCG vaccine |
+| **More phagocytosis by macrophages** | Interferons, interleukin-2 (recombinant cytokines) |
+| **Modified cell mediated response** | Thalidomide, levamisole |
+
+
+#### 5. Place in Oral Medicine
+
+### Steroid Sparing *(TOM p986)*
+* Topical steroids are the mainstay but have after-effects. Immunomodulators are a **collateral therapy** with a **steroid-sparing effect**.
+* Useful in malignant, infectious and immunologic disorders; controlled trials are still limited.
+* Goal not yet reached: suppression aimed only at the response to a **chosen antigen**.
+
+| Oral disease | Drugs named in this chapter |
+| :--- | :--- |
+| **Oral lichen planus** | Prednisolone, azathioprine, thalidomide, levamisole |
+| **Pemphigus vulgaris** | Azathioprine, methotrexate, mycophenolate, levamisole |
+| **Recurrent aphthous stomatitis** | Azathioprine, thalidomide, levamisole |
+| **Behcet's disease, HIV aphthae** | Thalidomide |
+| **Erythema multiforme, recurrent herpes, refractory candidiasis** | Levamisole |
+| **Stevens-Johnson syndrome** | Prednisolone |
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Every suppressant invites infection**; look for candidiasis and herpes *(risk TOM p983-985; oral examples added)*.
+
+**Must-draw:** A balance: suppressants pressing one pan down, stimulants lifting the other; drug names under each. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Immunosuppressant versus Immunostimulant (TOM p983-984)
+
+| Point | Suppressant | Stimulant |
+| --- | --- | --- |
+| Aim | Lower immune response | Raise or restore it |
+| Used in | Autoimmune disease, transplant | Weak defenses, cancer, infection |
+| Example | Cyclosporine | Levamisole |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A balance: suppressants pressing one pan down, stimulants lifting the other; drug names under each.
+
+
+### High-Yield Viva Voce Pearls
+- Two groups of immunomodulators? (Answer: Immunosuppressants and immunostimulants [TOM p983].)
+- Define immunosuppressant. (Answer: A drug used to suppress the immunity [TOM p983].)
+- Two calcineurin inhibitors? (Answer: Cyclosporine and tacrolimus [TOM p984].)
+- Two anti-CD25 antibodies? (Answer: Basiliximab and daclizumab [TOM p984].)
+- Name four cytotoxic immunosuppressants. (Answer: Azathioprine, methotrexate, mycophenolate mofetil and sirolimus [TOM p984].)
+- Two uses of immunosuppressants? (Answer: Autoimmune disease and prevention of transplant rejection [TOM p983].)
+- Name two autoimmune diseases. (Answer: Rheumatoid arthritis and systemic lupus erythematosus [TOM p983].)
+- Which vaccine is an immunostimulant? (Answer: BCG [TOM p984].)
+- Drugs that enhance macrophage phagocytosis? (Answer: Interferons and interleukin-2 [TOM p984].)
+- Drugs that modify cell mediated response? (Answer: Thalidomide and levamisole [TOM p984].)
+- Main limit of immunomodulators? (Answer: Modulating one part disturbs the whole immune network [TOM p983].)
+- What does steroid-sparing mean? (Answer: Another drug lets the steroid dose be reduced [TOM p986].)
+
+
+---
+
+<a id='om_m43_calcineurin'></a>
+## Cyclosporine, Tacrolimus and Sirolimus
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Cyclosporine: 11 amino acid cyclic peptide from a fungus (TOM p983).
+- Binds cyclophilin, blocks calcineurin, so no interleukin-2 (TOM p983).
+- Toxic to kidney; hypertension; gum hypertrophy; hypertrichosis (TOM p983).
+- Tacrolimus is 100 times more potent (TOM p985).
+- Sirolimus: high incidence of arthralgia (TOM p985).
+
+> [!TIP]
+> **Clinical Pearl:** Enlarged gums and a hairy face after a kidney transplant: ask for the drug list before the scaler (TOM p983).
+
+> [!NOTE]
+> **Layman's Intuition — Cutting the Phone Line:**
+> The T cell sees the enemy but cannot ring for more soldiers.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p987, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) Cyclosporine (TB); (b) Tacrolimus; (c) Sirolimus.
+* **Long Essay (15 Marks):** Describe the calcineurin inhibitors: mechanism, kinetics, adverse effects and uses.
+* **Brief Answers (2 Marks each):** (1) Cyclophilin; (2) Gingival effect of cyclosporine; (3) Source of cyclosporine; (4) Adverse effects of tacrolimus; (5) Binding of cyclosporine in blood.
+
+### Say It Word for Word
+* **Cyclosporine:** "The drug, formerly known as Cyclosporin A, is a cyclic undecapeptide (11 amino acid peptide) produced by the fungus Beauveria nivea." *(TOM p983)*
+
+
+#### 2. Cyclosporine
+
+### Mechanism *(TOM p983)*
+1. Blocks an **early stage** in activation of **cytotoxic T lymphocytes** after exposure to antigen.
+2. In the T cell it binds **cyclophilin**; the complex inhibits **calcineurin**.
+3. Calcineurin is needed to switch on cytokine genes, including **interleukin-2**, the T cell growth factor.
+4. The action is largely **selective**, unlike older drugs.
+
+### Kinetics *(TOM p983)*
+Oral bioavailability **20 to 50 percent**. In blood: 50 percent on red cells, 10 percent on leukocytes, 40 percent on lipoproteins. Almost completely metabolized.
+
+### Adverse Reactions *(TOM p983)*
+* **Major:** **nephrotoxicity, hypertension, hyperlipidemia**.
+* **Others:** hypertrichosis, **gum hypertrophy**, infection, leukopenia, thrombocytopenia, **lymphoma due to Epstein-Barr virus**.
+
+### Preparations and Uses *(TOM p985)*
+* Capsules 25, 50, 100 mg; oily solution 100 mg/mL; IV 50 mg/mL.
+* Prevention and treatment of **organ rejection**, especially kidney; with glucocorticoids in rheumatoid (printed rheumatic) arthritis and insulin dependent diabetes.
+
+
+#### 3. Tacrolimus and Sirolimus
+
+### Compared *(TOM p985)*
+
+| Point | Tacrolimus | Sirolimus |
+| :--- | :--- | :--- |
+| **Mechanism** | Inhibits T cell activation and proliferation through **calcineurin**; blocks lymphokines, apoptosis, degranulation | Printed as **similar to tacrolimus** |
+| **Potency** | **100 times** cyclosporine | 100 times cyclosporine |
+| **Oral bioavailability** | Variable, printed 65 to 56 percent | The same |
+| **Fate** | Liver; under 1 percent unchanged | The same |
+| **Adverse** | Kidney, nausea, diarrhea, neurotoxicity, hypertension, low magnesium, **high potassium**, high glucose | **Arthralgia**, high incidence |
+| **Use** | As cyclosporine | As cyclosporine |
+
+(Sirolimus is usually described as an mTOR inhibitor that does not block calcineurin: extra.)
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Red flag for the dentist:** nephrotoxic drug on board, so avoid adding NSAIDs *(nephrotoxicity TOM p983; advice added)*.
+
+**Must-draw:** T cell: antigen signal, calcineurin, gene, interleukin-2; red bar at calcineurin labelled cyclosporine and tacrolimus; small sketch of swollen gums. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Cyclosporine versus Tacrolimus (TOM p983, p985)
+
+| Point | Cyclosporine | Tacrolimus |
+| --- | --- | --- |
+| Binds | Cyclophilin | A cytosolic protein |
+| Potency | 1 | 100 |
+| Gum and hair | Overgrowth of both | Not listed |
+| Glucose | Not listed | Hyperglycemia |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** T cell: antigen signal, calcineurin, gene, interleukin-2; red bar at calcineurin labelled cyclosporine and tacrolimus; small sketch of swollen gums.
+
+
+### High-Yield Viva Voce Pearls
+- Source of cyclosporine? (Answer: The fungus Beauveria nivea [TOM p983].)
+- How many amino acids in cyclosporine? (Answer: Eleven [TOM p983].)
+- Protein bound by cyclosporine? (Answer: Cyclophilin [TOM p983].)
+- Enzyme inhibited by the complex? (Answer: Calcineurin [TOM p983].)
+- Which cytokine falls? (Answer: Interleukin-2 [TOM p983].)
+- Three major toxic effects of cyclosporine? (Answer: Nephrotoxicity, hypertension and hyperlipidemia [TOM p983].)
+- Gingival effect? (Answer: Gum hypertrophy [TOM p983].)
+- Effect on hair? (Answer: Hypertrichosis [TOM p983].)
+- Tumor linked with cyclosporine? (Answer: Lymphoma due to Epstein-Barr virus [TOM p983].)
+- Oral bioavailability of cyclosporine? (Answer: 20 to 50 percent [TOM p983].)
+- Potency of tacrolimus? (Answer: 100 times cyclosporine [TOM p985].)
+- Electrolyte changes with tacrolimus? (Answer: Low magnesium and high potassium [TOM p985].)
+- Typical adverse effect of sirolimus? (Answer: Arthralgia [TOM p985].)
+- Main use of the group? (Answer: Prevention of organ rejection [TOM p985].)
+
+
+---
+
+<a id='om_m43_antiproliferative'></a>
+## Prednisolone, Azathioprine, Methotrexate and Mycophenolate
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Prednisolone inhibits MHC expression and T cell proliferation (TOM p985).
+- Azathioprine becomes 6-mercaptopurine (TOM p985).
+- Methotrexate: folate antagonist; oral ulceration (TOM p985).
+- Mycophenolate: purine synthesis blocked in B and T cells (TOM p985).
+- All serve in pemphigus vulgaris or lichen planus (TOM p985).
+
+> [!TIP]
+> **Clinical Pearl:** A blood count before every refill: azathioprine, methotrexate and mycophenolate all lower white cells (effects TOM p985; the rule is added).
+
+> [!NOTE]
+> **Layman's Intuition — Closing the Barracks:**
+> The order is heard, but no new soldiers can be trained.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the cytotoxic immunosuppressants used in oral mucosal disease.
+* **Short Notes (5 Marks each):** (a) Azathioprine; (b) Methotrexate as immunosuppressant; (c) Mycophenolate mofetil.
+* **Brief Answers (2 Marks each):** (1) Active metabolite of azathioprine; (2) Oral effect of methotrexate; (3) Mycophenolic acid; (4) Adverse effects of prednisolone; (5) Uses of azathioprine in the mouth.
+
+### Say It Word for Word
+* **Methotrexate:** "This folate antagonist is a potent immunosuppressant which markedly depresses cytokine production and cellular immunity." *(TOM p985)*
+
+
+#### 2. Four Drugs Compared
+
+### Mechanism, Harm and Use *(TOM p985)*
+
+| Drug | Mechanism | Adverse reactions | Uses |
+| :--- | :--- | :--- | :--- |
+| **Prednisolone** | Inhibits **MHC expression** and T cell proliferation; strong effect on cell mediated immunity | Diabetes, osteoporosis, adrenal suppression, peptic ulcer, weight gain, infection, mood change | Severe autoimmune disease, SLE, **Stevens-Johnson syndrome, oral lichen planus** |
+| **Azathioprine** | **Purine antimetabolite**; becomes **6-mercaptopurine**; hits T cell differentiation and cytolytic cells | **Myelosuppression**, nausea, hepatotoxicity, hypersensitivity, infection | Graft rejection (less effective than cyclosporine), SLE, **aphthous ulcer, pemphigus vulgaris, oral lichen planus** |
+| **Methotrexate** | **Folate antagonist**; depresses cytokines | Myelosuppression, hepatotoxicity, **pneumonitis**, alopecia, **oral ulceration**, gut upset | Rheumatoid arthritis, **pemphigus vulgaris**, myasthenia gravis, uveitis, chronic active hepatitis |
+| **Mycophenolate mofetil** | Prodrug of **mycophenolic acid**; blocks **purine synthesis**; cytostatic on **B and T cells**; less antibody | Gut and urinary upset, headache, hypertension, **neutropenia** | Allograft rejection, psoriasis, **pemphigus vulgaris**, systemic vasculitis, nephrotic (printed nephritic) syndrome |
+
+
+#### 3. Kinetics
+
+### Points *(TOM p985)*
+* **Prednisolone:** absorption 80 to 100 percent by mouth or rectum; hydroxylation and conjugation.
+* **Azathioprine:** more immunosuppressant than antitumor, perhaps because immune cells take it up selectively.
+* **Mycophenolate:** oral, rapidly hydrolyzed; metabolized in the liver.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Ulcers on methotrexate** may be toxicity, not relapse of the disease *(TOM p985)*.
+
+**Must-draw:** Dividing T cell with four bars: prednisolone at MHC, azathioprine and mycophenolate at purines, methotrexate at folate. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Azathioprine versus Mycophenolate (TOM p985)
+
+| Point | Azathioprine | Mycophenolate |
+| --- | --- | --- |
+| Active form | 6-mercaptopurine | Mycophenolic acid |
+| Cells | Mainly T | B and T |
+| Blood | Myelosuppression | Neutropenia |
+
+
+##### Azathioprine versus Cyclosporine in Grafts (TOM p985)
+
+| Point | Azathioprine | Cyclosporine |
+| --- | --- | --- |
+| Effect | Less | More |
+| Main toxicity | Marrow | Kidney |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Dividing T cell with four bars: prednisolone at MHC, azathioprine and mycophenolate at purines, methotrexate at folate.
+
+
+### High-Yield Viva Voce Pearls
+- What does prednisolone inhibit on immune cells? (Answer: MHC expression and T cell proliferation [TOM p985].)
+- Oral absorption of prednisolone? (Answer: 80 to 100 percent [TOM p985].)
+- Active metabolite of azathioprine? (Answer: 6-mercaptopurine [TOM p985].)
+- Main toxicity of azathioprine? (Answer: Myelosuppression [TOM p985].)
+- Three oral uses of azathioprine? (Answer: Aphthous ulcer, pemphigus vulgaris and oral lichen planus [TOM p985].)
+- Is azathioprine better than cyclosporine in grafts? (Answer: No, less effective [TOM p985].)
+- Methotrexate antagonizes which vitamin? (Answer: Folate [TOM p985].)
+- Lung effect of methotrexate? (Answer: Pneumonitis [TOM p985].)
+- Oral effect of methotrexate? (Answer: Ulceration [TOM p985].)
+- Active form of mycophenolate mofetil? (Answer: Mycophenolic acid [TOM p985].)
+- Which cells does mycophenolate act on? (Answer: Both B and T lymphocytes [TOM p985].)
+- Oral disease treated with mycophenolate? (Answer: Pemphigus vulgaris [TOM p985].)
+- Two oral conditions for prednisolone here? (Answer: Oral lichen planus and Stevens-Johnson syndrome [TOM p985].)
+
+
+---
+
+<a id='om_m43_antibodies'></a>
+## Monoclonal, Antilymphocytic and Antithymocytic Antibodies
+**Category:** Oral Medicine: Drugs | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Act on T cells, B cells, TNF or interleukins (TOM p985).
+- Muromonab; anti-CD25: basiliximab, daclizumab (TOM p984-985).
+- Antilymphocytic globulin is raised in horses (TOM p985).
+- Dose 1000 units/kg IM with azathioprine and steroid (TOM p986).
+- Repeated IV use: lymphoma (TOM p986).
+
+> [!TIP]
+> **Clinical Pearl:** A protein from a horse can cause anaphylaxis: keep adrenaline ready (reaction TOM p986; advice added).
+
+> [!NOTE]
+> **Layman's Intuition — Wanted Poster:**
+> The antibody marks one face; everyone wearing it is removed.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Monoclonal antibodies; (b) Antilymphocytic serum; (c) Antithymocytic globulin.
+* **Brief Answers (2 Marks each):** (1) Muromonab; (2) Anti-CD25 antibodies; (3) Source of antithymocytic globulin; (4) Dose of antilymphocytic serum; (5) Risks of repeated IV use.
+
+### Say It Word for Word
+* **Antilymphocytic globulin:** "The serum or semipurified antilymphocytic globulin is obtained from horses immunized against human thymus, lymph node and spleen cells." *(TOM p985)*
+
+
+#### 2. Monoclonal Antibodies
+
+### Muromonab and Anti-CD25 *(TOM p985)*
+* Block a chosen antigen: its function, surface density and tissue distribution. Directed against **T cells, B cells, TNF, interleukins**.
+* **Adverse:** hypersensitivity, loss of physiological function, activation of inflammatory cells, infection, bleeding, cancer.
+* **Uses:** renal transplant, autoimmune disease; also as antiplatelet and antiviral agents.
+
+
+#### 3. Antilymphocytic and Antithymocytic Antibodies
+
+### From Horses *(TOM p985-986)*
+* **Antilymphocytic:** horses immunized with human **thymus, lymph node and spleen** cells.
+* **Antithymocytic:** horses injected with T cells from the **thymus of children undergoing open heart surgery**.
+* T cells are most vulnerable: thymus dependent areas are depleted and **histiocytes** replace lymphocytes.
+* **1000 units/kg IM** (1 to 5 mL) with azathioprine and corticosteroid in renal transplant; lets the other doses be **reduced**.
+* Also in bone marrow transplant and in **rejection crisis** after renal transplant.
+* **Adverse:** pain and induration at the site, fever, anaphylaxis, thrombocytopenia; **lymphoma** with repeated IV use.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Names tell the target:** CD25 is on the interleukin-2 receptor *(extra)*.
+
+**Must-draw:** Horse silhouette to vial to T cell being coated by Y-shaped antibodies. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Monoclonal versus Antilymphocytic (TOM p985-986)
+
+| Point | Monoclonal | Antilymphocytic |
+| --- | --- | --- |
+| Target | One antigen | Many lymphocyte antigens |
+| Source | Not stated | Horse |
+| Route | Not stated | Intramuscular |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Horse silhouette to vial to T cell being coated by Y-shaped antibodies.
+
+
+### High-Yield Viva Voce Pearls
+- Name a monoclonal antibody against T cells. (Answer: Muromonab [TOM p984].)
+- Targets of monoclonal antibodies? (Answer: T cells, B cells, TNF and interleukins [TOM p985].)
+- Two uses of monoclonal antibodies? (Answer: Renal transplant and autoimmune disease [TOM p985].)
+- Animal used for antilymphocytic globulin? (Answer: Horse [TOM p985].)
+- Cells used to immunize for antilymphocytic globulin? (Answer: Human thymus, lymph node and spleen cells [TOM p985].)
+- Source of T cells for antithymocytic globulin? (Answer: Thymus of children undergoing open heart surgery [TOM p985].)
+- What replaces the depleted lymphocytes? (Answer: Histiocytes [TOM p986].)
+- Dose of antilymphocytic serum? (Answer: 1000 units/kg intramuscularly [TOM p986].)
+- Which drugs are given with it? (Answer: Azathioprine and corticosteroids [TOM p986].)
+- Benefit to the other drugs? (Answer: Their dose can be reduced [TOM p986].)
+- Tumor reported after repeated IV use? (Answer: Lymphoma [TOM p986].)
+- Three adverse reactions? (Answer: Pain at the site, fever and thrombocytopenia [TOM p986].)
+
+
+---
+
+<a id='om_m43_stimulants'></a>
+## Thalidomide and Levamisole
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Thalidomide lowers TNF-alpha and blocks angiogenesis (TOM p986).
+- Thalidomide 100 to 300 mg at bedtime; highly teratogenic (TOM p986).
+- Levamisole: an anthelmintic that restores T cell immunity (TOM p986).
+- Levamisole may cause agranulocytosis and mouth sores (TOM p986).
+- Both: recurrent aphthae and oral lichen planus (TOM p986).
+
+> [!TIP]
+> **Clinical Pearl:** Thalidomide in a woman of childbearing age: no pregnancy test, no tablet (teratogenicity TOM p986; rule added).
+
+> [!NOTE]
+> **Layman's Intuition — Fire Hose and Coach:**
+> Thalidomide sprays water on TNF; levamisole coaches a lazy team.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p987, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) Levamisole (TB); (b) Thalidomide; (c) Drugs for major aphthous ulcers.
+* **Long Essay (15 Marks):** Discuss the immunostimulant drugs used in oral medicine.
+* **Brief Answers (2 Marks each):** (1) Dose of thalidomide; (2) Teratogenicity; (3) Adverse effects of levamisole; (4) Oral uses of levamisole; (5) Thalidomide and nerves.
+
+### Say It Word for Word
+* **Levamisole:** "An antihelminthic, having immunotropic properties and may help in restoring the efficiency of host defense mechanisms." *(TOM p986)*
+
+
+#### 2. Thalidomide
+
+### Profile *(TOM p986)*
+
+| Point | Details |
+| :--- | :--- |
+| **Action** | Inhibits **TNF-alpha** and interferon; stimulates IGF1, IL-6, IL-2; less phagocytosis by neutrophils; more cell mediated immunity; blocks **COX-2 and PGE2**, so **no angiogenesis** |
+| **Fate** | Oral, well absorbed; metabolites such as 5-hydroxythalidomide |
+| **Dose** | **100 to 300 mg daily at bedtime, 1 hour after dinner** |
+| **Adverse** | Sedation, dizziness, constipation, tremor, mood change, rash, **deep vein thrombosis**; rarely **peripheral neuropathy**, hypothyroidism; **highly teratogenic** |
+| **Uses** | Multiple myeloma, **recurrent aphthous stomatitis, HIV aphthae, Behcet's disease**, SLE, **oral lichen planus** |
+
+Limb defect in the fetus: **phocomelia** *(TOM p989)*.
+
+
+#### 3. Levamisole
+
+### Profile *(TOM p986)*
+
+| Point | Details |
+| :--- | :--- |
+| **Action** | Modulates **cell mediated immunity**; enhances T cells; restores **delayed skin hypersensitivity** in anergic cancer patients |
+| **Adverse** | Gut upset, headache, dizziness, insomnia, thrombocytopenia, **agranulocytosis**, **sores in the mouth and lip**, allergy |
+| **Uses** | **Recurrent aphthous stomatitis, recurrent herpes, oral lichen planus, pemphigus vulgaris, erythema multiforme, refractory candidiasis** |
+
+The book gives **no dose** for levamisole here.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Trap:** levamisole treats mouth ulcers and can cause them *(TOM p986)*.
+
+**Must-draw:** Two panels: thalidomide with TNF-alpha arrow down, crossed pregnancy sign and moon for bedtime; levamisole with T cell arrow up and low white count warning. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Thalidomide versus Levamisole (TOM p986)
+
+| Point | Thalidomide | Levamisole |
+| --- | --- | --- |
+| First known as | Sedative (extra) | Anthelmintic |
+| Main effect | Lowers TNF-alpha | Restores T cell response |
+| Main danger | Teratogenic, neuropathy | Agranulocytosis |
+| Shared use | Aphthae, lichen planus | Aphthae, lichen planus |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two panels: thalidomide with TNF-alpha arrow down, crossed pregnancy sign and moon for bedtime; levamisole with T cell arrow up and low white count warning.
+
+
+### High-Yield Viva Voce Pearls
+- Cytokine lowered by thalidomide? (Answer: TNF-alpha [TOM p986].)
+- Dose of thalidomide? (Answer: 100 to 300 mg daily at bedtime [TOM p986].)
+- Why does it block new vessels? (Answer: It inhibits COX-2 and PGE2 needed for angiogenesis [TOM p986].)
+- Most feared effect of thalidomide? (Answer: Teratogenicity [TOM p986].)
+- Nerve effect of thalidomide? (Answer: Peripheral neuropathy [TOM p986].)
+- Vascular risk of thalidomide? (Answer: Deep vein thrombosis [TOM p986].)
+- Three oral uses of thalidomide? (Answer: Recurrent aphthae, HIV aphthae and oral lichen planus [TOM p986].)
+- Original class of levamisole? (Answer: Anthelmintic [TOM p986].)
+- Which immunity does levamisole enhance? (Answer: T cell mediated [TOM p986].)
+- Serious blood effect of levamisole? (Answer: Agranulocytosis [TOM p986].)
+- Four oral uses of levamisole? (Answer: Aphthae, recurrent herpes, lichen planus and pemphigus vulgaris [TOM p986].)
+- Oral adverse effect of levamisole? (Answer: Sores in the mouth and lip [TOM p986].)
+- Is a dose of levamisole given in the book? (Answer: No [TOM p986].)
+
+
+---
+
 <a id='rad_r01_discovery_and_pioneers'></a>
 ## Discovery of X-rays and the Pioneers of Dental Radiology
 **Category:** Radiology: Physics and Biology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
@@ -126057,6 +126579,20 @@ The radiologist should be **closely involved** in office implant imaging, and th
 | **Adverse** | Moon face, osteoporosis, sugar, ulcer, cataract | HPA suppression, infection (TOM p980) |
 | **Avoid** | Herpes, TB, peptic ulcer, diabetes, first trimester | Cushing: absolute (TOM p980-981) |
 | **Dental cover** | Minor none; moderate double 8 hours before | Major 100 mg IM + 300 mg IV (TOM p981) |
+
+
+#### TOM Chapter 43: Immunomodulators
+
+| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Cyclosporine** | Cyclophilin, then calcineurin; no IL-2 | Kidney, pressure, lipids, gums, hair (TOM p983) |
+| **Tacrolimus** | 100 times cyclosporine | High potassium, glucose; nerve (TOM p985) |
+| **Azathioprine** | 6-mercaptopurine | Marrow; aphthae, pemphigus, lichen planus (TOM p985) |
+| **Mycophenolate** | Purine synthesis, B and T | Neutropenia; pemphigus (TOM p985) |
+| **Methotrexate** | Folate antagonist | Oral ulcers, pneumonitis (TOM p985) |
+| **Antilymphocytic serum** | Horse; 1000 units/kg IM | Anaphylaxis, lymphoma (TOM p985-986) |
+| **Thalidomide** | TNF-alpha down; 100-300 mg at night | Teratogenic, neuropathy, DVT (TOM p986) |
+| **Levamisole** | Anthelmintic; T cells up | Agranulocytosis, mouth sores (TOM p986) |
 
 
 ### High-Yield Viva Voce Pearls
