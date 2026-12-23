@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 14; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5, 6 (with DMR Chapter 23), 7 (with DMR Chapter 34).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 15; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5, 6 (with DMR Chapter 23), 7 (with DMR Chapter 34).
 """
 
 CHAPTERS = [
@@ -1229,6 +1229,26 @@ CHAPTERS = [
 | **Dentascan** | Schwarz, 1987; 1 mm, 140 kV, 70 mA | Best for vertical root fracture (DMR p293-295) |
 | **CBCT** | Cone beam; 80 kVp, 5 mA, 12-24 s; 0.1 mm slice | 3-20 percent of CT dose (DMR p295-297) |
 | **TACT** | Optical aperture theory, six steps | Geometry found after acquisition (DMR p299) |"""
+            },
+            {
+                "title": "51. Radiology Chapter 15: Magnetic Resonance Imaging",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Principle** | Hydrogen protons, magnetic field, RF pulse at 90 degrees | Nonionizing; field 0.5-1.5 T (DMR p302-304) |
+| **Larmor frequency** | Gyromagnetic ratio x B0 | 63.9 MHz at 1.5 T (DMR p304) |
+| **Coils** | Gradient = position; shim = uniformity; RF = transmit and receive | Body 50-60 cm, head 28 cm (DMR p306-308) |
+| **T1-weighted** | Short TR, short TE; fat bright, CSF black | Anatomy, TMJ (DMR p309-311) |
+| **T2-weighted** | Long TR, long TE; water bright, CSF white | Inflammation, disease (DMR p310-311) |
+| **Proton density** | Long TR, short TE | Cortical bone gives no signal (DMR p311-312) |
+| **Spin-echo** | 90 then 180 degree pulse | Vessels black by outflow (DMR p315-316) |
+| **STIR** | Inversion time 150 ms at 1.5 T | Suppresses fat (DMR p317) |
+| **Gradient-echo** | No 180 degree pulse, T2-star | Fast; calcium and blood products (DMR p317-318) |
+| **Fast spin-echo time** | TR x phase steps x measurements / ETL | HASTE for MRCP; EPI 70 ms (DMR p318-319) |
+| **Gadolinium** | 0.1-0.3 mmol/kg; 0.2 ml/kg | Positive medium; anaphylaxis 1:50,000 (DMR p321-324) |
+| **SPIO / USPIO** | Negative media: liver / lymph nodes | Normal tissue darkens (DMR p322-325) |
+| **Contraindications** | Pacemaker, insulin pump, ferromagnetic implants | Fetus only after first trimester (DMR p326) |
+| **Quenching** | Helium escapes, replaces oxygen | Oxygen monitor, evacuate (DMR p327) |
+| **Units** | 1 T = 10,000 G; SAR in watts/kg | (DMR p327, p331) |"""
             }
         ]
     }

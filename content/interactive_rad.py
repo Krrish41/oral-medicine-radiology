@@ -58,3 +58,39 @@ PAIRS = [
         ]
     },
 ]
+
+
+# ---------------------------------------------------------------- DMR Chapter 15
+PRESETS.update({
+    "rad_r15_mri_basic_sequences": {
+        "title": "MR Pulse Sequences (DMR p315-320)",
+        "types": [
+            {"name": "Spin-echo", "badge": "90 + 180", "hemodynamics": "T2 Decay | Slow", "summary": "Field inhomogeneity cancelled; excellent quality; motion sensitive."},
+            {"name": "Inversion-recovery", "badge": "180 + 90 + 180", "hemodynamics": "T1 Contrast", "summary": "STIR with inversion time 150 ms suppresses fat at 1.5 T."},
+            {"name": "Gradient-echo", "badge": "No 180 Pulse", "hemodynamics": "T2-star Decay | Fast", "summary": "Shows calcium deposits and blood products."},
+            {"name": "Fast spin-echo", "badge": "Echo Train", "hemodynamics": "Time Divided by ETL", "summary": "TR 4000 ms and longer; T2 and proton-weighted images."},
+            {"name": "Echo-planar", "badge": "Up to 128 Echoes", "hemodynamics": "70 ms per Image", "summary": "Functional imaging; distortion, noise, low contrast."},
+        ]
+    },
+    "rad_r15_mr_contrast_groups": {
+        "title": "MR Contrast Media by Group (DMR p323-325)",
+        "types": [
+            {"name": "Extracellular", "badge": "Clinical Routine", "hemodynamics": "Gd-DTPA, Gd-DOTA", "summary": "Low-molecular; shows a defective capillary barrier."},
+            {"name": "Blood-pool", "badge": "Intravascular", "hemodynamics": "SPIO, USPIO, Macromolecules", "summary": "Long retention in vessels."},
+            {"name": "Hepatocyte", "badge": "Liver", "hemodynamics": "Mn-DPDP, Gd-BOPTA", "summary": "Normal hepatocytes only, not metastases."},
+            {"name": "RES and lymph node", "badge": "Iron Oxide", "hemodynamics": "Ferumoxides, Ferumoxtran", "summary": "Normal tissue darkens; tumor does not."},
+            {"name": "Tumor and antigen", "badge": "Animal Studies", "hemodynamics": "Porphyrins, Antibodies", "summary": "Not in clinical use in the book."},
+            {"name": "Gases and fillers", "badge": "Compartments", "hemodynamics": "Helium-3, Xenon-129, Dilute Gd", "summary": "Lungs, joints and bowel."},
+        ]
+    },
+})
+
+SPOTTERS.extend([
+    {"id": "spot_r15_t2_csf", "title": "Bright CSF on an MR Image", "clue": "An MR image of the head shows white CSF and a bright inflamed area, with dark muscle and compact bone.", "diagnosis": "T2-weighted image (long TR, long TE).", "viva_pearl": "On a T1-weighted image the CSF is black and fat is bright (DMR p310-311)."},
+    {"id": "spot_r15_black_vessel", "title": "Black Vessels on Spin-echo MRI", "clue": "On a spin-echo image of the neck the large vessels appear as black round areas.", "diagnosis": "Outflow effect of normal flowing blood.", "viva_pearl": "Slow flow, a vessel within the slice or a thrombus gives a signal instead (DMR p316)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_r15_t1_t2", "title": "T1-weighted versus T2-weighted Images (DMR p309-311)", "table": [["T1-weighted", "Short TR, short TE; fat image", "CSF black; shows normal anatomy, TMJ"], ["T2-weighted", "Long TR, long TE; water image", "CSF white; shows inflammation and disease"]]},
+    {"id": "comp_r15_positive_negative", "title": "Positive versus Negative MR Contrast Media (DMR p321-322)", "table": [["Positive", "Gadolinium; shortens T1", "Bright on T1-weighted images"], ["Negative", "SPIO; faster dephasing", "Dark on T2-weighted images"]]},
+])

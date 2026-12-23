@@ -15048,18 +15048,208 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 99,
-    "readingTime": "99 min read",
+    "id": "magnetic-resonance-imaging-history-indications-nuclear-spin-precession-larmor-frequency-and-resonance",
+    "title": "Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "omr",
     "portalName": "Oral Medicine and Radiology Pro",
     "paper": "Year IV \u00b7 OMR",
     "chapter": 793,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/magnetic-resonance-imaging-history-indications-nuclear-spin-precession-larmor-frequency-and-resonance",
+    "order": 793,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "magnetic-resonance-imaging-history-indications-nuclear-spin-precession-larmor-frequency-and-resonance"
+    ]
+  },
+  {
+    "id": "mri-equipment-types-of-magnet-gradient-coils-shim-coils-and-radiofrequency-coils",
+    "title": "MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 794,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/mri-equipment-types-of-magnet-gradient-coils-shim-coils-and-radiofrequency-coils",
+    "order": 794,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "mri-equipment-types-of-magnet-gradient-coils-shim-coils-and-radiofrequency-coils"
+    ]
+  },
+  {
+    "id": "mri-relaxation-t1-t2-and-t2-star-repetition-time-echo-time-and-t1-weighted-versus-t2-weighted-images",
+    "title": "MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 795,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/mri-relaxation-t1-t2-and-t2-star-repetition-time-echo-time-and-t1-weighted-versus-t2-weighted-images",
+    "order": 795,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "mri-relaxation-t1-t2-and-t2-star-repetition-time-echo-time-and-t1-weighted-versus-t2-weighted-images"
+    ]
+  },
+  {
+    "id": "other-factors-affecting-the-mr-signal-flip-angle-fid-proton-density-susceptibility-hemorrhage-flow-chemical-shift-and-the-mr-imaging-process",
+    "title": "Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 796,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/other-factors-affecting-the-mr-signal-flip-angle-fid-proton-density-susceptibility-hemorrhage-flow-chemical-shift-and-the-mr-imaging-process",
+    "order": 796,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "other-factors-affecting-the-mr-signal-flip-angle-fid-proton-density-susceptibility-hemorrhage-flow-chemical-shift-and-the-mr-imaging-process"
+    ]
+  },
+  {
+    "id": "basic-mr-pulse-sequences-spin-echo-outflow-effect-multislice-imaging-inversion-recovery-stir-gradient-echo-and-multi-echo",
+    "title": "Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 797,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/basic-mr-pulse-sequences-spin-echo-outflow-effect-multislice-imaging-inversion-recovery-stir-gradient-echo-and-multi-echo",
+    "order": 797,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "basic-mr-pulse-sequences-spin-echo-outflow-effect-multislice-imaging-inversion-recovery-stir-gradient-echo-and-multi-echo"
+    ]
+  },
+  {
+    "id": "fast-mr-pulse-sequences-fast-spin-echo-ssfse-haste-turbo-inversion-recovery-fast-gradient-echo-echo-planar-grase-and-spiral",
+    "title": "Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 798,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/fast-mr-pulse-sequences-fast-spin-echo-ssfse-haste-turbo-inversion-recovery-fast-gradient-echo-echo-planar-grase-and-spiral",
+    "order": 798,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "fast-mr-pulse-sequences-fast-spin-echo-ssfse-haste-turbo-inversion-recovery-fast-gradient-echo-echo-planar-grase-and-spiral"
+    ]
+  },
+  {
+    "id": "mr-contrast-media-mechanism-of-action-chemical-structure-relaxivity-dosage-and-side-effects",
+    "title": "MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 799,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/mr-contrast-media-mechanism-of-action-chemical-structure-relaxivity-dosage-and-side-effects",
+    "order": 799,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "mr-contrast-media-mechanism-of-action-chemical-structure-relaxivity-dosage-and-side-effects"
+    ]
+  },
+  {
+    "id": "groups-of-mr-contrast-media-extracellular-blood-pool-hepatocyte-res-lymph-node-tumor-and-antigen-specific-hyperpolarized-gases-and-compartment-fillers",
+    "title": "Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 800,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/groups-of-mr-contrast-media-extracellular-blood-pool-hepatocyte-res-lymph-node-tumor-and-antigen-specific-hyperpolarized-gases-and-compartment-fillers",
+    "order": 800,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "groups-of-mr-contrast-media-extracellular-blood-pool-hepatocyte-res-lymph-node-tumor-and-antigen-specific-hyperpolarized-gases-and-compartment-fillers"
+    ]
+  },
+  {
+    "id": "mri-advantages-limitations-safety-risks-contraindications-and-current-trends",
+    "title": "MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 801,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/mri-advantages-limitations-safety-risks-contraindications-and-current-trends",
+    "order": 801,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "mri-advantages-limitations-safety-risks-contraindications-and-current-trends"
+    ]
+  },
+  {
+    "id": "mri-glossary-complete-list-of-terms-from-alternating-current-to-voxel",
+    "title": "MRI Glossary: Complete List of Terms from Alternating Current to Voxel",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 45,
+    "readingTime": "45 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 802,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/mri-glossary-complete-list-of-terms-from-alternating-current-to-voxel",
+    "order": 802,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "mri-glossary-complete-list-of-terms-from-alternating-current-to-voxel"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
+    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 101,
+    "readingTime": "101 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 803,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "order": 793,
+    "order": 803,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omr",

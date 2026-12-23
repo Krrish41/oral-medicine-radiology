@@ -329,3 +329,266 @@ FLASHCARDS = {
         {"q": "Why SPECT/CT?", "a": "Attenuation maps and physiology placed on anatomy (p299)."},
         {"q": "Prone position?", "a": "Ventral surface against the bed (p300)."}],
 }
+
+
+# ---------------------------------------------------------------- DMR Chapter 15
+
+def _spin(x, y, ang, col="#60a5fa", r=11):
+    import math
+    dx, dy = math.sin(math.radians(ang)) * 21, -math.cos(math.radians(ang)) * 21
+    return _arr(x - dx, y - dy, x + dx, y + dy, col, 1.8) + _circ(x, y, r - 3, col, "#13223e")
+
+
+def _svg_r15_principle():
+    p = []
+    heads = ["1. NO FIELD", "2. IN THE FIELD (B0)", "3. RF PULSE AT 90 DEGREES", "4. RELAXATION"]
+    for i, h in enumerate(heads):
+        p.append(_panel(20 + i * 217, 50, 209, 330, h))
+    for (x, y, a) in [(60, 115, 40), (125, 110, 200), (190, 125, 95), (70, 185, 300), (135, 190, 150), (192, 195, 20)]:
+        p.append(_spin(x, y, a))
+    p += [_t(124, 250, "Randomly oriented", _W), _t(124, 268, "Net magnetic force = 0", "#fca5a5"), _t(124, 300, "Body about 70 percent water;"), _t(124, 316, "hydrogen = solitary proton")]
+    for i in range(5):
+        p.append(_spin(265 + i * 28, 120, 0, _GREEN))
+    for i in range(3):
+        p.append(_spin(293 + i * 28, 185, 180, _RED))
+    p += [_t(341, 160, "Parallel (lower energy)", "#6ee7b7"), _t(341, 225, "Antiparallel (higher energy)", "#fca5a5"), _arr(300, 300, 300, 242, _Y, 4), _t(365, 268, "Net vector", "#fde68a"), _t(365, 283, "(slight excess)", "#fde68a"), _t(341, 322, "Field 0.5-1.5 T"), _t(341, 340, "63.9 MHz at 1.5 T")]
+    p += [_line(510, 240, 510, 110, _G, True), _line(510, 240, 630, 240, _G, True), _arr(510, 240, 510, 135, _Y, 2), _arr(510, 240, 612, 240, _RED, 4), _path("M516 145 Q600 150 607 225", _V), _t(604, 150, "tips", "#ddd6fe"), _t(502, 122, "z", _G), _t(630, 258, "x-y plane", _G), _t(558, 292, "Radio waves at the", _W), _t(558, 308, "Larmor frequency", _W), _t(558, 326, "pulsed by the body coil")]
+    p += [_path("M690 160 q6 -60 12 0 t12 0 q6 -44 12 0 t12 0 q6 -30 12 0 t12 0 q6 -18 12 0 t12 0 q6 -8 12 0 t12 0", _GREEN), _t(775, 215, "Energy released as a signal", _W), _t(775, 231, "(free induction decay)", "#6ee7b7"), _box(700, 250, 150, 30, "Receiver coil", _GREEN), _arr(775, 280, 775, 298), _box(700, 300, 150, 30, "Computer: MR image", _V)]
+    p += [_t(450, 408, "Larmor frequency = gyromagnetic ratio x field strength (B0)", _Y, 13, "middle", 700)]
+    return _svg(900, 440, "PRINCIPLE OF MRI (DMR p302-305)", p)
+
+
+def _svg_r15_coils():
+    p = [_panel(24, 50, 430, 370, "SCANNER IN CROSS-SECTION")]
+    for r, c in [(152, _G), (124, _V), (96, _Y), (70, _GREEN)]:
+        p.append(_circ(190, 245, r, c, "none", 12))
+    p += [f'<ellipse cx="190" cy="245" rx="44" ry="32" fill="#24365e" stroke="{_W}"/>', _t(190, 249, "Patient", _W), _path("M160 212 Q190 200 220 212", _RED, 5)]
+    for y, x2, s, c in [(105, 262, "Main magnet (B0)", _G), (150, 276, "Shim coils", _V), (195, 274, "Gradient coils x, y, z", _Y), (240, 260, "RF body coil", _GREEN)]:
+        p += [_line(x2, y, 362, y, c), _t(366, y - 6, s.split(" ")[0], c, 10, "start", 700), _t(366, y + 8, " ".join(s.split(" ")[1:]), c, 10, "start")]
+    p += [_line(220, 212, 362, 295, _RED), _t(366, 292, "Surface", "#fca5a5", 10, "start", 700), _t(366, 306, "coil", "#fca5a5", 10, "start")]
+    p += [_panel(474, 50, 402, 370, "WHAT EACH PART DOES")]
+    rows = [("Main magnet", "Permanent 0.3 T; resistive 0.6 T;", "superconducting above 0.5 T", _G), ("Shim coils", "Correct unevenness of the", "main field", _V), ("Gradient coils", "Spatial localization; thin", "slices of 3-10 mm", _Y), ("RF coils", "Transmit and receive;", "body 50-60 cm, head 28 cm", _GREEN), ("Surface coil", "High SNR for a local region;", "sensitivity not uniform", _RED)]
+    for i, (a, b, c, col) in enumerate(rows):
+        y = 86 + i * 64
+        p += [_box(490, y, 120, 48, a, col), _t(626, y + 21, b, _W, 11, "start"), _t(626, y + 37, c, _W, 11, "start")]
+    return _svg(900, 440, "MRI EQUIPMENT: MAGNET AND COILS (DMR p305-308)", p)
+
+
+def _svg_r15_t1t2():
+    p = [_panel(20, 50, 285, 240, "T1 RECOVERY (SPIN-LATTICE)"), _panel(315, 50, 285, 240, "T2 DECAY (SPIN-SPIN)"), _panel(610, 50, 270, 240, "TR AND TE")]
+    p += [_line(55, 255, 290, 255), _line(55, 255, 55, 88), _path("M55 255 C85 120 130 105 285 102", _Y, 2.5), _path("M55 255 C140 200 210 170 285 160", "#60a5fa", 2.5), _t(150, 96, "Fat (T1 200-300 msec)", "#fde68a"), _t(232, 203, "Water (longest T1)", "#93c5fd"), _t(172, 276, "Time after the RF pulse")]
+    p += [_line(350, 255, 585, 255), _line(350, 255, 350, 88), _path("M350 100 C420 170 500 200 582 210", "#60a5fa", 2.5), _path("M350 100 C365 220 420 245 520 252", _RED, 2.5), _t(490, 172, "T2 (molecular)", "#93c5fd"), _t(452, 222, "T2-star (faster)", "#fca5a5"), _t(467, 276, "Time")]
+    p += [_t(700, 92, "Short TE", _W), _t(815, 92, "Long TE", _W)]
+    for x, y, s, c in [(650, 100, "T1-|weighted", _Y), (764, 100, "Not used in|practice", _G), (650, 180, "Density|weighted", _GREEN), (764, 180, "T2-|weighted", "#60a5fa")]:
+        p.append(_box(x, y, 104, 70, s, c))
+    p += [_t(630, 130, "Short", _W), _t(630, 144, "TR", _W), _t(630, 210, "Long", _W), _t(630, 224, "TR", _W), _t(745, 272, "Short TR below 1000 ms, long above 1500 ms")]
+    p += [_panel(20, 300, 860, 122, "SIGNAL OF TISSUES (T1W / T2W)")]
+    for i, (a, b) in enumerate([("Fat", "Bright / Bright"), ("Water, CSF", "Dark / Bright"), ("Tumor", "Dark / Bright"), ("Inflammation", "Dark / Bright"), ("Muscle", "Dark / Dark"), ("Compact bone", "Dark / Dark"), ("Air", "None / None")]):
+        p.append(_box(32 + i * 120, 336, 114, 50, a + "|" + b, _V, 10))
+    p += [_t(450, 408, "T1 = fat image, shows anatomy. T2 = water image, shows disease.", _Y, 11.5, "middle", 700)]
+    return _svg(900, 440, "T1 AND T2 RELAXATION AND WEIGHTING (DMR p308-311, p335)", p)
+
+
+def _svg_r15_process():
+    p = [_panel(24, 50, 300, 370, "FLIP ANGLE")]
+    p += [_line(110, 300, 110, 95, _G), _line(110, 300, 290, 300, _G), _t(110, 88, "z (B0)", _G), _t(270, 318, "x-y plane", _G), _arr(110, 300, 110, 140, _Y, 3), _arr(110, 300, 220, 190, _GREEN, 3), _arr(110, 300, 265, 300, _RED, 3), _path("M110 200 A100 100 0 0 1 181 229", _V), _t(172, 197, "flip angle", "#ddd6fe"), _t(256, 184, "partial", "#6ee7b7"), _t(228, 290, "90 degrees", "#fca5a5"), _t(174, 350, "Stronger or longer pulse", _W), _t(174, 366, "= greater flip angle", _W), _t(174, 394, "Transverse part gives the FID signal")]
+    p += [_panel(338, 50, 260, 370, "STEPS OF THE PROCESS")]
+    p += [_flow(356, 84, 224, 42, ["Align nuclei in uniform field", "Disrupt with tuned RF pulses", "Localize position by gradients", "Read out signal after a set time", "Fourier transform: image"], 20, ["#60a5fa", _Y, _GREEN, "#60a5fa", _V])]
+    p += [_panel(612, 50, 264, 370, "MAGNETIC SUSCEPTIBILITY")]
+    for i, (a, b, c) in enumerate([("Diamagnetic", "Weakly repels: most tissues", _G), ("Paramagnetic", "Attracts: blood products", _GREEN), ("Superparamagnetic", "Stronger: hemosiderin", _Y), ("Ferromagnetic", "Stays magnetized: iron alloys", _RED)]):
+        p.append(_box(628, 86 + i * 66, 232, 50, a + "|" + b, c))
+    p += [_t(744, 366, "Cortical bone, calcification: no signal", "#fca5a5"), _t(744, 386, "Pulsatile flow: ghost artifacts"), _t(744, 404, "Fat and water: chemical shift bands")]
+    return _svg(900, 440, "SIGNAL FACTORS AND THE MR IMAGING PROCESS (DMR p311-313)", p)
+
+
+def _echo(x, y, col="#10b981", h=19):
+    return _path(f"M{x - 24} {y} q4 -{h * 0.4:.0f} 8 0 q4 {h * 0.8:.0f} 8 0 q4 -{h * 2} 8 0 q4 {h * 2} 8 0 q4 -{h * 0.8:.0f} 8 0 q4 {h * 0.4:.0f} 8 0", col, 2)
+
+
+def _svg_r15_sequences():
+    p = []
+
+    def pulse(x, y, s, col):
+        hh = 52 if s == "180" else 34
+        return _rect(x - 7, y - hh, 14, hh, col, "#13223e", 1.8) + _t(x, y - hh - 6, s, col, 11, "middle", 700)
+    for i, (h, y) in enumerate([("SPIN-ECHO", 50), ("INVERSION-RECOVERY (STIR when TI is short)", 176), ("GRADIENT-ECHO", 302)]):
+        p.append(_panel(24, y, 852, 120, h))
+    p += [_line(60, 146, 600, 146), pulse(110, 146, "90", _Y), pulse(250, 146, "180", _RED), _echo(390, 146), _t(390, 104, "echo", "#6ee7b7"), _arr(180, 158, 112, 158, _G, 1), _arr(180, 158, 248, 158, _G, 1), _t(180, 168, "half TE", _G), _arr(320, 158, 252, 158, _G, 1), _arr(320, 158, 388, 158, _G, 1), _t(320, 168, "half TE", _G)]
+    p += [_t(740, 100, "T2 decay; field unevenness cancelled", _W), _t(740, 120, "Vessels black (outflow effect)"), _t(740, 140, "Slow, motion sensitive", "#fca5a5")]
+    p += [_line(60, 272, 600, 272), pulse(90, 272, "180", _RED), pulse(250, 272, "90", _Y), pulse(360, 272, "180", _RED), _echo(470, 272), _t(470, 230, "echo", "#6ee7b7"), _arr(170, 283, 92, 283, _G, 1), _arr(170, 283, 248, 283, _G, 1), _t(170, 293, "inversion time (TI)", _G)]
+    p += [_t(740, 226, "T1 weighting or suppression of a tissue", _W), _t(740, 246, "STIR: TI about 150 ms suppresses"), _t(740, 266, "fat at 1.5 T", "#fde68a")]
+    p += [_line(60, 384, 600, 384), pulse(110, 384, "RF", _Y), _rect(170, 384, 70, 22, _V, "#241f45"), _t(205, 399, "- gradient", "#ddd6fe"), _rect(240, 360, 130, 24, _GREEN, "#0f3b33"), _t(305, 376, "+ gradient", "#6ee7b7"), _echo(450, 384, _GREEN, 16), _t(450, 346, "echo", "#6ee7b7"), _t(205, 356, "dephase", _G), _t(305, 350, "rephase", _G)]
+    p += [_t(740, 352, "No 180 degree pulse: very fast", _W), _t(740, 372, "T2-star decay; not compensated", "#fca5a5"), _t(740, 392, "Shows calcium and blood products")]
+    return _svg(900, 440, "BASIC PULSE SEQUENCES (DMR p315-318)", p)
+
+
+def _svg_r15_fast():
+    p = [_panel(24, 50, 852, 170, "FAST SPIN-ECHO: ECHO TRAIN AFTER ONE EXCITATION")]
+    p += [_line(60, 150, 840, 150), _rect(83, 116, 14, 34, _Y, "#13223e", 1.8), _t(90, 108, "90", _Y, 11)]
+    for i in range(5):
+        x = 170 + i * 135
+        p += [_rect(x - 7, 98, 14, 52, _RED, "#13223e", 1.8), _t(x, 92, "180", _RED, 11), _echo(x + 67, 150, _GREEN, 24 - i * 4)]
+    p += [_t(450, 200, "Acquisition time = TR x phase encoding steps x measurements / ETL (echo-train length)", _Y, 13, "middle", 700)]
+    p += [_panel(24, 232, 400, 188, "FILLING OF K-SPACE")]
+    for j, (x, s) in enumerate([(44, "Line by line"), (172, "Half (HASTE)"), (300, "Spiral")]):
+        p += [_rect(x, 268, 104, 104, _G, "#13223e"), _t(x + 52, 390, s, _W)]
+        for i in range(9):
+            if j == 0 or (j == 1 and i < 5):
+                p.append(_line(x + 6, 276 + i * 11, x + 98, 276 + i * 11, "#60a5fa"))
+    p += [_path("M352 320 q8 -8 12 2 q0 16 -14 14 q-20 -4 -14 -24 q10 -20 32 -10 q20 14 8 38 q-18 22 -46 8 q-24 -20 -10 -50 q20 -26 52 -14", _V)]
+    p += [_t(224, 410, "Middle of K-space decides the contrast (effective TE)")]
+    p += [_panel(438, 232, 438, 188, "SPEED AND USE")]
+    for i, (a, b) in enumerate([("SSFSE / HASTE", "1 s or less: myelography, urography, MRCP"), ("Fast gradient-echo", "2-3 s per slice: contrast inflow, abdomen"), ("Echo-planar", "70 ms, up to 128 echoes: functional imaging"), ("GRASE", "FSE + EPI: faster than FSE, T2 decay"), ("Spiral", "Real-time imaging of the heart")]):
+        p += [_t(454, 280 + i * 27, a, "#fde68a", 11, "start", 700), _t(580, 280 + i * 27, b, _W, 11, "start")]
+    return _svg(900, 440, "FAST PULSE SEQUENCES (DMR p318-320)", p)
+
+
+def _svg_r15_contrast():
+    p = [_box(330, 48, 240, 36, "MR contrast medium in the tissue", _V)]
+    cols = [("1. PROTON DENSITY", "Fewer protons per voxel", "PFOB, barium sulphate,", "fatty emulsions", "Signal loss", _G), ("2. T1 AND T2 SHORTENED", "Protons relax faster", "Gadolinium, manganese,", "ferric solutions", "BRIGHT on T1 (positive)", _GREEN), ("3. SUSCEPTIBILITY", "Faster dephasing", "Iron oxide (SPIO):", "taken up by the RES", "DARK on T2 (negative)", _RED), ("4. FREQUENCY SHIFT", "Less measurable signal", "Dysprosium", "", "Not used clinically", _G)]
+    for i, (h, a, b, c, d, col) in enumerate(cols):
+        x = 24 + i * 215
+        p += [_line(450, 84, x + 103, 108, _G), _panel(x, 108, 207, 160, h), _t(x + 103, 154, a, _W, 11), _t(x + 103, 180, b), _t(x + 103, 195, c), _box(x + 14, 214, 179, 38, d, col, 11)]
+    p += [_panel(24, 282, 422, 138, "DOSE OF GADOLINIUM MEDIA")]
+    for i, s in enumerate(["Intravenous 0.1-0.3 mmol/kg; 0.2 ml/kg of a 0.5 mol/L solution", "MR angiography: up to 0.5 mmol/kg", "Arthrography: ideal 2.0-2.5 mmol Gd/L (dilute 1:100 to 1:500)", "Plasma half-life about 90 min; excreted by the kidney"]):
+        p.append(_t(40, 326 + i * 23, s, _W, 11, "start"))
+    p += [_panel(454, 282, 422, 138, "SAFETY")]
+    for i, s in enumerate(["Free Gd ion blocks calcium channels: bound to DTPA, DOTA", "Mild effects 1-2 percent: warmth, headache, nausea", "Anaphylactic shock about 1 in 50,000", "Relaxivity: R1 = 1/T1, R2 = 1/T2; higher value, lower dose"]):
+        p.append(_t(470, 326 + i * 23, s, _W, 11, "start"))
+    return _svg(900, 440, "HOW MR CONTRAST MEDIA WORK (DMR p320-324)", p)
+
+
+def _svg_r15_groups():
+    p = [_box(310, 46, 280, 34, "MR CONTRAST MEDIA: NINE GROUPS", _V, 12)]
+    g = [("1. Extracellular", "Gd-DTPA (Magnevist)", "Most used; defective barrier", _GREEN), ("2. Blood-pool", "SPIO, USPIO, macromolecules", "Stay inside the vessels", _GREEN), ("3. Hepatocyte", "Mn-DPDP (Teslascan)", "Not taken up by metastases", _GREEN), ("4. RES specific", "Ferumoxides (Endorem)", "Normal liver dark, tumor bright", _GREEN), ("5. Lymph node", "Ferumoxtran (USPIO)", "24-36 hrs; normal node dark", _Y), ("6. Tumor-specific", "Metal porphyrins", "Photodynamic therapy; animals", _RED), ("7. Antigen-specific", "Emitter + spacer + antibody", "Animal experiments only", _RED), ("8. Hyperpolarized gas", "Helium-3, Xenon-129", "Pulmonary ventilation", "#60a5fa"), ("9. Compartment fillers", "Dilute Gd in joint; water", "Arthrography, bowel", "#60a5fa")]
+    for i, (a, b, c, col) in enumerate(g):
+        x, y = 24 + (i % 3) * 288, 98 + (i // 3) * 106
+        p += [_rect(x, y, 276, 92, col, "#101a33", 1.8), _t(x + 138, y + 24, a, col, 13, "middle", 700), _t(x + 138, y + 50, b, _W, 11), _t(x + 138, y + 72, c, "#cbd5e1", 11)]
+    p += [_t(450, 428, "Iron oxide: healthy liver and nodes turn dark; what stays bright is suspicious", _Y, 11.5, "middle", 700)]
+    return _svg(900, 440, "GROUPS OF MR CONTRAST MEDIA (DMR p323-325)", p)
+
+
+def _svg_r15_safety():
+    p = []
+    rows = [("STATIC FIELD", "Missile effect; pacemakers; implants: torque, heating", "Bar magnet test; screen every patient", _RED), ("GRADIENT FIELD", "Noise, muscle contraction, light flashes", "Hearing protection", _Y), ("RF FIELD", "Tissue heating; burns from conductive loops", "SAR in watts/kg; insulate wires, no loops", _Y), ("QUENCHING", "Helium escapes and replaces oxygen", "Oxygen monitor; evacuate at once", _RED), ("CLAUSTROPHOBIA", "Closed bore, long imaging time", "Air movement, patient education", "#60a5fa"), ("PREGNANCY", "Dividing cells, mainly first trimester", "Image only after the first trimester", _V)]
+    p += [_t(110, 66, "Source", _ACCENT_TEXT, 12, "middle", 700), _t(385, 66, "Hazard", _ACCENT_TEXT, 12, "middle", 700), _t(725, 66, "Precaution", _ACCENT_TEXT, 12, "middle", 700)]
+    for i, (a, b, c, col) in enumerate(rows):
+        y = 78 + i * 50
+        p += [_box(24, y, 172, 40, a, col, 11), _box(216, y, 340, 40, b, _G, 11), _arr(556, y + 20, 574, y + 20, _GREEN), _box(576, y, 300, 40, c, _GREEN, 11)]
+    p += [_t(450, 396, "Below 2.0 T: no biological effect observed. Above 2.0 T: reversible fatigue, headache, hypotension", _Y, 12, "middle", 700), _t(450, 420, "Dental crowns and appliances cause artifacts; cortical bone gives no signal", "#cbd5e1", 11)]
+    return _svg(900, 440, "MRI SAFETY (DMR p326-327)", p)
+
+
+def _svg_r15_planes():
+    p = [_panel(24, 50, 500, 370, "THE THREE BODY PLANES")]
+    for i, (h, s) in enumerate([("Axial", "Right angles to the long axis"), ("Coronal", "Side to side"), ("Sagittal", "Front to back")]):
+        cx = 108 + i * 166
+        p += [f'<ellipse cx="{cx}" cy="215" rx="55" ry="75" fill="#17233f" stroke="{_W}" stroke-width="1.5"/>', _rect(cx - 16, 284, 32, 34, _W, "#17233f"), _t(cx, 345, h, "#fde68a", 13, "middle", 700), _t(cx, 365, s)]
+    p += [f'<polygon points="30,228 80,205 190,205 150,228" fill="{_Y}" fill-opacity="0.4" stroke="{_Y}"/>']
+    p += [f'<rect x="212" y="125" width="124" height="195" fill="{_GREEN}" fill-opacity="0.25" stroke="{_GREEN}"/>']
+    p += [f'<polygon points="425,145 455,125 455,305 425,325" fill="{_V}" fill-opacity="0.45" stroke="{_V}"/>']
+    p += [_t(274, 398, "First two views: head from the front; third: turned slightly")]
+    p += [_panel(540, 50, 336, 370, "PIXEL AND VOXEL")]
+    x0, y0, s = 600, 150, 40
+    for i in range(5):
+        p += [_line(x0 + i * s, y0, x0 + i * s, y0 + 4 * s, "#60a5fa"), _line(x0, y0 + i * s, x0 + 4 * s, y0 + i * s, "#60a5fa"), _line(x0 + i * s, y0, x0 + i * s + 36, y0 - 26, "#60a5fa")]
+        p += [_line(x0 + 4 * s, y0 + i * s, x0 + 4 * s + 36, y0 + i * s - 26, "#60a5fa")]
+    p += [_line(x0 + 36, y0 - 26, x0 + 4 * s + 36, y0 - 26, "#60a5fa"), _line(x0 + 4 * s + 36, y0 - 26, x0 + 4 * s + 36, y0 + 4 * s - 26, "#60a5fa")]
+    p += [f'<rect x="{x0 + s}" y="{y0 + s}" width="{s}" height="{s}" fill="{_Y}" fill-opacity="0.6"/>', _t(708, 104, "Slice of tissue", "#93c5fd", 11)]
+    p += [_t(708, 338, "Pixel: two-dimensional picture element", "#fde68a", 11), _t(708, 358, "Voxel: the same square with the slice depth", _W, 11), _t(708, 378, "Voxel too large: partial voluming", "#fca5a5", 11), _t(708, 398, "1 tesla = 10,000 gauss", _W, 11)]
+    return _svg(900, 440, "MRI GLOSSARY: PLANES, PIXEL AND VOXEL (DMR p328-338)", p)
+
+
+REGISTRY.update({
+    "rad_r15_mri_principles": _svg_r15_principle,
+    "rad_r15_mri_magnets_coils": _svg_r15_coils,
+    "rad_r15_mri_relaxation_weighting": _svg_r15_t1t2,
+    "rad_r15_mri_signal_factors_process": _svg_r15_process,
+    "rad_r15_mri_basic_sequences": _svg_r15_sequences,
+    "rad_r15_mri_fast_sequences": _svg_r15_fast,
+    "rad_r15_mr_contrast_mechanism": _svg_r15_contrast,
+    "rad_r15_mr_contrast_groups": _svg_r15_groups,
+    "rad_r15_mri_safety_trends": _svg_r15_safety,
+    "rad_r15_mri_glossary": _svg_r15_planes,
+})
+
+LAYMAN_ANALOGIES.update({
+    "rad_r15_mri_principles": {"title": "Pushing a Swing in Time", "analogy": "A child on a swing gains height only if you push at the swing's own rhythm. Protons take up radio energy only at their own rhythm, the Larmor frequency; stop pushing and they give the energy back."},
+    "rad_r15_mri_magnets_coils": {"title": "An Orchestra Hall", "analogy": "The main magnet is the hall, shim coils tune out the echoes, gradient coils tell you which seat a note came from, and the RF coil is both the conductor's call and the microphone."},
+    "rad_r15_mri_relaxation_weighting": {"title": "Runners After the Whistle", "analogy": "T1 is how quickly tired runners get back to the start line; T2 is how quickly a neat group breaks up into stragglers. Fat gets back quickly; water stays in step for longest."},
+    "rad_r15_mri_signal_factors_process": {"title": "Finding a Voice in a Crowd", "analogy": "Everyone is asked to face one way, startled with a shout, and then each answers. The gradients make every row answer in a different pitch, and the Fourier transform sorts the pitches back into seats."},
+    "rad_r15_mri_basic_sequences": {"title": "Turning the Runners Round", "analogy": "Runners of different speeds spread out. Shout turn round at half time and the fastest, now last, catches up so that all cross the start line together. That moment is the spin echo."},
+    "rad_r15_mri_fast_sequences": {"title": "One Shopping Trip, Many Items", "analogy": "Conventional spin-echo goes to the shop once for each item. Fast spin-echo brings back a whole basket, the echo train, on each trip."},
+    "rad_r15_mr_contrast_mechanism": {"title": "A Coach You Never See", "analogy": "Gadolinium is like a coach off camera: you never see the coach, only that the players nearby recover faster and shine."},
+    "rad_r15_mr_contrast_groups": {"title": "Parcels With Different Addresses", "analogy": "Every agent is a parcel with an address: the general street (extracellular), the main road only (blood-pool), the liver, the lymph node or the lung. The address decides what lights up or goes dark."},
+    "rad_r15_mri_safety_trends": {"title": "A Magnet That Never Sleeps", "analogy": "The magnet is on even when no scan is running. A pair of scissors in a pocket becomes a dart, so everything is checked at the door."},
+    "rad_r15_mri_glossary": {"title": "A Phrase Book Before the Journey", "analogy": "Reading an MRI report without these terms is like travelling without a phrase book. Learn the pairs first and the rest follows."},
+})
+
+FLASHCARDS.update({
+    "rad_r15_mri_principles": [
+        {"q": "Larmor frequency at 1.5 T?", "a": "63.9 MHz (p304)."},
+        {"q": "Net magnetization?", "a": "Slight excess of parallel protons that generates the signal (p303-304)."},
+        {"q": "Resonance?", "a": "Transfer of vibration energy from one system to another (p304)."},
+        {"q": "Nobel Prize for NMR?", "a": "Bloch and Purcell, 1946 work (p302)."},
+    ],
+    "rad_r15_mri_magnets_coils": [
+        {"q": "Gradient coils?", "a": "x, y and z fields for spatial localization (p306)."},
+        {"q": "Shim coils?", "a": "Compensate for inhomogeneity of B0 (p306)."},
+        {"q": "Body and head coil size?", "a": "50-60 cm; typically 28 cm (p308)."},
+        {"q": "Surface coil limit?", "a": "Sensitivity not uniform (p308)."},
+        {"q": "Permanent magnet limit?", "a": "0.3 T (p333)."},
+    ],
+    "rad_r15_mri_relaxation_weighting": [
+        {"q": "T1?", "a": "Spin-lattice, longitudinal (p308)."},
+        {"q": "T2?", "a": "Spin-spin, transverse (p310)."},
+        {"q": "CSF on T1 and T2?", "a": "Black; white (p310)."},
+        {"q": "Short TR, short TE?", "a": "T1-weighted (p311)."},
+        {"q": "Long TR, short TE?", "a": "Density weighted (p311)."},
+    ],
+    "rad_r15_mri_signal_factors_process": [
+        {"q": "Flip angle?", "a": "Rotation of the net vector away from the z-axis (p311)."},
+        {"q": "Superparamagnetic example?", "a": "Hemosiderin (p312)."},
+        {"q": "Chemical shift?", "a": "Change of resonance frequency by the electron cloud (p312)."},
+        {"q": "Fourier transform?", "a": "Converts the signal into an image (p313)."},
+    ],
+    "rad_r15_mri_basic_sequences": [
+        {"q": "Spin-echo pulses?", "a": "90 degrees, then 180 degrees at half TE (p315-316)."},
+        {"q": "Outflow effect?", "a": "Vessels black on spin-echo (p316)."},
+        {"q": "STIR inversion time?", "a": "About 150 ms at 1.5 T (p317)."},
+        {"q": "Gradient-echo contrast?", "a": "T2-star; no 180 degree pulse (p317)."},
+    ],
+    "rad_r15_mri_fast_sequences": [
+        {"q": "ETL?", "a": "Number of echoes in an echo-train (p318)."},
+        {"q": "HASTE uses?", "a": "MR myelography, urography, MRCP (p319)."},
+        {"q": "EPI image time?", "a": "70 ms (p319)."},
+        {"q": "GRASE?", "a": "Fast spin-echo plus echo-planar (p320)."},
+    ],
+    "rad_r15_mr_contrast_mechanism": [
+        {"q": "Positive medium?", "a": "Gadolinium: bright on T1 (p321)."},
+        {"q": "Negative medium?", "a": "SPIO: dark on T2 (p322)."},
+        {"q": "Gadolinium dose?", "a": "0.1-0.3 mmol/kg (p323)."},
+        {"q": "Why chelated?", "a": "Free ion blocks calcium channels (p322)."},
+        {"q": "Anaphylaxis?", "a": "About 1:50,000 (p324)."},
+    ],
+    "rad_r15_mr_contrast_groups": [
+        {"q": "Most used group?", "a": "Extracellular Gd complexes (p323)."},
+        {"q": "Hepatocyte agent?", "a": "Mn-DPDP, Teslascan (p324)."},
+        {"q": "Normal node after USPIO?", "a": "Signal decays (dark) (p325)."},
+        {"q": "Gases for the lung?", "a": "Helium-3, Xenon-129 (p325)."},
+    ],
+    "rad_r15_mri_safety_trends": [
+        {"q": "Contraindications?", "a": "Pacemaker, insulin pump, ferromagnetic implants (p326)."},
+        {"q": "Biological effects?", "a": "Above 2.0 T, reversible (p326)."},
+        {"q": "SAR?", "a": "RF energy absorbed, watts/kg (p327)."},
+        {"q": "Quench danger?", "a": "Helium replaces oxygen (p327)."},
+        {"q": "Fetal MRI?", "a": "Only after the first trimester (p326)."},
+    ],
+    "rad_r15_mri_glossary": [
+        {"q": "1 tesla?", "a": "10,000 gauss (p331)."},
+        {"q": "Aliasing?", "a": "Wrap around of anatomy beyond the field of view (p328)."},
+        {"q": "K-space?", "a": "Matrix of raw data before processing (p331)."},
+        {"q": "Hydrogen gyromagnetic ratio?", "a": "42.58 MHz/Tesla (p331)."},
+        {"q": "Crosstalk?", "a": "Interference between adjacent slices (p329)."},
+    ],
+})
