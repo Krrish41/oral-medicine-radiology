@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28.
 """
 
 CHAPTERS = [
@@ -796,6 +796,34 @@ CHAPTERS = [
 | **Granuloma inguinale** | Donovan bodies, safety pin | Azithromycin (TOM p733) |
 | **LGV** | Groove sign | Chlamydia trachomatis (TOM p733) |
 | **Myiasis** | 100 to 500 eggs, 2 weeks | Hydrogen peroxide, removal (TOM p734) |"""
+            },
+            {
+                "title": "34. Oral Medicine Chapter 28: Viral Infections",
+                "content": """| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Herpes group** | HHV 1 to 8 | 3 zoster, 4 EBV, 5 CMV, 8 Kaposi's sarcoma (TOM p737-738) |
+| **Primary herpes** | Incubation 5 to 7 days; ulcers 1 to 5 mm | Marginal gingivitis (TOM p738-739) |
+| **Recurrent herpes** | 40 percent; heals in 6 to 10 days | Keratinized mucosa, same site (TOM p739-741) |
+| **HSV tests** | Culture most positive; giant cells | Antibodies peak in 3 weeks (TOM p741) |
+| **Acyclovir, primary herpes** | 200 mg five times daily, 5 days | Within 3 days of onset (TOM p742) |
+| **Chickenpox** | 2 weeks; trunk first; crops | No aspirin (TOM p742-743) |
+| **Herpes zoster** | One dermatome, one side | Antivirals within 72 hours (TOM p743-745) |
+| **Zoster doses** | Acyclovir 800 mg five times a day | Famciclovir 250 mg, valacyclovir 1 g TDS (TOM p746) |
+| **Postherpetic neuralgia** | Pain over 6 months | Vaccine after 60 years (TOM p746) |
+| **James Ramsay Hunt** | Geniculate ganglion | Ear vesicles, facial paralysis (TOM p746) |
+| **Measles** | 8 to 10 days; Koplik's spots 97 percent | 2 to 3 days before the rash (TOM p746-747) |
+| **Rubella** | 14 to 21 days; Forschheimer's sign | Deafness, heart disease, cataract (TOM p747) |
+| **Herpangina** | Coxsackie A4; 3 to 10 years | Posterior mouth, no gingivitis (TOM p748) |
+| **Hand, foot and mouth** | Coxsackie A16; 6 months to 5 years | 3 to 7 days (TOM p748) |
+| **Lymphonodular pharyngitis** | Coxsackie A10; papules 3 to 6 mm | Never ulcerates (TOM p749) |
+| **Cytomegalovirus** | HHV-5; owl's eye | Deep ulcers in AIDS (TOM p749-750) |
+| **Foot and mouth disease** | Cattle, milk | Heals within two weeks (TOM p750) |
+| **Condyloma acuminatum** | HPV; 1 to 3 months | Cauliflower surface (TOM p750) |
+| **Verruca vulgaris** | HPV 2, 4, 6, 40 | Liquid nitrogen (TOM p750-751) |
+| **Molluscum contagiosum** | 14 to 50 days; dimpled 5 mm nodule | Henderson-Paterson bodies (TOM p751) |
+| **Infectious mononucleosis** | EBV; Paul Bunnell, monospot | Palatal petechiae; no sport (TOM p751-752) |
+| **Smallpox** | Eradicated December 9, 1979 | Monoform rash (TOM p747, p752) |
+| **Chikungunya** | Aedes aegypti; alpha virus | Aphthae, joint pain (TOM p752-753) |"""
             }
         ]
     }

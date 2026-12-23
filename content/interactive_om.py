@@ -1435,3 +1435,54 @@ PAIRS.extend([
     {"id": "comp_m27_groin", "title": "Granuloma Inguinale versus LGV (TOM p733-734)", "table": [["Granuloma inguinale", "Donovan bodies", "Pseudobubo"], ["LGV", "Chlamydia trachomatis", "Groove sign"]]},
     {"id": "comp_m27_throat", "title": "Streptococcal Throat versus Diphtheria (TOM p721, p730)", "table": [["Streptococcal", "Yellowish exudate", "Petechiae"], ["Diphtheria", "Adherent gray membrane", "Bull neck"]]},
 ])
+
+
+# ---- TOM Chapter 28 (viral infections)
+PRESETS.update({
+    "om_m28_classification": {"title": "Human Herpes Viruses (TOM p737-738)", "types": [
+        {"name": "HHV 1 and 2", "badge": "Herpes simplex", "hemodynamics": "Mouth and lips | Genital", "summary": "Herpes stomatitis, herpes labialis and genital lesions."},
+        {"name": "HHV 3", "badge": "Varicella zoster", "hemodynamics": "Sensory ganglia", "summary": "Chickenpox first, shingles later."},
+        {"name": "HHV 4", "badge": "Epstein-Barr", "hemodynamics": "B-lymphocytes", "summary": "Mononucleosis, hairy leukoplakia and nasopharyngeal carcinoma."},
+        {"name": "HHV 5", "badge": "Cytomegalovirus", "hemodynamics": "Salivary gland cells", "summary": "Owl's eye inclusions and deep ulcers."},
+        {"name": "HHV 6 and 7", "badge": "Roseola infantum", "hemodynamics": "Childhood", "summary": "HHV 6 also causes otitis media and encephalitis."},
+        {"name": "HHV 8", "badge": "Kaposi's sarcoma", "hemodynamics": "Febrile exanthema", "summary": "Also listed under infectious mononucleosis."},
+    ]},
+    "om_m28_hsv_general": {"title": "Extraoral Forms of Herpes Simplex (TOM p738)", "types": [
+        {"name": "Whitlow", "badge": "Finger", "hemodynamics": "Dentist at risk", "summary": "From mouth lesions or saliva."},
+        {"name": "Gladiatorum", "badge": "Scrumpox", "hemodynamics": "Wrestling", "summary": "Skin infection by contact sport."},
+        {"name": "Herpetic eczema", "badge": "Kaposi", "hemodynamics": "Old eczema", "summary": "Umbilicated vesicles with high fever."},
+        {"name": "Newborn", "badge": "Birth canal", "hemodynamics": "Disseminated", "summary": "Most die on the ninth or twelfth day."},
+        {"name": "Conjunctivitis", "badge": "Eye", "hemodynamics": "Corneal scar", "summary": "Recurrent lesions may blind."},
+    ]},
+    "om_m28_herpes_zoster": {"title": "Trigeminal Zoster by Division (TOM p743-744)", "types": [
+        {"name": "First division", "badge": "Eye and scalp", "hemodynamics": "Corneal scar", "summary": "Blindness is the danger."},
+        {"name": "Second division", "badge": "Midface", "hemodynamics": "Upper lip | Palate", "summary": "Ulcers on one side of the palate."},
+        {"name": "Third division", "badge": "Lower face", "hemodynamics": "Lower lip | Gingiva | Tongue", "summary": "Mandibular gingiva and tongue."},
+        {"name": "Sine herpete", "badge": "No rash", "hemodynamics": "Pain", "summary": "Zoster without the dermatomal lesion."},
+    ]},
+    "om_m28_herpangina": {"title": "Oral Coxsackie Diseases (TOM p748-749)", "types": [
+        {"name": "Herpangina", "badge": "A4", "hemodynamics": "3 to 10 years", "summary": "Small ulcers at the back of the mouth."},
+        {"name": "Hand, foot and mouth", "badge": "A16", "hemodynamics": "6 months to 5 years", "summary": "Palate, tongue and cheek with hands and feet."},
+        {"name": "Lymphonodular pharyngitis", "badge": "A10", "hemodynamics": "5 days incubation", "summary": "Solid yellow-white papules that never ulcerate."},
+    ]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m28_primary", "title": "Feverish Child With Red Gingiva", "clue": "Swollen red marginal gingiva all round, clustered small ulcers on palate and tongue, cervical nodes.", "diagnosis": "Primary herpetic gingivostomatitis.", "viva_pearl": "Acyclovir works best in the first 3 days (TOM p742)."},
+    {"id": "spot_m28_whitlow", "title": "Vesicles on a Dentist's Finger", "clue": "Painful vesicular finger in a dentist.", "diagnosis": "Herpetic whitlow.", "viva_pearl": "The patient's saliva may carry virus without any lesion (TOM p738)."},
+    {"id": "spot_m28_dewdrop", "title": "Drop on a Pink Petal", "clue": "Child with vesicles, papules and crusts together on the trunk.", "diagnosis": "Chickenpox.", "viva_pearl": "Aspirin is contraindicated (TOM p743)."},
+    {"id": "spot_m28_zoster", "title": "Ulcers That Stop at the Midline", "clue": "Burning pain, then vesicles on one side of the palate and face.", "diagnosis": "Herpes zoster of the trigeminal nerve.", "viva_pearl": "Start antivirals within 72 hours (TOM p745)."},
+    {"id": "spot_m28_ear", "title": "Facial Palsy With Ear Vesicles", "clue": "Facial paralysis, ear pain, vesicles on the pinna and in the mouth, vertigo.", "diagnosis": "James Ramsay Hunt syndrome.", "viva_pearl": "Zoster of the geniculate ganglion (TOM p746)."},
+    {"id": "spot_m28_salt", "title": "Grains of Salt on the Cheek", "clue": "Bluish white specks with red margins on the buccal mucosa of a child with cough and red eyes.", "diagnosis": "Koplik's spots of measles.", "viva_pearl": "They come 2 to 3 days before the rash (TOM p747)."},
+    {"id": "spot_m28_owl", "title": "Owl's Eye Cell", "clue": "Biopsy of a deep tongue ulcer in AIDS shows large cells with haloed inclusions.", "diagnosis": "Cytomegalovirus infection.", "viva_pearl": "Intravenous ganciclovir heals most ulcers (TOM p750)."},
+    {"id": "spot_m28_palate", "title": "Red Dots on the Soft Palate", "clue": "Young adult with sore throat, posterior cervical nodes, large coated tonsils and palatal petechiae.", "diagnosis": "Infectious mononucleosis.", "viva_pearl": "Forbid sport: the spleen may rupture (TOM p752)."},
+    {"id": "spot_m28_dimple", "title": "Dimpled Papules", "clue": "Several 5 mm domes with a central depression.", "diagnosis": "Molluscum contagiosum.", "viva_pearl": "Henderson-Paterson bodies in the cytoplasm (TOM p751)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m28_herpang", "title": "Herpangina versus Primary Herpes (TOM p748)", "table": [["Herpangina", "Posterior mouth", "No gingivitis"], ["Primary herpes", "Anterior mouth", "Marginal gingivitis"]]},
+    {"id": "comp_m28_zoster", "title": "Herpes Zoster versus Recurrent Herpes Simplex (TOM p746)", "table": [["Zoster", "One dermatome, one side", "Severe pain"], ["Simplex", "Clusters, no dermatome", "Moderate pain"]]},
+    {"id": "comp_m28_spots", "title": "Koplik's Spots versus Forschheimer's Sign (TOM p747)", "table": [["Koplik's", "Buccal mucosa", "Measles"], ["Forschheimer's", "Soft palate", "Rubella"]]},
+    {"id": "comp_m28_rash", "title": "Chickenpox versus Smallpox (TOM p742, p747)", "table": [["Chickenpox", "Crops, all stages", "Low fever"], ["Smallpox", "Monoform", "High fever"]]},
+    {"id": "comp_m28_bodies", "title": "Herpes versus Molluscum Inclusions (TOM p741-742, p751)", "table": [["Herpes simplex", "Lipschutz bodies", "Nucleus"], ["Molluscum", "Henderson-Paterson bodies", "Cytoplasm"]]},
+])

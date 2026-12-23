@@ -390,55 +390,76 @@
 385. [Granuloma Inguinale (Donovanosis)](#om_m27_granuloma_inguinale) - *Oral Medicine: Systemic Diseases*
 386. [Lymphogranuloma Venereum](#om_m27_lymphogranuloma_venereum) - *Oral Medicine: Systemic Diseases*
 387. [Myiasis](#om_m27_myiasis) - *Oral Medicine: Systemic Diseases*
-388. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-389. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-390. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-391. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-392. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-393. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-394. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-395. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-396. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-397. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-398. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-399. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-400. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-401. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-402. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-403. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-404. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-405. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-406. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-407. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-408. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-409. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-410. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-411. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-412. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-413. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-414. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-415. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-416. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-417. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-418. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-419. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-420. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-421. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-422. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-423. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-424. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-425. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-426. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-427. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-428. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-429. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-430. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-431. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-432. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-433. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-434. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-435. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-436. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+388. [Viruses: Definition, Classification and the Herpes Group](#om_m28_classification) - *Oral Medicine: Systemic Diseases*
+389. [Herpes Simplex: Etiopathogenesis and Extraoral Forms](#om_m28_hsv_general) - *Oral Medicine: Systemic Diseases*
+390. [Primary Herpetic Gingivostomatitis](#om_m28_primary_herpetic) - *Oral Medicine: Systemic Diseases*
+391. [Recurrent Herpes: Labialis, Intraoral and in the Immunocompromised](#om_m28_recurrent_herpes) - *Oral Medicine: Systemic Diseases*
+392. [Herpes Simplex: Differential Diagnosis, Laboratory Diagnosis and Management](#om_m28_hsv_diagnosis) - *Oral Medicine: Systemic Diseases*
+393. [Chickenpox (Primary Varicella Zoster Infection)](#om_m28_chickenpox) - *Oral Medicine: Systemic Diseases*
+394. [Herpes Zoster (Shingles)](#om_m28_herpes_zoster) - *Oral Medicine: Systemic Diseases*
+395. [Postherpetic Neuralgia and James Ramsay Hunt Syndrome](#om_m28_postherpetic_neuralgia) - *Oral Medicine: Systemic Diseases*
+396. [Measles (Rubeola)](#om_m28_measles) - *Oral Medicine: Systemic Diseases*
+397. [Rubella (German Measles)](#om_m28_rubella) - *Oral Medicine: Systemic Diseases*
+398. [Coxsackievirus Infection and Herpangina](#om_m28_herpangina) - *Oral Medicine: Systemic Diseases*
+399. [Hand, Foot and Mouth Disease](#om_m28_hand_foot_mouth) - *Oral Medicine: Systemic Diseases*
+400. [Acute Lymphonodular Pharyngitis](#om_m28_lymphonodular_pharyngitis) - *Oral Medicine: Systemic Diseases*
+401. [Cytomegalovirus Infection](#om_m28_cytomegalovirus) - *Oral Medicine: Systemic Diseases*
+402. [Foot and Mouth Disease](#om_m28_foot_and_mouth) - *Oral Medicine: Systemic Diseases*
+403. [Condyloma Acuminatum (Venereal Wart)](#om_m28_condyloma_acuminatum) - *Oral Medicine: Systemic Diseases*
+404. [Verruca Vulgaris (Common Wart)](#om_m28_verruca_vulgaris) - *Oral Medicine: Systemic Diseases*
+405. [Molluscum Contagiosum](#om_m28_molluscum_contagiosum) - *Oral Medicine: Systemic Diseases*
+406. [Epstein-Barr Virus and Infectious Mononucleosis](#om_m28_infectious_mononucleosis) - *Oral Medicine: Systemic Diseases*
+407. [Smallpox (Variola)](#om_m28_smallpox) - *Oral Medicine: Systemic Diseases*
+408. [Chikungunya](#om_m28_chikungunya) - *Oral Medicine: Systemic Diseases*
+409. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+410. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+411. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+412. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+413. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+414. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+415. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+416. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+417. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+418. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+419. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+420. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+421. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+422. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+423. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+424. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+425. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+426. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+427. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+428. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+429. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+430. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+431. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+432. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+433. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+434. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+435. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+436. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+437. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+438. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+439. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+440. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+441. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+442. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+443. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+444. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+445. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+446. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+447. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+448. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+449. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+450. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+451. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+452. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+453. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+454. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+455. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+456. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+457. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -55403,6 +55424,2509 @@ Easy: see the larvae in the lesion.
 
 ---
 
+<a id='om_m28_classification'></a>
+## Viruses: Definition, Classification and the Herpes Group
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Submicroscopic entities that reproduce within specific living cells; RNA or DNA (TOM p737).
+- RNA: orthomyxo, paramyxo, rhabdo, arena, calici, corona, bunya, picorna, reo, toga, retro (TOM p737).
+- DNA: herpes, pox, adeno, parvo, irido, papova (TOM p737-738).
+- Herpes viruses: icosahedral nucleocapsid, tegument and lipid envelope from the host cell (TOM p738).
+- HHV 1 to 8: HSV-1, HSV-2, varicella zoster, EBV, CMV, 6, 7 and 8 (TOM p737-738).
+
+> [!TIP]
+> **Clinical Pearl:** Learn the herpes numbers as a list: 1 mouth, 2 genital, 3 zoster, 4 Epstein-Barr, 5 cytomegalovirus, 8 Kaposi's sarcoma (TOM p737-738).
+
+> [!NOTE]
+> **Layman's Intuition — Message in an Envelope:**
+> A virus is a letter with one message. The herpes letter has an envelope stolen from the house it last visited.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p754, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Enumerate the herpes viruses and discuss in detail herpes simplex infection (TB). Use this topic with the next four.
+* **Short Notes (5 Marks each):** (a) Classification of viruses; (b) Herpes group of viruses; (c) Epstein-Barr infection (TB, see infectious mononucleosis).
+* **Brief Answers (2 Marks each):** (1) Define virus; (2) Two paramyxoviruses; (3) HHV-4 and its diseases; (4) HHV-8 and its diseases.
+
+### Say It Word for Word
+* **Virus:** "Viruses have been defined as submicroscopic entities which reproduce within the specific living cells. Virus may contain either ribonucleic acid (RNA) or deoxyribonucleic acid (DNA)." *(TOM p737)*
+* **Herpes viruses:** "The herpes viruses are DNA viruses with icosahedral nucleocapsid, tegument and outer lipid envelope which are derived from host cell membranes." *(TOM p738)*
+
+
+#### 2. RNA Viruses
+
+### Groups and Diseases *(TOM p737)*
+
+| Family | Diseases |
+| :--- | :--- |
+| **Orthomyxovirus** | Influenza |
+| **Paramyxovirus** | **Measles (rubeola), mumps** |
+| **Rhabdovirus** | Rabies, hemorrhagic fever |
+| **Arenavirus** | Lymphocytic choriomeningitis, Lassa fever |
+| **Calicivirus, Bunyavirus, Reovirus** | Named only |
+| **Coronavirus** | Upper respiratory infection |
+| **Picornavirus** | Poliomyelitis, **coxsackie diseases**, common cold, **foot and mouth disease**, encephalomyocarditis |
+| **Togavirus** | **Rubella**, yellow fever, St. Louis encephalitis |
+| **Retrovirus** | Named only |
+
+
+#### 3. DNA Viruses
+
+### Groups and Diseases *(TOM p737-738)*
+
+| Family | Diseases |
+| :--- | :--- |
+| **Herpes virus** | See the next section |
+| **Pox virus** | **Smallpox, molluscum contagiosum** |
+| **Adenovirus** | Pharyngoconjunctival fever, epidemic keratoconjunctivitis |
+| **Parvovirus, Iridovirus** | Named only |
+| **Papovavirus** | **Human warts or papillomas;** tumorigenic viruses in animals |
+
+
+#### 4. The Herpes Group
+
+### Structure *(TOM p738)*
+DNA; **icosahedral nucleocapsid, tegument, outer lipid envelope** taken from the host cell membrane.
+
+### Members *(TOM p737-738)*
+
+| Virus | Number | Diseases |
+| :--- | :--- | :--- |
+| **Herpes simplex I** | HHV 1 | Herpes stomatitis, herpes labialis |
+| **Herpes simplex II** | HHV 2 | Genital lesion |
+| **Varicella zoster** | HHV 3 | Chickenpox, shingles |
+| **Epstein-Barr** | HHV 4 | Infectious mononucleosis, hepatitis, **oral hairy leukoplakia, nasopharyngeal carcinoma** |
+| **Cytomegalovirus** | HHV 5 | Infectious mononucleosis, hepatitis |
+| **Human herpes virus 6** | HHV 6 | Roseola infantum, otitis media, encephalitis |
+| **Human herpes virus 7** | HHV 7 | Roseola infantum |
+| **Human herpes virus 8** | HHV 8 | Infectious mononucleosis, febrile exanthema, **Kaposi's sarcoma** |
+| **Simian herpes virus B** | None | Mucocutaneous lesions, encephalitis |
+
+
+#### 5. Viral Infections in This Chapter
+
+### List *(TOM p737)*
+Herpes simplex; varicella zoster (chickenpox, herpes zoster, postherpetic neuralgia, James Ramsay Hunt syndrome); mumps; measles; rubella; coxsackievirus (herpangina, hand, foot and mouth disease, acute lymphonodular pharyngitis); cytomegalovirus; foot and mouth disease; condyloma acuminatum; verruca vulgaris; molluscum contagiosum; Epstein-Barr virus and infectious mononucleosis; smallpox; chikungunya.
+
+**Mumps** is described in the book's Chapter 23, Salivary Gland Disorders *(TOM p746)*, and is in that module here.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Measles and mumps share one family; rubella does not** *(TOM p737)*.
+* **The lipid envelope is why soap destroys varicella zoster virus** *(TOM p743)*.
+* **Coxsackie is listed under picornavirus** *(TOM p737)*, though the text later calls it a retrovirus *(TOM p747)*.
+
+**Must-draw:** A herpes virion with DNA core, icosahedral nucleocapsid, tegument and spiked lipid envelope, beside the numbered list HHV 1 to 8. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### RNA versus DNA Viruses of Dental Interest (TOM p737-738)
+
+| Feature | RNA | DNA |
+| --- | --- | --- |
+| Families | Paramyxo, picorna, toga, retro | Herpes, pox, papova, adeno |
+| Diseases | Measles, mumps, rubella, herpangina | Herpes, zoster, mononucleosis, warts, molluscum |
+
+
+##### Herpes Simplex 1 versus 2 (TOM p737-738)
+
+| Feature | HSV-1 | HSV-2 |
+| --- | --- | --- |
+| Number | HHV 1 | HHV 2 |
+| Usual site | Mouth and lips | Below the waist, genital |
+| Look | Similar | Similar |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A herpes virion with DNA core, icosahedral nucleocapsid, tegument and spiked lipid envelope, beside the numbered list HHV 1 to 8.
+
+
+### High-Yield Viva Voce Pearls
+- Define virus. (Answer: A submicroscopic entity that reproduces within specific living cells [TOM p737].)
+- What nucleic acid does a virus contain? (Answer: Either RNA or DNA [TOM p737].)
+- Name two paramyxoviruses. (Answer: Measles and mumps [TOM p737].)
+- To which family does rubella belong? (Answer: Togavirus [TOM p737].)
+- To which family do coxsackieviruses belong in the classification? (Answer: Picornavirus [TOM p737].)
+- Which family includes smallpox and molluscum contagiosum? (Answer: Pox virus [TOM p738].)
+- Which family causes human warts? (Answer: Papovavirus [TOM p738].)
+- Shape of the herpes nucleocapsid? (Answer: Icosahedral [TOM p738].)
+- What lies between nucleocapsid and envelope? (Answer: The tegument [TOM p738].)
+- Where does the envelope come from? (Answer: Host cell membranes [TOM p738].)
+- What is HHV 3? (Answer: Varicella zoster virus [TOM p737].)
+- What is HHV 4? (Answer: Epstein-Barr virus [TOM p737].)
+- What is HHV 5? (Answer: Cytomegalovirus [TOM p737].)
+- Which herpes virus is linked to Kaposi's sarcoma? (Answer: HHV 8 [TOM p738].)
+- Which herpes viruses cause roseola infantum? (Answer: HHV 6 and HHV 7 [TOM p738].)
+- Which herpes virus causes hairy leukoplakia? (Answer: Epstein-Barr virus [TOM p737].)
+
+
+---
+
+<a id='om_m28_hsv_general'></a>
+## Herpes Simplex: Etiopathogenesis and Extraoral Forms
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Saliva and body fluids spread HSV in early childhood; latency follows (TOM p738).
+- Binds by heparan sulfate; HSV-1 mouth, HSV-2 below the waist (TOM p738).
+- Latent in the trigeminal ganglion; also latent in lip epithelium (TOM p738).
+- Extraoral forms: genital, whitlow, eczema herpeticum, gladiatorum, eye, brain, newborn (TOM p738).
+- Dentists get whitlow from lesions or saliva of symptomless patients (TOM p738).
+
+> [!TIP]
+> **Clinical Pearl:** A dentist with a painful vesicular finger has herpetic whitlow. Gloves protect because the patient's saliva may be infectious without lesions (TOM p738-739).
+
+> [!NOTE]
+> **Layman's Intuition — Guest in the Basement:**
+> The guest came once and never left. It sleeps in the basement, the ganglion, and climbs up the same stairs when the house is tired.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss the etiopathogenesis and clinical forms of herpes simplex infection.
+* **Short Notes (5 Marks each):** (a) Latency and reactivation of HSV; (b) Herpetic whitlow; (c) Herpetic eczema.
+* **Brief Answers (2 Marks each):** (1) Scrumpox; (2) HSV-1 versus HSV-2; (3) Herpes of the newborn; (4) Herpetic meningoencephalitis.
+
+### Say It Word for Word
+* **Herpetic whitlow:** "This is infection of finger by herpes virus and the dentist may experience primary lesions of fingers on contact with lesions of the mouth or saliva of asymptomatic patients" *(TOM p738)*
+* **Herpetic eczema (Kaposi varicelliform eruption):** "It is epidermal form of herpetic infections superimposed upon a pre-existing eczema and is characterized by diffused vesicular lesions of skin, typical umblicated vesicles and with high fever" *(TOM p738)*
+* **Herpes gladiatorum or scrumpox:** "Infection of skin spreads through the sport of wrestling" *(TOM p738)*
+
+
+#### 2. Transmission and Classification
+
+### Spread *(TOM p738)*
+* Common vesicular and ulcerative lesions of mucosa and skin.
+* Through **saliva or body fluids**, usually in early childhood. The **preschool** period is prone because salivary and nasal secretions are exchanged often.
+* Shows **latency**, with reactivation in immunosuppression.
+
+### Classification *(TOM p738)*
+1. **Primary herpetic gingivostomatitis:** no circulating antibodies.
+2. **Secondary or recrudescent lesions:** circulating antibodies already present.
+
+
+#### 3. Etiopathogenesis
+
+### Steps *(TOM p738)*
+1. HSV meets a **seronegative** person, or one with a low titer of protective antibody.
+2. It binds to mucosa or abraded skin through **heparan sulfate** (printed "heparin sulfate"), attaches and enters.
+3. It is **neuroinvasive and neurotoxic**: infects the dorsal root and autonomic ganglia.
+4. It stays **latent in the trigeminal ganglion**. **Extraneuronal latency** in epithelium may explain recurrent lip lesions.
+5. On reactivation it travels to mucosa and skin and is **cytopathic to epithelial cells**.
+
+**HSV-1** causes most oral lesions, HSV-2 rarely. They look alike. HSV-2 is mostly below the waist.
+
+
+#### 4. Extraoral Forms
+
+### Clinical Forms *(TOM p738)*
+
+| Form | Features |
+| :--- | :--- |
+| **Herpetic genitalis** | HSV-II; cervix, vagina, vulva, penis; well-keratinized areas; very painful erosions, dysuria, nodes, fever |
+| **Genital herpes with HIV** | More severe; virus released for as long as **30 days**; antibodies **4 to 6 weeks** after primary infection |
+| **Meningoencephalitis** | Sudden fever, raised intracranial pressure, paralysis, convulsions, even death |
+| **Conjunctivitis** | Swollen palpebral conjunctiva, keratitis, corneal ulcers; recurrent scars may **blind** |
+| **Herpetic eczema** | On pre-existing eczema; diffuse **umbilicated** vesicles, high fever |
+| **Disseminated, newborn** | From the birth canal in maternal vulvovaginitis; with few exceptions they die on the **9th or 12th day** |
+| **Herpetic whitlow** | Finger; occupational risk for the dentist |
+| **Herpes gladiatorum, scrumpox** | Skin, through wrestling |
+
+
+#### 5. Link With Other Diseases
+
+### Associations *(TOM p741)*
+* **Erythema multiforme major:** HSV is an important cause.
+* **Bell's palsy:** HSV found in the endoneural fluid in **77 percent**; better results with antiviral therapy support its role.
+* **Complications:** extragenital lesions, CNS complications, vaginal fungal superinfection.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Primary: no antibodies. Recurrent: antibodies present** *(TOM p738)*.
+* **Trigeminal ganglion is the hiding place** *(TOM p738)*.
+
+**Must-draw:** The path of HSV: entry at the lip, travel along the nerve to the trigeminal ganglion, latency, and return to the lip on reactivation. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Primary versus Recurrent Oral HSV Infection (TOM p738-741)
+
+| Feature | Primary | Recurrent |
+| --- | --- | --- |
+| Antibodies | Absent | Present |
+| Age | Children, young adults | Later |
+| Extent | Widespread, whole gingiva | Small cluster, same site |
+| General illness | Fever, malaise | Mild prodrome |
+| Healing | 1 to 2 weeks | 6 to 10 days |
+
+
+##### Herpetic Whitlow versus Herpes Gladiatorum (TOM p738)
+
+| Feature | Whitlow | Gladiatorum |
+| --- | --- | --- |
+| Site | Finger | Skin of the body |
+| Source | Mouth lesions or saliva | Wrestling contact |
+| Who | Dentist | Wrestler |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** The path of HSV: entry at the lip, travel along the nerve to the trigeminal ganglion, latency, and return to the lip on reactivation.
+
+
+### High-Yield Viva Voce Pearls
+- How is HSV transmitted? (Answer: Through saliva or body fluids [TOM p738].)
+- Which cell surface molecule does HSV bind? (Answer: Heparan sulfate [TOM p738].)
+- Where does oral HSV remain latent? (Answer: In the trigeminal ganglion [TOM p738].)
+- What is extraneuronal latency? (Answer: Latency in the epithelium, which may cause recurrent lip lesions [TOM p738].)
+- Which HSV type causes most oral lesions? (Answer: HSV-1 [TOM p738].)
+- Where does HSV-2 usually occur? (Answer: Below the waist, in the genital region [TOM p738].)
+- What is herpetic whitlow? (Answer: HSV infection of the finger [TOM p738].)
+- How does a dentist catch whitlow? (Answer: Contact with mouth lesions or saliva of asymptomatic patients [TOM p738].)
+- What is Kaposi varicelliform eruption? (Answer: Herpes infection on pre-existing eczema [TOM p738].)
+- What is scrumpox? (Answer: Herpes gladiatorum, spread by wrestling [TOM p738].)
+- How does the newborn acquire disseminated herpes? (Answer: From the birth canal of a mother with herpetic vulvovaginitis [TOM p738].)
+- Outcome in the newborn? (Answer: With few exceptions, death on the ninth or twelfth day [TOM p738].)
+- Danger of herpetic conjunctivitis? (Answer: Corneal scarring and blindness [TOM p738].)
+- Which skin disease is often triggered by HSV? (Answer: Erythema multiforme major [TOM p741].)
+- How often is HSV found in Bell's palsy? (Answer: In 77 percent, in the endoneural fluid [TOM p741].)
+
+
+---
+
+<a id='om_m28_primary_herpetic'></a>
+## Primary Herpetic Gingivostomatitis
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Children and young adults; incubation 5 to 7 days; most primary infections are subclinical (TOM p738).
+- Prodrome 1 to 2 days: fever, headache, malaise, nausea, cervical nodes (TOM p738).
+- Thin walled vesicles, then 1 to 5 mm shallow ulcers that coalesce (TOM p739).
+- Generalized acute marginal gingivitis is the typical sign (TOM p739).
+- Heals in a week to 14 days without scars (TOM p739).
+
+> [!TIP]
+> **Clinical Pearl:** Clusters of tiny ulcers with a swollen red margin around every tooth and a fever: primary herpes, not aphthae (TOM p739, p741).
+
+> [!NOTE]
+> **Layman's Intuition — First Storm:**
+> The first storm hits an unprepared town, so every street floods. Later storms wet one corner only.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the clinical features, differential diagnosis and management of primary herpetic gingivostomatitis.
+* **Short Notes (5 Marks each):** (a) Acute herpetic gingivostomatitis; (b) Acute marginal gingivitis in herpes.
+* **Brief Answers (2 Marks each):** (1) Incubation period; (2) Lipschutz bodies; (3) Size of herpetic ulcers.
+
+
+#### 2. Onset
+
+### Who and When *(TOM p738)*
+* Also called **acute herpetic gingivostomatitis**. The summary box adds the names herpes labialis, **fever blister and cold sore** *(TOM p742)*.
+* Most primary infections are **subclinical**.
+* **Age:** children and young adults. **Incubation:** 5 to 7 days.
+* **Prodrome,** 1 to 2 days before the lesions: fever, headache, malaise, nausea, vomiting, irritability, pain on swallowing, **cervical lymphadenopathy**. The mouth becomes painful within a few days.
+
+
+#### 3. Oral Lesions
+
+### Site and Course *(TOM p739)*
+* **Site:** hard palate, attached gingiva, dorsum of tongue, buccal mucosa, lips; may be on skin.
+1. **Vesicles:** multiple, small, **thin walled**, on an inflamed base.
+2. **Rupture** quickly to small, shallow, oval, discrete ulcers.
+3. **Base** covered with **grayish white or yellow plaque**.
+4. Ulcers **1 to 5 mm**; they coalesce into larger ulcers with **scalloped borders** and erythema.
+5. **Severe cases:** hemorrhagic lips matted with serosanguineous, fibrin-like exudate; painful to part them.
+* **Acute marginal gingivitis:** generalized, **typical**. The entire gingiva is swollen, with ulcers.
+* **Pharyngitis** makes swallowing difficult.
+* **Nodes:** cervical and submandibular *(TOM p742)*.
+* **Healing:** starts in a week to 14 days. **No scar.**
+
+
+#### 4. Diagnosis in Brief
+
+### Clues *(TOM p741-742)*
+* Prodrome, then vesicles, acute marginal gingivitis, and **no history of recurrent herpes**.
+* Cytology: **multinucleated giant cells**, intranuclear inclusions (**Lipschutz bodies**), **ballooning degeneration**.
+* The full list of tests and look-alikes is in the topic on diagnosis and management.
+
+
+#### 5. Management
+
+### Outline *(TOM p742)*
+* **Pain:** 2 percent lidocaine, 0.1 percent dyclonine, 0.5 percent benzocaine; diphenhydramine 5 mg with an equal amount of milk of magnesia; analgesics.
+* **Secondary infection:** 0.2 percent chlorhexidine; tetracycline mouthwash; elixir of diphenhydramine.
+* **Support:** fluids and electrolytes, antipyretics, oral hygiene. Avoid spicy and hard food, and tooth brushing in the acute stage.
+* **Antiviral:** acyclovir suspension **15 mg/kg**, or tablets **200 mg five times daily for 5 days**, begun **within the first 3 days**.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Keratinized and non-keratinized mucosa are both hit in the primary attack** *(TOM p739)*.
+* **Gingivitis separates it from herpangina and aphthae** *(TOM p741)*.
+
+**Must-draw:** A mouth with swollen red marginal gingiva round every tooth, clusters of small ulcers on palate and tongue, and a strip showing vesicle, rupture and coalescence. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Primary Herpes versus Aphthous Ulcers (TOM p739, p741)
+
+| Feature | Primary herpes | Recurrent aphthae |
+| --- | --- | --- |
+| Fever | Present | No systemic symptoms |
+| Number | Many, clustered | Few |
+| Gingiva | Swollen, ulcerated | Not described |
+| Age | Children | More often adults |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A mouth with swollen red marginal gingiva round every tooth, clusters of small ulcers on palate and tongue, and a strip showing vesicle, rupture and coalescence.
+
+
+### High-Yield Viva Voce Pearls
+- Another name for primary herpetic gingivostomatitis? (Answer: Acute herpetic gingivostomatitis [TOM p738].)
+- Are most primary infections clinical? (Answer: No, most are subclinical [TOM p738].)
+- Incubation period? (Answer: 5 to 7 days [TOM p738].)
+- How long is the prodrome? (Answer: 1 to 2 days before the local lesion [TOM p738].)
+- Common sites? (Answer: Hard palate, attached gingiva, dorsum of tongue, buccal mucosa and lips [TOM p739].)
+- Nature of the vesicles? (Answer: Multiple, small and thin walled on an inflamed base [TOM p739].)
+- Size of the ulcers? (Answer: 1 to 5 mm [TOM p739].)
+- Border of coalesced ulcers? (Answer: Scalloped [TOM p739].)
+- What covers the ulcer base? (Answer: Grayish white or yellow plaque [TOM p739].)
+- Typical gingival feature? (Answer: Generalized acute marginal gingivitis [TOM p739].)
+- Healing time? (Answer: A week to 14 days, without scar [TOM p739].)
+- Three cytologic features? (Answer: Lipschutz bodies, multinucleated giant cells and ballooning degeneration [TOM p742].)
+- Acyclovir tablets for primary herpes? (Answer: 200 mg five times daily for 5 days [TOM p742].)
+- When must acyclovir start? (Answer: Within the first 3 days of onset [TOM p742].)
+
+
+---
+
+<a id='om_m28_recurrent_herpes'></a>
+## Recurrent Herpes: Labialis, Intraoral and in the Immunocompromised
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Reactivated latent virus; 40 percent of those with antibodies may develop it (TOM p739).
+- Asymptomatic salivary shedding in 8 to 10 percent (TOM p739).
+- Labialis: tingling, vesicles at the vermilion, brownish crust, healing in 6 to 10 days (TOM p739-741).
+- Intraoral: keratinized mucosa, 1 to 2 mm, same site each time (TOM p740-741).
+- Immunocompromised: any site, large, chronic, raised border with satellite ulcers (TOM p741).
+
+> [!TIP]
+> **Clinical Pearl:** Small clustered ulcers on the hard palate or attached gingiva are herpes; aphthae are fewer and without general illness. In a transplant patient expect the rules to break (TOM p740-741).
+
+> [!NOTE]
+> **Layman's Intuition — Same Leak, Same Corner:**
+> One weak pipe leaks at one spot whenever pressure rises. When the whole system is weak, the leak can be anywhere and will not stop.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe recurrent herpes simplex infection and its management.
+* **Short Notes (5 Marks each):** (a) Herpes labialis; (b) Recurrent intraoral herpes; (c) HSV in immunocompromised patients.
+* **Brief Answers (2 Marks each):** (1) Trigger factors; (2) Prodrome of herpes labialis; (3) Asymptomatic shedding.
+
+
+#### 2. Reactivation
+
+### Cause *(TOM p739)*
+* **Reactivation of latent virus;** rarely reinfection of a seropositive person.
+* **40 percent** of individuals with antibodies may develop secondary herpes.
+* **8 to 10 percent** shed HSV in saliva without symptoms, so dental treatment may transmit it.
+
+### Triggers *(TOM p739)*
+Fever, upper respiratory infection, **sunlight**, trauma including **dental procedures**, surgery on the trigeminal ganglion, immunosuppression, low serum IgA, decreased cell-mediated immunity, decreased antibody-dependent cellular toxicity and interleukin-2 (prostaglandin release), emotional upset, menstruation, pregnancy, allergy.
+
+
+#### 3. Herpes Labialis
+
+### Features *(TOM p739-741)*
+* **Frequency:** nearly every month in some, once a year or less in others. Falls **with age**.
+* **Prodrome:** tingling, burning, tautness, swelling or soreness, then vesicles with edema. Lesions from **extraneural** latent virus usually come **without a prodrome** and do not respond to topical therapy.
+* **Site:** vermilion of the lip and the skin around it.
+* **Look:** clusters of gray or white vesicles that rupture early, leaving small red ulcers, sometimes with a slight halo, covered by a **brownish crust**.
+* **Size:** 1 to 3 mm up to 1 to 2 cm; rarely disfiguring.
+* **Healing:** 6 to 10 days, no scar.
+
+
+#### 4. Recurrent Intraoral Herpes
+
+### Features *(TOM p740-741)*
+* **Keratinized mucosa:** hard palate, gingiva, dorsum of tongue, in the immunocompetent.
+* Appears a few hours after the prodrome.
+* Fragile, short-lived vesicles; ulcers **1 to 2 mm** that may coalesce.
+* **At or near the same site** each time.
+
+
+#### 5. In the Immunocompromised
+
+### Features *(TOM p741)*
+* Chemotherapy, organ transplantation, AIDS.
+* **70 percent** reactivation in hematopoietic stem cell transplant patients who have antibodies.
+* More painful; prone to bacterial and fungal infection.
+* **Any oral site;** atypical, several centimeters, chronic or destructive.
+* Slightly depressed with **raised borders**. **1 to 2 mm vesicles or satellite ulcers at the edge** help the diagnosis.
+
+
+#### 6. Management
+
+### Topical *(TOM p742)*
+**5 percent acyclovir, 3 percent penciclovir or 10 percent docosanol, 4 to 6 times a day**, at the first prodrome or sign.
+
+### Prevention *(TOM p742)*
+* **Sunscreen** at least half an hour before exposure; reduce triggers.
+* **Acyclovir 400 mg twice daily for 4 months**, or **valacyclovir 500 mg to 1 g once daily for 4 months**: fewer and later relapses.
+* **Immunocompromised:** acyclovir 800 mg a day as prophylaxis, with close monitoring.
+
+### Systemic *(TOM p742)*
+Acyclovir, valacyclovir or famciclovir for **5 to 10 days** in symptomatic patients. **Foscarnet** for acyclovir-resistant HSV. In primary herpes labialis, acyclovir may reduce pain and healing time.
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **Tingle, vesicle, crust, heal** *(TOM p739-741)*.
+* **Intact immunity: keratinized mucosa only. Poor immunity: anywhere** *(TOM p740-741)*.
+
+**Must-draw:** Four lips in a row: tingling, vesicle cluster, ulcer, brown crust with days; below, a palate with a small cluster of ulcers near the first molar. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Herpes Labialis versus Recurrent Intraoral Herpes (TOM p739-741)
+
+| Feature | Labialis | Intraoral |
+| --- | --- | --- |
+| Site | Vermilion and nearby skin | Hard palate, gingiva, dorsum of tongue |
+| Cover | Brownish crust | Shallow ulcer, no crust |
+| Size | 1 to 3 mm up to 1 to 2 cm | 1 to 2 mm, may coalesce |
+
+
+##### HSV: Normal versus Compromised Immunity (TOM p740-741)
+
+| Feature | Immunocompetent | Immunocompromised |
+| --- | --- | --- |
+| Site | Keratinized mucosa | Any site |
+| Size | Small | Several centimeters |
+| Course | 6 to 10 days | Chronic, destructive |
+| Clue | Cluster, same place | Satellite ulcers at the edge |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four lips in a row: tingling, vesicle cluster, ulcer, brown crust with days; below, a palate with a small cluster of ulcers near the first molar.
+
+
+### High-Yield Viva Voce Pearls
+- What causes recurrent herpes? (Answer: Reactivation of latent virus [TOM p739].)
+- How many seropositive people develop it? (Answer: About 40 percent [TOM p739].)
+- How many shed virus silently in saliva? (Answer: 8 to 10 percent [TOM p739].)
+- Name four triggers. (Answer: Sunlight, fever, trauma and menstruation [TOM p739].)
+- Prodrome of herpes labialis? (Answer: Tingling, burning and a feeling of tautness [TOM p739].)
+- Effect of age on recurrence? (Answer: The rate declines [TOM p739].)
+- Site of recurrent intraoral herpes? (Answer: Keratinized mucosa of hard palate, gingiva and dorsum of tongue [TOM p740].)
+- Healing time of labialis? (Answer: 6 to 10 days without scar [TOM p741].)
+- Color of the crust? (Answer: Brownish [TOM p741].)
+- Reactivation rate after stem cell transplant? (Answer: 70 percent [TOM p741].)
+- Diagnostic clue in the immunocompromised? (Answer: 1 to 2 mm vesicles or satellite ulcers at the edge [TOM p741].)
+- Three topical agents for labialis? (Answer: 5 percent acyclovir, 3 percent penciclovir and 10 percent docosanol [TOM p742].)
+- Preventive dose of acyclovir? (Answer: 400 mg twice daily for 4 months [TOM p742].)
+- When is sunscreen applied? (Answer: At least half an hour before exposure [TOM p742].)
+- Drug for acyclovir-resistant HSV? (Answer: Foscarnet [TOM p742].)
+
+
+---
+
+<a id='om_m28_hsv_diagnosis'></a>
+## Herpes Simplex: Differential Diagnosis, Laboratory Diagnosis and Management
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Eight look-alikes, separated by site, cluster, gingiva and skin (TOM p741).
+- Tissue culture is the most positive method, slow and expensive (TOM p741).
+- Smear of the ulcer base: Wright Giemsa or Papanicolaou; giant cells and intranuclear inclusions (TOM p741).
+- Antibodies appear in a week and peak in 3 weeks (TOM p741).
+- Acyclovir within 3 days; foscarnet if resistant (TOM p742).
+
+> [!TIP]
+> **Clinical Pearl:** Scrape the base of a fresh lesion, not the crust. The smear gives giant cells in the clinic long before the culture returns (TOM p741).
+
+> [!NOTE]
+> **Layman's Intuition — Fingerprint and Footprint:**
+> Culture is the fingerprint: certain but slow. The smear is the footprint: quick and usually enough.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Give the differential diagnosis, laboratory diagnosis and management of herpes simplex infection.
+* **Short Notes (5 Marks each):** (a) Differential diagnosis of herpetic gingivostomatitis; (b) Laboratory diagnosis of HSV; (c) Antiviral drugs in herpes simplex.
+* **Brief Answers (2 Marks each):** (1) Cytology of herpes; (2) Tissue culture of HSV; (3) Drugs for pain relief.
+
+
+#### 2. Differential Diagnosis
+
+### Look-alikes *(TOM p741)*
+
+| Condition | What separates it |
+| :--- | :--- |
+| **Hand, foot and mouth disease** | Not clustered; gingiva spared; feet and hands; coxsackievirus on culture |
+| **Herpangina** | Soft palate, fauces, oropharynx; late summer and early monsoon; milder, smaller; no gingivitis |
+| **Recurrent aphthous ulcer** | No systemic symptoms; fewer; more often adults |
+| **Herpes zoster** | Segmental, along a nerve |
+| **Erythema multiforme** | Young adults; gingivitis not severe, anterior mouth; **target** skin lesions |
+| **Bullous lichen planus** | Chronic, painful; large blister on tongue and cheek |
+| **Benign mucosal pemphigoid** | No prodrome; erythema, swelling, chronic blisters, crusts |
+| **Allergic stomatitis** | Sudden, with a proven allergen |
+
+
+#### 3. Diagnosis
+
+### Tests *(TOM p741)*
+* **History:** past herpes labialis; close contact with a patient.
+* **Clinical:** prodrome, vesicles, marginal gingivitis.
+* **Virus isolation and neutralization in tissue culture:** the **most positive** method. **Rabbit kidney and human amnion** are sensitive. Highly sensitive and specific, but expensive, and takes several days.
+* **Cytology:** scraping from the **base**; **Wright Giemsa** and **Papanicolaou** stains; intranuclear inclusions and multinucleated giant cells.
+* **Antibody titer:** appears in **a week**, peaks in **3 weeks**.
+* **Direct fluorescent antigen detection:** more accurate than routine cytology.
+
+
+#### 4. Management: Symptomatic and Supportive
+
+### Pain *(TOM p742)*
+2 percent lidocaine, 0.1 percent dyclonine hydrochloride (printed "diclonine"), 0.5 percent benzocaine; diphenhydramine 5 mg with an equal amount of milk of magnesia; systemic analgesics.
+
+### Secondary Infection *(TOM p742)*
+0.2 percent chlorhexidine gluconate, tetracycline mouthwash, elixir of diphenhydramine.
+
+### Support *(TOM p742)*
+Fluids and electrolytes, antipyretics, oral hygiene. No spicy or hard food; no brushing in the acute stage.
+
+
+#### 5. Management: Antiviral Table
+
+### Doses *(TOM p742)*
+
+| Use | Drug and dose |
+| :--- | :--- |
+| **Primary gingivostomatitis** | Acyclovir suspension 15 mg/kg, or 200 mg five times daily for 5 days, in the first 3 days |
+| **Alternative** | Valacyclovir 500 mg or famciclovir 250 mg twice a day for 5 days |
+| **Herpes labialis, topical** | 5 percent acyclovir, 3 percent penciclovir, 10 percent docosanol, 4 to 6 times a day |
+| **Prevention of relapse** | Acyclovir 400 mg twice daily, or valacyclovir 500 mg to 1 g once daily, for 4 months |
+| **Immunocompromised, prophylaxis** | Acyclovir 800 mg a day |
+| **Resistant HSV** | Foscarnet |
+
+Vaccines were under development when the book was written.
+
+
+#### 6. Dental Considerations
+
+### Chairside *(TOM p738-739, p742)*
+* Saliva may be infectious without a lesion (8 to 10 percent): use gloves for every patient (glove advice is an extra, not in the source).
+* A dental procedure may itself trigger an attack; stress and sunlight too.
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **Culture is sure, cytology is quick, fluorescence is better than cytology** *(TOM p741)*.
+* **A target lesion on the skin means erythema multiforme** *(TOM p741)*.
+
+**Must-draw:** A multinucleated giant cell with ground glass nuclei and inclusions next to a flow chart: cluster and gingivitis lead to herpes, soft palate to herpangina, hands and feet to HFMD, one side to zoster. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Herpes Simplex, Herpangina and Hand, Foot and Mouth Disease (TOM p739-749)
+
+| Feature | Herpes simplex | Herpangina | Hand, foot and mouth |
+| --- | --- | --- | --- |
+| Virus | HSV-1 | Coxsackie A4 mostly | Coxsackie A16 and others |
+| Site | Anterior mouth, gingiva | Soft palate, fauces | Palate, tongue, cheek |
+| Gingivitis | Typical | Absent | Absent |
+| Skin | Lips | None | Hands and feet |
+
+
+##### Culture versus Cytology (TOM p741)
+
+| Feature | Culture | Cytology |
+| --- | --- | --- |
+| Value | Most positive method | Quick support |
+| Time | Several days | Short |
+| Shows | Virus itself | Giant cells, intranuclear inclusions |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A multinucleated giant cell with ground glass nuclei and inclusions next to a flow chart: cluster and gingivitis lead to herpes, soft palate to herpangina, hands and feet to HFMD, one side to zoster.
+
+
+### High-Yield Viva Voce Pearls
+- Most positive method of identifying HSV? (Answer: Isolation and neutralization in tissue culture [TOM p741].)
+- Which tissues are sensitive to HSV? (Answer: Rabbit kidney and human amnion [TOM p741].)
+- Disadvantage of culture? (Answer: Expensive and takes several days [TOM p741].)
+- Which stains are used on the smear? (Answer: Wright Giemsa and Papanicolaou [TOM p741].)
+- Cytologic findings? (Answer: Intranuclear inclusions and multinucleated giant cells [TOM p741].)
+- When do antibodies to HSV peak? (Answer: In 3 weeks [TOM p741].)
+- How is HFMD separated from herpes? (Answer: Lesions are not clustered, gingiva is spared, and hands and feet are involved [TOM p741].)
+- How is zoster separated? (Answer: Segmental distribution along a nerve [TOM p741].)
+- How is erythema multiforme separated? (Answer: Target skin lesions and mild anterior gingivitis [TOM p741].)
+- How is pemphigoid separated? (Answer: No prodrome, and chronic blisters [TOM p741].)
+- Topical anesthetics used? (Answer: 2 percent lidocaine, 0.1 percent dyclonine and 0.5 percent benzocaine [TOM p742].)
+- Strength of chlorhexidine advised? (Answer: 0.2 percent [TOM p742].)
+- Alternative to acyclovir and dose? (Answer: Valacyclovir 500 mg or famciclovir 250 mg twice a day for 5 days [TOM p742].)
+- What is avoided in the acute stage? (Answer: Spicy and hard food, and tooth brushing [TOM p742].)
+
+
+---
+
+<a id='om_m28_chickenpox'></a>
+## Chickenpox (Primary Varicella Zoster Infection)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- HHV 3, inhaled droplets; incubation 2 weeks; winter and spring (TOM p742).
+- Trunk first, then face and extremities (TOM p742).
+- Dewdrop on rose petal; crops in different stages (TOM p742).
+- Oral vesicles rupture to small ulcers like aphthae (TOM p743).
+- No aspirin: Reye's syndrome. Acyclovir 800 mg five times a day for 5 days (TOM p743).
+
+> [!TIP]
+> **Clinical Pearl:** Lesions of different ages at the same time, starting on the trunk, mean chickenpox. Never relieve the fever with aspirin (TOM p742-743).
+
+> [!NOTE]
+> **Layman's Intuition — Popcorn in the Pan:**
+> Kernels pop in turns, so you see some closed, some open and some burnt at the same moment.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the pathogenesis, clinical features, oral manifestations and management of chickenpox.
+* **Short Notes (5 Marks each):** (a) Dewdrop on rose petal appearance; (b) Pathogenesis of varicella zoster infection; (c) Oral lesions of chickenpox.
+* **Brief Answers (2 Marks each):** (1) Meaning of zoster; (2) Complications of chickenpox; (3) Vaccine schedule; (4) Why aspirin is avoided.
+
+### Say It Word for Word
+* **Varicella zoster infection:** "Primary varicella (human herpes virus-3) zoster infection is known as varicella or chickenpox; secondary or reactivated infection is known as herpes zoster and shingles which is an acute inflammatory viral disease." *(TOM p742)*
+* **Dewdrop or rose petal:** "There is classic penetration of centrally located vesicle surrounded by zone of erythema. This is called as dewdrop or rose petal appearance." *(TOM p742)*
+
+
+#### 2. Pathogenesis
+
+### Steps *(TOM p742)*
+1. **Inhaled droplets;** highly contagious; rarely direct contact.
+2. **Two weeks'** incubation: virus multiplies in **macrophages**, with viremia to skin and other organs.
+3. Humoral and cell-mediated immunity respond. When viremia overcomes the defense, signs appear.
+4. Normal host recovers in **2 to 3 weeks**.
+5. Virus travels along sensory nerves to the **sensory ganglia** and stays latent.
+* The virus resembles HSV and kills epithelial cells. **Zoster** is Latin for belt.
+* **Reactivation:** immunocompromise, HIV (also on HAART), leukemia, cancer, trauma, tumor near the dorsal root ganglion, radiation.
+
+
+#### 3. Clinical Features
+
+### Skin *(TOM p742)*
+* **Who:** children, or the first two decades. **When:** winter and spring.
+* **Prodrome:** headache, nasopharyngitis, anorexia, low grade fever.
+* **Order:** itchy maculopapular rash, then vesicles. **Trunk first**, then face and extremities.
+* **Dewdrop on rose petal:** central vesicle in a zone of erythema.
+* **Successive crops,** so different stages are seen together.
+* **Healing:** superficial crust, desquamation, a week to ten days. Infected vesicles become pustules and may leave a **small pitted scar**.
+
+### Complications *(TOM p742)*
+Cerebellar ataxia, encephalitis, pneumonia, myocarditis, **Reye's syndrome**, sickle cell crisis, hemolytic anemia, hepatitis. **Neonatal chickenpox** from infection in pregnancy: congenital defects.
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p743)*
+* Oral mucosa, tongue, gingiva, palate and pharynx, occasionally.
+* Slightly raised vesicle with erythema, soon ruptures to a small eroded ulcer with **red margins**, **closely resembling aphthae**.
+
+
+#### 5. Diagnosis and Differential Diagnosis
+
+### Diagnosis *(TOM p743)*
+Clinical; confirmed by virus isolation.
+
+### Differential Diagnosis *(TOM p747, p749)*
+* **Smallpox:** high fever, **monoform** rash (all lesions at one stage).
+* **Measles:** Koplik's spots come before the rash.
+* **Hand, foot and mouth disease:** limited to hands, feet and mouth; chickenpox is polymorphous over the entire body.
+
+
+#### 6. Management
+
+### Treatment *(TOM p743)*
+* **Pain:** as for herpes simplex. **Aspirin is contraindicated** (Reye's syndrome).
+* **Itching:** warm baths with soap or baking soda, calamine lotion, systemic diphenhydramine. Soap destroys the **lipid envelope**.
+* **Acyclovir 800 mg five times a day for 5 days;** or valacyclovir 1000 mg three times a day or famciclovir 500 mg three times a day for 7 days.
+* **Varicella zoster immune globulin** in the immunocompromised.
+* Local antiseptic at the first sign of infection; antibiotics if it advances.
+
+### Prevention *(TOM p743)*
+Live attenuated vaccine at **12 and 18 months**, usually combined with **MMR**.
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **Trunk first: chickenpox. Face first: measles** *(TOM p742, p746)*.
+* **Polymorphous crops** *(TOM p742, p749)*.
+
+**Must-draw:** A trunk with vesicles, papules and crusts together, and an enlarged dewdrop vesicle on a pink petal of erythema. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Chickenpox versus Herpes Zoster (TOM p742-744)
+
+| Feature | Chickenpox | Herpes zoster |
+| --- | --- | --- |
+| Infection | Primary | Reactivated |
+| Age | Children | Adults |
+| Spread | Trunk to whole body, both sides | One dermatome, one side |
+| Main symptom | Itching | Severe pain |
+| Scar | Rare | Usual |
+
+
+##### Chickenpox versus Smallpox (TOM p742, p747, p752)
+
+| Feature | Chickenpox | Smallpox |
+| --- | --- | --- |
+| Rash | Different stages together | Monoform |
+| Illness | Low grade fever | High fever, extremely ill |
+| Status | Common | Eradicated 1979 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A trunk with vesicles, papules and crusts together, and an enlarged dewdrop vesicle on a pink petal of erythema.
+
+
+### High-Yield Viva Voce Pearls
+- Virus of chickenpox? (Answer: Varicella zoster virus, HHV 3 [TOM p742].)
+- What does zoster mean? (Answer: Belt, in Latin [TOM p742].)
+- Main route of spread? (Answer: Inhalation of contaminated droplets [TOM p742].)
+- Incubation period? (Answer: 2 weeks [TOM p742].)
+- In which cells does the virus multiply first? (Answer: Macrophages [TOM p742].)
+- Where does the rash begin? (Answer: On the trunk [TOM p742].)
+- What is dewdrop on rose petal? (Answer: A central vesicle surrounded by a zone of erythema [TOM p742].)
+- Why are different stages seen together? (Answer: Lesions come in successive crops [TOM p742].)
+- What does the oral ulcer resemble? (Answer: An aphthous ulcer [TOM p743].)
+- Why is aspirin contraindicated? (Answer: It can lead to Reye's syndrome [TOM p743].)
+- Dose of acyclovir? (Answer: 800 mg five times a day for 5 days [TOM p743].)
+- Why does soap help? (Answer: It destroys the lipid envelope of the virus [TOM p743].)
+- Vaccine schedule? (Answer: Live attenuated, at 12 and 18 months [TOM p743].)
+- Who receives varicella zoster immune globulin? (Answer: Immunocompromised patients [TOM p743].)
+- Two neurological complications? (Answer: Cerebellar ataxia and encephalitis [TOM p742].)
+
+
+---
+
+<a id='om_m28_herpes_zoster'></a>
+## Herpes Zoster (Shingles)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Reactivated varicella zoster virus with dorsal root ganglionitis (TOM p743).
+- Prodrome 2 to 4 days of shooting, burning pain, then unilateral clusters in one dermatome (TOM p743).
+- C3, T5, L1, L2 and the first division of the trigeminal nerve; oral lesions from V2 and V3 (TOM p743-744).
+- Hutchinson's sign: side of the nose. Zoster sine herpete: no rash (TOM p743).
+- Antivirals within 72 hours; non-vital teeth may follow years later (TOM p745).
+
+> [!TIP]
+> **Clinical Pearl:** Toothache with no dental cause and then vesicles that stop exactly at the midline: herpes zoster. Do not extract (TOM p743-745).
+
+> [!NOTE]
+> **Layman's Intuition — One Burning Wire:**
+> A single wire overheats. Everything along that wire burns, and the wire beside it stays cool.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the clinical features, oral manifestations, diagnosis and management of herpes zoster.
+* **Short Notes (5 Marks each):** (a) Trigeminal zoster; (b) Hutchinson's sign; (c) Zoster in the immunocompromised patient; (d) Herpes zoster versus recurrent herpes simplex.
+* **Brief Answers (2 Marks each):** (1) Zoster sine herpete; (2) The 72 hour rule; (3) Dental sequelae of zoster.
+
+### Say It Word for Word
+* **Herpes zoster:** "It is an acute viral infection of extremely painful and incapacitating nature, characterized by inflammation of dorsal root ganglion, associated with vesicular eruptions of skin and mucous membrane of the area supplied by the affected sensory nerve." *(TOM p743)*
+* **Zoster sine eruptione or zoster sine herpete:** "It is zoster infection without appearance of dermatomal lesion" *(TOM p743)*
+* **Hutchinson's sign:** "It is cutaneous zoster infection of the side of the nose" *(TOM p743)*
+
+
+#### 2. Clinical Features
+
+### General *(TOM p743)*
+* Also **shingles** or **zona**. Adults; no sex predilection.
+* **Prodrome, 2 to 4 days:** shooting and burning pain, paresthesia and tenderness along the nerve. **Active ganglionitis** with neuronal necrosis causes the pain.
+* **Lesion:** unilateral vesicles in clusters on an erythematous base, along **one dermatome** ("zosteriform" pattern).
+* **Healing:** scab in 1 week; heals in **2 to 4 weeks**, usually with **scarring and hypopigmentation**.
+* **Nerves:** C3, T5, L1, L2 and the **first division of the trigeminal nerve**: corneal scars, scalp lesions, blindness. A motor nerve may be affected.
+* **Hutchinson's sign:** side of the nose (the summary box says tip of the nose, *TOM p746*).
+* **Retinal necrosis:** serious, occasional.
+
+### Immunocompromised *(TOM p743)*
+Severe, atypical, may be **bilateral**, several dermatomes. Anterior horn cells may be involved: **paralysis**. Retinitis, pneumonitis, encephalitis.
+
+
+#### 3. Oral Manifestations
+
+### By Division *(TOM p743-744)*
+
+| Division | Area |
+| :--- | :--- |
+| **Second** | Midface, upper lip; palate on one side |
+| **Third** | Lower face, lower lip, mandibular gingiva, tongue |
+
+* Also buccal mucosa, uvula, pharynx and larynx.
+* **Pain, burning, tenderness** for several days, usually on **one side of the palate**; then intact vesicles that rupture to erosions or ulcers of **1 to 5 mm**.
+* **Healing:** 10 to 14 days *(TOM p745)*.
+
+### Teeth and Bone *(TOM p745)*
+* Zoster during tooth formation: **pulpal necrosis, internal root resorption, exfoliation**. Several **non-vital teeth** may be found, even years later.
+* **Osteonecrosis** of the jaw, especially in HIV positive patients.
+
+
+#### 4. Diagnosis
+
+### Tests *(TOM p745)*
+* **Clinical:** lesions along a nerve.
+* **Fluorescent antibody test** on a scraping. **PCR.** **Biopsy:** multinucleated giant cells. The virus is **difficult to culture**.
+
+### Table 28.1: Herpes Zoster and Recurrent Herpes Simplex *(TOM p746)*
+
+| Herpes zoster | Recurrent herpes simplex |
+| :--- | :--- |
+| Prodrome: fatigue, hyperesthesia, pain | Prodrome: tension, burning, itching |
+| Edema, erythema; papulovesicular and vesiculopustular lesions, erosions; **one dermatome, unilateral** | Vesiculoerosive lesions in crops and clusters, **not limited to a dermatome** |
+| **Severe** pain | Moderate pain |
+| Postherpetic neuralgia can occur | Fast healing without consequence |
+
+**Herpangina:** posterior mouth, seasonal epidemics *(TOM p745)*.
+
+
+#### 5. Management
+
+### Antivirals *(TOM p745-746)*
+* First line. Start **within 72 hours** of symptoms. They block replication and shorten viral shedding, crusting and scabbing.
+* **Delay** risks neuronal destruction and postherpetic neuralgia.
+* **After 72 hours** they are still advised in immunocompromised patients and **ophthalmic zoster**.
+
+| Drug | Dose |
+| :--- | :--- |
+| **Acyclovir** | 800 mg five times a day |
+| **Famciclovir** | 250 mg three times a day |
+| **Valacyclovir** | 1 gram three times a day |
+
+The summary box adds intralesional steroids and topical capsaicin.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **It never crosses the midline when immunity is normal** *(unilateral, TOM p743)*.
+* **Pain first, vesicles later** *(TOM p743-744)*.
+* **Side of the nose: watch the eye** (the eye link is an extra; the sign itself is *TOM p743*).
+
+**Must-draw:** A face divided into V1, V2 and V3 with vesicles on one side stopping at the midline, and a half palate with ulcers on the same side. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### V1, V2 and V3 Zoster (TOM p743-744)
+
+| Division | Area | Special risk |
+| --- | --- | --- |
+| First | Eye, scalp, side of the nose | Corneal scar, blindness |
+| Second | Midface, upper lip, palate | Oral ulcers on one side |
+| Third | Lower face, lower lip, gingiva, tongue | Non-vital mandibular teeth (division not stated in the book) |
+
+
+##### Zoster: Normal versus Compromised Immunity (TOM p743)
+
+| Feature | Normal | Compromised |
+| --- | --- | --- |
+| Side | One | May be both |
+| Dermatomes | One | Several |
+| Complications | Scar, neuralgia | Paralysis, retinitis, pneumonitis, encephalitis |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A face divided into V1, V2 and V3 with vesicles on one side stopping at the midline, and a half palate with ulcers on the same side.
+
+
+### High-Yield Viva Voce Pearls
+- Other names for herpes zoster? (Answer: Shingles and zona [TOM p743].)
+- What is inflamed in zoster? (Answer: The dorsal root ganglion [TOM p743].)
+- Length of the prodrome? (Answer: 2 to 4 days [TOM p743].)
+- Why is there shooting pain? (Answer: Active ganglionitis with neuronal necrosis [TOM p743].)
+- Which nerves are commonly affected? (Answer: C3, T5, L1, L2 and the first division of the trigeminal [TOM p743].)
+- What is Hutchinson's sign? (Answer: Cutaneous zoster on the side of the nose [TOM p743].)
+- What is zoster sine herpete? (Answer: Zoster without the dermatomal lesion [TOM p743].)
+- Which divisions give oral lesions? (Answer: Second and third [TOM p743].)
+- Healing on skin? (Answer: 2 to 4 weeks, usually with scar and hypopigmentation [TOM p743].)
+- Healing in the mouth? (Answer: 10 to 14 days [TOM p745].)
+- Effect on developing teeth? (Answer: Pulpal necrosis, internal resorption and exfoliation [TOM p745].)
+- Within what time should antivirals start? (Answer: 72 hours [TOM p745].)
+- Who still gets antivirals after 72 hours? (Answer: Immunocompromised patients and those with ophthalmic zoster [TOM p746].)
+- Dose of acyclovir? (Answer: 800 mg five times a day [TOM p746].)
+- Is the virus easy to culture? (Answer: No [TOM p745].)
+- How does pain differ from herpes simplex? (Answer: Severe in zoster, moderate in simplex [TOM p746].)
+
+
+---
+
+<a id='om_m28_postherpetic_neuralgia'></a>
+## Postherpetic Neuralgia and James Ramsay Hunt Syndrome
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Pain for more than 6 months after zoster; older women (TOM p746).
+- Peripheral demyelination and dorsal horn atrophy (TOM p746).
+- Vaccine after 60 years and early antivirals prevent it (TOM p746).
+- Lidocaine, capsaicin, tricyclics, gabapentin, pregabalin; then surgery (TOM p746).
+- Ramsay Hunt: geniculate ganglion, ear vesicles, facial paralysis (TOM p746).
+
+> [!TIP]
+> **Clinical Pearl:** Facial palsy with vesicles in the ear is not Bell's palsy. It is zoster of the geniculate ganglion (TOM p746).
+
+> [!NOTE]
+> **Layman's Intuition — Alarm After the Fire:**
+> The fire is out but the damaged alarm keeps ringing. You treat the alarm, because no fire is left.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p754, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Not usually set as a long essay.
+* **Short Notes (5 Marks each):** (a) Post-herpetic neuralgia (TB); (b) James Ramsay Hunt syndrome.
+* **Brief Answers (2 Marks each):** (1) Allodynia after zoster; (2) Drugs for postherpetic neuralgia; (3) Ganglion in Ramsay Hunt syndrome.
+
+### Say It Word for Word
+* **Postherpetic neuralgia:** "If pain occurs more than 6 months of duration is usually called as postherpetic neuralgia." *(TOM p746)*
+* **James Ramsay Hunt syndrome:** "It is zoster infection of geniculate ganglion with involvement of the external ear and oral mucosa." *(TOM p746)*
+
+
+#### 2. Postherpetic Neuralgia: Mechanism
+
+### Three Injuries *(TOM p746)*
+* **Peripheral:** demyelination, wallerian degeneration, sclerosis.
+* **Central:** atrophy of the **dorsal horn cells**.
+* **Infection:** low-grade persistent infection of the trigeminal ganglion.
+
+It is a complication of zoster. In the oral cavity it is uncommon.
+
+
+#### 3. Postherpetic Neuralgia: Clinical Features
+
+### Features *(TOM p746)*
+* Older age; **women more than men**.
+* Rash first, then pain for weeks to months; **over 6 months** gives the name.
+* Paresthesia, hyperesthesia, **allodynia**; sometimes sensory deficit.
+
+
+#### 4. Postherpetic Neuralgia: Management
+
+### Prevention *(TOM p746)*
+Live attenuated zoster vaccine after **60 years**; antiviral drugs early.
+
+### Treatment *(TOM p746)*
+1. **Topical:** lidocaine, capsaicin.
+2. **Tricyclic antidepressants:** amitriptyline, nortriptyline, doxepin, desipramine.
+3. **Gabapentin and pregabalin** when tricyclics are not tolerated (cardiovascular effects). Less pain at up to **eight weeks** than with placebo.
+4. **Steroid injection** in patients over 60 years.
+5. **Surgery** at the peripheral nerve or dorsal root when drugs fail; **sympathetic block** in some.
+
+
+#### 5. James Ramsay Hunt Syndrome
+
+### Features *(TOM p746)*
+* Zoster of the **geniculate ganglion**; external ear and oral mucosa.
+* **Facial paralysis;** pain of the external auditory meatus and pinna.
+* Vesicles in the mouth and oropharynx; **hoarseness, tinnitus, vertigo**.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Six months is the cut-off** *(TOM p746)*.
+* **Ear, face, mouth, balance: Ramsay Hunt** *(TOM p746)*.
+
+**Must-draw:** A ladder of treatment from topical to surgery, and an ear with vesicles joined to a drooping half face through the geniculate ganglion. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Ramsay Hunt Syndrome versus Bell's Palsy (TOM p741, p746)
+
+| Feature | Ramsay Hunt | Bell's palsy |
+| --- | --- | --- |
+| Virus | Varicella zoster | HSV in 77 percent |
+| Vesicles | Ear, mouth, oropharynx | None (extra) |
+| Extra signs | Tinnitus, vertigo, hoarseness | Facial palsy alone (extra) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A ladder of treatment from topical to surgery, and an ear with vesicles joined to a drooping half face through the geniculate ganglion.
+
+
+### High-Yield Viva Voce Pearls
+- When is pain after zoster called postherpetic neuralgia? (Answer: When it lasts more than 6 months [TOM p746].)
+- Who is affected more? (Answer: Older people, women more than men [TOM p746].)
+- Peripheral nerve change? (Answer: Demyelination, wallerian degeneration and sclerosis [TOM p746].)
+- Central change? (Answer: Atrophy of dorsal horn cells [TOM p746].)
+- How is it prevented? (Answer: Zoster vaccine after 60 years and early antiviral drugs [TOM p746].)
+- Two topical agents? (Answer: Lidocaine and capsaicin [TOM p746].)
+- Name two tricyclics used. (Answer: Amitriptyline and nortriptyline [TOM p746].)
+- Drugs when tricyclics are not tolerated? (Answer: Gabapentin and pregabalin [TOM p746].)
+- Is it common in the oral cavity? (Answer: No [TOM p746].)
+- Which ganglion is affected in Ramsay Hunt syndrome? (Answer: The geniculate ganglion [TOM p746].)
+- Two main signs of Ramsay Hunt syndrome? (Answer: Facial paralysis and pain of the ear with vesicles [TOM p746].)
+- Other symptoms of Ramsay Hunt syndrome? (Answer: Hoarseness, tinnitus and vertigo [TOM p746].)
+
+
+---
+
+<a id='om_m28_measles'></a>
+## Measles (Rubeola)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Paramyxovirus; droplets; incubation 8 to 10 days (TOM p737, p746).
+- Fever, cough, coryza, conjunctivitis; rash from the face down (TOM p746).
+- Koplik's spots: 97 percent, 2 to 3 days before the rash, buccal mucosa (TOM p747).
+- Lowers resistance: encephalitis, otitis media, noma (TOM p747).
+- MMR prevents; immunoglobulin 250 mg under 1 year, 500 mg above (TOM p747).
+
+> [!TIP]
+> **Clinical Pearl:** Koplik's spots let the dentist name measles two to three days before the skin does (TOM p747).
+
+> [!NOTE]
+> **Layman's Intuition — Salt Before the Meal:**
+> Grains of salt appear on the table two or three days before the red meal is served.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the clinical features, oral manifestations and management of measles.
+* **Short Notes (5 Marks each):** (a) Koplik's spots; (b) Complications of measles; (c) Prevention of measles.
+* **Brief Answers (2 Marks each):** (1) Rubeola; (2) Grains of salt appearance; (3) Passive immunization.
+
+### Say It Word for Word
+* **Measles:** "It is an acute contagious dermatotropic viral infection, primarily affecting children and occurs many times in epidemic form." *(TOM p746)*
+* **Koplik's spots:** "They are small, irregularly shaped flecks which appear as bluish white specks surrounded by bright red margins." *(TOM p747)*
+
+
+#### 2. Cause and Spread
+
+### Facts *(TOM p737, p746)*
+* Also **rubeola** or **morbilli**. **Paramyxovirus.**
+* Direct contact or **droplets**, through the respiratory tract. Often epidemic.
+
+
+#### 3. Clinical Features
+
+### Course *(TOM p746)*
+* **Incubation:** 8 to 10 days.
+* **Prodrome:** fever, malaise, cough, **coryza**.
+* **Eyes:** conjunctivitis, photophobia, lacrimation.
+* **Skin:** starts on the **face, hair-line and behind the ear**; spreads to neck, chest, back and extremities. Tiny red macules or papules coalesce into blotchy irregular lesions that **blanch on pressure**. Fades in 4 to 5 days with fine desquamation.
+
+### Complications *(TOM p747)*
+It lowers general resistance: bronchial asthma, encephalitis, otitis media, **noma**, Hodgkin's lymphoma.
+
+
+#### 4. Oral Manifestations
+
+### Koplik's Spots *(TOM p747)*
+* In **97 percent**. **Pathognomonic.** **2 to 3 days before** the rash.
+* **Buccal mucosa** most often.
+* Small irregular **bluish white specks with bright red margins**: "**grains of salt**" on a red background.
+
+### Others *(TOM p747)*
+Generalized inflammation, congestion, swelling and focal ulcers of gingiva, palate and throat.
+
+
+#### 5. Diagnosis and Differential Diagnosis
+
+### Diagnosis *(TOM p747)*
+Koplik's spots and history; virus isolation; antibodies appear **3 days after the rash**.
+
+### Differential Diagnosis *(TOM p747)*
+
+| Disease | Clue |
+| :--- | :--- |
+| **Smallpox** | High fever, monoform exanthema |
+| **Chickenpox** | Typical exanthema after the intraoral lesion; blister swab, virology |
+| **Rubella** | Milder; Forschheimer's sign on the soft palate |
+
+
+#### 6. Management
+
+### Prevention *(TOM p747)*
+* **MMR.** One subcutaneous injection of live attenuated virus over **one year** of age; second dose "in 12 to 15 months" (as printed).
+* **Passive:** human immunoglobulin IM for contacts under **18 months** and debilitated children: **250 mg** under 1 year, **500 mg** above.
+
+### Treatment *(TOM p747)*
+Isolation; analgesic and antipyretic. **No drug has proved useful;** ribavirin, interferon, immunoglobulin and vitamin A have been tried.
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **Spots first, rash later** *(TOM p747)*.
+* **Measles can end in noma** *(TOM p747)*.
+
+**Must-draw:** A buccal mucosa with bluish white specks on red beside the molars, a face with rash at the hair-line and behind the ear, and a time line: spots, then rash. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Measles versus Rubella (TOM p746-747)
+
+| Feature | Measles | Rubella |
+| --- | --- | --- |
+| Virus | Paramyxovirus | Togavirus |
+| Incubation | 8 to 10 days | 14 to 21 days |
+| Severity | More severe | Mild |
+| Oral sign | Koplik's spots, buccal mucosa | Forschheimer's sign, soft palate |
+| Danger | Lowered resistance, noma | Congenital defects |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A buccal mucosa with bluish white specks on red beside the molars, a face with rash at the hair-line and behind the ear, and a time line: spots, then rash.
+
+
+### High-Yield Viva Voce Pearls
+- Other names for measles? (Answer: Rubeola and morbilli [TOM p746].)
+- Virus family? (Answer: Paramyxovirus [TOM p737].)
+- Incubation period? (Answer: 8 to 10 days [TOM p746].)
+- Where does the rash begin? (Answer: Face, hair-line and behind the ear [TOM p746].)
+- Does the rash blanch? (Answer: Yes, on pressure [TOM p746].)
+- What are Koplik's spots? (Answer: Bluish white specks with bright red margins on the buccal mucosa [TOM p747].)
+- How often do they occur? (Answer: In 97 percent of cases [TOM p747].)
+- When do they appear? (Answer: 2 to 3 days before the rash [TOM p747].)
+- What are they compared with? (Answer: Grains of salt on a red background [TOM p747].)
+- Name three complications. (Answer: Encephalitis, otitis media and noma [TOM p747].)
+- When do antibodies appear? (Answer: 3 days after the rash [TOM p747].)
+- Best management of measles? (Answer: Vaccination with MMR [TOM p747].)
+- Dose of immunoglobulin under 1 year? (Answer: 250 mg IM [TOM p747].)
+- Is there a specific drug? (Answer: No drug has shown promising results [TOM p747].)
+
+
+---
+
+<a id='om_m28_rubella'></a>
+## Rubella (German Measles)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Togavirus; milder than measles; droplets (TOM p747).
+- Incubation 14 to 21 days; suboccipital, postauricular and cervical nodes (TOM p747).
+- Pink discrete macules on face and neck that fade as they spread (TOM p747).
+- Forschheimer's sign: dark red papules on the soft palate (TOM p747).
+- Congenital rubella: deafness, heart disease, cataract (TOM p747).
+
+> [!TIP]
+> **Clinical Pearl:** Mild in the child, serious in the womb: ask about pregnancy in every contact (TOM p747).
+
+> [!NOTE]
+> **Layman's Intuition — Small Wave, Deep Damage:**
+> On the beach the wave barely wets your feet. In the harbor being built, it bends the foundations.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Not usually set as a long essay.
+* **Short Notes (5 Marks each):** (a) Rubella; (b) Congenital rubella syndrome.
+* **Brief Answers (2 Marks each):** (1) Forschheimer's sign; (2) Nodes in rubella; (3) Rubella vaccine.
+
+### Say It Word for Word
+* **Forschheimer's sign:** "Small, discrete, dark red papules seen on soft palate" *(TOM p747)*
+* **Congenital rubella syndrome:** "It results in deafness, heart disease and cataracts." *(TOM p747)*
+
+
+#### 2. Cause and Spread
+
+### Facts *(TOM p747)*
+* **Togavirus.** Droplets, in close living conditions.
+* **In utero:** may cause birth defects, the **congenital rubella syndrome (CRS)**.
+
+
+#### 3. Clinical Features
+
+### Course *(TOM p747)*
+* **Incubation:** 14 to 21 days.
+* **Prodrome:** fever, headache, malaise, anorexia, conjunctivitis, coryza, cough, pharyngitis.
+* **Nodes:** suboccipital, postauricular and cervical.
+* **Rash:** discrete pink macules on face and neck, fading as they spread.
+* **Complications:** arthritis, encephalitis, thrombocytopenia.
+* **CRS:** deafness, heart disease, cataracts.
+
+
+#### 4. Oral Manifestations
+
+### Palate *(TOM p747)*
+* **Forschheimer's sign:** small discrete dark red papules on the **soft palate**.
+* Petechiae of the palate.
+
+
+#### 5. Diagnosis and Management
+
+### Diagnosis *(TOM p747)*
+Difficult clinically, as it is mild and often subclinical. **Serology** decides.
+
+### Management *(TOM p747)*
+* Vaccine, released in **1969**, gave dramatic results.
+* **Human rubella immunoglobulin** within days of exposure lessens severity.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Ear, heart, eye in CRS** *(TOM p747)*.
+* **Koplik: cheek, measles. Forschheimer: soft palate, rubella** *(TOM p747)*.
+
+**Must-draw:** A soft palate with small dark red papules, and an infant outline with eye, ear and heart marked. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Koplik's Spots versus Forschheimer's Sign (TOM p747)
+
+| Feature | Koplik's | Forschheimer's |
+| --- | --- | --- |
+| Disease | Measles | Rubella |
+| Site | Buccal mucosa | Soft palate |
+| Color | Bluish white with red margin | Dark red papules |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A soft palate with small dark red papules, and an infant outline with eye, ear and heart marked.
+
+
+### High-Yield Viva Voce Pearls
+- Virus of rubella? (Answer: Togavirus [TOM p747].)
+- Incubation period? (Answer: 14 to 21 days [TOM p747].)
+- Which nodes enlarge? (Answer: Suboccipital, postauricular and cervical [TOM p747].)
+- Describe the rash. (Answer: Discrete pink macules that fade as they spread [TOM p747].)
+- What is Forschheimer's sign? (Answer: Small dark red papules on the soft palate [TOM p747].)
+- Other palatal sign? (Answer: Petechiae [TOM p747].)
+- Triad of congenital rubella? (Answer: Deafness, heart disease and cataracts [TOM p747].)
+- Complications in the patient? (Answer: Arthritis, encephalitis and thrombocytopenia [TOM p747].)
+- Why is clinical diagnosis hard? (Answer: The illness is mild and often subclinical [TOM p747].)
+- How is it confirmed? (Answer: By serology [TOM p747].)
+- When was the vaccine released? (Answer: In 1969 [TOM p747].)
+- How is passive immunity given? (Answer: Human rubella immunoglobulin within days of exposure [TOM p747].)
+
+
+---
+
+<a id='om_m28_herpangina'></a>
+## Coxsackievirus Infection and Herpangina
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Coxsackie A has 24 types, B has 6; fecal-oral spread, June to October (TOM p748).
+- Herpangina: A4 mostly; children of 3 to 10 years (TOM p748).
+- Posterior pharynx, tonsil, faucial pillars and soft palate (TOM p748).
+- Vesicles rupture in 24 to 48 hours to 1 to 2 mm gray based ulcers (TOM p748).
+- Heals in 1 week without treatment; no marginal gingivitis (TOM p748).
+
+> [!TIP]
+> **Clinical Pearl:** Look at the back of the mouth and then at the gingiva. Ulcers behind and healthy margins in front mean herpangina (TOM p748).
+
+> [!NOTE]
+> **Layman's Intuition — Back Door, Front Door:**
+> Herpangina enters at the back door and leaves the front clean. Herpes simplex breaks the front door.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p754, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Enumerate the diseases caused by coxsackievirus infection and discuss herpangina (TB).
+* **Short Notes (5 Marks each):** (a) Herpangina; (b) Herpangina versus primary herpes simplex; (c) Coxsackievirus.
+* **Brief Answers (2 Marks each):** (1) Types of coxsackievirus; (2) Aphthous pharyngitis; (3) Route of spread.
+
+
+#### 2. The Virus
+
+### Coxsackievirus *(TOM p747-748)*
+* Named after the town in upper New York where it was first found. TOM calls it an "RNA retrovirus" here but lists it under picornavirus *(TOM p737)*.
+* **Type A: 24 types. Type B: 6 types.**
+* Causes hepatitis, meningitis, myocarditis, pericarditis and respiratory disease.
+* Three oral forms: **herpangina; hand, foot and mouth disease; acute lymphonodular pharyngitis**.
+* **Season:** June to October.
+
+### Transmission *(TOM p748)*
+* **Fecal-oral** is the major route; **hand washing** reduces it. **Saliva** in the acute stage.
+* Overcrowding and poor oral hygiene help.
+
+
+#### 3. Herpangina: Clinical Features
+
+### Features *(TOM p748)*
+* Also **aphthous pharyngitis** or **vesicular pharyngitis**.
+* **Virus:** A4 in most; also A4 to A10 and A16 to A22.
+* **Age:** 3 to 10 years. **Incubation:** 2 to 10 days (the summary box prints 3 to 10).
+* **Site:** posterior pharynx, tonsil, faucial pillars, soft palate.
+* **Prodrome:** fever, chills, headache, anorexia, prostration, abdominal pain, vomiting; sore throat, dysphagia.
+* **Lesion:** punctate macule, then papule and vesicle. Ruptures in **24 to 48 hours** to **1 to 2 mm** ulcers with a **gray base and inflamed periphery**.
+* **Healing:** 1 week, without treatment.
+
+
+#### 4. Differential Diagnosis
+
+### Compare *(TOM p748)*
+
+| Feature | Herpangina | Primary herpes simplex |
+| :--- | :--- | :--- |
+| **Occurrence** | Epidemic | Not epidemic |
+| **Severity** | Milder | More severe |
+| **Site** | Pharynx, posterior mucosa | Anterior mouth |
+| **Marginal gingivitis** | Absent | Typical |
+
+**Herpes zoster:** segmental vesicles, absent in herpangina.
+
+
+#### 5. Management
+
+### Care *(TOM p748)*
+Heals without treatment. Hand washing limits spread. The source gives no drug for herpangina.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **A4 for herpangina, A16 for hand, foot and mouth, A10 for lymphonodular pharyngitis** *(TOM p748-749)*.
+* **Not a herpes virus in spite of the name** *(TOM p737, p748)*.
+
+**Must-draw:** An open mouth with small ulcers on the soft palate and pillars and a clean gingival margin, beside the same view of primary herpes with the pattern reversed. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three Oral Coxsackie Diseases (TOM p748-749)
+
+| Feature | Herpangina | Hand, foot and mouth | Lymphonodular pharyngitis |
+| --- | --- | --- | --- |
+| Type | A4 | A16 | A10 |
+| Age | 3 to 10 years | 6 months to 5 years | Children, young adults |
+| Lesion | Vesicle, 1 to 2 mm ulcer | Vesicles, ulcers | Solid papule, never a vesicle |
+| Site | Soft palate, fauces | Palate, tongue, cheek, limbs | Uvula, soft palate, pillars |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** An open mouth with small ulcers on the soft palate and pillars and a clean gingival margin, beside the same view of primary herpes with the pattern reversed.
+
+
+### High-Yield Viva Voce Pearls
+- How many types of coxsackie A and B? (Answer: 24 and 6 [TOM p748].)
+- Major route of transmission? (Answer: Fecal-oral [TOM p748].)
+- Best simple prevention? (Answer: Frequent hand washing [TOM p748].)
+- Season of coxsackie disease? (Answer: June to October [TOM p748].)
+- Three oral coxsackie diseases? (Answer: Herpangina, hand, foot and mouth disease, and acute lymphonodular pharyngitis [TOM p748].)
+- Commonest virus in herpangina? (Answer: Coxsackie A4 [TOM p748].)
+- Another name for herpangina? (Answer: Aphthous pharyngitis or vesicular pharyngitis [TOM p748].)
+- Age group? (Answer: 3 to 10 years [TOM p748].)
+- Site of lesions? (Answer: Posterior pharynx, tonsil, faucial pillars and soft palate [TOM p748].)
+- Size of ulcers? (Answer: 1 to 2 mm [TOM p748].)
+- When do vesicles rupture? (Answer: Within 24 to 48 hours [TOM p748].)
+- Healing time? (Answer: 1 week without treatment [TOM p748].)
+- Which sign is absent compared with herpes simplex? (Answer: Generalized acute marginal gingivitis [TOM p748].)
+- Which organs can coxsackievirus harm? (Answer: Liver, meninges, heart muscle and pericardium [TOM p748].)
+
+
+---
+
+<a id='om_m28_hand_foot_mouth'></a>
+## Hand, Foot and Mouth Disease
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Coxsackie A16, also A5, A7, A9, A10, B2 and B5 (TOM p748).
+- Children 6 months to 5 years (TOM p748).
+- Vesicles on hands, feet, legs, arms and sometimes buttocks (TOM p748).
+- Hard palate, tongue and buccal mucosa; refuses to eat (TOM p748).
+- Lasts 3 to 7 days; gingiva spared (TOM p748, p741).
+
+> [!TIP]
+> **Clinical Pearl:** When a toddler refuses food, look at the palms and soles before you look for a carious tooth (TOM p748).
+
+> [!NOTE]
+> **Layman's Intuition — Name Is the Map:**
+> Few diseases print their address on the label. This one does.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p754, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Not usually set as a long essay; use with herpangina.
+* **Short Notes (5 Marks each):** (a) Hand, foot and mouth disease (TB).
+* **Brief Answers (2 Marks each):** (1) Viruses of HFMD; (2) Oral sites; (3) HFMD versus foot and mouth disease.
+
+
+#### 2. Etiology
+
+### Virus *(TOM p748)*
+**A16**, A5, A7, A9, A10, B2 and B5. Spread as for other coxsackieviruses, mainly fecal-oral.
+
+
+#### 3. Clinical Features
+
+### General *(TOM p748)*
+* **Age:** 6 months to 5 years.
+* Anorexia, low grade fever, diarrhea, nausea, vomiting.
+* **Skin:** maculopapular, exanthematous and vesicular; hands, feet, legs, arms, occasionally buttocks.
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p748)*
+* **Sites:** hard palate, tongue and buccal mucosa.
+* **Sore mouth with refusal to eat** is one of the commonest findings.
+* More extensive than herpangina; the tongue may be red and edematous.
+* Lasts **3 to 7 days**.
+
+
+#### 5. Differential Diagnosis
+
+### Look-alikes *(TOM p749)*
+
+| Condition | Clue |
+| :--- | :--- |
+| **Herpetic gingivostomatitis** | Entire mouth; no hands or feet |
+| **Varicella zoster** | Segmental, one side |
+| **Herpangina** | Late summer, early monsoon; soft palate; fever, malaise |
+| **Allergic stomatitis** | Sudden, no prodrome, itching, marked erythema |
+| **Chickenpox** | Polymorphous rash over the entire body |
+
+**Diagnosis:** oral lesions together with the skin lesions *(TOM p748)*.
+
+
+#### 6. Management, Viva Pearls & Must-Draw
+
+### Care
+The source gives no treatment for this disease; it lasts 3 to 7 days *(TOM p748)*.
+
+### Pearls
+* **Three places in the name are the diagnosis** *(TOM p748)*.
+* **It is not foot and mouth disease of cattle** *(TOM p750)*.
+
+**Must-draw:** A child's palm, sole and tongue, each with a few oval vesicles on a red base. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Hand, Foot and Mouth Disease versus Foot and Mouth Disease (TOM p748, p750)
+
+| Feature | Hand, foot and mouth | Foot and mouth |
+| --- | --- | --- |
+| Host | Children | Cattle, sheep, hogs; rarely man |
+| Spread | Fecal-oral, saliva | Milk of infected animals |
+| Healing | 3 to 7 days | Within two weeks |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A child's palm, sole and tongue, each with a few oval vesicles on a red base.
+
+
+### High-Yield Viva Voce Pearls
+- Main virus of HFMD? (Answer: Coxsackie A16 [TOM p748].)
+- Which B types cause it? (Answer: B2 and B5 [TOM p748].)
+- Age group? (Answer: 6 months to 5 years [TOM p748].)
+- Skin sites? (Answer: Hands, feet, legs, arms and occasionally buttocks [TOM p748].)
+- Oral sites? (Answer: Hard palate, tongue and buccal mucosa [TOM p748].)
+- Commonest complaint? (Answer: Sore mouth with refusal to eat [TOM p748].)
+- Duration? (Answer: 3 to 7 days [TOM p748].)
+- Extent compared with herpangina? (Answer: More extensive [TOM p748].)
+- Is the gingiva affected? (Answer: No [TOM p741].)
+- How is chickenpox separated? (Answer: Polymorphous rash on the entire body [TOM p749].)
+- How is herpetic stomatitis separated? (Answer: No hand or foot involvement [TOM p749].)
+- How is allergic stomatitis separated? (Answer: Sudden onset with itching and no prodrome [TOM p749].)
+
+
+---
+
+<a id='om_m28_lymphonodular_pharyngitis'></a>
+## Acute Lymphonodular Pharyngitis
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Coxsackie A10 (TOM p749).
+- Children and young adults; 5 days incubation (TOM p749).
+- Yellow-white solid papules, 3 to 6 mm, with a narrow red zone (TOM p749).
+- Never become vesicles or ulcers (TOM p749).
+- Self-limiting in one to two weeks (TOM p749).
+
+> [!TIP]
+> **Clinical Pearl:** A high fever with solid yellow papules on the uvula that never break: lymphonodular pharyngitis (TOM p749).
+
+> [!NOTE]
+> **Layman's Intuition — Pebble, Not Balloon:**
+> Herpangina is a tiny water balloon that bursts. This one is a pebble: solid from start to finish.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Not usually set as a long essay.
+* **Short Notes (5 Marks each):** (a) Acute lymphonodular pharyngitis.
+* **Brief Answers (2 Marks each):** (1) Virus; (2) Difference from herpangina; (3) Temperature in the disease.
+
+
+#### 2. Etiology
+
+### Virus *(TOM p749)*
+**Coxsackie A10.** Described as the same as herpangina, but its yellow-white nodules do **not progress to vesicles or ulcers**.
+
+
+#### 3. Clinical Features
+
+### Course *(TOM p749)*
+* **Age:** children and young adults, sometimes older adults.
+* **Incubation:** 5 days. **Course:** 4 to 14 days; oral lesions clear in **6 to 10 days**.
+* **Symptoms:** sore throat, temperature of **41 C**, mild headache, anorexia.
+
+
+#### 4. Oral Lesions
+
+### Site and Look *(TOM p749)*
+* **Uvula, soft palate, anterior pillars, posterior oropharynx.**
+* Raised, discrete, whitish to yellowish **solid papules, 3 to 6 mm**, with a narrow well-defined zone of erythema.
+* **Non-vascular, non-ulcerated, tender, superficial, bilateral.**
+
+
+#### 5. Management
+
+### Care *(TOM p749)*
+Self-limiting in **one to two weeks**. Antipyretic, topical anesthetic, and proper hydration because swallowing is difficult.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Solid papule, not a vesicle** *(TOM p749)*.
+
+**Must-draw:** Uvula and soft palate with firm yellow-white papules ringed in red, and beside it a section through a papule filled with cells instead of fluid. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Lymphonodular Pharyngitis versus Herpangina (TOM p748-749)
+
+| Feature | Lymphonodular pharyngitis | Herpangina |
+| --- | --- | --- |
+| Virus | A10 | A4 mostly |
+| Lesion | Solid papule 3 to 6 mm | Vesicle, then 1 to 2 mm ulcer |
+| Ulcer | Never | Always |
+| Healing | 6 to 10 days locally | 1 week |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Uvula and soft palate with firm yellow-white papules ringed in red, and beside it a section through a papule filled with cells instead of fluid.
+
+
+### High-Yield Viva Voce Pearls
+- Virus of acute lymphonodular pharyngitis? (Answer: Coxsackie A10 [TOM p749].)
+- Age group? (Answer: Children and young adults [TOM p749].)
+- Incubation period? (Answer: 5 days [TOM p749].)
+- Size of the papules? (Answer: 3 to 6 mm [TOM p749].)
+- Color of the papules? (Answer: Whitish to yellowish [TOM p749].)
+- Do they ulcerate? (Answer: No [TOM p749].)
+- Sites? (Answer: Uvula, soft palate, anterior pillars and posterior oropharynx [TOM p749].)
+- Temperature reached? (Answer: 41 C [TOM p749].)
+- When do oral lesions resolve? (Answer: Within 6 to 10 days [TOM p749].)
+- Is the lesion bilateral? (Answer: Yes, and tender and superficial [TOM p749].)
+- Treatment? (Answer: Antipyretic, topical anesthetic and hydration [TOM p749].)
+- When does the disease regress? (Answer: Within one to two weeks [TOM p749].)
+
+
+---
+
+<a id='om_m28_cytomegalovirus'></a>
+## Cytomegalovirus Infection
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- HHV-5, double-stranded DNA; about 60 percent seropositive without symptoms (TOM p749).
+- Latent in salivary gland cells, endothelium, macrophages and lymphocytes (TOM p749).
+- AIDS: chorioretinitis with blindness, colitis, oral ulcers (TOM p749).
+- Mouth: sialadenitis, xerostomia, deep penetrating ulcers, gingival hyperplasia (TOM p749-750).
+- Owl's eye inclusions; intravenous ganciclovir heals ulcers (TOM p750).
+
+> [!TIP]
+> **Clinical Pearl:** A deep, solitary, stubborn ulcer in a patient with AIDS needs a biopsy. Owl's eye cells will name it (TOM p749-750).
+
+> [!NOTE]
+> **Layman's Intuition — Owl at Night:**
+> By day nobody notices the owl. When the light of immunity goes, it comes out and hunts, and its eye gives it away.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe cytomegalovirus infection and its oral manifestations.
+* **Short Notes (5 Marks each):** (a) Oral lesions of cytomegalovirus; (b) Owl's eye appearance.
+* **Brief Answers (2 Marks each):** (1) HHV-5; (2) Transmission of CMV; (3) CMV chorioretinitis; (4) Risk to dental staff.
+
+
+#### 2. The Virus and Its Spread
+
+### Facts *(TOM p749)*
+* Double-stranded DNA; clinically expressed or latent.
+* **60 percent** of people are seropositive but asymptomatic.
+* **Latent in** salivary gland cells, endothelium, macrophages and lymphocytes.
+
+### Transmission *(TOM p749)*
+* **In utero** through the placenta; during delivery; **breastfeeding**.
+* **Sexual** and other exchange of body fluids such as saliva.
+* **Blood transfusion and organ transplantation.**
+
+
+#### 3. Clinical Features
+
+### By Group *(TOM p749)*
+
+| Group | Features |
+| :--- | :--- |
+| **Neonate** | Hepatosplenomegaly, extramedullary cutaneous erythropoiesis, thrombocytopenia, encephalitis with mental and motor retardation |
+| **Adult** | Fever, malaise, myalgia, abnormal liver function, petechiae, pneumonia. TOM also lists microcephaly, cerebral calcification and hearing defect here |
+| **AIDS** | **Chorioretinitis**, may blind; **colitis** with bloody diarrhea |
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p749-750)*
+* **Salivary glands:** acute sialadenitis of major and minor glands, also in the immunocompetent; painful gland; xerostomia.
+* **Ulcers:** mostly in AIDS; **deep, penetrating**; lips, tongue, pharynx or any mucosal site.
+* **Gingiva:** gingivitis and gingival hyperplasia.
+* **Dental staff** may acquire CMV without barrier protection.
+
+
+#### 5. Diagnosis
+
+### Histology *(TOM p750)*
+**"Owl's eye"** cellular inclusions.
+
+
+#### 6. Management
+
+### Care *(TOM p750)*
+* **Prevention:** hyperimmune gammaglobulin (passive).
+* **Drugs:** TOM says no specific antiviral is useful, then that foscarnet, ganciclovir and alpha-interferon may work in some, and that **intravenous ganciclovir resolves oral ulcers in most instances**.
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **Eye, gut, gland, gum** *(TOM p749)*.
+* **The salivary gland is a store of the virus** *(TOM p749)*.
+
+**Must-draw:** An owl's eye cell: a large cell with a dark round nuclear inclusion inside a clear halo, beside a tongue with one deep ulcer. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### CMV Ulcer versus Recurrent Herpes in AIDS (TOM p741, p749-750)
+
+| Feature | CMV | Herpes simplex |
+| --- | --- | --- |
+| Ulcer | Deep, penetrating | Slightly depressed, raised border |
+| Edge | No satellites described | Satellite vesicles or ulcers |
+| Histology | Owl's eye inclusions | Multinucleated giant cells |
+| Drug | Ganciclovir IV | Acyclovir |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** An owl's eye cell: a large cell with a dark round nuclear inclusion inside a clear halo, beside a tongue with one deep ulcer.
+
+
+### High-Yield Viva Voce Pearls
+- Number of cytomegalovirus in the herpes group? (Answer: HHV-5 [TOM p749].)
+- How many people are seropositive? (Answer: About 60 percent [TOM p749].)
+- Where does CMV stay latent? (Answer: Salivary gland cells, endothelium, macrophages and lymphocytes [TOM p749].)
+- Name four routes of spread. (Answer: Placenta, breastfeeding, sexual contact and blood transfusion [TOM p749].)
+- Eye lesion in AIDS? (Answer: CMV chorioretinitis, which may blind [TOM p749].)
+- Sign of CMV colitis? (Answer: Bloody diarrhea [TOM p749].)
+- Salivary effect? (Answer: Painful acute sialadenitis with xerostomia [TOM p749].)
+- Nature of the oral ulcer? (Answer: Deep and penetrating [TOM p750].)
+- Gingival effect? (Answer: Gingivitis and hyperplasia [TOM p749].)
+- Histologic hallmark? (Answer: Owl's eye inclusions [TOM p750].)
+- Which drug resolves oral ulcers? (Answer: Intravenous ganciclovir [TOM p750].)
+- Passive prevention? (Answer: Hyperimmune gammaglobulin [TOM p750].)
+- Risk to the dentist? (Answer: Infection when barrier protection is not used [TOM p749].)
+
+
+---
+
+<a id='om_m28_foot_and_mouth'></a>
+## Foot and Mouth Disease
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Aphthous fever, hoof and mouth disease, epizootic stomatitis (TOM p750).
+- Hogs, sheep and cattle; rarely man, usually through milk (TOM p750).
+- Picornavirus group (TOM p737).
+- Fever, vomiting, vesicles on palms and soles, oral ulcers (TOM p750).
+- Heals within two weeks (TOM p750).
+
+> [!TIP]
+> **Clinical Pearl:** Ask about cattle and raw milk when an adult has vesicles of the mouth, palms and soles (TOM p750).
+
+> [!NOTE]
+> **Layman's Intuition — Wrong Address:**
+> The parcel was meant for the cattle shed. Now and then it reaches the kitchen in the milk.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Not usually set as a long essay.
+* **Short Notes (5 Marks each):** (a) Foot and mouth disease.
+* **Brief Answers (2 Marks each):** (1) Aphthous fever; (2) How man is infected; (3) Oral sites.
+
+### Say It Word for Word
+* **Foot and mouth disease:** "It is a viral infection which rarely affects man, but does affect hogs, sheep as well as cattle." *(TOM p750)*
+
+
+#### 2. Cause and Spread
+
+### Facts *(TOM p737, p750)*
+* Also **aphthous fever, hoof and mouth disease, epizootic stomatitis**.
+* Listed under **picornavirus**.
+* From infected animals, usually through their **milk**.
+
+
+#### 3. Clinical Features
+
+### General *(TOM p750)*
+Fever, nausea, vomiting, malaise. Vesicles on the skin, in some cases on the **palms and soles**.
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p750)*
+* Any site; mostly **lips, tongue, palate and oropharynx**.
+* Small vesicles rupture rapidly to ulcers.
+* Heal within **two weeks**.
+
+
+#### 5. Differential Diagnosis and Management
+
+### Compare *(TOM p748, p750)*
+**Hand, foot and mouth disease** is a coxsackie disease of small children and is not caught from animals.
+
+### Care
+The source gives no treatment.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Animal disease, human accident** *(TOM p750)*.
+
+**Must-draw:** A cow with an arrow to a glass of milk and to a person with vesicles on lips, tongue and palms. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Foot and Mouth Disease versus Herpangina (TOM p748, p750)
+
+| Feature | Foot and mouth | Herpangina |
+| --- | --- | --- |
+| Source | Infected animals, milk | Fecal-oral, saliva |
+| Skin | Palms and soles | None |
+| Site | Lips, tongue, palate, oropharynx | Soft palate, fauces |
+| Healing | Within two weeks | 1 week |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A cow with an arrow to a glass of milk and to a person with vesicles on lips, tongue and palms.
+
+
+### High-Yield Viva Voce Pearls
+- Other names for foot and mouth disease? (Answer: Aphthous fever, hoof and mouth disease and epizootic stomatitis [TOM p750].)
+- Which animals are affected? (Answer: Hogs, sheep and cattle [TOM p750].)
+- How is man usually infected? (Answer: Through milk from infected animals [TOM p750].)
+- Is it common in man? (Answer: No, it is rare [TOM p750].)
+- Virus family? (Answer: Picornavirus [TOM p737].)
+- General symptoms? (Answer: Fever, nausea, vomiting and malaise [TOM p750].)
+- Skin sites? (Answer: Palms and soles in some cases [TOM p750].)
+- Oral sites? (Answer: Lips, tongue, palate and oropharynx [TOM p750].)
+- How does the oral lesion begin? (Answer: As small vesicles that rupture rapidly [TOM p750].)
+- Healing time? (Answer: Within two weeks [TOM p750].)
+- Which childhood disease has a similar name? (Answer: Hand, foot and mouth disease [TOM p748].)
+- Cause of that childhood disease? (Answer: Coxsackievirus, mainly A16 [TOM p748].)
+
+
+---
+
+<a id='om_m28_condyloma_acuminatum'></a>
+## Condyloma Acuminatum (Venereal Wart)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Human papillomavirus; incubation 1 to 3 months after sexual contact (TOM p750).
+- Pink fleshy papillomatous clusters in warm moist sites (TOM p750).
+- Mouth: gingiva, cheek, lip, hard palate, tongue, floor; may exceed 1 cm (TOM p750).
+- Cauliflower surface separates it from focal epithelial hyperplasia (TOM p750).
+- Excision, cryosurgery, CO2 laser, podophyllin, interferon (TOM p750).
+
+> [!TIP]
+> **Clinical Pearl:** Condyloma acuminatum is a viral wart; condyloma latum is flat secondary syphilis. Do not mix the two names (TOM p716, p750).
+
+> [!NOTE]
+> **Layman's Intuition — Cauliflower and Carpet:**
+> Condyloma stands up like a cauliflower. Focal epithelial hyperplasia lies flat like a carpet.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Not usually set as a long essay.
+* **Short Notes (5 Marks each):** (a) Condyloma acuminatum; (b) Management of oral venereal warts.
+* **Brief Answers (2 Marks each):** (1) Juvenile onset respiratory papillomatosis; (2) Virus of condyloma acuminatum; (3) Condyloma acuminatum versus latum.
+
+
+#### 2. Etiology
+
+### Virus and Spread *(TOM p750)*
+* Also **genital wart, venereal wart, verruca acuminata**.
+* **Human papillomavirus (HPV).**
+* Mother to infant at birth: **juvenile onset respiratory papillomatosis**.
+
+
+#### 3. Clinical Features
+
+### Genital *(TOM p750)*
+* **Incubation:** 1 to 3 months from contact.
+* **Sites:** external genitals, perianal mucosa and skin, vaginal and anal canals; warm and moist places favor growth.
+* **Look:** pink, fleshy, papillomatous; proliferate and coalesce rapidly into clusters.
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p750)*
+* Gingiva, cheek, lip, hard palate, tongue and floor of the mouth.
+* Small keratotic warts, alone or in clusters. May be over **1 cm**.
+* **Sharply delineated, sessile or pedunculated.**
+
+
+#### 5. Diagnosis and Differential Diagnosis
+
+### Diagnosis *(TOM p750)*
+* Pink growth with a **history of oral sex**.
+* Viral DNA by hybridization, restriction endonuclease analysis and **PCR**.
+
+### Differential Diagnosis *(TOM p750)*
+**Focal epithelial hyperplasia:** fine granular surface and plaque-like shape. **Condyloma:** cauliflower appearance.
+
+
+#### 6. Management, Viva Pearls & Must-Draw
+
+### Treatment *(TOM p750)*
+* **Surgical:** excision, electrosurgery, cryosurgery, CO2 laser.
+* **Chemical:** podophyllin, cantharidin, 5-fluorouracil.
+* **Immunomodulator:** interferon.
+
+### Pearls
+* **Cauliflower: condyloma. Plaque: focal epithelial hyperplasia** *(TOM p750)*.
+
+**Must-draw:** A gingiva with a clustered pink cauliflower growth on a short stalk, beside a flat plaque of focal epithelial hyperplasia. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Condyloma Acuminatum versus Condyloma Latum (TOM p716, p750)
+
+| Feature | Acuminatum | Latum |
+| --- | --- | --- |
+| Cause | HPV | Treponema pallidum, secondary syphilis |
+| Surface | Papillary, cauliflower | Flat, moist, silver gray |
+| Treatment | Excision, laser, podophyllin | Penicillin |
+
+
+##### Condyloma Acuminatum versus Verruca Vulgaris (TOM p750)
+
+| Feature | Condyloma | Verruca |
+| --- | --- | --- |
+| Spread | Sexual contact | Autoinoculation |
+| Color | Pink, fleshy | Oral lesions usually white |
+| Site | Genital, mouth | Hand, lip, anterior tongue |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A gingiva with a clustered pink cauliflower growth on a short stalk, beside a flat plaque of focal epithelial hyperplasia.
+
+
+### High-Yield Viva Voce Pearls
+- Cause of condyloma acuminatum? (Answer: Human papillomavirus [TOM p750].)
+- Other names? (Answer: Genital wart, venereal wart and verruca acuminata [TOM p750].)
+- Incubation period? (Answer: 1 to 3 months [TOM p750].)
+- What may the newborn develop? (Answer: Juvenile onset respiratory papillomatosis [TOM p750].)
+- Describe the lesion. (Answer: Pink fleshy papillomatous growth that coalesces into clusters [TOM p750].)
+- Oral sites? (Answer: Gingiva, cheek, lip, hard palate, tongue and floor of mouth [TOM p750].)
+- Is the base sessile or pedunculated? (Answer: Either [TOM p750].)
+- How is focal epithelial hyperplasia separated? (Answer: Fine granular surface and plaque-like shape [TOM p750].)
+- Laboratory confirmation? (Answer: Viral DNA by hybridization or PCR [TOM p750].)
+- Name three surgical treatments. (Answer: Excision, cryosurgery and CO2 laser [TOM p750].)
+- Name three chemical agents. (Answer: Podophyllin, cantharidin and 5-fluorouracil [TOM p750].)
+- Which immunomodulator is used? (Answer: Interferon [TOM p750].)
+
+
+---
+
+<a id='om_m28_verruca_vulgaris'></a>
+## Verruca Vulgaris (Common Wart)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- HPV types 2, 4, 6 and 40; autoinoculation (TOM p750).
+- Children; skin of the hand; vermilion, labial mucosa, anterior tongue (TOM p750).
+- Papillary nodule, rough and pebbly; oral lesions usually white (TOM p750).
+- Cutaneous horn from extreme keratin (TOM p750).
+- Liquid nitrogen; excision for oral lesions (TOM p751).
+
+> [!TIP]
+> **Clinical Pearl:** Look at the child's fingers when you see a white wart on the lip. The hand carried the virus to the mouth (TOM p750).
+
+> [!NOTE]
+> **Layman's Intuition — Seeds on the Fingers:**
+> The child scratches a wart and then bites a nail. The seeds are planted on the lip.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Not usually set as a long essay.
+* **Short Notes (5 Marks each):** (a) Verruca vulgaris.
+* **Brief Answers (2 Marks each):** (1) HPV types of the common wart; (2) Cutaneous horn; (3) Action of cryotherapy.
+
+### Say It Word for Word
+* **Keratin horn or cutaneous horn:** "In some cases, extreme accumulation of keratin will result in hard surface projection. This is called as cutaneous horn or keratin horn." *(TOM p750)*
+
+
+#### 2. Etiology
+
+### Virus *(TOM p750)*
+**HPV types 2, 4, 6 and 40.** Spreads by **autoinoculation** to other parts of the body and skin.
+
+
+#### 3. Clinical Features
+
+### Features *(TOM p750)*
+* **Age:** children; some in middle age.
+* **Site:** skin of the hand. In the mouth: **vermilion border, labial mucosa, anterior tongue**.
+* **Look:** papule or nodule with papillary projections; **rough, pebbly**; pedunculated or sessile.
+* **Color:** skin lesions pink, yellow or white; oral lesions usually **white**.
+* **Cutaneous horn:** a hard projection of keratin.
+
+
+#### 4. Diagnosis
+
+### Histology *(TOM p750)*
+Hyperkeratotic stratified squamous epithelium in **finger-like projections**, with a **cupping effect**.
+
+
+#### 5. Management
+
+### Treatment *(TOM p751)*
+* **Liquid nitrogen cryotherapy**, the treatment of choice: a **subepithelial blister** lifts the infected epithelium, which sloughs.
+* **Surgical excision** for oral lesions.
+* **Keratinolytic agents**, topical.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Cupping: the rete ridges at the edge bend toward the center** (explanation is an extra; "cupping effect" is *TOM p750*).
+
+**Must-draw:** A wart in section with keratinized finger-like projections and rete ridges bending inward, beside a hand and a lip each with a wart. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Verruca Vulgaris versus Molluscum Contagiosum (TOM p750-751)
+
+| Feature | Verruca | Molluscum |
+| --- | --- | --- |
+| Virus | HPV 2, 4, 6, 40 | Pox group |
+| Surface | Rough, papillary | Smooth nodule, depressed center |
+| Histology | Finger-like keratin, cupping | Molluscum bodies |
+| First treatment | Cryotherapy | Curettage with cautery |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A wart in section with keratinized finger-like projections and rete ridges bending inward, beside a hand and a lip each with a wart.
+
+
+### High-Yield Viva Voce Pearls
+- Cause of verruca vulgaris? (Answer: HPV types 2, 4, 6 and 40 [TOM p750].)
+- How does it spread? (Answer: By autoinoculation [TOM p750].)
+- Common age? (Answer: Children [TOM p750].)
+- Commonest site? (Answer: Skin of the hand [TOM p750].)
+- Oral sites? (Answer: Vermilion border, labial mucosa and anterior tongue [TOM p750].)
+- Color of oral lesions? (Answer: Usually white [TOM p750].)
+- Surface? (Answer: Rough and pebbly [TOM p750].)
+- What is a cutaneous horn? (Answer: A hard projection from extreme accumulation of keratin [TOM p750].)
+- Histology? (Answer: Finger-like hyperkeratotic epithelium with cupping [TOM p750].)
+- Treatment of choice? (Answer: Liquid nitrogen cryotherapy [TOM p751].)
+- How does cryotherapy work? (Answer: A subepithelial blister lifts off the infected epithelium [TOM p751].)
+- Treatment of oral lesions? (Answer: Surgical excision [TOM p751].)
+
+
+---
+
+<a id='om_m28_molluscum_contagiosum'></a>
+## Molluscum Contagiosum
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Pox group virus; intimate skin and sexual contact (TOM p751).
+- Incubation 14 to 50 days; children and young adults (TOM p751).
+- Hemispherical 5 mm nodules with depressed keratinized centers (TOM p751).
+- Henderson-Paterson bodies about 25 microns (TOM p751).
+- Self-limiting in 1 to 2 months; curettage or caustics (TOM p751).
+
+> [!TIP]
+> **Clinical Pearl:** A small dome with a dimple is molluscum; the dimple is what you point to (TOM p751).
+
+> [!NOTE]
+> **Layman's Intuition — Button With a Dimple:**
+> A small round button pressed in at the center, packed with pink beads.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Not usually set as a long essay.
+* **Short Notes (5 Marks each):** (a) Molluscum contagiosum.
+* **Brief Answers (2 Marks each):** (1) Molluscum bodies; (2) Incubation period; (3) Topical agents used.
+
+
+#### 2. Etiology
+
+### Virus and Spread *(TOM p751)*
+* **Pox group.** Intimate skin contact; marked rise with the onset of sexual activity.
+* Poverty, overcrowding and poor hygiene.
+
+
+#### 3. Clinical Features
+
+### Features *(TOM p751)*
+* **Incubation:** 14 to 50 days. **Age:** children and young adults.
+* **Site:** inner thigh, lower abdomen, external genitals; some on **lips, tongue, buccal mucosa**.
+* **Look:** single or multiple discrete nodules or papules with **depressed centers**, sometimes keratinized; normal or pink; surrounded by erythema.
+* **Shape and size:** hemisphere, about **5 mm**. May number **100**.
+* **Healing:** by itself in **1 to 2 months**.
+
+
+#### 4. Diagnosis
+
+### Biopsy *(TOM p751)*
+Large **eosinophilic intracytoplasmic** inclusions: **Henderson-Paterson inclusions or molluscum bodies**, about **25 microns**.
+
+
+#### 5. Management
+
+### Treatment *(TOM p751)*
+* **Surgical:** curettage then local cautery; cryotherapy.
+* **Topical:** caustic acid; phenol, TCA, podophyllin, cantharidin.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Herpes inclusions are in the nucleus, molluscum bodies in the cytoplasm** *(TOM p741, p751)*.
+
+**Must-draw:** A dome shaped nodule in section with a central pit and lobules packed with round pink molluscum bodies. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Inclusion Bodies in This Chapter (TOM p741-742, p750-751)
+
+| Disease | Name | Place |
+| --- | --- | --- |
+| Herpes simplex | Lipschutz bodies | Nucleus |
+| Cytomegalovirus | Owl's eye | Cellular inclusion |
+| Molluscum contagiosum | Henderson-Paterson bodies | Cytoplasm |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A dome shaped nodule in section with a central pit and lobules packed with round pink molluscum bodies.
+
+
+### High-Yield Viva Voce Pearls
+- Virus of molluscum contagiosum? (Answer: Molluscum contagiosum virus of the pox group [TOM p751].)
+- Incubation period? (Answer: 14 to 50 days [TOM p751].)
+- Typical shape? (Answer: Hemispherical nodule with a depressed center [TOM p751].)
+- Usual size? (Answer: About 5 mm [TOM p751].)
+- Common sites? (Answer: Inner thigh, lower abdomen and external genitals [TOM p751].)
+- Oral sites? (Answer: Lips, tongue and buccal mucosa [TOM p751].)
+- How many lesions may occur? (Answer: Up to about 100 [TOM p751].)
+- Name the inclusion body. (Answer: Henderson-Paterson inclusion or molluscum body [TOM p751].)
+- Where in the cell is it? (Answer: In the cytoplasm [TOM p751].)
+- Size of the molluscum body? (Answer: About 25 microns [TOM p751].)
+- Natural course? (Answer: Regresses within 1 to 2 months [TOM p751].)
+- Surgical treatment? (Answer: Curettage followed by local cautery, or cryotherapy [TOM p751].)
+
+
+---
+
+<a id='om_m28_infectious_mononucleosis'></a>
+## Epstein-Barr Virus and Infectious Mononucleosis
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- EBV infects B-lymphocytes; saliva and deep kissing (TOM p751).
+- Mononucleosis, Burkitt's lymphoma, B cell lymphoma, nasopharyngeal carcinoma, hairy leukoplakia (TOM p751).
+- Fever 101 to 103 F, fatigue, posterior cervical nodes, large tonsils with cheesy yellow exudate (TOM p751-752).
+- Palatal petechiae, ulcerative gingivitis, gingival bleeding (TOM p752).
+- Paul Bunnell and monospot positive; no sport, for fear of splenic rupture (TOM p752).
+
+> [!TIP]
+> **Clinical Pearl:** Young adult, sore throat, posterior cervical nodes and petechiae on the soft palate: test for mononucleosis, and forbid contact sport (TOM p752).
+
+> [!NOTE]
+> **Layman's Intuition — Swollen Sponge:**
+> The spleen becomes a full, soft sponge. One hard knock can tear it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p754, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Describe the clinical features, oral manifestations, diagnosis and management of infectious mononucleosis.
+* **Short Notes (5 Marks each):** (a) Epstein-Barr infection (TB); (b) Oral signs of infectious mononucleosis; (c) Paul Bunnell test.
+* **Brief Answers (2 Marks each):** (1) Kissing disease; (2) Diseases caused by EBV; (3) Splenic rupture; (4) Chronic fatigue syndrome.
+
+### Say It Word for Word
+* **Infectious mononucleosis:** "It is a benign acute infectious disease caused due to the Epstein-Barr virus, a herpes virus which infects the B-lymphocytes." *(TOM p751)*
+
+
+#### 2. Epstein-Barr Virus
+
+### Spread *(TOM p751)*
+Antibodies rise in adolescence and early adulthood as **saliva** is exchanged. May be blood borne.
+
+### Diseases *(TOM p751)*
+
+| Disease | Where it is described in the book |
+| :--- | :--- |
+| **Infectious mononucleosis** | This chapter, and Chapter 34 |
+| **Anaplastic nasopharyngeal carcinoma** | Named here |
+| **Burkitt's lymphoma, B cell lymphoma** | Chapter 34, Blood Disorders |
+| **Hairy leukoplakia** | Chapter 32, AIDS |
+
+
+#### 3. Infectious Mononucleosis: Clinical Features
+
+### General *(TOM p751-752)*
+* Also **glandular fever, mono, kissing disease**. The virus is in oropharyngeal secretions and saliva in the active phase.
+* **Incubation:** 10 to 40 days.
+* **Age:** adolescents and young adults in one line; "4 to 15" age groups in another (both as printed).
+* **Symptoms:** sore throat, fever of **101 to 103 F**, extreme fatigue; sometimes headache, photophobia, nausea, vomiting, diarrhea, **morbilliform rash**.
+* **Signs:** large palatine tonsils with **cheesy yellow exudate**; splenomegaly, hepatomegaly.
+* **Nodes:** superficial, mainly **posterior cervical**; slightly tender.
+* **Blood:** raised white cell count.
+* **Chronic fatigue syndrome:** a disputed link: fatigue, fever, pharyngitis, myalgia, headache, arthralgia, paresthesia, depression, cognitive defect.
+
+### Complications *(TOM p752)*
+Airway obstruction, **splenic rupture**, progressive neurological involvement, hemolytic anemia.
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p752)*
+* **Petechiae** of the soft palate, transient. Labial and buccal mucosa too.
+* **Tonsils:** the most prominent sign; large, inflamed, often under a **white or grayish pseudomembrane**; painful swallowing.
+* **Ulcerative gingivitis, periodontitis, stomatitis**, lasting **3 to 11 days**.
+* **Bleeding:** one-third of patients with a hemorrhagic tendency bleed from the oronasopharynx, including the gingiva.
+
+
+#### 5. Diagnosis
+
+### Tests *(TOM p752)*
+* Morbilliform rash, large tonsils and fever.
+* **Paul Bunnell test** and **monospot test** positive. TOM describes the Paul Bunnell test as one for EBV antibody.
+
+### Compare *(TOM p721, p730)*
+* **Streptococcal tonsillitis:** yellowish exudate and petechiae too, without the large spleen.
+* **Diphtheria:** membrane bleeds on removal; bull neck.
+
+
+#### 6. Management
+
+### Care *(TOM p752)*
+* **Symptomatic:** topical anesthetic for ulcers; hydrogen peroxide rinses for fusospirochetal gingivitis; antipyretic and anti-inflammatory drugs.
+* **Antivirals:** ganciclovir and alpha-interferon stop EBV replication in vitro; alpha-interferon also lowers replication and shedding in organ transplant patients.
+* **Corticosteroids** only for airway obstruction, progressive neurological involvement or hemolytic anemia.
+* **Avoid sports:** splenic rupture.
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **EBV: B cells, Burkitt's, Bunnell** *(TOM p751-752)*.
+* **Steroids are the exception, not the rule** *(TOM p752)*.
+
+**Must-draw:** A body outline with tonsils, posterior cervical nodes, liver and spleen shaded, and an open mouth with petechiae on the soft palate. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Infectious Mononucleosis versus Streptococcal Tonsillitis (TOM p721, p751-752)
+
+| Feature | Mononucleosis | Streptococcal |
+| --- | --- | --- |
+| Cause | Epstein-Barr virus | Beta-hemolytic streptococci |
+| Nodes | Posterior cervical | Cervical |
+| Spleen | May be enlarged | Not described |
+| Test | Paul Bunnell, monospot | Clinical |
+| Main care | Symptomatic | Penicillin |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A body outline with tonsils, posterior cervical nodes, liver and spleen shaded, and an open mouth with petechiae on the soft palate.
+
+
+### High-Yield Viva Voce Pearls
+- Which virus causes infectious mononucleosis? (Answer: Epstein-Barr virus, HHV 4 [TOM p751].)
+- Which cells does EBV infect? (Answer: B-lymphocytes [TOM p751].)
+- Why is it called kissing disease? (Answer: It is thought to spread by deep kissing through saliva [TOM p751].)
+- Name four other EBV diseases. (Answer: Nasopharyngeal carcinoma, Burkitt's lymphoma, B cell lymphoma and hairy leukoplakia [TOM p751].)
+- Incubation period? (Answer: 10 to 40 days [TOM p751].)
+- Range of fever? (Answer: 101 to 103 F [TOM p751].)
+- Which nodes enlarge most? (Answer: Posterior cervical [TOM p752].)
+- Exudate on the tonsils? (Answer: Cheesy and yellow, filling the crypts [TOM p752].)
+- Palatal sign? (Answer: Transient petechiae of the soft palate [TOM p752].)
+- How long do the ulcerative lesions last? (Answer: 3 to 11 days [TOM p752].)
+- How often is there oronasopharyngeal bleeding? (Answer: In one-third of patients with a hemorrhagic tendency [TOM p752].)
+- Two laboratory tests? (Answer: Paul Bunnell and monospot [TOM p752].)
+- Why must sport be avoided? (Answer: Danger of splenic rupture [TOM p752].)
+- When are corticosteroids given? (Answer: Airway obstruction, neurological involvement or hemolytic anemia [TOM p752].)
+- Mouth rinse for the gingivitis? (Answer: Hydrogen peroxide [TOM p752].)
+
+
+---
+
+<a id='om_m28_smallpox'></a>
+## Smallpox (Variola)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Variola, a pox virus (TOM p738, p752).
+- Eradication certified by the WHO commission on December 9, 1979 (TOM p752).
+- High fever, vomiting, headache; extremely ill, even comatose (TOM p752).
+- Oral and pharyngeal ulcers after vesicles; non-specific (TOM p752).
+- Monoform rash separates it from chickenpox (TOM p747).
+
+> [!TIP]
+> **Clinical Pearl:** It is asked for one line: the first disease in history to be totally eliminated (TOM p752).
+
+> [!NOTE]
+> **Layman's Intuition — Class of One Age:**
+> Smallpox lesions are pupils of one class, all of one age. Chickenpox is a whole school with every age present.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Not set as a long essay now.
+* **Short Notes (5 Marks each):** (a) Smallpox and its eradication.
+* **Brief Answers (2 Marks each):** (1) Date of eradication; (2) Oral lesions of smallpox; (3) Smallpox versus chickenpox.
+
+
+#### 2. Eradication
+
+### History *(TOM p752)*
+On **December 9, 1979**, the WHO global commission for the certification of smallpox declared it eradicated throughout the world, the **first disease ever totally eliminated**.
+
+
+#### 3. Clinical Features
+
+### General *(TOM p752)*
+High fever, nausea, vomiting, chills and headache. The patient was extremely ill and could become comatose.
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p752)*
+Ulceration of the oral mucosa and pharynx was common. Multiple vesicles ruptured to ulcers of **non-specific** nature.
+
+
+#### 5. Differential Diagnosis and Prevention
+
+### Compare *(TOM p742, p747)*
+**Smallpox:** high fever, **monoform** exanthema. **Chickenpox:** crops at different stages.
+
+### Prevention *(TOM p752)*
+Immunization is called essential in early life (a statement from the time of the disease).
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **All pocks of one age: smallpox** *(monoform, TOM p747)*.
+
+**Must-draw:** Two arms side by side: smallpox with all lesions at the same stage, chickenpox with macule, vesicle and crust together. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Pox Diseases Compared (TOM p738, p742, p751-752)
+
+| Feature | Smallpox | Chickenpox | Molluscum |
+| --- | --- | --- | --- |
+| Virus | Pox virus | Herpes virus 3 | Pox virus |
+| Rash | Monoform | Polymorphous crops | Dimpled nodules |
+| Status | Eradicated | Common, vaccine | Self-limiting |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two arms side by side: smallpox with all lesions at the same stage, chickenpox with macule, vesicle and crust together.
+
+
+### High-Yield Viva Voce Pearls
+- Another name for smallpox? (Answer: Variola [TOM p752].)
+- Virus family? (Answer: Pox virus [TOM p738].)
+- When was eradication declared? (Answer: December 9, 1979 [TOM p752].)
+- Which body certified it? (Answer: The WHO global commission [TOM p752].)
+- Why is it historically special? (Answer: First disease totally eliminated from the planet [TOM p752].)
+- General symptoms? (Answer: High fever, nausea, vomiting, chills and headache [TOM p752].)
+- How ill was the patient? (Answer: Extremely ill, sometimes comatose [TOM p752].)
+- Oral lesions? (Answer: Vesicles that ruptured to non-specific ulcers [TOM p752].)
+- Other mucosal site? (Answer: Pharynx [TOM p752].)
+- Type of exanthema? (Answer: Monoform [TOM p747].)
+- How does chickenpox differ? (Answer: Lesions are in different stages at one time [TOM p742].)
+- How was it prevented? (Answer: By immunization in early life [TOM p752].)
+
+
+---
+
+<a id='om_m28_chikungunya'></a>
+## Chikungunya
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Alpha virus; Aedes aegypti, also Aedes albopictus (TOM p752).
+- Described by Robinson and Lumbsden in 1955 after a 1952 outbreak (TOM p752).
+- Fever 39 C for 2 days, rash, disabling joint pain (TOM p752).
+- Mouth: lichenoid eruption, aphthous ulcers; freckle pigmentation of the face (TOM p753).
+- No specific drug; analgesics only (TOM p753).
+
+> [!TIP]
+> **Clinical Pearl:** Fever goes in two days but the joints stay painful for five to seven. Look then for aphthae and new facial freckles (TOM p752-753).
+
+> [!NOTE]
+> **Layman's Intuition — Rust in the Hinges:**
+> The fever passes like a shower, but the hinges are left stiff and sore for days.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Not usually set as a long essay.
+* **Short Notes (5 Marks each):** (a) Chikungunya and its oral manifestations.
+* **Brief Answers (2 Marks each):** (1) Vector of chikungunya; (2) Skin signs; (3) Oral signs.
+
+
+#### 2. Cause and History
+
+### Virus and Vector *(TOM p752)*
+* An **alpha virus**, closely related to **O'nyong'nyong** virus.
+* ***Aedes aegypti*;** a mutation reported by the Pasteur Institute, Paris, lets ***Aedes albopictus*** (tiger mosquito) carry it.
+
+### History *(TOM p752)*
+* Described by **Marion Robinson and W.H.R. Lumbsden in 1955**, after an outbreak on the **Makonde Plateau in 1952**, on the border between Tanganyika and Mozambique.
+* Not considered fatal, but **200 deaths** were associated with it on Reunion Island in 2005-2006, with an outbreak in southern India. Tamil Nadu had the most cases as of July 2006 (Madurai, Tirunelveli).
+
+
+#### 3. Clinical Features
+
+### General *(TOM p752-753)*
+* **Fever** to **39 C**, for 2 days.
+* **Rash:** petechial or maculopapular; limbs and trunk.
+* **Joints:** arthralgia or arthritis of many joints, can be debilitating.
+* Headache, conjunctival infection, slight photophobia.
+* **Persistent:** joint pain, intense headache, insomnia and prostration for **5 to 7 days**.
+
+### Skin *(TOM p753)*
+Maculopapular rash, blotchy nasal erythema, lymphedema of acral areas, multiple ecchymoses, vesiculobullous lesions, sublingual hemorrhage, photo-urticaria and acral urticaria.
+
+
+#### 4. Oral Manifestations
+
+### Mouth and Face *(TOM p753)*
+**Lichenoid eruptions, aphthous ulcers,** and freckle pigmentation over the face.
+
+
+#### 5. Management
+
+### Care *(TOM p753)*
+No treatment is available. Analgesics for symptoms.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Joints, not fever, disable the patient** *(TOM p752)*.
+
+**Must-draw:** A mosquito, a body outline with knees, ankles, wrists and fingers marked as painful, and a lip with an aphthous ulcer. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Chikungunya versus Measles (TOM p746-747, p752-753)
+
+| Feature | Chikungunya | Measles |
+| --- | --- | --- |
+| Spread | Mosquito | Droplets |
+| Joints | Disabling pain | Not described |
+| Oral sign | Aphthae, lichenoid eruption | Koplik's spots |
+| Prevention | None stated | MMR vaccine |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A mosquito, a body outline with knees, ankles, wrists and fingers marked as painful, and a lip with an aphthous ulcer.
+
+
+### High-Yield Viva Voce Pearls
+- Type of virus in chikungunya? (Answer: Alpha virus [TOM p752].)
+- Main vector? (Answer: Aedes aegypti [TOM p752].)
+- Second vector after mutation? (Answer: Aedes albopictus, the tiger mosquito [TOM p752].)
+- Related virus? (Answer: O'nyong'nyong virus [TOM p752].)
+- Who described it first? (Answer: Marion Robinson and W.H.R. Lumbsden in 1955 [TOM p752].)
+- Where was the 1952 outbreak? (Answer: The Makonde Plateau [TOM p752].)
+- How high is the fever? (Answer: Up to 39 C [TOM p752].)
+- How long does the fever last? (Answer: 2 days [TOM p752].)
+- Disabling symptom? (Answer: Pain in multiple joints [TOM p752].)
+- How long do the persistent symptoms last? (Answer: About 5 to 7 days [TOM p753].)
+- Oral manifestations? (Answer: Lichenoid eruptions and aphthous ulcers [TOM p753].)
+- Facial pigmentation? (Answer: Freckle-like [TOM p753].)
+- Treatment? (Answer: Analgesics; no specific treatment [TOM p753].)
+
+
+---
+
 <a id='rad_r01_discovery_and_pioneers'></a>
 ## Discovery of X-rays and the Pioneers of Dental Radiology
 **Category:** Radiology: Physics and Biology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
@@ -65643,6 +68167,35 @@ Head not centred - ramus and posterior teeth **unequally magnified**: the side *
 | **Granuloma inguinale** | Donovan bodies, safety pin | Azithromycin (TOM p733) |
 | **LGV** | Groove sign | Chlamydia trachomatis (TOM p733) |
 | **Myiasis** | 100 to 500 eggs, 2 weeks | Hydrogen peroxide, removal (TOM p734) |
+
+
+#### 34. Oral Medicine Chapter 28: Viral Infections
+
+| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Herpes group** | HHV 1 to 8 | 3 zoster, 4 EBV, 5 CMV, 8 Kaposi's sarcoma (TOM p737-738) |
+| **Primary herpes** | Incubation 5 to 7 days; ulcers 1 to 5 mm | Marginal gingivitis (TOM p738-739) |
+| **Recurrent herpes** | 40 percent; heals in 6 to 10 days | Keratinized mucosa, same site (TOM p739-741) |
+| **HSV tests** | Culture most positive; giant cells | Antibodies peak in 3 weeks (TOM p741) |
+| **Acyclovir, primary herpes** | 200 mg five times daily, 5 days | Within 3 days of onset (TOM p742) |
+| **Chickenpox** | 2 weeks; trunk first; crops | No aspirin (TOM p742-743) |
+| **Herpes zoster** | One dermatome, one side | Antivirals within 72 hours (TOM p743-745) |
+| **Zoster doses** | Acyclovir 800 mg five times a day | Famciclovir 250 mg, valacyclovir 1 g TDS (TOM p746) |
+| **Postherpetic neuralgia** | Pain over 6 months | Vaccine after 60 years (TOM p746) |
+| **James Ramsay Hunt** | Geniculate ganglion | Ear vesicles, facial paralysis (TOM p746) |
+| **Measles** | 8 to 10 days; Koplik's spots 97 percent | 2 to 3 days before the rash (TOM p746-747) |
+| **Rubella** | 14 to 21 days; Forschheimer's sign | Deafness, heart disease, cataract (TOM p747) |
+| **Herpangina** | Coxsackie A4; 3 to 10 years | Posterior mouth, no gingivitis (TOM p748) |
+| **Hand, foot and mouth** | Coxsackie A16; 6 months to 5 years | 3 to 7 days (TOM p748) |
+| **Lymphonodular pharyngitis** | Coxsackie A10; papules 3 to 6 mm | Never ulcerates (TOM p749) |
+| **Cytomegalovirus** | HHV-5; owl's eye | Deep ulcers in AIDS (TOM p749-750) |
+| **Foot and mouth disease** | Cattle, milk | Heals within two weeks (TOM p750) |
+| **Condyloma acuminatum** | HPV; 1 to 3 months | Cauliflower surface (TOM p750) |
+| **Verruca vulgaris** | HPV 2, 4, 6, 40 | Liquid nitrogen (TOM p750-751) |
+| **Molluscum contagiosum** | 14 to 50 days; dimpled 5 mm nodule | Henderson-Paterson bodies (TOM p751) |
+| **Infectious mononucleosis** | EBV; Paul Bunnell, monospot | Palatal petechiae; no sport (TOM p751-752) |
+| **Smallpox** | Eradicated December 9, 1979 | Monoform rash (TOM p747, p752) |
+| **Chikungunya** | Aedes aegypti; alpha virus | Aphthae, joint pain (TOM p752-753) |
 
 
 ### High-Yield Viva Voce Pearls

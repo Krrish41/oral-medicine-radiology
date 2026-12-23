@@ -9490,3 +9490,378 @@ LAYMAN_ANALOGIES.update({
 })
 
 FLASHCARDS.update(_cards25(_chapters_of("om_bacterial_infections")))
+
+
+# ---------------------------------------------------------------- TOM Chapter 28 (viral infections)
+
+def _ves28(cx, cy, pts, r=5, fill="#fde68a", ring="#ef4444"):
+    """Cluster of vesicles on red bases at relative points."""
+    return "".join(_glow(cx + a, cy + b, r * 1.9, r * 1.7, ring, 0.55) for a, b in pts) + "".join(_oval(cx + a, cy + b, r, r * 0.9, fill, "#b45309", 1) for a, b in pts)
+
+
+def _hand28(x, y, fill=_SKN):
+    r = "".join(f'<rect x="{x + a - 7}" y="{y + b}" width="14" height="{h}" rx="7" fill="{fill}" stroke="#7c2d12"/>' for a, b, h in ((-27, -48, 54), (-9, -60, 62), (9, -56, 60), (27, -42, 50)))
+    return r + _path(f"M{x - 35} {y - 4} L{x + 35} {y - 4} L{x + 58} {y - 22} Q{x + 66} {y - 14} {x + 56} {y - 4} L{x + 30} {y + 34} Q{x} {y + 54} {x - 28} {y + 36} Z", "#7c2d12", 1.5, fill)
+
+
+def _step28(x, y, items, w=230, gap=36):
+    return "".join(_box(x - w / 2, y - 70 + gap * i, w, 28, a, c, 11) for i, (a, c) in enumerate(items))
+
+
+def _svg_m28_class():
+    def vir(x, y):
+        import math as _m
+        r = _rays(x, y, 58, 68, 20, col="#f472b6") + _oval(x, y, 58, 58, "#1e3a5f", "#fbbf24", 4) + _oval(x, y, 44, 44, "#334155", "none", 0)
+        h = " L".join(f"{x + 30 * _m.cos(_m.pi / 3 * i):.0f} {y + 30 * _m.sin(_m.pi / 3 * i):.0f}" for i in range(6))
+        r += _path(f"M{h} Z", "#93c5fd", 3, "#1e1b4b") + _path(f"M{x - 12} {y - 8} q8 -10 12 0 t12 0 M{x - 12} {y + 8} q8 -10 12 0 t12 0", "#f87171", 2.5)
+        for a, b, yy, n in ((56, -12, -44, "lipid envelope"), (40, 8, -8, "tegument"), (26, 14, 26, "icosahedral capsid"), (8, 6, 56, "DNA")):
+            r += _line(x + a, y + b, x + 88, y + yy, _YEL) + _t(x + 92, y + yy + 4, n, _YEL, 11, "start")
+        return r
+    def lst(x, y):
+        r = ""
+        for i, (n, s) in enumerate((("HHV 1", "herpes simplex 1: mouth, lips"), ("HHV 2", "herpes simplex 2: genital"), ("HHV 3", "varicella zoster"), ("HHV 4", "Epstein-Barr"), ("HHV 5", "cytomegalovirus"), ("HHV 6, 7", "roseola infantum"), ("HHV 8", "Kaposi's sarcoma"))):
+            r += _t(x - 100, y - 62 + 22 * i, n, _YEL, 12, "start", "700") + _t(x - 28, y - 62 + 22 * i, s, _WHT, 11, "start")
+        return r
+    return _m12("THE HERPES VIRUS AND ITS FAMILY (TOM p737-738)", [
+        ("VIRION", lambda x, y: vir(x - 70, y), ["Envelope comes from the host cell membrane"]),
+        ("NUMBERED LIST", lst, ["Simian herpes virus B completes the group"])],
+        [("RNA: measles, mumps, rubella", _WHT), ("RNA: coxsackie diseases", _WHT), ("DNA: herpes, pox, warts", _WHT)],
+        [("A virus carries either RNA or DNA and reproduces only inside a living cell", _YEL)], cap=46, art=160)
+
+
+def _svg_m28_general():
+    def path(x, y):
+        r = _lip20(x - 250, y + 6, 0.9, _ves28(x - 230, y + 24, ((0, 0), (12, 4), (6, -8)))) + _path(f"M{x - 160} {y + 14} C{x - 90} {y - 30} {x - 40} {y + 40} {x + 40} {y}", "#fde047", 5)
+        r += _oval(x + 92, y, 54, 32, "#a16207", "#fde68a", 2) + "".join(_oval(x + 92 + a, y + b, 9, 9, "#fef3c7", "#a16207", 1) + _dots([(x + 92 + a, y + b)], 3, "#ef4444") for a, b in ((-26, -4), (-4, 10), (0, -14), (24, -2), (22, 16)))
+        r += _arr(x - 130, y - 32, x + 10, y - 32, "#fca5a5") + _t(x - 60, y - 42, "1. infection travels in", _RED, 11) + _arr(x + 10, y + 50, x - 130, y + 50, "#fbbf24") + _t(x - 60, y + 70, "3. reactivation travels out", _YEL, 11)
+        return r + _t(x + 150, y - 48, "2. LATENT in the trigeminal ganglion", _GRN, 11, weight="700") + _t(x + 270, y - 20, "triggers: fever, sunlight,", _WHT, 11) + _t(x + 270, y - 2, "trauma, menstruation,", _WHT, 11) + _t(x + 270, y + 16, "low immunity", _WHT, 11)
+    return _m12("HERPES SIMPLEX: IN, HIDE, OUT (TOM p738-739)", [("LIP TO GANGLION AND BACK", path, [("Virus may also stay latent in the epithelium of the lip", _YEL)])],
+        [("Whitlow: finger", _WHT), ("Gladiatorum: wrestlers", _WHT), ("Eczema herpeticum", _WHT), ("Eye: may blind", _RED)],
+        [("Primary: no circulating antibodies. Recurrent: antibodies already present", _WHT)], cap=36, art=170)
+
+
+def _svg_m28_primary():
+    gum = lambda x, y: _gum21(x, y, 8, "#dc2626") + _dots([(x - 58, y + 26), (x - 20, y + 30), (x + 22, y + 27), (x + 60, y + 31), (x - 40, y + 38), (x + 42, y + 40)], 3.6, "#fde68a")
+    tng = lambda x, y: _tng(x, y, 1.0, over=_ves28(x, y, ((-28, -6), (-20, 2), (-30, 8), (16, 14), (24, 8), (20, 24), (-6, 36)), 4))
+    def sec(x, y):
+        r = ""
+        for i, (k, n) in enumerate((("v", "vesicle"), ("u", "rupture"), ("c", "ulcers join"))):
+            cx = x - 82 + 82 * i
+            r += f'<rect x="{cx - 37}" y="{y}" width="74" height="40" fill="#3b1f35"/>'
+            if k == "v":
+                r += f'<rect x="{cx - 37}" y="{y - 8}" width="74" height="12" fill="#f9a8d4"/>' + _dome(cx, y - 6, 17, 18, "#fde68a")
+            else:
+                g = 12 if k == "u" else 26
+                r += f'<rect x="{cx - 37}" y="{y - 8}" width="{37 - g}" height="12" fill="#f9a8d4"/><rect x="{cx + g}" y="{y - 8}" width="{37 - g}" height="12" fill="#f9a8d4"/>' + _path(f"M{cx - g} {y + 2} H{cx + g}", "#fde68a", 5)
+            r += _t(cx, y + 58, n, _WHT, 11)
+        return r
+    return _m12("PRIMARY HERPETIC GINGIVOSTOMATITIS (TOM p738-739)", [
+        ("GINGIVA", gum, [("Generalized acute marginal gingivitis", _YEL), "Entire gingiva swollen, with ulcers"]),
+        ("TONGUE", tng, ["Also hard palate, cheek and lips"]),
+        ("LESION IN SECTION", sec, [("Ulcers 1 to 5 mm, scalloped when joined", _YEL)])],
+        [("Incubation 5 to 7 days", _WHT), ("Prodrome 1 to 2 days, fever", _WHT), ("Heals in 7 to 14 days, no scar", _GRN)],
+        [("Acyclovir 200 mg five times daily for 5 days, started within 3 days of onset", _GRN)], cap=56)
+
+
+def _svg_m28_recurrent():
+    def row(x, y):
+        pics = (("TINGLE", "", "burning, tautness"),
+                ("VESICLES", _ves28(x - 100, y + 14, ((-8, 0), (4, -6), (4, 8), (16, 2)), 5), "cluster, gray or white"),
+                ("ULCER", _pat(x + 110, y + 14, ((-16, -8), (0, -13), (18, -6), (18, 8), (0, 12), (-16, 8)), "#b91c1c", "#fca5a5", 3), "ruptures quickly"),
+                ("CRUST", _pat(x + 320, y + 14, ((-18, -9), (0, -14), (20, -7), (20, 9), (0, 14), (-18, 9)), "#78350f", "#b45309", 2), "brownish; heals 6 to 10 days"))
+        r = ""
+        for i, (n, o, c) in enumerate(pics):
+            cx = x - 315 + 210 * i
+            r += _lip20(cx, y - 2, 0.85, o) + _t(cx, y - 58, n, _YEL, 12, weight="700") + _t(cx, y + 62, c, _WHT, 11)
+            if i == 0:
+                r += _path(f"M{cx + 4} {y + 14} l8 -8 l4 9 l8 -8", "#fbbf24", 2.5)
+        return r
+    return _m12("RECURRENT HERPES (TOM p739-742)", [("HERPES LABIALIS IN FOUR STEPS", row, [("Vermilion border and the skin beside it; 1 to 3 mm up to 1 to 2 cm", _YEL)])],
+        [("Intraoral: hard palate, gingiva, tongue", _WHT), ("1 to 2 mm, same site each time", _WHT), ("Low immunity: any site, large", _RED)],
+        [("Satellite ulcers at the edge help the diagnosis in immunocompromised patients", _WHT), ("5 percent acyclovir, 3 percent penciclovir or 10 percent docosanol, 4 to 6 times a day at the first sign", _GRN)], cap=36, art=160)
+
+
+def _svg_m28_diagnosis():
+    def giant(x, y):
+        r = _pat(x, y, ((-62, -28), (-14, -58), (52, -42), (68, 8), (32, 50), (-34, 50), (-70, 14)), "#4c1d95", "#a78bfa", 2)
+        for a, b in ((-24, -20), (2, -28), (24, -12), (-28, 8), (-4, 4), (22, 16), (-6, 28)):
+            r += _oval(x + a, y + b, 14, 12, "#c4b5fd", "#6d28d9", 1.5) + _oval(x + a, y + b, 5, 5, "#db2777", "none", 0)
+        return r
+    def ddx(x, y):
+        r = ""
+        for i, (a, b, c) in enumerate((("cluster + gingivitis", "HERPES SIMPLEX", _YEL), ("soft palate, fauces", "HERPANGINA", _WHT), ("hands and feet", "HAND, FOOT, MOUTH", _WHT), ("one side, one nerve", "ZOSTER", _RED), ("target skin lesions", "ERYTHEMA MULTIFORME", _WHT))):
+            yy = y - 68 + 31 * i
+            r += _t(x - 40, yy + 4, a, "#cbd5e1", 11, "end") + _arr(x - 32, yy, x - 4, yy) + _t(x + 4, yy + 4, b, c, 11, "start", "700")
+        return r
+    return _m12("HERPES SIMPLEX: TESTS AND LOOK-ALIKES (TOM p741)", [
+        ("SMEAR FROM THE LESION BASE", giant, [("Multinucleated giant cell", _YEL), "Intranuclear inclusions (Lipschutz bodies)"]),
+        ("ASK ONE QUESTION EACH", ddx, ["Site, cluster, gingiva and skin decide"])],
+        [("Culture: most positive", _GRN), ("Fluorescence beats cytology", _WHT), ("Antibody peak: 3 weeks", _WHT)],
+        [("Stains: Wright Giemsa and Papanicolaou. Foscarnet for acyclovir-resistant virus", _WHT)], cap=56, art=160)
+
+
+def _svg_m28_chickenpox():
+    def trunk(x, y):
+        r = _person(x, y + 2, 1.15, "#8d6e63")
+        return r + _dots([(x - 10, y - 24), (x + 6, y - 16), (x - 4, y - 6), (x + 10, y - 2), (x - 8, y + 8), (x + 4, y + 16)], 3.2, "#f87171") + _dots([(x - 4, y - 58), (x + 5, y - 50), (x - 25, y - 14), (x + 26, y - 6), (x - 10, y + 44), (x + 11, y + 50)], 2, "#f87171") + _t(x + 74, y - 8, "1. trunk", _YEL, 11) + _t(x + 74, y - 52, "2. face", _WHT, 11) + _t(x + 74, y + 48, "3. limbs", _WHT, 11)
+    dew = lambda x, y: _pat(x, y, ((-52, -22), (-16, -48), (36, -40), (56, 4), (30, 44), (-24, 46), (-56, 18)), "#f472b6") + _oval(x, y, 23, 21, "#dbeafe", "#93c5fd", 2) + _oval(x - 7, y - 7, 6, 4, "#ffffff", "none", 0)
+    def crops(x, y):
+        r = f'<rect x="{x - 100}" y="{y - 46}" width="200" height="86" rx="12" fill="{_SKN}"/>'
+        r += _oval(x - 74, y - 6, 8, 6, "#ef4444", "none", 0) + _oval(x - 26, y - 6, 10, 9, "#ef4444", "#b91c1c") + _ves28(x + 24, y - 6, ((0, 0),), 9, "#dbeafe") + _pat(x + 74, y - 6, ((-12, -8), (4, -13), (14, -2), (8, 11), (-9, 10)), "#78350f")
+        return r + "".join(_t(x + a, y + 26, n, "#451a03", 10.5, weight="700") for a, n in ((-74, "macule"), (-26, "papule"), (24, "vesicle"), (74, "crust")))
+    return _m12("CHICKENPOX (TOM p742-743)", [
+        ("SPREAD", trunk, ["Incubation 2 weeks; winter and spring"]),
+        ("DEWDROP ON ROSE PETAL", dew, [("Central vesicle in a zone of erythema", _YEL)]),
+        ("CROPS", crops, [("Different stages at the same time", _YEL)])],
+        [("Mouth: small ulcers like aphthae", _WHT), ("No aspirin: Reye's syndrome", _RED), ("Vaccine: 12 and 18 months", _GRN)],
+        [("Acyclovir 800 mg five times a day for 5 days. Calamine and warm soap baths for the itch", _GRN)], cap=46, art=150)
+
+
+def _svg_m28_zoster():
+    def face(x, y):
+        r = _face(x, y, 1.1) + _path(f"M{x + 46} {y - 28} Q{x + 24} {y - 6} {x + 2} {y - 4} M{x + 52} {y + 4} Q{x + 30} {y + 26} {x + 16} {y + 34}", "#fbbf24", 2, "none", "4,3") + _line(x, y - 66, x, y + 66, "#fbbf24", True)
+        r += _ves28(x, y, ((26, -46), (14, -38), (30, -34), (30, 8), (40, 4), (24, 16)), 4)
+        return r + _t(x + 78, y - 40, "V1", _YEL, 12, weight="700") + _t(x + 78, y + 2, "V2", _YEL, 12, weight="700") + _t(x + 78, y + 42, "V3", _YEL, 12, weight="700")
+    pal = lambda x, y: _pal20(x, y, over=_ves28(x, y, ((22, -22), (32, -8), (24, 4), (34, 14), (20, 18)), 5) + _line(x, y - 44, x, y + 40, "#fbbf24", True))
+    def clock(x, y):
+        r = _oval(x, y, 46, 46, "#1e293b", "#fbbf24", 3) + _path(f"M{x} {y} L{x} {y - 40} A40 40 0 1 1 {x - 40} {y} Z", "none", 0, "#166534")
+        return r + _line(x, y, x, y - 34, "#e2e8f0") + _line(x, y, x + 22, y + 10, "#e2e8f0") + _t(x, y + 32, "72 h", _WHT, 13, weight="700")
+    return _m12("HERPES ZOSTER (TOM p743-746)", [
+        ("ONE NERVE, ONE SIDE", lambda x, y: face(x - 16, y), [("Stops at the midline", _YEL), "Side of the nose: Hutchinson's sign"]),
+        ("PALATE", pal, ["Pain first, then vesicles, then 1 to 5 mm ulcers"]),
+        ("START ANTIVIRALS", clock, [("Within 72 hours of the first symptom", _GRN), "Later too in ophthalmic zoster and low immunity"])],
+        [("Prodrome 2 to 4 days", _WHT), ("Skin heals in 2 to 4 weeks, scar", _WHT), ("Non-vital teeth later", _RED)],
+        [("Acyclovir 800 mg five times a day, famciclovir 250 mg or valacyclovir 1 g three times a day", _GRN)], cap=62, art=150)
+
+
+def _svg_m28_phn():
+    lad = lambda x, y: _step28(x, y, (("1. lidocaine, capsaicin on the skin", _GRN), ("2. amitriptyline, nortriptyline", "#60a5fa"), ("3. gabapentin, pregabalin", "#a78bfa"), ("4. steroid injection, nerve surgery", "#fb7185")), 250)
+    def ear(x, y):
+        r = _prof(x, y) + _ves28(x + 15, y + 2, ((0, -7), (2, 2), (-2, 9)), 3.4) + _path(f"M{x + 2} {y - 18} Q{x - 6} {y + 18} {x - 36} {y + 24} M{x + 2} {y - 18} Q{x - 14} {y - 30} {x - 32} {y - 24}", "#fde047", 2.5) + _oval(x + 2, y - 18, 9, 7, "#a16207", "#fde68a") + _line(x + 11, y - 18, x + 78, y - 8, _YEL)
+        return r + _t(x + 82, y - 4, "geniculate ganglion", _YEL, 11, "start") + _t(x + 82, y + 14, "facial paralysis", _RED, 11, "start") + _t(x + 82, y + 32, "tinnitus, vertigo", _WHT, 11, "start")
+    return _m12("AFTER ZOSTER (TOM p746)", [
+        ("POSTHERPETIC NEURALGIA: LADDER", lad, [("Pain for more than 6 months", _YEL), "Older people, more in women"]),
+        ("JAMES RAMSAY HUNT SYNDROME", lambda x, y: ear(x - 70, y), [("Vesicles in the ear and mouth", _YEL), "Pain of the meatus and pinna; hoarse voice"])],
+        [("Nerve: demyelination, sclerosis", _WHT), ("Dorsal horn cells: atrophy", _WHT), ("Vaccine after 60 years", _GRN)],
+        [("Early antiviral treatment of zoster lowers the risk of neuralgia", _GRN)], cap=56, art=160)
+
+
+def _svg_m28_measles():
+    def cheek(x, y):
+        r = f'<rect x="{x - 100}" y="{y - 56}" width="200" height="112" rx="16" fill="#e11d48"/>' + "".join(f'<rect x="{x - 92 + 40 * i}" y="{y + 26}" width="34" height="34" rx="8" fill="#f1f5f9" stroke="#64748b"/>' for i in range(4))
+        pts = [(-50, -30), (-30, -20), (-12, -34), (8, -22), (28, -32), (46, -18), (-42, -6), (-18, -4), (6, -2), (30, -6), (-28, 10), (18, 10), (54, 4)]
+        return r + _dots([(x + a, y + b) for a, b in pts], 6.5, "#881337") + _dots([(x + a, y + b) for a, b in pts], 2.8, "#e0f2fe")
+    face = lambda x, y: _face(x, y) + _dots([(x + a, y + b) for a, b in ((-20, -44), (-4, -50), (14, -46), (28, -36), (-32, -32), (0, -36), (-48, 16), (48, 16), (-28, 8), (28, 10), (-20, 20), (22, 24))], 4, "#ef4444")
+    def line(x, y):
+        r = _arr(x - 105, y, x + 108, y, "#94a3b8")
+        for a, n, m, c in ((-88, "day 0", "exposed", _WHT), (-22, "8 to 10 d", "prodrome", _WHT), (28, "spots", "2 to 3 d before", _YEL), (82, "rash", "fades 4 to 5 d", _RED)):
+            r += _oval(x + a, y, 6, 6, c, "#0b1329") + _t(x + a, y - 14, n, c, 10.5, weight="700")
+            r += _t(x + a, y + (22 if a in (-88, 28) else 38), m, _WHT, 10)
+        return r
+    return _m12("MEASLES (RUBEOLA) (TOM p746-747)", [
+        ("KOPLIK'S SPOTS: CHEEK", cheek, [("Grains of salt on a red background", _YEL), "97 percent; pathognomonic"]),
+        ("RASH", face, ["Face, hair-line and behind the ear first", "Blotchy; blanches on pressure"]),
+        ("TIME LINE", line, [("Spots come before the rash", _YEL)])],
+        [("Paramyxovirus", _WHT), ("MMR vaccine", _GRN), ("Noma, otitis, encephalitis", _RED)],
+        [("Immunoglobulin: 250 mg under 1 year of age, 500 mg above", _GRN)], cap=56, art=150)
+
+
+def _svg_m28_rubella():
+    pal = lambda x, y: _throat27(x, y, "#f87171", _dots([(x - 34, y - 32), (x - 22, y - 36), (x - 12, y - 30), (x + 12, y - 31), (x + 24, y - 37), (x + 36, y - 31), (x, y - 26)], 3.4, "#7f1d1d"))
+    def inf(x, y):
+        r = _oval(x, y - 34, 24, 26, "#a78f86", "#cbd5e1") + _oval(x, y + 28, 24, 34, "#a78f86", "#cbd5e1") + _oval(x - 9, y - 36, 5, 4, "#e2e8f0", "#1e293b", 1) + _oval(x + 9, y - 36, 5, 4, "#e2e8f0", "#1e293b", 1) + _oval(x + 26, y - 32, 5, 8, "#a78f86", "#cbd5e1", 1) + _path(f"M{x + 6} {y + 18} q-10 -12 -10 0 q0 8 10 14 q10 -6 10 -14 q0 -12 -10 0", "#7f1d1d", 1, "#ef4444")
+        for a, b, yy, n in ((-14, -36, -44, "cataract"), (30, -32, -28, "deafness"), (14, 24, 26, "heart disease")):
+            s = -1 if a < 0 else 1
+            r += _line(x + a, y + b, x + 62 * s, y + yy, _YEL) + _t(x + 66 * s, y + yy + 4, n, _YEL, 11, "end" if s < 0 else "start")
+        return r
+    return _m12("RUBELLA (GERMAN MEASLES) (TOM p747)", [
+        ("FORSCHHEIMER'S SIGN", pal, [("Small dark red papules on the soft palate", _YEL), "Petechiae may also be seen"]),
+        ("CONGENITAL RUBELLA SYNDROME", inf, [("Infection in utero", _RED)])],
+        [("Togavirus", _WHT), ("Incubation 14 to 21 days", _WHT), ("Suboccipital, postauricular nodes", _WHT)],
+        [("Milder than measles. Discrete pink macules that fade as they spread. Serology confirms", _WHT)], cap=50, art=150)
+
+
+def _svg_m28_herpangina():
+    pts = ((-34, -32), (-22, -36), (-10, -28), (12, -29), (24, -37), (36, -31), (-52, -6), (53, -4))
+    back = lambda x, y: _throat27(x, y, "#ef4444", _ves28(x, y, pts, 3.4, "#cbd5e1"))
+    def front(x, y):
+        return _gum21(x, y - 6, 8, "#dc2626") + _dots([(x - 58, y + 20), (x - 20, y + 24), (x + 22, y + 21), (x + 60, y + 25), (x - 36, y + 34), (x + 42, y + 34)], 3.6, "#fde68a")
+    return _m12("HERPANGINA VERSUS PRIMARY HERPES (TOM p748)", [
+        ("HERPANGINA: BACK OF THE MOUTH", back, [("Soft palate, pillars, tonsil, pharynx", _YEL), ("No marginal gingivitis", _GRN)]),
+        ("HERPES SIMPLEX: FRONT OF THE MOUTH", front, [("Generalized marginal gingivitis", _RED), "Not epidemic; more severe"])],
+        [("Coxsackie A4 mostly", _WHT), ("3 to 10 years; June to October", _WHT), ("Ulcers 1 to 2 mm, gray base", _WHT)],
+        [("Fecal-oral spread: wash hands. Heals in 1 week without treatment", _GRN)], cap=50, art=150)
+
+
+def _svg_m28_hfmd():
+    hand = lambda x, y: _hand28(x, y + 6) + _ves28(x, y + 6, ((-16, 8), (4, 16), (20, 4), (-9, -34), (27, -22), (-4, 32)), 4, "#cbd5e1")
+    foot = lambda x, y: _path(f"M{x - 22} {y - 34} Q{x - 32} {y + 10} {x - 20} {y + 46} Q{x} {y + 64} {x + 18} {y + 46} Q{x + 14} {y + 6} {x + 28} {y - 26} Q{x + 6} {y - 48} {x - 22} {y - 34} Z", "#7c2d12", 1.5, _SKN) + "".join(_oval(x + a, y + b, r, r + 1, _SKN, "#7c2d12", 1.2) for a, b, r in ((-20, -46, 9), (-4, -52, 7), (8, -50, 6), (19, -45, 6), (28, -37, 5))) + _ves28(x, y, ((-12, -16), (8, -12), (-6, 10), (4, 36), (-10, 30)), 4, "#cbd5e1")
+    tng = lambda x, y: _tng(x, y, 0.95, "#e11d48", over=_ves28(x, y, ((-24, 0), (18, -6), (26, 16), (-10, 24), (8, 38)), 4.4))
+    return _m12("HAND, FOOT AND MOUTH DISEASE (TOM p748-749)", [
+        ("HAND", hand, ["Also arms, legs and sometimes buttocks"]), ("FOOT", foot, ["Maculopapular and vesicular lesions"]), ("MOUTH", tng, ["Hard palate, tongue and cheek", ("Child refuses to eat", _YEL)])],
+        [("Coxsackie A16; A5, 7, 9, 10; B2, B5", _WHT), ("6 months to 5 years", _WHT), ("Lasts 3 to 7 days", _GRN)],
+        [("Gingiva is spared and lesions are not clustered, unlike herpes simplex (TOM p741)", _YEL)], cap=52, art=140)
+
+
+def _svg_m28_lympho():
+    th = lambda x, y: _throat27(x, y, "#f87171", "".join(_oval(x + a, y + b, 6, 5, "#fef3c7", "#dc2626", 2) for a, b in ((-34, -32), (-18, -33), (18, -33), (34, -32), (0, -22), (-54, 0), (54, 0))))
+    def sec(x, y):
+        r = ""
+        for a, n, m in ((-85, "HERPANGINA", "fluid, then ulcer"), (85, "LYMPHONODULAR", "solid, never ulcerates")):
+            r += _muc(x + a, y + 4, 140, 44) + _dome(x + a, y + 6, 32, 34, "#93c5fd" if a < 0 else "#fde68a") + _t(x + a, y - 48, n, _YEL, 11, weight="700") + _t(x + a, y + 66, m, _WHT, 11)
+        return r + _dots([(x + 85 + i, y + j) for i, j in ((-18, -2), (-8, -12), (4, -18), (14, -8), (22, 0), (-6, 0), (6, -4), (-16, -12))], 3.4, "#6d28d9")
+    return _m12("ACUTE LYMPHONODULAR PHARYNGITIS (TOM p749)", [
+        ("THROAT", th, [("Yellow-white papules 3 to 6 mm", _YEL), "Uvula, soft palate, pillars, oropharynx"]),
+        ("VESICLE VERSUS PAPULE", sec, ["Tender, superficial, bilateral"])],
+        [("Coxsackie A10", _WHT), ("Incubation 5 days", _WHT), ("Fever 41 C", _RED), ("Oral lesions: 6 to 10 days", _GRN)],
+        [("Antipyretic, topical anesthetic, hydration. Self-limiting in one to two weeks", _GRN)], cap=50, art=150)
+
+
+def _svg_m28_cmv():
+    def owl(x, y):
+        r = _oval(x, y, 62, 54, "#7c3aed", "#c4b5fd", 2) + _oval(x, y, 36, 34, "#f5f3ff", "#a78bfa", 1.5) + _oval(x, y, 19, 19, "#4c0519", "none", 0)
+        return r + "".join(_oval(x + a, y + b, 14, 12, "#a78bfa", "#6d28d9") + _oval(x + a, y + b, 5, 5, "#4c1d95", "none", 0) for a, b in ((-88, -28), (-86, 24), (88, -26), (90, 24)))
+    tng = lambda x, y: _tng(x, y, 1.0, over=_oval(x + 20, y + 14, 17, 14, "#450a0a", "#fca5a5", 3) + _oval(x + 20, y + 15, 9, 7, "#fde68a", "none", 0))
+    def body(x, y):
+        r = _person(x, y, 1.15)
+        for b, n, c, s in ((-56, "eye: may blind", _RED, 1), (-46, "salivary gland", _YEL, -1), (-14, "lung", _WHT, 1), (2, "liver", _WHT, -1), (18, "colon", _RED, 1)):
+            r += _line(x + 5 * s, y + b, x + 48 * s, y + b, c) + _t(x + 52 * s, y + b + 4, n, c, 11, "start" if s > 0 else "end")
+        return r
+    return _m12("CYTOMEGALOVIRUS (HHV-5) (TOM p749-750)", [
+        ("OWL'S EYE CELL", owl, [("Dark inclusion in a clear halo", _YEL)]), ("ORAL ULCER", tng, [("Deep and penetrating", _RED), "Mostly in AIDS"]), ("ORGANS", body, ["Acute sialadenitis, xerostomia"])],
+        [("60 percent seropositive", _WHT), ("Placenta, milk, blood, saliva", _WHT), ("Gingival hyperplasia", _WHT)],
+        [("Latent in salivary gland cells, endothelium, macrophages, lymphocytes. Intravenous ganciclovir heals most ulcers", _GRN)], cap=50, art=150)
+
+
+def _svg_m28_fmd():
+    def chain(x, y):
+        c = x - 270
+        r = _oval(c, y, 58, 32, "#f1f5f9", "#475569", 2) + _oval(c - 68, y - 20, 20, 16, "#f1f5f9", "#475569", 2) + _pat(c + 10, y - 6, ((-18, -10), (4, -18), (20, -4), (8, 14), (-14, 10)), "#1e293b") + _dots([(c - 72, y - 23)], 2.6, "#0b1329") + "".join(f'<rect x="{c + a}" y="{y + 26}" width="9" height="30" fill="#cbd5e1"/>' for a in (-42, -24, 18, 36)) + _path(f"M{c - 58} {y - 34} l6 -12 M{c - 78} {y - 34} l-6 -12", "#cbd5e1", 3)
+        r += _arr(x - 180, y, x - 80, y) + _path(f"M{x - 52} {y - 38} L{x - 44} {y + 40} H{x - 4} L{x + 4} {y - 38} Z", "#cbd5e1", 2, "#1e293b") + _path(f"M{x - 50} {y - 18} L{x - 44} {y + 39} H{x - 4} L{x + 2} {y - 18} Z", "none", 0, "#f8fafc") + _t(x - 24, y + 60, "milk", _WHT, 11) + _arr(x + 26, y, x + 120, y)
+        r += _tng(x + 180, y, 0.85, over=_ves28(x + 180, y, ((-18, 0), (12, -8), (18, 14), (-6, 24)), 4)) + _hand28(x + 296, y + 6) + _ves28(x + 296, y + 6, ((-12, 8), (8, 16), (16, 2)), 4, "#cbd5e1")
+        return r
+    return _m12("FOOT AND MOUTH DISEASE (TOM p750)", [("FROM CATTLE TO MAN", chain, [("Man is rarely affected. Lips, tongue, palate and oropharynx; palms and soles in some", _YEL)])],
+        [("Aphthous fever", _WHT), ("Picornavirus group", _WHT), ("Heals within two weeks", _GRN)],
+        [("Not the same as hand, foot and mouth disease, a coxsackie infection of children", _RED)], cap=36, art=160)
+
+
+def _svg_m28_condyloma():
+    def cau(x, y):
+        r = _muc(x, y + 20, 210, 40) + _path(f"M{x - 16} {y + 24} L{x - 12} {y} H{x + 12} L{x + 16} {y + 24} Z", "none", 0, "#f472b6")
+        return r + "".join(_oval(x + a, y + b, 13, 12, "#f9a8d4", "#be185d", 1.2) for a, b in ((-38, -2), (-26, -18), (-8, -28), (12, -28), (30, -18), (40, -2), (-18, -6), (2, -12), (20, -4)))
+    feh = lambda x, y: _muc(x, y + 20, 210, 40) + _path(f"M{x - 62} {y + 21} Q{x - 58} {y + 6} {x - 40} {y + 6} H{x + 40} Q{x + 58} {y + 6} {x + 62} {y + 21} Z", "#be185d", 1.5, "#f9a8d4") + _dots([(x - 44 + 11 * i, y + 11 + 3 * (i % 2)) for i in range(9)], 1.8, "#be185d")
+    return _m12("CONDYLOMA ACUMINATUM (TOM p750)", [
+        ("CONDYLOMA: CAULIFLOWER", cau, [("Pink, fleshy, papillary; may exceed 1 cm", _YEL), "Sessile or pedunculated, sharp outline"]),
+        ("FOCAL EPITHELIAL HYPERPLASIA: PLAQUE", feh, ["Fine granular surface, plaque-like shape"])],
+        [("HPV", _WHT), ("Incubation 1 to 3 months", _WHT), ("History of oral sex", _WHT), ("PCR", _YEL)],
+        [("Excision, electro- or cryosurgery, CO2 laser; podophyllin, cantharidin, 5-fluorouracil; interferon", _GRN), ("Condyloma latum is different: flat, secondary syphilis (TOM p716)", _RED)], cap=50, art=140)
+
+
+def _svg_m28_verruca():
+    def sec(x, y):
+        r = f'<rect x="{x - 130}" y="{y + 16}" width="260" height="46" fill="#3b1f35"/><rect x="{x - 130}" y="{y + 16}" width="62" height="10" fill="#f9a8d4"/><rect x="{x + 68}" y="{y + 16}" width="62" height="10" fill="#f9a8d4"/>'
+        for a, h in ((-56, 34), (-34, 52), (-12, 62), (12, 62), (34, 52), (56, 34)):
+            r += _path(f"M{x + a - 11} {y + 30} L{x + a - 8} {y + 30 - h} Q{x + a} {y + 12 - h} {x + a + 8} {y + 30 - h} L{x + a + 11} {y + 30} Z", "#be185d", 1, "#f9a8d4") + _path(f"M{x + a - 8} {y + 28 - h} Q{x + a} {y + 10 - h} {x + a + 8} {y + 28 - h}", "#fef3c7", 5)
+            r += _path(f"M{x + a - 5} {y + 28} L{x + a * 0.72:.0f} {y + 52} L{x + a + 5} {y + 28} Z", "none", 0, "#f9a8d4")
+        return r
+    hand = lambda x, y: _hand28(x, y + 6) + "".join(_blob(x + a, y + b, r, "#a16207", "#fef3c7", 1.5) for a, b, r in ((-9, -28, 9), (12, 18, 8)))
+    lip = lambda x, y: _lip20(x, y, 1.0, _blob(x + 26, y + 20, 12, "#94a3b8", "#f8fafc", 1.5))
+    return _m12("VERRUCA VULGARIS (COMMON WART) (TOM p750-751)", [
+        ("SECTION", sec, [("Finger-like projections, thick keratin", _YEL), "Rete ridges bend inward: cupping"]), ("HAND FIRST", hand, ["Pink, yellow or white; rough, pebbly"]), ("LIP BY AUTOINOCULATION", lip, ["Vermilion, labial mucosa, anterior tongue", ("Usually white in the mouth", _YEL)])],
+        [("HPV 2, 4, 6, 40", _WHT), ("Children", _WHT), ("Keratin horn in some", _WHT)],
+        [("Liquid nitrogen is the treatment of choice; surgical excision for oral lesions", _GRN)], cap=52, art=140)
+
+
+def _svg_m28_molluscum():
+    def dome(x, y):
+        r = _muc(x, y + 28, 230, 34) + _path(f"M{x - 64} {y + 34} Q{x - 74} {y - 34} {x - 24} {y - 42} Q{x - 10} {y - 42} {x - 8} {y - 18} Q{x} {y - 8} {x + 8} {y - 18} Q{x + 10} {y - 42} {x + 24} {y - 42} Q{x + 74} {y - 34} {x + 64} {y + 34} Z", "#be185d", 2, "#f9a8d4")
+        for a, b in ((-40, -18), (-22, -22), (-50, 2), (-32, 0), (-14, 2), (4, 6), (22, -20), (40, -16), (18, 0), (34, 2), (50, 4), (-40, 20), (-20, 20), (0, 24), (20, 20), (40, 20)):
+            r += _oval(x + a, y + b, 7, 6, "#e11d48", "#881337", 1)
+        return r + _t(x, y - 52, "central depression", _YEL, 11)
+    def site(x, y):
+        r = _person(x, y, 1.15)
+        for b, n, s in ((-44, "lips, tongue, cheek", 1), (6, "lower abdomen", -1), (20, "genitals", 1), (36, "inner thigh", -1)):
+            r += _line(x + 6 * s, y + b, x + 48 * s, y + b, _YEL) + _t(x + 52 * s, y + b + 4, n, _WHT, 11, "start" if s > 0 else "end")
+        return r
+    return _m12("MOLLUSCUM CONTAGIOSUM (TOM p751)", [
+        ("NODULE IN SECTION", dome, [("Henderson-Paterson (molluscum) bodies", _YEL), "In the cytoplasm, about 25 microns"]), ("SITES", site, ["Hemispheres of about 5 mm; up to 100"])],
+        [("Pox group virus", _WHT), ("Incubation 14 to 50 days", _WHT), ("Goes in 1 to 2 months", _GRN)],
+        [("Curettage then local cautery; cryotherapy; phenol, TCA, podophyllin, cantharidin", _GRN)], cap=50, art=150)
+
+
+def _svg_m28_mono():
+    th = lambda x, y: _throat27(x, y, "#dc2626", _oval(x - 36, y + 4, 16, 23, "#dc2626", "#7f1d1d") + _oval(x + 36, y + 4, 16, 23, "#dc2626", "#7f1d1d") + _pat(x - 36, y + 4, ((-9, -12), (3, -14), (9, 0), (2, 14), (-8, 10)), "#fde68a") + _pat(x + 36, y + 4, ((-8, -13), (4, -12), (9, 2), (0, 14), (-8, 8)), "#fde68a") + _dots([(x - 26, y - 36), (x - 14, y - 32), (x - 4, y - 28), (x + 8, y - 32), (x + 18, y - 36), (x + 30, y - 37), (x - 36, y - 33)], 2.3, "#7f1d1d"))
+    neck = lambda x, y: _prof(x, y) + _node27(x + 26, y + 34, 8) + _node27(x + 30, y + 48, 8) + _node27(x + 28, y + 61, 7) + _t(x + 48, y + 50, "posterior cervical", _YEL, 11, "start")
+    def org(x, y):
+        r = _person(x, y, 1.2)
+        r += _oval(x - 6, y - 4, 10, 7, "#b45309", "#fde68a", 1) + _oval(x + 12, y - 4, 6, 9, "#7e22ce", "#e9d5ff", 1)
+        return r + _line(x - 16, y - 4, x - 52, y - 4, _WHT) + _t(x - 56, y, "liver", _WHT, 11, "end") + _line(x + 18, y - 4, x + 52, y - 4, _RED) + _t(x + 56, y, "spleen", _RED, 11, "start") + _t(x + 56, y + 15, "may rupture", _RED, 11, "start")
+    return _m12("INFECTIOUS MONONUCLEOSIS (TOM p751-752)", [
+        ("THROAT", th, [("Petechiae on the soft palate", _YEL), "Large tonsils, cheesy yellow exudate"]), ("NODES", lambda x, y: neck(x - 36, y), ["Slightly tender"]), ("ORGANS", org, [("No sport", _RED)])],
+        [("Epstein-Barr virus, B-lymphocytes", _WHT), ("Incubation 10 to 40 days", _WHT), ("Fever 101 to 103 F", _WHT)],
+        [("Paul Bunnell and monospot tests positive. Corticosteroid only for airway obstruction, neurological or hemolytic trouble", _GRN)], cap=50, art=150)
+
+
+def _svg_m28_smallpox():
+    def arm(kind):
+        def f(x, y):
+            r = _path(f"M{x - 150} {y - 30} L{x + 130} {y - 20} Q{x + 156} {y} {x + 130} {y + 20} L{x - 150} {y + 34} Z", "#7c2d12", 1.5, _SKN)
+            pts = [(-124, -10), (-96, 12), (-70, -14), (-44, 8), (-16, -10), (10, 10), (36, -10), (62, 8), (90, -6), (118, 6)]
+            for i, (a, b) in enumerate(pts):
+                k = 2 if kind == "small" else i % 4
+                r += (_oval(x + a, y + b, 5, 4, "#ef4444", "none", 0) if k == 0 else _oval(x + a, y + b, 7, 6, "#ef4444", "#991b1b") if k == 1 else _oval(x + a, y + b, 9, 8, "#fef3c7", "#b91c1c", 2) if k == 2 else _pat(x + a, y + b, ((-8, -6), (3, -9), (9, 0), (4, 8), (-7, 6)), "#78350f"))
+            return r
+        return f
+    return _m12("SMALLPOX VERSUS CHICKENPOX (TOM p742, p747, p752)", [
+        ("SMALLPOX: MONOFORM", arm("small"), [("All lesions at one stage", _YEL), "High fever, extremely ill"]), ("CHICKENPOX: CROPS", arm("c"), [("Macule, papule, vesicle and crust together", _YEL), "Low grade fever"])],
+        [("Variola, a pox virus", _WHT), ("Mouth: vesicles, non-specific ulcers", _WHT), ("Eradicated", _GRN)],
+        [("WHO global commission, December 9, 1979: the first disease ever totally eliminated", _GRN)], cap=50, art=120)
+
+
+def _svg_m28_chik():
+    def mos(x, y):
+        r = _oval(x + 14, y + 8, 34, 7, "#475569", "#e2e8f0", 1.2) + _oval(x - 24, y - 4, 11, 10, "#475569", "#e2e8f0", 1.2) + _oval(x - 40, y + 2, 7, 6, "#475569", "#e2e8f0", 1.2)
+        r += f'<g transform="rotate(-24 {x} {y - 24})">' + _oval(x + 8, y - 24, 36, 9, "#94a3b8", "#e2e8f0", 1) + '</g>' + _path(f"M{x - 45} {y + 7} L{x - 66} {y + 34}", "#fbbf24", 2)
+        return r + _path(f"M{x - 26} {y + 6} l-16 14 l-2 26 M{x - 18} {y + 6} l-4 18 l8 24 M{x - 10} {y + 6} l14 18 l4 22", "#cbd5e1", 1.8) + "".join(_line(x + a, y + 2, x + a, y + 14, "#f8fafc") for a in (2, 14, 26, 38))
+    def body(x, y):
+        return _person(x, y, 1.25) + _dots([(x - 31, y + 12), (x + 31, y + 12), (x - 30, y - 12), (x + 30, y - 12), (x - 11, y + 44), (x + 11, y + 44), (x - 10, y + 72), (x + 10, y + 72)], 5.5, "#ef4444") + _t(x + 86, y + 8, "many joints", _RED, 11) + _t(x + 80, y - 56, "39 C, 2 days", _YEL, 11)
+    lip = lambda x, y: _lip20(x, y, 1.0, _oval(x + 20, y + 20, 13, 9, "#fde68a", "#dc2626", 3)) + _dots([(x + a, y + b) for a, b in ((-70, -44), (-52, -52), (-34, -46), (30, -50), (48, -44), (66, -50), (-60, 46), (62, 48))], 2.6, "#92400e")
+    return _m12("CHIKUNGUNYA (TOM p752-753)", [
+        ("AEDES MOSQUITO", mos, ["Aedes aegypti; also Aedes albopictus"]), ("BODY", body, [("Joint pain can be debilitating", _RED), "Petechial or maculopapular rash"]), ("MOUTH AND FACE", lip, [("Aphthous ulcers, lichenoid eruption", _YEL), "Freckle pigmentation of the face"])],
+        [("Alpha virus", _WHT), ("Robinson and Lumbsden, 1955", _WHT), ("Pain stays 5 to 7 days", _WHT)],
+        [("No specific treatment; analgesics only", _GRN)], cap=52, art=180)
+
+
+REGISTRY.update({
+    "om_m28_classification": _svg_m28_class, "om_m28_hsv_general": _svg_m28_general, "om_m28_primary_herpetic": _svg_m28_primary, "om_m28_recurrent_herpes": _svg_m28_recurrent, "om_m28_hsv_diagnosis": _svg_m28_diagnosis,
+    "om_m28_chickenpox": _svg_m28_chickenpox, "om_m28_herpes_zoster": _svg_m28_zoster, "om_m28_postherpetic_neuralgia": _svg_m28_phn, "om_m28_measles": _svg_m28_measles, "om_m28_rubella": _svg_m28_rubella,
+    "om_m28_herpangina": _svg_m28_herpangina, "om_m28_hand_foot_mouth": _svg_m28_hfmd, "om_m28_lymphonodular_pharyngitis": _svg_m28_lympho, "om_m28_cytomegalovirus": _svg_m28_cmv, "om_m28_foot_and_mouth": _svg_m28_fmd,
+    "om_m28_condyloma_acuminatum": _svg_m28_condyloma, "om_m28_verruca_vulgaris": _svg_m28_verruca, "om_m28_molluscum_contagiosum": _svg_m28_molluscum, "om_m28_infectious_mononucleosis": _svg_m28_mono,
+    "om_m28_smallpox": _svg_m28_smallpox, "om_m28_chikungunya": _svg_m28_chik,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m28_classification": {"title": "Message in an Envelope", "analogy": "A virus is a letter with one message. The herpes letter has an envelope stolen from the house it last visited."},
+    "om_m28_hsv_general": {"title": "Guest in the Basement", "analogy": "The guest came once and never left. It sleeps in the basement, the ganglion, and climbs up the same stairs when the house is tired."},
+    "om_m28_primary_herpetic": {"title": "First Storm", "analogy": "The first storm hits an unprepared town, so every street floods. Later storms wet one corner only."},
+    "om_m28_recurrent_herpes": {"title": "Same Leak, Same Corner", "analogy": "One weak pipe leaks at one spot whenever pressure rises. When the whole system is weak, the leak can be anywhere and will not stop."},
+    "om_m28_hsv_diagnosis": {"title": "Fingerprint and Footprint", "analogy": "Culture is the fingerprint: certain but slow. The smear is the footprint: quick and usually enough."},
+    "om_m28_chickenpox": {"title": "Popcorn in the Pan", "analogy": "Kernels pop in turns, so you see some closed, some open and some burnt at the same moment."},
+    "om_m28_herpes_zoster": {"title": "One Burning Wire", "analogy": "A single wire overheats. Everything along that wire burns, and the wire beside it stays cool."},
+    "om_m28_postherpetic_neuralgia": {"title": "Alarm After the Fire", "analogy": "The fire is out but the damaged alarm keeps ringing. You treat the alarm, because no fire is left."},
+    "om_m28_measles": {"title": "Salt Before the Meal", "analogy": "Grains of salt appear on the table two or three days before the red meal is served."},
+    "om_m28_rubella": {"title": "Small Wave, Deep Damage", "analogy": "On the beach the wave barely wets your feet. In the harbor being built, it bends the foundations."},
+    "om_m28_herpangina": {"title": "Back Door, Front Door", "analogy": "Herpangina enters at the back door and leaves the front clean. Herpes simplex breaks the front door."},
+    "om_m28_hand_foot_mouth": {"title": "Name Is the Map", "analogy": "Few diseases print their address on the label. This one does."},
+    "om_m28_lymphonodular_pharyngitis": {"title": "Pebble, Not Balloon", "analogy": "Herpangina is a tiny water balloon that bursts. This one is a pebble: solid from start to finish."},
+    "om_m28_cytomegalovirus": {"title": "Owl at Night", "analogy": "By day nobody notices the owl. When the light of immunity goes, it comes out and hunts, and its eye gives it away."},
+    "om_m28_foot_and_mouth": {"title": "Wrong Address", "analogy": "The parcel was meant for the cattle shed. Now and then it reaches the kitchen in the milk."},
+    "om_m28_condyloma_acuminatum": {"title": "Cauliflower and Carpet", "analogy": "Condyloma stands up like a cauliflower. Focal epithelial hyperplasia lies flat like a carpet."},
+    "om_m28_verruca_vulgaris": {"title": "Seeds on the Fingers", "analogy": "The child scratches a wart and then bites a nail. The seeds are planted on the lip."},
+    "om_m28_molluscum_contagiosum": {"title": "Button With a Dimple", "analogy": "A small round button pressed in at the center, packed with pink beads."},
+    "om_m28_infectious_mononucleosis": {"title": "Swollen Sponge", "analogy": "The spleen becomes a full, soft sponge. One hard knock can tear it."},
+    "om_m28_smallpox": {"title": "Class of One Age", "analogy": "Smallpox lesions are pupils of one class, all of one age. Chickenpox is a whole school with every age present."},
+    "om_m28_chikungunya": {"title": "Rust in the Hinges", "analogy": "The fever passes like a shower, but the hinges are left stiff and sore for days."},
+})
+
+FLASHCARDS.update(_cards25(_chapters_of("om_viral_infections")))
