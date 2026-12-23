@@ -789,133 +789,138 @@
 784. [Recommended Dental Drugs in Pregnancy](#om_m44_recommended) - *Oral Medicine: Drugs*
 785. [Dental Management of the Pregnant Patient](#om_m44_dental_management) - *Oral Medicine: Drugs*
 786. [Dental Drugs in the Nursing Mother](#om_m44_lactation) - *Oral Medicine: Drugs*
-787. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-788. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-789. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-790. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-791. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-792. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-793. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-794. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-795. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-796. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-797. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-798. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-799. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-800. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-801. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-802. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-803. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-804. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-805. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-806. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-807. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-808. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-809. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-810. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-811. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-812. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-813. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-814. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-815. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-816. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-817. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-818. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-819. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-820. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-821. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-822. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-823. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-824. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-825. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-826. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-827. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-828. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-829. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-830. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-831. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-832. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-833. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-834. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-835. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
-836. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
-837. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
-838. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
-839. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
-840. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
-841. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
-842. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
-843. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
-844. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
-845. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
-846. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
-847. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
-848. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
-849. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
-850. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
-851. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
-852. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
-853. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
-854. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
-855. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
-856. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
-857. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
-858. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
-859. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
-860. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
-861. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
-862. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
-863. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
-864. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
-865. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
-866. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
-867. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
-868. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
-869. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
-870. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
-871. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
-872. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
-873. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
-874. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
-875. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
-876. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
-877. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
-878. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
-879. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
-880. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
-881. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
-882. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
-883. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
-884. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
-885. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
-886. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
-887. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
-888. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
-889. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
-890. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
-891. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
-892. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
-893. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
-894. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
-895. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
-896. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
-897. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
-898. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
-899. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
-900. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
-901. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
-902. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
-903. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
-904. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
-905. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
-906. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
-907. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
-908. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
-909. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
-910. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
-911. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
-912. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
-913. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+787. [Emergency Management, the Emergency Kit and Its Maintenance](#om_m45_principles_kit) - *Oral Medicine: Drugs*
+788. [Oxygen, Adrenaline and Chlorpheniramine](#om_m45_oxygen_adrenaline) - *Oral Medicine: Drugs*
+789. [Nitrates, Salbutamol, Aspirin and Nitrous Oxide](#om_m45_chest_asthma) - *Oral Medicine: Drugs*
+790. [Additional Drugs: Anticonvulsant, Vasopressor, Glucose, Steroid, Atropine, Ammonia](#om_m45_additional) - *Oral Medicine: Drugs*
+791. [ACLS Drugs and Antidotes](#om_m45_acls_antidotes) - *Oral Medicine: Drugs*
+792. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+793. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+794. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+795. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+796. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+797. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+798. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+799. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+800. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+801. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+802. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+803. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+804. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+805. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+806. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+807. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+808. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+809. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+810. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+811. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+812. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+813. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+814. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+815. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+816. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+817. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+818. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+819. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+820. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+821. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+822. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+823. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+824. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+825. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+826. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+827. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+828. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+829. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+830. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+831. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+832. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+833. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+834. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+835. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+836. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+837. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+838. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+839. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+840. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
+841. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
+842. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
+843. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
+844. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
+845. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
+846. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
+847. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
+848. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
+849. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
+850. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
+851. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
+852. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
+853. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
+854. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
+855. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
+856. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
+857. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
+858. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
+859. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
+860. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
+861. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
+862. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
+863. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
+864. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
+865. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
+866. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
+867. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
+868. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
+869. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
+870. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
+871. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
+872. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
+873. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
+874. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
+875. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
+876. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
+877. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
+878. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
+879. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
+880. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
+881. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
+882. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
+883. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
+884. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
+885. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
+886. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
+887. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
+888. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
+889. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
+890. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
+891. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
+892. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
+893. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
+894. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
+895. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
+896. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
+897. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
+898. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
+899. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
+900. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
+901. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
+902. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
+903. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
+904. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
+905. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
+906. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
+907. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
+908. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
+909. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
+910. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
+911. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
+912. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
+913. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
+914. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
+915. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
+916. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
+917. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
+918. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -104089,6 +104094,631 @@ Made by the Food and Drug Administration in **1979** from the quality of animal 
 
 ---
 
+<a id='om_m45_principles_kit'></a>
+## Emergency Management, the Emergency Kit and Its Maintenance
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Over 60 percent of dental emergencies are syncope; hyperventilation 7 percent (TOM p992).
+- Prevent by a full medical history (TOM p992).
+- Airway, breathing, circulation first; drugs after (TOM p992).
+- Essential drugs: oxygen, adrenaline, nitroglycerin, salbutamol, antihistamine, aspirin (TOM p993).
+- Kit: fixed place, sign, list with expiry dates, replaced after use (TOM p999).
+
+> [!TIP]
+> **Clinical Pearl:** Open the airway before you open the drug box (TOM p992).
+
+> [!NOTE]
+> **Layman's Intuition — Fire Extinguisher:**
+> Same wall, bright sign, date on the label, staff who know how. In the storeroom it is useless.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p999, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) Emergency kit in dental office (TB); (b) Maintenance of the emergency kit; (c) Emergency equipment.
+* **Long Essay (15 Marks):** Describe the emergency drugs and equipment to be kept in a dental office.
+* **Brief Answers (2 Marks each):** (1) Commonest dental emergency; (2) ABC of resuscitation; (3) Six essential drugs; (4) Contents of ACLS training; (5) Oropharyngeal airway.
+
+### Say It Word for Word
+* **Prevention:** "In all cases of emergencies, the best and foremost method of managing medical emergencies is by preventing them from occurring." *(TOM p992)*
+
+
+#### 2. Principles
+
+### Facts *(TOM p992)*
+* Most likely **during and after local anesthesia**, mainly in extraction and endodontics.
+* **Syncope over 60 percent; hyperventilation 7 percent.**
+* Prevent with a **comprehensive medical history** and changes to treatment.
+* The key aim is to prevent or correct **insufficient oxygenation of brain and heart**.
+* Assess and treat **airway, breathing, circulation** (ABC). Usually only then consider drugs.
+* Regular training in **BLS**; advanced cardiac or pediatric life support for remote areas.
+
+### ACLS Training Covers *(TOM p992-993)*
+Airway adjuncts and intubation, monitoring and rhythm recognition, defibrillation and cardioversion, cardiovascular drugs, acid-base balance, venipuncture, resuscitation of infants.
+
+
+#### 3. Two Groups of Drugs
+
+### Classification *(TOM p993)*
+
+| Group | Drugs |
+| :--- | :--- |
+| **Essential** | **Oxygen, epinephrine, nitroglycerin, salbutamol, antihistamine, aspirin** |
+| **Additional** | Glucagon, ephedrine, atropine, corticosteroid, morphine or nitrous oxide, naloxone, lorazepam, midazolam, flumazenil |
+
+Keep the kit **simple** and design it to your own training; no proprietary kit suits everyone. In most emergencies drugs are not needed.
+
+
+#### 4. Table 45.1: The Kit
+
+### Emergency Kit for the Dental Office *(TOM p999)*
+
+| Group | Drug | Use | Strength | Dose | Route |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Anti-allergy** | Epinephrine | Anaphylaxis, acute asthma | 1:1000 | 0.3 mg | Subcutaneous |
+| **Opioid antagonist** | Naloxone | Opioid overdose | 0.4 mg/mL | 0.4 to 2 mg | IV, SC |
+| **Antihistamine** | Benadryl | Allergic reaction | 10 mg/mL | 50 mg | IM, IV |
+| **Anticonvulsant** | Diazepam; midazolam | Prolonged seizure; status epilepticus | 5 mg/mL (midazolam) | 5 to 10 mg | IM, IV |
+| **Oxygen** | Oxygen | Respiratory distress | 100 percent | 10 L/min | Inhaled |
+| **Vasodilator** | Nitroglycerin | Acute angina | 0.4 mg/spray | 0.4 mg | Sublingual |
+| **Stimulant** | Aromatic ammonia | Syncope | Inhalant | 0.3 mL | Inhaled |
+| **Antihypoglycemic** | Glucose | Hypoglycemia | Few teaspoonfuls | | Oral |
+| **Analgesic** | Morphine | Myocardial infarct | 10 mg/mL | 10 mg | Printed oral |
+
+
+#### 5. Equipment and Maintenance
+
+### Equipment *(TOM p997)*
+Oxygen cylinder, delivery system, **Ambu bag**, syringes and needles, tourniquets, **Magill's forceps**, suction and tips, **oropharyngeal airways**, endotracheal tubes, **laryngoscope**. Users must be trained.
+
+### Maintenance: Seven Rules *(TOM p999)*
+1. Freely available.
+2. **Constant place.**
+3. **Sign board** showing where it is.
+4. All staff oriented to it.
+5. **Periodic check** of equipment, shortage and expiry dates.
+6. **List with expiry dates** on the cover.
+7. **Replace at once** after use.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **The commonest emergency needs no drug:** syncope recovers with position and oxygen *(syncope TOM p992; treatment line added)*.
+
+**Must-draw:** Open box with six essential drugs, sign board above, list with expiry dates on the lid; beside it an Ambu bag and airway. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Essential versus Additional Drugs (TOM p993)
+
+| Point | Essential | Additional |
+| --- | --- | --- |
+| Meaning | Every office must have | Helpful, by training |
+| Examples | Oxygen, adrenaline, aspirin | Naloxone, atropine, glucagon |
+
+
+##### BLS versus ACLS (TOM p992)
+
+| Point | BLS | ACLS |
+| --- | --- | --- |
+| Who | All dental staff | Remote areas, advanced users |
+| Content | Airway, breathing, circulation | Rhythm, defibrillation, drugs |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Open box with six essential drugs, sign board above, list with expiry dates on the lid; beside it an Ambu bag and airway.
+
+
+### High-Yield Viva Voce Pearls
+- Commonest emergency in the dental office? (Answer: Syncope, over 60 percent [TOM p992].)
+- Second commonest? (Answer: Hyperventilation, 7 percent [TOM p992].)
+- When are emergencies most likely? (Answer: During and after local anesthesia [TOM p992].)
+- Best way to manage an emergency? (Answer: Prevent it [TOM p992].)
+- What comes before drugs? (Answer: Airway, breathing and circulation [TOM p992].)
+- Six essential emergency drugs? (Answer: Oxygen, epinephrine, nitroglycerin, salbutamol, antihistamine and aspirin [TOM p993].)
+- Which two organs must stay oxygenated? (Answer: Brain and heart [TOM p992].)
+- Where is the drug list kept? (Answer: On the cover of the kit with expiry dates [TOM p999].)
+- What is done after a drug is used? (Answer: It is replaced immediately [TOM p999].)
+- Use of Magill's forceps? (Answer: Listed as emergency equipment to grasp in the throat, function added [TOM p997].)
+- Name four items of airway equipment. (Answer: Ambu bag, oropharyngeal airway, endotracheal tube and laryngoscope [TOM p997].)
+- Naloxone dose in the kit table? (Answer: 0.4 to 2 mg [TOM p999].)
+- Dose of Benadryl in the table? (Answer: 50 mg [TOM p999].)
+- Dose of diazepam in the table? (Answer: 5 to 10 mg [TOM p999].)
+
+
+---
+
+<a id='om_m45_oxygen_adrenaline'></a>
+## Oxygen, Adrenaline and Chlorpheniramine
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Oxygen in every emergency except hyperventilation (TOM p993).
+- 10 liters per minute by face mask (TOM p993).
+- Adrenaline: drug of choice in acute allergy (TOM p993).
+- 1:1000 for IM and SC; 1:10000 for IV (TOM p993).
+- Chlorpheniramine: less sedative; not in acute asthma (TOM p994).
+
+> [!TIP]
+> **Clinical Pearl:** Anaphylaxis: adrenaline into the muscle first, antihistamine and steroid later to stop the relapse (TOM p993).
+
+> [!NOTE]
+> **Layman's Intuition — Master Switch:**
+> One injection opens the airway, lifts the pressure and stops the mast cell.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the drugs used in the management of anaphylactic shock.
+* **Short Notes (5 Marks each):** (a) Adrenaline as an emergency drug; (b) Oxygen in dental emergencies; (c) Antihistamines in emergency.
+* **Brief Answers (2 Marks each):** (1) Contraindication of oxygen; (2) Dose of adrenaline by age; (3) Beta 2 effects of adrenaline; (4) Two concentrations of adrenaline; (5) Biphasic anaphylaxis.
+
+### Say It Word for Word
+* **Oxygen:** "Oxygen is indicated in all medical emergencies except hyperventilation." *(TOM p993)*
+* **Adrenaline:** "It is the drug of choice for the management of the acute allergic reactions especially, the respiratory and cardiovascular manifestations of allergic reaction." *(TOM p993)*
+
+
+#### 2. Oxygen
+
+### The Most Important Drug *(TOM p993)*
+* **Clear the airway first:** foreign body, blood, vomit, soft tissue. **Head tilt and chin lift** or **jaw thrust**.
+* **Oropharyngeal (Guedel) airway** holds the tongue forward: only in the **unconscious**; contraindicated if reflexes are active.
+* Breathing: face mask at **10 L/min**. Not breathing: **positive pressure ventilation**.
+
+
+#### 3. Adrenaline: Indications
+
+### Three Uses *(TOM p993)*
+1. **Anaphylactic shock** (type 1 hypersensitivity): cardiovascular collapse 90 percent, pulmonary edema (printed) 49, bronchospasm 30, angioedema 25. Onset may be delayed up to **6 hours**; biphasic in **5 percent**. Add high flow oxygen; second line **chlorpheniramine and hydrocortisone** prevent relapse.
+2. **Acute asthmatic attack.**
+3. **Cardiac arrest.**
+
+
+#### 4. Adrenaline: Action
+
+### Receptor by Receptor *(TOM p993)*
+
+| Receptor | Effect | Benefit |
+| :--- | :--- | :--- |
+| **Alpha** | Vessels contract, pressure rises | Brain and coronary perfusion |
+| **Beta 1** | Force and rate rise | Cardiac output; but more oxygen demand, ischemia |
+| **Beta 2** | Bronchi relax | Airflow restored |
+| **Beta 2** | Mast cells release less **histamine** | Stops the cause |
+
+**Weak points:** dysrhythmia and short action.
+
+
+#### 5. Adrenaline: Dose
+
+### 1:1000, by Age *(TOM p993)*
+
+| Age (years) | Volume (mL) | Dose (micrograms) |
+| :--- | :--- | :--- |
+| 2 | 0.2 | 200 |
+| 3 to 4 | 0.3 | 300 |
+| 5 | 0.4 | 400 |
+| 6 to 12 | 0.5 | 500 |
+| **Adult** | **0.5 to 1.0** | **500 to 1000** |
+
+**1:1000** for IM and SC; **1:10 000** for IV only. Table 45.1 gives 0.3 mg SC *(TOM p999)*.
+
+**Caution** *(TOM p994)*: supraventricular and ventricular tachydysrhythmia; pregnancy: less placental flow, premature labor.
+
+
+#### 6. Chlorpheniramine
+
+### Antihistamine *(TOM p994)*
+* **Competitive antagonist of histamine** at the receptor; does **not** stop its release. Alternative: diphenhydramine.
+* **Uses:** delayed allergy; definitive management after acute allergy; as a **local anesthetic** in patients allergic to local anesthetics.
+* Less sedative than diphenhydramine.
+* **Adverse:** CNS depression, low blood pressure; **thickens bronchial secretion: contraindicated in acute asthma**.
+* **Dose:** skin allergy **4 mg every 4 to 6 hours**, maximum 24 mg/day; oral, IM, SC, IV.
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **1 in 1000 means 1 mg in 1 mL**, so 0.5 mL is 500 micrograms *(from the table, TOM p993)*.
+
+**Must-draw:** Patient with arrows: alpha on vessels, beta 1 on heart, beta 2 on bronchi and mast cell; syringe in the thigh labelled 0.5 mL of 1:1000. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Adrenaline versus Antihistamine (TOM p993-994)
+
+| Point | Adrenaline | Chlorpheniramine |
+| --- | --- | --- |
+| Action | Opposes the effects, stops release | Blocks the receptor |
+| Role | First, life saving | Second, prevents relapse |
+| Asthma | Useful | Contraindicated |
+
+
+##### Two Strengths of Adrenaline (TOM p993)
+
+| Point | 1:1000 | 1:10 000 |
+| --- | --- | --- |
+| Route | IM, SC | IV |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Patient with arrows: alpha on vessels, beta 1 on heart, beta 2 on bronchi and mast cell; syringe in the thigh labelled 0.5 mL of 1:1000.
+
+
+### High-Yield Viva Voce Pearls
+- Most important drug in the kit? (Answer: Oxygen [TOM p993].)
+- In which emergency is oxygen not given? (Answer: Hyperventilation [TOM p993].)
+- Flow rate of oxygen by mask? (Answer: 10 liters per minute [TOM p993].)
+- When is a Guedel airway contraindicated? (Answer: In conscious or semiconscious patients [TOM p993].)
+- Drug of choice in anaphylaxis? (Answer: Adrenaline [TOM p993].)
+- Strength for intramuscular use? (Answer: 1:1000 [TOM p993].)
+- Strength for intravenous use? (Answer: 1:10 000 [TOM p993].)
+- Adult volume of 1:1000 adrenaline? (Answer: 0.5 to 1.0 mL [TOM p993].)
+- Dose at 5 years? (Answer: 0.4 mL, 400 micrograms [TOM p993].)
+- Beta 2 effects of adrenaline? (Answer: Bronchodilation and less histamine release [TOM p993].)
+- Alpha effect of adrenaline? (Answer: Vasoconstriction and a rise in blood pressure [TOM p993].)
+- Second-line drugs in anaphylaxis? (Answer: Chlorpheniramine and hydrocortisone [TOM p993].)
+- How often is anaphylaxis biphasic? (Answer: In 5 percent [TOM p993].)
+- Why is an antihistamine avoided in acute asthma? (Answer: It thickens bronchial secretions [TOM p994].)
+- Dose of chlorpheniramine for skin allergy? (Answer: 4 mg every 4 to 6 hours [TOM p994].)
+- Do antihistamines stop histamine release? (Answer: No, they block its receptor [TOM p994].)
+
+
+---
+
+<a id='om_m45_chest_asthma'></a>
+## Nitrates, Salbutamol, Aspirin and Nitrous Oxide
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Nitroglycerin becomes nitric oxide, raises cGMP, relaxes vessels (TOM p994).
+- Sublingual 0.3 to 1 mg; relief in 3 minutes (TOM p994).
+- No relief in 10 minutes: suspect infarction (TOM p994).
+- Aspirin at least 162 mg at once in infarction (TOM p994).
+- Salbutamol inhaled: beta 2 agonist (TOM p994).
+
+> [!TIP]
+> **Clinical Pearl:** Chest pain in the chair: sit up, oxygen, nitrate. Still there at 10 minutes: aspirin and an ambulance (times TOM p994; ambulance added).
+
+> [!NOTE]
+> **Layman's Intuition — Wider Pipe, Less Work:**
+> Nitrate opens the pipe and lowers the load; aspirin keeps the clot from growing.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** A patient develops chest pain during extraction. Discuss the drugs you would use.
+* **Short Notes (5 Marks each):** (a) Nitroglycerin; (b) Aspirin in myocardial infarction; (c) Salbutamol; (d) Nitrous oxide in infarction.
+* **Brief Answers (2 Marks each):** (1) Mechanism of nitrates; (2) Storage of nitroglycerin tablets; (3) Dose of aspirin in infarction; (4) Angina defined; (5) Contraindications of aspirin.
+
+### Say It Word for Word
+* **Angina:** "Angina, defined as discomfort due to myocardial ischemia, occurs whenever there is an imbalance between myocardial oxygen supply and demand." *(TOM p994)*
+
+
+#### 2. Nitroglycerin and Amyl Nitrite
+
+### Action *(TOM p994)*
+Smooth muscle: nitroglycerin becomes **nitric oxide**, activates **soluble guanylate cyclase**, raises **cGMP**, and the muscle relaxes. Cardiac work falls, coronary supply rises.
+
+| Point | Details |
+| :--- | :--- |
+| **Use** | Prevention and relief of **angina**; chest pain of infarction |
+| **Give** | Patient **upright**, with oxygen. Sublingual tablet 300 mcg; **spray 400 mcg** preferred: fast, no special storage |
+| **Dose** | **0.3 to 1 mg**; relief within **3 minutes**, lasts 20 to 30 minutes; may repeat |
+| **If no relief in 10 minutes** | Suspect **myocardial infarction** |
+| **Adverse** | Sudden hypotension, headache, flushing, tachycardia, **syncope**; tolerance; methemoglobinemia |
+| **Contraindication** | Hypotension |
+| **Storage** | Tablets unstable: replace within **3 weeks** of first use |
+
+
+#### 3. Salbutamol
+
+### Bronchodilator *(TOM p994)*
+* Selective **beta 2 agonist**; little effect on heart or gut. Same group: albuterol, metaproterenol.
+* **Acute asthma** and allergic reaction with bronchospasm.
+* By **inhalation** or nebulizer: fastest onset, fewest adverse effects.
+
+
+#### 4. Aspirin
+
+### In Acute Infarction *(TOM p994)*
+* Reduces **mortality**; stops ischemia going on to injury and infarction. Only a **brief early period** gives the benefit.
+* **At least 162 mg immediately** for pain suggesting infarction.
+* **Contraindicated:** known hypersensitivity, severe asthma, history of significant gastric bleeding.
+
+
+#### 5. Nitrous Oxide
+
+### For the Pain of Infarction *(TOM p994-995)*
+* The pain raises sympathetic output and the oxygen demand of a starved myocardium.
+* **50 percent nitrous oxide with 50 percent oxygen**: analgesia without loss of consciousness.
+* Thought to alter membrane proteins that conduct nerve impulses.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Angina or infarct?** Relief by nitrate in minutes points to angina *(TOM p994)*.
+
+**Must-draw:** Heart with a narrowed coronary artery; arrow GTN to NO to cGMP to relaxed vessel; clock marks at 3 and 10 minutes. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Angina versus Myocardial Infarction (TOM p994)
+
+| Point | Angina | Infarction |
+| --- | --- | --- |
+| Nitroglycerin | Relief in about 3 minutes | No relief by 10 minutes |
+| Pain | Shorter, milder | Longer, more severe |
+| Drug to add | None | Aspirin, nitrous oxide or morphine |
+
+
+##### Nitroglycerin Tablet versus Spray (TOM p994)
+
+| Point | Tablet | Spray |
+| --- | --- | --- |
+| Dose | 300 micrograms | 400 micrograms |
+| Onset | Delayed by dissolving | Rapid |
+| Storage | Unstable | No special care |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Heart with a narrowed coronary artery; arrow GTN to NO to cGMP to relaxed vessel; clock marks at 3 and 10 minutes.
+
+
+### High-Yield Viva Voce Pearls
+- Active product of nitroglycerin? (Answer: Nitric oxide [TOM p994].)
+- Second messenger raised? (Answer: Cyclic GMP [TOM p994].)
+- Time to relief of angina? (Answer: Within 3 minutes [TOM p994].)
+- Duration of action? (Answer: 20 to 30 minutes [TOM p994].)
+- When is infarction suspected? (Answer: No relief within 10 minutes [TOM p994].)
+- Preferred form of nitroglycerin? (Answer: Spray, 400 micrograms [TOM p994].)
+- Position in chest pain? (Answer: Upright [TOM p994].)
+- Contraindication of nitroglycerin? (Answer: Hypotension [TOM p994].)
+- Dose of aspirin in infarction? (Answer: At least 162 mg [TOM p994].)
+- Three contraindications to emergency aspirin? (Answer: Hypersensitivity, severe asthma and gastric bleeding [TOM p994].)
+- Receptor for salbutamol? (Answer: Beta 2 [TOM p994].)
+- Best route for salbutamol? (Answer: Inhalation [TOM p994].)
+- Mixture of nitrous oxide for infarction? (Answer: 50 percent with 50 percent oxygen [TOM p995].)
+- How long are opened nitroglycerin tablets kept? (Answer: About 3 weeks [TOM p994].)
+
+
+---
+
+<a id='om_m45_additional'></a>
+## Additional Drugs: Anticonvulsant, Vasopressor, Glucose, Steroid, Atropine, Ammonia
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Benzodiazepine stops a seizure with less depression than a barbiturate (TOM p995).
+- Glucagon 1 mg IM if the hypoglycemic patient is unconscious (TOM p995).
+- Never give oral glucose to the unconscious (TOM p995).
+- Hydrocortisone, not dexamethasone, in adrenal crisis (TOM p995).
+- Atropine 0.5 mg/mL for bradycardia (TOM p995-996).
+
+> [!TIP]
+> **Clinical Pearl:** Diabetic, confused and sweating: sugar by mouth if awake, glucagon in the deltoid if not (treatment TOM p995; signs added).
+
+> [!NOTE]
+> **Layman's Intuition — Spare Wheels:**
+> You hope not to need them, but each fits one kind of puncture.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Management of hypoglycemia; (b) Benzodiazepines in emergency; (c) Atropine; (d) Hydrocortisone in emergency; (e) Aromatic ammonia.
+* **Long Essay (15 Marks):** Describe the additional emergency drugs in a dental kit.
+* **Brief Answers (2 Marks each):** (1) Hypoglycemia defined; (2) Glucagon; (3) Phenylephrine; (4) Contraindications of atropine; (5) Steroid contraindicated in adrenal insufficiency.
+
+### Say It Word for Word
+* **Hypoglycemia:** "Hypoglycemia, defined as a blood glucose concentration of less than 2.5 mmol/L, most commonly occurs in insulin-dependent diabetes." *(TOM p995)*
+
+
+#### 2. Six Drugs
+
+### Action, Use, Dose *(TOM p995-996)*
+
+| Drug | Action | Use | Dose | Beware |
+| :--- | :--- | :--- | :--- | :--- |
+| **Diazepam, midazolam** | End seizures without marked depression | Local anesthetic toxicity, epilepsy, febrile convulsion, **status epilepticus**, hyperventilation, thyroid storm | Both 5 mg/mL | Respiratory depression: titrate |
+| **Methoxamine, phenylephrine** | Peripheral vasoconstriction, **no cardiac stimulation** | Hypotension with unknown heart status, syncope, overdose, after seizure | 10 mg/mL | High pressure, ventricular tachycardia; caution thyroid, bradycardia, atherosclerosis |
+| **Glucagon** | Liver glycogenolysis, gluconeogenesis; lipolysis | **Unconscious** hypoglycemia with no IV access | **1 mg IM** (child to 12: 0.5 mg), deltoid or gluteal | |
+| **Glucose 50 percent** | Raises sugar | Conscious: oral. Unconscious: **IV**, fastest | | Oral in unconscious: **aspiration** |
+| **Hydrocortisone** | Replaces the lost stress response | **Acute adrenal insufficiency**; after acute allergy to prevent recurrence; before treatment in susceptible patients | 25 to 200 mg oral, IM, IV | Infection, ulcer, diabetes, unless life threatening |
+| **Atropine** | Blocks the **vagus** on the SA node | Symptomatic **bradycardia**, very fearful patient | 0.5 mg/mL | **Glaucoma, prostate hypertrophy** |
+| **Aromatic ammonia** | Irritates the airway; stimulates respiratory and vasomotor centers | **Vasodepressor syncope** | 0.3 mL silver-gray vaporole, crushed under the nose | COPD, asthma: bronchospasm |
+
+
+#### 3. Points to Explain
+
+### Why? *(TOM p995-996)*
+* **Seizure:** stimulation is followed by depression. A **barbiturate** deepens it; a benzodiazepine does not to the same degree.
+* **Why another vasopressor?** Adrenaline also raises heart work and irritability.
+* **Causes of hypoglycemia:** insulin overdose; right dose but no food; exercise or stress. In the conscious a **sweet drink** is enough.
+* **Adrenal crisis:** long steroid therapy shrinks the cortex; dental stress brings collapse with hypoglycemia and hypotension. **Dexamethasone and methylprednisolone are contraindicated** in it. Send to hospital.
+* **Atropine overdose:** hot dry skin, dry mouth, blurred near vision, headache, disorientation, hallucinations.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Ammonia does not help** respiratory depression caused by opioids; naloxone does *(TOM p996-997)*.
+
+**Must-draw:** Decision tree: is the diabetic awake? yes, sweet drink; no, IV dextrose or glucagon 1 mg IM. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Conscious versus Unconscious Hypoglycemia (TOM p995)
+
+| Point | Conscious | Unconscious |
+| --- | --- | --- |
+| Give | Sweet drink, oral glucose | IV 50 percent dextrose or IM glucagon |
+| Danger | None | Aspiration if oral |
+
+
+##### Adrenaline versus Phenylephrine (TOM p993, p995)
+
+| Point | Adrenaline | Phenylephrine |
+| --- | --- | --- |
+| Heart | Stimulated | Not directly |
+| Main use | Anaphylaxis | Hypotension of unknown cause |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Decision tree: is the diabetic awake? yes, sweet drink; no, IV dextrose or glucagon 1 mg IM.
+
+
+### High-Yield Viva Voce Pearls
+- Why prefer a benzodiazepine to a barbiturate in seizure? (Answer: Less respiratory and cardiovascular depression [TOM p995].)
+- Main danger of benzodiazepines? (Answer: Respiratory depression [TOM p995].)
+- Blood glucose that defines hypoglycemia? (Answer: Less than 2.5 mmol/L [TOM p995].)
+- Glucagon dose in adults? (Answer: 1 mg intramuscularly [TOM p995].)
+- Glucagon dose up to 12 years? (Answer: 0.5 mg [TOM p995].)
+- Why no oral glucose in the unconscious? (Answer: Risk of aspiration [TOM p995].)
+- Fastest way to raise glucose? (Answer: Intravenous glucose [TOM p995].)
+- Steroid for acute adrenal insufficiency? (Answer: Hydrocortisone [TOM p995].)
+- Two steroids contraindicated in it? (Answer: Dexamethasone and methylprednisolone [TOM p995].)
+- Use of atropine? (Answer: Symptomatic bradycardia [TOM p995].)
+- Two contraindications of atropine? (Answer: Glaucoma and prostate hypertrophy [TOM p996].)
+- How does ammonia act? (Answer: Irritates the airway and stimulates the medullary centers [TOM p996].)
+- Contents of the ammonia vaporole? (Answer: 0.3 mL [TOM p996].)
+- Advantage of phenylephrine? (Answer: Raises pressure without cardiac stimulation [TOM p995].)
+
+
+---
+
+<a id='om_m45_acls_antidotes'></a>
+## ACLS Drugs and Antidotes
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- ACLS drugs only for those who are trained (TOM p996).
+- Lidocaine: ventricular rhythm; verapamil: supraventricular (TOM p996).
+- Morphine: pain of infarction and cardiac failure (TOM p996).
+- Naloxone acts in 2 minutes, lasts 30 (TOM p997).
+- Flumazenil for benzodiazepine; physostigmine for delirium; procaine for vasospasm (TOM p996-997).
+
+> [!TIP]
+> **Clinical Pearl:** Naloxone leaves before the opioid does: watch the breathing for longer than half an hour (TOM p997).
+
+> [!NOTE]
+> **Layman's Intuition — One Key for Each Lock:**
+> The opioid key will not open the benzodiazepine lock.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the antidotal drugs used in dental sedation emergencies.
+* **Short Notes (5 Marks each):** (a) Naloxone; (b) Flumazenil; (c) Lidocaine as antidysrhythmic; (d) Dopamine.
+* **Brief Answers (2 Marks each):** (1) Physostigmine; (2) Procaine in the emergency kit; (3) Verapamil; (4) Emergence delirium; (5) Withdrawal with naloxone.
+
+### Say It Word for Word
+* **Naloxone:** "Naloxone is the only opioid antagonist free of any agonistic properties." *(TOM p997)*
+* **Lidocaine:** "Lidocaine (xylocaine) is considered the primary antidysrhythmic drug in ACLS." *(TOM p996)*
+
+
+#### 2. ACLS Drugs
+
+### Essential List *(TOM p996)*
+Epinephrine, oxygen, lidocaine, atropine, dopamine, morphine, verapamil.
+
+| Drug | Action | Use | Beware |
+| :--- | :--- | :--- | :--- |
+| **Lidocaine** | Antidysrhythmic | **Ventricular**: premature beats above 6 a minute, sustained tachycardia, fibrillation that resists shock | Cardiac, circulatory and CNS depression |
+| **Dopamine** | Precursor of norepinephrine. Low dose dilates **renal, mesenteric, cerebral** arteries; high dose alpha and beta | Significant hypotension **without hypovolemia** | Dysrhythmia, ischemia, vomiting |
+| **Dobutamine** | Synthetic; beta 1 and alpha on the heart, **inotropic**; mild vasodilatation | | |
+| **Morphine, meperidine** | Relieve pain and anxiety, so less cardiac work | Acute infarction, cardiac failure, severe pain | Respiratory depression; **contraindicated in injury, multiple trauma** |
+| **Verapamil** | **Calcium channel blocker**; slows the AV node | **Paroxysmal supraventricular tachycardia** | **Not in ventricular tachycardia**: hypotension, fibrillation |
+
+**Supplies:** dopamine 200, 400, 800 mg in 5 mL; morphine 8, 10, 15 mg/mL; meperidine 50, 100 mg/mL; verapamil 2.5 mg/mL.
+
+
+#### 3. Antidotes
+
+### Four Categories *(TOM p996-997)*
+
+| Antidote | Reverses | Key facts |
+| :--- | :--- | :--- |
+| **Naloxone** | Opioid respiratory depression, analgesia, sedation | Pure antagonist; may go down the endotracheal tube; works in **2 minutes**, lasts **30**: give a **second dose IM**; **withdrawal** in dependence. Adult 0.4 mg/mL, pediatric 0.2 mg/mL |
+| **Nalbuphine** | Opioid respiratory depression | Agonist-antagonist: some analgesia stays |
+| **Flumazenil** | **Parenteral** benzodiazepine | Rapid awakening, less amnesia; not after **oral** use; rebound anxiety |
+| **Physostigmine** | **Emergence delirium** (anticholinergic syndrome) | Reversible anticholinesterase that crosses the blood-brain barrier; salivation, vomiting, bradycardia. **Keep atropine ready.** Not in asthma, diabetes, heart disease, gut or urinary obstruction |
+| **Procaine** | **Vasospasm** after intra-arterial or extravascular injection | Vasodilator and anesthetic; **ester allergy**: sensitivity test |
+
+
+#### 4. Emergence Delirium
+
+### Picture *(TOM p997)*
+The patient seems to **lose contact with reality**, moves more and makes unintelligible sounds.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Rhythm rule:** lidocaine below the AV node, verapamil above it *(TOM p996; wording added)*.
+
+**Must-draw:** Four locks and keys: opioid with naloxone, benzodiazepine with flumazenil, delirium with physostigmine, spasm with procaine. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Lidocaine versus Verapamil (TOM p996)
+
+| Point | Lidocaine | Verapamil |
+| --- | --- | --- |
+| Rhythm | Ventricular | Supraventricular |
+| Danger | CNS depression | Fatal in ventricular tachycardia |
+
+
+##### Naloxone versus Flumazenil (TOM p997)
+
+| Point | Naloxone | Flumazenil |
+| --- | --- | --- |
+| Reverses | Opioid | Benzodiazepine |
+| Problem | Short action, withdrawal | Rebound anxiety, not for oral dose |
+
+
+##### Naloxone versus Nalbuphine (TOM p997)
+
+| Point | Naloxone | Nalbuphine |
+| --- | --- | --- |
+| Nature | Pure antagonist | Agonist-antagonist |
+| Pain relief | Lost | Partly kept |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four locks and keys: opioid with naloxone, benzodiazepine with flumazenil, delirium with physostigmine, spasm with procaine.
+
+
+### High-Yield Viva Voce Pearls
+- Primary antidysrhythmic in ACLS? (Answer: Lidocaine [TOM p996].)
+- Rhythm treated by verapamil? (Answer: Paroxysmal supraventricular tachycardia [TOM p996].)
+- Where is verapamil dangerous? (Answer: Ventricular tachycardia [TOM p996].)
+- Low dose effect of dopamine? (Answer: Dilates renal, mesenteric and cerebral arteries [TOM p996].)
+- Indication for dopamine? (Answer: Hypotension without hypovolemia [TOM p996].)
+- Why morphine in infarction? (Answer: Relief of pain and anxiety lowers cardiac work [TOM p996].)
+- Pure opioid antagonist? (Answer: Naloxone [TOM p997].)
+- Onset and duration of naloxone? (Answer: 2 minutes and 30 minutes [TOM p997].)
+- Risk of naloxone in an addict? (Answer: Severe withdrawal [TOM p997].)
+- Antagonist of benzodiazepines? (Answer: Flumazenil [TOM p997].)
+- When does flumazenil fail? (Answer: After oral benzodiazepine [TOM p997].)
+- Drug of choice for emergence delirium? (Answer: Physostigmine [TOM p997].)
+- Antidote to physostigmine? (Answer: Atropine [TOM p997].)
+- Why is procaine in the kit? (Answer: Vasodilation after intra-arterial or extravascular injection [TOM p997].)
+- What precedes procaine? (Answer: A sensitivity test [TOM p997].)
+
+
+---
+
 <a id='rad_r01_discovery_and_pioneers'></a>
 ## Discovery of X-rays and the Pioneers of Dental Radiology
 **Category:** Radiology: Physics and Biology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
@@ -127174,6 +127804,22 @@ The radiologist should be **closely involved** in office implant imaging, and th
 | **Avoid** | Aspirin, tetracycline, metronidazole, benzodiazepine, bupivacaine | All trimesters (TOM p990) |
 | **Fainting** | Left side, oxygen | Uterus on the vena cava (TOM p988-989) |
 | **Lactation** | 1 percent reaches infant; take after nursing | No tetracycline, metronidazole, ketoconazole (TOM p990-991) |
+
+
+#### TOM Chapter 45: Emergency Drugs Used in Dentistry
+
+| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Commonest** | Syncope over 60 percent, hyperventilation 7 | ABC before drugs (TOM p992) |
+| **Essential six** | Oxygen, adrenaline, nitroglycerin, salbutamol, antihistamine, aspirin | TOM p993 |
+| **Oxygen** | 10 L/min | Not in hyperventilation (TOM p993) |
+| **Adrenaline** | Adult 0.5-1 mL of 1:1000 IM | IV only 1:10 000 (TOM p993) |
+| **Nitroglycerin** | 0.3-1 mg, relief 3 minutes | 10 minutes no relief: infarct (TOM p994) |
+| **Aspirin** | At least 162 mg | Not in severe asthma, gastric bleeding (TOM p994) |
+| **Hypoglycemia** | Below 2.5 mmol/L; glucagon 1 mg IM | No oral glucose if unconscious (TOM p995) |
+| **Adrenal crisis** | Hydrocortisone | Not dexamethasone (TOM p995) |
+| **Antidotes** | Naloxone, flumazenil, physostigmine, procaine | Opioid, benzodiazepine, delirium, spasm (TOM p996-997) |
+| **Kit** | Fixed place, sign, list, check, replace | TOM p999 |
 
 
 ### High-Yield Viva Voce Pearls

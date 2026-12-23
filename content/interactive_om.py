@@ -2110,3 +2110,23 @@ PAIRS.extend([
     {'id': 'comp_m44_pa', 'title': 'Paracetamol versus Aspirin (TOM p990)', 'table': [['Paracetamol', 'Any trimester'], ['Aspirin', 'Avoid in all']]},
 ])
 # ---- END TOM Chapter 44
+
+
+# ---- BEGIN TOM Chapter 45
+PRESETS.update({
+    'om_m45_principles_kit': {'title': 'Which Drug for Which Emergency (TOM p993-999)', 'types': [{'name': 'Anaphylaxis', 'badge': 'Adrenaline', 'hemodynamics': '1:1000 IM', 'summary': 'Then antihistamine and steroid.'}, {'name': 'Angina', 'badge': 'Nitroglycerin', 'hemodynamics': '0.4 mg spray', 'summary': 'Sit up, oxygen.'}, {'name': 'Infarction', 'badge': 'Aspirin', 'hemodynamics': '162 mg or more', 'summary': 'With pain relief.'}, {'name': 'Asthma', 'badge': 'Salbutamol', 'hemodynamics': 'Inhaled', 'summary': 'Adrenaline if severe.'}, {'name': 'Hypoglycemia', 'badge': 'Glucose', 'hemodynamics': 'Glucagon 1 mg IM', 'summary': 'By mouth only if awake.'}, {'name': 'Seizure', 'badge': 'Midazolam | Diazepam', 'hemodynamics': '5-10 mg', 'summary': 'Watch the breathing.'}]},
+    'om_m45_oxygen_adrenaline': {'title': 'Adrenaline 1:1000 by Age (TOM p993)', 'types': [{'name': '2 years', 'badge': '0.2 mL', 'hemodynamics': '200 mcg', 'summary': 'Intramuscular.'}, {'name': '3-4 years', 'badge': '0.3 mL', 'hemodynamics': '300 mcg', 'summary': 'Intramuscular.'}, {'name': '5 years', 'badge': '0.4 mL', 'hemodynamics': '400 mcg', 'summary': 'Intramuscular.'}, {'name': '6-12 years', 'badge': '0.5 mL', 'hemodynamics': '500 mcg', 'summary': 'Intramuscular.'}, {'name': 'Adult', 'badge': '0.5-1.0 mL', 'hemodynamics': '500-1000 mcg', 'summary': 'Intramuscular.'}]},
+    'om_m45_acls_antidotes': {'title': 'Antidotes (TOM p996-997)', 'types': [{'name': 'Opioid', 'badge': 'Slow breathing', 'hemodynamics': 'Naloxone', 'summary': '2 minutes, lasts 30.'}, {'name': 'Benzodiazepine', 'badge': 'Deep sedation', 'hemodynamics': 'Flumazenil', 'summary': 'Not after oral use.'}, {'name': 'Emergence delirium', 'badge': 'No contact', 'hemodynamics': 'Physostigmine', 'summary': 'Atropine at hand.'}, {'name': 'Vasospasm', 'badge': 'Pale limb', 'hemodynamics': 'Procaine', 'summary': 'Test for allergy.'}]},
+})
+SPOTTERS.extend([
+    {'id': 'spot_m45_ana', 'title': 'Swollen Lips After Penicillin', 'clue': 'Minutes after an injection: wheeze, swollen lips, falling blood pressure.', 'diagnosis': 'Anaphylactic shock.', 'viva_pearl': 'Adrenaline 0.5 to 1 mL of 1:1000 IM, with oxygen (TOM p993).'},
+    {'id': 'spot_m45_mi', 'title': 'Chest Pain Not Relieved', 'clue': 'Chest pain during extraction; two sprays of nitroglycerin have not helped in 10 minutes.', 'diagnosis': 'Suspected myocardial infarction.', 'viva_pearl': 'Aspirin at least 162 mg at once (TOM p994).'},
+    {'id': 'spot_m45_hypo', 'title': 'Unconscious Diabetic', 'clue': 'Took insulin, missed breakfast, now cannot be roused; no vein can be found.', 'diagnosis': 'Hypoglycemia.', 'viva_pearl': 'Glucagon 1 mg IM; nothing by mouth (TOM p995).'},
+    {'id': 'spot_m45_opi', 'title': 'Pinpoint Pupils, Six Breaths a Minute', 'clue': 'Breathing slows after intravenous opioid sedation.', 'diagnosis': 'Opioid respiratory depression.', 'viva_pearl': 'Naloxone; repeat IM because it lasts 30 minutes (TOM p997).'},
+])
+PAIRS.extend([
+    {'id': 'comp_m45_am', 'title': 'Angina versus Infarction (TOM p994)', 'table': [['Angina', 'Nitrate relieves in 3 minutes'], ['Infarction', 'No relief at 10 minutes']]},
+    {'id': 'comp_m45_nf', 'title': 'Naloxone versus Flumazenil (TOM p997)', 'table': [['Naloxone', 'Opioid'], ['Flumazenil', 'Benzodiazepine']]},
+    {'id': 'comp_m45_ad', 'title': 'Adrenaline Strengths (TOM p993)', 'table': [['1:1000', 'IM and SC'], ['1:10 000', 'IV only']]},
+])
+# ---- END TOM Chapter 45

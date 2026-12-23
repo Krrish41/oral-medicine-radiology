@@ -15303,3 +15303,84 @@ LAYMAN_ANALOGIES.update({"om_m44_" + k: {"title": t, "analogy": a} for k, t, a i
 )})
 FLASHCARDS.update(_cards25(_chapters_of("om_drugs_pregnancy")))
 # ---- END TOM Chapter 44
+
+
+# ---- BEGIN TOM Chapter 45
+# ---------------------------------------------------------------- TOM Chapter 45 (emergency drugs)
+
+def _svg_m45_principles_kit():
+    p = _open14(460, "THE DENTAL EMERGENCY KIT (TOM p992-999)")
+    for i, (a, b, c) in enumerate((("AIRWAY", "head tilt, chin lift, clear the mouth", "#38bdf8"), ("BREATHING", "mask 10 L/min or Ambu bag", "#34d399"), ("CIRCULATION", "pulse, pressure, position", "#f472b6"), ("THEN DRUGS", "", "#fbbf24"))):
+        x = 24 + 215 * i
+        p.append(f'<rect x="{x}" y="50" width="196" height="50" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="2"/>' + _t(x + 98, 72 if b else 80, a, c, 14, weight="700") + _t(x + 98, 90, b, _WHT, 10.5) + (_arr(x + 198, 75, x + 212, 75) if i < 3 else ""))
+    p.append('<rect x="60" y="150" width="480" height="176" rx="10" fill="#7f1d1d" stroke="#fca5a5" stroke-width="3"/><rect x="60" y="118" width="480" height="32" rx="6" fill="#991b1b" stroke="#fca5a5" stroke-width="2"/>' + _t(300, 139, "EMERGENCY DRUGS: list and expiry dates on the lid", "#ffffff", 13, weight="700"))
+    for i, (a, b) in enumerate((("Oxygen", "10 L/min"), ("Adrenaline", "1:1000"), ("Nitroglycerin", "0.4 mg spray"), ("Salbutamol", "inhaler"), ("Antihistamine", "Benadryl 50 mg"), ("Aspirin", "162 mg"))):
+        x, y = 76 + 152 * (i % 3), 166 + 78 * (i // 3)
+        p.append(f'<rect x="{x}" y="{y}" width="144" height="66" rx="8" fill="#0b1329"/>' + _t(x + 72, y + 30, a, _YEL, 14, weight="700") + _t(x + 72, y + 50, b, _WHT, 12))
+    p.append(_panel(560, 118, 316, 208, "EQUIPMENT") + _oval(632, 196, 40, 25, "#38bdf8", "#bfdbfe", 2) + _path("M672 196 h16 l22 -18 v36 l-22 -18", "#bfdbfe", 2, "#1e3a8a") + _t(640, 244, "Ambu bag", _WHT, 11) + _path("M762 170 q42 -4 46 44", "#fbbf24", 9) + _line(756, 160, 756, 182, "#fbbf24") + _t(790, 244, "Guedel airway", _WHT, 11) + _t(718, 276, "laryngoscope, tube, Magill's forceps,", _WHT, 12) + _t(718, 296, "suction, tourniquet, syringes", _WHT, 12))
+    p.append(_t(450, 354, "Syncope over 60 percent, hyperventilation 7 percent; most during or after local anesthesia", _WHT, 12) + _t(450, 380, "Fixed place, sign board, trained staff, periodic check, replace at once after use", _GRN, 12) + _t(450, 406, "Additional: glucagon, atropine, steroid, naloxone, midazolam, flumazenil", _WHT, 12) + _t(450, 432, "Best treatment: prevention by a full medical history", _YEL, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m45_oxygen_adrenaline():
+    p = _open14(460, "ADRENALINE IN ANAPHYLAXIS (TOM p993-994)")
+    p.append(_panel(24, 50, 440, 280, "WHAT ONE INJECTION DOES") + _person(244, 196, 1.75) + _heart30(252, 158, 0.32) + _syr42(262, 244, 60, 0.8))
+    p.append(_lb30(244, 196, [(-22, -36, "beta 2: bronchi open", _GRN, -1), (-40, 10, "alpha: vessels tighten", "#7dd3fc", -1), (16, -40, "beta 1: heart harder", _RED, 1), (6, -92, "swelling falls", _YEL, 1)], 72, 12) + _t(108, 262, "beta 2: mast cell", _GRN, 12) + _t(108, 278, "holds its histamine", _GRN, 12) + _t(380, 270, "0.5-1 mL of 1:1000", _YEL, 12, weight="700") + _t(380, 288, "intramuscular", _WHT, 12))
+    p.append(_panel(476, 50, 400, 280, "1:1000 ADRENALINE BY AGE"))
+    for i, (a, v, w) in enumerate((("2 years", "0.2 mL", 0.2), ("3-4 years", "0.3 mL", 0.3), ("5 years", "0.4 mL", 0.4), ("6-12 years", "0.5 mL", 0.5), ("Adult", "0.5-1.0 mL", 1.0))):
+        y = 92 + 44 * i
+        p.append(_t(494, y + 18, a, _WHT, 13, "start") + f'<rect x="580" y="{y}" width="{190 * w:.0f}" height="26" rx="4" fill="#ef4444"/>' + _t(588 + 190 * w, y + 18, v, _YEL, 13, "start", "700"))
+    p.append(_t(676, 318, "0.1 mL holds 100 micrograms.   IV: only 1:10 000", _WHT, 12))
+    p.append(_t(450, 358, "Oxygen 10 L/min in every emergency except hyperventilation", _GRN, 13) + _t(450, 384, "Then chlorpheniramine and hydrocortisone to prevent relapse (5 percent are biphasic)", _WHT, 12) + _t(450, 410, "Antihistamine blocks the receptor only; it thickens secretions, so not in acute asthma", _RED, 12) + _t(450, 436, "Caution: dysrhythmia; pregnancy", _YEL, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m45_chest_asthma():
+    p = _open14(450, "CHEST PAIN AND WHEEZE (TOM p994-995)")
+    p.append(_panel(24, 50, 852, 130, "CHEST PAIN: WATCH THE CLOCK") + _line(80, 124, 830, 124, "#e2e8f0"))
+    for x, a, b, c in ((120, "0", "Sit up, oxygen, nitroglycerin 0.4 mg", "#fbbf24"), (380, "3 min", "Angina relieved", "#34d399"), (640, "10 min", "No relief: INFARCTION", "#ef4444")):
+        p.append(_dots([(x, 124)], 9, c) + _t(x, 108, a, c, 14, weight="700") + _t(x + (20 if x == 120 else 0), 152, b, _WHT, 12))
+    p.append(_t(770, 108, "aspirin 162 mg or more", _RED, 12, weight="700") + _t(640, 170, "pain relief: 50 percent nitrous oxide, or morphine", "#fdba74", 11))
+    p.append(_panel(24, 192, 420, 150, "HOW NITROGLYCERIN WORKS"))
+    for i, n in enumerate(("GTN", "nitric oxide", "cyclic GMP", "vessel relaxes")):
+        p.append(_box(36 + 102 * i, 224, 88, 32, n, "#38bdf8", 11) + (_arr(125 + 102 * i, 240, 137 + 102 * i, 240) if i < 3 else ""))
+    p.append(_oval(140, 300, 24, 24, "#b91c1c", "#fecaca", 5) + _oval(140, 300, 9, 9, "#0b1329", "none", 0) + _arr(178, 300, 236, 300) + _oval(284, 300, 28, 28, "#b91c1c", "#fecaca", 3) + _oval(284, 300, 21, 21, "#0b1329", "none", 0))
+    p.append(_panel(456, 192, 420, 150, "SALBUTAMOL: BETA 2") + _oval(560, 280, 34, 34, "#f9a8d4", "#be185d", 9) + _oval(560, 280, 9, 9, "#0b1329", "none", 0) + _arr(610, 280, 676, 280) + _oval(730, 280, 36, 36, "#f9a8d4", "#be185d", 4) + _oval(730, 280, 24, 24, "#0b1329", "none", 0) + _t(645, 268, "inhaled", _WHT, 12) + _t(560, 334, "spasm", _WHT, 11) + _t(730, 334, "open", _WHT, 11))
+    p.append(_t(450, 370, "Nitrate: headache, flushing, sudden hypotension, syncope; never in a hypotensive patient", _RED, 12) + _t(450, 396, "Aspirin: not in hypersensitivity, severe asthma or gastric bleeding", _RED, 12) + _t(450, 422, "Tablets are unstable: replace within 3 weeks; spray is preferred", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m45_additional():
+    p = _open14(460, "SIX MORE DRUGS (TOM p995-996)")
+    p.append(_panel(24, 50, 420, 190, "HYPOGLYCEMIA: IS THE PATIENT AWAKE?") + _box(154, 80, 160, 32, "Below 2.5 mmol/L", "#fbbf24", 12) + _arr(200, 114, 130, 140, "#34d399") + _arr(268, 114, 338, 140, "#ef4444") + _t(146, 126, "yes", _GRN, 12) + _t(324, 126, "no", _RED, 12))
+    p.append(_box(44, 144, 172, 40, "Sweet drink", "#34d399", 13) + _box(252, 144, 172, 40, "IV dextrose 50 percent", "#ef4444", 12) + _t(338, 206, "no vein: glucagon 1 mg IM", _YEL, 12, weight="700") + _t(338, 226, "nothing by mouth: aspiration", _RED, 11) + _t(130, 206, "oral glucose", _WHT, 12))
+    p.append(_panel(456, 50, 420, 190, "VAGUS AND ATROPINE") + _heart30(560, 146, 0.85) + _path("M500 84 Q520 100 540 118", "#a78bfa", 4) + _t(512, 78, "vagus slows", "#c4b5fd", 11) + _stop41(521, 101, 9) + _kv37(748, 146, [("Use", "slow pulse", _GRN), ("Vial", "0.5 mg/mL", _WHT), ("Not in", "glaucoma", _RED), ("", "large prostate", _RED), ("Excess", "dry, hot, confused", _YEL)], 230, 28, 12))
+    for i, (a, b, d, c) in enumerate((("SEIZURE", "Diazepam, midazolam", "less depression than barbiturate", "#38bdf8"), ("LOW PRESSURE", "Phenylephrine, methoxamine", "vessels only, heart spared", "#34d399"), ("ADRENAL CRISIS", "Hydrocortisone 25-200 mg", "not dexamethasone", "#ef4444"), ("SYNCOPE", "Aromatic ammonia 0.3 mL", "not in asthma, COPD", "#fbbf24"))):
+        x = 24 + 215 * i
+        p.append(f'<rect x="{x}" y="256" width="206" height="84" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(x + 103, 280, a, c, 13, weight="700") + _t(x + 103, 302, b, _WHT, 12) + _t(x + 103, 322, d, "#cbd5e1", 11))
+    p.append(_t(450, 370, "Benzodiazepine: titrate, watch for respiratory depression", _RED, 12) + _t(450, 396, "Hydrocortisone after acute allergy prevents recurrence; it is not the first drug", _WHT, 12) + _t(450, 422, "Insulin without food, too much insulin, exercise and stress cause hypoglycemia", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m45_acls_antidotes():
+    p = _open14(450, "RHYTHM DRUGS AND ANTIDOTES (TOM p996-997)")
+    p.append(_panel(24, 50, 420, 250, "WHICH RHYTHM?") + _heart30(130, 176, 1.15) + _line(64, 172, 420, 172, "#fbbf24", True) + _t(412, 166, "AV node", _YEL, 11, "end"))
+    p.append(_t(318, 104, "ABOVE: supraventricular", "#7dd3fc", 13, weight="700") + _t(318, 126, "VERAPAMIL", _WHT, 15, weight="700") + _t(318, 146, "calcium channel blocker", _WHT, 11) + _t(318, 202, "BELOW: ventricular", _RED, 13, weight="700") + _t(318, 224, "LIDOCAINE", _WHT, 15, weight="700") + _t(318, 250, "verapamil here: fibrillation", _RED, 12) + _t(234, 284, "Dopamine: low pressure without blood loss", _GRN, 12))
+    p.append(_panel(456, 50, 420, 250, "ONE KEY FOR EACH LOCK"))
+    for i, (a, b, c, d) in enumerate((("Opioid", "NALOXONE", "2 min, lasts 30: repeat IM", "#ef4444"), ("Benzodiazepine", "FLUMAZENIL", "not after oral dose", "#a78bfa"), ("Delirium", "PHYSOSTIGMINE", "atropine at hand", "#fbbf24"), ("Vasospasm", "PROCAINE", "test for ester allergy", "#34d399"))):
+        y = 88 + 52 * i
+        p.append(f'<rect x="470" y="{y}" width="126" height="40" rx="6" fill="#0b1329" stroke="{d}" stroke-width="2"/>' + _t(533, y + 25, a, _WHT, 13) + _path(f"M604 {y + 20} h22 m-6 0 v7 m6 -7 v7", d, 3) + f'<circle cx="636" cy="{y + 20}" r="8" fill="none" stroke="{d}" stroke-width="3"/>' + _t(654, y + 18, b, d, 13, "start", "700") + _t(654, y + 35, c, _WHT, 11, "start"))
+    p.append(_t(450, 330, "Naloxone in a dependent patient: severe withdrawal.   Nalbuphine leaves some pain relief", _WHT, 12) + _t(450, 356, "Morphine: infarction and cardiac failure; not in injury or multiple trauma", _YEL, 12) + _t(450, 382, "Physostigmine: not in asthma, diabetes, heart disease, obstruction", _RED, 12) + _t(450, 408, "ACLS drugs only for those who have completed the course", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+REGISTRY.update({"om_m45_" + k: v for k, v in {"principles_kit": _svg_m45_principles_kit, "oxygen_adrenaline": _svg_m45_oxygen_adrenaline, "chest_asthma": _svg_m45_chest_asthma, "additional": _svg_m45_additional, "acls_antidotes": _svg_m45_acls_antidotes}.items()})
+LAYMAN_ANALOGIES.update({"om_m45_" + k: {"title": t, "analogy": a} for k, t, a in (
+    ('principles_kit', 'Fire Extinguisher', 'Same wall, bright sign, date on the label, staff who know how. In the storeroom it is useless.'),
+    ('oxygen_adrenaline', 'Master Switch', 'One injection opens the airway, lifts the pressure and stops the mast cell.'),
+    ('chest_asthma', 'Wider Pipe, Less Work', 'Nitrate opens the pipe and lowers the load; aspirin keeps the clot from growing.'),
+    ('additional', 'Spare Wheels', 'You hope not to need them, but each fits one kind of puncture.'),
+    ('acls_antidotes', 'One Key for Each Lock', 'The opioid key will not open the benzodiazepine lock.'),
+)})
+FLASHCARDS.update(_cards25(_chapters_of("om_emergency_drugs")))
+# ---- END TOM Chapter 45

@@ -1481,6 +1481,21 @@ CHAPTERS = [
 | **Avoid** | Aspirin, tetracycline, metronidazole, benzodiazepine, bupivacaine | All trimesters (TOM p990) |
 | **Fainting** | Left side, oxygen | Uterus on the vena cava (TOM p988-989) |
 | **Lactation** | 1 percent reaches infant; take after nursing | No tetracycline, metronidazole, ketoconazole (TOM p990-991) |"""
+            },
+            {
+                "title": "TOM Chapter 45: Emergency Drugs Used in Dentistry",
+                "content": """| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Commonest** | Syncope over 60 percent, hyperventilation 7 | ABC before drugs (TOM p992) |
+| **Essential six** | Oxygen, adrenaline, nitroglycerin, salbutamol, antihistamine, aspirin | TOM p993 |
+| **Oxygen** | 10 L/min | Not in hyperventilation (TOM p993) |
+| **Adrenaline** | Adult 0.5-1 mL of 1:1000 IM | IV only 1:10 000 (TOM p993) |
+| **Nitroglycerin** | 0.3-1 mg, relief 3 minutes | 10 minutes no relief: infarct (TOM p994) |
+| **Aspirin** | At least 162 mg | Not in severe asthma, gastric bleeding (TOM p994) |
+| **Hypoglycemia** | Below 2.5 mmol/L; glucagon 1 mg IM | No oral glucose if unconscious (TOM p995) |
+| **Adrenal crisis** | Hydrocortisone | Not dexamethasone (TOM p995) |
+| **Antidotes** | Naloxone, flumazenil, physostigmine, procaine | Opioid, benzodiazepine, delirium, spasm (TOM p996-997) |
+| **Kit** | Fixed place, sign, list, check, replace | TOM p999 |"""
             }
         ]
     }
