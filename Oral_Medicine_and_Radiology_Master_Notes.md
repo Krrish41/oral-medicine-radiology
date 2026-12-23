@@ -800,133 +800,141 @@
 795. [Fluconazole, Itraconazole, Voriconazole and Posaconazole](#om_m46_triazoles) - *Oral Medicine: Drugs*
 796. [Flucytosine, Terbinafine and Echinocandins](#om_m46_other_classes) - *Oral Medicine: Drugs*
 797. [Antifungal Treatment in HIV and Refractory Candidiasis](#om_m46_hiv_refractory) - *Oral Medicine: Drugs*
-798. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-799. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-800. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-801. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-802. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-803. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-804. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-805. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-806. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-807. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-808. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-809. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-810. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-811. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-812. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-813. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-814. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-815. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-816. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-817. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-818. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-819. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-820. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-821. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-822. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-823. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-824. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-825. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-826. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-827. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-828. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-829. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-830. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-831. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-832. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-833. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-834. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-835. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-836. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-837. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-838. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-839. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-840. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-841. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-842. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-843. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-844. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-845. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-846. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
-847. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
-848. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
-849. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
-850. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
-851. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
-852. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
-853. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
-854. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
-855. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
-856. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
-857. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
-858. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
-859. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
-860. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
-861. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
-862. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
-863. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
-864. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
-865. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
-866. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
-867. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
-868. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
-869. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
-870. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
-871. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
-872. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
-873. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
-874. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
-875. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
-876. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
-877. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
-878. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
-879. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
-880. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
-881. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
-882. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
-883. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
-884. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
-885. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
-886. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
-887. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
-888. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
-889. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
-890. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
-891. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
-892. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
-893. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
-894. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
-895. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
-896. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
-897. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
-898. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
-899. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
-900. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
-901. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
-902. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
-903. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
-904. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
-905. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
-906. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
-907. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
-908. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
-909. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
-910. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
-911. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
-912. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
-913. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
-914. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
-915. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
-916. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
-917. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
-918. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
-919. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
-920. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
-921. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
-922. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
-923. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
-924. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+798. [Dentinal Hypersensitivity: Definition, Causes and Features](#om_m47_dh_basics) - *Oral Medicine: Drugs*
+799. [Theories of Dentinal Hypersensitivity](#om_m47_dh_theories) - *Oral Medicine: Drugs*
+800. [Methods of Measuring Tooth Hypersensitivity](#om_m47_dh_measuring) - *Oral Medicine: Drugs*
+801. [Diagnosis, Prevention and Management Strategy](#om_m47_dh_management) - *Oral Medicine: Drugs*
+802. [Desensitizing Agents](#om_m47_desens_agents) - *Oral Medicine: Drugs*
+803. [Mouthwashes](#om_m47_mouthwashes) - *Oral Medicine: Drugs*
+804. [Chlorhexidine](#om_m47_chlorhexidine) - *Oral Medicine: Drugs*
+805. [Gum Paints](#om_m47_gum_paints) - *Oral Medicine: Drugs*
+806. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+807. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+808. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+809. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+810. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+811. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+812. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+813. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+814. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+815. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+816. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+817. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+818. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+819. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+820. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+821. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+822. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+823. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+824. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+825. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+826. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+827. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+828. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+829. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+830. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+831. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+832. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+833. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+834. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+835. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+836. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+837. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+838. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+839. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+840. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+841. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+842. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+843. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+844. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+845. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+846. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+847. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+848. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+849. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+850. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+851. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+852. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+853. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+854. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
+855. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
+856. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
+857. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
+858. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
+859. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
+860. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
+861. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
+862. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
+863. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
+864. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
+865. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
+866. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
+867. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
+868. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
+869. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
+870. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
+871. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
+872. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
+873. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
+874. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
+875. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
+876. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
+877. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
+878. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
+879. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
+880. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
+881. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
+882. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
+883. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
+884. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
+885. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
+886. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
+887. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
+888. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
+889. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
+890. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
+891. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
+892. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
+893. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
+894. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
+895. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
+896. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
+897. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
+898. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
+899. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
+900. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
+901. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
+902. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
+903. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
+904. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
+905. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
+906. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
+907. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
+908. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
+909. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
+910. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
+911. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
+912. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
+913. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
+914. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
+915. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
+916. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
+917. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
+918. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
+919. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
+920. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
+921. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
+922. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
+923. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
+924. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
+925. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
+926. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
+927. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
+928. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
+929. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
+930. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
+931. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
+932. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -105444,6 +105452,1054 @@ Fluconazole with **flucytosine**, with an **echinocandin**, or with **terbinafin
 
 ---
 
+<a id='om_m47_dh_basics'></a>
+## Dentinal Hypersensitivity: Definition, Causes and Features
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Short, sharp pain from exposed dentin to a stimulus, with no other cause (TOM p1006).
+- 8 to 57 percent of dentate adults; peak 30 to 40 years (TOM p1006-1007).
+- 72 to 98 percent of periodontal patients (TOM p1007).
+- Facial, cervical, left side; more in females (TOM p1007).
+- Cold is the commonest trigger (TOM p1007).
+
+> [!TIP]
+> **Clinical Pearl:** It is a diagnosis of exclusion: the last words of the definition say so (definition TOM p1006; wording added).
+
+> [!NOTE]
+> **Layman's Intuition — House Without Its Roof:**
+> Once enamel and gum are gone, every wind is felt inside.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p1015, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Define dentinal hypersensitivity. Describe its etiopathogenesis and clinical features.
+* **Short Notes (5 Marks each):** (a) Dentinal hypersensitivity (TB); (b) Prevalence and distribution; (c) Role of acids in dentinal hypersensitivity.
+* **Brief Answers (2 Marks each):** (1) Allodontia; (2) Abfraction; (3) Why the left side is affected more; (4) Commonest stimulus; (5) Peak age.
+
+### Say It Word for Word
+* **Dentine hypersensitivity (international workshop):** "Dentine hypersensitivity is characterized by short, sharp pain arising from exposed dentine in response to stimuli, typically thermal, evaporative, tactile, osmotic or chemical and which cannot be ascribed to any other dental defect or pathology." *(TOM p1006)*
+* **Dentinal hypersensitivity (clinical description):** "It is clinically described as an exaggerated response to application of a stimulus to exposed dentine, regardless of its location." *(TOM p1006)*
+* **Allodynia:** "pain resulting from a non-noxious stimuli to normal skin" *(TOM p1006)*
+
+
+#### 2. Names
+
+### Terms *(TOM p1006)*
+* Canadian Advisory Board, **2003**: replace "pathology" by "**disease**" in the definition.
+* **Allodontia**: suggested from the IASP term allodynia.
+* **Table 47.1:** dentin sensitivity; dentin or dentinal hypersensitivity; cervical, root or cemental hypersensitivity/sensitivity.
+
+
+#### 3. Who and Where
+
+### Prevalence *(TOM p1006-1007)*
+
+| Point | Details |
+| :--- | :--- |
+| **Adults** | **8 to 57 percent**; up to 30 percent at some time; 14.3 percent of dental patients |
+| **Age** | 20 to 50 years, **peak 30 to 40** |
+| **Periodontal patients** | **72 to 98 percent**: attachment loss, recession after surgery, cementum lost in scaling |
+| **Sex** | **Females**: brush more vigorously for esthetic reasons |
+| **Surface** | **Facial, cervical**: molars, canines, second premolars |
+| **Side** | **Left**: right-handed brushers press more there |
+
+
+#### 4. Etiopathogenesis
+
+### How Dentin Is Exposed *(TOM p1007)*
+1. **Tooth brushing**, too much or too little: trauma to prominent teeth, or plaque, gingivitis and recession.
+2. **Low oral hygiene:** bone loss, root exposure; bacterial acids open the tubules.
+3. **Periodontal therapy:** calculus and cementum removed.
+4. **Non-bacterial acids, erosion:** diet, chemicals, drugs, reflux. Thin cervical enamel dissolves, tubules open; worse with **brushing straight after**.
+5. **Occlusal force, abfraction:** tooth flexes, cervical enamel crystals fracture; a predisposing factor.
+6. **Physiological:** age; **extrusion** of a tooth without antagonist.
+
+
+#### 5. Clinical Features
+
+### Pain *(TOM p1007)*
+* **Sharp, sudden, short**; some feel dull, lingering sensitiveness. Mild to extreme.
+* **Cold** most often; also toothpick, brush, acidic food, sweets, hot liquids, cold winter air by mouth, triple syringe.
+* One or two teeth, or all four quadrants; varies between teeth and people.
+* Most teeth react to more than one stimulus, but not every sensitive tooth reacts.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Two steps:** dentin must be exposed, and the tubules must be open *(facts TOM p1007-1008; summary added)*.
+
+**Must-draw:** Tooth in section with gingival recession, exposed cervical dentin and open tubules; arrows for brush, acid, occlusal force and scaler. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Abrasion, Erosion and Abfraction as Causes (TOM p1007)
+
+| Point | Abrasion | Erosion | Abfraction |
+| --- | --- | --- | --- |
+| Cause | Brushing | Non-bacterial acid | Occlusal force |
+| Mechanism | Mechanical wear | Chemical dissolution | Flexing and enamel fracture |
+
+
+##### Too Much versus Too Little Brushing (TOM p1007)
+
+| Point | Too much | Too little |
+| --- | --- | --- |
+| Step 1 | Trauma | Plaque and gingivitis |
+| Result | Exposed dentin | Recession and exposed root |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Tooth in section with gingival recession, exposed cervical dentin and open tubules; arrows for brush, acid, occlusal force and scaler.
+
+
+### High-Yield Viva Voce Pearls
+- What kind of pain is dentinal hypersensitivity? (Answer: Short, sharp pain from exposed dentin [TOM p1006].)
+- Five types of stimulus in the definition? (Answer: Thermal, evaporative, tactile, osmotic and chemical [TOM p1006].)
+- What did the Canadian board change in 2003? (Answer: Pathology was replaced by disease [TOM p1006].)
+- Meaning of allodontia? (Answer: A name for dentinal hypersensitivity derived from allodynia [TOM p1006].)
+- Prevalence in dentate adults? (Answer: 8 to 57 percent [TOM p1006].)
+- Peak age? (Answer: 30 to 40 years [TOM p1007].)
+- Frequency in periodontal patients? (Answer: 72 to 98 percent [TOM p1007].)
+- Teeth most affected? (Answer: Molars, canines and second premolars [TOM p1007].)
+- Surface most affected? (Answer: Facial, near the cervical area [TOM p1007].)
+- Why is the left side affected more? (Answer: Right-handed brushers use more force there [TOM p1007].)
+- What is abfraction? (Answer: Cervical loss from occlusal force and tooth flexion [TOM p1007].)
+- Commonest stimulus? (Answer: Cold [TOM p1007].)
+- Two sources of non-bacterial acid? (Answer: Diet and gastric reflux [TOM p1007].)
+- How can a missing antagonist cause sensitivity? (Answer: The tooth extrudes and its root is exposed [TOM p1007].)
+
+
+---
+
+<a id='om_m47_dh_theories'></a>
+## Theories of Dentinal Hypersensitivity
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Three: direct innervation, odontoblast receptor, hydrodynamic (TOM p1007).
+- Hydrodynamic: Brannstrom, 1964; the accepted one (TOM p1007).
+- Fluid moving outward excites A-delta fibers (TOM p1008).
+- Cooling, drying, evaporation and hypertonic solutions hurt most (TOM p1008).
+- About 75 percent complain of cold (TOM p1008).
+
+> [!TIP]
+> **Clinical Pearl:** Block the tubule or quiet the nerve: every treatment follows from the hydrodynamic theory (theory TOM p1008; link added).
+
+> [!NOTE]
+> **Layman's Intuition — Straw and Bell:**
+> Pull the water in a straw and a bell at its bottom rings: fluid moves, the nerve fires.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the theories of dentinal hypersensitivity.
+* **Short Notes (5 Marks each):** (a) Hydrodynamic theory; (b) Odontoblast receptor theory; (c) Evidence against direct innervation.
+* **Brief Answers (2 Marks each):** (1) Proposer of the hydrodynamic theory; (2) Nerve fibers involved; (3) Two stimuli that draw fluid outward; (4) Difference between sensitive and non-sensitive dentin; (5) Plexus of Rashkow.
+
+### Say It Word for Word
+* **Hydrodynamic theory:** "This theory is based on the presence and movement of fluid inside the dentinal tubules. This centrifugal fluid movement, in turn, activates the nerve endings at the end of dentinal tubules or at the pulp-dentine complex." *(TOM p1007-1008)*
+
+
+#### 2. Two Rejected Theories
+
+### For and Against *(TOM p1007)*
+
+| Theory | Says | Against |
+| :--- | :--- | :--- |
+| **Direct innervation** | Nerves run through dentin to the dentinoenamel junction; direct stimulation fires them | Outer dentin, the most sensitive part, has no proven nerves; plexus of Rashkow forms only after eruption, yet new teeth are sensitive; **bradykinin causes no pain**, **local anesthetic does not stop it** |
+| **Odontoblast receptor** | Odontoblast is the receptor and passes the signal on | It is a matrix-forming, not excitable cell; **no synapse** with nerves |
+
+
+#### 3. Hydrodynamic Theory
+
+### Brannstrom, 1964 *(TOM p1007-1008)*
+1. A stimulus moves the **fluid in the tubules**.
+2. **Outward (centrifugal)** flow activates nerve endings at the pulp end, like touching a hair.
+3. The pulp responds through **A-delta** fibers, in proportion to the pressure.
+
+* Worst stimuli pull fluid outward: **cooling, drying, evaporation, hypertonic solutions**. **75 percent** complain of cold.
+* **Evidence:** electron microscopy shows **wide open tubules** and a thin, under-calcified smear layer; non-sensitive dentin does not.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Not all exposed dentin is sensitive**: the tubules must be open *(TOM p1008)*.
+
+**Must-draw:** Three tubules side by side: nerve to the junction; odontoblast with a question mark at the nerve; fluid arrow outward pulling the nerve ending. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Sensitive versus Non-sensitive Dentin (TOM p1008)
+
+| Point | Sensitive | Non-sensitive |
+| --- | --- | --- |
+| Tubules | Many, wide, open | Narrow or closed |
+| Smear layer | Thin, under-calcified | Thicker |
+
+
+##### Three Theories (TOM p1007-1008)
+
+| Point | Direct innervation | Odontoblast receptor | Hydrodynamic |
+| --- | --- | --- | --- |
+| What is stimulated | Nerve in dentin | Odontoblast | Fluid in the tubule |
+| Status | Weak evidence | No synapse | Accepted |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three tubules side by side: nerve to the junction; odontoblast with a question mark at the nerve; fluid arrow outward pulling the nerve ending.
+
+
+### High-Yield Viva Voce Pearls
+- Three theories of dentinal pain? (Answer: Direct innervation, odontoblast receptor and hydrodynamic [TOM p1007].)
+- Who proposed the hydrodynamic theory? (Answer: Brannstrom, 1964 [TOM p1007].)
+- What moves in the hydrodynamic theory? (Answer: Fluid in the dentinal tubules [TOM p1008].)
+- Which direction hurts more? (Answer: Away from the pulp [TOM p1008].)
+- Which nerve fibers respond? (Answer: A-delta fibers [TOM p1008].)
+- Four stimuli that draw fluid outward? (Answer: Cooling, drying, evaporation and hypertonic solutions [TOM p1008].)
+- How many patients complain of cold? (Answer: About 75 percent [TOM p1008].)
+- SEM finding in hypersensitive dentin? (Answer: Widely open tubules [TOM p1007].)
+- Why is direct innervation doubted? (Answer: Local anesthetic on dentin does not stop the pain [TOM p1007].)
+- Second argument against direct innervation? (Answer: Bradykinin on dentin causes no pain [TOM p1007].)
+- When does the plexus of Rashkow form? (Answer: After eruption [TOM p1007].)
+- Why is the odontoblast theory doubted? (Answer: No synapses between odontoblasts and nerves [TOM p1007].)
+- Everyday comparison for the nerve response? (Answer: Touching a hair [TOM p1008].)
+
+
+---
+
+<a id='om_m47_dh_measuring'></a>
+## Methods of Measuring Tooth Hypersensitivity
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Mechanical, chemical, electrical, evaporative, thermal, osmotic; VRS and VAS (TOM p1008).
+- Explorer 5 to 10 g; Yeaple probe 10 to 70 g at 90 degrees (TOM p1008).
+- Cold water 10 to 30 degrees, 3 seconds, rubber dam (TOM p1008-1009).
+- Air: 1 second, 60 psi, at right angles (TOM p1009).
+- VAS is better than VRS and reproducible (TOM p1009).
+
+> [!TIP]
+> **Clinical Pearl:** Use one stimulus and one scale at every visit, or you cannot tell whether treatment worked (advice added; methods TOM p1008-1009).
+
+> [!NOTE]
+> **Layman's Intuition — Volume Knob:**
+> Raise the force a little at a time until the patient hears the pain.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the methods of measuring dentinal hypersensitivity.
+* **Short Notes (5 Marks each):** (a) Yeaple probe; (b) Visual analog scale; (c) Verbal rating scales; (d) Schiff's cold air score; (e) Thermal testing.
+* **Brief Answers (2 Marks each):** (1) Force of the explorer; (2) Why cold is preferred to heat; (3) Osmotic test; (4) Pre-pain; (5) Disadvantage of VAS.
+
+### Say It Word for Word
+* **Visual analog scale:** "A visual analog scale (VAS) is a measurement instrument that tries to measure a characteristic or attitude that is believed to range across a continuum of values from none to an extreme amount of pain." *(TOM p1009)*
+
+
+#### 2. Stimulus Tests
+
+### Six Kinds *(TOM p1008-1009)*
+
+| Test | Instrument | Method |
+| :--- | :--- | :--- |
+| **Mechanical** | Explorer, **Yeaple probe**, mechanical stimulator, scaling | Explorer **5 to 10 g** passed lightly; tip 500 square micrometers, so dentin is compressed and scratched |
+| **Chemical** | Hypertonic NaCl, glucose, sucrose, CaCl2 | |
+| **Electrical** | Pulp tester, dental pulp **stethoscope** | See below |
+| **Evaporative** | Cold air blast, air thermal system, air jet stimulator, temtronic device | |
+| **Thermal** | Electronic threshold device, **cold water**, heat | See below |
+| **Osmotic** | Saturated **sucrose** at room temperature on cotton | **10 seconds**; no pain 0, pain 1 |
+
+**Explorer score:** 0 none; 1 slight; 2 severe; 3 severe and lasting *(TOM p1008)*.
+
+
+#### 3. Yeaple Probe and Electrical Test
+
+### Yeaple Probe *(TOM p1008)*
+Handpiece with an explorer tine (printed line) in an adjustable **electromagnetic field**. Same area, **90 degrees**, static. **10 to 70 g in steps of 5 to 10 g**; answer is pain or no pain. Sensitive people react at a lower force.
+
+### Electrical *(TOM p1008)*
+* Works without fluid movement, through organic material of low resistance; sensitive teeth have a **lower threshold**, but non-sensitive teeth also respond.
+* Pulsed direct current, 0 to 150 or 0 to 300 volts. **Saliva ejector** as reference electrode.
+* Tip on tooth, switch on, turn the ramp dial; from 0 to 25 rms volts and above the patient feels **pre-pain**: remove the probe.
+
+
+#### 4. Thermal Test
+
+### Cold *(TOM p1008-1009)*
+* Cold shrinks the **fluid faster than the dentin**; negative pressure displaces the mechanoreceptors. Heat does the opposite, same result.
+* **Why cold:** patients are more sensitive to it, tolerate it better, and **heat may harm the pulp**.
+* **Water at 30, 25, 20, 15, 10 degrees C:** rubber dam, one tooth, plastic syringe, up to **3 seconds**, then the next lower temperature until a definite answer.
+* **Air burst:** **1 second, 60 psi**, right angle, near the cementoenamel junction; 65 to 70 degrees C as printed.
+
+
+#### 5. Rating Scales
+
+### Verbal Rating Scales *(TOM p1009)*
+
+| Author | Scale |
+| :--- | :--- |
+| **Keel, 1948** | Slight, moderate, severe, agonizing |
+| **Gedalia, 1987** | 1 no pain; 2 discomfort; 3 pain; 4 severe; 5 unbearable |
+| **Hansen, 1992** | Pain before treatment, no pain after |
+| **Thrash, 1992** | 0 no significant discomfort; 1 discomfort, no severe pain; 2 severe during stimulus; 3 severe, continues after |
+| **Gilliam and Newman, 1993** | 0 none; 1 mild; 2 marked; 3 marked, lasting 10 seconds |
+| **Schiff, 1998, cold air** | 0 no response; 1 responds, does not ask to stop; 2 asks to stop or moves away; 3 painful and asks to stop |
+
+VRS restricts the choice of words (Huskinson 1974).
+
+### Visual Analog Scale *(TOM p1009)*
+Patient marks a line between no pain and extreme pain; measure in **millimeters from the left end**.
+
+* **Better than VRS**; reproducible. Use **faces** if the patient cannot read.
+* **Disadvantage:** answers spread over the whole scale whatever the real pain.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Order of tests:** leave rest between stimuli, and do the most painful last *(extra)*.
+
+**Must-draw:** Four pictures: probe at 90 degrees with gram dial; syringe with cold water on isolated tooth; air blast; a 100 mm VAS line with a mark. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### VRS versus VAS (TOM p1009)
+
+| Point | VRS | VAS |
+| --- | --- | --- |
+| Form | Fixed words | Mark on a line |
+| Precision | Limited | Better |
+| Weak point | Few choices | Answers spread over the line |
+
+
+##### Explorer versus Yeaple Probe (TOM p1008)
+
+| Point | Explorer | Yeaple probe |
+| --- | --- | --- |
+| Force | 5 to 10 g by feel | 10 to 70 g, set |
+| Movement | Passed lightly | Static at 90 degrees |
+
+
+##### Cold versus Hot Test (TOM p1009)
+
+| Point | Cold | Hot |
+| --- | --- | --- |
+| Tolerated | Better | Less |
+| Danger to pulp | No | Yes |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four pictures: probe at 90 degrees with gram dial; syringe with cold water on isolated tooth; air blast; a 100 mm VAS line with a mark.
+
+
+### High-Yield Viva Voce Pearls
+- Force used with an explorer? (Answer: 5 to 10 g [TOM p1008].)
+- What is a Yeaple probe? (Answer: A handpiece with an explorer in an adjustable electromagnetic field [TOM p1008].)
+- Range of the Yeaple probe? (Answer: 10 to 70 g [TOM p1008].)
+- At what angle is it held? (Answer: 90 degrees [TOM p1008].)
+- Solution in the osmotic test? (Answer: Saturated sucrose [TOM p1009].)
+- How long is it kept on? (Answer: 10 seconds [TOM p1009].)
+- Two electrical instruments? (Answer: Pulp tester and dental pulp stethoscope [TOM p1008].)
+- What is the reference electrode? (Answer: A saliva ejector connecting the patient [TOM p1008].)
+- How long is cold water applied? (Answer: At most 3 seconds [TOM p1009].)
+- Why is cold preferred to heat? (Answer: Better tolerated and no pulp damage [TOM p1009].)
+- Pressure and time of the air blast? (Answer: 60 psi for 1 second [TOM p1009].)
+- Score 2 on Schiff's scale? (Answer: Responds and asks to stop or moves away [TOM p1009].)
+- How is a VAS read? (Answer: Millimeters from the left end to the mark [TOM p1009].)
+- What if the patient cannot read? (Answer: Pictures of faces [TOM p1009].)
+- Disadvantage of VAS? (Answer: Answers spread over the whole scale [TOM p1009].)
+
+
+---
+
+<a id='om_m47_dh_management'></a>
+## Diagnosis, Prevention and Management Strategy
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Exclude caries, crack, pulpitis, bleaching and others first (TOM p1008-1009).
+- Air jet or probe on exposed dentin, mesiodistally (TOM p1009).
+- No brushing for 2 hours after acid drinks (TOM p1010).
+- Mild to moderate: home agent, review at 3 to 4 weeks (TOM p1010-1011).
+- Severe or no relief: in-office; last, endodontics (TOM p1011).
+
+> [!TIP]
+> **Clinical Pearl:** Remove the cause, or the desensitizer washes away and the pain returns (removing causes prevents recurrence, TOM p1010; wording added).
+
+> [!NOTE]
+> **Layman's Intuition — Leaking Tap:**
+> Close the tap, the cause, before mopping the floor.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the diagnosis, prevention and management of dentinal hypersensitivity.
+* **Short Notes (5 Marks each):** (a) Differential diagnosis of dentinal hypersensitivity; (b) Prevention of dentinal hypersensitivity; (c) Instructions to patients.
+* **Brief Answers (2 Marks each):** (1) Four questions in the history; (2) Test for a cracked tooth; (3) Dietary advice; (4) Site of erosion in reflux; (5) When is endodontic treatment done?
+
+### Say It Word for Word
+* **DH and other conditions:** "DH has features which are similar to other conditions like caries, fractured or chipped enamel/dentin, pain due to reversible pulpitis, and post-dental bleaching sensitivity." *(TOM p1009)*
+
+
+#### 2. History and Differential Diagnosis
+
+### Eight Questions *(TOM p1008)*
+Nature of pain; number and location of teeth; area of the tooth; intensity; trigger; frequency and duration; recent restorative, periodontal or hygiene treatment; change in diet, aids or home bleaching.
+
+### Differential Diagnosis *(TOM p1008)*
+* **Tooth:** abscessed or non-vital tooth, **cracked tooth syndrome**, caries, defective or fractured restoration.
+* **Sensitivity from:** diet, genes, drugs, **bleaching**.
+* **Others:** bruxism, **barodontalgia**, gingival and periodontal pain; neurological, sinus, psychogenic, atypical facial pain.
+
+
+#### 3. Clinical Tests
+
+### What Each Test Tells *(TOM p1009)*
+
+| Test | Suggests |
+| :--- | :--- |
+| **Tapping** the tooth | Pulpitis or periodontal involvement |
+| **Biting on a stick** | Fracture |
+| **Transillumination, dye** | Fracture |
+| **Pain after a new filling** | Restoration |
+| **Air jet or probe** on dentin, mesiodistally, all teeth of the area | **Dentinal hypersensitivity** |
+
+Grade it as slight, moderate, severe, or by VAS.
+
+
+#### 4. Prevention
+
+### Remove the Cause *(TOM p1010)*
+* **Brushing:** teach on a model; no hard brush, force or cervical scrubbing; no highly abrasive powder or paste. **Wait at least 2 hours after acidic drinks.**
+* **Dietary acids:** carbonated drinks, citrus, wine, yogurt. Eat less and less often; then **milk or water**; use a **straw**, do not swish.
+* **Occupation:** battery workers, wine tasters.
+* **Endogenous acid:** reflux, eating disorders. Erosion of **palatal surfaces of upper front teeth**: refer; an **occlusal splint** protects the teeth.
+* Also: poor hygiene, premature contacts, recession.
+
+
+#### 5. Strategy
+
+### Seven Steps *(TOM p1011)*
+1. Clinical and dietary history.
+2. Differential diagnosis.
+3. Manage causes.
+4. **Mild to moderate:** at-home agent; review every **3 to 4 weeks** *(p1010)*.
+5. **No relief or severe:** in-office.
+6. **Extreme, single teeth:** endodontic therapy.
+7. Regular review with prevention.
+
+### Tell the Patient *(TOM p1011-1012)*
+Sensitivity is inevitable once plaque and calculus are removed; it fades over weeks; plaque control matters; the agent is **not immediate**, it needs **2 to 6 weeks**.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Lingering or night pain** points to pulpitis, not dentinal hypersensitivity *(extra)*.
+
+**Must-draw:** Ladder: history, exclude, remove cause, home agent (3 to 4 weeks), in-office, endodontics. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Exogenous versus Endogenous Acid (TOM p1010)
+
+| Point | Exogenous | Endogenous |
+| --- | --- | --- |
+| Source | Drinks, citrus, wine, work | Reflux, eating disorder |
+| Help | Diet advice, straw | Physician, splint |
+
+
+##### Dentinal Hypersensitivity versus Cracked Tooth (TOM p1008-1009)
+
+| Point | Hypersensitivity | Cracked tooth |
+| --- | --- | --- |
+| Test | Air on exposed dentin | Biting on a stick |
+| Aid | Probe | Light or dye |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Ladder: history, exclude, remove cause, home agent (3 to 4 weeks), in-office, endodontics.
+
+
+### High-Yield Viva Voce Pearls
+- First step of management? (Answer: Detailed clinical and dietary history [TOM p1011].)
+- Four differential diagnoses? (Answer: Caries, cracked tooth, non-vital tooth and bleaching sensitivity [TOM p1008].)
+- What does pain on biting a stick suggest? (Answer: Fracture [TOM p1009].)
+- What does pain on tapping suggest? (Answer: Pulpitis or periodontal involvement [TOM p1009].)
+- Simple test for dentinal hypersensitivity? (Answer: Air jet or probe on the exposed dentin [TOM p1009].)
+- How long to wait before brushing after an acidic drink? (Answer: At least 2 hours [TOM p1010].)
+- Two drinks to take after an acidic drink? (Answer: Milk or water [TOM p1010].)
+- Two occupations at risk? (Answer: Battery workers and wine tasters [TOM p1010].)
+- Where does reflux erode teeth? (Answer: Palatal surfaces of maxillary anterior teeth [TOM p1010].)
+- How are these teeth protected? (Answer: Occlusal splint [TOM p1010].)
+- When is home treatment reviewed? (Answer: Every 3 to 4 weeks [TOM p1010].)
+- When is endodontic treatment considered? (Answer: Individual teeth that do not respond [TOM p1011].)
+- How long does a desensitizing paste take? (Answer: 2 to 6 weeks [TOM p1012].)
+
+
+---
+
+<a id='om_m47_desens_agents'></a>
+## Desensitizing Agents
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Two actions: quiet the nerve or plug the tubule (TOM p1010).
+- Potassium salts block the nerve; strontium, fluoride, oxalate plug (TOM p1010-1011).
+- Fluoride: calcium fluoride crystals; 2 percent sodium fluoride (TOM p1011).
+- 30 percent potassium oxalate: 98 percent less permeability (TOM p1011).
+- Gluma: HEMA and glutaraldehyde (TOM p1011).
+
+> [!TIP]
+> **Clinical Pearl:** Potassium for the nerve, everything else for the tubule (TOM p1010).
+
+> [!NOTE]
+> **Layman's Intuition — Noisy Pipe:**
+> Plug the pipe or cut the wire of the alarm.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Classify desensitizing agents. Describe at-home and in-office desensitizing therapy.
+* **Short Notes (5 Marks each):** (a) Ideal requisites of a desensitizing agent; (b) Potassium nitrate; (c) Gluma; (d) CPP-ACP; (e) Lasers in dentinal hypersensitivity.
+* **Brief Answers (2 Marks each):** (1) Grossman's requisites; (2) Action of fluoride; (3) Potassium oxalate; (4) Bioglass; (5) Two protein precipitants.
+
+### Say It Word for Word
+* **Action of potassium salts:** "Potassium salts act by diffusion along the dentinal tubules and decreasing the excitability of the intradental nerve fibers by blocking the axonic action." *(TOM p1010)*
+
+
+#### 2. Ideal Requisites
+
+### Grossman *(TOM p1010)*
+1. Not irritant to the pulp.
+2. Painless.
+3. Easy to apply.
+4. Rapid.
+5. **Long lasting.**
+6. No staining.
+7. Consistent.
+
+
+#### 3. Classification
+
+### By Administration *(TOM p1010)*
+**At home; in-office.**
+
+### By Mechanism *(TOM p1010)*
+
+| Group | Agents |
+| :--- | :--- |
+| **1. Nerve desensitization** | **Potassium nitrate** |
+| **2. Plug tubules: ions, salts** | Aluminium, ammonium hexafluorosilicate, calcium hydroxide, carbonate, phosphate, silicate, dibasic sodium citrate, fluorosilicate, **potassium oxalate**, silicate, sodium monofluorophosphate, **sodium fluoride**, stannous fluoride, their combination, strontium acetate with fluoride, **strontium chloride** |
+| **Protein precipitants** | **Formaldehyde, glutaraldehyde, silver nitrate**, strontium chloride hexahydrate, **zinc chloride** |
+| **Phytocomplexes** | Rhubarb rhaponicum, Spinacia oleracea |
+| **Fluoride iontophoresis** | |
+| **Dentin sealers** | Glass ionomer, composite, dentinal adhesive, resinous desensitizer, varnish, sealant, methyl methacrylate |
+| **Soft tissue grafting** | |
+| **Lasers** | |
+| **Homeopathic** | Plantago major, propolis |
+
+
+#### 4. At Home
+
+### Toothpaste, Mouthwash, Gum *(TOM p1010)*
+Potassium nitrate, chloride, citrate; sodium fluoride; strontium chloride; dibasic sodium citrate; formaldehyde; sodium monofluorophosphate; stannous fluoride.
+
+### Table 47.2 *(TOM p1011)*
+
+| Agent | Trade names | Action |
+| :--- | :--- | :--- |
+| **Strontium chloride** | Thermoseal, Eanisam, Desent, Senolin, Toss | Blocks tubules; stimulates **secondary dentin**, recalcification |
+| **Potassium nitrate** | Senquel, Sensodent K | Oxidizing effect or blocking of tubules |
+| **Formalin** | Sensoform, Dentoform | Protein precipitation |
+| **Strontium chloride and formaldehyde** | Stolin | Both |
+| **Potassium nitrate 5 percent, sodium monofluorophosphate, 0.7 percent available fluoride** | Senquel-F | |
+
+
+#### 5. In-Office
+
+### Setting: Glass Ionomer, Composite. Not Setting: Varnish, Oxalate *(TOM p1010-1011)*
+
+| Agent | How it works |
+| :--- | :--- |
+| **Fluorides** | **Calcium fluoride crystals** in the tubule; sodium fluoride **2 percent** professionally; also stannous, monofluorophosphate, fluorosilicate, iontophoresis |
+| **Oxalates** | **Calcium oxalate crystals** in and on dentin, better seal than smear layer. **30 percent: 98 percent less permeability**; 3 percent helps after periodontal therapy |
+| **Adhesive resins** | **Hybrid layer** |
+| **Gluma** | HEMA forms deep **resin tags**; **glutaraldehyde coagulates protein** (serum albumin); benzalkonium chloride, fluoride |
+| **Bioglass (NovaMin)** | Silica nucleus; **apatite layer** |
+| **Portland cement** | Calcium silicate; remineralization |
+| **CPP-ACP (GC Tooth Mousse)** | Milk casein holds calcium and phosphate, supersaturated |
+| **Laser** | **Nd-YAG** closes tubules; **GaAlAs** (printed GaAlA) affects nerve transmission; protein coagulated |
+| **Root coverage surgery** | Free gingival or connective tissue graft, laterally or coronally positioned flap, guided tissue regeneration |
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Iontophoresis:** driving ions by an electric current *(MCQ topic, TOM p1015; wording added)*.
+* **CPP-ACP and milk allergy:** ask first *(casein TOM p1011; warning added)*.
+
+**Must-draw:** Row of open tubules: one with crystals, one with resin tag, one with coagulated protein, one with apatite cap, one with potassium at the nerve. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Potassium versus Strontium Paste (TOM p1010-1011)
+
+| Point | Potassium nitrate | Strontium chloride |
+| --- | --- | --- |
+| Main action | Calms nerve fibers | Blocks tubules |
+| Brand | Senquel | Thermoseal |
+
+
+##### At Home versus In-Office (TOM p1010-1011)
+
+| Point | At home | In-office |
+| --- | --- | --- |
+| Relief | Weeks | Immediate in theory |
+| For | Mild to moderate | Severe or no relief |
+| Examples | Toothpaste, rinse | Varnish, Gluma, laser |
+
+
+##### Fluoride versus Oxalate (TOM p1011)
+
+| Point | Fluoride | Oxalate |
+| --- | --- | --- |
+| Crystal | Calcium fluoride | Calcium oxalate |
+| Strength | 2 percent sodium fluoride | 3 or 30 percent potassium oxalate |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Row of open tubules: one with crystals, one with resin tag, one with coagulated protein, one with apatite cap, one with potassium at the nerve.
+
+
+### High-Yield Viva Voce Pearls
+- Two mechanisms of desensitizing agents? (Answer: Nerve desensitization and tubule blocking [TOM p1010].)
+- Agent that acts on the nerve? (Answer: Potassium nitrate [TOM p1010].)
+- Four ideal requisites? (Answer: Non-irritant, painless, rapid and long lasting [TOM p1010].)
+- Who gave the ideal requisites? (Answer: Grossman [TOM p1010].)
+- How does fluoride act? (Answer: Calcium fluoride crystals block the tubules [TOM p1011].)
+- Strength of professional sodium fluoride? (Answer: 2 percent [TOM p1011].)
+- How much does 30 percent potassium oxalate reduce permeability? (Answer: 98 percent [TOM p1011].)
+- Contents of Gluma? (Answer: HEMA, glutaraldehyde, benzalkonium chloride and fluoride [TOM p1011].)
+- Role of glutaraldehyde? (Answer: Coagulates proteins in the tubule [TOM p1011].)
+- Role of HEMA? (Answer: Deep resin tags [TOM p1011].)
+- What does bioglass form? (Answer: An apatite layer [TOM p1011].)
+- Source of CPP? (Answer: Milk protein casein [TOM p1011].)
+- How does Nd-YAG laser help? (Answer: It occludes the tubules [TOM p1011].)
+- Three protein precipitants? (Answer: Formaldehyde, silver nitrate and zinc chloride [TOM p1010].)
+- Extra effect of strontium? (Answer: Secondary dentin formation [TOM p1011].)
+
+
+---
+
+<a id='om_m47_mouthwashes'></a>
+## Mouthwashes
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Aqueous, concentrated solutions: deodorant, antiseptic, analgesic, astringent (TOM p1012).
+- Use when brushing is not possible, or as an adjunct (TOM p1012).
+- They act only on supragingival plaque (TOM p1012).
+- Oxygenating agents help acute ulcerative gingivitis (TOM p1012).
+- Not for small children; alcohol is a concern (TOM p1013).
+
+> [!TIP]
+> **Clinical Pearl:** A mouthwash never replaces scaling: it cannot reach below the gum (TOM p1012).
+
+> [!NOTE]
+> **Layman's Intuition — Rain on a Roof:**
+> Rain washes the top of the roof; nothing under the tiles gets clean.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p1015, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Define and classify mouthwashes. Describe their indications and disadvantages.
+* **Short Notes (5 Marks each):** (a) Mouthwash (TB); (b) Types of antiplaque mouthwashes; (c) Alcohol in mouthwashes; (d) Oxygenating agents; (e) Triclosan.
+* **Brief Answers (2 Marks each):** (1) Contents of Listerine; (2) Sanguinarine; (3) Indications for fluoride rinse; (4) Why not in small children; (5) Povidone iodine rinse.
+
+### Say It Word for Word
+* **Mouthwashes:** "Mouthwashes are usually aqueous solutions in concentrated form of a substance with deodorant, antiseptic, local analgesic and astringent properties." *(TOM p1012)*
+* **Mouthwashes (use):** "Mouthwashes comprise a large group of liquid compound used as oral rinse for cosmetic or therapeutic purpose." *(TOM p1012)*
+
+
+#### 2. Indications
+
+### When to Prescribe *(TOM p1012)*
+1. **Instead of brushing:** acute mucosal and gingival infection, after periodontal or oral surgery, jaw surgery, **intermaxillary fixation**, handicapped patients.
+2. **Adjunct** when brushing is painful or inadequate.
+3. **After scaling** with cervical sensitivity: about **4 weeks**; sore gingiva after root planing.
+4. Clear debris and mucus, lower bacteria, topical anesthesia.
+5. Reduce acidity; inactivate odor-producing enzymes; **halitosis**.
+6. Prevent or resolve **chronic gingivitis**. No role in existing periodontal disease: **supragingival only**, cannot penetrate thick plaque.
+7. **Fluoride rinse:** orthodontic children, high caries risk, dry mouth, after radiotherapy.
+
+
+#### 3. Types
+
+### Seven Types *(TOM p1012-1013)*
+
+| Type | Points |
+| :--- | :--- |
+| **Essential oils** | Eucalyptus, methylsalicylate, orange, peppermint, spearmint; not over **0.2 percent**. **Listerine**, among the oldest: moderate plaque effect, poor retention. Ethyl alcohol not over 10 percent |
+| **Phenols** | Hexylresorcinol, thymol: antibacterial, anodyne. Toxic, bad taste, sensitizing, costly, weak in organic matter |
+| **Oxygenating** | Hydrogen peroxide, buffered sodium peroxyborate, peroxycarbonate: oxygen kills **anaerobes**; acute ulcerative gingivitis |
+| **Bisbiguanides** | Chlorhexidine, alexidine, octenidine: cationic, fungicidal, bactericidal; damage the cell wall |
+| **Triclosan** | Non-ionic; with **zinc**; less inflammation, shorter **aphthous ulcers**. With copolymer it stays longer: Colgate total plax with sodium fluoride |
+| **Povidone iodine 1 percent** | No significant plaque effect; iodine absorbed, sensitivity: not for long use |
+| **Sanguinarine** | From **bloodroot**; with zinc chloride; blocks sulfhydryl enzymes |
+
+
+#### 4. Brands and Agents
+
+### Table 47.3 *(TOM p1012)*
+
+| Contents | Trade names |
+| :--- | :--- |
+| **0.2 percent chlorhexidine gluconate** | Clohex, Hexidine, Rexidin |
+| **0.12 percent chlorhexidine, 2 percent sodium benzoate** | A.M-P.M. |
+| **1 percent povidone iodine** | Betadine, Alphadine, Povidax |
+| **0.15 percent benzydamine** | Tantum |
+| **1.02 percent chloroxylenol, 0.12 percent menthol** | Dettolin |
+| **Chamomilla, mint and anise oil, alcohol** | Kamillosan-N |
+| **Thymol 0.06, eucalyptol 0.9, benzoic acid 0.15, menthol 0.04 percent** | Listerine |
+
+### Table 47.4: Antiplaque Groups *(TOM p1013)*
+
+| Group | Examples | Action | In use |
+| :--- | :--- | :--- | :--- |
+| **Antibiotics** | Penicillin, vancomycin, kanamycin, niddamycin, spiramycin | Antimicrobial | **No** |
+| **Enzymes** | Protease, lipase, nuclease, dextranase, mutanase | Plaque removal | **No** |
+| **Enzymes** | Glucose oxidase, amyloglucosidase | Antimicrobial | Toothpaste |
+| **Bisbiguanide** | Chlorhexidine, alexidine, octenidine | Antimicrobial | Rinse, spray, gel, paste, gum, varnish |
+| **Quaternary ammonium** | Cetylpyridinium, benzalkonium chloride | Antimicrobial | Rinse |
+| **Phenol, essential oil** | Thymol, hexylresorcinol, eucalyptol, triclosan | Antimicrobial | Rinse, paste |
+| **Natural** | Sanguinarine | Antimicrobial | Rinse, paste |
+| **Fluorides** | Sodium, monofluorophosphate, stannous, amine | Antimicrobial | Rinse, paste |
+| **Metal salts** | Tin, zinc, copper | Antimicrobial | Rinse, paste, gel |
+| **Oxygenating** | Hydrogen peroxide, peroxyborate, peroxycarbonate | Antimicrobial, plaque removal | Rinse |
+| **Detergent** | Sodium lauryl sulphate | Antimicrobial, plaque removal | Rinse |
+| **Amine alcohol** | Octapinol, delmopinol | **Matrix inhibition** | **No** |
+
+
+#### 5. Alcohol
+
+### Four Concerns *(TOM p1013)*
+1. **Toxic if swallowed.** Small children cannot spit; most have healthy gums anyway.
+2. Suggested link with **oral and pharyngeal cancer** on frequent use.
+3. **Softens composite** and hybrid resin.
+4. Local irritation above 10 percent *(p1012)*.
+
+Alcohol is a preservative and semiactive ingredient.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Xerostomia:** choose an alcohol-free rinse *(extra)*.
+
+**Must-draw:** Tooth with plaque above and below the gum; rinse drops reach only the upper part; beside it a table of seven types. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Listerine versus Chlorhexidine (TOM p1012, p1014)
+
+| Point | Listerine | Chlorhexidine |
+| --- | --- | --- |
+| Group | Essential oil, phenol | Bisbiguanide |
+| Retention | Poor | High |
+| Plaque effect | Moderate | Best |
+
+
+##### Triclosan versus Povidone Iodine (TOM p1012-1013)
+
+| Point | Triclosan | Povidone iodine |
+| --- | --- | --- |
+| Plaque | Moderate | None significant |
+| Problem | Little retention alone | Iodine absorption and allergy |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Tooth with plaque above and below the gum; rinse drops reach only the upper part; beside it a table of seven types.
+
+
+### High-Yield Viva Voce Pearls
+- Four properties of a mouthwash? (Answer: Deodorant, antiseptic, analgesic and astringent [TOM p1012].)
+- Three indications in place of brushing? (Answer: Acute gingival infection, after surgery and intermaxillary fixation [TOM p1012].)
+- How long after scaling with sensitivity? (Answer: About 4 weeks [TOM p1012].)
+- Why no role in periodontitis? (Answer: They act only on supragingival plaque [TOM p1012].)
+- Active group in Listerine? (Answer: Essential oils and phenol [TOM p1012].)
+- Upper limit of essential oils? (Answer: 0.2 percent [TOM p1012].)
+- Which rinse helps acute ulcerative gingivitis? (Answer: Oxygenating agents such as hydrogen peroxide [TOM p1012].)
+- How does hydrogen peroxide act? (Answer: Releases oxygen that kills anaerobes [TOM p1012].)
+- Triclosan is combined with what? (Answer: Zinc or a copolymer [TOM p1012-1013].)
+- Source of sanguinarine? (Answer: Bloodroot plant [TOM p1013].)
+- Problem of povidone iodine rinse? (Answer: Iodine absorption and sensitivity [TOM p1013].)
+- Effect of alcohol on composite? (Answer: Reduces its hardness [TOM p1013].)
+- Why not for small children? (Answer: They cannot spit it out [TOM p1013].)
+- Four indications for a fluoride rinse? (Answer: Orthodontics, high caries risk, dry mouth and radiotherapy [TOM p1012].)
+- Strength of benzydamine rinse? (Answer: 0.15 percent [TOM p1012].)
+- Which antiplaque agent inhibits the matrix? (Answer: Delmopinol [TOM p1013].)
+
+
+---
+
+<a id='om_m47_chlorhexidine'></a>
+## Chlorhexidine
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Best antiplaque agent because of substantivity (TOM p1014).
+- Positive molecule binds negative microbial surface (TOM p1014).
+- Low dose: leakage; high dose: coagulation (TOM p1014).
+- Short, intermittent and long term indications (TOM p1014).
+- Brown stain, taste change, calculus, soreness, parotitis (TOM p1014).
+
+> [!TIP]
+> **Clinical Pearl:** Stop tea, coffee and red wine during the course, and avoid it with visible anterior composites (TOM p1014).
+
+> [!NOTE]
+> **Layman's Intuition — Slow Release Sponge:**
+> It soaks into the walls of the mouth and drips out for hours.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe chlorhexidine: structure, mechanism of action, indications and adverse effects.
+* **Short Notes (5 Marks each):** (a) Substantivity; (b) Mechanism of action of chlorhexidine; (c) Adverse effects of chlorhexidine; (d) Indications of chlorhexidine.
+* **Brief Answers (2 Marks each):** (1) Chemical nature; (2) Two strengths; (3) Cause of staining; (4) Drinks to avoid; (5) Denture stomatitis regimen.
+
+### Say It Word for Word
+* **Substantivity:** "the ability of drugs to adsorb onto and bind to soft and hard tissues" *(TOM p1014)*
+
+
+#### 2. Nature and Action
+
+### Chemistry *(TOM p1014)*
+A **chlorophenyl bisbiguanide** (printed bisguanide), used as **gluconate**, also acetate. Active on Gram positive and negative, aerobes, anaerobes, yeast, fungi. Strength **0.2 or 0.12 percent** *(p1012)*.
+
+### Four Actions *(TOM p1014)*
+1. **Adsorbed on oral surfaces**, released at bactericidal level for long: **substantivity**, first described in the 1970s.
+2. **Antibacterial:** positive drug binds the negative cell; membrane disorganized. **Low concentration: contents leak. High: cytoplasm coagulates.**
+3. **Blocks acidic groups** of salivary glycoprotein: less protein on the tooth.
+4. **Penetrates the cell wall** in high concentration.
+
+
+#### 3. Indications
+
+### Three Groups *(TOM p1014)*
+
+| Term | Used for |
+| :--- | :--- |
+| **Short** | With brushing and prophylaxis; after surgery, root planing; **pre-extraction rinse** against bacteremia and aerosol; aphthous ulcers; denture stomatitis; **dry socket**; oral infection, ANUG |
+| **Intermittent, short or medium** | Handicapped; medically compromised; high caries risk; orthodontic appliance; extreme prosthetic reconstruction; **implants** |
+| **Long** | Agranulocytosis, leukemia, hemophilia, thrombocytopenia, kidney disease, allergies, marrow transplant, AIDS; cytotoxic drugs, radiation, immunosuppressive drugs; intermaxillary fixation; mental challenge, motor disability; geriatric |
+
+* **Denture stomatitis:** soak denture in **0.2 percent overnight for 5 months**, with amphotericin B lozenges for 14 days.
+* **Long use:** low concentration; prophylaxis every **6 months** for stains.
+
+
+#### 4. Adverse Effects
+
+### Five Effects *(TOM p1014)*
+
+| Effect | Why |
+| :--- | :--- |
+| **Bad and altered taste** | Surface proteins of taste buds denatured |
+| **Brown stain** of teeth, tongue, mucosa, restorations | Dietary colors precipitated: avoid **tea, coffee, red wine** |
+| **Supragingival calculus** | Rise in pH; effect on bacterial integrity |
+| **Soreness, desquamation** | Mucin precipitated, lubrication lost |
+| **Transient parotitis** | |
+
+Severely restrict it where anterior composite or glass ionomer shows.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Toothpaste:** rinse well and wait before chlorhexidine; its anionic detergent inactivates the cationic drug *(extra)*.
+* **Nystatin** and chlorhexidine inactivate each other *(TOM p1001)*.
+
+**Must-draw:** Tooth and mucosa with plus signs bound and releasing over hours; bacterium with minus signs, leaking; brown stained teeth with a cup. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Low versus High Concentration (TOM p1014)
+
+| Point | Low | High |
+| --- | --- | --- |
+| Effect | Contents leak out | Cytoplasm coagulates |
+| Site | Membrane | Through the wall |
+
+
+##### Benefit versus Price (TOM p1014)
+
+| Point | Benefit | Price |
+| --- | --- | --- |
+| Binding | Long action | Stains |
+| Proteins | Less pellicle | Taste change, soreness |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Tooth and mucosa with plus signs bound and releasing over hours; bacterium with minus signs, leaking; brown stained teeth with a cup.
+
+
+### High-Yield Viva Voce Pearls
+- Chemical nature of chlorhexidine? (Answer: A chlorophenyl bisbiguanide [TOM p1014].)
+- Salt most used? (Answer: Gluconate [TOM p1014].)
+- What is substantivity? (Answer: Ability to adsorb and bind to soft and hard tissues [TOM p1014].)
+- Charge of chlorhexidine? (Answer: Positive [TOM p1014].)
+- Effect at low concentration? (Answer: Cell contents leak out [TOM p1014].)
+- Effect at high concentration? (Answer: Coagulation of cytoplasm [TOM p1014].)
+- Two strengths in the market? (Answer: 0.2 and 0.12 percent [TOM p1012].)
+- Most noticeable side effect? (Answer: Brown staining of teeth [TOM p1014].)
+- Drinks to avoid? (Answer: Tea, coffee and red wine [TOM p1014].)
+- Why is taste altered? (Answer: Surface proteins of the taste buds are denatured [TOM p1014].)
+- Effect on calculus? (Answer: Encourages supragingival calculus [TOM p1014].)
+- Gland reaction reported? (Answer: Transient parotitis [TOM p1014].)
+- Denture stomatitis regimen? (Answer: Denture in 0.2 percent overnight for 5 months, amphotericin B lozenges for 14 days [TOM p1014].)
+- Why rinse before an extraction? (Answer: To reduce bacteremia and aerosol bacteria [TOM p1014].)
+- How are stains managed in long use? (Answer: Prophylaxis every 6 months [TOM p1014].)
+
+
+---
+
+<a id='om_m47_gum_paints'></a>
+## Gum Paints
+**Category:** Oral Medicine: Drugs | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Antiseptic plus tanning agent (TOM p1014).
+- Precipitate surface protein; do not enter the cell (TOM p1014).
+- Soothing, cooling, astringent (TOM p1014).
+- 3 to 4 drops on the finger, massage 3 to 4 times a day (TOM p1015).
+- For bleeding, spongy gums, stomatitis, ulcers, denture soreness (TOM p1015).
+
+> [!TIP]
+> **Clinical Pearl:** A gum paint soothes; the calculus still has to come off (extra).
+
+> [!NOTE]
+> **Layman's Intuition — Tanning Leather:**
+> The surface becomes tough; what lies beneath is unchanged.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p1015, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) Gum paints (TB); (b) Astringents used on the gums.
+* **Long Essay (15 Marks):** Describe gum paints: composition, action, indications and preparations.
+* **Brief Answers (2 Marks each):** (1) Contents of gum paints; (2) Method of use; (3) Content of Zingisol; (4) Role of menthol and glycerine; (5) Four indications.
+
+### Say It Word for Word
+* **Gum paints:** "Gum paints or the gum astringents are the combination of antiseptics and tanning agents which precipitate proteins but do not penetrate cells thereby affecting only the superficial layer making it mechanically stronger and decreases exudation." *(TOM p1014)*
+
+
+#### 2. Contents and Role
+
+### What Each Does *(TOM p1014-1015)*
+
+| Ingredient | Role |
+| :--- | :--- |
+| **Tannic acid** | **Astringent** |
+| **Iodine, potassium iodide** | Germicidal, fungicidal, anesthetic, healing |
+| **Menthol** | Cooling; local anesthetic |
+| **Glycerine** | Healing of ulcers, anti-inflammatory |
+| **Zinc sulfate 2 percent** | Controls bleeding |
+
+Also choline salicylate, cetrimide, thymol, camphor, cinnamon oil, **alum** (hydrated potassium aluminum sulfate).
+
+
+#### 3. Indications and Method
+
+### Uses *(TOM p1015)*
+Gingivitis with bleeding, spongy gums, stomatitis, glossitis, aphthous ulcers, denture soreness, painful gums.
+
+**Method:** 3 to 4 drops on a finger, **massage 3 to 4 times a day**; or cotton applicator, several times.
+
+
+#### 4. Preparations
+
+### Table 47.5 and Text *(TOM p1014-1015)*
+
+| Contents | Trade name |
+| :--- | :--- |
+| **2 percent zinc sulfate** | Zingisol |
+| **Tannic acid 66.27 percent, glycerin, thymol 0.033, potassium iodide 0.05, menthol 0.05, iodine 0.03 percent** | Sensoform |
+| **Choline salicylate 8.7, cetalkonium chloride 0.01, ethyl alcohol 39 percent** | Gelora |
+| **Choline salicylate 9, benzalkonium chloride 0.02 percent** | Zytee |
+| **Iodine 1 g, potassium iodide 2 g, alum 1.5 g, tannic acid 0.5 g, thymol, camphor, menthol** | Toss gum paint |
+| **Choline salicylate 8.7, lignocaine 2, benzalkonium chloride 0.01 percent** | Dentogel, Dologel |
+| **Tannic acid 2, zinc chloride 1, cetrimide 0.1 percent** | Stolin |
+| **Tannic acid 27, potassium iodide 0.05, iodine 0.03, thymol 0.333, menthol 0.05, glycerine 12 percent** | S.G Paint |
+
+Others: Sensorok (zinc sulfate, massage 2 to 3 times daily), Gumex, Pyastringent, Payogum, Pyosan.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Choline salicylate gels** are avoided in children with fever because of the salicylate *(extra)*.
+
+**Must-draw:** Finger massaging the gum; beside it surface cells with a tanned layer and untouched deep cells. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Gum Paint versus Mouthwash (TOM p1012, p1014-1015)
+
+| Point | Gum paint | Mouthwash |
+| --- | --- | --- |
+| Applied | By finger to the gum | Rinsed |
+| Main action | Astringent | Antiseptic |
+| Reach | Superficial layer | Supragingival surfaces |
+
+
+##### Tannic Acid versus Choline Salicylate Preparations (TOM p1015)
+
+| Point | Tannic acid | Choline salicylate |
+| --- | --- | --- |
+| Example | Stolin, Sensoform | Gelora, Zytee |
+| Effect | Astringent | Pain relief (extra) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Finger massaging the gum; beside it surface cells with a tanned layer and untouched deep cells.
+
+
+### High-Yield Viva Voce Pearls
+- What is a gum paint? (Answer: A combination of antiseptic and tanning agents [TOM p1014].)
+- How does it act? (Answer: Precipitates surface proteins without entering cells [TOM p1014].)
+- Three effects on application? (Answer: Soothing, cooling and astringent [TOM p1014].)
+- Astringent in gum paints? (Answer: Tannic acid [TOM p1015].)
+- Role of menthol? (Answer: Cooling and local anesthetic [TOM p1015].)
+- Role of glycerine? (Answer: Helps ulcers heal and is anti-inflammatory [TOM p1015].)
+- Content of Zingisol? (Answer: 2 percent zinc sulfate [TOM p1014].)
+- Contents of Stolin gum paint? (Answer: Tannic acid 2, zinc chloride 1 and cetrimide 0.1 percent [TOM p1015].)
+- How is a gum paint applied? (Answer: 3 to 4 drops massaged 3 to 4 times a day [TOM p1015].)
+- Four indications? (Answer: Bleeding gums, stomatitis, aphthous ulcers and denture soreness [TOM p1015].)
+- What is alum? (Answer: Hydrated potassium aluminum sulfate [TOM p1014].)
+- Which gel contains lignocaine? (Answer: Dentogel or Dologel [TOM p1015].)
+- Contents of Zytee? (Answer: Choline salicylate 9 and benzalkonium chloride 0.02 percent [TOM p1015].)
+
+
+---
+
 <a id='rad_r01_discovery_and_pioneers'></a>
 ## Discovery of X-rays and the Pioneers of Dental Radiology
 **Category:** Radiology: Physics and Biology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
@@ -128560,6 +129616,21 @@ The radiologist should be **closely involved** in office implant imaging, and th
 | **Aspergillosis** | Voriconazole first, posaconazole second | Empty stomach; fatty meal (TOM p1002) |
 | **Echinocandin** | IV, beta-D-glucan | Caspofungin: no dextrose (TOM p1003) |
 | **Refractory** | Posaconazole 400 mg x 2; fluconazole 800-1600 mg | IV echinocandin (TOM p1004) |
+
+
+#### TOM Chapter 47: Desensitizing Agents, Mouthwashes and Gum Paints
+
+| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Hypersensitivity** | Short sharp pain, exposed dentin, nothing else | 8-57 percent; 30-40 years; left facial cervical (TOM p1006-1007) |
+| **Theory** | Hydrodynamic, Brannstrom 1964 | Outward fluid, A-delta (TOM p1007-1008) |
+| **Tests** | Yeaple 10-70 g; cold water 3 s; air 1 s, 60 psi | VAS better than VRS (TOM p1008-1009) |
+| **Prevention** | No brushing for 2 hours after acid | Straw, milk, splint (TOM p1010) |
+| **Ladder** | Home agent, in-office, endodontics | Review 3-4 weeks (TOM p1010-1011) |
+| **Agents** | Potassium: nerve. Fluoride, oxalate, strontium: tubule | Gluma: HEMA, glutaraldehyde (TOM p1010-1011) |
+| **Mouthwash** | Supragingival only | Peroxide in ANUG; alcohol softens composite (TOM p1012-1013) |
+| **Chlorhexidine** | Substantivity; 0.2 or 0.12 percent | Stain, taste, calculus (TOM p1012-1014) |
+| **Gum paint** | Antiseptic and tannic acid | 3-4 drops, 3-4 times a day (TOM p1014-1015) |
 
 
 ### High-Yield Viva Voce Pearls

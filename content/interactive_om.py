@@ -2150,3 +2150,23 @@ PAIRS.extend([
     {'id': 'comp_m46_te', 'title': 'Terbinafine versus Echinocandin (TOM p1003)', 'table': [['Terbinafine', 'Skin and nail'], ['Echinocandin', 'IV, cell wall']]},
 ])
 # ---- END TOM Chapter 46
+
+
+# ---- BEGIN TOM Chapter 47
+PRESETS.update({
+    'om_m47_dh_theories': {'title': 'Three Theories (TOM p1007-1008)', 'types': [{'name': 'Direct innervation', 'badge': 'Weak', 'hemodynamics': 'Nerve in dentin', 'summary': 'Outer dentin has no proven nerve.'}, {'name': 'Odontoblast receptor', 'badge': 'Weak', 'hemodynamics': 'Cell as receptor', 'summary': 'No synapse.'}, {'name': 'Hydrodynamic', 'badge': 'Accepted', 'hemodynamics': 'Fluid moves | A-delta fibers', 'summary': 'Brannstrom 1964.'}]},
+    'om_m47_desens_agents': {'title': 'How Agents Stop the Pain (TOM p1010-1011)', 'types': [{'name': 'Nerve', 'badge': 'Potassium', 'hemodynamics': 'Potassium nitrate', 'summary': 'Blocks axonic action.'}, {'name': 'Crystal', 'badge': 'Salt', 'hemodynamics': 'Fluoride | Oxalate', 'summary': 'Tubule is plugged.'}, {'name': 'Protein', 'badge': 'Coagulate', 'hemodynamics': 'Glutaraldehyde | Formalin', 'summary': 'Protein plug.'}, {'name': 'Seal', 'badge': 'Resin', 'hemodynamics': 'Adhesive | HEMA', 'summary': 'Hybrid layer, tags.'}, {'name': 'Mineral', 'badge': 'Apatite', 'hemodynamics': 'Bioglass | CPP-ACP', 'summary': 'Remineralizes.'}]},
+    'om_m47_mouthwashes': {'title': 'Choosing a Mouthwash (TOM p1012-1014)', 'types': [{'name': 'Best antiplaque', 'badge': 'Bisbiguanide', 'hemodynamics': 'Chlorhexidine 0.2 percent', 'summary': 'Stains.'}, {'name': 'ANUG', 'badge': 'Oxygen', 'hemodynamics': 'Hydrogen peroxide', 'summary': 'Kills anaerobes.'}, {'name': 'Aphthous ulcer', 'badge': 'Triclosan', 'hemodynamics': 'With zinc', 'summary': 'Shorter healing.'}, {'name': 'Caries risk', 'badge': 'Fluoride', 'hemodynamics': 'Sodium fluoride', 'summary': 'Dry mouth, orthodontics.'}]},
+})
+SPOTTERS.extend([
+    {'id': 'spot_m47_stain', 'title': 'Brown Teeth After a Rinse', 'clue': 'Brown stain on teeth and tongue after three weeks of a mouthwash; the patient drinks much tea.', 'diagnosis': 'Chlorhexidine staining.', 'viva_pearl': 'Avoid tea, coffee and red wine (TOM p1014).'},
+    {'id': 'spot_m47_palat', 'title': 'Smooth Palatal Surfaces', 'clue': 'Upper front teeth eroded on the palatal side, with sensitivity to cold.', 'diagnosis': 'Erosion from reflux or an eating disorder.', 'viva_pearl': 'Refer; occlusal splint (TOM p1010).'},
+    {'id': 'spot_m47_cerv', 'title': 'Sharp Pain at the Neck of a Canine', 'clue': 'Recession on the left canine of a vigorous brusher; an air jet causes a brief sharp pain.', 'diagnosis': 'Dentinal hypersensitivity.', 'viva_pearl': 'Correct brushing, then a home agent (TOM p1007-1011).'},
+    {'id': 'spot_m47_yea', 'title': 'Probe With a Dial', 'clue': 'Handpiece with an explorer tip whose force is set in grams.', 'diagnosis': 'Yeaple probe.', 'viva_pearl': '10 to 70 g at 90 degrees (TOM p1008).'},
+])
+PAIRS.extend([
+    {'id': 'comp_m47_kn', 'title': 'Potassium versus Fluoride (TOM p1010-1011)', 'table': [['Potassium', 'Quiets the nerve'], ['Fluoride', 'Plugs the tubule']]},
+    {'id': 'comp_m47_vs', 'title': 'VRS versus VAS (TOM p1009)', 'table': [['VRS', 'Fixed words'], ['VAS', 'Mark on a line']]},
+    {'id': 'comp_m47_gm', 'title': 'Gum Paint versus Mouthwash (TOM p1012-1015)', 'table': [['Gum paint', 'Massaged, astringent'], ['Mouthwash', 'Rinsed, antiseptic']]},
+])
+# ---- END TOM Chapter 47

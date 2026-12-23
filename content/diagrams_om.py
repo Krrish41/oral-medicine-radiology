@@ -15492,3 +15492,156 @@ LAYMAN_ANALOGIES.update({"om_m46_" + k: {"title": t, "analogy": a} for k, t, a i
 )})
 FLASHCARDS.update(_cards25(_chapters_of("om_antifungal_drugs")))
 # ---- END TOM Chapter 46
+
+
+# ---- BEGIN TOM Chapter 47
+# ---------------------------------------------------------------- TOM Chapter 47 (desensitizing agents, mouthwashes, gum paints)
+
+def _neck47(x, y, s=1.0):
+    """Tooth neck in section: enamel, dentin with tubules, pulp, receded gum on the left. Center x, y."""
+    r = f'<g transform="translate({x} {y}) scale({s})">'
+    r += _path("M-52 -80 Q-60 -20 -40 6 L-34 90 L34 90 L40 6 Q60 -20 52 -80 Q30 -98 0 -86 Q-30 -98 -52 -80 Z", "#a16207", 1.5, "#fde68a")
+    r += _path("M-52 -80 Q-60 -20 -40 -12 L-36 -56 Q0 -72 36 -56 L40 -12 Q60 -20 52 -80 Q30 -98 0 -86 Q-30 -98 -52 -80 Z", "#94a3b8", 1.5, "#f1f5f9")
+    r += _path("M-12 -30 Q0 -46 12 -30 L9 90 L-9 90 Z", "#be123c", 1.5, "#fb7185")
+    for i in range(6):
+        r += _path(f"M{-39 + i * 0.6} {0 + 9 * i} L-12 {-4 + 9 * i}", "#92400e", 1.4)
+    r += _path("M-80 90 L-80 56 Q-60 46 -37 58 L-34 90 Z", "#be185d", 1.5, "#f9a8d4") + _path("M80 90 L80 0 Q62 -10 42 4 L34 90 Z", "#be185d", 1.5, "#f9a8d4")
+    return r + '</g>'
+
+
+def _tub47(x, y, h=110, plug=None, col="#38bdf8"):
+    """One wide dentinal tubule (open end up) with the nerve at the bottom."""
+    r = f'<rect x="{x - 40}" y="{y}" width="80" height="{h}" fill="#fde68a"/><rect x="{x - 13}" y="{y}" width="26" height="{h}" fill="#0c4a6e"/>'
+    r += _oval(x, y + h + 8, 17, 13, "#fb7185", "#be123c", 1.5) + _path(f"M{x} {y + h + 6} q-3 -16 0 -30", "#fde047", 3) + _path(f"M{x + 8} {y + h + 18} q12 10 24 6", "#fde047", 3)
+    return r + (plug or "")
+
+
+def _svg_m47_dh_basics():
+    p = _open14(440, "HOW DENTIN BECOMES EXPOSED (TOM p1006-1007)")
+    p.append(_neck47(430, 170, 1.25))
+    p.append(_t(300, 74, "enamel", "#e2e8f0", 12) + _line(324, 72, 366, 84, "#94a3b8") + _t(560, 210, "pulp", "#fb7185", 12, "start") + _line(556, 206, 442, 200, "#94a3b8"))
+    p.append(_arr(296, 186, 372, 186, "#ef4444", 3) + _t(290, 182, "exposed dentin,", _RED, 13, "end", "700") + _t(290, 200, "open tubules", _RED, 13, "end", "700") + _t(290, 262, "gum has receded", "#f9a8d4", 12, "end"))
+    for i, (a, b, c) in enumerate((("BRUSHING", "too hard or too little", "#38bdf8"), ("ACID", "diet, reflux: erosion", "#fbbf24"), ("OCCLUSAL FORCE", "tooth flexes: abfraction", "#fb923c"), ("SCALING, SURGERY", "cementum lost, recession", "#34d399"), ("AGE, EXTRUSION", "root exposed", "#a78bfa"))):
+        p.append(f'<rect x="616" y="{50 + 48 * i}" width="260" height="42" rx="7" fill="{_PANEL}" stroke="{c}"/>' + _t(746, 68 + 48 * i, a, c, 12, weight="700") + _t(746, 85 + 48 * i, b, _WHT, 11))
+    p.append(_panel(24, 304, 852, 118, "WHO AND WHERE") + _t(236, 350, "8-57 percent of dentate adults", _WHT, 13) + _t(236, 374, "72-98 percent of periodontal patients", _YEL, 13) + _t(236, 398, "20-50 years, peak 30-40; more in females", _WHT, 13) + _t(660, 350, "Facial surface, cervical, left side", _GRN, 13) + _t(660, 374, "Molars, canines, second premolars", _WHT, 13) + _t(660, 398, "Short sharp pain, mostly to cold", _RED, 13) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m47_dh_theories():
+    def a(x, y):
+        return _tub47(x, y - 62, 110, _path(f"M{x} {y + 30} L{x} {y - 58}", "#fde047", 3)) + _t(x + 50, y - 40, "nerve to the", _YEL, 11, "start") + _t(x + 50, y - 26, "surface?", _YEL, 11, "start")
+    def b(x, y):
+        return _tub47(x, y - 62, 110, _oval(x, y + 36, 11, 18, "#a78bfa", "#6d28d9", 1.5) + _path(f"M{x} {y + 18} V{y - 40}", "#a78bfa", 5)) + _t(x + 50, y + 32, "odontoblast", "#c4b5fd", 11, "start") + _t(x + 50, y + 62, "no synapse", _RED, 11, "start")
+    def c(x, y):
+        return _tub47(x, y - 62, 110, _arr(x, y + 14, x, y - 80, "#7dd3fc", 5)) + _t(x + 50, y - 40, "fluid moves", "#7dd3fc", 11, "start") + _t(x + 50, y - 26, "outward", "#7dd3fc", 11, "start") + _t(x + 50, y + 62, "nerve pulled", _YEL, 11, "start")
+    return _m12("THREE THEORIES OF DENTINAL PAIN (TOM p1007-1008)", [("DIRECT INNERVATION", a, [("Anesthetic on dentin does not stop pain", _RED)]), ("ODONTOBLAST RECEPTOR", b, [("A matrix-forming cell, not excitable", _RED)]), ("HYDRODYNAMIC: ACCEPTED", c, [("Brannstrom 1964; A-delta fibers", _GRN)])],
+        [("Cooling: outward", _WHT), ("Drying: outward", _WHT), ("Evaporation: outward", _WHT), ("Hypertonic: outward", _WHT)], [("Sensitive dentin has more, wider, open tubules and a thin smear layer. 75 percent complain of cold", _YEL)], cap=30, art=180)
+
+
+def _svg_m47_dh_measuring():
+    neck = lambda x, y: _neck47(x + 24, y, 0.72)
+    def yp(x, y):
+        return neck(x, y) + f'<rect x="{x - 130}" y="{y - 6}" width="76" height="24" rx="8" fill="#94a3b8"/>' + _path(f"M{x - 54} {y + 6} H{x - 6}", "#e2e8f0", 3) + _oval(x - 96, y + 6, 9, 9, "#0b1329", "#fbbf24", 2) + _t(x - 92, y - 16, "10-70 g", _YEL, 12, weight="700")
+    def cw(x, y):
+        return neck(x, y) + _syr42(x - 6, y + 4, 0, 0.8) + _t(x - 74, y - 34, "30, 25, 20,", "#7dd3fc", 12) + _t(x - 74, y - 20, "15, 10 C", "#7dd3fc", 12)
+    def ab(x, y):
+        return neck(x, y) + "".join(_arr(x - 90, y - 14 + 16 * i, x - 16, y - 6 + 8 * i, "#e2e8f0", 2) for i in range(3)) + f'<rect x="{x - 134}" y="{y - 12}" width="40" height="28" rx="6" fill="#94a3b8"/>' + _t(x - 80, y - 32, "60 psi", _YEL, 12, weight="700")
+    p = [_m12("MEASURING SENSITIVITY (TOM p1008-1009)", [("YEAPLE PROBE", yp, [("At 90 degrees; steps of 5-10 g", _WHT)]), ("COLD WATER", cw, [("Rubber dam; up to 3 seconds", _WHT)]), ("AIR BLAST", ab, [("1 second, at right angles", _WHT)])],
+        [("Explorer: 5-10 g", _WHT), ("Sucrose: 10 seconds", _WHT), ("Pulp tester, stethoscope", _WHT), ("Not heat: harms pulp", _RED)], [("", _WHT), ("", _WHT), ("", _WHT), ("", _WHT), ("", _WHT)], cap=30, art=170)[:-6]]
+    y = 368
+    p.append(_t(120, y + 5, "no pain", _GRN, 13) + _line(170, y, 730, y, _WHT, 3) + _line(170, y - 9, 170, y + 9, _WHT, 3) + _line(730, y - 9, 730, y + 9, _WHT, 3) + _t(790, y + 5, "worst pain", _RED, 13) + _path(f"M520 {y - 14} V{y + 14}", "#ef4444", 4) + _arr(174, y + 24, 516, y + 24, "#fbbf24", 2) + _t(345, y + 42, "VAS: measure millimeters from the left", _YEL, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m47_dh_management():
+    p = _open14(450, "MANAGEMENT LADDER (TOM p1008-1012)")
+    for i, (a, b, c) in enumerate((("1  HISTORY", "clinical and dietary", "#93c5fd"), ("2  EXCLUDE", "caries, crack, pulpitis, bleaching", "#93c5fd"), ("3  REMOVE THE CAUSE", "brushing, acids, contacts, reflux", "#fbbf24"), ("4  AT HOME", "paste or rinse; review 3-4 weeks", "#34d399"), ("5  IN-OFFICE", "no relief or severe", "#fb923c"), ("6  ENDODONTICS", "single tooth, extreme case", "#ef4444"))):
+        y = 58 + 48 * i
+        p.append(f'<rect x="24" y="{y}" width="400" height="40" rx="7" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(38, y + 25, a, c, 13, "start", "700") + _t(412, y + 25, b, _WHT, 11.5, "end"))
+        if i < 5:
+            p.append(_line(224, y + 40, 224, y + 48, "#64748b", 3))
+    p.append(_panel(440, 58, 436, 132, "WHAT EACH TEST TELLS") + _kv37(658, 138, [("Tapping", "pulpitis, periodontal", _WHT), ("Bite on a stick", "fracture", _WHT), ("Light or dye", "fracture", _WHT), ("Air or probe on dentin", "hypersensitivity", _GRN)], 404, 25, 12))
+    p.append(_panel(440, 202, 436, 136, "AFTER AN ACID DRINK"))
+    p.append(_path("M480 240 L488 318 H528 L536 240 Z", "#94a3b8", 2, "#0b1329") + _path("M483 262 L488 316 H528 L533 262 Z", "none", 0, "#f97316") + _path("M514 306 L528 226 L546 222", "#f472b6", 5) + _t(508, 334, "use a straw", _WHT, 11))
+    p.append(_path("M600 246 H638 V318 H600 Z", "#94a3b8", 2, "#f8fafc") + _t(619, 334, "then milk or water", _WHT, 11))
+    p.append(_oval(720, 280, 32, 32, "#0b1329", "#fbbf24", 3) + _path("M720 280 V256 M720 280 L736 290", "#fbbf24", 3) + _t(800, 276, "wait 2 hours", _YEL, 13, weight="700") + _t(800, 294, "before brushing", _YEL, 12))
+    p.append(_t(450, 376, "Palatal erosion of upper front teeth: reflux or eating disorder. Refer, and protect with a splint", _RED, 12) + _t(450, 402, "Tell the patient: relief takes 2-6 weeks, and plaque control matters", _GRN, 12) + _t(450, 428, "Work risk: battery makers, wine tasters", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m47_desens_agents():
+    p = _open14(440, "FIVE WAYS TO STOP THE PAIN (TOM p1010-1011)")
+    sp = [("POTASSIUM", "quiets the nerve", "nitrate, citrate", "#a78bfa"), ("CRYSTALS", "plug the tubule", "fluoride, oxalate", "#38bdf8"), ("PROTEIN CLOT", "coagulation", "glutaraldehyde, formalin", "#f472b6"), ("RESIN TAG", "hybrid layer", "adhesive, HEMA", "#34d399"), ("APATITE CAP", "remineralizes", "bioglass, CPP-ACP", "#fbbf24")]
+    for i, (a, b, c, col) in enumerate(sp):
+        x = 24 + 172 * i
+        cx = x + 82
+        p.append(f'<rect x="{x}" y="50" width="164" height="262" rx="8" fill="{_PANEL}" stroke="{col}" stroke-width="1.5"/>' + _t(cx, 74, a, col, 13, weight="700"))
+        g = ""
+        if i == 0:
+            g = "".join(_t(cx - 6 + 9 * (k % 2), 112 + 15 * k, "K", "#e9d5ff", 12, weight="700") for k in range(5)) + _stop41(cx, 192, 9)
+        elif i == 1:
+            g = "".join(f'<rect x="{cx - 11 + 8 * (k % 3)}" y="{98 + 8 * (k // 3)}" width="7" height="7" fill="#e0f2fe" transform="rotate(20 {cx - 7 + 8 * (k % 3)} {101 + 8 * (k // 3)})"/>' for k in range(15))
+        elif i == 2:
+            g = _path(f"M{cx - 11} 106 q6 10 11 0 t11 4 M{cx - 11} 120 q6 10 11 0 t11 4 M{cx - 11} 134 q6 10 11 0 t11 4 M{cx - 11} 148 q6 10 11 0 t11 4", "#f9a8d4", 5)
+        elif i == 3:
+            g = f'<rect x="{cx - 40}" y="88" width="80" height="10" fill="#34d399"/>' + _path(f"M{cx - 12} 96 H{cx + 12} L{cx + 4} 166 H{cx - 4} Z", "none", 0, "#34d399")
+        else:
+            g = f'<rect x="{cx - 40}" y="86" width="80" height="14" fill="#fbbf24"/>' + _path(f"M{cx - 13} 98 H{cx + 13} V116 H{cx - 13} Z", "none", 0, "#fbbf24")
+        p.append(_tub47(cx, 98, 104, g) + _t(cx, 264, b, _WHT, 12, weight="700") + _t(cx, 286, c, "#cbd5e1", 11))
+    p.append(_t(450, 342, "Potassium oxalate 30 percent: 98 percent less permeability.   Sodium fluoride 2 percent, professional", _WHT, 12) + _t(450, 368, "Strontium chloride: blocks tubules, stimulates secondary dentin.   Gluma: HEMA and glutaraldehyde", _WHT, 12) + _t(450, 394, "Laser: Nd-YAG closes tubules.   Root coverage grafts for denuded roots", _WHT, 12) + _t(450, 420, "Grossman: non-irritant, painless, easy, rapid, long lasting, no stain, consistent", _GRN, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m47_mouthwashes():
+    p = _open14(450, "MOUTHWASHES: REACH AND TYPES (TOM p1012-1013)")
+    p.append(_panel(24, 50, 330, 270, "ABOVE THE GUM ONLY"))
+    p.append(_path("M150 84 Q190 74 230 84 L240 180 L214 296 H166 L140 180 Z", "#94a3b8", 1.5, "#f1f5f9") + _path("M52 296 V196 Q100 176 128 196 L156 296 Z M328 296 V196 Q280 176 252 196 L224 296 Z", "#be185d", 1.5, "#f9a8d4"))
+    p.append(_dots([(140, 160), (138, 172), (143, 184), (240, 160), (242, 172), (238, 184)], 6, "#86efac") + _dots([(146, 212), (150, 228), (155, 244), (234, 212), (230, 228), (225, 244)], 6, "#ef4444"))
+    p.append("".join(_path(f"M{x} {y} q-6 10 0 14 q6 -4 0 -14 Z", "none", 0, "#38bdf8") for x, y in ((84, 96), (108, 122), (92, 148), (272, 96), (296, 122), (282, 148))) + _t(80, 188, "", _WHT, 11) + _t(189, 312, "subgingival plaque (red) is untouched", _RED, 12))
+    p.append(_panel(366, 50, 510, 270, "SEVEN TYPES") + _kv37(621, 196, [("Chlorhexidine", "best antiplaque; stains", _GRN), ("Essential oils (Listerine)", "moderate, poor retention", _WHT), ("Phenols", "antibacterial, soothing; bad taste", _WHT), ("Peroxide, oxygenating", "anaerobes: acute ulcerative gingivitis", _YEL), ("Triclosan with zinc", "aphthous ulcers heal sooner", _WHT), ("Povidone iodine 1 percent", "no plaque effect; iodine allergy", _RED), ("Sanguinarine", "bloodroot, with zinc chloride", _WHT)], 474, 33, 12))
+    p.append(_t(450, 350, "Prescribe when brushing is impossible: surgery, wired jaws, acute infection, handicap", _WHT, 12) + _t(450, 376, "Fluoride rinse: orthodontics, high caries risk, dry mouth, radiotherapy", _GRN, 12) + _t(450, 402, "Alcohol: toxic if swallowed, suggested cancer link, softens composite", _RED, 12) + _t(450, 428, "Not for small children: they cannot spit it out", _RED, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m47_chlorhexidine():
+    plus = lambda x, y: _oval(x, y, 9, 9, "#0ea5e9", "#bae6fd", 1.5) + _t(x, y + 5, "+", _WHT, 14, weight="700")
+    def sub(x, y):
+        r = f'<rect x="{x - 110}" y="{y + 24}" width="220" height="40" rx="6" fill="#f1f5f9"/>' + _t(x, y + 49, "tooth, pellicle, mucosa", "#334155", 12)
+        r += "".join(plus(x - 90 + 36 * i, y + 14) for i in range(6))
+        return r + "".join(_arr(x - 72 + 72 * i, y, x - 72 + 72 * i, y - 40, "#38bdf8", 2) for i in range(3)) + _t(x, y - 56, "released for hours", "#7dd3fc", 12)
+    def bug(x, y):
+        r = _oval(x, y, 62, 34, "#7f1d1d", "#fca5a5", 3)
+        r += "".join(_t(x + dx, y + dy, "-", "#fecaca", 18, weight="700") for dx, dy in ((-46, 4), (-24, -14), (24, -14), (46, 4), (-24, 26), (24, 26)))
+        return r + plus(x - 74, y) + plus(x - 30, y - 42) + plus(x + 30, y - 42) + plus(x + 74, y) + _arr(x + 20, y + 30, x + 34, y + 62, "#fca5a5", 2) + _t(x - 40, y + 60, "contents leak", _WHT, 11)
+    def st(x, y):
+        r = "".join(f'<rect x="{x - 100 + 34 * i}" y="{y - 44}" width="30" height="52" rx="9" fill="#e7d3a8" stroke="#94a3b8"/>' + _oval(x - 85 + 34 * i, y - 2, 13, 9, "#78350f", "none", 0) for i in range(4))
+        return r + _path(f"M{x + 54} {y - 12} H{x + 102} L{x + 96} {y + 34} H{x + 60} Z M{x + 101} {y - 4} q18 4 -3 24", "#e2e8f0", 2, "#78350f") + _t(x - 30, y + 44, "avoid tea, coffee, red wine", _YEL, 12)
+    return _m12("CHLORHEXIDINE (TOM p1014)", [("SUBSTANTIVITY", sub, [("Binds, then released slowly", _GRN)]), ("PLUS MEETS MINUS", bug, [("High dose coagulates the cytoplasm", _WHT)]), ("STAIN", st, [("Teeth, tongue and restorations", _RED)])],
+        [("Taste altered", _RED), ("More calculus", _RED), ("Sore mucosa", _RED), ("Transient parotitis", _RED)], [("0.2 or 0.12 percent gluconate. Surgery, dry socket, ANUG, implants, immunocompromised", _WHT), ("Denture stomatitis: soak in 0.2 percent overnight", _GRN)], cap=30, art=170)
+
+
+def _svg_m47_gum_paints():
+    def fin(x, y):
+        return _gum21(x, y, 0) + _path(f"M{x + 104} {y + 74} Q{x + 66} {y + 66} {x + 34} {y + 32}", "#c9a58c", 17) + _path(f"M{x - 44} {y + 28} H{x + 22} V{y + 44} H{x - 44} Z", "none", 0, "#92400e") + _arr(x - 44, y + 58, x + 8, y + 58, "#fbbf24", 2)
+    def cel(x, y):
+        r = "".join(f'<rect x="{x - 105 + 42 * c + (12 if row % 2 else 0)}" y="{y - 36 + 28 * row}" width="38" height="24" rx="6" fill="#f9a8d4" stroke="#be185d"/>' for row in range(4) for c in range(5))
+        return f'<rect x="{x - 108}" y="{y - 58}" width="222" height="18" rx="4" fill="#92400e"/>' + _t(x, y - 45, "precipitated protein", _WHT, 11) + r
+    def ing(x, y):
+        return _kv37(x, y, [("Tannic acid", "astringent", _GRN), ("Iodine", "germicidal", _WHT), ("Menthol", "cools, numbs", _WHT), ("Glycerine", "heals", _WHT), ("Zinc sulfate", "stops bleeding", _YEL)], 230, 30, 12)
+    return _m12("GUM PAINTS (TOM p1014-1015)", [("MASSAGE THE GUM", fin, [("3-4 drops, 3-4 times a day", _YEL)]), ("ONLY THE SURFACE CHANGES", cel, [("Deep cells are not entered", _GRN)]), ("WHAT EACH PART DOES", ing, [("Also alum, cetrimide, thymol, camphor", _WHT)])],
+        [("Bleeding, spongy gums", _WHT), ("Stomatitis, glossitis", _WHT), ("Aphthous ulcers", _WHT), ("Denture soreness", _WHT)], [("Zingisol: zinc sulfate 2 percent.  Stolin: tannic acid 2, zinc chloride 1, cetrimide 0.1 percent", _WHT)], cap=30, art=180)
+
+
+REGISTRY.update({"om_m47_" + k: v for k, v in {"dh_basics": _svg_m47_dh_basics, "dh_theories": _svg_m47_dh_theories, "dh_measuring": _svg_m47_dh_measuring, "dh_management": _svg_m47_dh_management, "desens_agents": _svg_m47_desens_agents, "mouthwashes": _svg_m47_mouthwashes, "chlorhexidine": _svg_m47_chlorhexidine, "gum_paints": _svg_m47_gum_paints}.items()})
+LAYMAN_ANALOGIES.update({"om_m47_" + k: {"title": t, "analogy": a} for k, t, a in (
+    ('dh_basics', 'House Without Its Roof', 'Once enamel and gum are gone, every wind is felt inside.'),
+    ('dh_theories', 'Straw and Bell', 'Pull the water in a straw and a bell at its bottom rings: fluid moves, the nerve fires.'),
+    ('dh_measuring', 'Volume Knob', 'Raise the force a little at a time until the patient hears the pain.'),
+    ('dh_management', 'Leaking Tap', 'Close the tap, the cause, before mopping the floor.'),
+    ('desens_agents', 'Noisy Pipe', 'Plug the pipe or cut the wire of the alarm.'),
+    ('mouthwashes', 'Rain on a Roof', 'Rain washes the top of the roof; nothing under the tiles gets clean.'),
+    ('chlorhexidine', 'Slow Release Sponge', 'It soaks into the walls of the mouth and drips out for hours.'),
+    ('gum_paints', 'Tanning Leather', 'The surface becomes tough; what lies beneath is unchanged.'),
+)})
+FLASHCARDS.update(_cards25(_chapters_of("om_desensitizers_mouthwashes")))
+# ---- END TOM Chapter 47

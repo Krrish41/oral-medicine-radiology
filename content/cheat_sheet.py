@@ -1510,6 +1510,20 @@ CHAPTERS = [
 | **Aspergillosis** | Voriconazole first, posaconazole second | Empty stomach; fatty meal (TOM p1002) |
 | **Echinocandin** | IV, beta-D-glucan | Caspofungin: no dextrose (TOM p1003) |
 | **Refractory** | Posaconazole 400 mg x 2; fluconazole 800-1600 mg | IV echinocandin (TOM p1004) |"""
+            },
+            {
+                "title": "TOM Chapter 47: Desensitizing Agents, Mouthwashes and Gum Paints",
+                "content": """| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Hypersensitivity** | Short sharp pain, exposed dentin, nothing else | 8-57 percent; 30-40 years; left facial cervical (TOM p1006-1007) |
+| **Theory** | Hydrodynamic, Brannstrom 1964 | Outward fluid, A-delta (TOM p1007-1008) |
+| **Tests** | Yeaple 10-70 g; cold water 3 s; air 1 s, 60 psi | VAS better than VRS (TOM p1008-1009) |
+| **Prevention** | No brushing for 2 hours after acid | Straw, milk, splint (TOM p1010) |
+| **Ladder** | Home agent, in-office, endodontics | Review 3-4 weeks (TOM p1010-1011) |
+| **Agents** | Potassium: nerve. Fluoride, oxalate, strontium: tubule | Gluma: HEMA, glutaraldehyde (TOM p1010-1011) |
+| **Mouthwash** | Supragingival only | Peroxide in ANUG; alcohol softens composite (TOM p1012-1013) |
+| **Chlorhexidine** | Substantivity; 0.2 or 0.12 percent | Stain, taste, calculus (TOM p1012-1014) |
+| **Gum paint** | Antiseptic and tannic acid | 3-4 drops, 3-4 times a day (TOM p1014-1015) |"""
             }
         ]
     }
