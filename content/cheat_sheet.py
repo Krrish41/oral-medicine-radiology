@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5.
 """
 
 CHAPTERS = [
@@ -1130,6 +1130,32 @@ CHAPTERS = [
 | **Ulcer edge** | Undermined TB; punched gumma; sloping healing; beaded rodent; rolled carcinoma | (TOM p77-78) |
 | **ASA** | PS1 healthy to PS6 brain-dead | PS2 consult; PS4 emergency only (TOM p82) |
 | **Prescription** | Superscription, inscription, subscription, transcription | Numbers in words; never presign (TOM p82) |"""
+            },
+            {
+                "title": "47. Oral Medicine Chapter 5: Investigations",
+                "content": """| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Toluidine blue** | 1 percent, pH 4.5 | DNA of dysplasia; biopsy if positive twice (TOM p86) |
+| **Lugol's iodine** | Iodine 2 g, potassium iodide 4 g, water 100 cc | Browns normal glycogen (TOM p86) |
+| **ViziLite** | 1 percent acetic acid, then light | Dysplasia white (TOM p87) |
+| **Excisional; incisional** | Under 1 cm whole; wedge of a large lesion | Pieces not over 0.5 cm (TOM p88-89) |
+| **Smear classes** | I normal, II atypical, III indeterminate, IV suggestive, V positive | Biopsy from III (TOM p91) |
+| **FNAC** | Kun 1847; Martin and Ellis 1930 | Release suction before withdrawal (TOM p91) |
+| **FITC** | Apple green in ultraviolet light | Indirect is brighter (TOM p92) |
+| **Lactobacillus count** | Over 10,000 per mL high | Hadley 1933 (TOM p92-93) |
+| **Snyder** | 24 h high, 48 h medium, 72 h slight | Bromocresol green (TOM p93) |
+| **S. mutans** | Over 100,000 per mL high | MSB agar (TOM p94) |
+| **Buffer capacity** | Low under 0.45 mL acid | To pH 5 (TOM p94) |
+| **Hemoglobin** | Male 13 to 18, female 11.5 to 16.5 g/dL | Drabkin: cyanmethemoglobin (TOM p95, p97) |
+| **White cells; platelets** | 4,000 to 11,000; 1.5 to 4.5 lakh | Per cubic mm (TOM p95) |
+| **Indices** | MCV and MCH x 10, MCHC x 100 | Table 5.2 (TOM p96) |
+| **Bleeding time** | 1 to 6 minutes, cuff 40 mm | Platelets and capillaries (TOM p95, p97) |
+| **Clotting time** | 4 to 10 (table), 10 to 25 (text) minutes | Both kept (TOM p95, p99) |
+| **Schilling** | Normal 8 to 25, pernicious under 5 percent | 24 hour urine (TOM p100) |
+| **Postprandial glucose** | Over 140 mg/dL at 2 hours abnormal | 75 g carbohydrate (TOM p101) |
+| **Renal threshold** | 160 to 180 mg/dL | Raised in kidney disease (TOM p101) |
+| **Calcium** | 8.6 to 10.6 mg/dL; tetany under 7 | Ca x P 30 to 40 (TOM p100, p102) |
+| **Uric acid in gout** | 8 to 15 mg/dL | TMJ tophi (TOM p102) |"""
             }
         ]
     }

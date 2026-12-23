@@ -13273,3 +13273,277 @@ LAYMAN_ANALOGIES.update({
 })
 
 FLASHCARDS.update(_cards25(_chapters_of("om_case_history")))
+
+
+# ---------------------------------------------------------------- TOM Chapter 5 (investigations)
+
+def _tt05(x, y, cols, h=92, w=26):
+    """Test tube filled with bands of colour from the top: [(fraction, colour)]."""
+    return _tube34(x, y, cols, w, h)
+
+
+def _epi05(x, y, bad=True, w=150, stain=None):
+    """Strip of epithelium: normal cells, and a dysplastic island in the middle when bad."""
+    r = f'<rect x="{x - w / 2}" y="{y - 34}" width="{w}" height="68" fill="#fbcfe8" stroke="#be185d"/>'
+    for i in range(9):
+        for j in range(3):
+            xx, yy, m = x - w / 2 + 10 + i * (w - 20) / 8, y - 22 + 22 * j, bad and 2 < i < 6
+            r += _nuc02(round(xx), yy, 8 if m else 4, m)
+    return r + (stain or "")
+
+
+def _svg_m05_vital():
+    tb = lambda x, y: _epi05(x, y, stain=f'<rect x="{x - 32}" y="{y - 34}" width="64" height="68" fill="#2563eb" opacity="0.55"/>')
+    lg = lambda x, y: _epi05(x, y, stain=f'<rect x="{x - 75}" y="{y - 34}" width="43" height="68" fill="#78350f" opacity="0.7"/><rect x="{x + 32}" y="{y - 34}" width="43" height="68" fill="#78350f" opacity="0.7"/>')
+    def st(x, y):
+        r = ""
+        for i, (a, c) in enumerate((("water, twice, 20 s each", _WHT), ("acetic acid 1 percent, 20 s", _YEL), ("dry; dab the dye", "#93c5fd"), ("acetic acid 150 mL, 1 min", _YEL), ("water", _WHT))):
+            r += f'<rect x="{x - 110}" y="{y - 70 + 28 * i}" width="220" height="23" rx="6" fill="#13223e" stroke="{c}"/>' + _t(x, y - 54 + 28 * i, f"{i + 1}. {a}", c, 11.5)
+        return r
+    return _m12("VITAL STAINING (TOM p86-87)", [("TOLUIDINE BLUE", tb, [("Sticks to DNA of dysplasia", "#93c5fd")]), ("LUGOL'S IODINE", lg, [("Browns normal glycogen", _YEL)]), ("TOLUIDINE STEPS", st, [])],
+        [("Toluidine: sensitive", _WHT), ("Iodine: specific", _WHT), ("Tongue dorsum always stains", _RED), ("Repeat in 1 to 2 weeks", _YEL)],
+        [("Biopsy every site that stains on two successive visits", _RED)], cap=36, art=160)
+
+
+def _svg_m05_light():
+    def vz(x, y):
+        return _oval(x, y + 12, 74, 46, "#1e1b2e", "#c08497", 4) + _oval(x + 22, y + 18, 20, 13, "#f8fafc", "#e0f2fe", 2) + _path(f"M{x - 78} {y - 54} L{x - 22} {y - 6}", "#a5f3fc", 9) + "".join(_line(x - 16, y - 2, x + a, y + b, "#a5f3fc", True) for a, b in ((2, 14), (10, 6), (16, 0)))
+    def ala(x, y):
+        return _oval(x, y, 66, 50, "#fbcfe8", "#be185d", 2) + _oval(x + 26, y, 17, 17, "#4c1d95", "#1e1b4b") + _t(x - 28, y - 14, "ALA", "#7f1d1d", 14, weight="700") + _arr(x - 28, y - 8, x - 28, y + 14, "#7f1d1d", 2.5) + _t(x - 28, y + 30, "PpIX", "#dc2626", 14, weight="700") + "".join(_path(f"M{x + 72 * c} {y + 56 * d} l{14 * c} {12 * d}", "#ef4444", 3.5) for c, d in ((-1, -1), (1, -1), (-1, 1), (1, 1)))
+    def af(x, y):
+        r = "".join(_path(f"M{x - 70} {y + k} q18 -12 35 0 t35 0 t35 0 t35 0", c, 5) for k, c in ((-24, "#4ade80"), (-4, "#4ade80"), (16, "#22c55e")))
+        return r + _oval(x + 26, y, 24, 28, "#1f2937", _RED, 2) + _t(x + 26, y + 4, "loss", _RED, 11) + _t(x - 6, y + 50, "collagen, elastin glow", _GRN, 11.5)
+    return _m12("LIGHT-BASED TESTS (TOM p87)", [("VIZILITE", vz, [("Dysplasia looks white", _YEL)]), ("ALA IMAGING", ala, [("Protoporphyrin glows in tumor", _RED)]), ("AUTOFLUORESCENCE", af, [("Guides the biopsy site", _GRN)])],
+        [("Acetic acid rinse comes first", _WHT), ("Big nuclei reflect light", _WHT), ("Acriflavine: more DNA, more dye", _YEL)],
+        [("Loss of normal glow in the lesion is a schematic addition (extra).   Fluorescence falls as the cancer regresses", _WHT)], cap=36, art=155)
+
+
+def _svg_m05_biopsy():
+    def bot(x, y):
+        r = f'<rect x="{x - 42}" y="{y - 40}" width="84" height="100" rx="10" fill="#bae6fd" fill-opacity="0.35" stroke="#e0f2fe" stroke-width="2.5"/><rect x="{x - 32}" y="{y - 58}" width="64" height="18" rx="4" fill="#475569" stroke="#94a3b8"/><rect x="{x - 36}" y="{y - 26}" width="72" height="42" fill="#f8fafc"/>'
+        return r + _t(x, y - 12, "name, age, sex", "#1e293b", 9.5) + _t(x, y + 1, "site, date", "#1e293b", 9.5) + _t(x, y + 12, "diagnosis?", "#1e293b", 9.5) + _oval(x, y + 40, 15, 9, "#f472b6", "#9f1239", 1.5)
+    sp = lambda x, y: _oval(x, y, 64, 34, "#fbcfe8", "#be185d", 2) + _oval(x - 16, y, 32, 24, "#9f1239", "#4c0519", 1.5) + _t(x - 16, y + 4, "lesion", _WHT, 11) + _t(x + 40, y + 4, "normal", "#7f1d4e", 11)
+    th = lambda x, y: _tooth(x, y - 6, 44, s=2.2) + _path(f"M{x - 18} {y + 36} H{x + 18}", _RED, 3, dash="5,4") + _path(f"M{x + 48} {y + 24} L{x + 14} {y + 38} M{x + 48} {y + 50} L{x + 14} {y + 36}", "#94a3b8", 4)
+    def wr(x, y):
+        return _node27(x + 44, y - 26, 17, "#ef4444") + _t(x + 44, y + 6, "fixed node", _RED, 11) + _molar21(x - 40, y - 14) + _path(f"M{x - 62} {y + 18} H{x - 18} V{y + 42} H{x - 62} Z", "#13223e", 1, "#111c33") + _path(f"M{x - 60} {y + 18} q8 8 14 -2 q8 8 14 0 q6 8 14 -2", _RED, 2.5) + _t(x - 40, y + 38, "root resorbed", _YEL, 11)
+    return _m12("BIOPSY: BEFORE AND AFTER THE KNIFE (TOM p88)", [("DO NOT DELAY", wr, [("Rapid growth, no local cause", _RED)]), ("INCLUDE NORMAL TISSUE", sp, [("Pieces not over 0.5 cm", _YEL)]), ("LABEL AND FIX", bot, [("10 percent formalin at once", _WHT)]), ("TOOTH", th, [("Clip the apex for fixative", _WHT)])],
+        [("No iodine antiseptic", _RED), ("Do not crush", _YEL), ("Karnovsky's: 4 and 5 percent", _WHT), ("Past cancer: do not wait", _WHT)],
+        [("Uses: diagnosis, grading, metastasis, recurrence, management", _GRN)], cap=36, art=155)
+
+
+def _svg_m05_types():
+    tis = lambda x, y: f'<rect x="{x - 72}" y="{y}" width="144" height="46" fill="#7f1d4e" stroke="#f9a8d4"/>'
+    ex = lambda x, y: tis(x, y) + _oval(x, y - 6, 22, 17, "#f43f5e", "#881337", 1.5) + _path(f"M{x - 40} {y - 2} Q{x} {y + 52} {x + 40} {y - 2}", _YEL, 3, dash="6,4") + _t(x, y - 38, "45 degree blade", _YEL, 11)
+    inc = lambda x, y: tis(x, y) + _path(f"M{x - 34} {y + 1} Q{x - 20} {y - 36} {x + 20} {y - 32} Q{x + 66} {y - 26} {x + 70} {y + 1} Z", "#881337", 1.5, "#f43f5e") + _path(f"M{x - 52} {y - 4} L{x - 30} {y + 32} L{x - 6} {y - 32}", _YEL, 3, dash="6,4") + _t(x + 34, y - 12, "large", _WHT, 11)
+    pu = lambda x, y: tis(x, y) + f'<rect x="{x - 12}" y="{y - 62}" width="24" height="84" rx="3" fill="#cbd5e1" fill-opacity="0.45" stroke="#e2e8f0" stroke-width="2"/>' + _path(f"M{x - 28} {y - 58} a30 10 0 0 0 56 0", _YEL, 2.5) + _oval(x, y + 12, 9, 8, "#f43f5e")
+    ios = lambda x, y: f'<rect x="{x - 72}" y="{y - 26}" width="144" height="74" fill="{_BON}" stroke="#cbd5e1"/>' + _oval(x, y + 16, 40, 24, "#7f1d1d", "#fca5a5", 2) + f'<rect x="{x - 15}" y="{y - 28}" width="30" height="24" fill="#111c33"/>' + _path(f"M{x + 40} {y - 62} L{x + 6} {y + 10}", "#e2e8f0", 4)
+    fr = lambda x, y: f'<rect x="{x - 50}" y="{y - 36}" width="100" height="74" rx="8" fill="#0c4a6e" stroke="#7dd3fc" stroke-width="2"/>' + _oval(x, y + 6, 22, 14, "#f472b6", "#e0f2fe", 3) + "".join(_path(f"M{x + a} {y + b} v16 M{x + a - 7} {y + b + 4} l14 8 M{x + a + 7} {y + b + 4} l-14 8", "#e0f2fe", 1.8) for a, b in ((-34, -28), (34, -28), (0, -32)))
+    return _m12("TYPES OF BIOPSY (TOM p88-89)", [("EXCISIONAL", ex, [("Whole lesion under 1 cm", _YEL)]), ("INCISIONAL", inc, [("Wedge with normal edge", _YEL)]), ("PUNCH", pu, [("Hollow tube, no suture", _WHT)]), ("INTRAOSSEOUS", ios, [("Bone window, curette", _WHT)]), ("FROZEN SECTION", fr, [("Report at once", "#7dd3fc")])],
+        [("Stay away from necrosis", _RED), ("Do not inject into the lesion", _WHT), ("Sutures 5 mm apart", _WHT)],
+        [("Frozen section also checks tumor margins during surgery; its slides cannot be preserved", _GRN)], cap=36, art=155)
+
+
+def _svg_m05_cyto():
+    def cell(n):
+        def d(x, y):
+            if n == 1: return _path(f"M{x - 38} {y - 26} L{x + 6} {y - 38} L{x + 40} {y - 14} L{x + 32} {y + 28} L{x - 14} {y + 36} L{x - 42} {y + 8} Z", "#be185d", 1.5, "#fbcfe8") + _nuc02(x, y, 8)
+            if n == 2: return _path(f"M{x - 36} {y - 26} L{x + 8} {y - 38} L{x + 38} {y - 12} L{x + 30} {y + 28} L{x - 16} {y + 34} L{x - 40} {y + 6} Z", "#be185d", 1.5, "#fbcfe8") + _nuc02(x, y, 12)
+            if n == 3: return _path(f"M{x - 36} {y - 24} Q{x + 6} {y - 44} {x + 38} {y - 10} Q{x + 36} {y + 34} {x - 10} {y + 32} Q{x - 46} {y + 14} {x - 36} {y - 24} Z", "#be185d", 1.5, "#f9a8d4") + _nuc02(x, y, 17)
+            r = ""
+            for a, b, k in (((0, 0, 22),) if n == 4 else ((-24, -16, 20), (20, -10, 23), (-4, 24, 18))):
+                r += _path(f"M{x + a - k - 7} {y + b} Q{x + a - k} {y + b - k - 10} {x + a + 6} {y + b - k - 5} Q{x + a + k + 12} {y + b - 6} {x + a + k + 2} {y + b + k - 4} Q{x + a - 4} {y + b + k + 11} {x + a - k - 7} {y + b} Z", "#9f1239", 1.5, "#fda4af") + _nuc02(x + a, y + b, k - 4, True)
+            return r
+        return d
+    return _m12("CLASSES OF A PAP SMEAR (TOM p91)", [("CLASS I", cell(1), [("Normal, polyhedral", _GRN)]), ("CLASS II", cell(2), [("Atypical, no malignancy", _WHT)]), ("CLASS III", cell(3), [("Unclear: advise biopsy", _YEL)]), ("CLASS IV", cell(4), [("Suggestive: biopsy", _RED)]), ("CLASS V", cell(5), [("Positive: biopsy", _RED)])],
+        [("Two slides, lead pencil", _WHT), ("Scrape back to front", _WHT), ("Fix before it dries", _RED), ("95 percent alcohol", _WHT)],
+        [("Cancer cells shed easily: fewer tight junctions, less calcium.   Thick keratin gives a false negative", _GRN)], cap=36, art=125)
+
+
+def _svg_m05_fnac():
+    def nd(x, y):
+        r = f'<rect x="{x - 130}" y="{y - 14}" width="260" height="12" fill="{_SKN}"/><rect x="{x - 130}" y="{y - 2}" width="260" height="78" fill="#7f1d4e"/>' + _oval(x + 10, y + 36, 46, 30, "#fca5a5", "#7f1d1d", 2)
+        r += _path(f"M{x - 58} {y - 46} L{x + 12} {y + 36}", "#e2e8f0", 3) + f'<g transform="translate({x - 58} {y - 46}) rotate(49.5)"><rect x="-58" y="-10" width="58" height="20" rx="3" fill="#bae6fd" stroke="#38bdf8" stroke-width="2"/><rect x="-82" y="-3" width="30" height="6" fill="#94a3b8"/><rect x="-86" y="-11" width="5" height="22" fill="#94a3b8"/></g>'
+        return r + _arr(x + 4, y + 50, x + 38, y + 50, "#7f1d1d", 2.5) + _arr(x + 20, y + 50, x - 14, y + 50, "#7f1d1d", 2.5) + _t(x + 76, y - 38, "pull, move, release", _YEL, 12) + _t(x + 76, y - 22, "then withdraw", _YEL, 12)
+    def br(x, y):
+        r = _epi05(x - 60, y + 24, True, 150) + _path(f"M{x - 60} {y - 70} V{y - 14}", "#94a3b8", 6) + "".join(_path(f"M{x - 60} {y - 12} L{x - 60 + k} {y + 44}", "#22d3ee", 2) for k in (-24, -16, -8, 0, 8, 16, 24))
+        r += _arr(x + 24, y + 10, x + 54, y + 10, _YEL, 3) + f'<rect x="{x + 62}" y="{y - 30}" width="84" height="58" rx="5" fill="#0f172a" stroke="#22d3ee" stroke-width="2.5"/><rect x="{x + 92}" y="{y + 28}" width="24" height="12" fill="#475569"/>'
+        return r + _dots([(x + 78, y - 16), (x + 78, y + 0), (x + 78, y + 16), (x + 104, y - 8), (x + 104, y + 8), (x + 130, y)], 4, "#22d3ee") + "".join(_line(x + 78, y + a, x + 104, y + b, "#0e7490") for a in (-16, 0, 16) for b in (-8, 8)) + "".join(_line(x + 104, y + b, x + 130, y, "#0e7490") for b in (-8, 8)) + _t(x + 104, y + 58, "neural network", _WHT, 11.5)
+    return _m12("FNAC AND BRUSH BIOPSY (TOM p91)", [("FNAC", nd, []), ("ORAL CDX: LEUKOPLAKIA", br, [])],
+        [("Kun 1847", _WHT), ("Martin and Ellis 1930", _WHT), ("95 percent alcohol, 1 hour", _WHT), ("Brush: full thickness", "#22d3ee")],
+        [("Positive or atypical brush result: scalpel biopsy", _RED)], cap=12, art=190)
+
+
+def _svg_m05_immuno():
+    Y = lambda x, y, c, s=1: _path(f"M{x} {y} V{y - 16 * s} M{x} {y - 16 * s} L{x - 11} {y - 30 * s} M{x} {y - 16 * s} L{x + 11} {y - 30 * s}", c, 4)
+    star = lambda x, y: _oval(x, y, 6, 6, "#4ade80", "#bbf7d0", 2)
+    base = lambda x, y: f'<rect x="{x - 90}" y="{y + 44}" width="180" height="16" fill="#7f1d4e" stroke="#f9a8d4"/>'
+    ag = lambda x, y: _path(f"M{x - 9} {y} L{x} {y - 14} L{x + 9} {y} Z", "#fde68a", 1, _YEL)
+    di = lambda x, y: base(x, y) + "".join(ag(x + a, y + 44) + _path(f"M{x + a} {y + 4} V{y - 14} M{x + a} {y + 4} L{x + a - 10} {y + 26} M{x + a} {y + 4} L{x + a + 10} {y + 26}", "#93c5fd", 4) + star(x + a, y - 18) for a in (-52, 0, 52))
+    def ind(x, y):
+        r = base(x, y)
+        for a in (-44, 44):
+            r += ag(x + a, y + 44) + _path(f"M{x + a} {y + 6} V{y - 12} M{x + a} {y + 6} L{x + a - 10} {y + 28} M{x + a} {y + 6} L{x + a + 10} {y + 28}", "#e2e8f0", 4)
+            r += "".join(_path(f"M{x + a + k} {y - 14 - abs(k) // 6} l{k} -26", "#93c5fd", 3) + star(x + a + 2 * k, y - 44) for k in (-14, 0, 14))
+        return r
+    def sw(x, y):
+        r = base(x, y)
+        for a in (-48, 0, 48):
+            r += _path(f"M{x + a} {y + 44} V{y + 28} M{x + a} {y + 28} L{x + a - 10} {y + 14} M{x + a} {y + 28} L{x + a + 10} {y + 14}", "#e2e8f0", 4) + _oval(x + a, y + 6, 9, 8, _YEL, "#92400e") + _path(f"M{x + a} {y - 20} V{y - 36} M{x + a} {y - 20} L{x + a - 10} {y - 4} M{x + a} {y - 20} L{x + a + 10} {y - 4}", "#93c5fd", 4) + star(x + a, y - 41)
+        return r
+    return _m12("IMMUNOFLUORESCENCE (TOM p92)", [("DIRECT", di, [("Labeled antibody on antigen", _WHT)]), ("INDIRECT", ind, [("Many labels: brighter", _GRN)]), ("SANDWICH", sw, [("Antigen between two antibodies", _YEL)])],
+        [("FITC: apple green", _GRN), ("Ultraviolet microscope", _WHT), ("37 C, wash in buffered saline", _WHT)],
+        [("DNA content: flow cytometer.   PCNA, Ki-67 in some leukoplakia.   Microsatellite: loss of heterozygosity", _WHT)], cap=36, art=155)
+
+
+def _svg_m05_caries1():
+    B, Yl = "#0f766e", "#eab308"
+    al = lambda x, y: "".join(_tt05(x - 104 + 52 * i, y, [(f, Yl), (1 - f, B)] if f else [(1, B)]) + _t(x - 104 + 52 * i, y + 72, s, _WHT, 12, weight="700") for i, (f, s) in enumerate(((0, "0"), (0.2, "+"), (0.5, "++"), (0.75, "+++"), (1, "++++"))))
+    sn = lambda x, y: "".join(_tt05(x - 90 + 60 * i, y, [(1, c)]) + _t(x - 90 + 60 * i, y + 72, s, _WHT, 11.5) + _t(x - 90 + 60 * i, y + 88, z, k, 11.5, weight="700") for i, (c, s, z, k) in enumerate(((Yl, "24 h", "high", _RED), (Yl, "48 h", "medium", _YEL), (Yl, "72 h", "slight", _GRN), (B, "none", "immune", _WHT))))
+    def pl(x, y):
+        r = _oval(x, y, 62, 54, "#7f1d1d", "#cbd5e1", 4) + _dots([(x - 34 + (i * 23) % 70, y - 32 + (i * 17) % 64) for i in range(18)], 3.5, "#fde68a")
+        return r + _t(x, y + 76, "lactobacilli over 10,000", _WHT, 11.5) + _t(x, y + 92, "mutans over 100,000", _WHT, 11.5)
+    return _m12("CARIES ACTIVITY TESTS (TOM p92-94)", [("SNYDER: WHEN IT TURNS", sn, []), ("ALBAN: HOW DEEP IT TURNS", al, []), ("COUNTS: HIGH PER mL", pl, [])],
+        [("Bromocresol green", _WHT), ("Snyder 0.2 cc saliva", _WHT), ("Alban: drool in, 4 days", _WHT), ("Lactobacilli: Hadley 1933", _WHT)],
+        [("Lactobacilli per mL: under 1,000 immune, to 5,000 slight, to 10,000 medium", _GRN)], cap=12, art=200)
+
+
+def _svg_m05_caries2():
+    rd = lambda x, y: "".join(_tt05(x - 84 + 42 * i, y - 4, [(1, c)], 84, 24) + _t(x - 84 + 42 * i, y + 62, s, _WHT, 10.5) for i, (c, s) in enumerate((("#2563eb", "blue"), ("#c084fc", "orchid"), ("#dc2626", "red"), ("#b91c1c", "at once"), ("#fbcfe8", "pink"))))
+    fo = lambda x, y: _tt05(x, y - 4, [(0.75, "#a5f3fc"), (0.25, "#f8fafc")], 96, 32) + _path(f"M{x - 34} {y - 30} q-12 14 0 28 M{x + 34} {y - 30} q12 14 0 28", _YEL, 3) + _t(x + 24, y + 40, "enamel 0.1 g", _WHT, 11, "start")
+    def bu(x, y):
+        return _path(f"M{x - 36} {y - 10} V{y + 50} H{x + 36} V{y - 10}", "#e2e8f0", 3, "#0e7490") + f'<rect x="{x - 7}" y="{y - 74}" width="14" height="42" fill="#fde68a" stroke="#e2e8f0"/>' + _drop03(x, y - 20, 0.9, _YEL) + _t(x, y + 26, "saliva", _WHT, 12) + _t(x + 14, y - 50, "acid", _YEL, 12, "start")
+    de = lambda x, y: _molar21(x - 40, y - 8) + _path(f"M{x - 60} {y - 10} q20 8 40 0", "#a16207", 6) + _arr(x - 8, y, x + 16, y, _YEL, 3) + _oval(x + 50, y, 32, 28, "#7f1d1d", "#cbd5e1", 3) + _dots([(x + 36, y - 8), (x + 52, y + 8), (x + 62, y - 6), (x + 44, y + 12)], 3, "#fde68a")
+    return _m12("MORE CARIES TESTS (TOM p94-95)", [("BUFFER CAPACITY", bu, [("Low: under 0.45 mL acid", _RED)]), ("FOSDICK", fo, [("Shake 4 h, measure calcium", _WHT)]), ("DEWAR", de, [("Gingival third, 72 hours", _WHT)]), ("REDUCTASE", rd, [("Read at 15 minutes", _YEL)])],
+        [("Swab: Snyder medium, 48 h", _WHT), ("Diazoresorcinol", _WHT), ("Fosdick: 25 mL saliva", _WHT), ("Dewar: Ringer's solution", _WHT)],
+        [("Reductase: blue none, orchid slight, red moderate, red at once high, pink or white at once extreme", _GRN)], cap=36, art=160)
+
+
+def _svg_m05_blood():
+    cap = lambda x, y: _hand28(x, y + 22) + _drop03(x - 9, y - 48, 1.1, "#dc2626") + _arr(x + 40, y - 74, x + 0, y - 52, _YEL, 3)
+    def ven(x, y):
+        r = _path(f"M{x - 130} {y - 22} H{x + 10} L{x + 130} {y - 10} V{y + 26} L{x + 10} {y + 34} H{x - 130} Z", "#7c2d12", 1.5, _SKN) + f'<rect x="{x - 84}" y="{y - 28}" width="16" height="68" rx="4" fill="#0f766e"/>' + _path(f"M{x - 66} {y + 4} Q{x} {y + 14} {x + 110} {y + 6}", "#1d4ed8", 6)
+        return r + _path(f"M{x + 58} {y - 44} L{x + 14} {y + 6}", "#e2e8f0", 2.5) + f'<g transform="translate({x + 58} {y - 44}) rotate(-48.6)"><rect x="0" y="-8" width="50" height="16" rx="3" fill="#fecaca" stroke="#e2e8f0" stroke-width="2"/></g>' + _t(x - 76, y - 38, "tourniquet", _GRN, 11.5) + _t(x - 10, y + 56, "antecubital vein, 20 gauge", "#93c5fd", 12)
+    tu = lambda x, y: _tt05(x, y, [(0.5, "#fde68a"), (0.03, "#f8fafc"), (0.47, "#b91c1c")], 110, 34) + _t(x + 26, y - 24, "plasma", _YEL, 11.5, "start") + _t(x + 26, y + 0, "buffy coat", _WHT, 11.5, "start") + _t(x + 26, y + 32, "red cells", _RED, 11.5, "start")
+    return _m12("COLLECTING BLOOD (TOM p95)", [("CAPILLARY", cap, [("Wipe the first drop", _YEL)]), ("VENOUS", ven, [("To the laboratory in 1 to 2 hours", _WHT)]), ("CONTENTS", tu, [("Hematocrit 42 to 50; 36 to 45", _WHT)])],
+        [("Hb male 13 to 18", _WHT), ("Hb female 11.5 to 16.5", _WHT), ("WBC 4,000 to 11,000", _WHT), ("Platelets 1.5 to 4.5 lakh", _WHT)],
+        [("Neutrophils 50 to 77, lymphocytes 20 to 47, monocytes 0 to 9, eosinophils 0 to 4, basophils 0 to 2 percent.   Arterial: radial artery", _GRN)], cap=36, art=170)
+
+
+def _svg_m05_red():
+    c = lambda k, pal: (lambda x, y: "".join(_oval(x + a, y + b, k, k, "#ef4444", "#7f1d1d", 1.5) + _oval(x + a, y + b, round(k * pal), round(k * pal), "#fecaca", "none", 0) for a, b in ((-32, -18), (32, -14), (0, 26))))
+    def f(x, y):
+        r = ""
+        for i, (n, a, b, m) in enumerate((("MCV", "hematocrit", "red cells", "x 10"), ("MCH", "hemoglobin", "red cells", "x 10"), ("MCHC", "hemoglobin", "hematocrit", "x 100"))):
+            yy = y - 54 + 52 * i
+            r += _t(x - 72, yy + 4, n, _YEL, 13, weight="700") + _t(x, yy - 6, a, _WHT, 12) + _line(x - 44, yy, x + 44, yy, _WHT) + _t(x, yy + 16, b, _WHT, 12) + _t(x + 74, yy + 4, m, _GRN, 13)
+        return r
+    return _m12("RED CELL INDICES (TOM p96)", [("FORMULAS", f, []), ("MICROCYTIC", c(15, 0.72), [("Hypochromic: all low", _YEL)]), ("NORMOCYTIC", c(22, 0.4), [("All normal", _GRN)]), ("MACROCYTIC", c(30, 0.3), [("MCHC stays normal", _RED)])],
+        [("Hematocrit: 12,500 rpm, 5 min", _WHT), ("Drabkin: cyanmethemoglobin", _WHT), ("Sahli: 0.1 N acid", _WHT)],
+        [("Counting: hemocytometer, or Coulter counter where each cell drops the voltage", _GRN), ("Red cells in millions per cubic mm, hemoglobin in g/dL, hematocrit in percent", _WHT)], cap=36, art=175)
+
+
+def _svg_m05_white():
+    b = lambda x, y, f, n: _oval(x, y, 40, 40, f, "#cbd5e1", 1.5) + n
+    ne = lambda x, y: b(x, y, "#fce7f3", _nuc02(x - 14, y - 10, 11, True) + _nuc02(x + 11, y - 12, 11, True) + _nuc02(x - 1, y + 13, 11, True) + _line(x - 10, y - 4, x - 3, y + 6, "#4c1d95") + _line(x + 8, y - 4, x + 2, y + 6, "#4c1d95"))
+    ly = lambda x, y: b(x, y, "#bfdbfe", _nuc02(x, y, 31, True))
+    mo = lambda x, y: b(x, y, "#e2e8f0", _path(f"M{x - 22} {y - 16} Q{x} {y - 34} {x + 22} {y - 16} Q{x + 30} {y + 14} {x + 12} {y + 18} Q{x} {y - 4} {x - 14} {y + 18} Q{x - 30} {y + 12} {x - 22} {y - 16} Z", "#1e1b4b", 1, "#4c1d95"))
+    eo = lambda x, y: b(x, y, "#ffedd5", _dots([(x + round(28 * q), y + round(28 * w)) for q, w in ((1, 0), (.7, .7), (0, 1), (-.7, .7), (-1, 0), (-.7, -.7), (0, -1), (.7, -.7), (0, .45), (.3, -.5))], 5, "#f97316") + _nuc02(x - 12, y - 2, 12, True) + _nuc02(x + 12, y - 2, 12, True))
+    ba = lambda x, y: b(x, y, "#ede9fe", _nuc02(x, y, 20) + _dots([(x + p, y + q) for p, q in ((-24, -8), (-14, 14), (4, 24), (20, 10), (24, -10), (6, -24), (-10, -20), (0, 0), (10, 4), (-8, 6))], 5, "#312e81"))
+    return _m12("WHITE CELLS: WHICH ONE ROSE? (TOM p97-98)", [("NEUTROPHIL", ne, [("Infection, exercise", _WHT)]), ("LYMPHOCYTE", ly, [("Whooping cough, mumps", _WHT)]), ("MONOCYTE", mo, [("Malaria, tuberculosis", _WHT)]), ("EOSINOPHIL", eo, [("Parasites, allergy", _WHT)]), ("BASOPHIL", ba, [("Myeloid leukemia", _WHT)])],
+        [("Total 4,000 to 11,000", _WHT), ("Wright's stain, 100 to 200 cells", _WHT), ("Aplastic anemia: all fall but basophil", _RED)],
+        [("Leukopenia: influenza, measles, aplastic anemia, drugs.   Platelets: 2 to 5 micrometers, from megakaryocytes", _GRN)], cap=36, art=120)
+
+
+def _svg_m05_bleed():
+    def arm(x, y, cuff, col):
+        return _path(f"M{x - 100} {y - 22} H{x - 10} L{x + 70} {y - 12} Q{x + 104} {y + 4} {x + 70} {y + 20} L{x - 10} {y + 28} H{x - 100} Z", "#7c2d12", 1.5, _SKN) + f'<rect x="{x - 94}" y="{y - 30}" width="48" height="66" rx="6" fill="{col}" stroke="#93c5fd" stroke-width="2"/>' + _t(x - 70, y + 0, cuff[0], _WHT, 11) + _t(x - 70, y + 14, cuff[1], _WHT, 11)
+    bt = lambda x, y: arm(x, y - 24, ("40", "mm"), "#1e40af") + _oval(x + 16, y - 20, 6, 5, "#dc2626", "#7f1d1d") + "".join(_oval(x - 70 + 34 * i, y + 48, 15, 15, "#f8fafc", "#94a3b8", 1) + (_oval(x - 70 + 34 * i, y + 48, 10 - 2.4 * i, 10 - 2.4 * i, "#dc2626", "none", 0) if i < 4 else "") for i in range(5)) + _t(x, y + 80, "every 30 seconds", _YEL, 11.5)
+    ft = lambda x, y: arm(x, y - 16, ("mid", "S-D"), "#7e22ce") + _dots([(x - 28 + (i * 19) % 92, y - 26 + (i * 11) % 32) for i in range(16)], 2.6, "#b91c1c") + _t(x, y + 48, "midway systolic and diastolic, 5 min", _YEL, 11.5) + _t(x, y + 68, "petechiae below the cuff: positive", _RED, 11.5)
+    ct = lambda x, y: "".join(f'<g transform="rotate({r} {x - 72 + 48 * i} {y})">' + _tt05(x - 72 + 48 * i, y, [(0.45, "#1e293b"), (0.55, "#991b1b")], 74, 24) + '</g>' for i, r in enumerate((32, 0, 0, 0))) + _t(x, y + 62, "tilt every 30 seconds", _YEL, 11.5) + _t(x, y + 80, "average of the last three", _WHT, 11.5)
+    return _m12("BLEEDING AND CLOTTING (TOM p97-99)", [("BLEEDING TIME", bt, []), ("TOURNIQUET TEST", ft, []), ("CLOTTING TIME", ct, [])],
+        [("Bleeding: 1 to 6 minutes", _WHT), ("Lee and White: 4 to 10", _WHT), ("Text: 10 to 25", _YEL), ("Scurvy: fragile capillaries", _WHT)],
+        [("Bleeding time tests capillaries and platelets.   Clotting time is prolonged in hemophilia, cirrhosis, heparin, dicumarol", _GRN)], cap=12, art=185)
+
+
+def _svg_m05_esr():
+    es = lambda x, y: "".join(_tt05(x + k, y, [(f, "#fde68a"), (1 - f, "#b91c1c")], 120, 20) + _t(x + k, y + 84, s, _WHT, 11.5) for k, f, s in ((-34, 0.04, "0 min"), (34, 0.32, "60 min"))) + _arr(x + 56, y - 56, x + 56, y - 24, _YEL, 3)
+    def sc(x, y):
+        r = _oval(x - 96, y - 40, 20, 10, "#ef4444", "#fecaca", 2) + _t(x - 80, y - 58, "oral B12, Co-60", _YEL, 11.5) + _arr(x - 72, y - 34, x - 30, y - 12, _YEL, 2.5) + _path(f"M{x - 28} {y - 30} Q{x + 22} {y - 44} {x + 20} {y} Q{x + 10} {y + 34} {x - 26} {y + 24} Q{x - 4} {y + 4} {x - 28} {y - 30} Z", "#be185d", 2, "#f9a8d4") + _t(x + 2, y - 48, "absorbed?", _WHT, 11.5)
+        r += _path(f"M{x - 118} {y + 42} l44 -14", "#cbd5e1", 4) + _t(x - 72, y + 56, "flushing dose, IM", "#93c5fd", 11.5) + _arr(x + 28, y, x + 66, y, _YEL, 2.5)
+        return r + _path(f"M{x + 74} {y - 26} V{y + 34} H{x + 122} V{y - 26}", "#e2e8f0", 3, "#a16207") + _t(x + 98, y + 54, "24 h urine", _WHT, 11.5) + _t(x, y + 80, "normal 8 to 25%, pernicious under 5%", _RED, 11.5)
+    ma = lambda x, y: _path(f"M{x - 60} {y + 20} Q{x - 64} {y - 40} {x} {y - 44} Q{x + 62} {y - 38} {x + 54} {y + 16} Q{x + 20} {y - 6} {x + 10} {y + 40} Q{x - 20} {y + 50} {x - 60} {y + 20} Z", "#cbd5e1", 2, _BON) + _path(f"M{x + 34} {y - 78} L{x + 8} {y - 26}", "#e2e8f0", 5) + _oval(x - 4, y - 14, 24, 13, "#b91c1c", "#fca5a5") + _t(x, y + 72, "iliac crest or sternum", _WHT, 11.5)
+    return _m12("ESR, SCHILLING, MARROW (TOM p99-100)", [("WESTERGREN", es, []), ("SCHILLING TEST", sc, []), ("MARROW", ma, [])],
+        [("ESR: tuberculosis, osteomyelitis", _WHT), ("PT: prothrombin complex", _WHT), ("TIBC: transferrin", _WHT), ("Platelets live 8 to 9 days", _WHT)],
+        [("Iron stores fall before anemia appears: measure serum iron and TIBC", _GRN)], cap=12, art=195)
+
+
+def _svg_m05_sugar():
+    def g(x, y):
+        X = lambda m: x - 170 + 2.6 * m
+        Yv = lambda v: y + 84 - 0.62 * (v - 40)
+        r = _path(f"M{X(0)} {y - 88} V{y + 84} H{X(130)}", "#cbd5e1", 2) + f'<rect x="{X(0)}" y="{Yv(180):.0f}" width="{2.6 * 130:.0f}" height="{0.62 * 20:.0f}" fill="#854d0e" opacity="0.6"/>' + _line(X(0), round(Yv(140)), X(130), round(Yv(140)), _RED, True)
+        for pts, c, n, ly in ((((0, 90), (30, 140), (60, 155), (90, 118), (120, 92)), _GRN, "normal", 78), (((0, 160), (30, 225), (60, 260), (90, 250), (120, 232)), _RED, "diabetes", 246)):
+            r += _path("M" + " L".join(f"{X(m):.0f} {Yv(v):.0f}" for m, v in pts), c, 3) + _dots([(round(X(m)), round(Yv(v))) for m, v in pts], 4, c) + _t(round(X(126)), round(Yv(ly)), n, c, 12.5, "start")
+        r += "".join(_t(round(X(m)), y + 100, str(m), _WHT, 11) for m in (0, 30, 60, 90, 120)) + _t(X(0) - 6, round(Yv(140)) + 4, "140", _RED, 11.5, "end")
+        return r + _t(X(56), round(Yv(172)) + 5, "renal threshold 160 to 180", _YEL, 11, "start") + _t(x, y + 116, "minutes after the glucose drink (schematic curves, mg/dL)", _WHT, 11)
+    return _m12("GLUCOSE TOLERANCE (TOM p101-102)", [("FIVE SAMPLES IN TWO HOURS", g, [])],
+        [("Meal: 75 g carbohydrate", _WHT), ("Over 140 at 2 hours: abnormal", _RED), ("Fast 10 to 16 hours", _WHT), ("Fluoride and oxalate tube", _WHT)],
+        [("Renal glycosuria: false positive urine test.   High threshold in kidney disease: false negative", _GRN)], cap=12, art=235)
+
+
+def _svg_m05_chem():
+    def see(x, y):
+        return _path(f"M{x - 100} {y + 26} L{x + 100} {y - 26}", "#e2e8f0", 6) + _path(f"M{x - 16} {y + 44} L{x} {y + 2} L{x + 16} {y + 44} Z", "#94a3b8", 1.5, "#475569") + _oval(x - 86, y + 2, 24, 20, "#1d4ed8", "#93c5fd", 2) + _t(x - 86, y + 7, "P", _WHT, 15, weight="700") + _oval(x + 86, y - 44, 24, 20, "#b45309", "#fde68a", 2) + _t(x + 86, y - 39, "Ca", _WHT, 15, weight="700") + _t(x, y + 66, "product 30 to 40", _YEL, 12) + _t(x, y + 84, "tetany under 7 mg/dL", _RED, 12)
+    def tb(x, y):
+        r = "".join(_t(x + k, y - 76, s, "#93c5fd", 12.5, weight="700") for k, s in ((30, "Ca"), (90, "P"), (150, "ALP")))
+        for i, (n, a) in enumerate((("Rickets", "ndu"), ("Osteomalacia", "ddn"), ("Hyperparathyroidism", "udu"), ("Paget's (as printed)", "nno"), ("Bone cyst", "nnn"), ("Tetany", "dnn"))):
+            yy = y - 50 + 26 * i
+            r += _t(x - 180, yy + 4, n, _WHT, 12, "start")
+            for k, q in zip((30, 90, 150), a):
+                r += {"u": _arr(x + k, yy + 9, x + k, yy - 9, _RED, 3), "d": _arr(x + k, yy - 9, x + k, yy + 9, "#38bdf8", 3), "n": _line(x + k - 9, yy, x + k + 9, yy, _GRN), "o": _arr(x + k, yy + 9, x + k, yy - 9, _RED, 1.2)}[q]
+        return r
+    return _m12("BONE CHEMISTRY (TOM p102)", [("INVERSE PAIR", see, []), ("TABLE 5.8 IN ARROWS", tb, [])],
+        [("Gout: uric acid 8 to 15", _WHT), ("Jaundice: bilirubin over 2 to 3", _YEL), ("Myeloma: electrophoresis", _WHT), ("ALP: osteoblasts", _WHT)],
+        [("Green bar: usually normal or little change.   Thin arrow: only occasionally raised", _GRN)], cap=12, art=205)
+
+
+def _svg_m05_radio():
+    two = lambda x, y: f'<rect x="{x - 78}" y="{y - 66}" width="156" height="138" rx="6" fill="#020617"/>' + _molar21(x - 30, y - 6) + _molar21(x + 30, y - 6) + _path(f"M{x - 78} {y + 8} H{x + 78} V{y + 72} H{x - 78} Z", "#cbd5e1", 1, "#94a3b855")
+    pa = lambda x, y: two(x, y) + _path(f"M{x - 62} {y - 46} H{x + 62} V{y + 62} H{x - 62} Z", _YEL, 3)
+    bw = lambda x, y: two(x, y) + _path(f"M{x - 62} {y - 46} H{x + 62} V{y + 18} H{x - 62} Z", _GRN, 3)
+    oc = lambda x, y: _path(f"M{x - 60} {y + 54} Q{x - 62} {y - 58} {x} {y - 60} Q{x + 62} {y - 58} {x + 60} {y + 54} L{x + 34} {y + 54} Q{x + 34} {y - 28} {x} {y - 30} Q{x - 34} {y - 28} {x - 34} {y + 54} Z", "#cbd5e1", 1.5, _BON) + "".join(_oval(x + a, y + b, 9, 7, "#f1f5f9", "#64748b", 1) for a, b in ((-47, 40), (-47, 20), (-45, 0), (-37, -20), (-22, -36), (-7, -45), (7, -45), (22, -36), (37, -20), (45, 0), (47, 20), (47, 40))) + _path(f"M{x - 74} {y - 72} H{x + 74} V{y + 66} H{x - 74} Z", "#93c5fd", 3)
+    si = lambda x, y: _face(x, y - 2) + "".join(_path(f"M{x + k * 8} {y + 6} L{x + k * 30} {y + 2} L{x + k * 26} {y + 26} L{x + k * 10} {y + 20} Z", "#7dd3fc", 2, "#0c4a6e") for k in (-1, 1))
+    return _m12("WHICH FILM SHOWS WHAT (TOM p102-104)", [("PERIAPICAL", pa, [("Whole tooth and apex", _YEL)]), ("BITEWING", bw, [("Crowns, alveolar crests", _GRN)]), ("OCCLUSAL", oc, [("Wider area", "#93c5fd")]), ("WATER'S VIEW", si, [("Maxillary sinus", "#7dd3fc")])],
+        [("Lateral oblique, lateral skull", _WHT), ("Reverse Towne's", _WHT), ("Submentovertex", _WHT), ("TMJ views", _WHT)],
+        [("Special: OPG, cephalometric, sialography, ultrasound, MRI, CT, digital, radionuclide imaging", _GRN)], cap=36, art=170)
+
+
+REGISTRY.update({
+    "om_m05_cancer_tests_vital_staining": _svg_m05_vital, "om_m05_vizilite_photodiagnosis": _svg_m05_light, "om_m05_biopsy_principles": _svg_m05_biopsy, "om_m05_biopsy_types": _svg_m05_types,
+    "om_m05_exfoliative_cytology": _svg_m05_cyto, "om_m05_fnac_oral_cdx": _svg_m05_fnac, "om_m05_molecular_immunofluorescence": _svg_m05_immuno, "om_m05_caries_tests_culture_acid": _svg_m05_caries1,
+    "om_m05_caries_tests_buffer_enzyme": _svg_m05_caries2, "om_m05_blood_collection_normal_values": _svg_m05_blood, "om_m05_red_cell_investigations": _svg_m05_red, "om_m05_white_cells_platelets": _svg_m05_white,
+    "om_m05_bleeding_clotting_tests": _svg_m05_bleed, "om_m05_esr_special_hematology": _svg_m05_esr, "om_m05_diabetes_detection": _svg_m05_sugar, "om_m05_blood_chemistry": _svg_m05_chem,
+    "om_m05_radiological_investigations": _svg_m05_radio,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m05_cancer_tests_vital_staining": {"title": "Highlighter Pen", "analogy": "One pen marks the wrong lines blue, another marks the correct lines brown. Use both and the mistakes stand out."},
+    "om_m05_vizilite_photodiagnosis": {"title": "Fake Note Under the Lamp", "analogy": "Under ordinary light every note looks the same. The special lamp makes the fake one show itself."},
+    "om_m05_biopsy_principles": {"title": "Parcel With an Address", "analogy": "A parcel without a label reaches nobody. A specimen without name, site and history is the same."},
+    "om_m05_biopsy_types": {"title": "Tasting a Cake", "analogy": "A small sweet you eat whole. From a big cake you cut one slice that has both icing and sponge."},
+    "om_m05_exfoliative_cytology": {"title": "Fallen Leaves", "analogy": "You can guess the tree's illness from the leaves on the ground, but only if the sick branch drops some."},
+    "om_m05_fnac_oral_cdx": {"title": "Straw and Broom", "analogy": "A straw reaches the juice deep inside, a broom collects from the whole floor."},
+    "om_m05_molecular_immunofluorescence": {"title": "Reflective Jackets", "analogy": "Give the worker a jacket and you see a spot. Give each of five helpers a jacket and the spot blazes."},
+    "om_m05_caries_tests_culture_acid": {"title": "Milk Turning Sour", "analogy": "The more germs in the milk, the sooner it sours. Snyder's test watches the clock."},
+    "om_m05_caries_tests_buffer_enzyme": {"title": "Sponge for Acid", "analogy": "A good sponge soaks up a full spill, a poor one drips at once. Buffer capacity measures the sponge."},
+    "om_m05_blood_collection_normal_values": {"title": "First Water From the Tap", "analogy": "Let the first water run off, then fill the glass. The first drop of blood is wiped for the same reason."},
+    "om_m05_red_cell_investigations": {"title": "Buses and Passengers", "analogy": "Number of buses, size of each bus, and passengers in each: count, MCV and MCH."},
+    "om_m05_white_cells_platelets": {"title": "Which Force Was Called", "analogy": "Fire engine, police or ambulance outside a house tells you what went wrong inside."},
+    "om_m05_bleeding_clotting_tests": {"title": "Patch and Glue", "analogy": "Platelets put a quick patch on the pipe. The clotting factors are the glue that holds it."},
+    "om_m05_esr_special_hematology": {"title": "Coins in a Jar of Oil", "analogy": "Single coins sink slowly and flat. Stacked coins drop fast. Clumped red cells do the same."},
+    "om_m05_diabetes_detection": {"title": "Dam With an Overflow", "analogy": "Water spills only above the wall. If the wall is raised, the lake may be full with nothing spilling."},
+    "om_m05_blood_chemistry": {"title": "Seesaw", "analogy": "Calcium on one end, phosphorus on the other. When one goes up, look for the other going down."},
+    "om_m05_radiological_investigations": {"title": "Choosing the Lens", "analogy": "Close-up for one flower, wide lens for the garden. Choose the film by what you want to see."},
+})
+
+FLASHCARDS.update(_cards25(_chapters_of("om_investigations")))
