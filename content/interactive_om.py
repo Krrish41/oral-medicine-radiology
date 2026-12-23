@@ -1531,3 +1531,51 @@ PAIRS.extend([
     {"id": "comp_m29_rhino", "title": "Rhinosporidiosis versus Rhinoscleroma (TOM p732, p761)", "table": [["Rhinosporidiosis", "Soft vascular polyp", "Surgery"], ["Rhinoscleroma", "Hebra nose", "Antibiotics"]]},
     {"id": "comp_m29_leish", "title": "Visceral versus Mucocutaneous Leishmaniasis (TOM p762)", "table": [["Visceral", "L. donovani", "Massive spleen"], ["Mucocutaneous", "L. braziliensis", "Nose and lip destroyed"]]},
 ])
+
+
+# ---- TOM Chapter 31 (diseases of bone, with DMR Chapter 28)
+PRESETS.update({
+    "om_m31_fd_overview": {"title": "Types of Fibrous Dysplasia (TOM p812; DMR p652)", "types": [
+        {"name": "Monostotic", "badge": "One bone", "hemodynamics": "70 percent | Maxilla", "summary": "Postnatal mutation. Painless unilateral swelling."},
+        {"name": "Jaffe type", "badge": "Several bones", "hemodynamics": "Bones | Skin", "summary": "Variable number of bones with cafe-au-lait spots."},
+        {"name": "McCune-Albright", "badge": "Endocrine", "hemodynamics": "Bones | Skin | Glands", "summary": "Precocious puberty, usually in girls."},
+        {"name": "Craniofacial", "badge": "Skull and face", "hemodynamics": "Sinus | Orbit | Skull base", "summary": "Anosmia, deafness, blindness and proptosis."},
+    ]},
+    "om_m31_cherubism": {"title": "Grades of Cherubism (TOM p817; DMR p660)", "types": [
+        {"name": "Grade I", "badge": "Ramus", "hemodynamics": "Bilateral | Symmetrical", "summary": "Mainly the ramus of the mandible."},
+        {"name": "Grade II", "badge": "Ramus and body", "hemodynamics": "Tuberosity | Missing molars", "summary": "Third and sometimes second molars absent."},
+        {"name": "Grade III", "badge": "Both jaws", "hemodynamics": "Whole mandible | Whole maxilla", "summary": "Considerable facial deformity."},
+    ]},
+    "om_m31_paget_radiographic": {"title": "Stages of Paget's Disease (TOM p822; DMR p664-666)", "types": [
+        {"name": "Radiolucent", "badge": "Resorption", "hemodynamics": "Laminated cortex | Linear trabeculae", "summary": "Osteoporosis circumscripta in the skull."},
+        {"name": "Granular", "badge": "Ground glass", "hemodynamics": "Dense patches", "summary": "Rounded patches without visible bone structure."},
+        {"name": "Dense", "badge": "Cotton wool", "hemodynamics": "Hypercementosis | Ankylosis", "summary": "Bone up to four times its normal thickness."},
+    ]},
+    "om_m31_osteopetrosis": {"title": "Types of Osteopetrosis (TOM p831)", "types": [
+        {"name": "Infantile", "badge": "Malignant", "hemodynamics": "Autosomal recessive", "summary": "Rarely lives beyond 2 years."},
+        {"name": "Intermediate", "badge": "Less severe", "hemodynamics": "Autosomal recessive", "summary": "Fracture at the end of the first decade."},
+        {"name": "Transient", "badge": "Resolves", "hemodynamics": "Autosomal recessive", "summary": "Diffuse sclerosis that clears without therapy."},
+        {"name": "Adult", "badge": "Benign", "hemodynamics": "Autosomal dominant", "summary": "Skeletal signs with little or no defect."},
+    ]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m31_glass", "title": "Ground Glass Maxilla", "clue": "Child with a painless unilateral maxillary swelling; granular bone that fades into normal bone.", "diagnosis": "Fibrous dysplasia.", "viva_pearl": "C-shaped, Chinese character trabeculae (TOM p815)."},
+    {"id": "spot_m31_cherub", "title": "Eyes Raised to Heaven", "clue": "Chubby child with bilateral multilocular lucencies at the angles and teeth hanging in air.", "diagnosis": "Cherubism.", "viva_pearl": "Regresses after puberty, so delay surgery (TOM p817-818)."},
+    {"id": "spot_m31_midline", "title": "Lucency Across the Midline", "clue": "Teenager, anterior mandible, scalloped lucency with wispy septa crossing the symphysis.", "diagnosis": "Central giant cell granuloma.", "viva_pearl": "Recurrence 37 percent over 2 cm (TOM p820)."},
+    {"id": "spot_m31_hat", "title": "The Hat Is Too Small", "clue": "Patient over 40 with deafness, bowed legs, tight denture and cotton wool bone.", "diagnosis": "Paget's disease.", "viva_pearl": "Alkaline phosphatase raised, calcium normal (TOM p821-823)."},
+    {"id": "spot_m31_quadrants", "title": "Opacities in Four Quadrants", "clue": "Middle aged woman, vital teeth, capsulated opacities above the inferior alveolar canal.", "diagnosis": "Florid osseous dysplasia.", "viva_pearl": "Poor healing after tooth loss (TOM p824)."},
+    {"id": "spot_m31_layers", "title": "Layered Lower Border in a Baby", "clue": "Feverish infant under 6 months with bilateral jaw swelling and laminated inferior cortex.", "diagnosis": "Infantile cortical hyperostosis.", "viva_pearl": "Also called Caffey's disease (TOM p830-831)."},
+    {"id": "spot_m31_marble", "title": "Marble Bone", "clue": "Uniformly dense skeleton, hidden roots, anemia and facial palsy.", "diagnosis": "Osteopetrosis.", "viva_pearl": "Extraction risks osteomyelitis and jaw fracture (TOM p831-833)."},
+    {"id": "spot_m31_blue", "title": "Blue Sclera", "clue": "Repeated fractures, blue sclera, deafness and globular pink teeth.", "diagnosis": "Osteogenesis imperfecta.", "viva_pearl": "Wormian bones in the sutures (TOM p833-834)."},
+    {"id": "spot_m31_wide", "title": "Wide Space, Firm Teeth", "clue": "Tight facial skin, doubled ligament space, normal lamina dura, eroded mandibular angles.", "diagnosis": "Progressive systemic sclerosis.", "viva_pearl": "Take periodic films for fracture risk (DMR p675)."},
+    {"id": "spot_m31_vanish", "title": "Mandible That Vanishes", "clue": "Rapid loss of the mandible with floating teeth and no ulcer.", "diagnosis": "Massive osteolysis.", "viva_pearl": "Gorham syndrome (TOM p839; DMR p679)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m31_fd_of", "title": "Fibrous Dysplasia versus Ossifying Fibroma (TOM p816; DMR p658)", "table": [["Fibrous dysplasia", "Fusiform, fading margin", "Maxilla slightly more"], ["Ossifying fibroma", "Dome-shaped, sharp margin", "Mandible 70 percent"]]},
+    {"id": "comp_m31_giant", "title": "Giant Cell Tumor versus Granuloma (TOM p821)", "table": [["Giant cell tumor", "Long bones, 3rd to 4th decade", "Even giant cells, no new bone"], ["Giant cell granuloma", "Mandible, young", "Uneven giant cells, osteoid"]]},
+    {"id": "comp_m31_paget_hpt", "title": "Paget's Disease versus Hyperparathyroidism (TOM p823; DMR p666)", "table": [["Paget's disease", "Alkaline phosphatase raised", "Calcium normal"], ["Hyperparathyroidism", "Alkaline phosphatase raised", "Calcium raised, phosphate low"]]},
+    {"id": "comp_m31_buchem", "title": "Van Buchem versus Caffey's Disease (TOM p830-839)", "table": [["Van Buchem", "Endosteal bone", "Whole skeleton"], ["Caffey's", "Subperiosteal bone", "Few bones, under 6 months"]]},
+    {"id": "comp_m31_marfan", "title": "Marfan's Syndrome versus Achondroplasia (TOM p834-837)", "table": [["Marfan's", "Long fingers, lax joints", "Long narrow skull"], ["Achondroplasia", "Stubby fingers, stiff joints", "Short broad skull"]]},
+])

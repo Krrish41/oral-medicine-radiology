@@ -10095,3 +10095,390 @@ LAYMAN_ANALOGIES.update({
 })
 
 FLASHCARDS.update(_cards25(_chapters_of("om_fungal_infections")))
+
+
+# ---------------------------------------------------------------- TOM Chapter 31 (diseases of bone, with DMR Chapter 28)
+
+def _tex31(x, y, w, h, kind, base="#64748b"):
+    """Square of bone with a named radiographic texture, top left at x, y."""
+    r = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="6" fill="{base}" stroke="#cbd5e1" stroke-width="1.5"/>'
+    g = [(i, j) for i in range(int(w // 12)) for j in range(int(h // 11))]
+    if kind == "peel":
+        r += "".join(f'<circle cx="{x + 6 + 11 * i + (j % 2) * 5}" cy="{y + 7 + 11 * j}" r="3" fill="{"#1e293b" if (i + j) % 2 else "#f1f5f9"}"/>' for i, j in g)
+    if kind == "glass":
+        r += "".join(f'<circle cx="{x + 5 + 6 * i + (j % 2) * 3}" cy="{y + 5 + 6 * j}" r="1.4" fill="#e2e8f0"/>' for i in range(int((w - 6) // 6)) for j in range(int((h - 4) // 6)))
+    if kind == "whorl":
+        r += "".join(_oval(x + w / 2, y + h / 2, (w / 2 - 6) * k, (h / 2 - 6) * k, "none", "#f1f5f9", 2.2) for k in (1, 0.75, 0.5, 0.25))
+    if kind == "sclerotic":
+        r += _oval(x + w / 2, y + h / 2, w / 2 - 4, h / 2 - 4, "#cbd5e1", "none", 0) + _oval(x + w / 2, y + h / 2, w / 2 - 14, h / 2 - 12, "#f8fafc", "none", 0)
+    if kind == "cyst":
+        r += "".join(_oval(x + w * a, y + h * b, w * 0.2, h * 0.2, "#0b1329", "#f1f5f9", 2) for a, b in ((0.29, 0.31), (0.7, 0.3), (0.3, 0.7), (0.7, 0.7)))
+    if kind == "pagetoid":
+        r += "".join(_oval(x + w * a, y + h * b, w * 0.13, h * 0.13, c, "none", 0) for a, b, c in ((0.2, 0.25, "#f8fafc"), (0.5, 0.2, "#0b1329"), (0.8, 0.28, "#f8fafc"), (0.3, 0.55, "#0b1329"), (0.6, 0.52, "#f8fafc"), (0.86, 0.62, "#0b1329"), (0.18, 0.82, "#f8fafc"), (0.5, 0.82, "#0b1329"), (0.76, 0.85, "#f8fafc")))
+    if kind == "chalky":
+        r += _oval(x + w / 2, y + h / 2, w / 2 - 9, h / 2 - 8, "#ffffff", "#0b1329", 3)
+    if kind == "lines":
+        r += "".join(_line(x + 6, y + 9 + 12 * j, x + w - 6, y + 9 + 12 * j, "#f1f5f9") for j in range(int((h - 6) // 12)))
+    if kind == "cotton":
+        r += "".join(_blob(x + w * a, y + h * b, 13, "#ffffff", "#f8fafc", 1) for a, b in ((0.22, 0.28), (0.52, 0.24), (0.8, 0.36), (0.34, 0.68), (0.66, 0.7)))
+    return r
+
+
+def _cc31(x, y, a=0, col="#fde68a"):
+    """C-shaped trabecula."""
+    return f'<g transform="rotate({a} {x} {y})">' + _path(f"M{x + 9} {y - 9} Q{x - 13} {y - 8} {x - 6} {y + 4} Q{x - 2} {y + 12} {x + 10} {y + 8}", col, 5) + '</g>'
+
+
+def _gc31(x, y, r=13, n=6):
+    import math as _m
+    return _oval(x, y, r, r * 0.85, "#c4b5fd", "#6d28d9", 1.2) + "".join(f'<circle cx="{x + r * 0.5 * _m.cos(6.283 * i / n):.0f}" cy="{y + r * 0.42 * _m.sin(6.283 * i / n):.0f}" r="2" fill="#4c1d95"/>' for i in range(n))
+
+
+def _spine31(x, y, wedge=False, bridge=False):
+    r = ""
+    for i in range(5):
+        yy = y - 62 + 26 * i
+        r += _path(f"M{x - 24} {yy + (10 if wedge and i == 2 else 0)} L{x + 22} {yy} L{x + 22} {yy + 19} L{x - 24} {yy + (15 if wedge and i == 2 else 19)} Z", "#cbd5e1", 1.5, "#fca5a5" if wedge and i == 2 else "#94a3b8") + _line(x + 22, yy + 9, x + 44, yy + 16, "#94a3b8")
+    return r + (_path(f"M{x - 30} {y - 62} Q{x - 38} {y - 30} {x - 30} {y - 4} T{x - 30} {y + 60}", "#f8fafc", 6) if bridge else "")
+
+
+def _long31(x, y, kind="normal"):
+    e = {"normal": 0, "splay": 14, "club": 8}[kind]
+    h = 56 if kind != "club" else 36
+    fill = "#f8fafc" if kind == "splay" else "#94a3b8"
+    r = _path(f"M{x - 13} {y - 16} L{x - 24 - e} {y - h} Q{x} {y - h - 14} {x + 24 + e} {y - h} L{x + 13} {y - 16} L{x + 13} {y + 16} L{x + 24 + e} {y + h} Q{x} {y + h + 14} {x - 24 - e} {y + h} L{x - 13} {y + 16} Z", "#cbd5e1", 1.8, fill)
+    return r + (f'<rect x="{x - 6}" y="{y - 24}" width="12" height="48" rx="5" fill="#7f1d1d"/>' if kind != "splay" else "")
+
+
+def _pano31(x, y, over=""):
+    r = _path(f"M{x - 150} {y - 58} L{x - 122} {y + 26} Q{x - 100} {y + 66} {x} {y + 66} Q{x + 100} {y + 66} {x + 122} {y + 26} L{x + 150} {y - 58} L{x + 122} {y - 46} L{x + 100} {y + 6} H{x - 100} L{x - 122} {y - 46} Z", "#cbd5e1", 1.8, "#475569")
+    r += _path(f"M{x - 104} {y - 16} Q{x} {y - 4} {x + 104} {y - 16} L{x + 96} {y - 62} H{x - 96} Z", "#cbd5e1", 1.5, "#475569")
+    return r + over
+
+
+def _svg_m31_fol():
+    def tree(x, y):
+        r = _box(x - 110, y - 80, 220, 30, "FIBRO-OSSEOUS LESIONS", "#fbbf24", 12)
+        for k, n, c, L in ((-1, "MEDULLARY BONE ORIGIN", "#60a5fa", ("Fibrous dysplasia, fibro-osteoma", "Cherubism", "Juvenile ossifying fibroma", "Giant cell tumor", "Hyperparathyroidism; Paget's disease")), (1, "PERIODONTAL ORIGIN", "#34d399", ("Periapical cemental dysplasia", "Florid osseous dysplasia", "Cemento-ossifying fibroma", "Cementifying fibroma", "Ossifying fibroma"))):
+            cx = x + k * 205
+            r += _path(f"M{x + k * 40} {y - 50} L{cx} {y - 32}", c, 2) + _box(cx - 110, y - 32, 220, 28, n, c, 12) + "".join(_t(cx, y + 16 + 18 * i, s, _WHT, 12) for i, s in enumerate(L))
+        return r
+    return _m12("FIBRO-OSSEOUS LESIONS: FIRST CLASSIFICATION (TOM p811; DMR p652)", [("TWO ORIGINS", tree, [])],
+        [("Waldron A: fibrous dysplasia", _WHT), ("B: reactive dysplasias", _WHT), ("C: neoplasms (fibromas)", _WHT), ("D (1997): cherubism", _YEL)],
+        [("Normal bone is replaced by fibrous tissue with varying amounts of bone or cementum", _GRN)], cap=20, art=190)
+
+
+def _svg_m31_fd_types():
+    B = {1: ((-6, -18),), 2: ((-6, -18), (10, 34), (18, -10)), 3: ((-6, -18), (10, 34), (18, -10), (-10, 34), (-22, -6), (0, -48), (4, -4))}
+    def men(x, y):
+        r = ""
+        for i, (n, s, c) in enumerate((("MONOSTOTIC", "one bone", _GRN), ("JAFFE TYPE", "several bones, skin spots", _YEL), ("McCUNE-ALBRIGHT", "nearly all bones, skin, glands", _RED))):
+            cx = x - 270 + 270 * i
+            r += _person(cx, y - 8, 1.1) + "".join(_oval(cx + a, y - 8 + b, 6, 8, "#f8fafc", "#ef4444", 2) for a, b in B[i + 1])
+            if i: r += "".join(_pat(cx + a, y + b, ((-6, -4), (4, -6), (8, 2), (0, 6)), "#b45309") for a, b in ((-13, 14), (13, 24)))
+            if i == 2: r += _oval(cx, y - 40, 7, 4, "#34d399", "#065f46", 1) + _oval(cx, y - 60, 4, 3, "#34d399", "#065f46", 1)
+            r += _t(cx, y + 74, n, c, 12, weight="700") + _t(cx, y + 90, s, _WHT, 11)
+        return r
+    return _m12("TYPES OF FIBROUS DYSPLASIA (TOM p812; DMR p652)", [("HOW MANY BONES?", men, [("Early embryonic mutation: polyostotic. Postnatal mutation: monostotic", _YEL)])],
+        [("GNAS I, postzygotic mutation", _WHT), ("Lichtenstein, 1938", _WHT), ("Monomelic: one extremity, rare", _WHT)],
+        [("Subclinical type: found by accident on a routine radiograph", _GRN)], cap=46, art=180)
+
+
+def _svg_m31_fd_clinical():
+    def face(x, y):
+        r = _face(x, y, 1.1) + _oval(x - 40, y + 20, 26, 24, "#7487a5", "#cbd5e1", 1.2) + _oval(x - 20, y - 20, 10, 7, "#f8fafc", "#1e293b", 1) + _oval(x - 20, y - 21, 3, 3, "#1e293b", "none", 0)
+        return r + _line(x - 62, y + 20, x - 92, y + 20, _YEL) + _t(x - 96, y + 18, "painless swelling", _YEL, 11, "end") + _t(x - 96, y + 32, "intact mucosa", _WHT, 11, "end") + _line(x - 30, y - 24, x - 92, y - 34, _RED) + _t(x - 96, y - 32, "eye pushed out", _RED, 11, "end") + _pat(x + 24, y + 52, ((-7, -4), (4, -6), (9, 2), (0, 6)), "#b45309")
+    def syn(x, y):
+        return _person(x - 90, y, 1.05) + "".join(_pat(x - 90 + a, y + b, ((-8, -5), (4, -8), (10, 2), (0, 8)), "#b45309") for a, b in ((-9, -16), (-6, 24))) + _step28(x + 50, y + 8, [("Cafe-au-lait spots", "#b45309"), ("Precocious puberty by 5 years", "#f472b6"), ("Goiter, Cushing's, acromegaly", "#34d399"), ("Bowed or broken long bones", "#ef4444")], 215, 34)
+    return _m12("FIBROUS DYSPLASIA: CLINICAL FEATURES (TOM p812-813; DMR p652-656)", [
+        ("CRANIOFACIAL LESION", lambda x, y: face(x + 60, y), [("Maxilla, premolar-molar, buccal plate", _YEL), "Anosmia, deafness, blindness"]), ("McCUNE-ALBRIGHT'S SYNDROME", syn, ["Usually girls"])],
+        [("Monostotic: 70 percent", _WHT), ("Polyostotic: F to M 3:1", _WHT), ("Extra teeth, impaction", _WHT)],
+        [("Pregnancy and oral contraceptives may wake a quiet lesion (DMR p652)", _RED)], cap=54, art=160)
+
+
+def _svg_m31_fd_radiographic():
+    def six(x, y):
+        r = ""
+        for i, (k, n) in enumerate((("peel", "ORANGE PEEL"), ("whorl", "WHORLED PLAQUE"), ("sclerotic", "DIFFUSE SCLEROTIC"), ("cyst", "CYST-LIKE"), ("pagetoid", "PAGETOID"), ("chalky", "CHALKY"))):
+            cx = x - 350 + 140 * i
+            r += _tex31(cx - 48, y - 46, 96, 84, k) + _t(cx, y + 58, n, _YEL, 11, weight="700")
+        return r
+    return _m12("FIBROUS DYSPLASIA ON THE FILM (TOM p813-815; DMR p656)", [("OBISESAN'S SIX TYPES", six, [("Early: radiolucent. Then mixed. Mature: ground glass, orange peel, dense", _WHT)])],
+        [("Margin fades into normal bone", _YEL), ("Thumb print lower border", _WHT), ("S-shaped nasal septum", _WHT), ("CT 34 to 513 HU", _WHT)],
+        [("Lamina dura lost; inferior dental canal pushed upward (DMR p656)", _RED)], cap=40, art=150)
+
+
+def _svg_m31_fd_diff():
+    fd = lambda x, y: _path(f"M{x - 150} {y - 26} Q{x} {y - 34} {x + 150} {y - 26} L{x + 150} {y + 22} Q{x} {y + 78} {x - 150} {y + 22} Z", "#cbd5e1", 1.8, "#475569") + "".join(_glow(x, y + 10, 104 - 16 * i, 36 - 5 * i, "#cbd5e1", 0.22) for i in range(5)) + "".join(_cc31(x + a, y + b, r) for a, b, r in ((-64, 8, 0), (-34, 26, 120), (-8, 8, 200), (22, 30, 60), (44, 6, 300), (70, 20, 150))) + _teeth16(x, y - 28, (-90, -45, 0, 45, 90))
+    of = lambda x, y: _path(f"M{x - 150} {y - 26} H{x + 150} V{y + 22} H{x + 52} Q{x + 40} {y + 66} {x} {y + 66} Q{x - 40} {y + 66} {x - 52} {y + 22} H{x - 150} Z", "#cbd5e1", 1.8, "#475569") + _oval(x, y + 20, 42, 38, "#64748b", "#0b1329", 4) + _blob(x - 12, y + 14, 10, "#fff", "#f8fafc", 1) + _blob(x + 14, y + 28, 11, "#fff", "#f8fafc", 1) + _teeth16(x, y - 28, (-110, -70, 70, 110))
+    return _m12("FIBROUS DYSPLASIA VERSUS OSSIFYING FIBROMA (TOM p816; DMR p658)", [
+        ("FIBROUS DYSPLASIA", fd, [("Fusiform, margin fades", _YEL), "Maxilla slightly more; under 20 years"]), ("OSSIFYING FIBROMA", of, [("Round dome, sharp margin", _GRN), "Mandible 70 percent; 7 to 58 years"])],
+        [("Biopsy: C-shaped trabeculae", _YEL), ("Sunburst: osteosarcoma", _RED), ("Blood on aspiration: ABC", _RED), ("Pus, sequestra: osteomyelitis", _RED)],
+        [("Surgical removal and contouring; cosmetic work after skeletal growth ends", _GRN)], cap=54, art=150)
+
+
+def _svg_m31_jof():
+    mx = lambda x, y: _face(x, y, 1.15) + _oval(x - 24, y + 14, 22, 24, "#0b1329", "#f8fafc", 3) + _dots([(x - 32, y + 8), (x - 22, y + 4), (x - 16, y + 18), (x - 28, y + 24)], 3.5) + _arr(x - 24, y - 10, x - 24, y - 34, _RED) + _t(x - 74, y - 24, "orbit", _RED, 11, "end") + _t(x - 74, y + 18, "bordered lesion", _YEL, 11, "end")
+    def mic(x, y):
+        a, b = x - 90, x + 90
+        r = _field29(a, y - 8, 50, "#fdf2f8") + "".join(_path(f"M{a - 34} {y - 30 + 15 * i} Q{a - 10} {y - 40 + 15 * i} {a + 6} {y - 28 + 15 * i} T{a + 34} {y - 30 + 15 * i}", "#be185d", 5) for i in range(4))
+        r += _field29(b, y - 8, 50, "#fdf2f8") + "".join(_oval(b + p, y - 8 + q, 8, 8, "#9d174d", "#fbcfe8", 3) for p, q in ((-24, -20), (0, -28), (24, -16), (-30, 6), (-4, -2), (22, 10), (-14, 26), (10, 30)))
+        return r + _t(a, y + 60, "WHO: osteoid strands", _YEL, 11) + _t(a, y + 75, "jaws, childhood", _WHT, 11) + _t(b, y + 60, "Spherical ossicles", _YEL, 11) + _t(b, y + 75, "orbit and sinuses", _WHT, 11)
+    return _m12("JUVENILE OSSIFYING FIBROMA (TOM p816-817; DMR p659)", [("PRESSURE ON THE ORBIT", lambda x, y: mx(x + 40, y), ["Nasal block, proptosis, sometimes blindness"]), ("SLOOTWEG'S TWO TYPES", mic, [])],
+        [("Under 15 years", _WHT), ("Mean 8.5 against 26.4 years", _YEL), ("Not encapsulated", _WHT)], [("Complete local excision", _GRN)], cap=36, art=170)
+
+
+def _svg_m31_cherubism():
+    def face(x, y):
+        r = _oval(x - 38, y + 28, 32, 30, "#5b6b86", "#cbd5e1", 1.2) + _oval(x + 38, y + 28, 32, 30, "#5b6b86", "#cbd5e1", 1.2) + _face(x, y)
+        return r + "".join(_oval(x + k * 18, y - 14, 9, 8, "#f8fafc", "#1e293b", 1) + _oval(x + k * 18, y - 18, 3.4, 3.4, "#1e293b", "none", 0) for k in (-1, 1)) + _line(x + 28, y - 9, x + 82, y - 20, _YEL) + _t(x + 86, y - 16, "sclera shows below", _YEL, 11, "start") + _line(x + 68, y + 30, x + 82, y + 30) + _t(x + 86, y + 34, "firm, painless", _WHT, 11, "start")
+    def jaw(x, y):
+        lob = "".join(_oval(x + k * a, y + b, rx, ry, "#0b1329", "#f1f5f9", 2) for k in (-1, 1) for a, b, rx, ry in ((122, -22, 15, 18), (110, 14, 20, 17), (76, 30, 18, 16), (92, 48, 14, 10)))
+        return _pano31(x, y, lob) + _teeth16(x, y + 2, (-30, -10, 10, 30), 0.6) + "".join(f'<g transform="rotate({t} {x + a} {y + b})">' + _tooth(x + a, y + b, 14, s=0.55) + '</g>' for a, b, t in ((-80, 22, 18), (80, 22, -18)))
+    return _m12("CHERUBISM (TOM p817-819; DMR p659-661)", [("EYES RAISED TO HEAVEN", lambda x, y: face(x - 50, y - 6), []), ("BOTH ANGLES, TEETH HANGING IN AIR", jaw, [])],
+        [("I: ramus", _WHT), ("II: ramus, body, tuberosity", _WHT), ("III: both jaws entirely", _WHT), ("Autosomal dominant", _YEL)],
+        [("Rapid to 7-8 years, slow to puberty, then regresses: delay surgery", _GRN), ("Biopsy: multinucleated giant cells in a delicate fibrillar stroma", _WHT)], cap=20, art=165)
+
+
+def _svg_m31_cgcg():
+    jaw = lambda x, y: _pano31(x, y, _pat(x + 6, y + 34, ((-70, -4), (-52, -26), (-24, -18), (0, -28), (30, -20), (58, -26), (72, 0), (52, 24), (20, 20), (-6, 28), (-44, 22)), "#0b1329", "#f1f5f9", 2) + _path(f"M{x - 34} {y + 16} Q{x - 24} {y + 34} {x - 34} {y + 54} M{x + 4} {y + 12} Q{x - 4} {y + 34} {x + 6} {y + 56} M{x + 38} {y + 14} Q{x + 30} {y + 34} {x + 40} {y + 52}", "#cbd5e1", 1) + _line(x, y - 2, x, y + 72, "#ef4444", True))
+    def mic(x, y):
+        a, b = x - 90, x + 90
+        r = _field29(a, y - 8, 52, "#fdf2f8") + "".join(_gc31(a + p, y - 8 + q, 10, 8) for p, q in ((-28, -24), (0, -32), (28, -22), (-34, 4), (-6, -4), (24, 6), (-18, 28), (12, 32)))
+        r += _field29(b, y - 8, 52, "#fdf2f8") + "".join(_gc31(b + p, y - 8 + q, 8, 4) for p, q in ((-28, -18), (-14, -28), (-12, -10), (-28, 0))) + _path(f"M{b + 6} {y + 6} Q{b + 22} {y - 4} {b + 34} {y + 8}", "#f59e0b", 5) + _glow(b + 20, y + 22, 9, 5, "#dc2626", 0.7)
+        return r + _t(a, y + 62, "TUMOR: even, many nuclei", _RED, 11) + _t(b, y + 62, "GRANULOMA: uneven, new bone", _GRN, 11)
+    return _m12("CENTRAL GIANT CELL GRANULOMA (TOM p819-821)", [("CROSSES THE MIDLINE", jaw, [("Wispy septa, bossed cortex", _YEL)]), ("GIANT CELLS", mic, ["Table 31.1"])],
+        [("60 percent under 20", _WHT), ("Mandible 2 to 1", _WHT), ("Recurs: 12 or 37 percent", _RED), ("Teeth vital", _WHT)],
+        [("Curettage; weekly triamcinolone; calcitonin daily for 12 months; interferon-alfa", _GRN), ("Check serum calcium to rule out a brown tumor", _YEL)], cap=36, art=165)
+
+
+def _svg_m31_paget_clinical():
+    def man(x, y):
+        r = _oval(x, y - 56, 19, 17, "#94a3b8", "#e2e8f0") + _path(f"M{x + 4} {y - 40} Q{x + 26} {y - 14} {x + 6} {y + 14} L{x - 16} {y + 12} Q{x - 6} {y - 14} {x - 10} {y - 36} Z", "#cbd5e1", 1.5, "#475569")
+        r += _path(f"M{x - 12} {y + 13} Q{x - 40} {y + 40} {x - 14} {y + 68}", "#94a3b8", 9) + _path(f"M{x + 4} {y + 13} Q{x + 32} {y + 40} {x + 6} {y + 68}", "#94a3b8", 9)
+        for a, b, tx, n, c in ((18, -58, 66, "larger hat; deafness", _YEL), (18, -14, 66, "curved spine", _WHT), (22, 40, 66, "bowed, warm legs", _WHT)):
+            r += _line(x + a, y + b, x + tx, y + b, c) + _t(x + tx + 4, y + b + 4, n, c, 11, "start")
+        return r
+    pal = lambda x, y: _path(f"M{x - 120} {y - 20} Q{x - 118} {y + 38} {x - 76} {y + 38} Q{x - 54} {y + 38} {x - 50} {y + 14} Q{x} {y + 4} {x + 50} {y + 14} Q{x + 54} {y + 38} {x + 76} {y + 38} Q{x + 118} {y + 38} {x + 120} {y - 20} Q{x} {y - 44} {x - 120} {y - 20} Z", "#881337", 2, "#fda4af") + _arr(x - 84, y - 4, x - 112, y - 4) + _arr(x + 84, y - 4, x + 112, y - 4) + _t(x, y - 8, "flat palate", "#4c0519", 12, weight="700") + _t(x, y + 60, "wide ridges: the denture no longer fits", _YEL, 12)
+    return _m12("PAGET'S DISEASE: OSTEITIS DEFORMANS (TOM p821-822; DMR p662-664)", [("THE PATIENT", lambda x, y: man(x - 50, y), ["Over 40; male to female 2:1"]), ("THE UPPER JAW", pal, [("Maxilla 3 times the mandible; bilateral", _WHT)])],
+        [("Resorption, then woven bone", _WHT), ("Simian face, waddling gait", _WHT), ("Extraction: slow healing, bleeding", _RED)],
+        [("Sudden rise in pain and alkaline phosphatase: suspect osteosarcoma (about 1 percent, DMR p663)", _RED)], cap=36, art=165)
+
+
+def _svg_m31_paget_radiographic():
+    def three(x, y):
+        r = ""
+        for i, (k, n, s, c) in enumerate((("lines", "1. RADIOLUCENT", "long horizontal trabeculae", _WHT), ("glass", "2. GRANULAR", "ground glass, dense patches", _YEL), ("cotton", "3. DENSE", "cotton wool, up to 4 times thick", _GRN))):
+            cx = x - 275 + 275 * i; h = 54 + 14 * i
+            r += _tex31(cx - 105, y - 20, 210, h, k, "#334155" if i == 0 else "#64748b") + "".join(_tooth(cx + a, y - 22, 24, s=0.85) + (_oval(cx + a, y + 4, 10, 9, "#fde68a", "#64748b", 1) if i == 2 else "") for a in (-60, 0, 60)) + _t(cx, y + 82, n, c, 12, weight="700") + _t(cx, y + 98, s, _WHT, 11)
+            if i < 2: r += _arr(cx + 116, y + 10, cx + 158, y + 10)
+        return r
+    return _m12("PAGET'S DISEASE: THREE RADIOGRAPHIC STAGES (TOM p822-823; DMR p664-667)", [("THE MANDIBLE CHANGES", three, [])],
+        [("Skull: osteoporosis circumscripta", _WHT), ("Scan: Lincoln's sign, black beard", _WHT), ("Biopsy: mosaic bone", _WHT)],
+        [("Alkaline phosphatase raised; calcium and phosphorus normal", _YEL), ("Calcitonin, bisphosphonates; surgery for deformity", _GRN)], cap=30, art=185)
+
+
+def _svg_m31_florid():
+    def pan(x, y):
+        o = "".join(_oval(x + a, y + b, 17, 13, "#0b1329", "#f1f5f9", 2) + _oval(x + a, y + b, 11, 8, "#f8fafc", "none", 0) for a, b in ((-76, -38), (-40, -34), (40, -34), (76, -38), (-84, 24), (-46, 26), (46, 26), (84, 24)))
+        return _pano31(x, y, o + _path(f"M{x - 122} {y + 6} Q{x - 96} {y + 50} {x - 20} {y + 50} M{x + 122} {y + 6} Q{x + 96} {y + 50} {x + 20} {y + 50}", "#fbbf24", 3, "none", "6,4")) + _t(x, y + 54, "canal", _YEL, 11)
+    def st(x, y):
+        r = ""
+        for i, (n, k) in enumerate((("LUCENT", 0), ("MIXED: target", 9), ("OPAQUE", 17))):
+            cx = x - 120 + 120 * i
+            r += _bone(cx - 48, y - 36, 96, 84) + _tooth(cx, y - 34, 34) + _oval(cx, y + 22, 24, 20, "#0b1329", "#f1f5f9", 2) + (_oval(cx, y + 22, k, k * 0.85, "#f8fafc", "none", 0) if k else "") + _t(cx, y + 68, n, _YEL, 11, weight="700")
+        return r
+    return _m12("FLORID OSSEOUS DYSPLASIA (TOM p823-824)", [("FOUR QUADRANTS, ABOVE THE CANAL", pan, []), ("THREE STAGES", st, [])],
+        [("Women, mean 42 years", _WHT), ("Teeth vital", _WHT), ("Radiolucent capsule, cortical rim", _YEL), ("Hypercementosis", _WHT)],
+        [("Good oral hygiene: healing is poor and osteomyelitis may follow tooth loss", _RED)], cap=24, art=165)
+
+
+def _svg_m31_cof():
+    def jaw(x, y):
+        r = _path(f"M{x - 160} {y - 30} H{x + 160} V{y + 22} H{x + 66} Q{x + 50} {y + 72} {x} {y + 72} Q{x - 50} {y + 72} {x - 66} {y + 22} H{x - 160} Z", "#cbd5e1", 2, "#475569") + _oval(x, y + 18, 50, 44, "#64748b", "#0b1329", 5)
+        r += _path(f"M{x - 160} {y + 8} H{x - 70} Q{x - 58} {y + 66} {x} {y + 67} Q{x + 58} {y + 66} {x + 70} {y + 8} H{x + 160}", "#fbbf24", 2.5, "none", "6,4") + _blob(x - 18, y + 8, 9, "#fff", "#f8fafc", 1) + _blob(x + 16, y + 28, 12, "#fff", "#f8fafc", 1) + _dots([(x + 14, y + 2), (x - 14, y + 34), (x + 2, y + 16)], 3)
+        for a, b, c, d in ((-30, 18, -46, 18), (30, 18, 46, 18), (0, -10, 0, -24), (0, 44, 0, 58)): r += _arr(x + a, y + b, x + c, y + d, _GRN, 2)
+        return r + _teeth16(x, y - 32, (-135, -100, 100, 135)) + f'<g transform="rotate(-14 {x - 58} {y - 32})">' + _tooth(x - 58, y - 32, 18, s=0.75) + f'</g><g transform="rotate(14 {x + 58} {y - 32})">' + _tooth(x + 58, y - 32, 18, s=0.75) + '</g>'
+    dd = lambda x, y: _step28(x, y + 6, [("Attached to the root: cementoblastoma", "#ef4444"), ("Night pain, male: osteoid osteoma", "#ef4444"), ("Lower incisors, older: periapical dysplasia", "#ef4444"), ("Under 15, maxilla: juvenile type", "#ef4444")], 300)
+    return _m12("CEMENTO-OSSIFYING FIBROMA (TOM p824-827)", [("CONCENTRIC GROWTH, INTACT CORTEX", jaw, [("Thin dark line: fibrous capsule", _YEL), "Canal and teeth displaced"]), ("NOT THIS LESION IF", dd, [])],
+        [("Women, 3rd to 4th decade", _WHT), ("Mandibular premolar-molar", _WHT), ("Wispy or snowflake pattern", _WHT), ("Giant: over 80 mm", _YEL)],
+        [("Enucleation; resection if the inferior border or the sinus is involved", _GRN)], cap=54, art=165)
+
+
+def _svg_m31_pof():
+    g = lambda x, y: _gum21(x, y, 0, over=_blob(x + 2, y + 2, 25, "#7c2d12", "#b45309", 2) + _dots([(x - 6, y - 4), (x + 8, y + 2), (x - 2, y + 12), (x + 12, y - 8), (x - 12, y + 6)], 2.6) + _path(f"M{x + 20} {y - 44} L{x + 30} {y - 34} L{x + 22} {y - 26} L{x + 32} {y - 18}", "#64748b", 4)) + _t(x + 92, y - 30, "rough restoration", _WHT, 11, "start") + _line(x + 36, y - 32, x + 88, y - 32) + _line(x + 26, y + 4, x + 88, y + 4, _YEL) + _t(x + 92, y + 8, "red-brown lump", _YEL, 11, "start")
+    f = lambda x, y: f'<rect x="{x - 130}" y="{y - 66}" width="260" height="130" rx="6" fill="#020617"/>' + _path(f"M{x - 130} {y + 62} V{y + 10} H{x - 40} Q{x} {y + 34} {x + 40} {y + 10} H{x + 130} V{y + 62} Z", "#cbd5e1", 1.8, "#64748b") + _oval(x, y - 14, 44, 32, "#1e293b", "#475569", 1) + _dots([(x - 20, y - 20), (x - 6, y - 8), (x + 10, y - 24), (x + 20, y - 6), (x - 12, y + 2), (x + 4, y - 16)], 3.4) + _t(x, y + 52, "shallow bone erosion", _WHT, 11)
+    return _m12("PERIPHERAL OSSIFYING FIBROMA (TOM p827-828)", [("AT THE SITE OF TRAUMA", lambda x, y: g(x - 50, y), ["May ulcerate and bleed; teeth may loosen"]), ("LOW PENETRATION FILM", f, [("Specks of calcification in the soft tissue", _YEL)])],
+        [("Pedunculated or sessile", _WHT), ("Sharp tooth, ill-fitting denture", _WHT), ("Clinical picture not specific", _WHT)], [("The book gives no separate management for this lesion", _RED)], cap=40, art=150)
+
+
+def _svg_m31_osteoporosis():
+    jaw = lambda x, y: _path(f"M{x - 140} {y - 30} H{x + 140} V{y + 40} Q{x} {y + 52} {x - 140} {y + 40} Z", "#cbd5e1", 1.2, "#1e293b") + _path(f"M{x - 110} {y - 4} L{x - 70} {y + 34} M{x - 30} {y - 2} L{x - 46} {y + 38} M{x + 24} {y - 4} L{x + 44} {y + 38} M{x + 80} {y} L{x + 108} {y + 34}", "#64748b", 1.5) + _teeth16(x, y - 32, (-90, -45, 0, 45, 90), 0.85) + _line(x + 60, y + 48, x + 74, y + 64, _YEL) + _t(x + 66, y + 78, "thin lower cortex", _YEL, 11)
+    sp = lambda x, y: _spine31(x - 60, y, True) + _line(x - 34, y - 1, x + 6, y - 1, _RED) + _t(x + 10, y + 3, "wedge-shaped vertebra", _RED, 11, "start") + _t(x + 10, y + 22, "loss of height", _WHT, 11, "start")
+    return _m12("OSTEOPOROSIS (TOM p828-830; DMR p669)", [("PALE BONE, BRIGHT TEETH", jaw, ["Few trabeculae, thin lamina dura"]), ("LATERAL SPINE", sp, ["Fractures: wrist, spine, hip"])],
+        [("Primary: aging", _WHT), ("Secondary: steroids, heparin, scurvy", _WHT), ("DEXA, quantitative CT", _YEL)],
+        [("Estrogen, calcium 1000 mg/day, bisphosphonates, exercise", _GRN)], cap=40, art=170)
+
+
+def _svg_m31_ich():
+    jaw = lambda x, y: "".join(_path(f"M{x - 140 - 5 * i} {y - 34} L{x - 124 - 4 * i} {y + 20 + 3 * i} Q{x} {y + 62 + 9 * i} {x + 124 + 4 * i} {y + 20 + 3 * i} L{x + 140 + 5 * i} {y - 34}", "#f8fafc" if i else "#cbd5e1", 3) for i in range(4)) + _path(f"M{x - 140} {y - 34} L{x - 124} {y + 20} Q{x} {y + 62} {x + 124} {y + 20} L{x + 140} {y - 34} L{x + 112} {y - 34} L{x + 100} {y - 6} H{x - 100} L{x - 112} {y - 34} Z", "#cbd5e1", 1.5, "#475569") + "".join(_oval(x + a, y + 14, 10, 9, "#0b1329", "#f1f5f9", 1.5) for a in (-70, -35, 0, 35, 70))
+    baby = lambda x, y: _oval(x - 24, y + 22, 24, 22, "#fda4af", "#ef4444", 1.5) + _oval(x + 24, y + 22, 24, 22, "#fda4af", "#ef4444", 1.5) + _face(x, y - 4, 0.95, "#c08457") + _line(x + 46, y + 24, x + 74, y + 24, _RED) + _t(x + 78, y + 28, "warm, tender, both sides", _RED, 11, "start") + _t(x + 78, y - 20, "fever, irritable", _YEL, 11, "start")
+    return _m12("CAFFEY'S DISEASE (TOM p830-831; DMR p669-671)", [("INFANT UNDER 6 MONTHS", lambda x, y: baby(x - 70, y), ["Average onset 9 weeks"]), ("LAYERS UNDER THE PERIOSTEUM", jaw, [("Seen only after the swelling subsides", _YEL)])],
+        [("Mandible and clavicle", _WHT), ("Raised ESR, alkaline phosphatase", _WHT), ("Follicle cortices normal", _WHT)], [("No specific treatment", _GRN)], cap=36, art=160)
+
+
+def _svg_m31_osteopetrosis():
+    b = lambda x, y: _long31(x - 80, y, "normal") + _long31(x + 60, y, "splay") + _t(x - 80, y + 84, "normal marrow", _WHT, 11) + _t(x + 60, y + 84, "no marrow, splayed ends", _RED, 11)
+    j = lambda x, y: f'<rect x="{x - 140}" y="{y - 60}" width="280" height="124" rx="8" fill="#e2e8f0" stroke="#f8fafc" stroke-width="2"/>' + "".join(_path(f"M{x + a - 14} {y - 44} Q{x + a} {y - 74} {x + a + 14} {y - 44} L{x + a + 5} {y + 10} H{x + a - 5} Z", "#cbd5e1", 1, "#f1f5f9") for a in (-90, -45, 0, 45, 90)) + _t(x, y + 44, "roots vanish in dense bone", "#0f172a", 12, weight="700")
+    return _m12("OSTEOPETROSIS: MARBLE BONE DISEASE (TOM p831-833; DMR p671-673)", [("LONG BONE", b, []), ("JAW FILM", j, [])],
+        [("Anemia, large liver and spleen", _RED), ("Deaf, blind, facial palsy", _RED), ("Head like a bladder of lard", _WHT), ("Acid phosphatase raised", _YEL)],
+        [("Infantile: recessive, malignant. Adult: dominant, benign", _WHT), ("Marrow transplant; avoid major surgery: osteomyelitis and jaw fracture", _GRN)], cap=30, art=180)
+
+
+def _svg_m31_leontiasis():
+    face = lambda x, y: _oval(x, y, 72, 66, "#5b6b86", "#cbd5e1", 1.5) + _oval(x - 38, y + 8, 26, 22, "#7487a5", "#cbd5e1", 1.2) + _oval(x + 38, y + 8, 26, 22, "#7487a5", "#cbd5e1", 1.2) + _oval(x, y - 40, 46, 18, "#7487a5", "#cbd5e1", 1.2) + "".join(_oval(x + k * 20, y - 14, 6, 6, "#f8fafc", "#1e293b", 1) + _oval(x + k * 20, y - 14, 2, 2, "#1e293b", "none", 0) for k in (-1, 1)) + _oval(x, y + 10, 13, 9, "#5b6b86", "#1e293b", 1.2) + _path(f"M{x - 28} {y + 44} Q{x} {y + 34} {x + 28} {y + 44}", "#1e293b", 2.5) + _line(x + 26, y - 14, x + 92, y - 24, _RED) + _t(x + 96, y - 20, "small orbit, eye protrudes", _RED, 11, "start")
+    jaw = lambda x, y: _path(f"M{x - 130} {y - 30} H{x + 130} V{y + 14} Q{x + 128} {y + 60} {x + 100} {y + 52} Q{x + 84} {y + 72} {x + 66} {y + 54} Q{x + 48} {y + 56} {x + 40} {y + 22} H{x - 40} Q{x - 48} {y + 56} {x - 66} {y + 54} Q{x - 84} {y + 72} {x - 100} {y + 52} Q{x - 128} {y + 60} {x - 130} {y + 14} Z", "#cbd5e1", 2, "#94a3b8") + _teeth16(x, y - 32, (-105, -70, -35, 0, 35, 70, 105), 0.7) + _t(x, y + 46, "incisors", _WHT, 11) + _t(x, y + 60, "unchanged", _WHT, 11)
+    return _m12("LEONTIASIS OSSEA (DMR p674)", [("LEONINE FACE", lambda x, y: face(x - 70, y), []), ("ROUGH W, CUMULUS CLOUD EDGE", jaw, [])],
+        [("1: stops with growth", _GRN), ("2: continues after growth", _YEL), ("3: starts in adults, slow", _RED)],
+        [("Caused by fibrous dysplasia, Paget's disease, other dysplasias, periostitis or osteitis fibrosa", _WHT)], cap=26, art=160)
+
+
+def _svg_m31_scleroderma():
+    j = lambda x, y: _jaw16(x, y, 1.25) + _oval(x + 100, y + 46, 26, 28, _PANEL, "none", 0) + _oval(x + 72, y - 62, 9, 12, _PANEL, "none", 0) + _teeth16(x, y - 6, (-84, -60, -34, -8, 18)) + _t(x + 106, y + 40, "angle", _RED, 11, "start") + _t(x + 108, y - 48, "coronoid, condyle", _RED, 11, "start")
+    t = lambda x, y: _tip(x, y, _pdl(x, y, 9)) + _path(f"M{x - 27} {y - 18} L{x - 15} {y + 22} Q{x} {y + 38} {x + 15} {y + 22} L{x + 27} {y - 18}", "#f8fafc", 2.5) + _line(x + 21, y + 4, x + 96, y - 10, _YEL) + _t(x + 100, y - 6, "space nearly doubled", _YEL, 11, "start") + _line(x + 20, y + 16, x + 96, y + 22, _GRN) + _t(x + 100, y + 26, "lamina dura normal", _GRN, 11, "start")
+    return _m12("SCLERODERMA IN THE JAWS (DMR p675)", [("EROSIONS AT MUSCLE ATTACHMENTS", lambda x, y: j(x - 40, y), ["Bilateral, smooth, sharply defined"]), ("WIDE LIGAMENT SPACE", lambda x, y: t(x - 60, y - 10), ["The tooth is not mobile"])],
+        [("Middle aged women", _WHT), ("Leathery skin, small opening", _WHT), ("Xerostomia", _WHT)], [("Follow with periodic radiographs: the angle may fracture", _RED)], cap=36, art=170)
+
+
+def _svg_m31_oi():
+    def row(x, y):
+        a, b, c, d = x - 315, x - 105, x + 105, x + 315
+        r = _path(f"M{a - 62} {y} Q{a} {y - 50} {a + 62} {y} Q{a} {y + 44} {a - 62} {y} Z", "#1e293b", 2, "#93c5fd") + _oval(a, y - 3, 20, 20, "#78350f", "#1e293b", 1) + _oval(a, y - 3, 8, 8, "#0b1329", "none", 0)
+        r += _path(f"M{b - 14} {y - 60} Q{b - 44} {y} {b - 14} {y + 52} L{b + 8} {y + 52} Q{b - 20} {y} {b + 12} {y - 60} Z", "#cbd5e1", 1.8, "#94a3b8") + _path(f"M{b - 38} {y - 6} L{b - 26} {y + 4} L{b - 18} {y - 6} L{b - 4} {y + 3}", "#ef4444", 3)
+        r += _path(f"M{c - 66} {y + 44} Q{c - 66} {y - 56} {c} {y - 56} Q{c + 66} {y - 56} {c + 66} {y + 44} Z", "#cbd5e1", 1.8, "#64748b") + _path(f"M{c} {y - 54} L{c - 6} {y - 34} L{c + 5} {y - 18} L{c - 5} {y} L{c + 5} {y + 18} L{c} {y + 42}", "#0b1329", 2.5) + "".join(_pat(c + p, y + q, ((-7, -5), (6, -7), (8, 5), (-5, 7)), "#e2e8f0", "#0b1329", 1.5) for p, q in ((-3, -26), (4, -4), (-3, 20)))
+        r += _path(f"M{d - 32} {y - 8} Q{d - 40} {y - 50} {d} {y - 50} Q{d + 40} {y - 50} {d + 32} {y - 8} Q{d + 16} {y} {d + 9} {y + 6} L{d + 5} {y + 38} H{d - 5} L{d - 9} {y + 6} Q{d - 16} {y} {d - 32} {y - 8} Z", "#64748b", 1.5, "#d8a7a0")
+        for q, n, s in ((a, "BLUE SCLERA", "choroid shows through"), (b, "BOWED, BROKEN BONE", "heals, but poor bone"), (c, "WORMIAN BONES", "in the skull sutures"), (d, "GLOBULAR CROWN", "dirty pink, short root")):
+            r += _t(q, y + 72, n, _YEL, 12, weight="700") + _t(q, y + 88, s, _WHT, 11)
+        return r
+    return _m12("OSTEOGENESIS IMPERFECTA: BRITTLE BONE (TOM p833-834)", [("COLLAGEN FAILS TO MATURE", row, [])],
+        [("Vrolik: at birth", _WHT), ("Lobstein, tarda: later", _WHT), ("Deafness, lax joints", _WHT), ("Autosomal dominant", _YEL)],
+        [("Treat fractures; treat teeth as in dentinogenesis imperfecta", _GRN)], cap=24, art=180)
+
+
+def _svg_m31_pierre():
+    def p(x, y):
+        r = _path(f"M{x + 50} {y + 66} L{x + 48} {y + 30} Q{x + 66} {y - 10} {x + 48} {y - 44} Q{x + 10} {y - 78} {x - 34} {y - 50} Q{x - 48} {y - 34} {x - 46} {y - 16} L{x - 60} {y + 2} L{x - 48} {y + 6} L{x - 50} {y + 16} L{x - 38} {y + 22} L{x - 26} {y + 36} L{x} {y + 46} L{x + 6} {y + 66} Z", "#cbd5e1", 1.6, "#5b6b86")
+        r += _path(f"M{x - 42} {y + 8} H{x - 16} M{x + 2} {y + 8} H{x + 22}", "#f8fafc", 4) + _path(f"M{x - 18} {y + 24} Q{x + 4} {y + 2} {x + 26} {y + 20} Q{x + 30} {y + 40} {x + 12} {y + 38} Q{x - 4} {y + 28} {x - 18} {y + 24} Z", "#881337", 1.5, "#fb7185") + _path(f"M{x + 32} {y - 6} Q{x + 40} {y + 24} {x + 32} {y + 62}", "#60a5fa", 5, "none", "7,5")
+        for a, b, c, d, n, k in ((-26, 34, -84, 46, "1. small mandible", _YEL), (-9, 8, -84, -14, "3. cleft palate", _GRN)):
+            r += _line(x + a, y + b, x + c, y + d, k) + _t(x + c - 4, y + d + 4, n, k, 12, "end", "700")
+        return r + _line(x + 20, y + 26, x + 84, y + 20, _RED) + _t(x + 88, y + 24, "2. tongue falls back", _RED, 12, "start", "700") + _t(x + 88, y + 40, "airway narrowed", _WHT, 11, "start")
+    return _m12("PIERRE ROBIN SYNDROME (TOM p834; DMR p675-676)", [("ONE EVENT LEADS TO THE NEXT", p, [("Bird facies", _YEL)])],
+        [("Breathing trouble from birth", _RED), ("Heart and eye defects", _WHT), ("Mental retardation", _WHT)],
+        [("Breathing and feeding support first, then closure of the cleft and orthodontics", _GRN)], cap=30, art=165)
+
+
+def _svg_m31_marfan():
+    m = lambda x, y: _oval(x, y - 62, 8, 13, "#94a3b8", "#e2e8f0") + _path(f"M{x} {y - 48} V{y + 8} M{x - 78} {y - 30} H{x + 78} M{x} {y + 8} L{x - 16} {y + 74} M{x} {y + 8} L{x + 16} {y + 74}", "#94a3b8", 8) + _line(x - 82, y - 12, x + 82, y - 12, _YEL) + _t(x + 44, y + 4, "long limbs", _YEL, 11)
+    def tr(x, y):
+        a, b, c = x - 130, x, x + 130
+        r = "".join(f'<rect x="{a + p - 4}" y="{y - 58 + q}" width="8" height="{66 - q}" rx="4" fill="{_SKN}" stroke="#7c2d12"/>' for p, q in ((-18, 8), (-6, 0), (6, 2), (18, 12))) + f'<rect x="{a - 23}" y="{y + 2}" width="46" height="36" rx="8" fill="{_SKN}" stroke="#7c2d12"/>'
+        r += _oval(b, y - 8, 40, 40, "#f8fafc", "#64748b", 2) + _oval(b, y - 8, 20, 20, "#1e3a8a", "none", 0) + _oval(b + 7, y - 18, 12, 12, "#bfdbfe", "#e2e8f0", 1.5)
+        r += _path(f"M{c - 18} {y + 40} V{y - 14} Q{c - 18} {y - 48} {c + 6} {y - 48} Q{c + 30} {y - 48} {c + 30} {y - 14} V{y + 40}", "#dc2626", 14) + _oval(c - 18, y + 6, 20, 22, "#dc2626", "#fecaca", 2)
+        return r + _t(a, y + 62, "SPIDER FINGERS", _YEL, 11, weight="700") + _t(b, y + 62, "ECTOPIA LENTIS", _YEL, 11, weight="700") + _t(c, y + 62, "AORTIC ANEURYSM", _RED, 11, weight="700")
+    return _m12("MARFAN'S SYNDROME (TOM p834-836; DMR p676)", [("TALL AND THIN", m, []), ("FINGERS, LENS, AORTA", tr, [])],
+        [("High arched palate", _WHT), ("Bifid uvula", _WHT), ("Multiple odontogenic cysts", _WHT), ("Autosomal dominant", _YEL)],
+        [("Collagen is abnormally soluble. No specific treatment", _GRN)], cap=20, art=175)
+
+
+def _svg_m31_down():
+    def f(x, y):
+        r = _oval(x, y, 62, 58, "#c08457", "#e2e8f0", 1.5) + "".join(_path(f"M{x + k * 10} {y - 8} Q{x + k * 24} {y - 24} {x + k * 40} {y - 20} Q{x + k * 28} {y - 6} {x + k * 10} {y - 8} Z", "#1e293b", 1.5, "#f8fafc") + _oval(x + k * 25, y - 14, 4, 4, "#1e293b", "none", 0) for k in (-1, 1)) + _path(f"M{x - 8} {y + 8} Q{x} {y + 13} {x + 8} {y + 8}", "#1e293b", 1.8)
+        r += _oval(x, y + 28, 20, 8, "#4c0519", "#1e293b", 1) + _path(f"M{x - 14} {y + 28} Q{x - 16} {y + 54} {x} {y + 56} Q{x + 16} {y + 54} {x + 14} {y + 28} Z", "#881337", 1.5, "#fb7185") + _path(f"M{x} {y + 32} V{y + 50} M{x - 7} {y + 36} L{x} {y + 42} L{x + 7} {y + 36}", "#881337", 1.5)
+        for b, a, n, c in ((-16, 40, "slanting, epicanthal fold", _YEL), (8, 10, "flat nasal bridge", _WHT), (46, 14, "large fissured tongue", _RED)): r += _line(x + a, y + b, x + 78, y + b, c) + _t(x + 82, y + b + 4, n, c, 11, "start")
+        return r
+    ch = lambda x, y: "".join(f'<rect x="{x - 84 + 34 * i}" y="{y - 40}" width="16" height="26" rx="8" fill="{c}"/><rect x="{x - 84 + 34 * i}" y="{y - 16}" width="16" height="46" rx="8" fill="{c}"/>' for i, c in enumerate(("#60a5fa", "#60a5fa", "#ef4444"))) + _t(x + 28, y - 10, "three copies of 21", _RED, 12, "start", "700") + _t(x + 28, y + 10, "47 chromosomes", _YEL, 12, "start") + _t(x, y + 60, "95 percent of cases", _WHT, 12)
+    return _m12("DOWN'S SYNDROME (TOM p836; DMR p676-677)", [("FACE", lambda x, y: f(x - 70, y - 4), []), ("TRISOMY 21", lambda x, y: ch(x - 40, y), [])],
+        [("Small maxilla, microdontia", _WHT), ("Severe periodontal disease", _RED), ("Heart defects", _RED), ("High arched palate", _WHT)],
+        [("Other types: translocation (46 chromosomes) and mosaicism", _WHT)], cap=20, art=165)
+
+
+def _svg_m31_achondro():
+    m = lambda x, y: _oval(x, y - 40, 27, 25, "#94a3b8", "#e2e8f0") + f'<rect x="{x - 20}" y="{y - 16}" width="40" height="46" rx="12" fill="#475569" stroke="#cbd5e1"/>' + _path(f"M{x - 20} {y - 8} L{x - 40} {y + 12} M{x + 20} {y - 8} L{x + 40} {y + 12}", "#94a3b8", 11) + _path(f"M{x - 10} {y + 30} Q{x - 34} {y + 46} {x - 14} {y + 66} M{x + 10} {y + 30} Q{x + 34} {y + 46} {x + 14} {y + 66}", "#94a3b8", 11) + _t(x + 50, y - 44, "large vault, flat nose", _YEL, 11, "start") + _t(x + 54, y + 14, "short limbs", _WHT, 11, "start") + _t(x + 54, y + 52, "bowed legs", _WHT, 11, "start")
+    b = lambda x, y: _long31(x - 100, y - 6, "club") + _t(x - 100, y + 60, "short, clubbed", _YEL, 11) + _path(f"M{x - 10} {y + 26} Q{x - 24} {y - 60} {x + 60} {y - 60} Q{x + 146} {y - 60} {x + 130} {y + 26} L{x + 90} {y + 36} L{x + 72} {y + 26} M{x - 10} {y + 26} L{x + 30} {y + 36} L{x + 48} {y + 26}", "#cbd5e1", 5) + _arr(x + 24, y + 12, x + 46, y + 18, _RED) + _arr(x + 96, y + 12, x + 74, y + 18, _RED) + _t(x + 60, y + 60, "narrow foramen magnum", _RED, 11)
+    return _m12("ACHONDROPLASIA (TOM p836-838; DMR p678)", [("SHORT STATURE", lambda x, y: m(x - 50, y), []), ("LONG BONE AND SKULL BASE", b, [])],
+        [("Endochondral bone fails", _WHT), ("Lordosis, stubby fingers", _WHT), ("Missing teeth", _WHT), ("Autosomal dominant", _YEL)],
+        [("Retruded maxilla makes the mandible look prognathic", _RED), ("No specific treatment", _GRN)], cap=20, art=165)
+
+
+def _svg_m31_fluorosis():
+    sp = lambda x, y: _spine31(x - 60, y, False, True) + _line(x - 90, y - 30, x - 120, y - 30, _YEL) + _t(x - 124, y - 34, "calcified", _YEL, 11, "end") + _t(x - 124, y - 20, "ligament", _YEL, 11, "end") + _long31(x + 70, y, "splay") + _path(f"M{x + 57} {y - 8} L{x + 44} {y - 14} L{x + 57} {y + 2} M{x + 83} {y + 6} L{x + 97} {y + 2} L{x + 83} {y + 16}", "#f8fafc", 3, "#f8fafc") + _t(x + 104, y + 4, "osteophytes", _YEL, 11, "start")
+    ac = lambda x, y: _step28(x, y + 4, [("Remove fluoride; support vital signs", "#ef4444"), ("Emetic only if a gag reflex is present", "#f59e0b"), ("Glucose: lowers potassium", "#60a5fa"), ("Calcium gluconate; sodium bicarbonate", "#34d399")], 290)
+    return _m12("FLUORIDE TOXICITY (TOM p838; DMR p678)", [("CHRONIC: DENSE, STIFF SKELETON", sp, ["Joint pain, stiff gait, crippling"]), ("ACUTE: WHAT TO DO", ac, [("Vomiting, weak pulse, acidosis, coma", _RED)])],
+        [("Bone density increased", _WHT), ("Thick limb bones", _WHT), ("Tendons calcified", _WHT)], [("Ringer lactate is the alternative to bicarbonate", _GRN)], cap=40, art=165)
+
+
+def _svg_m31_gch():
+    def sec(x, y):
+        r = ""
+        for k, n, s, c in ((-1, "VAN BUCHEM", "fills inward: endosteal", _YEL), (1, "CAFFEY", "added outside: subperiosteal", _GRN)):
+            cx = x + 95 * k
+            r += (_oval(cx, y - 8, 58, 58, "#f8fafc", "#94a3b8", 1) if k > 0 else "") + _oval(cx, y - 8, 44, 44, "#94a3b8", "#e2e8f0") + _oval(cx, y - 8, 28, 28, "#f8fafc" if k < 0 else "#7f1d1d", "none", 0) + _oval(cx, y - 8, 9 if k < 0 else 28, 9 if k < 0 else 28, "#7f1d1d", "none", 0) + _t(cx, y + 66, n, c, 12, weight="700") + _t(cx, y + 82, s, _WHT, 11)
+        return r
+    fc = lambda x, y: _path(f"M{x - 46} {y - 20} Q{x - 44} {y - 64} {x} {y - 64} Q{x + 44} {y - 64} {x + 46} {y - 20} L{x + 66} {y + 34} Q{x + 50} {y + 62} {x} {y + 64} Q{x - 50} {y + 62} {x - 66} {y + 34} Z", "#cbd5e1", 1.6, "#5b6b86") + "".join(_oval(x + k * 20, y - 16, 8, 5, "#f8fafc", "#1e293b", 1) + _oval(x + k * 20, y - 16, 2.5, 2.5, "#1e293b", "none", 0) for k in (-1, 1)) + _oval(x, y - 6, 12, 14, "#7487a5", "#1e293b", 1) + _path(f"M{x - 16} {y + 36} Q{x} {y + 42} {x + 18} {y + 30}", "#1e293b", 2.4) + _line(x + 64, y + 34, x + 88, y + 34, _YEL) + _t(x + 92, y + 38, "wide angles", _YEL, 11, "start") + _line(x + 12, y - 6, x + 88, y - 6, _YEL) + _t(x + 92, y - 2, "wide nasal bridge", _YEL, 11, "start")
+    return _m12("GENERALIZED CORTICAL HYPEROSTOSIS (TOM p838-839; DMR p678)", [("SWOLLEN FACE", lambda x, y: fc(x - 60, y), []), ("WHERE THE NEW BONE GOES", sec, [])],
+        [("Autosomal recessive", _YEL), ("Foramina close: palsy, deafness", _RED), ("Alveolar overgrowth", _WHT)], [("Normal dense bone without remodeling. No treatment; may live a normal life", _GRN)], cap=20, art=175)
+
+
+def _svg_m31_osteolysis():
+    def three(x, y):
+        r = ""
+        for i, (n, c) in enumerate((("NORMAL", _GRN), ("DISSOLVING", _YEL), ("NEARLY GONE", _RED))):
+            cx = x - 270 + 270 * i
+            r += _jaw16(cx, y, 1.0)
+            if i: r += _rag(cx - 30, y + 24, 48 if i == 1 else 74, 32 if i == 1 else 42, _PANEL, _PANEL) + (_rag(cx + 44, y + 18, 36, 38, _PANEL, _PANEL) if i == 2 else "")
+            r += _teeth16(cx, y - 6, (-68, -46, -22, 2, 24), 0.75) + _t(cx, y + 72, n, c, 12, weight="700")
+            if i < 2: r += _arr(cx + 100, y, cx + 150, y)
+        return r
+    return _m12("MASSIVE OSTEOLYSIS: VANISHING BONE (TOM p839; DMR p679-680)", [("THE MANDIBLE DISAPPEARS, TEETH FLOAT", three, [("Fibrovascular tissue replaces bone; margins indistinct; no ulcer", _WHT)])],
+        [("Gorham syndrome", _WHT), ("Clavicle, scapula, humerus, ribs", _WHT), ("Fracture after minor trauma", _RED)],
+        [("Resection with autogenous graft; moderate dose radiation; zoledronic acid", _GRN)], cap=40, art=165)
+
+
+REGISTRY.update({
+    "om_m31_fol_classification": _svg_m31_fol, "om_m31_fd_overview": _svg_m31_fd_types, "om_m31_fd_clinical": _svg_m31_fd_clinical, "om_m31_fd_radiographic": _svg_m31_fd_radiographic, "om_m31_fd_differential": _svg_m31_fd_diff,
+    "om_m31_juvenile_ossifying_fibroma": _svg_m31_jof, "om_m31_cherubism": _svg_m31_cherubism, "om_m31_cgcg": _svg_m31_cgcg, "om_m31_paget_clinical": _svg_m31_paget_clinical, "om_m31_paget_radiographic": _svg_m31_paget_radiographic,
+    "om_m31_florid_osseous_dysplasia": _svg_m31_florid, "om_m31_cemento_ossifying_fibroma": _svg_m31_cof, "om_m31_peripheral_ossifying_fibroma": _svg_m31_pof, "om_m31_osteoporosis": _svg_m31_osteoporosis, "om_m31_infantile_cortical_hyperostosis": _svg_m31_ich,
+    "om_m31_osteopetrosis": _svg_m31_osteopetrosis, "om_m31_osteogenesis_imperfecta": _svg_m31_oi, "om_m31_leontiasis_ossea": _svg_m31_leontiasis, "om_m31_scleroderma": _svg_m31_scleroderma, "om_m31_pierre_robin": _svg_m31_pierre,
+    "om_m31_marfan": _svg_m31_marfan, "om_m31_down_syndrome": _svg_m31_down, "om_m31_achondroplasia": _svg_m31_achondro, "om_m31_skeletal_fluorosis": _svg_m31_fluorosis, "om_m31_generalized_cortical_hyperostosis": _svg_m31_gch, "om_m31_massive_osteolysis": _svg_m31_osteolysis,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m31_fol_classification": {"title": "Brick Wall Turned to Felt", "analogy": "Someone removes the bricks and stuffs the gap with felt that has a few pebbles in it. The name depends on which room the felt came from."},
+    "om_m31_fd_overview": {"title": "Ink in the Dough", "analogy": "Drop ink in early and the whole loaf is stained. Drop it in late and only one slice is."},
+    "om_m31_fd_clinical": {"title": "Slow Balloon Behind the Cheek", "analogy": "The cheek fills out month by month without pain, and nobody notices until an old photograph is compared."},
+    "om_m31_fd_radiographic": {"title": "Fog, Not a Fence", "analogy": "Fibrous dysplasia is fog: you cannot say where it ends. A tumor has a fence."},
+    "om_m31_fd_differential": {"title": "Loaf or Ball", "analogy": "Feel the swelling. A long loaf is fibrous dysplasia; a ball is an ossifying fibroma."},
+    "om_m31_juvenile_ossifying_fibroma": {"title": "Younger Brother With a Temper", "analogy": "Same family as the ossifying fibroma, but younger, faster and rougher with the neighbors."},
+    "om_m31_cherubism": {"title": "Painted Angel", "analogy": "Round cheeks and eyes looking up, like the angels in old paintings. The child grows out of the picture."},
+    "om_m31_cgcg": {"title": "Repair Crew That Never Leaves", "analogy": "Workers arrive to clear a small damage and keep on digging, right across the middle of the road."},
+    "om_m31_paget_clinical": {"title": "Builder Without a Plan", "analogy": "He tears down walls in a rush and rebuilds in a rush. The house is bigger, crooked and weak."},
+    "om_m31_paget_radiographic": {"title": "Ruled Page, Sand, Cotton", "analogy": "First thin ruled lines, then sand scattered over them, then lumps of cotton wool."},
+    "om_m31_florid_osseous_dysplasia": {"title": "Stones Set in Rubber Rings", "analogy": "Many stones, each in its own dark ring, all sitting above the pipe line."},
+    "om_m31_cemento_ossifying_fibroma": {"title": "Ball Inside a Pillow", "analogy": "It pushes the cover out evenly on every side but does not tear it."},
+    "om_m31_peripheral_ossifying_fibroma": {"title": "Corn Under a Tight Shoe", "analogy": "Constant rubbing builds a lump, and with time gritty bits form inside it."},
+    "om_m31_osteoporosis": {"title": "Withdrawals Without Deposits", "analogy": "Bone is a bank account. After forty the withdrawals go on and the deposits shrink."},
+    "om_m31_infantile_cortical_hyperostosis": {"title": "Extra Coats of Paint", "analogy": "The wall inside is fine. Someone keeps adding coats of paint on the outside."},
+    "om_m31_osteopetrosis": {"title": "Chalk Stick", "analogy": "Solid all through, yet it snaps when dropped. And there is no room left inside for the blood factory."},
+    "om_m31_osteogenesis_imperfecta": {"title": "Concrete Without Steel Rods", "analogy": "Collagen is the steel in the concrete. Without good rods the pillar bends and cracks."},
+    "om_m31_leontiasis_ossea": {"title": "Lion Mask of Bone", "analogy": "Different diseases can carve the same mask. The mask is the sign, not the cause."},
+    "om_m31_scleroderma": {"title": "Shrunken Leather Glove", "analogy": "The skin tightens like wet leather that dried, and where the muscles pull on the jaw, the bone wears away."},
+    "om_m31_pierre_robin": {"title": "Drawer Too Short", "analogy": "The drawer is too short for the tongue, so the tongue slides back and also keeps the lid from closing."},
+    "om_m31_marfan": {"title": "Stretched Elastic", "analogy": "The elastic that holds joints, lens and aorta is too loose, so all three slip or bulge."},
+    "om_m31_down_syndrome": {"title": "One Extra Page in the Manual", "analogy": "One extra copy of a chapter changes the reading of the whole book."},
+    "om_m31_achondroplasia": {"title": "Short Scaffold, Full Roof", "analogy": "The parts built on a cartilage scaffold stay short, while the roof of the skull grows to full size."},
+    "om_m31_skeletal_fluorosis": {"title": "Rust in the Hinges", "analogy": "Deposits build up on every hinge until the door no longer moves."},
+    "om_m31_generalized_cortical_hyperostosis": {"title": "Pipe Clogged From Inside", "analogy": "The outer size changes little, but the hole gets smaller and the nerves passing through are squeezed."},
+    "om_m31_massive_osteolysis": {"title": "Sandcastle at High Tide", "analogy": "Each wave takes a little more, and soon only the flags are left standing: the floating teeth."},
+})
+
+FLASHCARDS.update(_cards25(_chapters_of("om_bone_diseases")))

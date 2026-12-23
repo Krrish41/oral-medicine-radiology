@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28).
 """
 
 CHAPTERS = [
@@ -844,6 +844,34 @@ CHAPTERS = [
 | **Aspergillosis** | A. fumigatus 90 percent | Fungus ball, antrolith, black ring (TOM p761) |
 | **Leishmaniasis** | Sandfly; kala azar | Amphotericin B (TOM p762) |
 | **Trichinosis** | Undercooked pork | Trismus, eosinophilia; no specific drug (TOM p762) |"""
+            },
+            {
+                "title": "36. Oral Medicine Chapter 31: Diseases of Bone Manifested in Jaw",
+                "content": """| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Fibro-osseous lesions** | Medullary or periodontal origin | Waldron: dysplasia, reactive, neoplasm (TOM p811; DMR p652) |
+| **Fibrous dysplasia** | GNAS I; Lichtenstein 1938 | Ground glass, fading margin (TOM p812-815) |
+| **McCune-Albright** | Bones, skin, glands | Precocious puberty by 5 years (TOM p812; DMR p653) |
+| **Obisesan** | Orange peel, whorled, sclerotic, cyst-like, pagetoid, chalky | CT 34 to 513 HU (TOM p815; DMR p656) |
+| **Juvenile ossifying fibroma** | Under 15; mean 8.5 years | Complete local excision (TOM p816-817) |
+| **Cherubism** | Jones 1933; autosomal dominant | Both angles, teeth in air; regresses (TOM p817-818) |
+| **Giant cell granuloma** | 60 percent under 20; crosses midline | Recurs 12 or 37 percent by size (TOM p820) |
+| **Paget's disease** | Over 40; alkaline phosphatase raised | Cotton wool, Lincoln's sign (TOM p821-823) |
+| **Florid osseous dysplasia** | Four quadrants, above the canal | Women, 42 years; oral hygiene (TOM p823-824) |
+| **Cemento-ossifying fibroma** | Women, 3rd to 4th decade | Capsule line, concentric growth (TOM p824-827) |
+| **Osteoporosis** | Wrist, spine, hip fractures | Thin inferior cortex; calcium 1000 mg/day (TOM p829-830) |
+| **Caffey's disease** | Onset 9 weeks; mandible, clavicle | Laminated cortex; no treatment (TOM p830-831) |
+| **Osteopetrosis** | Osteoclast failure; marble bone | Marrow transplant; avoid extraction (TOM p831-833) |
+| **Osteogenesis imperfecta** | Blue sclera, fractures, deafness | Wormian bones (TOM p833-834) |
+| **Leontiasis ossea** | Leonine face | W-shaped mandible (DMR p674) |
+| **Scleroderma** | Ligament space doubled, lamina dura normal | Eroded angles may fracture (DMR p675) |
+| **Pierre Robin** | Micrognathia, glossoptosis, cleft palate | Airway first (TOM p834) |
+| **Marfan's** | Spider fingers, ectopia lentis, aorta | High palate, bifid uvula (TOM p835-836) |
+| **Down's** | Trisomy 21; 47 chromosomes in 95 percent | Macroglossia, periodontal disease (TOM p836) |
+| **Achondroplasia** | Endochondral failure | Narrow foramen magnum (TOM p836-837) |
+| **Fluorosis** | Dense bone, calcified ligaments | Calcium gluconate if acute (TOM p838) |
+| **Van Buchem disease** | Endosteal bone, recessive | Foramina close (TOM p838-839) |
+| **Massive osteolysis** | Gorham; vanishing bone | Resection and graft, radiation (TOM p839) |"""
             }
         ]
     }

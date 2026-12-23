@@ -71,12 +71,13 @@ from content.om_soft_tissue_calcifications import CHAPTERS as c_om26
 from content.om_bacterial_infections import CHAPTERS as c_om27
 from content.om_viral_infections import CHAPTERS as c_om28
 from content.om_fungal_infections import CHAPTERS as c_om29
+from content.om_bone_diseases import CHAPTERS as c_om31
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_om08 + c_om09 + c_om10 + c_om11 + c_om12 + c_om13 + c_om14 + c_om15 + c_om16 + c_om17 + c_om18 + c_om19 + c_om20 + c_om21 + c_om22 + c_om23 + c_om24 + c_om25 + c_om26 + c_om27 + c_om28 + c_om29 + c_rad01 + c_rad02 + c_rad03 + c_rad04 + c_rad05 + c_rad06 + c_rad07 + c_rad08 + c_rad09 + c_rad10 + c_rad11 + c_rad12 + c_rad13 + c_cheat
+ALL_CHAPTERS = c1 + c_om08 + c_om09 + c_om10 + c_om11 + c_om12 + c_om13 + c_om14 + c_om15 + c_om16 + c_om17 + c_om18 + c_om19 + c_om20 + c_om21 + c_om22 + c_om23 + c_om24 + c_om25 + c_om26 + c_om27 + c_om28 + c_om29 + c_om31 + c_rad01 + c_rad02 + c_rad03 + c_rad04 + c_rad05 + c_rad06 + c_rad07 + c_rad08 + c_rad09 + c_rad10 + c_rad11 + c_rad12 + c_rad13 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []
