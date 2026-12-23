@@ -823,133 +823,141 @@
 818. [Oral Causes of Halitosis](#om_m49_oral_causes) - *Oral Medicine: Miscellaneous*
 819. [Systemic Causes of Halitosis](#om_m49_systemic_causes) - *Oral Medicine: Miscellaneous*
 820. [Investigation and Treatment of Halitosis](#om_m49_investigation_treatment) - *Oral Medicine: Miscellaneous*
-821. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-822. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-823. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-824. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-825. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-826. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-827. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-828. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-829. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-830. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-831. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-832. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-833. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-834. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-835. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-836. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-837. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-838. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-839. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-840. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-841. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-842. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-843. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-844. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-845. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-846. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-847. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-848. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-849. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-850. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-851. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-852. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-853. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-854. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-855. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-856. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-857. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-858. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-859. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-860. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-861. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-862. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-863. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-864. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-865. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-866. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-867. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-868. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-869. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
-870. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
-871. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
-872. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
-873. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
-874. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
-875. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
-876. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
-877. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
-878. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
-879. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
-880. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
-881. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
-882. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
-883. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
-884. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
-885. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
-886. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
-887. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
-888. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
-889. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
-890. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
-891. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
-892. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
-893. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
-894. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
-895. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
-896. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
-897. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
-898. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
-899. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
-900. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
-901. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
-902. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
-903. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
-904. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
-905. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
-906. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
-907. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
-908. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
-909. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
-910. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
-911. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
-912. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
-913. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
-914. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
-915. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
-916. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
-917. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
-918. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
-919. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
-920. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
-921. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
-922. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
-923. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
-924. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
-925. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
-926. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
-927. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
-928. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
-929. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
-930. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
-931. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
-932. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
-933. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
-934. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
-935. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
-936. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
-937. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
-938. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
-939. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
-940. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
-941. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
-942. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
-943. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
-944. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
-945. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
-946. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
-947. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+821. [Old Names and New Names: the Whole List](#om_m50_overview) - *Oral Medicine: Miscellaneous*
+822. [Bowen's Disease and Leontiasis Ossea](#om_m50_bowen_leontiasis) - *Oral Medicine: Miscellaneous*
+823. [Primordial Cyst and Globulomaxillary Cyst](#om_m50_primordial_globulomaxillary) - *Oral Medicine: Miscellaneous*
+824. [Median Mandibular and Median Palatine Cysts](#om_m50_median_cysts) - *Oral Medicine: Miscellaneous*
+825. [Adenomatoid Odontogenic Tumor (Cyst)](#om_m50_aot) - *Oral Medicine: Miscellaneous*
+826. [Cementoma, True Cementoma and Gigantiform Cementoma](#om_m50_cementomas) - *Oral Medicine: Miscellaneous*
+827. [Reparative Giant Cell Granuloma and Aneurysmal Bone Cyst](#om_m50_giant_cell) - *Oral Medicine: Miscellaneous*
+828. [Granular Cell Tumor, Eagle Syndrome, Langerhans Disease, Idiopathic Cavity and Schwannoma](#om_m50_other_terms) - *Oral Medicine: Miscellaneous*
+829. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+830. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+831. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+832. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+833. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+834. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+835. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+836. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+837. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+838. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+839. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+840. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+841. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+842. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+843. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+844. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+845. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+846. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+847. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+848. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+849. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+850. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+851. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+852. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+853. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+854. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+855. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+856. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+857. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+858. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+859. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+860. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+861. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+862. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+863. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+864. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+865. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+866. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+867. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+868. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+869. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+870. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+871. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+872. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+873. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+874. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+875. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+876. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+877. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
+878. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
+879. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
+880. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
+881. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
+882. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
+883. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
+884. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
+885. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
+886. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
+887. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
+888. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
+889. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
+890. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
+891. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
+892. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
+893. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
+894. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
+895. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
+896. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
+897. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
+898. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
+899. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
+900. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
+901. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
+902. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
+903. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
+904. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
+905. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
+906. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
+907. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
+908. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
+909. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
+910. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
+911. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
+912. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
+913. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
+914. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
+915. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
+916. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
+917. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
+918. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
+919. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
+920. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
+921. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
+922. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
+923. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
+924. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
+925. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
+926. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
+927. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
+928. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
+929. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
+930. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
+931. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
+932. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
+933. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
+934. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
+935. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
+936. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
+937. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
+938. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
+939. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
+940. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
+941. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
+942. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
+943. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
+944. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
+945. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
+946. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
+947. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
+948. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
+949. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
+950. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
+951. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
+952. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
+953. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
+954. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
+955. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -108637,6 +108645,971 @@ No single instrument or chemical test shows halitosis; machine results are **con
 
 ---
 
+<a id='om_m50_overview'></a>
+## Old Names and New Names: the Whole List
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Names change when they are inaccurate or misleading (TOM p1031).
+- Primordial cyst is now odontogenic keratocyst (TOM p1032-1033).
+- Globulomaxillary and median mandibular cysts are no longer entities (TOM p1032-1034).
+- Histiocytosis X is Langerhans cell histiocytosis (TOM p1038).
+- Neurilemmoma is schwannoma; granular cell myoblastoma is granular cell tumor (TOM p1038).
+
+> [!TIP]
+> **Clinical Pearl:** Give the new name first and the old name in brackets (advice added; reason for one name TOM p1031).
+
+> [!NOTE]
+> **Layman's Intuition — Renamed Streets:**
+> Old people use the old name, the map shows the new one; the examiner may ask for either.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss the controversial diseases and terminologies in oral medicine.
+* **Short Notes (5 Marks each):** (a) Need for changing disease names; (b) Discarded developmental cysts; (c) Discarded names of tumors; (d) Cysts that are not true cysts.
+* **Brief Answers (2 Marks each):** (1) New name of primordial cyst; (2) New name of neurilemmoma; (3) New name of traumatic bone cyst; (4) New name of true cementoma; (5) New name of histiocytosis X.
+
+### Say It Word for Word
+* **Why names are changed:** "In dentistry, there are many terminologies for diseases which were used earlier are now discarded or had given new names because they were inaccurate or misleading." *(TOM p1031)*
+
+
+#### 2. The Whole List
+
+### Old Name, New Name, Reason *(TOM p1031-1038)*
+
+| Old name | Now | Why |
+| :--- | :--- | :--- |
+| **Bowen's disease** | **Carcinoma in situ** | Same histology *(p1031-1032)* |
+| **Leontiasis ossea** | Name the bone disease | A sign, not a disease *(p1032)* |
+| **Primordial cyst** | **Odontogenic keratocyst** | Same lesion *(p1033)* |
+| **Globulomaxillary cyst** | Radicular, lateral periodontal or keratocyst | No epithelium trapped *(p1034)* |
+| **Median mandibular cyst** | Lateral periodontal or keratocyst | No fusion of epithelium *(p1034)* |
+| **Median palatine cyst** | Posterior extension of the **nasopalatine cyst** | *(p1035)* |
+| **Adenomatoid odontogenic tumor** | Adenomatoid odontogenic **cyst** (book's view) | Grows from a cyst lining *(p1036)* |
+| **Cementoma** | **Periapical cemento-osseous dysplasia** | Disorganized product *(p1036)* |
+| **True cementoma** | **Cementoblastoma** | Neoplasm of cementoblasts *(p1036)* |
+| **Gigantiform cementoma** | **Ossifying fibroma** | Mature ossification *(p1036)* |
+| **Reparative giant cell granuloma** | **Central giant cell tumor** | Destructive, not a granuloma *(p1037)* |
+| **Aneurysmal bone cyst** | Central giant cell tumor (book's view) | No aneurysm, no lining *(p1037-1038)* |
+| **Granular cell myoblastoma** | **Granular cell tumor** | Neural, not muscle *(p1038)* |
+| **Eagle syndrome** | Part of **DISH** (book's view) | Ossification, not calcification *(p1038)* |
+| **Hand-Schuller-Christian, Letterer-Siwe, eosinophilic granuloma, histiocytosis X** | **Langerhans cell histiocytosis** | Cell identified *(p1038)* |
+| **Traumatic bone cyst** | **Idiopathic bone cavity** | No epithelium, often no trauma *(p1038)* |
+| **Neurilemmoma** | **Schwannoma** | Only Schwann cells grow *(p1038)* |
+
+
+#### 3. Why It Matters
+
+### The Book's Reason *(TOM p1031)*
+One accurate, descriptive term should replace many names that hide the true nature of the disease. Old names are still used in many parts of the world, so know both.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Extra:** adenomatoid odontogenic **tumor**, aneurysmal bone cyst and Eagle syndrome are still the usual names in current classifications. Say "this book prefers" when you use the new ones.
+
+**Must-draw:** Two-column list of old and new names joined by arrows, in three groups: cysts, tumors, others. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Cyst by Name, Not a Cyst (TOM p1037-1038)
+
+| Point | Aneurysmal bone cyst | Traumatic bone cyst |
+| --- | --- | --- |
+| Lining | None | None |
+| Content | Blood spaces | Empty |
+
+
+##### Developmental Theory versus Present View (TOM p1032-1035)
+
+| Point | Old theory | Present view |
+| --- | --- | --- |
+| Globulomaxillary | Trapped epithelium | Odontogenic |
+| Median mandibular | Trapped epithelium | Odontogenic |
+| Median palatine | Separate cyst | Nasopalatine cyst |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two-column list of old and new names joined by arrows, in three groups: cysts, tumors, others.
+
+
+### High-Yield Viva Voce Pearls
+- New name of primordial cyst? (Answer: Odontogenic keratocyst [TOM p1033].)
+- New name of traumatic bone cyst? (Answer: Idiopathic bone cavity [TOM p1038].)
+- New name of neurilemmoma? (Answer: Schwannoma [TOM p1038].)
+- New name of histiocytosis X? (Answer: Langerhans cell histiocytosis [TOM p1038].)
+- New name of true cementoma? (Answer: Cementoblastoma [TOM p1036].)
+- New name of cementoma? (Answer: Periapical cemento-osseous dysplasia [TOM p1036].)
+- New name of gigantiform cementoma in this book? (Answer: Ossifying fibroma [TOM p1036].)
+- New name of granular cell myoblastoma? (Answer: Granular cell tumor [TOM p1038].)
+- Bowen's disease is the same as what? (Answer: Carcinoma in situ [TOM p1031].)
+- New view of the median palatine cyst? (Answer: Posterior extension of the nasopalatine cyst [TOM p1035].)
+- Name preferred for reparative giant cell granuloma? (Answer: Central giant cell tumor [TOM p1037].)
+- Eagle syndrome is placed under which syndrome? (Answer: DISH [TOM p1038].)
+- Two reasons for renaming diseases? (Answer: Old names are inaccurate or misleading [TOM p1031].)
+
+
+---
+
+<a id='om_m50_bowen_leontiasis'></a>
+## Bowen's Disease and Leontiasis Ossea
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Bowen: intraepidermoid carcinoma; may invade over years (TOM p1031).
+- Causes: sun and arsenic (TOM p1031).
+- Scale removed: granular surface, no bleeding (TOM p1031).
+- Leontiasis ossea: a sign of fibrous dysplasia or Paget's disease (TOM p1032).
+- Mandible looks like the letter W (TOM p1032).
+
+> [!TIP]
+> **Clinical Pearl:** Red patch in an older man that will not heal: biopsy it (erythroplakia form TOM p1031; advice added).
+
+> [!NOTE]
+> **Layman's Intuition — Thief Behind the Fence:**
+> The cancer cells are all inside, but the fence, the basement membrane, still holds.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Bowen's disease; (b) Leontiasis ossea; (c) Radiographic features of leontiasis ossea.
+* **Long Essay (15 Marks):** Describe leontiasis ossea: causes, types, clinical and radiographic features.
+* **Brief Answers (2 Marks each):** (1) Etiology of Bowen's disease; (2) Oral forms of Bowen's disease; (3) W appearance; (4) Three types of leontiasis ossea; (5) Cause of blindness.
+
+### Say It Word for Word
+* **Bowen's disease:** "Actually it is localized 'intraepidermoid carcinoma' that may progress to invasive carcinoma over many years, which is characterized by progressive scaly or crusted plaque-like lesion." *(TOM p1031)*
+* **Leontiasis ossea:** "Leontiasis Ossea, also known as leontiasis or lion face, is a rare medical condition, characterized by an overgrowth of the facial and cranial bones." *(TOM p1032)*
+
+
+#### 2. Bowen's Disease
+
+### Features *(TOM p1031-1032)*
+Bowen, **1912**: two cases of precancerous skin lesion, chronic atypical epithelial proliferation. Named by **Darier, 1914** (Bowen's precancerous dermatosis).
+
+| Point | Details |
+| :--- | :--- |
+| **Cause** | **Sun; arsenic** by mouth |
+| **Who** | Older, more in males |
+| **Where** | Genital mucosa; **oral: erythroplakia, leukoplakia**, red lesion; skin |
+| **Look** | Slowly enlarging red patch; scaly, then white or yellowish |
+| **Sign** | **Scale off: granular, no bleeding** |
+| **Histology** | Disorganized growth, large **hyperchromatic** nuclei, multinucleated cells |
+
+**Discarded:** same picture as **carcinoma in situ**.
+
+
+#### 3. Leontiasis Ossea
+
+### Causes and Types *(TOM p1032)*
+* Leonine look first described in **leprosy**; **Virchow** added "ossea".
+* **Fibrous dysplasia, Paget's disease** (most); hyperparathyroidism, renal osteodystrophy; metaphyseal, diaphyseal dysplasia; periostitis; osteitis fibrosa.
+
+| Type | Course |
+| :--- | :--- |
+| **Early childhood** | Fast; **stops** when growth ends, does not regress |
+| **Young adult** | Goes on after growth; may be gross |
+| **Adult** | Slow and relentless |
+
+### Clinical *(TOM p1032)*
+Bilateral enlargement: maxilla, mandible, malar, then frontal, ethmoid, sphenoid, temporal. **Orbit narrow: proptosis, blindness** (optic nerve). Nasal passage narrow: hard to breathe.
+
+### Radiographic *(TOM p1032)*
+* Thick, dense bone, often symmetrical; marrow spaces narrow.
+* **Mandible: letter W**: lower border drops below premolars and molars, incisor part unchanged.
+* **Cumulus cloud** surface.
+* Frontal bone over the orbits; thick nasal bone, septum may or may not be involved; skull base granular or dense and structureless.
+* A large mass may project from the mandible on one side and the opposite paranasal region.
+* Some patients have one-sided or partial deformity, or thick bones **without** a leonine face.
+
+**Discarded:** it takes much imagination to see the lion.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Two leonine faces:** leprosy is soft tissue, leontiasis ossea is bone *(names TOM p1032; contrast added)*.
+
+**Must-draw:** Epithelium full of dark nuclei above an intact basement membrane; mandible from the front with lower border like a W. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Leonine Face in Leprosy and in Bone Disease (TOM p1032)
+
+| Point | Leprosy | Leontiasis ossea |
+| --- | --- | --- |
+| Tissue | Skin nodules (extra) | Bone |
+| Radiograph | No thick bone (extra) | Thick dense bone |
+
+
+##### Bowen's Disease versus Psoriasis (TOM p1031)
+
+| Point | Bowen's disease | Psoriasis |
+| --- | --- | --- |
+| Scale removed | No bleeding | Pinpoint bleeding (extra) |
+| Risk | Invasive carcinoma | None (extra) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Epithelium full of dark nuclei above an intact basement membrane; mandible from the front with lower border like a W.
+
+
+### High-Yield Viva Voce Pearls
+- What is Bowen's disease? (Answer: Localized intraepidermoid carcinoma [TOM p1031].)
+- Two causes of Bowen's disease? (Answer: Sun exposure and arsenic [TOM p1031].)
+- Who gave the name Bowen's disease? (Answer: Darier, 1914 [TOM p1031].)
+- Oral forms of Bowen's disease? (Answer: Erythroplakia, leukoplakia or a red lesion [TOM p1031].)
+- What is seen when the scale is removed? (Answer: A granular surface without bleeding [TOM p1031].)
+- Nuclei in Bowen's disease? (Answer: Large and hyperchromatic [TOM p1031].)
+- Is leontiasis ossea a disease? (Answer: No, it is a sign of other diseases [TOM p1032].)
+- Two main causes of leontiasis ossea? (Answer: Fibrous dysplasia and Paget's disease [TOM p1032].)
+- Who added the word ossea? (Answer: Virchow [TOM p1032].)
+- Which type stops with growth? (Answer: Early childhood type [TOM p1032].)
+- Shape of the mandible on a radiograph? (Answer: Letter W [TOM p1032].)
+- Surface appearance of the bony projection? (Answer: Cumulus cloud [TOM p1032].)
+- Why may the patient go blind? (Answer: Compression of the optic nerve or eyeball [TOM p1032].)
+
+
+---
+
+<a id='om_m50_primordial_globulomaxillary'></a>
+## Primordial Cyst and Globulomaxillary Cyst
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Primordial cyst takes the place of a tooth (TOM p1032).
+- Third molar area and ramus; 10 to 30 years (TOM p1032).
+- Globulomaxillary: pear-shaped, between lateral incisor and canine (TOM p1033).
+- Adjacent teeth are usually vital, roots diverge (TOM p1033).
+- Today: keratocyst, radicular or lateral periodontal cyst (TOM p1033-1034).
+
+> [!TIP]
+> **Clinical Pearl:** Pear between lateral and canine: test the lateral incisor first (nonvital means radicular cyst, TOM p1034).
+
+> [!NOTE]
+> **Layman's Intuition — Empty Chair and Uninvited Guest:**
+> Primordial cyst sits in the missing tooth's chair; the globulomaxillary cyst pushes in between two neighbors.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the globulomaxillary cyst: theories, clinical and radiographic features, differential diagnosis and present status.
+* **Short Notes (5 Marks each):** (a) Primordial cyst; (b) Globulomaxillary cyst; (c) Controversy on fissural cysts.
+* **Brief Answers (2 Marks each):** (1) Origin of primordial cyst; (2) Aspirate of primordial cyst; (3) Premaxilla-maxillary cyst; (4) Shape of globulomaxillary cyst; (5) Why the term was discarded.
+
+### Say It Word for Word
+* **Primordial cyst:** "It originates when cystic changes take place in the stellate reticulum of the tooth germ before any calcified enamel or dentin has been formed." *(TOM p1032)*
+* **Globulomaxillary cyst (old view):** "It was considered to be an inclusion or developmental cyst that arises from entrapped non-odontogenic epithelium in globulomaxillary suture which occurs at the junction of globular portion of the medial nasal process and maxillary process." *(TOM p1033)*
+
+
+#### 2. Primordial Cyst
+
+### Features *(TOM p1032-1033)*
+
+| Point | Details |
+| :--- | :--- |
+| **Origin** | **Stellate reticulum** before hard tissue; supernumerary tooth germ; dental lamina |
+| **Frequency** | 5 to 6 percent of odontogenic cysts |
+| **Who** | **10 to 30 years**, may persist later; sexes equal |
+| **Where** | **Ramus and third molar** area; retained deciduous tooth |
+| **Symptoms** | Painless; replaces marrow before expanding; pain if infected |
+| **Aspirate** | **Thick, granular, yellowish** |
+| **Radiograph** | Well defined, hyperostotic border; unilocular or scalloped; roots deflected, rarely resorbed; **a tooth is missing**; smaller in the maxilla |
+
+**Now:** odontogenic keratocyst.
+
+
+#### 3. Globulomaxillary Cyst
+
+### The Argument *(TOM p1033-1034)*
+* **For (1960s):** a classic fissural cyst; epithelium trapped between globular and maxillary processes, active after the teens; "recent" work again shows fusion.
+* **Against (Christ):** the maxilla forms by **merging of growth centers**, so nothing is trapped.
+* **Book's end:** term **discarded**; the cyst is radicular (nonvital lateral incisor), keratocyst or adenomatoid odontogenic cyst; also lateral periodontal cyst.
+* Other names: intra-alveolar; **premaxilla-maxillary** (Ferenczy).
+
+### Features *(TOM p1033)*
+
+| Point | Details |
+| :--- | :--- |
+| **Site** | Upper **lateral incisor and canine** |
+| **Symptoms** | None; pain if infected |
+| **Teeth** | **Vital**; roots diverge, contact point moves incisally |
+| **Swelling** | Buccal, mucosa normal; crepitus; fluctuant when the cortex is eroded; if infected, mimics a **lateral periodontal abscess** |
+| **Aspirate** | **Amber** fluid |
+| **Radiograph** | **Pear or tear**, narrow end to the crest; up to 3 to 4 cm; lamina dura intact; sometimes resorption; may push the nasal floor or antrum |
+
+
+#### 4. Differential Diagnosis
+
+### Nine Lesions *(TOM p1034)*
+
+| Lesion | Difference |
+| :--- | :--- |
+| **Lateral periodontal cyst** | Dome, **lower** lateral to premolar, older |
+| **Lateral dentigerous cyst** | Around a **crown** |
+| **Primordial cyst** | Lower posterior |
+| **Giant cell granuloma** | Anterior mandible, multilocular |
+| **Traumatic bone cyst** | Round; **dry aspiration** |
+| **Adenomatoid tumor** | Unerupted tooth, opaque foci |
+| **Surgical defect** | History |
+| **Myxoma** | Mandible, honeycomb |
+| **Incisive fossa** | Normal |
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Inverted pear:** the stalk points to the alveolar crest *(TOM p1033)*.
+
+**Must-draw:** Upper lateral incisor and canine with diverging roots and a pear-shaped cyst; beside it a ramus cyst where the third molar is missing. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Primordial versus Dentigerous Cyst (TOM p1032, p1034)
+
+| Point | Primordial | Dentigerous |
+| --- | --- | --- |
+| Tooth | Missing | Unerupted, present |
+| Relation | In place of a tooth | Around the crown |
+
+
+##### Globulomaxillary versus Lateral Periodontal Cyst (TOM p1033-1034)
+
+| Point | Globulomaxillary | Lateral periodontal |
+| --- | --- | --- |
+| Site | Upper lateral and canine | Lower lateral to premolar |
+| Shape | Pear | Dome |
+
+
+##### Globulomaxillary versus Radicular Cyst (TOM p1033-1034)
+
+| Point | Globulomaxillary | Radicular |
+| --- | --- | --- |
+| Tooth | Vital | Nonvital |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Upper lateral incisor and canine with diverging roots and a pear-shaped cyst; beside it a ramus cyst where the third molar is missing.
+
+
+### High-Yield Viva Voce Pearls
+- Origin of the primordial cyst? (Answer: Stellate reticulum of the enamel organ before hard tissue forms [TOM p1032].)
+- Commonest site of the primordial cyst? (Answer: Ramus and third molar area [TOM p1032].)
+- Aspirate of a primordial cyst? (Answer: Thick granular yellowish material [TOM p1032].)
+- Radiographic clue to a primordial cyst? (Answer: A tooth is missing [TOM p1033].)
+- Share among odontogenic cysts? (Answer: 5 to 6 percent [TOM p1032].)
+- Site of the globulomaxillary cyst? (Answer: Between upper lateral incisor and canine [TOM p1033].)
+- Its shape? (Answer: Pear or tear drop [TOM p1033].)
+- Direction of the small end? (Answer: Toward the alveolar crest [TOM p1033].)
+- Are the adjacent teeth vital? (Answer: Usually yes [TOM p1033].)
+- Aspirate of the globulomaxillary cyst? (Answer: Amber fluid [TOM p1033].)
+- Who disputed its existence? (Answer: Christ [TOM p1033].)
+- Why was the term discarded? (Answer: Embryology shows no epithelium trapped there [TOM p1034].)
+- What does a nonvital lateral incisor suggest? (Answer: Radicular cyst [TOM p1034].)
+- Name suggested by Ferenczy? (Answer: Premaxilla-maxillary cyst [TOM p1033].)
+
+
+---
+
+<a id='om_m50_median_cysts'></a>
+## Median Mandibular and Median Palatine Cysts
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Median mandibular: midline of the lower jaw; doubtful entity (TOM p1034).
+- The mandible is one bilobed mass: no fusion, no trapped epithelium (TOM p1034).
+- Median palatine: midline behind the premaxilla (TOM p1034).
+- Teeth are vital in both; amber fluid from the palate (TOM p1034).
+- Now: posterior extension of the incisive canal cyst (TOM p1034-1035).
+
+> [!TIP]
+> **Clinical Pearl:** Midline palatal swelling with vital teeth and amber fluid is a cyst; pus with a dead tooth is an abscess (TOM p1034-1035).
+
+> [!NOTE]
+> **Layman's Intuition — One Room Seen From Two Doors:**
+> The palatal cyst behind the papilla and the incisive canal cyst are one room.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Median mandibular cyst; (b) Median palatine cyst; (c) Differential diagnosis of midline palatal swelling.
+* **Long Essay (15 Marks):** Describe the median cysts of the jaws and their present status.
+* **Brief Answers (2 Marks each):** (1) Theory of the median mandibular cyst; (2) Site of the median palatine cyst; (3) Aspirate; (4) Vitality of teeth; (5) Why each was discarded.
+
+### Say It Word for Word
+* **Median mandibular cyst:** "The median mandibular developmental cyst is an extremely rare lesion occurring in the midline of the mandible. It is of questionable existence." *(TOM p1034)*
+* **Median palatine cyst:** "It is rare fissural cyst that developed due to entrapment of epithelium in line of fusion of lateral palatal shelves of maxilla." *(TOM p1034)*
+
+
+#### 2. Two Cysts Compared
+
+### Features *(TOM p1034)*
+
+| Point | Median mandibular | Median palatine |
+| :--- | :--- | :--- |
+| **Site** | Lower central incisors, inferior part | Midline of hard palate, **behind the premaxilla** |
+| **Symptoms** | None; found by chance | Midline swelling behind the papilla; pain in some |
+| **Signs** | Rarely expands | Fluctuant, not tender, normal mucosa; may perforate, rarely expands; moves **up** if the nasal floor is eroded |
+| **Teeth** | Vital, roots diverge, lamina dura intact | Vital, may diverge |
+| **Aspirate** | | **Amber** |
+| **Radiograph** | Unilocular, round or oval, sometimes seems multilocular | Behind the incisive canal, premolar-molar area; hyperostotic; septum image crosses it |
+| **Now** | Lateral periodontal cyst or keratocyst | **Posterior extension of the nasopalatine cyst** |
+
+
+#### 3. Why the Mandibular Cyst Is Rejected
+
+### Embryology *(TOM p1034)*
+Old theory: remnants trapped in the median mandibular fissure when the two arches fuse. The mandible grows as a **single bilobed mass of mesenchyme with a central isthmus**. No epithelial processes fuse, so nothing can be trapped.
+
+
+#### 4. Differential Diagnosis of the Palatine Cyst
+
+### Five Lesions *(TOM p1034-1035)*
+
+| Lesion | Difference |
+| :--- | :--- |
+| **Radicular cyst** | Nonvital tooth, lamina dura lost |
+| **Palatal abscess** | **Pus**, nonvital tooth |
+| **Incisive canal cyst** | Above the papilla |
+| **Mucous retention** | **Lateral**; clear sticky fluid |
+| **Salivary tumor** | **Lateral** |
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Midline or lateral?** This one question separates cyst from salivary tumor *(TOM p1035)*.
+
+**Must-draw:** Palate from below: papilla, incisive canal cyst, midline cyst behind it, lateral salivary tumor; beside it lower incisors with a midline cyst. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Median Palatine versus Incisive Canal Cyst (TOM p1034-1035)
+
+| Point | Median palatine | Incisive canal |
+| --- | --- | --- |
+| Site | Behind the papilla | At the papilla |
+| View | Present view: one lesion | Same lesion, anterior |
+
+
+##### Cyst versus Abscess of the Palate (TOM p1034-1035)
+
+| Point | Cyst | Abscess |
+| --- | --- | --- |
+| Fluid | Amber | Pus |
+| Teeth | Vital | Nonvital |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Palate from below: papilla, incisive canal cyst, midline cyst behind it, lateral salivary tumor; beside it lower incisors with a midline cyst.
+
+
+### High-Yield Viva Voce Pearls
+- Site of the median mandibular cyst? (Answer: Midline of the mandible at the central incisors [TOM p1034].)
+- Why can it not be fissural? (Answer: No epithelial processes fuse in the mandible [TOM p1034].)
+- How does the mandible develop? (Answer: As one bilobed mesenchymal mass with a central isthmus [TOM p1034].)
+- Its present status? (Answer: Variant of lateral periodontal cyst or keratocyst [TOM p1034].)
+- Are the lower incisors vital? (Answer: Yes [TOM p1034].)
+- Site of the median palatine cyst? (Answer: Midline of the hard palate behind the premaxilla [TOM p1034].)
+- Old theory of its origin? (Answer: Epithelium trapped between the palatal shelves [TOM p1034].)
+- Aspirate of the median palatine cyst? (Answer: Amber fluid [TOM p1034].)
+- Its present status? (Answer: Posterior extension of the nasopalatine cyst [TOM p1035].)
+- How does a palatal abscess differ? (Answer: Yields pus and has a nonvital tooth [TOM p1035].)
+- How does a retention phenomenon differ? (Answer: It lies laterally and yields clear sticky fluid [TOM p1035].)
+- Where are palatal salivary tumors? (Answer: Lateral, not in the midline [TOM p1035].)
+
+
+---
+
+<a id='om_m50_aot'></a>
+## Adenomatoid Odontogenic Tumor (Cyst)
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- 3 percent of odontogenic tumors; average age 16 (TOM p1035).
+- Females 2 to 1; maxilla; canine area (TOM p1035).
+- Surrounds the whole tooth, beyond the cementoenamel junction (TOM p1035).
+- Small pebbles or snowflakes at the periphery (TOM p1035-1036).
+- This book prefers adenomatoid odontogenic cyst (TOM p1036).
+
+> [!TIP]
+> **Clinical Pearl:** Radiolucency that goes past the neck of an impacted upper canine in a teenage girl: think of this tumor (features TOM p1035; wording added).
+
+> [!NOTE]
+> **Layman's Intuition — Bag Pulled Too High:**
+> A dentigerous cyst covers the crown like a cap; this one is a bag pulled down over the root.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the adenomatoid odontogenic tumor with its differential diagnosis.
+* **Short Notes (5 Marks each):** (a) Adenomatoid odontogenic tumor; (b) Why adenomatoid odontogenic tumor is called a cyst; (c) Types of adenomatoid odontogenic tumor.
+* **Brief Answers (2 Marks each):** (1) Age, sex and site; (2) Follicular type; (3) Target appearance; (4) Difference from dentigerous cyst; (5) Other names.
+
+### Say It Word for Word
+* **Adenomatoid odontogenic tumor:** "A well circumscribed lesion derived from odontogenic epithelium that usually occurs around the crowns of unerupted anterior teeth of young patients and consists of epithelium in swirls and ductal patterns interspersed with spherical calcifications." *(TOM p1035)*
+* **Adenomatoid odontogenic tumor (nature):** "It is tumor of odontogenic epithelium with a duct-like structure and varying degrees of inductive changes in the connective tissue." *(TOM p1035)*
+
+
+#### 2. Names, Origin and Types
+
+### Background *(TOM p1035)*
+* **Adenoameloblastoma** (German and Tiecke, 1950), ameloblastic adenomatoid tumor.
+* From **dental epithelium**: cells look like ameloblasts.
+* Developmental outgrowth; may be partly cystic, or solid masses in the wall of a large cyst.
+* **Types:** peripheral, central; **follicular** (with embedded tooth), **extrafollicular** (without).
+
+
+#### 3. Clinical and Radiographic Features
+
+### Features *(TOM p1035)*
+
+| Point | Details |
+| :--- | :--- |
+| **Age** | 5 to 50; **70 percent in the 2nd decade**, mean 16 |
+| **Sex** | Female **2:1** |
+| **Site** | **Anterior maxilla, canine**; rarely gingiva |
+| **Clinical** | Slow painless swelling, asymmetry, **missing tooth**; expands, does not invade; may fluctuate |
+| **Attachment** | Capsule fixed to the tooth like a dentigerous cyst |
+| **Radiograph** | Unilocular, sclerotic border, mixed; **extends beyond the cementoenamel junction** |
+| **Foci** | **Small pebbles**, more at the periphery with age |
+| **Target** | Dense center in a lucent halo |
+| **Effects** | Roots separated, tooth displaced, eruption blocked, cortex expanded, resorption |
+
+
+#### 4. Differential Diagnosis
+
+### Six Lesions *(TOM p1035-1036)*
+
+| Lesion | Difference |
+| :--- | :--- |
+| **Dentigerous cyst** | 2nd to 4th decade, posterior; only around the **crown** |
+| **Ameloblastoma** | Older, posterior, **multilocular** |
+| **Ameloblastic fibroma** | Premolar-molar, multilocular |
+| **Ameloblastic fibro-odontoma** | Multilocular; enamel and dentin opacities |
+| **Calcifying odontogenic cyst** | Older; lower premolar |
+| **Fibroma, myxoma** | **Tennis racquet** pattern |
+
+
+#### 5. Tumor or Cyst?
+
+### The Book's Argument *(TOM p1036)*
+* The proliferation **grows from a cyst lining** and fills the lumen.
+* The calcified material is **dentinoid**, induced by root sheath epithelium.
+
+*Extra: current classifications keep the name adenomatoid odontogenic tumor.*
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Two-thirds tumor** (memory aid, extra): two thirds in maxilla, in females, with impacted canine.
+
+**Must-draw:** Impacted upper canine inside a round radiolucency reaching down its root, with small dots at the edge; beside it a dentigerous cyst ending at the neck. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Adenomatoid Tumor versus Dentigerous Cyst (TOM p1035-1036)
+
+| Point | Adenomatoid tumor | Dentigerous cyst |
+| --- | --- | --- |
+| Surrounds | Crown and part of root | Crown only |
+| Site | Anterior | Posterior |
+| Opacities | Pebbles | None (extra) |
+
+
+##### Follicular versus Extrafollicular (TOM p1035)
+
+| Point | Follicular | Extrafollicular |
+| --- | --- | --- |
+| Embedded tooth | Yes | No |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Impacted upper canine inside a round radiolucency reaching down its root, with small dots at the edge; beside it a dentigerous cyst ending at the neck.
+
+
+### High-Yield Viva Voce Pearls
+- Old name of adenomatoid odontogenic tumor? (Answer: Adenoameloblastoma [TOM p1035].)
+- Average age? (Answer: 16 years [TOM p1035].)
+- Sex ratio? (Answer: Females 2 to males 1 [TOM p1035].)
+- Commonest site? (Answer: Anterior maxilla, canine region [TOM p1035].)
+- Share of odontogenic tumors? (Answer: 3 percent [TOM p1035].)
+- What is the follicular type? (Answer: One associated with an embedded tooth [TOM p1035].)
+- How far does the radiolucency extend? (Answer: Beyond the cementoenamel junction [TOM p1035].)
+- What do the opacities look like? (Answer: Small pebbles or snowflakes [TOM p1035-1036].)
+- What is the target appearance? (Answer: Dense center within a radiolucent halo [TOM p1035].)
+- Is it invasive? (Answer: No, it expands [TOM p1035].)
+- Nature of the calcified material? (Answer: Dentinoid [TOM p1036].)
+- Why does the book call it a cyst? (Answer: The growth arises from a cyst lining and fills the lumen [TOM p1036].)
+- Pattern of myxoma in the differential diagnosis? (Answer: Tennis racquet [TOM p1036].)
+
+
+---
+
+<a id='om_m50_cementomas'></a>
+## Cementoma, True Cementoma and Gigantiform Cementoma
+**Category:** Oral Medicine: Miscellaneous | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Cementoma is now periapical cemento-osseous dysplasia (TOM p1036).
+- True cementoma is cementoblastoma, a neoplasm (TOM p1036).
+- Gigantiform cementoma is grouped with ossifying fibroma (TOM p1036).
+- Lower first molar; under 25 years; tooth vital (TOM p1036).
+- Opaque mass, dark line, thin white line (TOM p1036).
+
+> [!TIP]
+> **Clinical Pearl:** Test vitality before you open a tooth for a periapical opacity: here it is alive (vital TOM p1036; advice added).
+
+> [!NOTE]
+> **Layman's Intuition — Three People, One Surname:**
+> All were called cementoma; one is a scar, one a tumor, one a bone lesion.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Cementoma; (b) True cementoma; (c) Gigantiform cementoma.
+* **Long Essay (15 Marks):** Discuss the cementomas and their present names.
+* **Brief Answers (2 Marks each):** (1) Tooth most affected; (2) Radiographic layers; (3) Vitality; (4) New name of true cementoma; (5) New name of gigantiform cementoma.
+
+### Say It Word for Word
+* **Cementoma:** "It is a true neoplasm of functional cementoblasts, which forms large masses of cementum or cementum-like tissue on the tooth root." *(TOM p1036)*
+* **Cementoblastoma:** "slow growing neoplastic proliferation of cementoblasts" *(TOM p1036)*
+
+
+#### 2. Features
+
+### Cementoma *(TOM p1036)*
+
+| Point | Details |
+| :--- | :--- |
+| **Age, sex** | Under **25**, no sex preference |
+| **Site** | Mandible **3 times** maxilla; **lower first molar**, then second and third |
+| **Tooth** | **Vital**; pain in some |
+| **Signs** | Slow, expands the plates; periapical cementomas are **multiple** |
+| **Radiograph** | **Opaque center, dark capsule line, thin white cortical line** |
+
+
+#### 3. New Names
+
+### Three Changes *(TOM p1036)*
+
+| Old | New | Reason |
+| :--- | :--- | :--- |
+| **Cementoma** | Periapical cemento-osseous dysplasia | Disorganized product of the **bone, ligament, cementum** complex |
+| **True cementoma** | Cementoblastoma | Slow **neoplasm** of cementoblasts, premolar and molar roots |
+| **Gigantiform cementoma** | Ossifying fibroma | Large, round, opaque; mature ossification |
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Site tells them apart:** dysplasia at lower incisors of middle-aged women, cementoblastoma fused to a lower first molar root in the young *(first part extra; second TOM p1036)*.
+
+**Must-draw:** Lower first molar with a round opaque mass on its root, dark halo and thin white rim. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Cemento-osseous Dysplasia versus Cementoblastoma (TOM p1036)
+
+| Point | Dysplasia | Cementoblastoma |
+| --- | --- | --- |
+| Nature | Disorganized reaction | Neoplasm |
+| Number | Often multiple | Single (extra) |
+| Tooth | Lower incisors (extra) | Premolar, molar |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Lower first molar with a round opaque mass on its root, dark halo and thin white rim.
+
+
+### High-Yield Viva Voce Pearls
+- New name of cementoma? (Answer: Periapical cemento-osseous dysplasia [TOM p1036].)
+- New name of true cementoma? (Answer: Cementoblastoma [TOM p1036].)
+- Gigantiform cementoma is now considered what? (Answer: Large ossifying fibroma [TOM p1036].)
+- Tooth most often affected? (Answer: Mandibular first molar [TOM p1036].)
+- Usual age? (Answer: Under 25 years [TOM p1036].)
+- Jaw ratio? (Answer: Mandible three times the maxilla [TOM p1036].)
+- Is the tooth vital? (Answer: Yes, unless involved by chance [TOM p1036].)
+- Three layers on the radiograph? (Answer: Opaque center, dark line and thin white line [TOM p1036].)
+- What is the dark line? (Answer: The fibrous capsule [TOM p1036].)
+- Which cementomas are multiple? (Answer: Periapical [TOM p1036].)
+- Origin of the dysplasia? (Answer: Bone, periodontal membrane and cementum complex [TOM p1036].)
+- Nature of cementoblastoma? (Answer: Slow growing neoplasm of cementoblasts [TOM p1036].)
+
+
+---
+
+<a id='om_m50_giant_cell'></a>
+## Reparative Giant Cell Granuloma and Aneurysmal Bone Cyst
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Giant cell granuloma: under 20, anterior to the first molar (TOM p1036).
+- It destroys rather than repairs, and is not a granuloma (TOM p1037).
+- Aneurysmal bone cyst: no aneurysm and no cyst lining (TOM p1037).
+- 90 percent under 30; mandibular molar region; females (TOM p1037).
+- Soap bubble, ballooned cortex, blood on aspiration (TOM p1037).
+
+> [!TIP]
+> **Clinical Pearl:** Rapid swelling, blood wells up, no pulse and no bruit: aneurysmal bone cyst. With bruit: hemangioma (TOM p1037).
+
+> [!NOTE]
+> **Layman's Intuition — Sponge With the Tap Open:**
+> Blood keeps coming in slowly, so the sponge swells but does not pulse.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the aneurysmal bone cyst: pathogenesis, clinical and radiographic features and differential diagnosis.
+* **Short Notes (5 Marks each):** (a) Reparative giant cell granuloma; (b) Pathogenesis of aneurysmal bone cyst; (c) Soap bubble appearance; (d) Aneurysmal bone cyst: why the name is wrong.
+* **Brief Answers (2 Marks each):** (1) Who described it; (2) Age; (3) Egg shell crackling; (4) Difference from hemangioma; (5) New name in this book.
+
+### Say It Word for Word
+* **Aneurysmal bone cyst:** "It is an uncommon hemorrhagic lesion of the bone which is rarely seen in the jaw." *(TOM p1037)*
+* **Nature of aneurysmal bone cyst:** "It represents an exaggerated localized proliferative response of the vascular tissue." *(TOM p1037)*
+
+
+#### 2. Reparative Giant Cell Granuloma
+
+### Features *(TOM p1036-1037)*
+* **Under 20**; **anterior to the first permanent molar**; usually single; may regress.
+* More than one lesion can occur. From a small spot to most of the bone; **margin unclear, no cortex**; plates destroyed but periosteum lays a thin, wavy cover; jaw expanded.
+* **Now central giant cell tumor:** the process is **destructive**, not reparative; it is a proliferative reaction, **not a granuloma**.
+
+
+#### 3. Aneurysmal Bone Cyst: Pathogenesis
+
+### Three Views *(TOM p1037)*
+Jaffe and Lichtenstein, **1942**. Tumor-like **reactive** lesion.
+
+1. **Altered hemodynamics:** venous pressure rises, vessels dilate, bone resorbs with giant cells; osteoid and new bone follow.
+2. **Repair of a hematoma** that **keeps its link with the vessel**, so blood wells up. In giant cell granuloma the link is lost.
+3. **Biesecker:** a primary lesion makes an **arteriovenous fistula**; secondary to non-osteogenic fibroma, osteoblastoma, hemangioma.
+
+
+#### 4. Aneurysmal Bone Cyst: Features
+
+### Clinical *(TOM p1037)*
+
+| Point | Details |
+| :--- | :--- |
+| **Who** | **90 percent under 30**, females |
+| **Site** | **Mandibular molar** region |
+| **History** | Trauma, recent tooth displacement |
+| **Swelling** | Firm, painful, **rapid**; trismus if near the joint |
+| **Signs** | Teeth tilted but **vital**; bleeding; **egg shell crackling; no pulse, no bruit** |
+
+### Radiographic *(TOM p1037)*
+Expansile radiolucency; fine random septa, **soap bubble**; margin less regular than a cyst but clearer than cancer; both plates **ballooned**; some root resorption.
+
+
+#### 5. Differential Diagnosis and Name
+
+### Eight Lesions *(TOM p1037)*
+
+| Lesion | Difference |
+| :--- | :--- |
+| **Ameloblastoma** | Older, lower posterior |
+| **Giant cell granuloma** | Anterior |
+| **Central hemangioma** | Profuse bleeding, **bruit** |
+| **Multilocular cyst** | Well-defined border |
+| **Myxoma** | Missing or unerupted tooth, honeycomb |
+| **Cherubism** | Younger, **bilateral** |
+| **Metastasis** | Older |
+| **Hyperparathyroidism** | Older; high alkaline phosphatase |
+
+**Name discarded** *(p1037-1038)*: blood spaces hold **fibroblasts, not endothelium**; no lining. Book groups it as **central giant cell tumor** with large blood spaces.
+
+*Extra: aneurysmal bone cyst is still the usual name in current classifications.*
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Aspirate before biopsy** in every expansile radiolucency *(extra)*.
+
+**Must-draw:** Mandible in section with a ballooned lesion in the molar region, thin cortex, random septa and blood spaces; giant cells in an inset. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Aneurysmal Bone Cyst versus Giant Cell Granuloma (TOM p1036-1037)
+
+| Point | Aneurysmal bone cyst | Giant cell granuloma |
+| --- | --- | --- |
+| Site | Molar region | Anterior to first molar |
+| Blood vessel | Link kept | Link lost |
+| Growth | Rapid | Variable, may regress |
+
+
+##### Aneurysmal Bone Cyst versus Central Hemangioma (TOM p1037)
+
+| Point | Aneurysmal bone cyst | Hemangioma |
+| --- | --- | --- |
+| Bruit | Absent | Present |
+| Aspiration | Blood wells up | Profuse bleeding |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Mandible in section with a ballooned lesion in the molar region, thin cortex, random septa and blood spaces; giant cells in an inset.
+
+
+### High-Yield Viva Voce Pearls
+- Usual age of giant cell granuloma? (Answer: Before 20 years [TOM p1036].)
+- Usual site of giant cell granuloma? (Answer: Anterior to the first permanent molar [TOM p1036].)
+- Why is reparative a wrong word? (Answer: The process is destructive [TOM p1037].)
+- Who described the aneurysmal bone cyst? (Answer: Jaffe and Lichtenstein, 1942 [TOM p1037].)
+- Why is its name misleading? (Answer: It has no aneurysm and is not a true cyst [TOM p1037].)
+- Age of most patients? (Answer: Under 30 in 90 percent [TOM p1037].)
+- Usual jaw site? (Answer: Mandibular molar region [TOM p1037].)
+- Classical radiographic appearance? (Answer: Soap bubble with ballooned cortex [TOM p1037].)
+- Sign when the cortex is very thin? (Answer: Egg shell crackling [TOM p1037].)
+- How does a central hemangioma differ? (Answer: Bruit and profuse bleeding [TOM p1037].)
+- Biesecker's theory? (Answer: A primary bone lesion causes an arteriovenous fistula [TOM p1037].)
+- What lines the blood spaces? (Answer: Fibroblasts, not endothelium [TOM p1038].)
+- Three lesions it may follow? (Answer: Non-osteogenic fibroma, osteoblastoma and hemangioma [TOM p1037].)
+- How is cherubism separated? (Answer: Younger and bilateral [TOM p1037].)
+
+
+---
+
+<a id='om_m50_other_terms'></a>
+## Granular Cell Tumor, Eagle Syndrome, Langerhans Disease, Idiopathic Cavity and Schwannoma
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Granular cell tumor: S-100 positive, muscle actin negative (TOM p1038).
+- Eagle syndrome: long styloid with neck pain, 1937 (TOM p1038).
+- Langerhans cell histiocytosis joins three old diseases (TOM p1038).
+- Traumatic bone cyst: empty, no epithelium (TOM p1038).
+- Schwannoma: only Schwann cells proliferate (TOM p1038).
+
+> [!TIP]
+> **Clinical Pearl:** Neck pain on turning the head and a hard cord in the tonsillar fossa: feel for the styloid (pain and styloid TOM p1038; signs added).
+
+> [!NOTE]
+> **Layman's Intuition — Wrong Passport:**
+> Granular cells carried a muscle passport until S-100 showed they were nerve.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Granular cell myoblastoma; (b) Eagle syndrome; (c) Langerhans cell histiocytosis; (d) Traumatic bone cyst; (e) Neurilemmoma versus schwannoma.
+* **Long Essay (15 Marks):** Explain why the terms granular cell myoblastoma, histiocytosis X, traumatic bone cyst and neurilemmoma were discarded.
+* **Brief Answers (2 Marks each):** (1) Marker of granular cell tumor; (2) Three diseases of histiocytosis X; (3) DISH; (4) Lining of traumatic bone cyst; (5) Meaning of neurilemmoma.
+
+### Say It Word for Word
+* **Eagle syndrome:** "In this syndrome there is neck pain associated with elongated calcified styloid process." *(TOM p1038)*
+* **Traumatic bone cyst:** "It is empty space seen in the bone and many times it is not related to trauma." *(TOM p1038)*
+* **Histiocytosis X:** "There is pathological accumulation of histiocytes and eosinophilic leukocytes." *(TOM p1038)*
+
+
+#### 2. Granular Cell Tumor
+
+### Not Muscle *(TOM p1038)*
+* Benign tumor of **tongue** or floor of mouth; may cause **pseudoepitheliomatous hyperplasia**.
+* Thought to be muscle: tongue is muscle and the tumor merges with it.
+* **Electron microscope:** granules are **lysosomes**, as in Schwann cells.
+* **Stains:** muscle actin **negative**, **S-100 positive**. Origin **neural**.
+
+
+#### 3. Eagle Syndrome
+
+### Long Styloid *(TOM p1038)*
+Eagle, an otolaryngologist, **1937**: elongated styloid process with neck pain. Once called calcification; it is **ossification of the stylohyoid ligament** with mature bone. Intervertebral ligaments are often affected, so the book puts it in **DISH** (printed diffuse intraosseous skeletal hypertrophy).
+
+
+#### 4. Langerhans Cell Histiocytosis
+
+### Three in One *(TOM p1038)*
+**Hand-Schuller-Christian, Letterer-Siwe, eosinophilic granuloma**. Reticuloendothelial condition, perhaps a reaction to infection. The main cell is the **antigen-processing Langerhans cell**; the three stay as clinical forms.
+
+
+#### 5. Idiopathic Bone Cavity and Schwannoma
+
+### Two More *(TOM p1038)*
+
+| Old name | Why wrong | New |
+| :--- | :--- | :--- |
+| **Traumatic bone cyst** | Empty; **no epithelium**; often no trauma | Idiopathic bone cavity |
+| **Neurilemmoma** (neurinoma, neurolemmoma) | Neurilemma includes Schwann cell membrane, **basal lamina** and collagen; only **Schwann cells** grow | **Schwannoma** |
+
+Theodor Schwann, 1810 to 1882, founder of the cell theory. Greek: neuron nerve, lemma husk, eilema close sheath.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **S-100** is positive in granular cell tumor *(TOM p1038)* and in schwannoma *(extra)*: both are neural.
+
+**Must-draw:** Four panels: granular cells with S-100 plus; long styloid beside the hyoid; Langerhans cell joining three names; nerve in section with only Schwann cells marked. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Granular Cell Tumor: Old and New View (TOM p1038)
+
+| Point | Myoblastoma | Granular cell tumor |
+| --- | --- | --- |
+| Origin | Muscle | Neural |
+| Proof | Light microscope | S-100 and electron microscope |
+
+
+##### Neurilemmoma versus Schwannoma as Names (TOM p1038)
+
+| Point | Neurilemmoma | Schwannoma |
+| --- | --- | --- |
+| Implies | Whole nerve sheath | Schwann cell only |
+| Correct | No | Yes |
+
+
+##### Three Forms of Langerhans Cell Histiocytosis (TOM p1038)
+
+| Point | Letterer-Siwe | Hand-Schuller-Christian | Eosinophilic granuloma |
+| --- | --- | --- | --- |
+| Course | Acute, infants (extra) | Chronic, many sites (extra) | Localized (extra) |
+| Same cell | Langerhans | Langerhans | Langerhans |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four panels: granular cells with S-100 plus; long styloid beside the hyoid; Langerhans cell joining three names; nerve in section with only Schwann cells marked.
+
+
+### High-Yield Viva Voce Pearls
+- Common site of granular cell tumor? (Answer: Tongue [TOM p1038].)
+- Epithelial change over it? (Answer: Pseudoepitheliomatous hyperplasia [TOM p1038].)
+- What are the granules? (Answer: Lysosomal vesicles [TOM p1038].)
+- Marker positive in granular cell tumor? (Answer: S-100 protein [TOM p1038].)
+- Marker negative in it? (Answer: Muscle actin [TOM p1038].)
+- Feature of Eagle syndrome? (Answer: Neck pain with an elongated styloid process [TOM p1038].)
+- Which ligament ossifies? (Answer: Stylohyoid [TOM p1038].)
+- Three diseases under Langerhans cell histiocytosis? (Answer: Hand-Schuller-Christian, Letterer-Siwe and eosinophilic granuloma [TOM p1038].)
+- What is the Langerhans cell? (Answer: An antigen-processing cell [TOM p1038].)
+- Content of a traumatic bone cyst? (Answer: Empty space [TOM p1038].)
+- Why is it not a cyst? (Answer: It has no epithelium [TOM p1038].)
+- Which cell proliferates in schwannoma? (Answer: Schwann cell only [TOM p1038].)
+- What else is in the neurilemma? (Answer: Basal lamina and collagen fibrils [TOM p1038].)
+- Who was Schwann? (Answer: German anatomist, founder of the cell theory [TOM p1038].)
+
+
+---
+
 <a id='rad_r01_discovery_and_pioneers'></a>
 ## Discovery of X-rays and the Pioneers of Dental Radiology
 **Category:** Radiology: Physics and Biology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
@@ -131796,6 +132769,21 @@ The radiologist should be **closely involved** in office implant imaging, and th
 | **Systemic odors** | Acetone, ammonia, mousy, sour | Diabetes, kidney, liver, stomach (TOM p1029) |
 | **Osmoscope** | Po1 to Po6 | Above Po3 is halitosis (TOM p1029) |
 | **Treatment** | Find the source; tongue and floss | Refer if no oral cause (TOM p1029) |
+
+
+#### TOM Chapter 50: Controversial Diseases and Terminologies
+
+| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Bowen's disease** | Carcinoma in situ; sun, arsenic | No bleeding under the scale (TOM p1031) |
+| **Leontiasis ossea** | Sign of fibrous dysplasia, Paget | W jaw, cumulus cloud (TOM p1032) |
+| **Primordial cyst** | Keratocyst; tooth missing | Third molar, ramus (TOM p1032-1033) |
+| **Globulomaxillary cyst** | Pear, lateral and canine | Discarded; test vitality (TOM p1033-1034) |
+| **Median palatine cyst** | Midline, amber fluid | Nasopalatine extension (TOM p1034-1035) |
+| **Adenomatoid tumor** | 16 years, female, upper canine | Pebbles; past the neck (TOM p1035) |
+| **Cementomas** | Dysplasia, cementoblastoma, ossifying fibroma | Lower first molar (TOM p1036) |
+| **Aneurysmal bone cyst** | Under 30, molar, soap bubble | No bruit, vital teeth (TOM p1037) |
+| **Others** | Granular S-100; LCH; bone cavity; schwannoma | Eagle: styloid (TOM p1038) |
 
 
 ### High-Yield Viva Voce Pearls

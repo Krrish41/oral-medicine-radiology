@@ -15975,3 +15975,137 @@ LAYMAN_ANALOGIES.update({"om_m49_" + k: {"title": t, "analogy": a} for k, t, a i
 )})
 FLASHCARDS.update(_cards25(_chapters_of("om_halitosis")))
 # ---- END TOM Chapter 49
+
+
+# ---- BEGIN TOM Chapter 50
+# ---------------------------------------------------------------- TOM Chapter 50 (controversial diseases and terminologies)
+
+def _film50(x, y, w=230, h=150, body=""):
+    """Dark radiograph frame centered at x, y."""
+    return f'<rect x="{x - w / 2}" y="{y - h / 2}" width="{w}" height="{h}" rx="6" fill="#1e293b" stroke="#64748b"/>' + body
+
+
+def _rt50(x, y, h=70, up=False, tilt=0, col="#cbd5e1"):
+    """Radiographic tooth, neck at x, y; root down or up, tilted."""
+    d = -1 if up else 1
+    return f'<g transform="translate({x} {y}) rotate({tilt})">' + _path(f"M-13 0 L-15 {-26 * d} Q0 {-34 * d} 15 {-26 * d} L13 0 L3 {h * d} H-3 Z", "#f1f5f9", 1.2, col) + _path(f"M0 {-10 * d} L0 {(h - 6) * d}", "#475569", 3) + '</g>'
+
+
+def _svg_m50_overview():
+    p = _open14(500, "OLD NAME TO NEW NAME (TOM p1031-1038)")
+    g = (("CYSTS", "#38bdf8", (("Primordial cyst", "odontogenic keratocyst"), ("Globulomaxillary cyst", "radicular or odontogenic"), ("Median mandibular cyst", "odontogenic"), ("Median palatine cyst", "nasopalatine cyst"), ("Traumatic bone cyst", "idiopathic bone cavity"), ("Aneurysmal bone cyst", "central giant cell tumor*"))),
+         ("TUMORS AND REACTIONS", "#fbbf24", (("Adenomatoid tumor", "adenomatoid odontogenic cyst*"), ("Cementoma", "cemento-osseous dysplasia"), ("True cementoma", "cementoblastoma"), ("Gigantiform cementoma", "ossifying fibroma"), ("Giant cell granuloma", "central giant cell tumor"))),
+         ("OTHERS", "#34d399", (("Bowen's disease", "carcinoma in situ"), ("Leontiasis ossea", "name the bone disease"), ("Granular cell myoblastoma", "granular cell tumor"), ("Histiocytosis X", "Langerhans cell histiocytosis"), ("Neurilemmoma", "schwannoma"), ("Eagle syndrome", "part of DISH*"))))
+    for i, (n, c, rows) in enumerate(g):
+        x = 24 + 288 * i
+        p.append(f'<rect x="{x}" y="50" width="276" height="382" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(x + 138, 74, n, c, 14, weight="700"))
+        for k, (a, b) in enumerate(rows):
+            y = 104 + 56 * k
+            p.append(_t(x + 138, y, a, "#94a3b8", 13) + _arr(x + 138, y + 5, x + 138, y + 17, c, 1.5) + _t(x + 138, y + 32, b, _WHT, 13, weight="700"))
+    p.append(_t(450, 460, "* this book's opinion; the old name is still in common use", _YEL, 12.5) + _t(450, 484, "Give the new name first, the old one in brackets", _GRN, 12.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m50_bowen_leontiasis():
+    p = _open14(420, "BOWEN'S DISEASE AND LEONTIASIS OSSEA (TOM p1031-1032)")
+    p.append(_panel(24, 50, 420, 230, "BOWEN: CANCER INSIDE THE EPITHELIUM"))
+    p.append('<rect x="60" y="92" width="348" height="92" fill="#f9a8d4"/><rect x="60" y="82" width="348" height="10" fill="#fef3c7"/>' + _path("M60 184 H408", "#fde047", 4) + '<rect x="60" y="186" width="348" height="34" fill="#fbcfe8" opacity="0.45"/>')
+    pts = [(78 + 34 * i + (15 if r % 2 else 0), 106 + 20 * r) for r in range(4) for i in range(10)]
+    p.append("".join(_oval(x, y, 6 + (i * 7 % 5), 5 + (i * 3 % 4), "#4c1d95", "none", 0) for i, (x, y) in enumerate(pts)))
+    p.append(_t(234, 208, "basement membrane intact (yellow line)", "#fde047", 12) + _t(234, 246, "Large dark nuclei through the whole thickness", _WHT, 12) + _t(234, 266, "Scale comes off without bleeding", _GRN, 12))
+    p.append(_panel(456, 50, 420, 230, "LEONTIASIS: MANDIBLE LIKE A W"))
+    p.append(_path("M516 92 L530 190 Q548 236 590 224 Q626 212 640 196 Q666 186 692 196 Q706 212 742 224 Q784 236 802 190 L816 92 L790 92 L774 156 Q730 172 666 172 Q602 172 558 156 L542 92 Z", "#a16207", 2, "#e7d3a8"))
+    p.append("".join(f'<rect x="{586 + 20 * i}" y="146" width="16" height="24" rx="4" fill="#f1f5f9" stroke="#94a3b8"/>' for i in range(8)) + _path("M540 206 Q566 234 600 222 Q628 210 642 198 Q666 188 690 198 Q704 210 732 222 Q766 234 792 206", "#ef4444", 3, "none", "6 5"))
+    p.append(_t(666, 250, "drops below the molars, not at the incisors", _WHT, 12) + _t(666, 270, "surface like a cumulus cloud", _WHT, 12))
+    p.append(_t(450, 310, "Bowen: sun and arsenic; older men; genital and oral mucosa; same as carcinoma in situ", _WHT, 12.5) + _t(450, 336, "Leontiasis: a sign of fibrous dysplasia, Paget's disease, hyperparathyroidism, renal osteodystrophy", _WHT, 12.5) + _t(450, 362, "Orbit narrows: proptosis, blindness. Nose narrows: difficult breathing", _RED, 12.5) + _t(450, 388, "Childhood type stops when growth stops; adult types go on", _YEL, 12.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m50_primordial_globulomaxillary():
+    def pri(x, y):
+        b = _path(f"M{x - 104} {y + 10} H{x + 30} L{x + 46} {y - 62} H{x + 92} L{x + 78} {y + 56} H{x - 104} Z", "#94a3b8", 1.5, "#475569") + _oval(x + 52, y + 8, 30, 26, "#020617", "#e2e8f0", 2)
+        return _film50(x, y, 236, 150, b + "".join(_rt50(x - 78 + 38 * i, y + 8, 36) for i in range(3))) + _t(x + 52, y + 12, "no tooth", _YEL, 11)
+    def glo(x, y):
+        b = _path(f"M{x - 104} {y - 62} H{x + 104} V{y + 30} Q{x} {y + 40} {x - 104} {y + 30} Z", "none", 0, "#475569") + _rt50(x - 84, y + 34, 74, True) + _rt50(x - 34, y + 34, 74, True, -14) + _rt50(x + 34, y + 34, 80, True, 14) + _rt50(x + 84, y + 34, 66, True)
+        return _film50(x, y, 236, 150, b + _path(f"M{x} {y + 26} Q{x - 14} {y - 4} {x - 25} {y - 26} Q{x - 24} {y - 58} {x} {y - 58} Q{x + 24} {y - 58} {x + 25} {y - 26} Q{x + 14} {y - 4} {x} {y + 26} Z", "#e2e8f0", 2, "#020617"))
+    return _m12("TWO DISCARDED CYSTS (TOM p1032-1034)", [("PRIMORDIAL: IN PLACE OF A TOOTH", pri, [("Now odontogenic keratocyst", _GRN)]), ("GLOBULOMAXILLARY: A PEAR", glo, [("Upper lateral incisor and canine", _GRN)])],
+        [("10-30 years, ramus", _WHT), ("Thick yellow aspirate", _YEL), ("Vital teeth, roots apart", _WHT), ("Amber aspirate", _YEL)], [("Lateral incisor nonvital: radicular cyst.   Vital: keratocyst or lateral periodontal cyst", _WHT), ("No epithelium is trapped between the processes, so the old name was dropped", _RED)], cap=30, art=180)
+
+
+def _svg_m50_median_cysts():
+    def pal(x, y):
+        return f'<g transform="translate({x} {y}) scale(1.1)">' + _arch06(0, 0, extra=_oval(0, -30, 7, 9, "#f9a8d4", "#be185d", 1.5) + _oval(0, 6, 17, 21, "#7dd3fc", "#0369a1", 1.5) + _oval(32, 18, 11, 10, "#a78bfa", "#6d28d9", 1.5)) + '</g>' + _line(x + 6, y - 33, x + 92, y - 60, _WHT, 1) + _t(x + 96, y - 58, "papilla", _WHT, 11, "start") + _line(x - 18, y + 4, x - 92, y - 14, "#7dd3fc", 1) + _t(x - 96, y - 10, "cyst", "#7dd3fc", 11, "end") + _line(x + 46, y + 18, x + 92, y + 10, "#c4b5fd", 1) + _t(x + 96, y + 8, "salivary", "#c4b5fd", 11, "start") + _t(x + 96, y + 22, "tumor", "#c4b5fd", 11, "start")
+    def man(x, y):
+        b = _path(f"M{x - 104} {y - 16} H{x + 104} V{y + 70} H{x - 104} Z", "none", 0, "#475569") + _rt50(x - 90, y - 20, 58) + _rt50(x - 57, y - 20, 62) + _rt50(x - 21, y - 20, 58, tilt=10) + _rt50(x + 21, y - 20, 58, tilt=-10) + _rt50(x + 57, y - 20, 62) + _rt50(x + 90, y - 20, 58)
+        return _film50(x, y, 236, 150, b + _oval(x, y + 42, 26, 20, "#020617", "#e2e8f0", 2))
+    return _m12("MEDIAN CYSTS (TOM p1034-1035)", [("MEDIAN PALATINE", pal, [("Now nasopalatine cyst, posterior extension", _GRN)]), ("MEDIAN MANDIBULAR", man, [("Now lateral periodontal cyst or keratocyst", _GRN)])],
+        [("Teeth vital in both", _WHT), ("Palate: amber fluid", _YEL), ("Pus: abscess", _RED), ("Lateral: salivary", "#c4b5fd")], [("The mandible forms as one bilobed mass: nothing fuses, nothing is trapped", _WHT)], cap=30, art=180)
+
+
+def _svg_m50_aot():
+    def one(x, y, deep):
+        b = _path(f"M{x - 104} {y - 66} H{x + 104} V{y + 34} H{x - 104} Z", "none", 0, "#475569") + _rt50(x - 74, y + 36, 62, True) + _rt50(x + 74, y + 36, 62, True)
+        r = _oval(x, y - 14, 44, 50, "#020617", "#e2e8f0", 2) if deep else _oval(x, y + 8, 32, 26, "#020617", "#e2e8f0", 2)
+        t = _rt50(x, y - 8, 52, True)
+        d = _dots([(x - 34, y - 34), (x - 38, y - 14), (x - 34, y + 8), (x + 34, y - 34), (x + 38, y - 12), (x + 32, y + 10), (x - 20, y + 24), (x + 18, y + 26), (x - 26, y - 44), (x + 27, y - 44)], 2.6, "#f8fafc") if deep else ""
+        return _film50(x, y, 236, 156, b + r + t + d) + _path(f"M{x - 60} {y - 8} H{x + 60}", "#fbbf24", 1.5, "none", "5 4")
+    return _m12("ADENOMATOID ODONTOGENIC TUMOR (TOM p1035-1036)", [("ADENOMATOID TUMOR", lambda x, y: one(x, y, True), [("Goes past the neck; small pebbles", _GRN)]), ("DENTIGEROUS CYST", lambda x, y: one(x, y, False), [("Stops at the neck (dashed line)", _YEL)])],
+        [("Mean age 16", _WHT), ("Females 2 to 1", _WHT), ("Upper canine", _WHT), ("3 percent of tumors", _WHT)], [("Slow, painless, does not invade.   Target: dense center in a dark halo", _WHT), ("This book prefers adenomatoid odontogenic cyst: growth from a cyst lining, dentinoid calcification", _YEL)], cap=30, art=186)
+
+
+def _svg_m50_cementomas():
+    def cb(x, y):
+        return _film50(x, y, 236, 150, _path(f"M{x - 110} {y - 14} H{x + 110} V{y + 70} H{x - 110} Z", "none", 0, "#475569") + _path(f"M{x - 26} {y - 20} Q{x - 32} {y - 54} {x - 12} {y - 52} L{x} {y - 47} L{x + 12} {y - 52} Q{x + 32} {y - 54} {x + 26} {y - 20} L{x + 20} {y + 30} H{x + 8} L{x} {y - 2} L{x - 8} {y + 30} H{x - 20} Z", "#f1f5f9", 1.5, "#cbd5e1") + _oval(x, y + 36, 38, 30, "#f8fafc", "#020617", 5) + _oval(x, y + 36, 43, 35, "none", "#f8fafc", 1.5)) + _line(x + 40, y + 20, x + 74, y + 2, "#fbbf24", 1) + _t(x + 78, y, "dark line", _YEL, 11)
+    def pc(x, y):
+        return _film50(x, y, 236, 150, _path(f"M{x - 110} {y - 14} H{x + 110} V{y + 70} H{x - 110} Z", "none", 0, "#475569") + "".join(_oval(x - 60 + 40 * i, y + 44, 15, 13, "#020617", "#94a3b8", 1) + (_oval(x - 60 + 40 * i, y + 44, 7, 6, "#f8fafc", "none", 0) if i % 2 else "") for i in range(4)) + "".join(_rt50(x - 60 + 40 * i, y - 18, 52) for i in range(4)))
+    def gg(x, y):
+        return _film50(x, y, 236, 150, _path(f"M{x - 110} {y - 20} H{x + 110} V{y + 40} Q{x} {y + 100} {x - 110} {y + 40} Z", "none", 0, "#475569") + _oval(x - 30, y + 16, 52, 36, "#e2e8f0", "#020617", 3) + _oval(x + 66, y + 14, 34, 28, "#e2e8f0", "#020617", 3))
+    return _m12("THREE LESIONS ONCE CALLED CEMENTOMA (TOM p1036)", [("CEMENTOMA", pc, [("Periapical cemento-osseous dysplasia", _GRN)]), ("TRUE CEMENTOMA", cb, [("Cementoblastoma: a neoplasm", _GRN)]), ("GIGANTIFORM", gg, [("Large ossifying fibroma", _GRN)])],
+        [("Under 25 years", _WHT), ("Lower first molar", _WHT), ("Tooth is vital", _GRN), ("Mandible 3 to 1", _WHT)], [("Opaque center, dark capsule line, thin white cortical line", _YEL)], cap=30, art=176)
+
+
+def _svg_m50_giant_cell():
+    p = _open14(450, "GIANT CELL GRANULOMA AND ANEURYSMAL BONE CYST (TOM p1036-1037)")
+    p.append(_panel(24, 50, 420, 220, "ANEURYSMAL BONE CYST: SOAP BUBBLE"))
+    p.append(_film50(234, 166, 390, 170, _path("M48 128 H300 L326 88 H400 L380 220 H48 Z", "#94a3b8", 1.5, "#475569") + "".join(_rt50(74 + 34 * i, 128, 36) for i in range(3)) + _path("M190 132 Q250 86 330 116 Q376 150 340 212 Q270 262 200 226 Q166 180 190 132 Z", "#e2e8f0", 2.5, "#020617") + _path("M206 140 Q236 160 230 200 M230 176 Q270 160 290 116 M262 166 Q280 196 270 236 M276 190 Q310 190 350 176 M310 118 Q312 150 328 178", "#cbd5e1", 1.5)))
+    p.append(_t(234, 264, "both plates ballooned", _YEL, 12))
+    p.append(_panel(456, 50, 420, 220, "WHY BLOOD WELLS UP"))
+    for x, n, keep in ((560, "ANEURYSMAL BONE CYST", True), (772, "GIANT CELL GRANULOMA", False)):
+        p.append(_oval(x, 176, 72, 48, "#7f1d1d" if keep else "#4c1d95", "#fca5a5", 2) + _path(f"M{x - 86} 104 H{x + 86}", "#ef4444", 9) + (_path(f"M{x} 104 V136", "#ef4444", 7) + _arr(x, 112, x, 146, "#fecaca", 2) if keep else _path(f"M{x - 8} 116 l16 14 M{x + 8} 116 l-16 14", "#fbbf24", 3)))
+        p.append("".join(_oval(x + a, 176 + b, 13, 9, "#c4b5fd", "#6d28d9", 1) + _dots([(x + a - 5, 176 + b), (x + a, 174 + b), (x + a + 5, 177 + b)], 2, "#4c1d95") for a, b in ((-34, 6), (30, -10), (6, 22))))
+        p.append(_t(x, 246, "vessel still linked" if keep else "link lost", _WHT, 12) + _t(x, 90, n, "#fca5a5" if keep else "#c4b5fd", 11, weight="700"))
+    p.append(_kv37(234, 320, [("Age", "90 percent under 30", _WHT), ("Site", "lower molar region", _WHT), ("Swelling", "rapid, firm, painful", _WHT), ("Pulse, bruit", "none", _GRN)], 388, 22, 12.5) + _kv37(666, 320, [("Age", "under 20", _WHT), ("Site", "in front of the first molar", _WHT), ("Margin", "unclear, no cortex", _WHT), ("Course", "may regress", _GRN)], 388, 22, 12.5))
+    p.append(_t(450, 386, "Bruit and profuse bleeding: central hemangioma.   Bilateral in a child: cherubism", _RED, 12.5) + _t(450, 410, "Not an aneurysm and not a cyst: spaces hold fibroblasts, not endothelium", _YEL, 12.5) + _t(450, 434, "Teeth are tilted but vital; egg shell crackling when the cortex is thin", _WHT, 12.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m50_other_terms():
+    def gr(x, y):
+        r = ""
+        for i, (a, b) in enumerate(((-44, -24), (0, -30), (44, -22), (-22, 14), (24, 16))):
+            r += _oval(x + a, y + b, 22, 18, "#fbcfe8", "#be185d", 1.5) + _oval(x + a + 4, y + b, 5, 5, "#4c1d95", "none", 0) + _dots([(x + a - 12, y + b - 4), (x + a - 8, y + b + 7), (x + a - 4, y + b - 9), (x + a + 12, y + b + 8), (x + a + 13, y + b - 5), (x + a - 14, y + b + 3)], 1.6, "#9d174d")
+        return r + _t(x, y + 56, "S-100 positive", _GRN, 12, weight="700")
+    def ea(x, y):
+        return f'<g transform="translate({x} {y - 14}) scale(0.72)">' + _sk07(0, 0, _path("M22 24 L-14 74", "#ef4444", 6) + _path("M-40 84 Q-22 74 -4 80", "#fde68a", 7), True) + '</g>' + _t(x + 58, y + 42, "long styloid", _RED, 11) + _t(x - 60, y + 58, "hyoid", "#fde68a", 11)
+    def la(x, y):
+        r = _path(f"M{x} {y - 40} L{x + 10} {y - 14} L{x + 38} {y - 22} L{x + 20} {y} L{x + 38} {y + 22} L{x + 10} {y + 14} L{x} {y + 40} L{x - 10} {y + 14} L{x - 38} {y + 22} L{x - 20} {y} L{x - 38} {y - 22} L{x - 10} {y - 14} Z", "#0f766e", 1.5, "#5eead4") + _oval(x, y, 9, 7, "#134e4a", "none", 0)
+        return r + _t(x, y - 54, "Letterer-Siwe", _WHT, 11.5) + _t(x, y + 56, "Hand-Schuller-Christian", _WHT, 11.5) + _t(x, y + 72, "Eosinophilic granuloma", _WHT, 11.5)
+    def sc(x, y):
+        return _oval(x, y, 58, 50, "none", "#94a3b8", 3) + _oval(x, y, 48, 40, "#fbbf24", "#a16207", 2) + _oval(x, y, 22, 18, "#1e293b", "#cbd5e1", 2) + _t(x, y + 4, "axon", _WHT, 10) + _t(x, y - 26, "Schwann cell", "#1c1917", 10.5, weight="700") + _t(x, y + 66, "outer ring: basal lamina", "#cbd5e1", 11)
+    return _m12("FIVE MORE NAMES (TOM p1038)", [("GRANULAR CELL TUMOR", gr, [("Nerve, not muscle", _YEL)]), ("EAGLE SYNDROME", ea, [("Stylohyoid ligament ossified", _YEL)]), ("LANGERHANS CELL", la, [("One cell, three diseases", _YEL)]), ("SCHWANNOMA", sc, [("Only Schwann cells grow", _YEL)])],
+        [("Granules are lysosomes", _WHT), ("Neck pain, 1937", _WHT), ("Once histiocytosis X", _WHT), ("Once neurilemmoma", _WHT)], [("Traumatic bone cyst: empty, no epithelium, often no trauma. Now idiopathic bone cavity", _GRN)], cap=30, art=184)
+
+
+REGISTRY.update({"om_m50_" + k: v for k, v in {"overview": _svg_m50_overview, "bowen_leontiasis": _svg_m50_bowen_leontiasis, "primordial_globulomaxillary": _svg_m50_primordial_globulomaxillary, "median_cysts": _svg_m50_median_cysts, "aot": _svg_m50_aot, "cementomas": _svg_m50_cementomas, "giant_cell": _svg_m50_giant_cell, "other_terms": _svg_m50_other_terms}.items()})
+LAYMAN_ANALOGIES.update({"om_m50_" + k: {"title": t, "analogy": a} for k, t, a in (
+    ('overview', 'Renamed Streets', 'Old people use the old name, the map shows the new one; the examiner may ask for either.'),
+    ('bowen_leontiasis', 'Thief Behind the Fence', 'The cancer cells are all inside, but the fence, the basement membrane, still holds.'),
+    ('primordial_globulomaxillary', 'Empty Chair and Uninvited Guest', "Primordial cyst sits in the missing tooth's chair; the globulomaxillary cyst pushes in between two neighbors."),
+    ('median_cysts', 'One Room Seen From Two Doors', 'The palatal cyst behind the papilla and the incisive canal cyst are one room.'),
+    ('aot', 'Bag Pulled Too High', 'A dentigerous cyst covers the crown like a cap; this one is a bag pulled down over the root.'),
+    ('cementomas', 'Three People, One Surname', 'All were called cementoma; one is a scar, one a tumor, one a bone lesion.'),
+    ('giant_cell', 'Sponge With the Tap Open', 'Blood keeps coming in slowly, so the sponge swells but does not pulse.'),
+    ('other_terms', 'Wrong Passport', 'Granular cells carried a muscle passport until S-100 showed they were nerve.'),
+)})
+FLASHCARDS.update(_cards25(_chapters_of("om_controversial_terms")))
+# ---- END TOM Chapter 50

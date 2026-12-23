@@ -2210,3 +2210,24 @@ PAIRS.extend([
     {'id': 'comp_m49_au', 'title': 'Acetone versus Ammonia (TOM p1029)', 'table': [['Acetone', 'Diabetes'], ['Ammonia', 'Uremia']]},
 ])
 # ---- END TOM Chapter 49
+
+
+# ---- BEGIN TOM Chapter 50
+PRESETS.update({
+    'om_m50_overview': {'title': 'Old Name to New Name (TOM p1031-1038)', 'types': [{'name': 'Cysts', 'badge': 'Renamed', 'hemodynamics': 'Primordial: keratocyst | Traumatic: bone cavity', 'summary': 'Check the lining.'}, {'name': 'Midline cysts', 'badge': 'Discarded', 'hemodynamics': 'Globulomaxillary | Median mandibular', 'summary': 'No trapped epithelium.'}, {'name': 'Cementum', 'badge': 'Three names', 'hemodynamics': 'Dysplasia | Cementoblastoma | Ossifying fibroma', 'summary': 'Three natures.'}, {'name': 'Nerve', 'badge': 'Two names', 'hemodynamics': 'Schwannoma | Granular cell tumor', 'summary': 'S-100.'}, {'name': 'Histiocyte', 'badge': 'One name', 'hemodynamics': 'Langerhans cell histiocytosis', 'summary': 'Three forms.'}]},
+    'om_m50_primordial_globulomaxillary': {'title': 'Pear Between Lateral and Canine (TOM p1033-1034)', 'types': [{'name': 'Lateral nonvital', 'badge': 'Radicular', 'hemodynamics': 'Pulp test first', 'summary': 'Treat the tooth.'}, {'name': 'Teeth vital', 'badge': 'Keratocyst or lateral periodontal', 'hemodynamics': 'Aspirate | Biopsy', 'summary': 'Odontogenic.'}, {'name': 'Unerupted canine', 'badge': 'Adenomatoid tumor', 'hemodynamics': 'Pebbles', 'summary': 'Look past the neck.'}, {'name': 'Dry tap', 'badge': 'Bone cavity', 'hemodynamics': 'Empty', 'summary': 'No lining.'}]},
+    'om_m50_giant_cell': {'title': 'Multilocular Swelling (TOM p1037)', 'types': [{'name': 'Under 30, molar', 'badge': 'Aneurysmal bone cyst', 'hemodynamics': 'Rapid | Soap bubble', 'summary': 'No bruit.'}, {'name': 'Under 20, front', 'badge': 'Giant cell granuloma', 'hemodynamics': 'Unclear margin', 'summary': 'May regress.'}, {'name': 'Bruit', 'badge': 'Hemangioma', 'hemodynamics': 'Profuse blood', 'summary': 'Do not open.'}, {'name': 'Both sides, child', 'badge': 'Cherubism', 'hemodynamics': 'Bilateral', 'summary': 'Younger.'}]},
+})
+SPOTTERS.extend([
+    {'id': 'spot_m50_pear', 'title': 'Pear Between Two Roots', 'clue': 'Pear-shaped radiolucency between upper lateral incisor and canine, roots diverging, teeth vital.', 'diagnosis': 'So-called globulomaxillary cyst.', 'viva_pearl': 'Today odontogenic or radicular (TOM p1033-1034).'},
+    {'id': 'spot_m50_w', 'title': 'Jaw Like a W', 'clue': 'Lower border of the mandible drops on both sides, dense like a cumulus cloud.', 'diagnosis': 'Leontiasis ossea.', 'viva_pearl': "Look for fibrous dysplasia or Paget's disease (TOM p1032)."},
+    {'id': 'spot_m50_aot', 'title': 'Pebbles Around a Canine', 'clue': 'Teenage girl; radiolucency around an impacted upper canine beyond its neck, small dots inside.', 'diagnosis': 'Adenomatoid odontogenic tumor.', 'viva_pearl': 'Dentigerous cyst stops at the neck (TOM p1035-1036).'},
+    {'id': 'spot_m50_soap', 'title': 'Soap Bubbles in the Molar Region', 'clue': 'Rapid firm swelling in a girl of 17, fine septa, ballooned cortex, no bruit.', 'diagnosis': 'Aneurysmal bone cyst.', 'viva_pearl': 'No aneurysm, no lining (TOM p1037).'},
+    {'id': 'spot_m50_sty', 'title': 'Bony Cord From the Skull to the Hyoid', 'clue': 'Neck pain; panoramic film shows a very long styloid.', 'diagnosis': 'Eagle syndrome.', 'viva_pearl': 'Stylohyoid ligament ossified (TOM p1038).'},
+])
+PAIRS.extend([
+    {'id': 'comp_m50_ad', 'title': 'Adenomatoid Tumor versus Dentigerous Cyst (TOM p1035-1036)', 'table': [['Adenomatoid tumor', 'Beyond the neck, pebbles'], ['Dentigerous cyst', 'Crown only']]},
+    {'id': 'comp_m50_ah', 'title': 'Aneurysmal Bone Cyst versus Hemangioma (TOM p1037)', 'table': [['Aneurysmal bone cyst', 'No bruit'], ['Hemangioma', 'Bruit']]},
+    {'id': 'comp_m50_cc', 'title': 'Cemento-osseous Dysplasia versus Cementoblastoma (TOM p1036)', 'table': [['Dysplasia', 'Disorganized reaction'], ['Cementoblastoma', 'Neoplasm on a molar root']]},
+])
+# ---- END TOM Chapter 50

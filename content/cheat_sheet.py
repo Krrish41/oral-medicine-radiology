@@ -1550,6 +1550,20 @@ CHAPTERS = [
 | **Systemic odors** | Acetone, ammonia, mousy, sour | Diabetes, kidney, liver, stomach (TOM p1029) |
 | **Osmoscope** | Po1 to Po6 | Above Po3 is halitosis (TOM p1029) |
 | **Treatment** | Find the source; tongue and floss | Refer if no oral cause (TOM p1029) |"""
+            },
+            {
+                "title": "TOM Chapter 50: Controversial Diseases and Terminologies",
+                "content": """| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Bowen's disease** | Carcinoma in situ; sun, arsenic | No bleeding under the scale (TOM p1031) |
+| **Leontiasis ossea** | Sign of fibrous dysplasia, Paget | W jaw, cumulus cloud (TOM p1032) |
+| **Primordial cyst** | Keratocyst; tooth missing | Third molar, ramus (TOM p1032-1033) |
+| **Globulomaxillary cyst** | Pear, lateral and canine | Discarded; test vitality (TOM p1033-1034) |
+| **Median palatine cyst** | Midline, amber fluid | Nasopalatine extension (TOM p1034-1035) |
+| **Adenomatoid tumor** | 16 years, female, upper canine | Pebbles; past the neck (TOM p1035) |
+| **Cementomas** | Dysplasia, cementoblastoma, ossifying fibroma | Lower first molar (TOM p1036) |
+| **Aneurysmal bone cyst** | Under 30, molar, soap bubble | No bruit, vital teeth (TOM p1037) |
+| **Others** | Granular S-100; LCH; bone cavity; schwannoma | Eagle: styloid (TOM p1038) |"""
             }
         ]
     }
