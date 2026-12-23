@@ -592,3 +592,185 @@ FLASHCARDS.update({
         {"q": "Crosstalk?", "a": "Interference between adjacent slices (p329)."},
     ],
 })
+
+
+# ---------------------------------------------------------------- DMR Chapter 16
+
+def _svg_r16_scan():
+    p = [_panel(24, 50, 420, 300, "ROTATIONAL"), _panel(456, 50, 420, 300, "LINEAR")]
+    p += [_circ(234, 200, 95, _G, "none", 1.2), f'<ellipse cx="234" cy="200" rx="44" ry="54" fill="#24365e" stroke="{_W}"/>', _circ(234, 200, 5, _RED, _RED), _t(234, 272, "fixed axis", "#fca5a5")]
+    for x, y in [(150, 100), (310, 100)]:
+        p += [_rect(x - 16, y - 9, 32, 18, _Y, "#3a2f10"), _line(x, y + 9, 468 - x, 291, _Y, True)]
+    p += [_arr(180, 92, 285, 92, _V), _line(125, 300, 190, 300, _GREEN, False, 5), _line(278, 300, 343, 300, _GREEN, False, 5), _t(234, 316, "moving film", "#6ee7b7"), _t(234, 334, "Two to four scanograms, viewed on a stereoscope", _W, 11)]
+    p += [_rect(530, 88, 40, 20, _Y, "#3a2f10"), _t(550, 80, "beam", "#fde68a"), _arr(580, 98, 760, 98, _V), _line(550, 108, 550, 285, _Y), _rect(520, 140, 290, 110, _W, "#24365e"), _t(690, 199, "Maxillofacial complex", _W, 11), _line(510, 292, 590, 292, _GREEN, False, 6), _arr(600, 292, 770, 292, _V), _t(690, 312, "film moves with the beam", "#6ee7b7"), _t(666, 334, "Posteroanterior and lateral scans", _W, 11)]
+    p += [_t(450, 378, "Narrow fan beam + moving film = higher contrast and detail than a standard radiograph", _Y, 12, "middle", 700), _t(450, 402, "Rotational: periodontal and periapical disease. Linear: a panoramic view that has been straightened out", "#cbd5e1", 11)]
+    return _svg(900, 440, "SCANOGRAPHY (DMR p340)", p)
+
+
+def _svg_r16_nuclear():
+    p = [_panel(24, 50, 300, 370, "THE PATIENT IS THE SOURCE")]
+    p += [f'<ellipse cx="174" cy="165" rx="58" ry="72" fill="#24365e" stroke="{_W}"/>', _circ(208, 190, 13, _Y, "#3a2f10", 2), _t(174, 150, "Patient", _W)]
+    for dy in (-24, 0, 24):
+        p.append(_arr(222, 190 + dy / 3, 290, 190 + dy, _Y))
+    p += [_t(174, 258, "Tracer in the target tissue", "#fde68a", 11), _t(174, 276, "gives off gamma rays")]
+    for i, (a, b) in enumerate([("99m Tc", "salivary, thyroid, bone, liver"), ("131 I", "thyroid"), ("67 Ga", "tumors, inflammation"), ("81 Kr", "lung")]):
+        p += [_t(44, 312 + i * 24, a, "#93c5fd", 11, "start", 700), _t(104, 312 + i * 24, b, _W, 11, "start")]
+    p += [_panel(338, 50, 260, 370, "GAMMA CAMERA"), _flow(358, 84, 220, 42, ["Gamma rays from the patient", "Scintillation crystal fluoresces", "Photomultiplier tube amplifies", "Signal digitized", "Computer image (scintigram)"], 20, [_Y, _GREEN, "#60a5fa", "#60a5fa", _V])]
+    p += [_panel(612, 50, 264, 370, "USES AND LIMITS")]
+    for i, (s, c) in enumerate([("Salivary gland function", _W), ("Bone metastases", _W), ("Bone grafts", _W), ("Condylar hyperplasia: growth", _W), ("Thyroid; blood-brain barrier", _W)]):
+        p.append(_t(744, 102 + i * 24, s, c, 11))
+    p += [_box(632, 220, 224, 40, "Sensitivity very great", _GREEN), _box(632, 270, 224, 40, "Specificity very low", _RED), _box(632, 320, 224, 40, "Resolution poor", _RED), _t(744, 390, "Salivary scan FIRST, sialogram later", _Y, 11.5, "middle", 700)]
+    return _svg(900, 440, "RADIONUCLIDE IMAGING (DMR p340-342)", p)
+
+
+def _svg_r16_us():
+    p = [_panel(24, 50, 300, 370, "PULSE AND ECHO")]
+    p += [_rect(134, 84, 80, 34, _Y, "#3a2f10"), _t(174, 105, "Transducer", "#fde68a"), _line(50, 122, 298, 122, _W), _t(272, 116, "skin", _G), f'<ellipse cx="174" cy="225" rx="70" ry="45" fill="#0b1329" stroke="#60a5fa" stroke-width="2"/>', _t(174, 229, "Cyst (fluid)", "#93c5fd")]
+    p += [_arr(160, 122, 160, 176, _Y), _arr(190, 176, 190, 124, _GREEN), _arr(125, 122, 125, 300, _Y), _arr(228, 300, 228, 124, _GREEN), _t(174, 322, "Yellow: sound sent. Green: echo", _W), _t(174, 346, "Greater impedance difference"), _t(174, 361, "= more sound reflected"), _t(174, 392, "Piezoelectric (quartz) crystal", "#fde68a"), _t(174, 408, "sends and receives", "#fde68a")]
+    p += [_panel(338, 50, 260, 180, "A-SCAN: AMPLITUDE"), _line(360, 195, 580, 195, _G), _path("M360 195 L385 195 L390 110 L395 195 L460 195 L465 120 L470 195 L535 195 L540 135 L545 195 L580 195", _GREEN), _t(428, 160, "no echo"), _t(428, 174, "in fluid"), _t(468, 218, "Spikes: distance, cyst or solid", _W)]
+    p += [_panel(338, 240, 260, 180, "B-SCAN: BRIGHTNESS"), _rect(400, 274, 136, 96, _G, "#0b1329")]
+    import math
+    for i in range(26):
+        a = i * math.pi / 13
+        p.append(_circ(round(468 + 44 * math.cos(a), 1), round(322 + 28 * math.sin(a), 1), 2.6 if i % 2 else 1.8, _W, _W))
+    p += [_t(468, 390, "Spots form a two dimensional image", _W), _t(468, 407, "Salivary gland and thyroid swellings")]
+    p += [_panel(612, 50, 264, 370, "FACTS")]
+    for i, (s, c) in enumerate([("Ultrasound: above 20 kHz", "#fde68a"), ("Diagnostic: 1 to 20 MHz", "#fde68a"), ("Continuous type: two transducers,", _W), ("heart sounds and blood flow", _W), ("Choice for solid or cystic lesions", "#6ee7b7"), ("Parotid: calculus, biopsy site", _W), ("Neck: nodes, carotid artery", _W), ("Not ionizing, inexpensive", "#6ee7b7"), ("Absorbed by bone", "#fca5a5"), ("Very operator dependent", "#fca5a5")]):
+        p.append(_t(744, 104 + i * 32, s, c, 11.5))
+    return _svg(900, 440, "DIAGNOSTIC ULTRASOUND (DMR p342-344)", p)
+
+
+def _svg_r16_tmj():
+    p = []
+
+    def joint(x, head, perf):
+        o = [_panel(x, 50, 280, 300, head)]
+        o += [_path(f"M{x + 20} 150 Q{x + 60} 100 {x + 125} 104 Q{x + 180} 108 {x + 200} 160 Q{x + 225} 190 {x + 262} 165", _W, 4)]
+        o += [_path(f"M{x + 52} 158 Q{x + 85} 122 {x + 130} 124 Q{x + 172} 128 {x + 188} 178", "#fde68a", 9)]
+        o += [_path(f"M{x + 66} 186 Q{x + 95} 152 {x + 130} 154 Q{x + 162} 157 {x + 172} 196", "#fde68a", 9)]
+        o += [_path(f"M{x + 56} 173 Q{x + 90} 137 {x + 130} 139 Q{x + 168} 142 {x + 181} 188", "#475569", 9)]
+        if perf:
+            o += [_line(x + 121, 126, x + 121, 152, "#fde68a", False, 8), _t(x + 140, 92, "perforation", "#fca5a5"), _line(x + 121, 124, x + 135, 96, _RED)]
+        o += [_path(f"M{x + 92} 300 L{x + 96} 235 Q{x + 78} 215 {x + 88} 190 Q{x + 122} 158 {x + 156} 192 Q{x + 166} 215 {x + 146} 235 L{x + 142} 300", _W, 2.5, "#24365e"), _t(x + 120, 222, "Condyle", _W)]
+        return o
+    p += joint(24, "NORMAL ARTHROGRAM", False) + [_t(240, 240, "Dark band = disk", "#93c5fd"), _t(240, 256, "Yellow = contrast", "#fde68a"), _t(164, 334, "Radiolucent disk between two opaque spaces", _W)]
+    p += joint(316, "BOTH SPACES FILL FROM ONE INJECTION", True) + [_t(456, 334, "Communication = pathological", "#fca5a5")]
+    p += [_panel(608, 50, 268, 300, "ARTHROSCOPY"), _t(742, 100, "Direct view inside the joint", _W, 11)]
+    for i, s in enumerate(["Wash out with saline", "Introduce steroids", "Divide adhesions", "Remove loose bodies"]):
+        p.append(_box(630, 116 + i * 46, 224, 36, s, _GREEN))
+    p += [_t(742, 320, "Last investigation before open surgery", "#fde68a")]
+    p += [_t(450, 380, "Arthrography: 0.5 to 1 ml of iodine compound, LOWER space first, then upper; films closed and in stages of opening", _Y, 11.5, "middle", 700), _t(450, 404, "Avoid in iodine hypersensitivity and acute joint infection; too much contrast may rupture the capsule", "#fca5a5", 11)]
+    return _svg(900, 440, "TMJ ARTHROGRAPHY AND ARTHROSCOPY (DMR p344-345)", p)
+
+
+def _svg_r16_xero():
+    p = []
+    st = ["1. UNIFORM CHARGE", "2. EXPOSURE", "3. TONER", "4. EDGE ENHANCED"]
+    for i, h in enumerate(st):
+        x = 20 + i * 217
+        p += [_panel(x, 50, 209, 200, h), _rect(x + 15, 190, 179, 14, _Y, "#3a2f10")]
+        if i == 0:
+            p += [_t(x + 27 + k * 22, 184, "+", _RED, 14, "middle", 700) for k in range(8)] + [_t(x + 104, 226, "Selenium-coated plate", "#fde68a")]
+        else:
+            ks = [2, 3, 4, 5]
+            p += [_t(x + 27 + k * 22, 184, "+", _RED, 14, "middle", 700) for k in ks]
+        if i == 1:
+            p += [_rect(x + 62, 118, 88, 36, _W, "#24365e"), _t(x + 106, 140, "Thick part", _W)] + [_arr(x + a, 84, x + a, 172, _V, 1.5) for a in (27, 45, 170, 188)] + [_t(x + 104, 226, "Charge stays under thick part", "#cbd5e1")]
+        if i == 2:
+            p += [_circ(x + 71 + k * 13, 166 - (k % 3) * 9, 4, _G, _G) for k in range(6)] + [_t(x + 104, 120, "Charged powder", _W), _t(x + 104, 226, "drawn to the charge pattern", "#cbd5e1")]
+        if i == 3:
+            p += [_rect(x + 60, 158, 92, 12, _G, _G), _rect(x + 60, 134, 10, 36, _W, _W), _rect(x + 142, 134, 10, 36, _W, _W), _t(x + 106, 110, "More toner at the borders", _W), _t(x + 104, 226, "same effect as mach bands", "#cbd5e1")]
+    p += [_panel(20, 262, 425, 158, "TWO KINDS OF IMAGE"), _box(36, 296, 190, 52, "Positive voltage behind plate|dense parts DARK", _V), _box(240, 296, 190, 52, "Negative voltage behind plate|dense parts WHITE", _GREEN), _t(232, 374, "Print on paper is a mirror image (reversed 180 degrees)", _W, 11), _t(232, 398, "Systems: Medical 125 and Dental 110", "#fde68a", 11)]
+    p += [_panel(455, 262, 425, 158, "FOR AND AGAINST"), _t(667, 308, "One third the exposure; dry image in about 20 seconds", "#6ee7b7", 11), _t(667, 330, "Wide latitude: bone and soft tissue on one film", "#6ee7b7", 11), _t(667, 352, "Alveolar crest, caries, fine ducts well seen", "#6ee7b7", 11), _t(667, 378, "Edge artifacts; expensive processor", "#fca5a5", 11), _t(667, 400, "High dose for extraoral techniques", "#fca5a5", 11)]
+    return _svg(900, 440, "XERORADIOGRAPHY (DMR p345-348)", p)
+
+
+def _svg_r16_media():
+    p = [_panel(24, 50, 330, 370, "GLAND FILLED WITH CONTRAST MEDIUM")]
+    p += [_path("M40 235 C90 250 130 205 185 215 C225 222 255 205 285 190", _Y, 5)]
+    for d in ["M150 213 C165 170 185 150 195 115", "M185 215 C205 185 235 165 245 125", "M215 218 C250 210 285 165 300 150", "M165 212 C180 250 205 275 210 320", "M205 217 C235 245 265 265 275 305", "M240 214 C275 225 300 240 315 245", "M178 160 C168 145 158 135 152 120", "M228 172 C250 160 262 150 272 130", "M193 265 C178 280 170 295 168 315", "M250 260 C245 280 246 300 246 322"]:
+        p.append(_path(d, _Y, 2.4))
+    p += [_t(78, 268, "Main duct", "#fde68a"), _line(78, 256, 88, 238, _G), _t(189, 352, "Fine ducts show only if the", _W), _t(189, 367, "medium is thin enough to reach them", _W), _t(189, 396, "Added teaching sketch, not a book figure", _G)]
+    p += [_panel(368, 50, 508, 262, "WATER SOLUBLE OR FAT SOLUBLE?"), _t(560, 94, "Water soluble", "#93c5fd", 12, "middle", 700), _t(762, 94, "Fat soluble (oil)", "#fde68a", 12, "middle", 700)]
+    for i, (a, b, c) in enumerate([("Viscosity", "Low", "High"), ("Pressure", "Lower", "Higher"), ("Pain", "Less", "Usual"), ("If it escapes", "No granuloma", "Foreign body reaction"), ("Opacity", "Not as good", "Satisfactory"), ("Excretion", "Very rapid", "Slow"), ("Example", "Hydropaque, Renografin", "Ethidol")]):
+        y = 120 + i * 27
+        p += [_t(384, y, a, _G, 11, "start", 700), _t(560, y, b, _W, 11), _t(762, y, c, _W, 11), _line(384, y + 9, 860, y + 9, "#24365e")]
+    p += [_panel(368, 322, 508, 98, "CONTRAINDICATIONS"), _t(622, 366, "Iodine sensitivity; acute inflammation of the gland", "#fca5a5", 11.5), _t(622, 388, "Do thyroid function tests before sialography", _W, 11.5), _t(622, 408, "Earlier nausea after contrast is not a contraindication")]
+    return _svg(900, 440, "SIALOGRAPHY: INDICATIONS AND CONTRAST MEDIA (DMR p348-350)", p)
+
+
+def _svg_r16_steps():
+    p = [_panel(24, 50, 270, 370, "STEPS"), _flow(44, 84, 230, 42, ["1. Plain film", "2a. Find and probe the duct", "2b. Cannula: tissue stop fits tight", "2c. Inject slowly, fluoroscopy", "3. Remove cannula, lemon or gum"], 18, ["#60a5fa", _Y, _Y, _Y, _GREEN]), _t(159, 396, "Films 5 minutes later: normal", "#6ee7b7", 11), _t(159, 411, "gland has emptied 100 percent", "#6ee7b7", 11)]
+    for x, h, rows, col in [(308, "PAROTID", [("Orifice", "Cheek papilla by the", "first or second molar"), ("Cannula", "Side hole", ""), ("Tip", "Turn the cheek outward:", "duct is tortuous"), ("Volume", "0.76 to 1.00 ml", ""), ("Views", "AP mouth open; reverse", "basilar (deep part)")], _Y), (596, "SUBMANDIBULAR", [("Orifice", "Papilla at the side of", "the lingual frenum"), ("Cannula", "End terminal hole", ""), ("Tip", "Probe about 5 cm, to back", "border of mylohyoid"), ("Volume", "0.0 to 0.75 ml (as printed)", ""), ("Views", "Lateral oblique; occlusal", "(sialolith)")], "#60a5fa")]:
+        p.append(_panel(x, 50, 280, 270, h))
+        for i, (a, b, c) in enumerate(rows):
+            y = 102 + i * 43
+            p += [_t(x + 14, y, a, col, 11, "start", 700), _t(x + 76, y, b, _W, 11, "start"), _t(x + 76, y + 14, c, _W, 11, "start")]
+    p += [_panel(308, 332, 568, 88, "STOP INJECTING WHEN"), _t(592, 376, "gland is full   -   dye extravasates   -   patient feels mild discomfort", "#fca5a5", 12, "middle", 700), _t(592, 402, "Water soluble medium: parenchymal phase. Fat soluble medium: evacuation phase")]
+    return _svg(900, 440, "SIALOGRAPHY: PROCEDURE (DMR p350-351)", p)
+
+
+REGISTRY.update({
+    "rad_r16_scanography": _svg_r16_scan,
+    "rad_r16_nuclear_medicine": _svg_r16_nuclear,
+    "rad_r16_diagnostic_ultrasound": _svg_r16_us,
+    "rad_r16_tmj_arthrography_arthroscopy": _svg_r16_tmj,
+    "rad_r16_xeroradiography": _svg_r16_xero,
+    "rad_r16_sialography_indications_media": _svg_r16_media,
+    "rad_r16_sialography_procedure": _svg_r16_steps,
+})
+
+LAYMAN_ANALOGIES.update({
+    "rad_r16_scanography": {"title": "A Photocopier for the Face", "analogy": "A photocopier moves a thin bar of light along the page. Scanography moves a thin fan of X-rays along the jaws, so little stray radiation blurs the picture."},
+    "rad_r16_nuclear_medicine": {"title": "Fireflies in the Dark", "analogy": "The tracer is like fireflies that gather only where there is food. You see where the activity is, not the shape of the room."},
+    "rad_r16_diagnostic_ultrasound": {"title": "Shouting Into a Valley", "analogy": "Shout and wait for the echo: the delay tells you how far the cliff is and the loudness tells you how hard it is. The crystal both shouts and listens."},
+    "rad_r16_tmj_arthrography_arthroscopy": {"title": "Testing a Tyre Under Water", "analogy": "Fill one side of the disk with contrast; if it appears on the other side, there is a hole. Arthroscopy is putting a camera inside to look at the hole."},
+    "rad_r16_xeroradiography": {"title": "Dust on a Charged Balloon", "analogy": "Rub a balloon and dust sticks where the charge is. X-rays rub off some of the charge and powder sticks to what is left, thickest along the edges."},
+    "rad_r16_sialography_indications_media": {"title": "Pouring Paint Into a Tree of Pipes", "analogy": "Thin paint runs into the smallest pipes and washes out quickly; thick oil paint shows up better but needs force and stains whatever it leaks into."},
+    "rad_r16_sialography_procedure": {"title": "Filling and Emptying a Sponge", "analogy": "Fill the sponge gently until it is just full, take its picture, then squeeze with a lemon and see whether it empties in 5 minutes."},
+})
+
+FLASHCARDS.update({
+    "rad_r16_scanography": [
+        {"q": "Scanography?", "a": "Narrow fan beam scans the area onto a moving film (p340)."},
+        {"q": "Unit?", "a": "Soredex Scanora (p340)."},
+        {"q": "Rotational use?", "a": "Periodontal disease and periapical lesions (p340)."},
+        {"q": "Laser optical storage source?", "a": "Laser diode (p351)."},
+    ],
+    "rad_r16_nuclear_medicine": [
+        {"q": "Source of radiation?", "a": "The patient (p341)."},
+        {"q": "Salivary gland tracer?", "a": "99m Tc-pertechnetate (p342)."},
+        {"q": "Bone scan shows?", "a": "Altered bone metabolism (p342)."},
+        {"q": "Scan or sialogram first?", "a": "Scan (p342)."},
+    ],
+    "rad_r16_diagnostic_ultrasound": [
+        {"q": "Diagnostic frequency?", "a": "1 to 20 MHz (p343)."},
+        {"q": "A-scan?", "a": "Amplitude spikes (p343)."},
+        {"q": "B-scan?", "a": "Brightness spots (p343)."},
+        {"q": "Investigation of choice for?", "a": "Solid versus cystic lesions (p344)."},
+    ],
+    "rad_r16_tmj_arthrography_arthroscopy": [
+        {"q": "Contrast volume?", "a": "0.5 to 1 ml, lower space first (p345)."},
+        {"q": "Disk on arthrogram?", "a": "Radiolucent void (p345)."},
+        {"q": "Perforation sign?", "a": "Both spaces fill from one injection (p345)."},
+        {"q": "Arthroscopy place?", "a": "Last investigation before open surgery (p345)."},
+    ],
+    "rad_r16_xeroradiography": [
+        {"q": "Receptor?", "a": "Selenium-coated charged plate (p347)."},
+        {"q": "Exposure?", "a": "One third of conventional (p348)."},
+        {"q": "Hallmark?", "a": "Edge enhancement (p345)."},
+        {"q": "Positive image?", "a": "Dense parts dark (p347)."},
+    ],
+    "rad_r16_sialography_indications_media": [
+        {"q": "Contraindications?", "a": "Iodine sensitivity, acute inflammation (p349)."},
+        {"q": "Water soluble media?", "a": "Hydropaque, Renografin (p350)."},
+        {"q": "Fat soluble medium?", "a": "Ethidol (p350)."},
+        {"q": "Which opacifies better?", "a": "Fat soluble (p349)."},
+    ],
+    "rad_r16_sialography_procedure": [
+        {"q": "Parotid volume?", "a": "0.76 to 1.00 ml (p350)."},
+        {"q": "Cannula tips?", "a": "Side hole parotid, end hole submandibular (p350)."},
+        {"q": "Normal emptying?", "a": "100 percent in 5 minutes (p351)."},
+        {"q": "Sialolith view?", "a": "Occlusal (p351)."},
+    ],
+})

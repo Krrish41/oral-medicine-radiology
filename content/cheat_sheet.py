@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 15; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5, 6 (with DMR Chapter 23), 7 (with DMR Chapter 34).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 16; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5, 6 (with DMR Chapter 23), 7 (with DMR Chapter 34).
 """
 
 CHAPTERS = [
@@ -1249,6 +1249,23 @@ CHAPTERS = [
 | **Contraindications** | Pacemaker, insulin pump, ferromagnetic implants | Fetus only after first trimester (DMR p326) |
 | **Quenching** | Helium escapes, replaces oxygen | Oxygen monitor, evacuate (DMR p327) |
 | **Units** | 1 T = 10,000 G; SAR in watts/kg | (DMR p327, p331) |"""
+            },
+            {
+                "title": "52. Radiology Chapter 16: Specialized Imaging Techniques",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Scanography** | Narrow fan beam, moving film | Rotational (stereoscope) and linear; Scanora (DMR p340) |
+| **Radionuclide imaging** | Patient is the source; functional | High sensitivity, low specificity (DMR p340-342) |
+| **Tracers** | 99m Tc salivary and bone; 131 I thyroid; 67 Ga tumors; 81 Kr lung | (DMR p342) |
+| **Salivary scan** | Functional; do it before sialography | Sialography inflames the gland (DMR p342) |
+| **Ultrasound** | Above 20 kHz; diagnostic 1-20 MHz | Choice for solid versus cystic (DMR p343-344) |
+| **A-scan / B-scan** | Amplitude spikes / brightness spots | Compound B-scan for salivary glands (DMR p343) |
+| **TMJ arthrography** | 0.5 to 1 ml, lower space first | Both spaces fill from one = perforation (DMR p345) |
+| **Arthroscopy** | Direct view; lavage, steroid, adhesions, loose bodies | Last step before open surgery (DMR p345) |
+| **Xeroradiography** | Selenium plate, toner, edge enhancement | One third exposure, 20 seconds (DMR p345-348) |
+| **Sialography volume** | Parotid 0.76-1.00 ml; submandibular 0.0-0.75 ml as printed | Stop at mild discomfort (DMR p350) |
+| **Contrast media** | Water soluble: Hydropaque, Renografin; fat soluble: Ethidol | Avoid in acute inflammation, iodine sensitivity (DMR p349-350) |
+| **Emptying** | 100 percent in 5 minutes | Lemon or gum as sialagogue (DMR p351) |"""
             }
         ]
     }

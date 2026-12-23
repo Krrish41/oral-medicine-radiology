@@ -94,3 +94,28 @@ PAIRS.extend([
     {"id": "comp_r15_t1_t2", "title": "T1-weighted versus T2-weighted Images (DMR p309-311)", "table": [["T1-weighted", "Short TR, short TE; fat image", "CSF black; shows normal anatomy, TMJ"], ["T2-weighted", "Long TR, long TE; water image", "CSF white; shows inflammation and disease"]]},
     {"id": "comp_r15_positive_negative", "title": "Positive versus Negative MR Contrast Media (DMR p321-322)", "table": [["Positive", "Gadolinium; shortens T1", "Bright on T1-weighted images"], ["Negative", "SPIO; faster dephasing", "Dark on T2-weighted images"]]},
 ])
+
+
+# ---------------------------------------------------------------- DMR Chapter 16
+PRESETS.update({
+    "rad_r16_diagnostic_ultrasound": {
+        "title": "Ultrasound Scans (DMR p343-344)",
+        "types": [
+            {"name": "A-scan", "badge": "Amplitude", "hemodynamics": "Spikes | Depth", "summary": "Distances, cystic or solid, eye dimensions, root apex."},
+            {"name": "Time position B-scan", "badge": "Brightness", "hemodynamics": "Motion", "summary": "Dynamic structures such as the cardiovascular system."},
+            {"name": "Compound B-scan", "badge": "Brightness", "hemodynamics": "Two Dimensional", "summary": "Soft tissue swellings of salivary gland or thyroid."},
+            {"name": "Continuous", "badge": "Two Transducers", "hemodynamics": "Frequency Change", "summary": "Heart sounds and patterns of blood flow."},
+        ]
+    },
+})
+
+SPOTTERS.extend([
+    {"id": "spot_r16_salivary_scan", "title": "Cold Area on a Salivary Gland Scan", "clue": "A salivary scan 30 minutes after 99m technetium pertechnetate shows a sharply demarcated area of diminished uptake in one parotid.", "diagnosis": "Space occupying lesion of the parotid; in the book it proved to be a benign mixed tumor.", "viva_pearl": "The scan is a functional study and is done before sialography (DMR p341-342)."},
+    {"id": "spot_r16_arthrogram", "title": "Contrast in Both TMJ Spaces", "clue": "After injecting only the lower joint space, contrast medium appears in the upper space as well.", "diagnosis": "Perforation of the disk or its attachment.", "viva_pearl": "There is no normal communication between the two spaces (DMR p345)."},
+    {"id": "spot_r16_xeroradiograph", "title": "Lateral Skull Image with Sharp Outlined Edges", "clue": "A cephalometric image on paper shows bone and soft tissue together, with every border strongly outlined.", "diagnosis": "Xeroradiograph with edge enhancement.", "viva_pearl": "Wide latitude shows hard and soft tissue landmarks on one film (DMR p346-348)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_r16_contrast_media", "title": "Water Soluble versus Fat Soluble Sialographic Media (DMR p349-350)", "table": [["Water soluble", "Low viscosity, low pressure, less pain", "Rapid excretion; weaker opacity; Renografin"], ["Fat soluble", "Viscous, high pressure, painful", "Slow excretion; good opacity; foreign body reaction"]]},
+    {"id": "comp_r16_scan_sialogram", "title": "Salivary Scan versus Sialogram (DMR p342)", "table": [["Salivary scan", "Functional; 99m Tc tracer", "Done first"], ["Sialogram", "Anatomic; contrast medium", "Done second"]]},
+])

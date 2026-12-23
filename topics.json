@@ -15238,18 +15238,151 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 101,
-    "readingTime": "101 min read",
+    "id": "scanography-and-radiographic-image-storage-via-laser-optical-technology",
+    "title": "Scanography and Radiographic Image Storage via Laser Optical Technology",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "omr",
     "portalName": "Oral Medicine and Radiology Pro",
     "paper": "Year IV \u00b7 OMR",
     "chapter": 803,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/scanography-and-radiographic-image-storage-via-laser-optical-technology",
+    "order": 803,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "scanography-and-radiographic-image-storage-via-laser-optical-technology"
+    ]
+  },
+  {
+    "id": "nuclear-medicine-radionuclide-imaging-tracers-gamma-camera-bone-scan-and-salivary-scan",
+    "title": "Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 804,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/nuclear-medicine-radionuclide-imaging-tracers-gamma-camera-bone-scan-and-salivary-scan",
+    "order": 804,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "nuclear-medicine-radionuclide-imaging-tracers-gamma-camera-bone-scan-and-salivary-scan"
+    ]
+  },
+  {
+    "id": "diagnostic-ultrasound-principle-transducer-a-scan-b-scan-continuous-ultrasound-and-clinical-applications",
+    "title": "Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 805,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/diagnostic-ultrasound-principle-transducer-a-scan-b-scan-continuous-ultrasound-and-clinical-applications",
+    "order": 805,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "diagnostic-ultrasound-principle-transducer-a-scan-b-scan-continuous-ultrasound-and-clinical-applications"
+    ]
+  },
+  {
+    "id": "tmj-arthrography-and-arthroscopy-technique-indications-information-obtained-limitations-and-advantages",
+    "title": "TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 806,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/tmj-arthrography-and-arthroscopy-technique-indications-information-obtained-limitations-and-advantages",
+    "order": 806,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "tmj-arthrography-and-arthroscopy-technique-indications-information-obtained-limitations-and-advantages"
+    ]
+  },
+  {
+    "id": "xeroradiography-principle-plate-latent-image-development-edge-enhancement-uses-advantages-and-disadvantages",
+    "title": "Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 807,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/xeroradiography-principle-plate-latent-image-development-edge-enhancement-uses-advantages-and-disadvantages",
+    "order": 807,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "xeroradiography-principle-plate-latent-image-development-edge-enhancement-uses-advantages-and-disadvantages"
+    ]
+  },
+  {
+    "id": "sialography-definition-indications-contraindications-and-water-soluble-versus-fat-soluble-contrast-media",
+    "title": "Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 808,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/sialography-definition-indications-contraindications-and-water-soluble-versus-fat-soluble-contrast-media",
+    "order": 808,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "sialography-definition-indications-contraindications-and-water-soluble-versus-fat-soluble-contrast-media"
+    ]
+  },
+  {
+    "id": "sialography-equipment-cannulation-filling-phase-radiographic-projections-and-evacuation-or-parenchymal-phase",
+    "title": "Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 809,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/sialography-equipment-cannulation-filling-phase-radiographic-projections-and-evacuation-or-parenchymal-phase",
+    "order": 809,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "sialography-equipment-cannulation-filling-phase-radiographic-projections-and-evacuation-or-parenchymal-phase"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
+    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 102,
+    "readingTime": "102 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 810,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "order": 803,
+    "order": 810,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omr",
