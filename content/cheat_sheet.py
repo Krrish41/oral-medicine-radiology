@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715).
 """
 
 CHAPTERS = [
@@ -974,6 +974,47 @@ CHAPTERS = [
 | **Gonads** | Hyper: short adult | Hypo: pointed chin, large sinuses (TOM p874) |
 | **Pregnancy** | Second trimester safest | Left side for supine hypotension (TOM p875) |
 | **Menopause** | 40 to 55 years | Burning mouth, desquamative gingivitis (TOM p875) |"""
+            },
+            {
+                "title": "40. Oral Medicine Chapter 34: Blood Disorders",
+                "content": """| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Blood composition** | Plasma 55, cells 45 percent | Serum has no fibrinogen; pH 7.4 (TOM p878) |
+| **Red cells and hemoglobin** | 120 days; 6.9 to 7.4 microns | Erythropoietin from the kidney (TOM p878) |
+| **White cells and platelets** | 4000 to 11000; 250,000 to 450,000 | Labor 17,000; newborn 20,000 (TOM p879) |
+| **Clotting factors** | I to XIII; three steps | VIII antihemophilic, IX Christmas, XIII stabilizing (TOM p879) |
+| **Anemia classes** | Loss, destruction, deficiency, poor production | Macrocytic, normocytic, microcytic (TOM p881) |
+| **Posthemorrhagic anemia** | Over 2000 mL: shock | Normocytic, normochromic (TOM p881-882) |
+| **Iron deficiency anemia** | Microcytic, hypochromic | Koilonychia; ferrous sulfate 300 mg, 6 months (TOM p882-883) |
+| **Plummer-Vinson syndrome** | Dysphagia, anemia, spoon nails, glossitis | Middle-aged women (TOM p883) |
+| **Erythroblastosis fetalis** | Rh-negative mother, D antigen | Green teeth, Rh hump (TOM p884) |
+| **Sickle cell anemia** | Valine at position 6 | Crisis; mental nerve paresthesia (TOM p885-886) |
+| **Sickle cell on film** | Hair on end; step-ladder | Avoid general anesthesia (TOM p886) |
+| **Thalassemia** | Alpha or beta chain not made | Chipmunk and rodent facies (TOM p887) |
+| **Thalassemia on film** | Hair on end; antrum lost | Desferrioxamine with transfusion (TOM p888-889) |
+| **Erythropoietic porphyria** | Uroporphyrinogen-I | Erythrodontia fluoresces (TOM p889) |
+| **Megaloblastic anemia** | B12 or folate | Hunter's glossitis; Howell-Jolly bodies (TOM p890) |
+| **Pernicious anemia** | No intrinsic factor | Schilling test; achlorhydria (TOM p890-891) |
+| **Aplastic anemia** | Pancytopenia, fatty marrow | Chloramphenicol, benzene (TOM p891-892) |
+| **Fanconi's anemia** | Pancytopenia with anomalies | Small thumb and head (TOM p892) |
+| **Uncommon anemias** | Warm IgG, cold IgM | Spherocytosis: splenectomy (TOM p892-893; DMR p713) |
+| **Dental care in anemia** | 10 g/dL for general anesthesia | Chlorhexidine 0.2 percent (TOM p893) |
+| **Polycythemia** | Vera above 18 g/dL | Crystal violet tongue; venesection 500 to 600 mL (TOM p893-894) |
+| **White cell disorders** | Quantitative, qualitative | Eosinophilia: allergy, parasites (TOM p894, p897) |
+| **Agranulocytosis** | Granulocytes below 100 | Necrotic ulcer without red border (TOM p895) |
+| **Cyclic neutropenia** | Every 21 days, 3 to 5 days | Below 500 in three cycles (TOM p896) |
+| **Neutropenia variants** | Idiopathic: maturation arrest | Monocytes compensate (TOM p896-898) |
+| **Lazy leukocyte and Chediak-Higashi** | Chemotaxis lost; giant granules | Albinism in Chediak-Higashi (TOM p897) |
+| **Thrombocytopenic purpura** | Platelets below 60,000 | Petechiae do not blanch (TOM p899) |
+| **Von Willebrand disease** | Autosomal dominant | Bleeding time long, count normal; no aspirin (TOM p901) |
+| **Aldrich and Glanzmann** | Small few platelets; no aggregation | Eczema; poor clot retraction (TOM p901-902) |
+| **Onyalai and thrombocytosis** | Blood blister; too many platelets | Africa; elderly (TOM p902-903) |
+| **Hemophilia** | A factor VIII; B factor IX | Clotting time long; hemarthrosis (TOM p903) |
+| **Dental care in hemophilia** | Intraligamentary, papillary injection | No aspirin, no intramuscular injection (TOM p904) |
+| **Factor V and fibrinogen lack** | Prothrombin time long; infinite | Plasma; fibrinogen (TOM p904-905) |
+| **Macroglobulinemia** | IgM binds factors | ESR very high; serum gels (TOM p905) |
+| **Osler-Rendu-Weber syndrome** | Autosomal dominant telangiectasia | Blanches; septal dermoplasty (TOM p905-906) |
+| **Rare bleeding and anticoagulants** | XIII: delayed 24 to 36 hours | Protamine; vitamin K1 (TOM p906) |"""
             }
         ]
     }

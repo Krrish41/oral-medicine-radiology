@@ -11666,3 +11666,479 @@ LAYMAN_ANALOGIES.update({
 })
 
 FLASHCARDS.update(_cards25(_chapters_of("om_endocrine")))
+
+
+# ---------------------------------------------------------------- TOM Chapter 34 with DMR Chapter 29 (blood disorders)
+
+def _rc34(x, y, r=14, kind="n"):
+    """Red cell. n normal, s small pale, m large, k sickle, o sphere, e ellipse."""
+    if kind == "k": return _path(f"M{x - r} {y - r * 0.7:.0f} Q{x} {y + r * 0.9:.0f} {x + r} {y - r * 0.7:.0f} Q{x} {y + r * 0.1:.0f} {x - r} {y - r * 0.7:.0f} Z", "#fca5a5", 1.2, "#dc2626")
+    if kind == "e": return _oval(x, y, r * 1.35, r * 0.65, "#dc2626", "#fca5a5", 1.2) + _oval(x, y, r * 0.5, r * 0.22, "#fca5a5", "none", 0)
+    if kind == "o": return _oval(x, y, r * 0.85, r * 0.85, "#991b1b", "#fca5a5", 1.2)
+    if kind == "s": return _oval(x, y, r * 0.75, r * 0.75, "#f87171", "#fca5a5", 1.2) + _oval(x, y, r * 0.5, r * 0.5, "#fee2e2", "none", 0)
+    k = 1.35 if kind == "m" else 1
+    return _oval(x, y, r * k, r * k, "#dc2626", "#fca5a5", 1.2) + _oval(x, y, r * k * (0.2 if kind == "m" else 0.36), r * k * (0.2 if kind == "m" else 0.36), "#fca5a5", "none", 0)
+
+
+def _wc34(x, y, kind, r=20):
+    """White cell. neu, eos, bas, lym, mon."""
+    f = {"neu": "#fbcfe8", "eos": "#fed7aa", "bas": "#c7d2fe", "lym": "#bae6fd", "mon": "#cbd5e1"}[kind]
+    c = _oval(x, y, r, r, f, "#94a3b8", 1.2)
+    if kind == "neu": return c + "".join(_oval(x + a * r / 20, y + b * r / 20, r * 0.3, r * 0.3, "#6d28d9", "none", 0) for a, b in ((-9, 2), (-1, -7), (8, 2)))
+    if kind == "eos": return c + _dots([(x + a * r / 20, y + b * r / 20) for a, b in ((-12, -6), (-4, -13), (6, -12), (13, -3), (11, 9), (0, 13), (-11, 8), (0, 0))], r * 0.12, "#ea580c") + _oval(x - r * 0.36, y, r * 0.33, r * 0.4, "#6d28d9", "none", 0) + _oval(x + r * 0.36, y, r * 0.33, r * 0.4, "#6d28d9", "none", 0)
+    if kind == "bas": return c + _oval(x, y, r * 0.5, r * 0.5, "#a78bfa", "none", 0) + _dots([(x + a * r / 20, y + b * r / 20) for a, b in ((-12, -6), (-3, -12), (7, -10), (12, 1), (8, 10), (-3, 12), (-11, 6), (0, 0), (-5, -2), (5, 3))], r * 0.15, "#312e81")
+    if kind == "lym": return c + _oval(x, y, r * 0.78, r * 0.78, "#5b21b6", "none", 0)
+    return c + _path(f"M{x - r * 0.6:.0f} {y - r * 0.3:.0f} Q{x} {y - r * 0.8:.0f} {x + r * 0.6:.0f} {y - r * 0.2:.0f} Q{x + r * 0.7:.0f} {y + r * 0.6:.0f} {x + r * 0.2:.0f} {y + r * 0.5:.0f} Q{x} {y} {x - r * 0.4:.0f} {y + r * 0.4:.0f} Q{x - r * 0.9:.0f} {y + r * 0.2:.0f} {x - r * 0.6:.0f} {y - r * 0.3:.0f} Z", "#5b21b6", 1, "#6d28d9")
+
+
+def _tube34(x, y, layers, w=36, h=110):
+    r, yy = "", y - h / 2
+    for frac, col in layers:
+        r += f'<rect x="{x - w / 2:.0f}" y="{yy:.0f}" width="{w}" height="{h * frac:.0f}" fill="{col}"/>'; yy += h * frac
+    return r + _path(f"M{x - w / 2:.0f} {y - h / 2 - 8:.0f} V{y + h / 2 - 8:.0f} Q{x - w / 2:.0f} {y + h / 2 + 8:.0f} {x} {y + h / 2 + 8:.0f} Q{x + w / 2:.0f} {y + h / 2 + 8:.0f} {x + w / 2:.0f} {y + h / 2 - 8:.0f} V{y - h / 2 - 8:.0f}", "#e2e8f0", 3)
+
+
+def _nail34(x, y, s=1.0):
+    """Finger from the side with a spoon-shaped nail."""
+    q = lambda a, b: f"{x + a * s:.0f} {y + b * s:.0f}"
+    return _path(f"M{q(-70, -16)} H{x + 20 * s:.0f} Q{q(58, -14)} {q(58, 6)} Q{q(56, 26)} {q(20, 26)} H{x - 70 * s:.0f} Z", "#7c2d12", 1.5, _SKN) + _path(f"M{q(6, -16)} Q{q(34, 6)} {q(66, -22)}", "#f8fafc", 5 * s)
+
+
+def _hair34(x, y, k=1.0, over=""):
+    """Skull vault with radiating spicules."""
+    import math
+    r = ""
+    for i in range(27):
+        a = math.radians(188 + i * 6.4)
+        r += _line(round(x + 62 * k * math.cos(a)), round(y + 52 * k * math.sin(a)), round(x + 84 * k * math.cos(a)), round(y + 72 * k * math.sin(a)), "#f1f5f9")
+    return _path(f"M{x - 62 * k:.0f} {y - 4} A{62 * k:.0f} {52 * k:.0f} 0 0 1 {x + 62 * k:.0f} {y - 4} Q{x + 60 * k:.0f} {y + 30 * k:.0f} {x + 22 * k:.0f} {y + 32 * k:.0f} L{x - 14 * k:.0f} {y + 30 * k:.0f} L{x - 20 * k:.0f} {y + 58 * k:.0f} L{x - 50 * k:.0f} {y + 56 * k:.0f} L{x - 58 * k:.0f} {y + 22 * k:.0f} Z", "#e2e8f0", 2, "#475569") + r + _oval(x - 40 * k, y + 8 * k, 11 * k, 10 * k, "#0b1329", "#cbd5e1") + over
+
+
+def _palate34(x, y, over=""):
+    return _path(f"M{x - 66} {y + 56} Q{x - 72} {y - 62} {x} {y - 64} Q{x + 72} {y - 62} {x + 66} {y + 56} Z", "#fca5a5", 2, "#f9a8b8") + _path(f"M{x - 66} {y + 14} Q{x} {y + 30} {x + 66} {y + 14}", "#be123c", 1.5, "none", "5,4") + over
+
+
+def _bt34(x, y, b, c):
+    """Bleeding time and clotting time bars; 0.35 is normal."""
+    return _bar30(x, y, [("Bleeding time", b, "#ef4444" if b > 0.5 else "#34d399", "long" if b > 0.5 else "normal"), ("Clotting time", c, "#ef4444" if c > 0.5 else "#34d399", "long" if c > 0.5 else "normal")], 180)
+
+
+def _svg_m34_comp():
+    t = lambda x, y: _tube34(x - 50, y, [(0.55, "#fde68a"), (0.45, "#b91c1c")], 46, 130) + _lb30(x - 50, y, [(23, -30, "plasma 55 percent", _YEL, 1), (23, 40, "cells 45 percent", _RED, 1)], 50)
+    p = lambda x, y: _bar30(x, y - 58, [("Albumin", 0.95, "#fbbf24", "4.7 to 5.7"), ("Globulin", 0.42, "#60a5fa", "1.8 to 2.5"), ("Fibrinogen", 0.1, "#f472b6", "0.2 to 0.4"), ("Prothrombin", 0.03, "#34d399", "0.1")], 200)
+    return _m12("BLOOD (TOM p877-878)", [("COMPOSITION", t, []), ("PLASMA PROTEINS, PERCENT", p, [])],
+        [("Serum = plasma without fibrinogen", _YEL), ("pH 7.4", _WHT), ("5 liters", _WHT), ("Gravity 1.052 to 1.063", _WHT)],
+        [("Clotting, antibodies, transport, osmotic pressure, buffer, trephones", _WHT)], cap=12, art=170)
+
+
+def _svg_m34_rbc():
+    c = lambda x, y: _oval(x, y - 26, 42, 42, "#dc2626", "#fca5a5", 2) + _oval(x, y - 26, 17, 17, "#f87171", "none", 0) + _path(f"M{x - 42} {y + 44} Q{x - 42} {y + 28} {x - 24} {y + 30} Q{x} {y + 42} {x + 24} {y + 30} Q{x + 42} {y + 28} {x + 42} {y + 44} Q{x + 42} {y + 60} {x + 24} {y + 58} Q{x} {y + 46} {x - 24} {y + 58} Q{x - 42} {y + 60} {x - 42} {y + 44} Z", "#fca5a5", 1.5, "#dc2626")
+    h = lambda x, y: "".join(_oval(x + a, y + b, 34, 26, k, "#e2e8f0", 1.5) + f'<rect x="{x + a - 8}" y="{y + b - 8}" width="16" height="16" rx="3" fill="#dc2626" stroke="#fecaca"/>' for a, b, k in ((-32, -30, "#3b82f6"), (32, -30, "#8b5cf6"), (-32, 24, "#8b5cf6"), (32, 24, "#3b82f6")))
+    k = lambda x, y: _kid30(x - 92, y - 8, 0.85) + _arr(x - 58, y - 8, x + 24, y - 8) + _t(x - 17, y - 22, "erythropoietin", _GRN, 11.5) + f'<rect x="{x + 34}" y="{y - 34}" width="86" height="50" rx="24" fill="#e2e8f0"/>' + f'<rect x="{x + 46}" y="{y - 24}" width="62" height="30" rx="14" fill="#991b1b"/>' + _dots([(x + 60, y - 9), (x + 77, y - 12), (x + 94, y - 8)], 5, "#fca5a5") + _t(x - 92, y + 48, "kidney", _WHT, 11.5) + _t(x + 77, y + 48, "marrow", _WHT, 11.5)
+    return _m12("RED CELL AND HEMOGLOBIN (TOM p878-879)", [("BICONCAVE DISC", c, [("6.9 to 7.4 microns, 120 days", _YEL)]), ("HEMOGLOBIN", h, ["Two chain pairs, four hemes (red)"]), ("CONTROL", k, [("Low oxygen starts it", _RED)])],
+        [("Male 5 to 5.4 million", _WHT), ("Female 4.5 to 4.8 million", _WHT), ("Fetus 7 to 8 million", _WHT)],
+        [("Diet, oxygen, erythropoietin, vitamins, metals, bile salts", _YEL)], cap=36, art=160)
+
+
+def _svg_m34_wbc():
+    w = lambda x, y: "".join(_wc34(x - 304 + 152 * i, y - 14, k, 30) + _t(x - 304 + 152 * i, y + 38, n, _WHT, 12.5, weight="700") + _t(x - 304 + 152 * i, y + 56, p, _YEL, 12) for i, (k, n, p) in enumerate((("neu", "Neutrophil", "62 to 70"), ("eos", "Eosinophil", "1 to 4"), ("bas", "Basophil", "0 to 1"), ("lym", "Lymphocyte", "25 to 30"), ("mon", "Monocyte", "5 to 10")))) + _t(x - 152, y - 62, "granulocytes", "#f9a8d4", 12) + _t(x + 228, y - 62, "agranulocytes", "#93c5fd", 12)
+    return _m12("WHITE CELLS AND PLATELETS (TOM p879)", [("PERCENT OF WHITE CELLS", w, [])],
+        [("4000 to 11000 per cubic mm", _WHT), ("Labor 17,000; newborn 20,000", _YEL), ("Platelets 250,000 to 450,000", _WHT)],
+        [("Platelets release thromboplastin and 5-hydroxytryptamine", _GRN)], cap=10, art=160)
+
+
+def _svg_m34_coag():
+    def c(x, y):
+        r = "".join(_box(x + a, y - 60, 190, 34, n, k, 12) for a, n, k in ((-360, "PLATELETS, TISSUE", "#fbbf24"), (-95, "PROTHROMBIN", "#60a5fa"), (170, "FIBRINOGEN", "#f472b6")))
+        r += "".join(_box(x + a, y + 26, 190, 34, n, k, 12) for a, n, k in ((-360, "THROMBOPLASTIN", "#fbbf24"), (-95, "THROMBIN", "#60a5fa"), (170, "FIBRIN NET", "#f472b6")))
+        r += "".join(_arr(x + a, y - 22, x + a, y + 22) for a in (-265, 0, 265)) + _arr(x - 166, y + 36, x - 12, y - 4, "#fbbf24") + _arr(x + 98, y + 36, x + 252, y - 4, "#60a5fa")
+        return r + _t(x - 265, y + 82, "step 1", _WHT, 12) + _t(x, y + 82, "step 2, calcium", _WHT, 12) + _t(x + 265, y + 82, "step 3, then XIII", _WHT, 12)
+    return _m12("CLOTTING (TOM p879-880)", [("THREE STEPS", c, [])],
+        [("VIII antihemophilic", _WHT), ("IX Christmas", _WHT), ("XII Hageman", _WHT), ("XIII stabilizes fibrin", _YEL)],
+        [("Groups A, B, AB, O. D antigen makes the blood Rh positive", _WHT)], cap=10, art=180)
+
+
+def _svg_m34_anclass():
+    a = lambda x, y: _path(f"M{x} {y - 50} Q{x + 28} {y - 6} {x} {y + 8} Q{x - 28} {y - 6} {x} {y - 50} Z", "#fca5a5", 2, "#dc2626")
+    b = lambda x, y: _path(f"M{x - 4} {y - 48} A24 24 0 0 0 {x - 4} {y} l5 -14 l-6 -10 l7 -10 Z M{x + 8} {y - 48} A24 24 0 0 1 {x + 8} {y} l3 -14 l-6 -10 l7 -10 Z", "#fca5a5", 1.5, "#dc2626")
+    c = lambda x, y: _oval(x, y - 20, 34, 16, "#e2e8f0", "#94a3b8", 2) + _oval(x, y - 20, 20, 8, "#cbd5e1", "none", 0)
+    d = lambda x, y: f'<rect x="{x - 42}" y="{y - 42}" width="84" height="42" rx="20" fill="#e2e8f0"/><rect x="{x - 30}" y="{y - 32}" width="60" height="22" rx="10" fill="#fef3c7"/>'
+    cell = lambda k, n, cc: (lambda x, y: _rc34(x, y + 42, 17, k) + _t(x, y + 82, n, cc, 11.5))
+    j = lambda f, g: (lambda x, y: f(x, y - 6) + g(x, y - 6))
+    return _m12("ANEMIA (TOM p880-881; DMR p709)", [("LOSS", j(a, cell("n", "normocytic", _WHT)), []), ("DESTRUCTION", j(b, cell("n", "normocytic", _WHT)), []), ("DEFICIENCY", j(c, lambda x, y: _rc34(x - 36, y + 42, 17, "s") + _rc34(x + 36, y + 42, 17, "m") + _t(x - 38, y + 82, "iron: small", _YEL, 11) + _t(x + 38, y + 82, "B12: large", _YEL, 11)), []), ("NOT MADE", j(d, cell("n", "few cells", _RED)), [])],
+        [("MCV, MCH, MCHC decide the type", _WHT), ("Speed decides the symptoms", _YEL)],
+        [("Malaria, antibodies, sickle cell, thalassemia, aplastic, marrow infiltration, renal failure", _WHT)], cap=12, art=175)
+
+
+def _svg_m34_posthem():
+    bag = lambda h, n, s, c: (lambda x, y: f'<rect x="{x - 30}" y="{y - 60}" width="60" height="84" rx="10" fill="#1e293b" stroke="#cbd5e1" stroke-width="2"/><rect x="{x - 28}" y="{y + 22 - h}" width="56" height="{h}" rx="6" fill="#dc2626"/>' + _t(x, y + 46, n, _WHT, 12, weight="700") + _t(x, y + 66, s, c, 11.5))
+    return _m12("ACUTE BLOOD LOSS (TOM p881-882)", [("1", bag(20, "500 to 1000 mL", "mostly no symptoms", _GRN), []), ("2", bag(38, "1000 to 1500 mL", "lightheaded", _YEL), []), ("3", bag(58, "1500 to 2000 mL", "cold, clammy, thirsty", _YEL), []), ("4", bag(80, "above 2000 mL", "severe shock", _RED), [])],
+        [("Normocytic, normochromic", _WHT), ("Marrow answers in 3 to 5 days", _WHT), ("Chronic loss empties iron", _YEL)],
+        [("Control bleeding, transfuse, iron when stable", _GRN)], cap=12, art=160)
+
+
+def _svg_m34_iron():
+    t = lambda x, y: _tng(x, y, 0.95, over=_glow(x, y + 16, 30, 34, "#fecaca", 0.55) + _dots([(x - 26, y - 34), (x - 10, y - 40), (x + 8, y - 40), (x + 25, y - 34)], 3, "#fecdd3"))
+    n = lambda x, y: _nail34(x, y, 1.05)
+    c = lambda x, y: _rc34(x - 44, y - 8, 28) + _rc34(x + 28, y - 24, 24, "s") + _rc34(x + 48, y + 18, 22, "s") + _t(x - 44, y + 44, "normal", _WHT, 11.5) + _t(x + 38, y + 54, "small, pale", _YEL, 11.5)
+    l = lambda x, y: _lip20(x, y, 0.85, _path(f"M{x - 52} {y - 2} l-16 -7 M{x - 52} {y + 2} l-17 3 M{x + 52} {y - 2} l16 -7 M{x + 52} {y + 2} l17 3", "#ef4444", 3))
+    return _m12("IRON DEFICIENCY ANEMIA (TOM p882-883)", [("TONGUE", t, [("Smooth, waxy; filiform lost first", _YEL)]), ("LIPS", l, [("Angular cheilitis", _YEL)]), ("NAIL", n, [("Koilonychia", _YEL)]), ("BLOOD", c, ["MCV, MCH, MCHC low"])],
+        [("Prelatent", _WHT), ("Latent: serum iron low", _WHT), ("Early anemia", _YEL), ("Marked: below 10 g", _RED)],
+        [("Find the cause. Ferrous sulfate 300 mg three to four times a day for 6 months", _GRN)], cap=40, art=150)
+
+
+def _svg_m34_plummer():
+    e = lambda x, y: f'<rect x="{x - 34}" y="{y - 74}" width="68" height="146" fill="#7f1d1d"/>' + _path(f"M{x - 38} {y - 74} V{y + 72} M{x + 38} {y - 74} V{y + 72}", "#fda4af", 9) + _path(f"M{x - 34} {y + 6} Q{x - 6} {y - 2} {x + 12} {y + 6} L{x - 34} {y + 14} Z", "#fecdd3", 1.5, "#fda4af") + _oval(x - 8, y - 16, 22, 15, "#fbbf24", "#a16207", 2) + _lb30(x, y, [(4, 6, "web", _YEL, 1), (-10, -18, "food sticks", _WHT, -1)], 62)
+    n = lambda x, y: _nail34(x, y - 4, 1.05)
+    t = lambda x, y: _tng(x, y, 0.95, over=_path(f"M{x} {y - 30} V{y + 34} M{x} {y - 6} l-18 12 M{x} {y + 4} l18 12", "#7f1d1d", 2.5))
+    return _m12("PLUMMER-VINSON SYNDROME (TOM p883)", [("ESOPHAGUS", e, [("Dysphagia", _YEL)]), ("NAIL", n, [("Koilonychia", _YEL)]), ("TONGUE", t, [("Smooth, red, sore, fissured", _YEL)])],
+        [("Paterson-Brown-Kelly", _WHT), ("Middle-aged women", _WHT), ("Dentures not retained", _YEL)],
+        [("Iron; dilatation, laser or electroincision of the web", _GRN)], cap=36, art=170)
+
+
+def _svg_m34_eryth():
+    def m(x, y):
+        r = _box(x - 172, y - 48, 122, 72, "", "#f472b6", 12) + _box(x + 50, y - 48, 122, 72, "", "#60a5fa", 12) + _t(x - 111, y - 60, "MOTHER Rh negative", "#f9a8d4", 11.5) + _t(x + 111, y - 60, "FETUS Rh positive", "#93c5fd", 11.5)
+        r += _rc34(x - 134, y - 12, 13) + _rc34(x - 94, y - 12, 13) + _rc34(x + 90, y - 12, 13) + _rc34(x + 134, y - 12, 13) + _dots([(x + 90, y - 28), (x + 134, y - 28), (x + 90, y + 5), (x + 134, y + 5)], 3.5, "#fbbf24")
+        return r + _arr(x + 44, y - 28, x - 44, y - 28, "#fbbf24") + _arr(x - 44, y + 6, x + 44, y + 6, "#ef4444") + _t(x, y - 36, "D antigen", _YEL, 11.5) + _t(x, y + 24, "antibody", _RED, 11.5) + _t(x, y + 58, "fetal red cells break: anemia, jaundice, hydrops", _WHT, 11.5)
+    t = lambda x, y: _path(f"M{x - 34} {y - 50} Q{x} {y - 62} {x + 34} {y - 50} L{x + 30} {y + 4} Q{x} {y + 14} {x - 30} {y + 4} Z", "#e2e8f0", 2, "#5b8f6f") + _path(f"M{x - 30} {y + 4} L{x - 14} {y + 66} Q{x} {y + 74} {x + 14} {y + 66} L{x + 30} {y + 4} Q{x} {y + 14} {x - 30} {y + 4} Z", "#e2e8f0", 1.5, _DEN) + _path(f"M{x - 33} {y - 24} Q{x} {y - 14} {x + 33} {y - 24} M{x - 32} {y - 16} Q{x} {y - 6} {x + 32} {y - 16}", "#14532d", 3) + _lb30(x, y, [(24, -20, "Rh hump", _YEL, 1), (-22, -40, "green stain", _GRN, -1)], 60)
+    return _m12("ERYTHROBLASTOSIS FETALIS (TOM p884; DMR p710)", [("RH INCOMPATIBILITY", m, []), ("TOOTH", t, [])],
+        [("Kernicterus", _RED), ("Icterus index to 100 units", _WHT), ("Green, brown or blue teeth", _GRN)],
+        [("Rh antiglobulin, plasmapheresis, fetal transfusion; packed cells after birth", _GRN)], cap=12, art=170)
+
+
+def _svg_m34_sickle():
+    def v(x, y):
+        r = ""
+        for d, k in ((-34, 0), (36, 1)):
+            r += f'<rect x="{x - 150}" y="{y + d - 22}" width="300" height="44" fill="#450a0a"/>' + _path(f"M{x - 150} {y + d - 22} H{x + 150} M{x - 150} {y + d + 22} H{x + 150}", "#fda4af", 5)
+            r += "".join(_rc34(x - 110 + 55 * i, y + d, 14) for i in range(5)) if not k else "".join(_rc34(x + a, y + d + b, 15, "k") for a, b in ((-20, -6), (4, -8), (28, -5), (-14, 8), (10, 8), (34, 10), (-40, 2)))
+        return r + _t(x + 104, y + 40, "no flow", _RED, 11.5)
+    def g(x, y):
+        r = ""
+        for d, n, c in ((-30, "Glu", "#60a5fa"), (30, "Val", "#ef4444")):
+            r += "".join(_oval(x - 130 + 40 * i, y + d, 17, 17, (c if i == 5 else "#334155"), "#cbd5e1", 1.2) + _t(x - 130 + 40 * i, y + d + 4, n if i == 5 else str(i + 1), _WHT, 11.5) for i in range(7))
+        return r + _t(x, y - 62, "HbA", "#93c5fd", 12) + _t(x, y + 68, "HbS: valine at position 6", _RED, 12)
+    return _m12("SICKLE CELL ANEMIA (TOM p885-886; DMR p710-711)", [("VESSEL", v, []), ("GLOBIN CHAIN", g, [])],
+        [("Hypoxia, cold, infection, dehydration", _RED), ("Trait: 50 percent HbS", _WHT), ("Mental nerve numb", _YEL)],
+        [("Pallor, jaundice, late eruption, osteomyelitis, bimaxillary prognathism", _WHT)], cap=12, art=165)
+
+
+def _svg_m34_sickler():
+    s = lambda x, y: _hair34(x, y + 10, 0.95) + _t(x, y - 72, "hair on end", _YEL, 12)
+    def j(x, y):
+        r = f'<rect x="{x - 130}" y="{y - 16}" width="260" height="84" rx="6" fill="#1f2937"/>'
+        for a in (-62, 62):
+            r += _path(f"M{x + a - 34} {y - 54} H{x + a + 34} L{x + a + 30} {y - 14} L{x + a + 24} {y + 46} L{x + a + 12} {y + 46} L{x + a + 4} {y + 2} H{x + a - 4} L{x + a - 12} {y + 46} L{x + a - 24} {y + 46} L{x + a - 30} {y - 14} Z", "#cbd5e1", 1.5, "#e2e8f0")
+        r += "".join(_line(x - 26, y + 4 + 13 * i, x + 26, y + 4 + 13 * i, "#f8fafc") for i in range(5))
+        return r + _line(x - 130, y + 66, x + 130, y + 66, "#94a3b8") + _t(x, y - 66, "step-ladder between the roots", _YEL, 12) + _t(x, y + 86, "thin lower border", _WHT, 11.5)
+    return _m12("SICKLE CELL ANEMIA: RADIOGRAPHS (TOM p886; DMR p711-712)", [("SKULL", s, []), ("MOLARS", j, [])],
+        [("Lamina dura prominent", _YEL), ("Ground glass bone", _WHT), ("Small infarcts: sclerosis", _WHT)],
+        [("Avoid hypoxia and general anesthesia. Hydroxyurea raises fetal hemoglobin", _RED)], cap=12, art=190)
+
+
+def _svg_m34_thal():
+    f = lambda x, y: _path(f"M{x + 40} {y - 62} Q{x - 20} {y - 86} {x - 44} {y - 46} Q{x - 50} {y - 30} {x - 40} {y - 20} Q{x - 34} {y - 8} {x - 50} {y + 2} Q{x - 48} {y + 10} {x - 42} {y + 10} L{x - 50} {y + 16} L{x - 48} {y + 32} L{x - 38} {y + 36} L{x - 40} {y + 44} L{x - 34} {y + 62} Q{x} {y + 72} {x + 20} {y + 50} L{x + 50} {y + 60} Z", "#cbd5e1", 1.5, "#8b6f5e") + "".join(f'<rect x="{x - 57 + 6 * i}" y="{y + 17}" width="5" height="13" rx="2" fill="#f8fafc"/>' for i in range(3)) + _oval(x - 24, y - 18, 6, 4, "#f8fafc", "#1e293b") + _lb30(x, y, [(-34, -58, "bossing", _YEL, -1), (-38, -14, "saddle nose", _YEL, -1), (-50, 24, "teeth uncovered", _YEL, -1)], 72)
+    def h(x, y):
+        r = "".join(_oval(x + a, y + b, 32, 24, k, s, 1.5, ) + _t(x + a, y + b + 4, n, _WHT, 12) for a, b, k, s, n in ((-36, -28, "#3b82f6", "#e2e8f0", "alpha"), (-36, 26, "#3b82f6", "#e2e8f0", "alpha")))
+        return r + "".join(_path(f"M{x + 6} {y + b} a32 24 0 1 0 64 0 a32 24 0 1 0 -64 0 Z", "#ef4444", 2, "none", "5,4") + _t(x + 38, y + b + 4, "beta?", _RED, 12) for b in (-28, 26)) + _t(x, y + 74, "chain not made", _RED, 12)
+    p = lambda x, y: _palate34(x, y - 4, _glow(x, y + 10, 44, 22, "#fde047", 0.85))
+    return _m12("THALASSEMIA (TOM p886-888; DMR p712)", [("CHIPMUNK FACIES", lambda x, y: f(x + 30, y), []), ("HEMOGLOBIN", h, []), ("PALATE", p, [("Lemon-yellow at its end", _YEL)])],
+        [("Major: homozygous", _RED), ("Minor: heterozygous", _WHT), ("Beta commoner than alpha", _WHT), ("Hypochromic, microcytic", _WHT)],
+        [("Free alpha chains harm the cell; the marrow expands", _YEL)], cap=34, art=170)
+
+
+def _svg_m34_thalr():
+    s = lambda x, y: _hair34(x, y + 10, 0.95, _oval(x - 38, y + 38, 9, 8, "#94a3b8", "#ef4444", 2)) + _lb30(x, y + 10, [(-36, 28, "antrum lost", _RED, -1)], 74)
+    def j(x, y):
+        r = _tex31(x - 120, y - 16, 240, 80, "lines", "#334155") + _path(f"M{x - 70} {y - 54} H{x - 6} L{x - 12} {y - 14} L{x - 24} {y + 30} L{x - 36} {y - 4} L{x - 50} {y + 30} L{x - 64} {y - 14} Z", "#cbd5e1", 1.5, "#e2e8f0") + _path(f"M{x + 30} {y - 54} H{x + 62} L{x + 56} {y - 14} L{x + 46} {y + 28} L{x + 36} {y - 14} Z", "#cbd5e1", 1.5, "#e2e8f0")
+        return r + _t(x - 38, y - 62, "first molar", _WHT, 11) + _t(x + 46, y - 62, "incisor", _WHT, 11) + _t(x, y + 82, "short spike roots, coarse trabeculae", _YEL, 11.5)
+    return _m12("THALASSEMIA: RADIOGRAPHS (TOM p888-889; DMR p713)", [("SKULL", s, []), ("JAW", j, [])],
+        [("Lamina dura thin", _WHT), ("Compensatory lamellar striation", _YEL), ("Safety pin cells", _WHT), ("Fetal hemoglobin high", _WHT)],
+        [("Transfusion with desferrioxamine; marrow transplant; splenectomy", _GRN)], cap=12, art=190)
+
+
+def _svg_m34_porph():
+    t = lambda x, y: _tooth(x, y - 14, 60, col="#9f3a2a", s=2.3)
+    u = lambda x, y: f'<rect x="{x - 60}" y="{y - 74}" width="120" height="146" rx="8" fill="#1e1b4b"/>' + _glow(x, y - 2, 46, 62, "#fb7185", 0.7) + _tooth(x, y - 14, 60, col="#fb7185", s=2.3)
+    g = lambda x, y: _tube34(x, y, [(0.3, "#0b1329"), (0.7, "#7f1d3d")], 54, 116)
+    s = lambda x, y: _hand28(x, y, _SKN) + "".join(_oval(x + a, y + b, 7, 5, "#fecaca", "#dc2626", 1.5) for a, b in ((-10, 10), (10, 22), (4, 2)))
+    return _m12("ERYTHROPOIETIC PORPHYRIA (TOM p889)", [("DAYLIGHT", t, [("Red-brown tooth", _YEL)]), ("ULTRAVIOLET", u, [("Fluoresces", _RED)]), ("URINE", g, [("Burgundy red", _RED)]), ("SKIN IN LIGHT", s, [("Blisters, then scars", _YEL)])],
+        [("Uroporphyrinogen-I", _WHT), ("Both dentitions", _WHT), ("Dentin more than enamel", _WHT), ("Big spleen", _WHT)],
+        [("Splenectomy if hemolysis is severe", _GRN)], cap=36, art=160)
+
+
+def _svg_m34_mega():
+    c = lambda x, y: _rc34(x - 96, y - 14, 20) + _rc34(x - 34, y - 14, 25, "m") + _rc34(x + 40, y - 14, 25, "m") + _dots([(x - 22, y - 28)], 5, "#312e81") + _path(f"M{x + 26} {y - 22} q14 -14 28 0 q-14 14 -28 0", "#312e81", 2.5) + _wc34(x + 114, y - 14, "neu", 30) + _dots([(x + 102, y + 2), (x + 126, y + 2)], 7, "#6d28d9") + _t(x - 96, y + 44, "normal", _WHT, 11) + _t(x - 32, y + 44, "Howell-Jolly", _YEL, 11) + _t(x + 42, y + 44, "Cabot's ring", _YEL, 11) + _t(x + 116, y + 44, "many lobes", _YEL, 11)
+    t = lambda x, y: _tng(x, y, 0.95, "#ef4444", over=_glow(x, y + 8, 30, 44, "#f87171", 0.6))
+    return _m12("MEGALOBLASTIC ANEMIA (TOM p889-890)", [("BLOOD", c, []), ("TONGUE", t, [("Hunter's glossitis: smooth, fiery red", _RED)])],
+        [("Folate: pregnancy, sprue", _WHT), ("B12: gut parasites, diet", _WHT), ("Megaloblasts in marrow", _YEL)],
+        [("B12 injections, folate 3 to 5 mg. Watch potassium and iron stores", _GRN)], cap=36, art=160)
+
+
+def _svg_m34_pern():
+    s = lambda x, y: _path(f"M{x - 60} {y - 70} Q{x - 52} {y - 30} {x - 66} {y - 4} Q{x - 74} {y + 54} {x - 14} {y + 56} Q{x + 44} {y + 54} {x + 74} {y + 18} L{x + 60} {y + 2} Q{x + 24} {y + 24} {x + 14} {y - 10} Q{x + 6} {y - 48} {x - 30} {y - 42} L{x - 36} {y - 70} Z", "#fda4af", 3, "#4c0519") + _dots([(x - 34, y - 10), (x - 14, y + 14)], 7, "#f87171") + "".join(_path(f"M{x + a} {y + b} h14 M{x + a + 7} {y + b - 7} v14", "#64748b", 3) for a, b in ((-52, 24), (-10, 36))) + _lb30(x, y, [(-10, 12, "B12", _RED, 1)], 82) + _t(x - 6, y + 76, "no intrinsic factor, no acid", _YEL, 11.5)
+    t = lambda x, y: _tng(x, y, 0.95, "#b91c1c", over=_glow(x - 14, y + 4, 16, 24, "#ef4444", 0.8) + _glow(x + 18, y + 18, 14, 18, "#ef4444", 0.8))
+    n = lambda x, y: _person(x, y - 4, 1.2) + _glow(x - 32, y + 6, 11, 13, "#a855f7", 0.9) + _glow(x + 32, y + 6, 11, 13, "#a855f7", 0.9) + _glow(x, y + 60, 26, 9, "#a855f7", 0.9)
+    return _m12("PERNICIOUS ANEMIA (TOM p890-891)", [("STOMACH", s, []), ("TONGUE", t, [("Beefy red, bald", _RED)]), ("NERVES", n, [("Tingling, then numbness", "#d8b4fe")])],
+        [("Antibody to parietal cells", _WHT), ("Over 30, male", _WHT), ("Achlorhydria constant", _YEL), ("Schilling test", _YEL)],
+        [("B12 daily, twice weekly, then 100 micrograms monthly", _GRN)], cap=34, art=170)
+
+
+def _svg_m34_aplas():
+    fr = lambda x, y: f'<rect x="{x - 66}" y="{y - 58}" width="132" height="116" rx="12" fill="#450a0a" stroke="#e2e8f0" stroke-width="6"/>'
+    n = lambda x, y: fr(x, y) + "".join(_rc34(x - 42 + 28 * i, y - 34 + 34 * j, 9) if (i + j) % 2 else _wc34(x - 42 + 28 * i, y - 34 + 34 * j, "neu", 11) for i in range(4) for j in range(3))
+    f = lambda x, y: fr(x, y) + "".join(_oval(x + a, y + b, 21, 18, "#fef3c7", "#fbbf24", 1.5) for a, b in ((-38, -30), (4, -34), (42, -26), (-32, 8), (12, 6), (44, 16), (-10, 38), (28, 40))) + _rc34(x - 44, y + 38, 8)
+    def r3(x, y):
+        return _oval(x - 90, y - 26, 26, 28, "#f1f5f9", "#94a3b8") + _dots([(x - 98, y - 30), (x - 82, y - 30)], 2.5, "#1e293b") + _dots([(x - 14, y - 40), (x + 4, y - 26), (x + 14, y - 42), (x - 8, y - 14), (x + 12, y - 10)], 5, "#dc2626") + _pat(x + 90, y - 26, ((-26, -10), (2, -22), (26, -4), (14, 20), (-16, 18)), "#1f2937", "#9ca3af", 3) + _t(x - 90, y + 32, "pallor", _WHT, 12) + _t(x, y + 32, "bleeding", _RED, 12) + _t(x + 90, y + 32, "ulcer, infection", _YEL, 12)
+    return _m12("APLASTIC ANEMIA (TOM p891-892)", [("NORMAL MARROW", n, []), ("FATTY MARROW", f, []), ("RESULT", r3, [])],
+        [("Chloramphenicol, benzene", _RED), ("Platelets below 20,000", _WHT), ("Bleeding time long", _YEL), ("Clotting time normal", _WHT)],
+        [("Remove the cause; transplant; antithymocyte globulin with cyclosporine", _GRN)], cap=12, art=160)
+
+
+def _svg_m34_fanc():
+    p = lambda x, y: _person(x, y + 4, 1.05) + _dots([(x - 6, y - 2), (x + 8, y + 10), (x - 4, y + 34)], 5, "#7c4a21") + _lb30(x, y, [(4, -40, "small head", _YEL, 1), (8, 10, "brown patches", "#fdba74", 1), (-8, 44, "short stature", _WHT, -1)], 58)
+    h = lambda x, y: _oval(x + 6, y + 16, 34, 32, _SKN, "#7c2d12", 1.5) + "".join(f'<rect x="{x - 24 + 16 * i}" y="{y - 46 + c}" width="13" height="58" rx="6.5" fill="{_SKN}" stroke="#7c2d12"/>' for i, c in enumerate((6, 0, 2, 12))) + f'<rect x="{x - 42}" y="{y + 10}" width="16" height="8" rx="4" fill="{_SKN}" stroke="#7c2d12"/>' + _lb30(x, y, [(-40, 14, "tiny thumb", _YEL, -1)], 62)
+    b = lambda x, y: _gum(x, y - 6, "#ef4444", n=4, tw=34) + _dots([(x - 34, y + 22), (x + 2, y + 28), (x + 32, y + 22)], 5, "#dc2626")
+    return _m12("FANCONI'S ANEMIA (TOM p892)", [("CHILD", p, []), ("HAND", h, []), ("GINGIVA", b, [("Bleeds without cause", _RED)])],
+        [("Pancytopenia", _RED), ("Small kidney and spleen", _WHT), ("Polydactyly, squint", _WHT)],
+        [("Tranexamic acid 20 mg/kg four times a day, from 24 hours before, for 3 to 4 days", _GRN)], cap=34, art=165)
+
+
+def _svg_m34_uncom():
+    def c(x, y):
+        r = ""
+        for i, (k, n, s) in enumerate((("n", "Normal", "120 days"), ("o", "Spherocyte", "sodium leaks in"), ("e", "Elliptocyte", "mostly silent"), ("n", "Rigid cell", "pyruvate kinase"), ("n", "Antibody coat", "IgG warm, IgM cold"))):
+            a = x - 304 + 152 * i
+            r += _rc34(a, y - 26, 26, k) + _t(a, y + 24, n, _YEL if i else _WHT, 12.5, weight="700") + _t(a, y + 42, s, _WHT, 11)
+            if i == 3: r += _path(f"M{a - 22} {y - 40} l10 8 l-6 8 l12 6 M{a + 20} {y - 40} l-8 8 l8 10", "#450a0a", 2.5)
+            if i == 4: r += "".join(_path(f"M{a + p} {y - 26 + q} l{p * 0.25:.0f} {q * 0.25:.0f} l{-q * 0.2 + p * 0.15:.0f} {p * 0.2 + q * 0.15:.0f} M{a + p * 1.25:.0f} {y - 26 + q * 1.25:.0f} l{q * 0.2 + p * 0.15:.0f} {-p * 0.2 + q * 0.15:.0f}", "#34d399", 2.5) for p, q in ((28, 0), (-28, 0), (0, -28), (0, 28)))
+        return r + _t(x, y + 74, "abnormal cells are removed in the spleen", _RED, 12.5)
+    return _m12("UNCOMMON ANEMIAS (TOM p892-893; DMR p713)", [("RED CELLS", c, [])],
+        [("G6PD: antimalarial, aspirin, vitamin K", _RED), ("Dapsone, sulfones, burns", _WHT), ("Nocturnal: dark morning urine", _WHT)],
+        [("Spherocytosis: splenectomy. Skull: thick vault, a few radiating spicules", _YEL)], cap=10, art=170)
+
+
+def _svg_m34_andent():
+    g = lambda x, y: _bar30(x, y - 44, [("Below 10 g/dL", 0.5, "#ef4444", "no"), ("10 g/dL or more", 0.85, "#34d399", "possible")], 200) + _t(x, y + 48, "general anesthesia", _WHT, 12)
+    def r(x, y):
+        o = ""
+        for i, (n, s, c) in enumerate((("Blood test", "first", _YEL), ("Physician", "if low", "#93c5fd"), ("No surgery", "marked anemia", _RED), ("Chlorhexidine", "0.2 percent", _GRN))):
+            a, b = x - 100 + 200 * (i % 2), y - 38 + 78 * (i // 2)
+            o += _oval(a - 62, b, 22, 22, "#1e293b", c, 2) + [_path(f"M{a - 62} {b - 13} q10 14 0 20 q-10 -6 0 -20", "#dc2626", 1.5, "#dc2626"), _path(f"M{a - 62} {b - 12} v24 M{a - 74} {b} h24", c, 5), _path(f"M{a - 74} {b + 12} L{a - 50} {b - 12}", c, 5), _path(f"M{a - 72} {b - 10} h20 l-3 22 h-14 Z", c, 2, "#166534")][i] + _t(a - 32, b - 1, n, c, 12.5, "start", "700") + _t(a - 32, b + 16, s, _WHT, 11, "start")
+        return o
+    return _m12("DENTAL CARE IN ANEMIA (TOM p893)", [("HEMOGLOBIN", g, []), ("FOUR RULES", r, [])],
+        [("No nerve block if platelets are low", _RED), ("No intramuscular injection", _RED)], [("Slow healing and infection follow surgery in marked anemia", _WHT)], cap=12, art=165)
+
+
+def _svg_m34_poly():
+    t = lambda x, y: "".join(_tube34(x - 96 + 96 * i, y - 12, l, 34, 104) + _t(x - 96 + 96 * i, y + 66, n, c, 11.5) for i, (l, n, c) in enumerate((([(0.55, "#fde68a"), (0.45, "#b91c1c")], "normal", _WHT), ([(0.2, "#fde68a"), (0.8, "#b91c1c")], "vera", _RED), ([(0.35, "#0b1329"), (0.2, "#fde68a"), (0.45, "#b91c1c")], "relative", _YEL))))
+    f = lambda x, y: _face(x, y, 1.1, "#a3324f") + _oval(x - 40, y, 8, 14, "#7f1d3d", "#f9a8d4") + _oval(x + 40, y, 8, 14, "#7f1d3d", "#f9a8d4")
+    g = lambda x, y: _tng(x, y, 0.95, "#6d28d9")
+    return _m12("POLYCYTHEMIA (TOM p893-894)", [("THREE TUBES", t, []), ("FACE", f, [("Purplish red, angry look", _RED)]), ("TONGUE", g, [("As if painted with crystal violet", "#d8b4fe")])],
+        [("Hemoglobin above 18 g/dL", _RED), ("Gums bleed, no ulcer", _YEL), ("Secondary: hypoxia, tumor", _WHT)],
+        [("Venesection 500 to 600 mL; radioactive phosphorus; busulfan", _GRN)], cap=36, art=170)
+
+
+def _svg_m34_wclass():
+    a = lambda x, y: _wc34(x, y - 22, "neu", 26) + _t(x, y + 26, "neutropenia", _WHT, 12) + _t(x, y + 44, "agranulocytosis", _WHT, 12)
+    b = lambda x, y: _wc34(x - 48, y - 22, "neu", 20) + _wc34(x, y - 34, "eos", 20) + _wc34(x + 48, y - 22, "lym", 20) + _t(x, y + 16, "neutrophilia: infection", _WHT, 11.5) + _t(x, y + 34, "eosinophilia: allergy, parasites", _YEL, 11.5) + _t(x, y + 52, "lymphocytosis: tuberculosis, syphilis", _WHT, 11.5)
+    c = lambda x, y: _wc34(x, y - 22, "neu", 26) + _dots([(x - 14, y - 34), (x + 14, y - 10), (x - 4, y - 4)], 6, "#facc15") + _t(x, y + 26, "lazy leukocyte", _WHT, 12) + _t(x, y + 44, "Chediak-Higashi, leukemia", _WHT, 12)
+    return _m12("WHITE CELL DISORDERS (TOM p894, p897; DMR p709)", [("TOO FEW", a, []), ("TOO MANY", b, []), ("FAULTY", c, [])],
+        [("Quantitative", _WHT), ("Qualitative", _WHT), ("Basophils rise after splenectomy", _YEL), ("Monocytes: high steroid dose", _YEL)],
+        [("Stress and exercise raise granulocytes through epinephrine", _WHT)], cap=12, art=150)
+
+
+def _svg_m34_agran():
+    s = lambda x, y: _field29(x, y, 66, "#1e293b") + "".join(_rc34(x + a, y + b, 11) for a, b in ((-34, -30), (2, -40), (34, -22), (-44, 6), (-10, -6), (24, 10), (-26, 36), (12, 40), (46, 18))) + _dots([(x - 20, y - 20), (x + 16, y - 16), (x + 4, y + 20)], 3, "#c084fc")
+    p = lambda x, y: _palate34(x, y - 4, _pat(x - 18, y - 14, ((-18, -14), (8, -18), (22, 0), (8, 18), (-20, 12)), "#1f2937", "#9ca3af", 2.5) + _pat(x + 34, y + 22, ((-12, -8), (8, -10), (14, 6), (-4, 12)), "#374151", "#9ca3af", 2.5))
+    b = lambda x, y: _bar30(x, y - 48, [("Mild", 0.95, "#fbbf24", "1000 to 2000"), ("Moderate", 0.5, "#fb923c", "500 to 1000"), ("Severe", 0.22, "#ef4444", "below 500")], 180)
+    return _m12("AGRANULOCYTOSIS (TOM p894-895; DMR p713-714)", [("SMEAR", s, [("No neutrophil", _RED)]), ("PALATE", p, [("Gray-black ulcer, no red border", _YEL)]), ("NEUTROPHILS", b, [])],
+        [("Phenylbutazone, chloramphenicol", _RED), ("Fever, rigors, sore throat", _WHT), ("Death in 3 to 5 days", _RED)],
+        [("Stop the drug; carbenicillin, methicillin, gentamicin; GM-CSF", _GRN)], cap=36, art=165)
+
+
+def _svg_m34_cyclic():
+    def w(x, y):
+        r = _line(x - 330, y + 50, x + 330, y + 50, "#94a3b8") + _line(x - 330, y - 66, x - 330, y + 50, "#94a3b8") + _line(x - 330, y + 28, x + 330, y + 28, "#ef4444", "6,5") + _t(x + 334, y + 32, "500", _RED, 11.5, "start")
+        r += _path(f"M{x - 330} {y - 34} " + " ".join(f"L{x - 330 + 200 * i + 130} {y - 36} Q{x - 330 + 200 * i + 160} {y - 34} {x - 330 + 200 * i + 170} {y + 44} Q{x - 330 + 200 * i + 184} {y + 46} {x - 330 + 200 * i + 200} {y - 34}" for i in range(3)) + f" L{x + 320} {y - 36}", "#60a5fa", 3.5)
+        return r + "".join(_oval(x - 156 + 200 * i, y - 54, 15, 10, "#fef3c7", "#dc2626", 3) + _t(x - 156 + 200 * i, y + 68, f"day {21 * (i + 1)}", _YEL, 12) for i in range(3)) + _t(x - 270, y - 48, "neutrophils", "#93c5fd", 12)
+    return _m12("CYCLIC NEUTROPENIA (TOM p896; DMR p714-715)", [("EVERY 21 DAYS, FOR 3 TO 5 DAYS", w, [])],
+        [("Ragged ulcer with a core", _YEL), ("Heals with a scar", _WHT), ("Prepubertal periodontitis", _RED)],
+        [("Proof: below 500 in three successive cycles. G-CSF; recall every 2 to 3 months", _GRN)], cap=10, art=170)
+
+
+def _svg_m34_nvar():
+    m = lambda x, y: "".join(_oval(x - 140 + 56 * i, y - 14, 20 - i, 20 - i, "#fbcfe8", "#94a3b8") + _oval(x - 140 + 56 * i, y - 14, 13 - i, 13 - i, "#6d28d9", "none", 0) + _arr(x - 116 + 56 * i, y - 14, x - 108 + 56 * i, y - 14) for i in range(3)) + _path(f"M{x + 34} {y - 46} V{y + 20}", "#ef4444", 6) + _wc34(x + 74, y - 14, "neu", 18) + _path(f"M{x + 58} {y - 30} L{x + 90} {y + 2}", "#ef4444", 3) + _wc34(x + 134, y - 14, "mon", 24) + _t(x - 84, y + 34, "young cells normal", _WHT, 11.5) + _t(x + 60, y + 34, "arrest", _RED, 11.5) + _t(x + 134, y + 34, "monocytes help", _GRN, 11.5)
+    g = lambda x, y: _gum(x, y - 6, "#dc2626", n=5, tw=34) + _dots([(x - 60, y + 12), (x - 30, y + 14), (x, y + 13), (x + 30, y + 14), (x + 60, y + 12)], 5, "#fca5a5")
+    return _m12("CHRONIC IDIOPATHIC NEUTROPENIA AND VARIANTS (TOM p896-898)", [("MATURATION ARREST", m, []), ("GINGIVA", g, [("Intensely red, granulomatous margins", _RED)])],
+        [("Splenic: big spleen, polyarthritis", _WHT), ("Childhood: recovers", _GRN), ("Familial: furuncles", _WHT)],
+        [("Neonatal: fetal-maternal incompatibility, 2 to 17 days", _YEL)], cap=36, art=140)
+
+
+def _svg_m34_lazy():
+    l = lambda x, y: f'<rect x="{x - 160}" y="{y - 56}" width="320" height="48" fill="#450a0a"/>' + _path(f"M{x - 160} {y - 56} H{x + 160} M{x - 160} {y - 8} H{x + 160}", "#fda4af", 5) + "".join(_wc34(x + a, y - 32, "neu", 17) for a in (-100, -30, 40)) + "".join(f'<rect x="{x + a}" y="{y + b}" width="16" height="7" rx="3.5" fill="#4ade80"/>' for a, b in ((-40, 40), (-10, 50), (20, 38), (50, 52))) + _path(f"M{x + 6} {y + 30} V{y - 2}", "#fbbf24", 2.5, "none", "5,4") + _t(x + 100, y + 48, "bacteria call", _GRN, 11.5) + _t(x, y + 80, "neutrophils do not leave the vessel", _YEL, 11.5)
+    c = lambda x, y: _wc34(x - 66, y, "neu", 44) + _dots([(x - 92, y - 18), (x - 48, y - 26), (x - 40, y + 14), (x - 70, y + 28), (x - 96, y + 14)], 8, "#facc15") + _face(x + 84, y, 0.9, "#fde8df") + _path(f"M{x + 54} {y - 26} Q{x + 84} {y - 68} {x + 114} {y - 26}", "#f8fafc", 9) + _t(x - 66, y + 68, "giant granules", _YEL, 11.5) + _t(x + 84, y + 68, "albinism, photophobia", _WHT, 11.5)
+    return _m12("FAULTY NEUTROPHILS (TOM p897)", [("LAZY LEUKOCYTE SYNDROME", l, []), ("CHEDIAK-HIGASHI SYNDROME", c, [])],
+        [("Lazy: killing normal", _WHT), ("100 to 200 per cubic mm", _WHT), ("Chediak: autosomal recessive", _WHT), ("Lymphoma", _RED)],
+        [("Both: recurrent infection, stomatitis, early periodontitis. Antibiotics", _YEL)], cap=12, art=175)
+
+
+def _svg_m34_tp():
+    p = lambda x, y: _palate34(x, y - 4, _dots([(x - 36, y + 12), (x - 26, y + 20), (x - 16, y + 12), (x + 4, y + 22), (x + 14, y + 14), (x + 28, y + 20), (x + 38, y + 12), (x - 6, y + 30)], 3, "#7f1d1d") + _pat(x + 22, y - 18, ((-14, -8), (6, -12), (18, 2), (4, 12), (-14, 8)), "#7e1d5f", "none", 0))
+    g = lambda x, y: _oval(x, y - 6, 60, 46, _SKN, "#7c2d12") + f'<rect x="{x - 34}" y="{y - 32}" width="68" height="52" fill="#bae6fd" opacity="0.45" stroke="#e0f2fe" stroke-width="2"/>' + _dots([(x - 16, y - 16), (x, y - 4), (x + 16, y - 14), (x - 6, y + 8), (x + 14, y + 8)], 4, "#7f1d1d")
+    b = lambda x, y: _bt34(x, y - 36, 0.9, 0.35)
+    return _m12("THROMBOCYTOPENIC PURPURA (TOM p898-900)", [("PALATE", p, [("Petechiae where the palates meet", _YEL)]), ("GLASS TEST", g, [("Does not blanch", _RED)]), ("TESTS", b, [])],
+        [("Signs below 100,000", _WHT), ("Usually below 60,000", _RED), ("Megakaryocytes increased", _WHT)],
+        [("Prednisone; splenectomy after 3 to 4 days without response; platelets", _GRN)], cap=36, art=165)
+
+
+def _svg_m34_vwd():
+    def w(ok):
+        def f(x, y):
+            r = f'<rect x="{x - 170}" y="{y - 36}" width="340" height="56" fill="#450a0a"/>' + _path(f"M{x - 170} {y - 36} H{x + 170} M{x - 170} {y + 20} H{x - 40} M{x + 40} {y + 20} H{x + 170}", "#fda4af", 6)
+            if ok: return r + "".join(_oval(x + a, y + b, 9, 6, "#c084fc", "#f3e8ff") for a, b in ((-30, 14), (-14, 18), (2, 14), (18, 18), (32, 13), (-20, 4), (8, 4), (24, 3))) + _path(f"M{x - 40} {y + 28} q10 -8 20 0 t20 0 t20 0 t20 0", "#34d399", 3) + _t(x, y + 54, "factor glues platelets to the wall", _GRN, 11.5)
+            return r + "".join(_oval(x + a, y + b, 9, 6, "#c084fc", "#f3e8ff") for a, b in ((-120, -14), (-70, -4), (-10, -16), (60, -6), (110, -16))) + _dots([(x - 16, y + 32), (x + 2, y + 44), (x + 18, y + 34)], 6, "#dc2626") + _t(x, y + 66, "platelets slide past: bleeding", _RED, 11.5)
+        return f
+    return _m12("VON WILLEBRAND DISEASE (TOM p901)", [("NORMAL", w(True), []), ("DISEASE", w(False), [])],
+        [("Platelet count normal", _GRN), ("Bleeding time long", _RED), ("Factor VIII low", _YEL), ("Autosomal dominant", _WHT)],
+        [("No aspirin. Desmopressin spray, cryoprecipitate, factor VIII with vWF", _RED)], cap=12, art=150)
+
+
+def _svg_m34_pfun():
+    P = lambda x, y, pts, s: "".join(_oval(x + a, y + b, s, s * 0.7, "#c084fc", "#f3e8ff") for a, b in pts)
+    n = lambda x, y: _field29(x, y, 64, "#1e293b") + P(x, y, ((-20, -10), (-6, -16), (8, -10), (-12, 2), (4, 4), (18, 2), (-4, 14), (12, 16)), 10)
+    a = lambda x, y: _field29(x, y, 64, "#1e293b") + P(x, y, ((-30, -20), (22, -26), (6, 24)), 5)
+    g = lambda x, y: _field29(x, y, 64, "#1e293b") + P(x, y, ((-40, -14), (-12, -40), (24, -34), (42, -4), (10, 0), (-20, 10), (-34, 36), (14, 38), (38, 28)), 10)
+    return _m12("PLATELET FUNCTION DISORDERS (TOM p901-902)", [("NORMAL", n, ["Platelets clump"]), ("WISKOTT-ALDRICH", a, [("Few and small", _YEL)]), ("GLANZMANN", g, [("Enough, but no clump", _RED)])],
+        [("Aldrich: X-linked, eczema, infection", _YEL), ("Glanzmann: clot retraction poor", _RED)],
+        [("Palatal petechiae; spontaneous gingival bleeding", _WHT)], cap=36, art=150)
+
+
+def _svg_m34_onyal():
+    t = lambda x, y: _tng(x, y, 0.95, over=_oval(x - 16, y - 2, 13, 11, "#3b0764", "#dc2626", 2) + _oval(x + 16, y + 18, 11, 9, "#3b0764", "#dc2626", 2) + _oval(x + 6, y - 28, 8, 7, "#3b0764", "#dc2626", 2))
+    v = lambda x, y: f'<rect x="{x - 150}" y="{y - 40}" width="300" height="72" fill="#450a0a"/>' + _path(f"M{x - 150} {y - 40} H{x + 150} M{x - 150} {y + 32} H{x + 150}", "#fda4af", 6) + "".join(_oval(x - 134 + 24 * i + (j % 2) * 10, y - 24 + 14 * j, 8, 5, "#c084fc", "#f3e8ff") for i in range(12) for j in range(4)) + _t(x, y + 58, "too many, but poor aggregation", _YEL, 11.5)
+    return _m12("ONYALAI AND THROMBOCYTOSIS (TOM p902-903)", [("ONYALAI", t, [("Sudden blood blisters", _RED)]), ("THROMBOCYTOSIS", v, [])],
+        [("Onyalai: Africa, second decade", _WHT), ("Thrombocytosis: elderly", _WHT), ("Bleeding and thrombosis", _RED)],
+        [("Onyalai: corticosteroid, transfusion. Thrombocytosis: radioactive phosphorus", _GRN)], cap=36, art=160)
+
+
+def _svg_m34_hemo():
+    def f(x, y):
+        r = _oval(x - 56, y - 48, 17, 17, "#1e293b", "#f9a8d4", 2.5) + _path(f"M{x - 56} {y - 65} a17 17 0 0 1 0 34 Z", "#ef4444", 1, "#ef4444") + f'<rect x="{x + 38}" y="{y - 65}" width="34" height="34" fill="#1e293b" stroke="#93c5fd" stroke-width="2.5"/>' + _path(f"M{x - 39} {y - 48} H{x + 38} M{x} {y - 48} V{y - 12} M{x - 93} {y - 12} H{x + 93} M{x - 93} {y - 12} V{y + 6} M{x - 31} {y - 12} V{y + 6} M{x + 31} {y - 12} V{y + 6} M{x + 93} {y - 12} V{y + 6}", "#94a3b8", 2)
+        r += _oval(x - 93, y + 23, 16, 16, "#1e293b", "#f9a8d4", 2.5) + _oval(x - 31, y + 23, 16, 16, "#1e293b", "#f9a8d4", 2.5) + _path(f"M{x - 31} {y + 7} a16 16 0 0 1 0 32 Z", "#ef4444", 1, "#ef4444") + f'<rect x="{x + 15}" y="{y + 7}" width="32" height="32" fill="#1e293b" stroke="#93c5fd" stroke-width="2.5"/><rect x="{x + 77}" y="{y + 7}" width="32" height="32" fill="#ef4444" stroke="#93c5fd" stroke-width="2.5"/>'
+        return r + _t(x - 56, y - 74, "carrier", _RED, 11) + _t(x - 31, y + 58, "carrier", _RED, 11) + _t(x + 93, y + 58, "affected son", _RED, 11)
+    k = lambda x, y: _path(f"M{x - 22} {y - 70} L{x - 20} {y - 34} Q{x - 46} {y - 4} {x - 18} {y + 26} L{x - 16} {y + 70} H{x + 16} L{x + 18} {y + 26} Q{x + 46} {y - 4} {x + 20} {y - 34} L{x + 22} {y - 70} Z", "#7c2d12", 1.5, _SKN) + _glow(x, y - 4, 28, 26, "#dc2626", 0.75)
+    b = lambda x, y: _bt34(x, y - 36, 0.35, 0.92)
+    return _m12("HEMOPHILIA (TOM p903-904)", [("FAMILY", f, []), ("KNEE", k, [("Hemarthrosis", _RED)]), ("TESTS", b, [])],
+        [("A: factor VIII", _YEL), ("B: factor IX, Christmas", _YEL), ("Floor of mouth hematoma: airway", _RED)],
+        [("Factor VIII to 50 percent for severe bleeding; DDAVP with tranexamic acid", _GRN)], cap=34, art=170)
+
+
+def _svg_m34_hemod():
+    s = lambda x, y: _gum(x, y - 14, n=4, tw=38) + f'<rect x="{x - 19}" y="{y - 66}" width="38" height="58" fill="#101a33"/>' + _oval(x, y + 14, 17, 20, "#fef3c7", "#dc2626", 2) + _path(f"M{x - 20} {y - 4} L{x + 20} {y + 6} M{x + 20} {y - 4} L{x - 20} {y + 6}", "#1e293b", 2.5) + _path(f"M{x - 66} {y - 12} Q{x} {y - 34} {x + 66} {y - 12}", "#7dd3fc", 6)
+    d = lambda x, y: f'<rect x="{x - 66}" y="{y - 60}" width="132" height="112" rx="8" fill="#166534" stroke="#94a3b8" stroke-width="4"/>' + _path(f"M{x - 22} {y + 4} Q{x - 28} {y - 36} {x} {y - 32} Q{x + 28} {y - 36} {x + 22} {y + 4} Z", "#cbd5e1", 2, "#f8fafc") + _oval(x, y - 14, 7, 6, "#7f1d1d", "none", 0)
+    a = lambda x, y: "".join(_path(f"M{x - 98} {y - 48 + 28 * i} l16 16 M{x - 82} {y - 48 + 28 * i} l-16 16", "#ef4444", 4) + _t(x - 70, y - 35 + 28 * i, n, _WHT, 12, "start") for i, n in enumerate(("aspirin, NSAIDs", "intramuscular injection", "electrosurgery", "files past the apex")))
+    return _m12("DENTAL CARE IN HEMOPHILIA (TOM p904)", [("SOCKET", s, [("Pack, suture, splint", _GRN)]), ("ROOT CANAL", d, [("Preferred, under rubber dam", _GRN)]), ("AVOID", a, [])],
+        [("Intrapulpal, intraligamentary, papillary injection", _YEL), ("Factor replacement first", _RED)],
+        [("Canal bleeding: 1:1000 epinephrine on a paper point. Dentures are well tolerated", _WHT)], cap=36, art=155)
+
+
+def _svg_m34_f5():
+    a = lambda x, y: _tube34(x, y, [(0.35, "#fde68a"), (0.65, "#7f1d1d")], 48, 116) + _path(f"M{x - 20} {y - 8} l10 6 l10 -6 l10 6 l8 -5", "#fca5a5", 2.5)
+    b = lambda x, y: _tube34(x, y, [(0.5, "#dc2626"), (0.5, "#7f1d1d")], 48, 116)
+    c = lambda x, y: _tube34(x, y, [(1, "#dc2626")], 48, 116) + _path(f"M{x - 18} {y - 30} q9 -7 18 0 t18 0", "#fecaca", 2)
+    return _m12("FACTOR V AND FIBRINOGEN LACK (TOM p904-905)", [("NORMAL", a, ["Clots in minutes"]), ("PARAHEMOPHILIA", b, [("Clots slowly", _YEL)]), ("NO FIBRINOGEN", c, [("Never clots", _RED)])],
+        [("Factor V: dominant, both sexes", _WHT), ("Prothrombin time long; infinite", _RED), ("Bleeding time normal", _WHT)],
+        [("Factor V: fresh frozen plasma. Fibrinogen lack: concentrated fibrinogen", _GRN)], cap=36, art=155)
+
+
+def _svg_m34_macro():
+    import math
+    def i(x, y):
+        r = _oval(x, y, 12, 12, "#c084fc", "#f3e8ff", 2)
+        for k in range(5):
+            a = math.radians(-90 + 72 * k); c, s = math.cos(a), math.sin(a); p, q = x + 40 * c, y + 40 * s
+            r += _path(f"M{x + 12 * c:.0f} {y + 12 * s:.0f} L{p:.0f} {q:.0f} L{p + 16 * math.cos(a - 0.7):.0f} {q + 16 * math.sin(a - 0.7):.0f} M{p:.0f} {q:.0f} L{p + 16 * math.cos(a + 0.7):.0f} {q + 16 * math.sin(a + 0.7):.0f}", "#c084fc", 4) + _oval(x + 61 * c, y + 61 * s, 9, 9, "#fbbf24", "#a16207")
+        return r
+    t = lambda x, y: _tube34(x, y, [(0.25, "#0b1329"), (0.75, "#fde68a")], 48, 112) + _path(f"M{x - 22} {y - 26} Q{x} {y - 14} {x + 22} {y - 26}", "#a16207", 3)
+    g = lambda x, y: _gum(x, y - 6, "#dc2626", n=4, tw=36) + _path(f"M{x - 36} {y + 8} v26 M{x} {y + 10} v34 M{x + 36} {y + 8} v22", "#ef4444", 6)
+    return _m12("MACROGLOBULINEMIA (TOM p905)", [("IgM", i, [("Holds clotting factors (yellow)", _YEL)]), ("SERUM", t, [("Gels on cooling", _YEL)]), ("GINGIVA", g, [("Continued oozing", _RED)])],
+        [("Over 50 years", _WHT), ("ESR extremely high", _RED), ("Hemoglobin 4 to 6 g/dL", _WHT), ("Clotting time normal", _WHT)],
+        [("Chlorambucil; plasmapheresis", _GRN)], cap=36, art=165)
+
+
+def _svg_m34_hht():
+    sp = lambda x, y, r=6: _dots([(x, y)], r * 0.55, "#dc2626") + "".join(_line(x, y, x + r * a, y + r * b, "#dc2626") for a, b in ((1.6, 0), (-1.6, 0), (0, 1.6), (0, -1.6), (1.1, 1.1), (-1.1, -1.1), (1.1, -1.1), (-1.1, 1.1)))
+    f = lambda x, y: _face(x, y, 1.1) + sp(x - 24, y + 6) + sp(x + 26, y + 12) + sp(x - 8, y + 36, 5) + sp(x + 10, y + 38, 5) + _path(f"M{x - 5} {y + 16} v10", "#dc2626", 4)
+    t = lambda x, y: _tng(x, y, 0.95, over=sp(x - 18, y - 16, 7) + sp(x + 16, y + 4, 7) + sp(x - 8, y + 24, 7) + sp(x + 10, y + 40, 6))
+    g = lambda x, y: _oval(x - 62, y, 50, 42, _SKN, "#7c2d12") + sp(x - 62, y, 17) + _oval(x + 62, y, 50, 42, _SKN, "#7c2d12") + f'<rect x="{x + 30}" y="{y - 26}" width="64" height="52" fill="#bae6fd" opacity="0.5" stroke="#e0f2fe" stroke-width="2"/>' + _t(x - 62, y + 62, "before", _WHT, 11.5) + _t(x + 62, y + 62, "pressed", _GRN, 11.5)
+    return _m12("HEREDITARY HEMORRHAGIC TELANGIECTASIA (TOM p905-906)", [("FACE", f, [("Epistaxis", _RED)]), ("TONGUE", t, [("Crushed spider spots", _YEL)]), ("PRESSURE", g, [("Blanches", _GRN)])],
+        [("Osler-Rendu-Weber", _WHT), ("Autosomal dominant", _WHT), ("Weak capillary, normal clotting", _YEL)],
+        [("Pressure pack, sclerosing agent, cautery, laser, septal dermoplasty", _GRN)], cap=36, art=165)
+
+
+def _svg_m34_rare():
+    def l(x, y):
+        r = _line(x - 160, y + 6, x + 160, y + 6, "#94a3b8") + "".join(_line(x + a, y, x + a, y + 12, "#94a3b8") + _t(x + a, y + 30, n, _WHT, 11.5) for a, n in ((-150, "0"), (-30, "24"), (30, "36"), (120, "hours")))
+        return r + _tooth(x - 150, y - 34, 26, s=1.0) + f'<rect x="{x - 30}" y="{y - 10}" width="60" height="16" fill="#ef4444"/>' + _dots([(x - 16, y - 26), (x, y - 34), (x + 16, y - 26)], 6, "#dc2626") + _t(x, y - 52, "factor XIII: delayed bleeding", _RED, 12) + _t(x, y + 62, "bleeding and clotting time are normal", _YEL, 11.5)
+    def a(x, y):
+        r = ""
+        for i, (n, m, s, c) in enumerate((("Heparin", "Protamine", "emergency too", "#60a5fa"), ("Coumarin", "Vitamin K1", "12 to 24 hours; else plasma", "#fbbf24"))):
+            yy = y - 38 + 76 * i
+            r += f'<rect x="{x - 160}" y="{yy - 22}" width="100" height="44" rx="8" fill="#1e293b" stroke="#ef4444" stroke-width="2"/>' + _t(x - 110, yy + 5, n, _RED, 13) + _arr(x + 40, yy, x - 50, yy, c) + f'<rect x="{x + 46}" y="{yy - 22}" width="110" height="44" rx="8" fill="#1e293b" stroke="{c}" stroke-width="2"/>' + _t(x + 101, yy + 5, m, c, 13) + _t(x - 4, yy + 36, s, _WHT, 11)
+        return r
+    return _m12("RARE BLEEDING AND ANTICOAGULANTS (TOM p906)", [("AFTER EXTRACTION", l, []), ("ANTIDOTES", a, [])],
+        [("Hemophilia C: factor XI", _WHT), ("DIC: factors and platelets used up", _RED), ("Hemangioma shrinks at puberty", _WHT)],
+        [("Topical thrombin locally. Dose changes only with the physician", _YEL)], cap=12, art=170)
+
+
+REGISTRY.update({
+    "om_m34_blood_composition": _svg_m34_comp, "om_m34_rbc_hemoglobin": _svg_m34_rbc, "om_m34_wbc_platelets": _svg_m34_wbc, "om_m34_coagulation_blood_groups": _svg_m34_coag, "om_m34_anemia_classification": _svg_m34_anclass, "om_m34_posthemorrhagic_anemia": _svg_m34_posthem,
+    "om_m34_iron_deficiency_anemia": _svg_m34_iron, "om_m34_plummer_vinson": _svg_m34_plummer, "om_m34_erythroblastosis_fetalis": _svg_m34_eryth, "om_m34_sickle_cell_features": _svg_m34_sickle, "om_m34_sickle_cell_radiology": _svg_m34_sickler, "om_m34_thalassemia_features": _svg_m34_thal,
+    "om_m34_thalassemia_radiology": _svg_m34_thalr, "om_m34_erythropoietic_porphyria": _svg_m34_porph, "om_m34_megaloblastic_anemia": _svg_m34_mega, "om_m34_pernicious_anemia": _svg_m34_pern, "om_m34_aplastic_anemia": _svg_m34_aplas, "om_m34_fanconi_anemia": _svg_m34_fanc,
+    "om_m34_uncommon_anemias": _svg_m34_uncom, "om_m34_anemia_dental_considerations": _svg_m34_andent, "om_m34_polycythemia": _svg_m34_poly, "om_m34_wbc_disorders_classification": _svg_m34_wclass, "om_m34_agranulocytosis": _svg_m34_agran, "om_m34_cyclic_neutropenia": _svg_m34_cyclic,
+    "om_m34_neutropenia_variants": _svg_m34_nvar, "om_m34_lazy_leukocyte_chediak": _svg_m34_lazy, "om_m34_thrombocytopenic_purpura": _svg_m34_tp, "om_m34_von_willebrand_disease": _svg_m34_vwd, "om_m34_platelet_function_disorders": _svg_m34_pfun, "om_m34_onyalai_thrombocytosis": _svg_m34_onyal,
+    "om_m34_hemophilia": _svg_m34_hemo, "om_m34_hemophilia_dental": _svg_m34_hemod, "om_m34_factor_v_fibrinogen": _svg_m34_f5, "om_m34_macroglobulinemia": _svg_m34_macro, "om_m34_hereditary_hemorrhagic_telangiectasia": _svg_m34_hht, "om_m34_rare_hemorrhagic_disorders": _svg_m34_rare,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m34_blood_composition": {"title": "River With Boats", "analogy": "Plasma is the water, cells are the boats, proteins are the cargo. Take the net-making cargo out and you have serum."},
+    "om_m34_rbc_hemoglobin": {"title": "Delivery Van With No Workshop", "analogy": "The van carries oxygen all day but has no tools inside. After 120 days it breaks down and its iron goes back to the factory."},
+    "om_m34_wbc_platelets": {"title": "Police and Repair Crew", "analogy": "White cells are police of five ranks. Platelets are the crew that plugs the hole in the pipe."},
+    "om_m34_coagulation_blood_groups": {"title": "Row of Dominoes", "analogy": "One tile pushes the next until the net of fibrin falls over the hole. Remove one tile and the row stops."},
+    "om_m34_anemia_classification": {"title": "Empty Shop Shelf", "analogy": "Goods were stolen, broken, short of raw material, or never made. Ask which one before you order more."},
+    "om_m34_posthemorrhagic_anemia": {"title": "Leaking Tank", "analogy": "Water and fish leave together, so the number of fish per bucket looks normal until the tank is refilled with water."},
+    "om_m34_iron_deficiency_anemia": {"title": "Savings, Wallet, Then Hunger", "analogy": "First the bank savings go, then the wallet empties, and only then does the family go hungry."},
+    "om_m34_plummer_vinson": {"title": "Shelf in the Drain Pipe", "analogy": "A thin shelf grows across the pipe and large pieces stop there."},
+    "om_m34_erythroblastosis_fetalis": {"title": "Guard Trained on the Wrong Face", "analogy": "The mother's guards learn the baby's badge D as an enemy, cross over and attack."},
+    "om_m34_sickle_cell_features": {"title": "Umbrellas in a Corridor", "analogy": "Round balls roll through. When oxygen falls they open into hooked umbrellas and jam the corridor."},
+    "om_m34_sickle_cell_radiology": {"title": "Ladder in a Hollow Wall", "analogy": "The wall is emptied to make room for the factory; only the rungs across remain."},
+    "om_m34_thalassemia_features": {"title": "Car Factory Without Left Doors", "analogy": "Doors for one side never arrive. The factory grows and grows, but few good cars leave it."},
+    "om_m34_thalassemia_radiology": {"title": "Factory That Took the Spare Room", "analogy": "The marrow needs space, so it fills the walls and even the antrum, the spare room of the face."},
+    "om_m34_erythropoietic_porphyria": {"title": "Dye Spilled in the Wash", "analogy": "A red dye leaks into urine, skin and teeth. In ultraviolet light every stain glows."},
+    "om_m34_megaloblastic_anemia": {"title": "Balloon That Cannot Divide", "analogy": "The cell keeps growing but lacks the material to divide, so a few large ones come out in place of many."},
+    "om_m34_pernicious_anemia": {"title": "Parcel Without a Courier", "analogy": "B12 waits at the stomach. The courier, intrinsic factor, has been dismissed. An injection brings the parcel by another road."},
+    "om_m34_aplastic_anemia": {"title": "Factory Turned Into a Store of Fat", "analogy": "All three production lines are shut and the floor is filled with fat."},
+    "om_m34_fanconi_anemia": {"title": "House Built With Small Rooms", "analogy": "The plan itself was wrong from the start: small head, thumb and kidney, and a weak factory."},
+    "om_m34_uncommon_anemias": {"title": "Strict Gatekeeper", "analogy": "The spleen lets only flexible cells through its narrow gate. Balls and stiff cells are thrown out."},
+    "om_m34_anemia_dental_considerations": {"title": "Low Fuel Lamp", "analogy": "Do not start a long drive with the lamp on. Fill first, then travel."},
+    "om_m34_polycythemia": {"title": "Traffic Jam", "analogy": "Too many cars in the road, a road made narrow, or extra cars sent because a city is short of supplies."},
+    "om_m34_wbc_disorders_classification": {"title": "Army Report", "analogy": "Too few soldiers, too many soldiers, or soldiers who cannot fight."},
+    "om_m34_agranulocytosis": {"title": "City With No Police", "analogy": "Thieves break in and no alarm rings. The quiet, the missing red border, is the danger."},
+    "om_m34_cyclic_neutropenia": {"title": "Guard on Leave Every Third Week", "analogy": "The house is robbed on the same days each time. Mark the calendar and you find the cause."},
+    "om_m34_neutropenia_variants": {"title": "School Where Nobody Graduates", "analogy": "Classes are full of pupils but few finish. The monocytes work as substitute teachers."},
+    "om_m34_lazy_leukocyte_chediak": {"title": "Two Bad Firemen", "analogy": "One can fight fire but will not leave the station. The other arrives late with his hoses in a knot."},
+    "om_m34_thrombocytopenic_purpura": {"title": "No Plaster in the Box", "analogy": "Small cuts happen all day. Without plaster each leaves a red dot under the skin."},
+    "om_m34_von_willebrand_disease": {"title": "Tiles Without Glue", "analogy": "There are enough tiles, but no glue holds them to the wall."},
+    "om_m34_platelet_function_disorders": {"title": "Chain of People", "analogy": "In one syndrome few small people come. In the other many come but will not hold hands."},
+    "om_m34_onyalai_thrombocytosis": {"title": "Crowded Office", "analogy": "Extra staff fill the room but nobody works, so the leak is not mended."},
+    "om_m34_hemophilia": {"title": "Wall Without Cement", "analogy": "The first bricks stop the leak at once. No cement sets behind them, so hours later the wall gives way."},
+    "om_m34_hemophilia_dental": {"title": "Repair, Do Not Demolish", "analogy": "In a house with weak walls you mend the room; you do not knock it down."},
+    "om_m34_factor_v_fibrinogen": {"title": "Jelly That Will Not Set", "analogy": "With little gelatin it sets slowly; with none it stays water."},
+    "om_m34_macroglobulinemia": {"title": "Workers Tied Up", "analogy": "The clotting factors are present, but a large protein has tied their hands."},
+    "om_m34_hereditary_hemorrhagic_telangiectasia": {"title": "Thin Garden Hose", "analogy": "The water is fine; the hose has thin bulging spots that burst at a touch."},
+    "om_m34_rare_hemorrhagic_disorders": {"title": "Knot That Slips Next Day", "analogy": "The knot is tied but never tightened. It holds until tomorrow and then slips."},
+})
+
+FLASHCARDS.update(_cards25(_chapters_of("om_blood")))
