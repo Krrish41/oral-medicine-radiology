@@ -1129,3 +1129,54 @@ PAIRS.extend([
     {"id": "comp_m20_gland_gran", "title": "Glandular versus Granulomatous Cheilitis (TOM p553-554)", "table": [["Glandular", "Mucus from red duct openings; premalignant", "Vermilionectomy"], ["Granulomatous", "Non-pitting diffuse swelling", "Triamcinolone injection"]]},
     {"id": "comp_m20_actinic_exfol", "title": "Actinic versus Exfoliative Cheilitis (TOM p556-557)", "table": [["Actinic", "Sun, outdoor worker, blurred margin", "Fluorouracil, vermilionectomy"], ["Exfoliative", "Lip biting, young girls, flakes", "Reassurance, hydrocortisone"]]},
 ])
+# ---- TOM Chapter 22 with DMR Chapter 30 (TMJ disorders)
+PRESETS.update({
+    "om_m22_internal_derangement": {"title": "Stages of Disc Displacement (TOM p612-614)", "types": [
+        {"name": "With reduction", "badge": "Reciprocal click", "hemodynamics": "Disc returns on opening", "summary": "Jaw deviates to the click, then to the midline."},
+        {"name": "Without reduction", "badge": "Closed lock", "hemodynamics": "Disc blocks translation", "summary": "Limited opening; terminal stretching hurts."},
+        {"name": "Perforation", "badge": "Grinding", "hemodynamics": "Bone meets bone", "summary": "Crepitus; ends in osteoarthritis."},
+        {"name": "Posterior", "badge": "Bite lost", "hemodynamics": "Condyle over the anterior rim", "summary": "Teeth cannot meet; opening is free."},
+    ]},
+    "om_m22_rheumatoid_arthritis": {"title": "Radiological Stages of Rheumatoid Arthritis (TOM p601)", "types": [
+        {"name": "Stage I", "badge": "Osteoporosis", "hemodynamics": "Periarticular", "summary": "Bone near the joint loses density."},
+        {"name": "Stage II", "badge": "Cartilage", "hemodynamics": "Pannus", "summary": "Loss of articular cartilage."},
+        {"name": "Stage III", "badge": "Erosion", "hemodynamics": "Sharpened pencil", "summary": "Bone surface eaten at the synovial attachment."},
+        {"name": "Stage IV", "badge": "End stage", "hemodynamics": "Subluxation", "summary": "Subluxation and ankylosis."},
+    ]},
+    "om_m22_dislocation": {"title": "Types of TMJ Dislocation (TOM p611)", "types": [
+        {"name": "Anterior", "badge": "Commonest", "hemodynamics": "In front of the eminence", "summary": "Open bite, drooling, empty fossa."},
+        {"name": "Posterior", "badge": "Rare", "hemodynamics": "Tympanic plate", "summary": "Elderly; upward and backward thrust."},
+        {"name": "Central", "badge": "Severe", "hemodynamics": "Middle cranial fossa", "summary": "Contusion, facial palsy, deafness."},
+        {"name": "Medial or lateral", "badge": "Very rare", "hemodynamics": "With neck fracture", "summary": "Injury to the condylar neck."},
+    ]},
+    "om_m22_mpds_features": {"title": "Muscle by Muscle in MPDS (TOM p619)", "types": [
+        {"name": "Temporalis", "badge": "Temple, upper teeth", "hemodynamics": "Ipsilateral deviation", "summary": "Restricted opening."},
+        {"name": "Masseter", "badge": "Mandible, upper molar, ear", "hemodynamics": "Ipsilateral deviation", "summary": "Restricted opening."},
+        {"name": "External pterygoid", "badge": "TMJ", "hemodynamics": "Contralateral deviation", "summary": "Condyle protrudes; acute malocclusion."},
+        {"name": "Internal pterygoid", "badge": "TMJ, retromandibular, tongue", "hemodynamics": "Contralateral deviation", "summary": "Restricted movements."},
+    ]},
+    "om_m22_imaging": {"title": "Condylar Position on the Film (DMR p720)", "types": [
+        {"name": "Inferior", "badge": "Wide space", "hemodynamics": "Fluid or blood", "summary": "Effusion or hemorrhage."},
+        {"name": "Superior", "badge": "Narrow space", "hemodynamics": "Soft tissue lost", "summary": "Loss, displacement or perforation."},
+        {"name": "Posterior", "badge": "Set back", "hemodynamics": "Disc forward", "summary": "Disc displacement."},
+        {"name": "Anterior", "badge": "Set forward", "hemodynamics": "Erosion", "summary": "Juvenile rheumatoid arthritis."},
+    ]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m22_bird", "title": "Child With a Bird Face", "clue": "Eight-year-old with a small receding chin, protrusive incisors and no mouth opening since a fall in infancy. Forced opening is painless.", "diagnosis": "Bilateral bony ankylosis of the TMJ.", "viva_pearl": "Fibrous hurts, bony does not (TOM p608)."},
+    {"id": "spot_m22_parade", "title": "Soldier Who Fainted", "clue": "Cut under the chin, molars gag, blood in both ear canals.", "diagnosis": "Bilateral condylar fracture (parade ground fracture).", "viva_pearl": "The thin neck breaks first and saves the middle cranial fossa (TOM p605)."},
+    {"id": "spot_m22_pencil", "title": "Sharpened Pencil", "clue": "Woman of 40 with spindle fingers and a slowly opening front bite; condyle is a thin spike.", "diagnosis": "Rheumatoid arthritis of the TMJ.", "viva_pearl": "Also called mouth piece of flute appearance (TOM p601)."},
+    {"id": "spot_m22_yawn", "title": "Stuck After a Yawn", "clue": "Mouth fixed open after yawning, drooling, hollow in front of the ear, chin turned to the right.", "diagnosis": "Anterior dislocation of the left TMJ.", "viva_pearl": "The chin points to the normal side (TOM p611)."},
+    {"id": "spot_m22_mice", "title": "Creaking Joint at Dusk", "clue": "Woman over 50 with evening pain; condyle flat and dense, beak in front, small holes under the surface.", "diagnosis": "Osteoarthritis with beaking and Ely's cysts.", "viva_pearl": "First erosion about 6 months after pain begins (TOM p599)."},
+    {"id": "spot_m22_scissors", "title": "Half-open Scissors", "clue": "Child with a small mandible born by forceps delivery; panoramic film shows crossed blades instead of a condyle.", "diagnosis": "Neonatal condylar fracture.", "viva_pearl": "Medially displaced carrot-shaped condyle over the neck remnant (DMR p747)."},
+    {"id": "spot_m22_toadstool", "title": "Mushroom Condyle", "clue": "Symptom-free girl of 14 with a flat, wide condyle on a short neck tilted backwards.", "diagnosis": "Juvenile arthrosis (Boering's arthrosis).", "viva_pearl": "The condyle was once normal (DMR p732)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m22_hypo_hyper", "title": "Condylar Hypoplasia versus Hyperplasia (TOM p594-597)", "table": [["Hypoplasia", "Chin to the affected side, class II", "Costochondral graft"], ["Hyperplasia", "Chin to the unaffected side, cross bite", "Condylectomy"]]},
+    {"id": "comp_m22_oa_ra", "title": "Osteoarthritis versus Rheumatoid Arthritis (TOM p598-602)", "table": [["Osteoarthritis", "Unilateral, evening pain, osteophytes", "Splint, NSAID, lavage"], ["Rheumatoid", "Bilateral, pannus, sharpened pencil", "NSAID, steroid injection, synovectomy"]]},
+    {"id": "comp_m22_sub_disloc", "title": "Subluxation versus Dislocation (TOM p611-612)", "table": [["Subluxation", "Returns by itself with a jump", "Sclerosing agent"], ["Dislocation", "Locked open", "Manual reduction"]]},
+    {"id": "comp_m22_mpds_disc", "title": "MPDS versus Internal Derangement (TOM p613-619)", "table": [["MPDS", "Muscle tender, joint not tender, film normal", "Education, exercise, heat, splint"], ["Internal derangement", "Joint tender, reciprocal click, disc displaced on MRI", "Bite plane; surgery if it fails"]]},
+    {"id": "comp_m22_gout_pseudo", "title": "Gout versus Pseudogout (DMR p743-744)", "table": [["Gout", "Urate; punched out bone", "Colchicine, diet"], ["Pseudogout", "Calcium pyrophosphate; fine even specks", "Remove deposits, colchicine"]]},
+])

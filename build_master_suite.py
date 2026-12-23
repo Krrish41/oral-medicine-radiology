@@ -63,12 +63,13 @@ from content.om_dental_caries import CHAPTERS as c_om18
 from content.om_tongue_diseases import CHAPTERS as c_om19
 from content.om_lip_diseases import CHAPTERS as c_om20
 from content.om_gingival_periodontal import CHAPTERS as c_om21
+from content.om_tmj_disorders import CHAPTERS as c_om22
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_om08 + c_om09 + c_om10 + c_om11 + c_om12 + c_om13 + c_om14 + c_om15 + c_om16 + c_om17 + c_om18 + c_om19 + c_om20 + c_om21 + c_rad01 + c_rad02 + c_rad03 + c_rad04 + c_rad05 + c_rad06 + c_rad07 + c_rad08 + c_rad09 + c_rad10 + c_rad11 + c_rad12 + c_rad13 + c_cheat
+ALL_CHAPTERS = c1 + c_om08 + c_om09 + c_om10 + c_om11 + c_om12 + c_om13 + c_om14 + c_om15 + c_om16 + c_om17 + c_om18 + c_om19 + c_om20 + c_om21 + c_om22 + c_rad01 + c_rad02 + c_rad03 + c_rad04 + c_rad05 + c_rad06 + c_rad07 + c_rad08 + c_rad09 + c_rad10 + c_rad11 + c_rad12 + c_rad13 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

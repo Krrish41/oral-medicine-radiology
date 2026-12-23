@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30).
 """
 
 CHAPTERS = [
@@ -615,6 +615,42 @@ CHAPTERS = [
 | **Exfoliative cheilitis** | Young girls, lip biting | Reassure; hydrocortisone with iodoquinol (TOM p557) |
 | **Carcinoma of the lip** | 6th and 7th decades, lower lip | Upper lip spreads earlier (TOM p558) |
 | **Caliber persistent artery** | Lateral pulsation | Ulcer mimics carcinoma (TOM p559-560) |"""
+            },
+            {
+                "title": "28. Oral Medicine Chapter 22 with DMR Chapter 30: TMJ Disorders",
+                "content": """| Item | Value | Highest-Yield Note |
+|---|---|---|
+| **Joint type** | Ginglymodiarthrodial, synovial | Only joint with a rigid end point of closure (TOM p590) |
+| **Condyle** | 15 to 20 mm by 8 to 10 mm | Medial pole more prominent (TOM p591) |
+| **Eminence radius** | 5 to 15 mm | Steep eminence favors disc displacement (TOM p591, p613) |
+| **Joint cavities** | 1.2 mL above, 0.8 mL below | Slide above, hinge below (TOM p592, DMR p720) |
+| **Limits opening** | Outer oblique temporomandibular ligament | Stylomandibular limits protrusion (TOM p592) |
+| **Main depressor** | Inferior head, lateral pterygoid | Posterior temporalis retrudes (TOM p593) |
+| **Condylar range** | 2 to 5 mm behind to 5 to 8 mm in front of the crest | Over 5 mm in front: hypermobile (DMR p720) |
+| **Normal MRI** | Posterior band at 12 o'clock | MRI for disc, CT for bone (DMR p721-722) |
+| **Hypoplasia** | Trauma commonest | Chin to the affected side (TOM p594) |
+| **Hyperplasia** | 15 to 19 years; 99mTc scan | Chin to the unaffected side (TOM p596-597) |
+| **Bifid condyle** | Females 3:2 | Heart shape (TOM p597, DMR p732) |
+| **Coronoid hyperplasia** | Males 5:1, second decade | Coronoidectomy (TOM p598) |
+| **Juvenile arthrosis** | Toad stool condyle | Once normal (DMR p732) |
+| **Osteoarthritis** | Females 6:1; evening pain | Ely's cyst, joint mice, beaking (TOM p599) |
+| **Rheumatoid arthritis** | Women 20 to 50; Rose Waaler 70 percent | Sharpened pencil, open bite (TOM p600-602) |
+| **Juvenile type** | Peak 1 to 3 years; under 16 (DMR) | Micrognathia in at least 20 percent (TOM p602) |
+| **Psoriatic arthritis** | Unilateral pain; 7 percent of psoriasis | Auspitz's sign (TOM p602, DMR p741) |
+| **Septic arthritis** | Bone change after 7 to 10 days | Tender cervical nodes (TOM p603, DMR p742) |
+| **Condylar fracture** | 18 percent of mandibular fractures | 10 days one side, 4 weeks both, if dislocated (TOM p605-607) |
+| **Neonatal fracture** | Forceps | Partly opened scissors (DMR p747) |
+| **Ankylosis** | 1 to 10 years | Bird face; gap arthroplasty at 45 degrees (TOM p607-610) |
+| **Dislocation** | Anterior | Chin to the normal side; LA reduces in 1 minute (TOM p611) |
+| **Subluxation** | 5 percent sodium psylliate | Every 2 to 3 weeks (TOM p612) |
+| **Disc displacement** | Anteromedial | Reciprocal click, then closed lock (TOM p612-614) |
+| **Perforation** | Arthrography | Dye passes from lower to upper space (DMR p757) |
+| **Gout** | Colchicine 0.5 mg every 2 hours, maximum 6 mg | Punched out lesion (TOM p616) |
+| **Chondromatosis** | Females 3:1, 40 to 60 years | Loose bodies in a wide space (TOM p617) |
+| **Laskin** | Four cardinal, two negative | Joint not tender through the ear (TOM p619) |
+| **Anterior bite plate** | One or two weeks | Longer may raise the bite (TOM p620) |
+| **Stabilization splint** | 12 to 18 hours a day, 4 to 6 months | Relaxation splint up to 4 weeks (DMR p763) |
+| **Arthrocentesis** | Two 18 or 19 gauge needles, Ringer lactate | Superior compartment (DMR p763) |"""
             }
         ]
     }

@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, analogies and flashcards for Part A (Oral Medicine, TOM Reference).
 Merged into the registries of diagrams_data.py. Zero textbook images, radiographs or Unicode emojis.
-Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27), 14, 15, 16 (with DMR Reference Chapter 24), 17, 18 (with DMR Reference Chapter 21) and 21 (with DMR Reference Chapter 22), 19, 20.
+Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27), 14, 15, 16 (with DMR Reference Chapter 24), 17, 18 (with DMR Reference Chapter 21) and 21 (with DMR Reference Chapter 22), 19, 20, 22 (with DMR Reference Chapter 30).
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -6936,4 +6936,502 @@ FLASHCARDS.update({
     "om_m20_exfoliative_plasma": [{"q": "Synonym of exfoliative cheilitis?", "a": "Factitious cheilitis (TOM p557)."}, {"q": "Which habits cause it?", "a": "Lip sucking and chewing (TOM p557)."}, {"q": "What is seen on the perioral skin?", "a": "Erythema (TOM p557)."}, {"q": "Define plasma cell cheilitis.", "a": "Idiopathic benign inflammation with dense plasma cell infiltrate near a body orifice (TOM p557)."}, {"q": "How is it treated?", "a": "Powerful topical steroids or intradermal triamcinolone (TOM p557)."}],
     "om_m20_carcinoma_lip": [{"q": "Commonest malignancy of the vermilion zone?", "a": "Squamous cell carcinoma (TOM p558)."}, {"q": "Commoner sex?", "a": "Males (TOM p558)."}, {"q": "Which lesion precedes it?", "a": "Actinic cheilitis (TOM p558)."}, {"q": "Which form invades early?", "a": "Ulcerative (TOM p558)."}, {"q": "What gives the best result in early lesions?", "a": "Removal of the entire lip mucosal field (TOM p559)."}],
     "om_m20_chapping_artery": [{"q": "What causes chapping?", "a": "Freezing cold or hot dry wind (TOM p559)."}, {"q": "What makes chapping worse?", "a": "Licking the lips and picking the scales (TOM p559)."}, {"q": "Which tissue degenerates?", "a": "Collagen in the dermis (TOM p559)."}, {"q": "Why is it seen in adults?", "a": "Loss of tone in the connective tissue (TOM p559)."}, {"q": "In which direction does it pulsate?", "a": "Lateral (TOM p560)."}],
+})
+
+
+# ---------------------------------------------------------------- TOM Chapter 22 with DMR Chapter 30 (TMJ disorders)
+
+def _pt22(d, cx, cy):
+    """Shift a path written around 0,0 (absolute commands, space separated numbers) to cx, cy."""
+    out, i = [], 0
+    for tok in d.split():
+        if tok[0].isalpha():
+            out.append(tok)
+            i = 0
+        else:
+            out.append(f"{float(tok) + (cx if i % 2 == 0 else cy):.1f}")
+            i += 1
+    return " ".join(out)
+
+
+_CON22 = {
+    "normal": "M 20 62 L 4 24 Q -10 8 -8 -8 Q -2 -22 10 -22 Q 26 -20 27 -4 Q 26 10 30 22 L 44 62 Z",
+    "small": "M 22 62 L 14 26 Q 4 14 6 4 Q 10 -5 17 -4 Q 25 -2 24 8 Q 24 18 28 26 L 42 62 Z",
+    "large": "M 18 62 L 0 26 Q -26 12 -24 -8 Q -16 -31 10 -31 Q 36 -30 37 -4 Q 36 14 32 26 L 46 62 Z",
+    "flat": "M 20 62 L 4 24 Q -14 10 -18 -4 L -12 -12 L 24 -14 Q 32 -4 29 8 L 30 22 L 44 62 Z",
+    "beak": "M 20 62 L 4 24 Q -10 16 -16 8 L -32 4 L -18 -7 L 22 -16 Q 30 -4 28 8 L 30 22 L 44 62 Z",
+    "pencil": "M 20 62 L 6 24 L 4 8 L 11 -12 L 20 6 L 30 22 L 44 62 Z",
+    "eroded": "M 20 62 L 4 24 L -8 12 L -4 4 L -9 -5 L 0 -8 L 3 -16 L 11 -10 L 17 -17 L 21 -6 L 28 -3 L 24 8 L 30 22 L 44 62 Z",
+    "toad": "M 24 62 L 18 30 L 8 14 Q -10 14 -12 6 L -10 0 L 38 -4 Q 44 4 34 12 L 34 30 L 44 62 Z",
+    "cup": "M 20 62 L 4 24 Q -4 12 4 4 Q -8 0 -8 -10 Q -2 -22 10 -22 Q 26 -20 27 -4 Q 26 10 30 22 L 44 62 Z",
+}
+_DISC22 = "M -26 8 Q -32 -4 -21 -9 Q -12 -14 -4 -27 Q 6 -37 19 -31 Q 23 -25 14 -24 Q 2 -24 -7 -13 Q -12 -2 -16 8 Q -21 13 -26 8 Z"
+
+
+def _skull22(cx, cy):
+    """Temporal bone from the side: eminence on the left, meatus on the right."""
+    return (_path(_pt22("M -88 -60 L 88 -60 L 88 14 Q 70 26 48 10 Q 42 -40 9 -40 Q -18 -40 -28 -10 Q -36 14 -52 10 Q -68 2 -88 -6 Z", cx, cy), "#cbd5e1", 1.5, "#475569")
+            + _oval(cx + 68, cy - 14, 9, 10, "#0b1329", "#cbd5e1", 1.2))
+
+
+def _con22(cx, cy, kind="normal", dx=0, dy=0, fill="#94a3b8", bot=84):
+    d = _CON22[kind].replace(" 62", f" {min(62, bot - dy)}")
+    return _path(_pt22(d, cx + dx, cy + dy), "#e2e8f0", 1.8, fill)
+
+
+# Disc under the summit of the eminence (mouth open) and disc slipped in front of the condyle.
+_OPEN22 = "M -84 16 Q -88 8 -76 7 Q -54 15 -36 6 Q -26 0 -24 9 Q -32 20 -54 20 Q -72 23 -84 16 Z"
+_SLIP22 = "M -34 24 Q -42 14 -31 8 Q -19 3 -15 -9 Q -9 -17 -5 -11 Q -7 3 -15 13 Q -22 26 -34 24 Z"
+
+
+def _scl22(cx, cy, k, art, up=0):
+    """Draw art(0, 0) at cx, cy with scale k."""
+    return f'<g transform="translate({cx} {cy - up}) scale({k})">' + art(0, 0) + '</g>'
+
+
+def _odisc22(cx, cy, d, col="#38bdf8"):
+    return _path(_pt22(d, cx, cy), "#0c4a6e", 1, col)
+
+
+def _disc22(cx, cy, dx=0, dy=0, col="#38bdf8"):
+    return _path(_pt22(_DISC22, cx + dx, cy + dy), "#0c4a6e", 1, col)
+
+
+def _tmj22(cx, cy, kind="normal", dx=0, dy=0, disc=(0, 0), over=""):
+    """Sagittal TMJ, about 176 by 122 units."""
+    r = _skull22(cx, cy) + (_con22(cx, cy, kind, dx, dy) if kind else "")
+    return r + (_disc22(cx, cy, *disc) if disc is not None else "") + over
+
+
+def _mand22(cx, cy, ch=54, cw=10, cor=48, notch=False, body=0, cond=True, over=""):
+    """Side view of half a mandible with adjustable condyle and coronoid."""
+    ante = "Q 34 26 14 46" if notch else "L 14 46"
+    d = f"M {-84 + body} -2 L 30 -2 Q 38 -14 40 {-cor} Q 48 {-cor + 14} 54 -18 L 62 {-ch if cond else -20} L 74 {-ch if cond else -18} L 76 28 Q 70 46 48 46 {ante} L {-64 + body} 46 Q {-88 + body} 40 {-84 + body} -2 Z"
+    r = _path(_pt22(d, cx, cy), "#cbd5e1", 1.5, "#475569")
+    if cond:
+        r += _oval(cx + 68, cy - ch, cw, round(cw * 0.75), "#94a3b8", "#e2e8f0", 1.5)
+    return r + _teeth16(cx, cy - 4, [x for x in (-70, -52, -34, -16, 2, 20) if x > -80 + body], 0.7) + over
+
+
+def _shift22(cx, cy, k, full=None, col="#fbbf24"):
+    """Face with the chin pulled to side k (-1 left of the picture, 1 right)."""
+    r = _face(cx, cy) + _line(cx, cy - 64, cx, cy + 66, "#e2e8f0", True) + (_arr(cx, cy + 50, cx + 26 * k, cy + 50, col, 3) if k else "")
+    return r + (_glow(cx + 36 * full, cy + 22, 13, 20, "#ef4444", 0.55) if full else "")
+
+
+def _svg_m22_anatomy():
+    p = _open14(470, "TEMPOROMANDIBULAR JOINT IN SAGITTAL SECTION (TOM p590-591, DMR p716-717)")
+    p.append(_panel(24, 50, 560, 360, "RIGHT SIDE OF THE PICTURE IS BEHIND"))
+    q = lambda d: " ".join((t if t[0].isalpha() else str(float(t) * 2.3)) for t in d.split())
+    p.append(_path(_pt22(q("M -88 -52 L 88 -52 L 88 14 Q 70 26 48 10 Q 42 -40 9 -40 Q -18 -40 -28 -10 Q -36 14 -52 10 Q -68 2 -88 -6 Z"), 300, 220), "#cbd5e1", 2, "#475569") + _oval(456, 188, 20, 22, "#0b1329", "#cbd5e1", 1.5))
+    p.append(_path(_pt22(q("M 14 -30 Q 38 -34 46 2 Q 40 16 28 10 Q 28 -14 14 -24 Z"), 300, 220), "#be185d", 1, "#f9a8d4"))
+    p.append(_path(_pt22(q("M 20 62 L 4 24 Q -10 8 -8 -8 Q -2 -22 10 -22 Q 26 -20 27 -4 Q 26 10 30 22 L 44 62 Z"), 300, 220), "#e2e8f0", 2, "#94a3b8") + _path(_pt22(q(_DISC22), 300, 220), "#0c4a6e", 1.5, "#38bdf8"))
+    p.append(_path("M242 240 L120 262 M246 252 L128 286 M286 264 L140 318", "#f87171", 6))
+    lab = [("glenoid fossa roof: thin", 322, 122, 322, 92), ("articular eminence", 186, 236, 120, 214), ("condyle", 330, 230, 330, 260), ("bilaminar zone", 392, 200, 520, 262), ("post-glenoid process", 416, 238, 510, 300), ("meatus", 476, 188, 540, 192)]
+    for s, x1, y1, x2, y2 in lab:
+        p.append(("" if s == "condyle" else _line(x1, y1, 514 if s == "meatus" else x2, 188 if s == "meatus" else y2 + (6 if y2 < y1 else -12), "#fde047")) + _t(x2, y2, s, "#0b1329" if s == "condyle" else _WHT, 10.5, weight="700"))
+    p.append(_t(96, 336, "lateral pterygoid", _RED, 10.5) + _line(238, 236, 226, 346, "#38bdf8") + _t(226, 362, "disc: thin intermediate zone", "#38bdf8", 10.5))
+    p.append(_panel(594, 50, 282, 360, "SAY THIS"))
+    p.append(_wrap(735, 88, [("Ginglymodiarthrodial synovial joint", _YEL), "Fibrocartilage, rigid end point of closure, two joints work as one", ("Condyle: 15 to 20 mm long, 8 to 10 mm thick; medial pole more prominent", _GRN), "Eminence radius 5 to 15 mm", ("Disc: no vessels, no nerves; posterior border thickest", "#38bdf8"), "Upper cavity 1.2 mL: sliding. Lower cavity 0.8 mL: hinge", ("DMR: condylar axis 15 to 33 degrees; fossa mature by 4 years", _YEL)], 40, 11, 17, 10))
+    p.append(_t(450, 440, "The roof is not stress bearing: load passes through the thin center of the disc to the eminence", _GRN, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m22_ligaments():
+    def lat(x, y):
+        return _skull22(x, y) + _con22(x, y) + _path(_pt22("M -56 8 L 20 26 L 34 40 L -46 18 Z", x, y), "#92400e", 1, "#fbbf24") + _path(_pt22("M -52 4 L 16 -10 L 20 0 L -50 12 Z", x, y), "#065f46", 1, "#34d399")
+
+    def front(x, y):
+        return (_path(_pt22("M -70 -56 L 70 -56 L 70 -20 Q 0 -44 -70 -20 Z", x, y), "#cbd5e1", 1.5, "#475569") + _path(_pt22("M -12 62 L -14 26 Q -48 14 -46 0 Q -30 -14 0 -14 Q 30 -14 46 0 Q 48 14 14 26 L 12 62 Z", x, y), "#e2e8f0", 1.8, "#94a3b8")
+                + _path(_pt22("M -48 -14 Q 0 -34 48 -14 Q 0 -18 -48 -14 Z", x, y), "#38bdf8", 5, "#38bdf8") + _path(_pt22("M -52 -14 L -50 6 M 52 -14 L 50 6", x, y), "#fbbf24", 5))
+
+    def cap(x, y):
+        return _skull22(x, y) + _con22(x, y) + _path(_pt22("M -48 10 Q -30 22 4 30 L 32 28 Q 48 20 46 8 Q 40 -40 9 -40 Q -18 -40 -28 -10 Z", x, y), "#c4b5fd", 2.5, "rgba(196,181,253,0.35)")
+
+    def acc(x, y):
+        return _mand22(x - 4, y + 10, over=_path(_pt22("M 40 -62 L 46 -4", x - 4, y + 10), "#34d399", 4) + _path(_pt22("M 92 -44 L 78 26", x - 4, y + 10), "#fbbf24", 4) + _oval(x + 42, y + 6, 4, 4, "#0b1329", "#fde047", 1.5))
+    return _m12("LIGAMENTS OF THE TMJ (TOM p592)",
+                [("TEMPOROMANDIBULAR", lat, [("Yellow outer oblique: limits opening", _YEL), ("Green inner: to lateral pole", _GRN)]), ("COLLATERAL (FRONT)", front, [("Disc to both poles", _YEL), "Disc cannot leave the condyle"]),
+                 ("CAPSULAR", cap, [("Retains synovial fluid", "#c4b5fd"), "Proprioception"]), ("ACCESSORY", acc, [("Green sphenomandibular to lingula", _GRN), ("Yellow stylomandibular: limits protrusion", _YEL)])],
+                [("Open: lateral pterygoid", "#ef4444"), ("Close: masseter, temporalis, medial pterygoid", "#38bdf8"), ("Retrude: posterior temporalis", "#10b981")],
+                [("Synovial fluid: 1.2 mL above, 0.8 mL below. Lubricates, feeds, bathes and cleans. Gelation: viscid when movement stops", _WHT), ("Nerves: auriculotemporal, masseteric, posterior deep temporal (TOM p593)", _YEL)])
+
+
+def _svg_m22_classification():
+    p = _open14(500, "TMJ DISORDERS: INSIDE OR OUTSIDE THE CAPSULE (TOM p594, DMR p725)")
+    p.append(_box(350, 48, 200, 30, "TMJ DISORDERS", "#fbbf24", 12) + _arr(400, 80, 260, 104) + _arr(500, 80, 720, 104))
+    p.append(_panel(24, 106, 560, 300, "INTRACAPSULAR") + _panel(596, 106, 280, 300, "EXTRACAPSULAR"))
+    for i, (h, t, c) in enumerate([("DEGENERATIVE", "Osteoarthritis", "#f59e0b"), ("INFLAMMATORY", "Rheumatoid, psoriatic", "#ef4444"), ("INFECTION", "Gonorrhea, spread, TB, syphilis", "#ef4444"), ("DEVELOPMENTAL", "Hyperplasia, hypoplasia, agenesis", "#38bdf8"), ("TRAUMATIC", "Fracture, ankylosis, dislocation, disc", "#a78bfa"), ("METABOLIC", "Gout; pseudogout (DMR)", "#10b981"), ("NEOPLASIA", "Benign, malignant", "#fb7185"), ("DRUG", "Steroid; DMR adds neuropathic", "#94a3b8")]):
+        r, k = divmod(i, 2)
+        x, y = 38 + k * 272, 144 + r * 64
+        p.append(f'<rect x="{x}" y="{y}" width="260" height="54" rx="7" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(x + 130, y + 21, h, c, 11.5, weight="700") + _t(x + 130, y + 40, t, _WHT, 10.5))
+    p.append(_wrap(736, 160, [("Psychophysiologic: MPDS", _YEL), "Iatrogenic, traumatic", "Referred from teeth", "Infection, otologic", "Neoplastic", ("DMR adds Costen's syndrome, myositis, myositis ossificans", _GRN)], 36, 11, 17, 12))
+    p.append(_t(450, 434, "Weldon Bell: muscle, derangement, trauma, degenerative, inflammatory, hypomobility, growth", _YEL, 11) + _t(450, 456, "McNeill (DMR p726): cranial bones, TMJ disorders, masticatory muscle disorders", _WHT, 11) + _t(450, 478, "Clark (DMR p727): muscle and facial, TMJ, mobility, growth", _WHT, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m22_criteria():
+    def ax(x, y):
+        return _line(x, y - 56, x, y + 58, "#64748b", True) + _oval(x, y - 56, 4, 4, _GRN) + _t(x + 34, y - 52, "closed", "#94a3b8", 9.5)
+    return _m12("PATH OF THE LOWER INCISORS ON OPENING (DMR p730-731)",
+                [("NORMAL", lambda x, y: ax(x, y) + _arr(x, y - 52, x, y + 54, _GRN, 3), ["Straight, full opening"]),
+                 ("WITH REDUCTION", lambda x, y: ax(x, y) + _path(f"M{x} {y - 52} Q{x - 46} {y - 14} {x - 4} {y + 14}", _YEL, 3) + _arr(x - 4, y + 14, x, y + 54, _YEL, 3) + _t(x - 44, y - 30, "click", _YEL, 10.5), [("Noise at variable positions", _YEL), "No restriction"]),
+                 ("WITHOUT REDUCTION", lambda x, y: ax(x, y) + _arr(x, y - 52, x - 38, y + 4, _RED, 3) + _line(x - 62, y + 10, x + 30, y + 10, "#ef4444") + _t(x - 10, y + 26, "stops: closed lock", _RED, 10.5), [("Straight line to the affected side", _RED), "Opening markedly limited"]),
+                 ("MUSCLE", lambda x, y: ax(x, y) + _arr(x, y - 52, x, y - 10, "#a78bfa", 3) + _t(x, y + 16, "pain stops it", "#c4b5fd", 10.5), [("Splinting: pain on use, not at rest", "#c4b5fd"), "Contracture: firm, unyielding"])],
+                [("Osteoarthrosis: no inflammation", "#f59e0b"), ("Osteoarthritis: plus synovitis", "#ef4444"), ("Synovitis: pain at rest, T2 fluid", "#38bdf8")],
+                [("Deviation in form: noise at the same position on opening and closing", _WHT), ("Myofascial pain: trigger points; eased by local anesthetic or spray and stretch", _YEL)])
+
+
+def _svg_m22_imaging():
+    def clock(x, y, a):
+        import math as _m
+        r = "".join(_oval(round(x + 50 * _m.sin(_m.radians(t))), round(y + 14 - 50 * _m.cos(_m.radians(t))), 1.8, 1.8, "#94a3b8", "none", 0) for t in range(-90, 91, 30))
+        return r + _con22(x - 10, y + 22, bot=42) + _path(f"M{x} {y + 14} L{x + 48 * _m.sin(_m.radians(a)):.0f} {y + 14 - 48 * _m.cos(_m.radians(a)):.0f}", _YEL if a else _GRN, 3) + _t(x, y - 46, "12", _WHT, 10) + _t(x - 52, y - 8, "10", _WHT, 10)
+    return _m12("IMAGING THE TMJ (DMR p720-723, p756)",
+                [("NORMAL FILM", lambda x, y: _tmj22(x, y, disc=None) + _line(x + 28, y, x + 46, y + 2, "#fde047") + _t(x + 60, y + 42, "widest", _YEL, 10), ["Widest gap: condyle to tympanic plate"]),
+                 ("MRI NORMAL", lambda x, y: clock(x, y, 0), [("Posterior band at 12 o'clock", _GRN), "Mouth closed"]), ("PARTIAL DISPLACEMENT", lambda x, y: clock(x, y, -60), [("Posterior band at 10 o'clock", _YEL), "In front of its normal place"]),
+                 ("ARTHROGRAM", lambda x, y: _skull22(x, y) + _con22(x, y) + _path(_pt22("M -14 18 Q -16 -2 -4 -18 Q 10 -30 24 -18", x, y), "#f8fafc", 5) + _disc22(x, y, -1, -5), [("Contrast in the lower space", _WHT), "Leak to the upper space: perforation"])],
+                [("CT: bone", "#94a3b8"), ("MRI: disc, fluid, marrow", "#38bdf8"), ("Arthrogram: perforation", "#fbbf24"), ("Isotope: growth", "#a78bfa")],
+                [("Condyle low: fluid or blood. High: soft tissue lost. Back: disc displaced. Forward: juvenile arthritis", _YEL), ("T2 marrow: bright is edema, dark is sclerosis or fibrosis", _WHT)])
+
+
+def _svg_m22_hypoplasia():
+    return _m12("HYPOPLASIA AND AGENESIS OF THE CONDYLE (TOM p593-596, DMR p726-731)",
+                [("NORMAL", lambda x, y: _mand22(x, y + 8), ["Condyle and coronoid in balance"]),
+                 ("HYPOPLASIA", lambda x, y: _mand22(x, y + 8, ch=30, cw=6, cor=52, notch=True, body=16) + _arr(x + 24, y + 66, x + 24, y + 46, _YEL), [("Short condyle, slender neck", _YEL), ("Antegonial notch, large coronoid", _WHT)]),
+                 ("AGENESIS", lambda x, y: _mand22(x, y + 8, cor=46, notch=True, body=20, cond=False) + f'<ellipse cx="{x + 68}" cy="{y - 34}" rx="13" ry="11" fill="none" stroke="#ef4444" stroke-width="2" stroke-dasharray="4,3"/>', [("Condyle absent", _RED), "Goldenhar, Hallermann-Streiff"]),
+                 ("FACE", lambda x, y: _shift22(x, y, -1, -1), [("Chin to the affected side", _YEL), "Normal side long and flat"])],
+                [("Commonest cause: trauma", "#ef4444"), ("Bilateral: micrognathia, class II", "#f59e0b"), ("Costochondral graft", "#10b981")],
+                [("Agenesis: ear defects, small ramus, macrostomia (TOM) or microstomia (DMR); osteoplasty if severe", _WHT), ("Mimic in a child: juvenile rheumatoid arthritis (DMR p729)", _YEL)])
+
+
+def _svg_m22_hyperplasia():
+    return _m12("HYPERPLASIA OF THE CONDYLE (TOM p596-597, DMR p723-726)",
+                [("NORMAL", lambda x, y: _mand22(x, y + 8), ["Ramus of normal height"]),
+                 ("HYPERPLASIA", lambda x, y: _mand22(x, y + 14, ch=66, cw=17, cor=42), [("Large condyle, long neck", _YEL), "Tall, thick ramus; inverted L"]),
+                 ("UNILATERAL", lambda x, y: _shift22(x, y, 1, -1), [("Chin to the unaffected side", _YEL), "Cross bite, open bite"]),
+                 ("BILATERAL", lambda x, y: _prof(x + 8, y) + _path(f"M{x - 36} {y + 38} Q{x - 66} {y + 38} {x - 60} {y + 54} Q{x - 40} {y + 62} {x - 14} {y + 50} Z", "#cbd5e1", 1.5, "#5b6b86") + _arr(x - 40, y + 70, x - 66, y + 70), [("Anterior cross bite", _YEL), "Obtuse angle, relative microdontia"])],
+                [("15 to 19 years", "#38bdf8"), ("99mTc scan: is it active?", "#a78bfa"), ("Condylectomy", "#10b981")],
+                [("Normal cortex and trabeculae separate hyperplasia from a tumor (DMR p726)", _GRN), ("Osteochondroma: irregular, and grows after skeletal growth stops", _YEL)])
+
+
+def _svg_m22_bifid():
+    bif = "M -12 62 L -14 30 Q -48 20 -44 -4 Q -34 -24 -12 -18 Q -2 -14 0 6 Q 2 -14 12 -18 Q 34 -24 44 -4 Q 48 20 14 30 L 12 62 Z"
+    nor = "M -12 62 L -14 28 Q -48 16 -46 0 Q -30 -16 0 -16 Q 30 -16 46 0 Q 48 16 14 28 L 12 62 Z"
+    zyg = lambda x, y: _path(_pt22("M -30 -34 L 88 -34 L 88 -22 L -30 -20 Z", x, y), "#fde047", 1.2, "rgba(253,224,71,0.35)")
+    return _m12("BIFID CONDYLE AND CORONOID HYPERPLASIA (TOM p597-598, DMR p731-734)",
+                [("NORMAL, FRONT", lambda x, y: _path(_pt22(nor, x, y), "#e2e8f0", 2, "#94a3b8"), ["One smooth head"]),
+                 ("BIFID, FRONT", lambda x, y: _path(_pt22(bif, x, y), "#e2e8f0", 2, "#94a3b8") + _arr(x, y - 46, x, y - 8), [("Anteroposterior groove, heart shape", _YEL), "Females 3:2, usually no treatment"]),
+                 ("NORMAL CORONOID", lambda x, y: _mand22(x, y + 14, cor=36, ch=44) + zyg(x, y), ["Tip stays under the arch"]),
+                 ("LONG CORONOID", lambda x, y: _mand22(x, y + 14, cor=72, ch=44) + zyg(x, y) + _oval(x + 41, y - 28, 9, 11, "none", "#ef4444", 2.5), [("Hits the zygoma: opening blocked", _RED), "Males 5:1, second decade"])],
+                [("Bifid: old fracture or fibrous septa", "#38bdf8"), ("Coronoid 1 cm above the lower rim of the arch", "#f59e0b"), ("Coronoidectomy", "#10b981")],
+                [("CT with the mouth wide open shows the coronoid block (DMR p733)", _WHT), ("Painless loss of opening: always include the coronoid in the image", _YEL)])
+
+
+def _svg_m22_juvenile():
+    return _m12("REMODELING AND JUVENILE ARTHROSIS (DMR p732-735)",
+                [("NORMAL", lambda x, y: _tmj22(x, y, disc=None), ["Convex head, even space"]),
+                 ("REMODELING", lambda x, y: _tmj22(x, y, "flat", disc=None) + _path(_pt22("M -13 -9 L 25 -11", x, y), "#f8fafc", 6), [("Flat, thick cortex, dense bone", _GRN), "Space kept; an adaptation"]),
+                 ("DEGENERATIVE", lambda x, y: _tmj22(x, y, "beak", dy=-12, disc=None), [("Erosion, osteophyte, narrow space", _RED), "Adaptation has failed"]),
+                 ("JUVENILE ARTHROSIS", lambda x, y: _tmj22(x, y, "toad", dx=2, disc=None), [("Toad stool, short neck", _YEL), "Tilted backwards; was once normal"])],
+                [("Boering's arthrosis: young females", "#a78bfa"), ("Deep antegonial notch", "#f59e0b"), ("Remodeling: treat only symptoms", "#10b981")],
+                [("Remodeling begins on the anterosuperior condyle and posterior slope of the eminence, lateral side first", _WHT)])
+
+
+def _svg_m22_oa():
+    p = _open14(480, "OSTEOARTHRITIS: SIGNS ON THE CONDYLE (TOM p598-600, DMR p735-738)")
+    p.append(_panel(24, 50, 560, 340, "LABEL THIS"))
+    q = lambda d, k=2.2: " ".join((t if t[0].isalpha() else str(float(t) * k)) for t in d.split())
+    p.append(_path(_pt22(q("M -88 -52 L 88 -52 L 88 14 Q 70 26 48 10 Q 42 -40 9 -40 Q -18 -40 -30 -14 L -52 -6 Q -68 -4 -88 -8 Z"), 300, 218), "#cbd5e1", 2, "#475569"))
+    p.append(_path(_pt22(q("M 20 66 L 4 24 Q -10 16 -18 6 L -38 0 L -20 -14 L 24 -24 Q 32 -10 28 4 L 30 22 L 44 66 Z"), 300, 218), "#e2e8f0", 2, "#94a3b8") + _path(_pt22(q("M -16 -13 L 23 -22"), 300, 218), "#f8fafc", 10))
+    p.append(_oval(318, 200, 13, 10, "#0b1329", "#f8fafc", 2.5) + _oval(346, 214, 8, 7, "#0b1329", "#f8fafc", 2) + _oval(226, 246, 7, 5, "#fde047", "#713f12", 1) + _oval(206, 262, 5, 4, "#fde047", "#713f12", 1))
+    for s, x1, y1, x2, y2, c in [("eburnation", 330, 172, 470, 116, "#f8fafc"), ("Ely's cyst", 330, 202, 500, 250, _YEL), ("beak (osteophyte)", 222, 214, 98, 210, _YEL), ("joint mice", 214, 256, 104, 300, "#fde047"), ("narrow space", 286, 152, 200, 84, _RED), ("flat eminence", 200, 202, 90, 160, _WHT)]:
+        p.append(_line(x1, y1, 156 if s.startswith("beak") else x2, y1 if s.startswith("beak") else y2 + (13 if y2 < y1 else -4), "#fde047") + _t(x2, y2 + 8, s, c, 11, weight="700"))
+    p.append(_panel(594, 50, 282, 340, "THE STORY"))
+    p.append(_wrap(735, 88, [("Overload, or an old dry joint", _YEL), "Females 6 to 1; pain worse in the evening; crepitus", ("First erosion about 6 months after pain starts", _RED), "Severe for nine months, burns out in 1 to 3 years", ("Remove the cause, splint, NSAID, heat, exercise", _GRN), "Lavage; low dose doxycycline; glucosamine", ("DMR: more erosion if acute, more new bone if chronic", "#38bdf8")], 40, 11, 17, 10))
+    p.append(_t(450, 418, "Secondary causes: Perthes, Wilson's, alkaptonuria, fracture, acromegaly, gout, hemophilia, sickle cell", _WHT, 11) + _t(450, 442, "Ely's cyst is not a true cyst: fibrous and granulation tissue with osteoid (DMR p738)", _YEL, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m22_ra():
+    pan = lambda x, y, op: _path(_pt22("M -20 4 Q -26 -16 -2 -26 Q 22 -34 34 -8 Q 26 -18 10 -20 Q -8 -18 -12 2 Z", x, y), "#7f1d1d", 1, "#ef4444")
+    return _m12("RHEUMATOID ARTHRITIS: FOUR RADIOLOGICAL STAGES (TOM p600-602, DMR p739-741)",
+                [("I", lambda x, y: _skull22(x, y) + _con22(x, y, fill="#64748b") + _glow(x + 10, y - 26, 26, 8, "#ef4444", 0.5), [("Periarticular osteoporosis", _YEL), "Synovium inflamed, fluid"]),
+                 ("II", lambda x, y: _tmj22(x, y, disc=None) + pan(x, y, 1), [("Loss of articular cartilage", _YEL), ("Pannus covers the surface", _RED)]),
+                 ("III", lambda x, y: _tmj22(x, y, "pencil", disc=None), [("Erosion", _YEL), "Sharpened pencil, mouth piece of flute"]),
+                 ("IV", lambda x, y: _tmj22(x, y, "eroded", dx=-10, dy=-16, disc=None), [("Subluxation and ankylosis", _YEL), "Condyle up and forward: open bite"])],
+                [("Women 20 to 50 years", "#a78bfa"), ("Rose Waaler positive 70 percent", "#38bdf8"), ("TMJ in 50 percent (DMR)", "#f59e0b")],
+                [("Small joint dose: methylprednisolone 4 to 10 mg, triamcinolone 2 to 6 mg (TOM p602)", _WHT), ("Juvenile type: under 16 years (DMR), peak 1 to 3 years (TOM); micrognathia, bird face", _YEL)])
+
+
+def _svg_m22_psoriatic():
+    def plaque(x, y):
+        return (f'<rect x="{x - 84}" y="{y - 56}" width="168" height="112" rx="12" fill="{_SKN}"/>' + _path(_pt22("M -56 0 Q -60 -34 -20 -36 Q 10 -46 40 -30 Q 66 -10 54 18 Q 30 42 -6 34 Q -48 36 -56 0 Z", x, y), "#7f1d1d", 1.5, "#b91c1c")
+                + "".join(_path(_pt22(f"M {a} {b} L {a + 14} {b - 5} L {a + 24} {b + 2} L {a + 9} {b + 7} Z", x, y), "#94a3b8", 0.8, "#f1f5f9") for a, b in ((-46, -8), (-22, -22), (6, -28), (-30, 12), (-2, -4))) + _dots([(x + 32, y + 2), (x + 40, y + 12), (x + 26, y + 16), (x + 12, y + 20), (x + 42, y - 6)], 2.6, "#fecaca"))
+
+    def spine(x, y):
+        return _oval(x - 34, y - 38, 12, 13, "#5b6b86", "#cbd5e1", 1.5) + _path(f"M{x - 26} {y - 27} Q{x + 26} {y - 26} {x + 10} {y + 22} L{x + 8} {y + 60}", "#cbd5e1", 7) + _path(f"M{x - 4} {y - 18} L{x - 34} {y + 12}", "#cbd5e1", 4) + _path(f"M{x - 24} {y - 27} Q{x + 26} {y - 26} {x + 10} {y + 20}", "#ef4444", 2.5)
+    return _m12("PSORIATIC ARTHRITIS AND ANKYLOSING SPONDYLITIS (TOM p602-604, DMR p741-743)",
+                [("PSORIASIS", plaque, [("Silver scale; bleeding points: Auspitz", _YEL), "Trunk, arms, face, scalp"]), ("PSORIATIC TMJ", lambda x, y: _tmj22(x, y, "eroded", dy=-8, disc=None), [("Irregular surface, less space", _WHT), "Usually one side; dense sclerosis (DMR)"]),
+                 ("SPONDYLITIS", spine, [("Stooped, stiff after sleep", _YEL), "Young men; spine fuses"]), ("SPONDYLITIC TMJ", lambda x, y: _tmj22(x, y, "beak", disc=None), [("Flat surface, osteophytes", _WHT), "Some erosion"])],
+                [("Arthritis in 7 percent of psoriasis", "#ef4444"), ("Both are seronegative (DMR)", "#a78bfa"), ("NSAID, heat, exercise", "#10b981")],
+                [("Psoriatic: salicylate and screw wedge appliance. Spondylitis: NSAID, sulfasalazine (DMR p743)", _WHT)])
+
+
+def _svg_m22_septic():
+    def route(x, y):
+        r = _tmj22(x, y, disc=None)
+        for a, b, s, tx, ty, c in ((64, -4, "ear", 66, -34, _WHT), (76, 22, "mastoid", 66, 40, _WHT), (0, 58, "parotid", -12, 72, _WHT), (-52, 40, "molar", -60, 54, _WHT)):
+            r += _arr(x + a, y + b, x + 10 + (18 if a > 20 else -8), y + (0 if b < 40 else 16), _RED, 2)
+            r += _t(x + tx, y + ty, s, c, 10, weight="700")
+        return r
+    return _m12("INFECTIVE (SEPTIC) ARTHRITIS (TOM p603-604, DMR p742)",
+                [("ROUTES", route, ["Direct spread, trauma or blood"]), ("ACUTE", lambda x, y: _skull22(x, y) + _path(_pt22("M -24 6 Q -22 -34 10 -36 Q 40 -34 42 4 Q 30 20 -4 18 Z", x, y), "none", 0, "#fde68a") + _con22(x, y, dy=10), [("Space wide and hazy with pus", _YEL), "Erosion in front and above"]),
+                 ("CHRONIC", lambda x, y: _tmj22(x, y, "cup", dy=-6, disc=None) + _path(_pt22("M 4 -2 Q -2 6 6 14", x, y), "#f8fafc", 4), [("Cup-shaped anterior defect", _YEL), "Condensing osteitis around it"]), ("PATIENT", lambda x, y: _prof(x, y) + _glow(x + 4, y + 2, 14, 16) + _dots([(x + 14, y + 40), (x + 22, y + 48), (x + 8, y + 50)], 5, "#fbbf24"), [("Hot swelling, tender nodes", _YEL), "Teeth cannot meet"])],
+                [("Unilateral", "#38bdf8"), ("Bone change after 7 to 10 days (DMR)", "#f59e0b"), ("Then osseous ankylosis", "#ef4444")],
+                [("Rest, liquid diet, antibiotics; incision and drainage if there is pus", _GRN), ("Children, no sex predilection (TOM); no age predilection (DMR)", _WHT)])
+
+
+def _svg_m22_fracture():
+    p = _open14(490, "CONDYLAR FRACTURE: LINES, PULL AND FORCE (TOM p604-607)")
+    p.append(_panel(24, 50, 276, 320, "LEVELS"))
+    p.append(_path("M60 250 H190 Q206 226 210 160 Q222 178 234 206 L250 146 Q236 112 262 100 Q288 104 284 134 L276 160 L280 310 Q266 330 230 330 H60 Z", "#cbd5e1", 1.8, "#475569"))
+    p.append(_path("M242 122 L288 126", _RED, 3.5) + _path("M236 204 L282 226", _YEL, 3.5) + _path("M230 214 L284 268", _GRN, 3.5))
+    p.append(_t(130, 118, "intracapsular", _RED, 11, weight="700") + _t(116, 186, "high condylar", _YEL, 11, weight="700") + _t(110, 218, "subcondylar", _GRN, 11, weight="700") + _t(160, 352, "schematic levels", "#94a3b8", 10))
+    p.append(_line(172, 114, 240, 121) + _line(160, 184, 234, 203) + _line(150, 216, 228, 214))
+    p.append(_panel(310, 50, 270, 320, "LATERAL PTERYGOID PULL (FRONT)"))
+    p.append(_path("M480 330 L484 214 L520 214 L530 330 Z", "#cbd5e1", 1.8, "#475569") + _path("M486 206 L436 158 Q420 130 446 118 Q472 116 480 142 L514 200 Z", "#e2e8f0", 1.8, "#94a3b8") + _path("M482 130 Q500 96 540 104 Q556 122 530 140 L520 206", "#64748b", 1.8, "none", "5,4"))
+    p.append(_arr(438, 134, 356, 160, _RED, 4) + _t(368, 184, "medially", _RED, 11) + _t(368, 200, "and forwards", _RED, 11) + _t(400, 262, "head tilts", _YEL, 11) + _t(400, 278, "about 45 degrees", _YEL, 11) + _t(536, 92, "normal", "#94a3b8", 10))
+    p.append(_panel(590, 50, 286, 320, "WHERE THE BLOW LANDS"))
+    for cy, h, a in ((140, "CENTER: BOTH CONDYLES", 0), (290, "SIDE: OPPOSITE CONDYLE", 1)):
+        p.append(_path(f"M660 {cy - 40} L672 {cy + 6} Q690 {cy + 44} 733 {cy + 48} Q776 {cy + 44} 794 {cy + 6} L806 {cy - 40}", "#94a3b8", 9) + _t(733, cy - 50, h, _YEL, 11, weight="700"))
+        p.append((_arr(733, cy + 82, 733, cy + 54, _RED, 4) + _path(f"M650 {cy - 26} L676 {cy - 20} M790 {cy - 20} L816 {cy - 26}", _RED, 3.5)) if not a else (_arr(836, cy + 40, 794, cy + 24, _RED, 4) + _path(f"M650 {cy - 26} L676 {cy - 20}", _RED, 3.5)))
+    _strip(p, 384, [("Crack: observe", "#10b981"), ("Slight shift: 4 weeks", "#38bdf8"), ("One dislocated: 10 days", "#f59e0b"), ("Both: arch bar, 4 weeks", "#ef4444")])
+    p.append(_t(450, 446, "One side: chin to the injured side, ipsilateral molars gag. Both dislocated: anterior open bite", _YEL, 11) + _t(450, 468, "Newborn, forceps: partly opened scissors on the panoramic film (DMR p747)", _WHT, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m22_ankylosis():
+    fuse = lambda x, y: _mand22(x, y + 10, ch=52, cw=8, cor=60, notch=True, body=14) + _path(_pt22("M 40 -62 L 92 -62 L 90 -36 Q 70 -26 52 -36 Z", x, y + 6), "#f8fafc", 1.5, "#cbd5e1")
+    return _m12("ANKYLOSIS OF THE TMJ (TOM p607-610, DMR p747-751)",
+                [("FIBROUS", lambda x, y: _tmj22(x, y, "eroded", dy=-13, disc=None) + _path(_pt22("M -14 -20 L -4 -30 M 4 -34 L 8 -26 M 18 -34 L 20 -26 M 32 -16 L 40 -18", x, y), "#fbbf24", 2.5), [("Jigsaw surfaces, thin space", _YEL), "Forced opening hurts"]),
+                 ("BONY", fuse, [("Sclerotic bone fills the space", _RED), "Notch, long coronoid; no pain"]), ("GAP ARTHROPLASTY", lambda x, y: _mand22(x, y + 10, cw=8) + _path(_pt22("M 50 -22 L 80 -2 M 48 -12 L 80 10", x, y + 10), _GRN, 3), [("Two parallel cuts, 45 degrees", _GRN), "Sigmoid notch to posterior border"]),
+                 ("FACES", lambda x, y: _shift22(x, y, -1, -1), [("Unilateral: full side is the sick side", _YEL), "Bilateral: bird face, class II"])],
+                [("Usually 1 to 10 years", "#38bdf8"), ("Trauma, infection; RA if bilateral", "#ef4444"), ("Coronal CT is best (DMR)", "#a78bfa")],
+                [("False ankylosis: muscle fibrosis, hysteria, coronoid, scars, neurogenic. True: fibrous or bony adhesion in the joint", _WHT), ("Brisement force, condylectomy, gap arthroplasty (TOM p610)", _GRN)])
+
+
+def _svg_m22_dislocation():
+    return _m12("DISLOCATION OF THE TMJ (TOM p611, DMR p745-746)",
+                [("ANTERIOR", lambda x, y: _scl22(x + 6, y, 0.8, lambda a, b: _tmj22(a, b, dx=-84, dy=20, disc=None), 10), [("Locked in front of the eminence", _YEL), "Open bite, drooling"]),
+                 ("CENTRAL", lambda x, y: _tmj22(x, y, dy=-32, disc=None) + _path(_pt22("M -10 -44 L -2 -54 M 28 -44 L 22 -56", x, y), _RED, 3), [("Through the roof of the fossa", _RED), "Brain signs, facial palsy, deafness"]),
+                 ("POSTERIOR", lambda x, y: _tmj22(x, y, dx=36, dy=4, disc=None), [("Into the tympanic plate", _RED), "Elderly; front of fossa empty"]),
+                 ("REDUCTION", lambda x, y: _mand22(x, y + 6, cw=9) + _arr(x - 6, y - 48, x - 6, y - 14, _YEL, 4) + _arr(x - 72, y + 76, x - 72, y + 54, _GRN, 4) + _arr(x + 4, y + 66, x + 50, y + 66, "#38bdf8", 4), [("Down on molars, lift the chin", _YEL), "Then back and up"])],
+                [("Chin to the normal side", "#f59e0b"), ("LA in one joint: about 1 minute", "#38bdf8"), ("GA: rest 10 to 14 days", "#10b981")],
+                [("Causes: yawning, mouth gag, epilepsy, phenothiazine, big bite", _WHT), ("Fracture: chin to the injured side. Dislocation: chin to the normal side", _YEL)])
+
+
+def _svg_m22_subluxation():
+    return _m12("SUBLUXATION: GOES OUT AND RETURNS BY ITSELF (TOM p612, DMR p746)",
+                [("REST", lambda x, y: _tmj22(x, y), ["Condyle in the fossa"]), ("NORMAL OPEN", lambda x, y: _scl22(x, y, 0.8, lambda a, b: _tmj22(a, b, dx=-60, dy=42, disc=None, over=_odisc22(a, b, _OPEN22)), 12), ["At the summit of the eminence"]),
+                 ("SUBLUXED", lambda x, y: _scl22(x + 6, y, 0.8, lambda a, b: _tmj22(a, b, dx=-84, dy=26, disc=None) + _path(_pt22("M -52 44 Q -14 52 6 0", a, b), _GRN, 3) + _arr(2, 8, 8, -8, _GRN), 12), [("Too far forward, then jumps back", _YEL), "Crack, click, brief lock"]),
+                 ("TREATMENT", lambda x, y: _tmj22(x, y, disc=None) + _path(_pt22("M -48 10 Q -30 22 4 30 L 32 28 Q 48 20 46 8", x, y), "#c4b5fd", 5) + _arr(x - 60, y + 58, x - 18, y + 26, _GRN, 3), [("Sclerosant shrinks the capsule", _GRN), "Or tighten it by surgery"])],
+                [("5 percent sodium psylliate", "#a78bfa"), ("Repeat every 2 to 3 weeks", "#38bdf8"), ("More than 5 mm past the eminence (DMR)", "#f59e0b")],
+                [("Pain in the last few millimeters of opening; weak joint on yawning", _WHT), ("Surgery: overlap and suture the capsule, 7 days fixation; shorten the temporalis tendon", _GRN)])
+
+
+def _svg_m22_disc():
+    p = _open14(500, "INTERNAL DERANGEMENT: WATCH THE DISC (TOM p612-615, DMR p751-757)")
+    p.append(_t(48, 150, "closed", _YEL, 11, weight="700") + _t(48, 320, "open", _YEL, 11, weight="700"))
+    nd = _DISC22
+    cols = [("NORMAL", [(0, 0, nd), (-60, 42, _OPEN22)], "Disc stays between the bones", _GRN), ("WITH REDUCTION", [(2, -6, _SLIP22), (-60, 42, _OPEN22)], "Click: the condyle jumps under the disc", _YEL), ("WITHOUT REDUCTION", [(2, -6, _SLIP22), (-10, 6, _SLIP22)], "Closed lock: the disc blocks the way", _RED)]
+    for i, (h, rows, cap, c) in enumerate(cols):
+        x = 192 + i * 266
+        p.append(_panel(x - 104, 50, 256, 350, h))
+        for r, (dx, dy, dd) in enumerate(rows):
+            off = -10 if (r and dd == _SLIP22) else 0
+            p.append(_scl22(x + 24, 140 + r * 156, 0.92, lambda a, b: _tmj22(a, b, dx=dx, dy=dy, disc=None, over=_odisc22(a + off, b - off * 0.7, dd))))
+        p.append(_t(x + 24, 390, cap, c, 10.5, weight="700"))
+    _strip(p, 412, [("Click", "#10b981"), ("Reciprocal click", "#f59e0b"), ("Closed lock", "#ef4444"), ("Perforation: grinding", "#a78bfa")])
+    p.append(_t(450, 474, "MRI: posterior band in front of the condyle. Posterior displacement: teeth cannot meet, opening is free. Adhesion: one click on waking", _WHT, 10.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m22_gout():
+    ear = lambda x, y: _path(_pt22("M -10 54 Q -40 20 -34 -20 Q -20 -58 14 -54 Q 44 -44 36 -8 Q 30 14 12 24 Q 10 50 -10 54 Z", x, y), "#7c5a45", 2, _SKN) + _path(_pt22("M -18 -14 Q -8 -38 14 -34 Q 26 -22 18 -4 Q 4 10 -4 24", x, y), "#7c5a45", 2.5) + _oval(x + 24, y - 38, 9, 7, "#f8fafc", "#cbd5e1", 1.2) + _oval(x + 34, y - 22, 6, 5, "#f8fafc", "#cbd5e1", 1.2)
+    needles = "".join
+    return _m12("GOUT AND STEROID DAMAGE (TOM p615-618, DMR p744)",
+                [("TOPHUS", ear, [("Chalky nodules in ear cartilage", _YEL), "Also nose and eyelids"]), ("PUNCHED OUT", lambda x, y: _tmj22(x, y, disc=None) + _oval(x - 1, y - 6, 8, 7, "#0b1329", "#f8fafc", 1.5) + _oval(x + 18, y + 4, 6, 5, "#0b1329", "#f8fafc", 1.5) + _dots([(x - 14, y - 22), (x + 6, y - 32), (x + 26, y - 28)], 3), [("Punched out holes in the condyle", _YEL), "Calcium specks in the space"]),
+                 ("URATE CRYSTALS", lambda x, y: needles(_path(f"M{x + a - 14} {y + b + 9} L{x + a + 14} {y + b - 9}", "#fde68a", 3) for a, b in ((-40, -26), (-8, -38), (30, -20), (-30, 10), (8, -2), (44, 18), (-6, 34))), [("Monosodium urate", _YEL), "Foreign body giant cell reaction"]),
+                 ("STEROID", lambda x, y: _tmj22(x, y, disc=None) + _glow(x + 10, y - 2, 11, 9, "#a78bfa", 0.9), [("Begins inside condylar cartilage", "#c4b5fd"), "DNA, RNA and protein fall"])],
+                [("Night pain, skin peels", "#ef4444"), ("Colchicine 0.5 mg every 2 hours", "#38bdf8"), ("Maximum 6 mg in 24 hours", "#f59e0b")],
+                [("Triggers: thiazide, surgery, trauma, alcohol, rapid weight loss", _WHT), ("DMR adds allopurinol, and control of purine and alcohol", _GRN)])
+
+
+def _svg_m22_tumors():
+    return _m12("TUMORS OF THE TMJ (TOM p616-617, DMR p757-760)",
+                [("BENIGN", lambda x, y: _tmj22(x, y, disc=None) + _path(_pt22("M -6 4 Q -20 2 -26 14 Q -48 14 -44 34 Q -30 48 -14 36 Q -4 24 2 18 Z", x, y), "#f8fafc", 1.5, "#cbd5e1"), [("Pedunculated osteochondroma", _GRN), "Stiff joint, slow growth"]),
+                 ("MALIGNANT", lambda x, y: _tmj22(x, y, "eroded", disc=None) + _oval(x + 6, y + 6, 13, 12, "#0b1329", "none", 0) + _dots([(x - 30, y + 30), (x - 22, y + 42), (x + 48, y + 34), (x - 36, y + 18)], 3), [("Ragged central destruction", _RED), "Soft tissue mass, dots of calcium"]),
+                 ("DEGENERATIVE", lambda x, y: _tmj22(x, y, "beak", dy=-8, disc=None), [("Edges first, with osteophyte", _YEL), "No mass"])],
+                [("Intrinsic: chondrosarcoma, synovial sarcoma", "#ef4444"), ("Extrinsic: parotid", "#f59e0b"), ("Commoner: metastasis (DMR)", "#a78bfa")],
+                [("Malignant: pain on full opening and diminished hearing (TOM p616)", _YEL), ("Metastasis from breast, kidney, lung, colon, prostate, thyroid (DMR p759)", _WHT)])
+
+
+def _svg_m22_chondromatosis():
+    seeds = [(-30, 12), (-20, -8), (-10, -24), (6, -34), (24, -30), (36, -14), (40, 4), (-36, 26)]
+    return _m12("SYNOVIAL CHONDROMATOSIS (TOM p617, DMR p743)",
+                [("1 METAPLASIA", lambda x, y: _skull22(x, y) + _con22(x, y, dy=6) + _path(_pt22("M -30 20 Q -30 -34 10 -36 Q 44 -34 44 6", x, y), "#f9a8d4", 5) + _dots([(x - 27, y - 4), (x - 8, y - 30), (x + 28, y - 28)], 4.5, "#38bdf8"), [("Cartilage foci in the synovium", "#38bdf8")]),
+                 ("2 DETACHMENT", lambda x, y: _skull22(x, y) + _con22(x, y, dy=8) + _dots([(x + a, y + b) for a, b in seeds], 4.5, "#38bdf8"), ["Free bodies fed by synovial fluid"]),
+                 ("3 CALCIFICATION", lambda x, y: _skull22(x, y) + _con22(x, y, dy=10) + "".join(_oval(x + a, y + b, 6, 5, "#f8fafc", "#94a3b8", 1.2) for a, b in seeds), [("Round radiopaque loose bodies", _YEL), "Wide, irregular joint space"])],
+                [("Females 3 to 1", "#a78bfa"), ("40 to 60 years", "#38bdf8"), ("Remove bodies with synovectomy", "#10b981")],
+                [("Crepitus, preauricular swelling, deviation to the affected side; will not resolve by itself", _WHT), ("CT: look for erosion into the middle cranial fossa (DMR p743)", _YEL)])
+
+
+def _svg_m22_loose():
+    fine = [(-28, 10), (-22, -2), (-16, -14), (-8, -24), (2, -31), (12, -33), (22, -30), (32, -20), (38, -8), (-26, 2), (-12, -20), (28, -26)]
+    return _m12("LOOSE BODIES, PSEUDOGOUT AND EFFUSION (DMR p743-744)",
+                [("JOINT MICE", lambda x, y: _tmj22(x, y, "beak", dy=-6, disc=None) + _oval(x - 38, y + 22, 5, 4, "#fde047", "#713f12", 1) + _oval(x - 28, y + 30, 4, 3, "#fde047", "#713f12", 1), [("One or two chips; narrow space", _YEL), "Degenerative disease"]),
+                 ("CHONDROMATOSIS", lambda x, y: _skull22(x, y) + _con22(x, y, dy=10) + "".join(_oval(x + a, y + b, 6, 5, "#f8fafc", "#94a3b8", 1.2) for a, b in ((-28, 10), (-14, -14), (6, -30), (28, -24), (40, 0))), ["Round masses; wide space"]),
+                 ("PSEUDOGOUT", lambda x, y: _skull22(x, y) + _con22(x, y, dy=5) + _dots([(x + a, y + b) for a, b in fine], 1.9), [("Fine, even specks", _YEL), "Calcium pyrophosphate"]),
+                 ("EFFUSION, T2", lambda x, y: _skull22(x, y) + _path(_pt22("M -26 10 Q -24 -36 10 -38 Q 42 -36 44 6 Q 30 22 -4 20 Z", x, y), "none", 0, "#f8fafc") + _con22(x, y, dy=10, fill="#475569"), [("Fluid is bright white", _WHT), "Wide space, ear symptoms"])],
+                [("Pseudogout: males, one side", "#38bdf8"), ("Gout: urate, punched out", "#f59e0b"), ("Tumoral calcinosis: kidney", "#a78bfa")],
+                [("Effusion usually goes with internal derangement; fever and nodes mean septic arthritis", _YEL)])
+
+
+def _svg_m22_mpds():
+    p = _open14(500, "MYOFASCIAL PAIN DYSFUNCTION SYNDROME (TOM p618-619)")
+    p.append(_panel(24, 50, 270, 340, "WHERE MUSCLES REFER PAIN"))
+    p.append(_prof(168, 206, 1.75) + _glow(150, 130, 38, 24, "#38bdf8", 0.55) + _glow(140, 252, 26, 26, "#ef4444", 0.6) + _glow(180, 210, 9, 9, "#fde047", 0.95) + _glow(192, 276, 13, 13, "#a78bfa", 0.8))
+    p.append(_t(152, 134, "temporalis", _INK, 10, weight="700") + _t(138, 256, "masseter", _INK, 10, weight="700") + _t(238, 232, "TMJ", "#fde047", 10.5) + _t(266, 296, "medial", "#c4b5fd", 10) + _t(266, 309, "pterygoid", "#c4b5fd", 10))
+    p.append(_t(159, 352, "Temporalis: temple, upper teeth", "#38bdf8", 10.5) + _t(159, 370, "Masseter: jaw, upper molar, ear", _RED, 10.5))
+    p.append(_panel(304, 50, 300, 340, "THE CYCLE"))
+    for x, y, s, c in ((454, 104, "Spasm of a muscle", "#ef4444"), (528, 168, "Lactic acid, low pH", "#f59e0b"), (520, 246, "Histamine, bradykinin", "#fbbf24"), (454, 310, "Trigger zone", "#a78bfa"), (380, 246, "CNS bombarded", "#38bdf8"), (376, 168, "Referred pain", "#10b981")):
+        p.append(_box(x - 66, y - 15, 132, 30, s, c, 10.5))
+    p.append(_arr(500, 122, 522, 150) + _arr(528, 186, 526, 228) + _arr(516, 264, 484, 292) + _arr(424, 292, 392, 264) + _arr(378, 228, 376, 186) + _arr(386, 150, 410, 122))
+    p.append(_wrap(454, 352, [("Overextension, overcontraction, fatigue, dental irritation", _WHT)], 46, 10.5, 15))
+    p.append(_panel(614, 50, 262, 340, "LASKIN: FOUR YES, TWO NO"))
+    p.append(_wrap(745, 92, [("YES 1. Unilateral dull pain", _YEL), ("YES 2. Muscle tenderness", _YEL), ("YES 3. Click or pop", _YEL), ("YES 4. Limited function or deviation", _YEL), ("NO 1. No radiographic or biochemical change", _GRN), ("NO 2. No joint tenderness through the ear canal", _GRN), "Middle-aged women; episodes with stress"], 34, 11.5, 17, 13))
+    _strip(p, 402, [("Separator helps: lateral pterygoid", "#10b981"), ("Separator does not: elevators", "#ef4444"), ("Trismus: elevators", "#f59e0b")])
+    p.append(_t(450, 468, "Bruxism signs: tongue indentations, ridged buccal mucosa, attrition", _WHT, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m22_mpds_mgmt():
+    return _flow16("MANAGING MPDS, GENTLE STEPS FIRST (TOM p619-621; ORDER IS EXTRA)",
+                   [("EDUCATE", "Explain, reassure, suggest: benign spasm", "#38bdf8"), ("EXERCISE", "Tongue back; open 10 times; then against resistance", "#10b981"), ("DRUGS", "Aspirin, tranquilizer, antidepressant", "#a78bfa"),
+                    ("HEAT AND CURRENT", "Moist heat 10 minutes; massage; ultrasound; TENS 120 minutes", "#f59e0b"), ("SPLINT", "Soft guard, Lucia jig, bite plate 1 to 2 weeks, full coverage", "#fbbf24"), ("MIND", "EMG or temperature biofeedback; relaxation; hypnosis", "#38bdf8"),
+                    ("SPRAY", "Ethyl chloride or fluoromethane, slow sweeps, no frosting", "#10b981"), ("INJECT", "Trigger point: no adrenaline. Joint: 0.5 mL of 0.5 percent xylocaine", "#ef4444"), ("CORRECT", "Restorations, dentures, orthodontics; surgery last", "#a78bfa")],
+                   [("Reciprocal inhibition: opening against resistance relaxes the closing muscles", _WHT), ("Anterior bite plate for more than one or two weeks may raise the bite", _YEL)])
+
+
+def _svg_m22_arthrocentesis():
+    def spl(x, y, full):
+        r = "".join(_tooth(x + a, y - 14, 34, up=True) for a in (-60, -36, -12, 12, 36, 60)) + "".join(_tooth(x + a, y + 26, 30) for a in (-60, -36, -12, 12, 36, 60))
+        return r + (f'<rect x="{x - 76}" y="{y - 4}" width="152" height="14" rx="6" fill="#67e8f9" opacity="0.85"/>' if full else f'<rect x="{x - 76}" y="{y - 6}" width="52" height="18" rx="6" fill="#67e8f9" opacity="0.85"/>')
+    syr = lambda x, y: (_skull22(x, y) + _path(_pt22("M -22 2 Q -18 -36 10 -38 Q 38 -36 42 4 Q 34 -20 14 -27 Q -6 -24 -22 2 Z", x, y), "none", 0, "#7dd3fc") + _disc22(x, y, 0, 6) + _con22(x, y, dy=8)
+                        + _path(_pt22("M 52 -66 L 22 -34", x, y), "#f8fafc", 3) + _path(_pt22("M -46 -66 L -13 -22", x, y), "#f8fafc", 3) + _arr(x + 50, y - 62, x + 30, y - 41, _GRN) + _arr(x - 20, y - 32, x - 38, y - 56, _YEL))
+    return _m12("SPLINTS AND ARTHROCENTESIS (DMR p762-763)",
+                [("STABILIZATION SPLINT", lambda x, y: spl(x, y, True), [("All upper teeth; 12 to 18 hours a day", _GRN), "4 to 6 months; review every 2 weeks"]), ("RELAXATION SPLINT", lambda x, y: spl(x, y, False), [("Upper incisors only", _YEL), "Up to 4 weeks"]),
+                 ("ARTHROCENTESIS", syr, [("In at the fossa, out at the eminence", _GRN), "18 or 19 gauge; Ringer lactate; upper space"])],
+                [("NSAID 14 to 21 days", "#38bdf8"), ("Heat 15 to 20 minutes, 4 times", "#f59e0b"), ("Ice 20 minutes, 4 times", "#10b981")],
+                [("Block the auriculotemporal nerve first: 0.5 mL of 2 percent lignocaine", _WHT), ("After: naproxen 275 mg thrice daily, diazepam at night, soft diet, physiotherapy next day", _YEL)])
+
+
+def _svg_m22_trismus():
+    p = _open14(520, "TRISMUS: SEVEN GROUPS OF CAUSES (DMR p764-765)")
+    p.append(_prof(450, 226, 1.3) + _glow(438, 252, 22, 24, "#ef4444", 0.6) + _t(450, 334, "muscle spasm,", _YEL, 11) + _t(450, 350, "mouth will not open", _YEL, 11))
+    data = [("TRAUMATIC", "In: condylar fracture, ankylosis. Out: faulty block, coronoid or arch fracture, scar", "#ef4444", 24, 54), ("INFLAMMATORY", "In: septic, rheumatoid, gout. Out: pericoronitis, space abscess, quinsy, mumps", "#f59e0b", 24, 164), ("NEOPLASTIC", "In: osteochondroma, chondrosarcoma. Out: nasopharynx, antrum, parotid", "#fb7185", 24, 274),
+            ("SYSTEMIC", "Tetanus, tetany, epilepsy, hysteria, scleroderma, strychnine", "#38bdf8", 560, 54), ("DEVELOPMENTAL", "Large coronoid or condyle, fusion, arthrogryposis", "#a78bfa", 560, 164), ("MISCELLANEOUS", "Submucous fibrosis, osteoradionecrosis, MPDS, burns, metoclopramide", "#10b981", 560, 274)]
+    for h, t, c, x, y in data:
+        p.append(f'<rect x="{x}" y="{y}" width="316" height="96" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(x + 158, y + 24, h, c, 12, weight="700") + _wrap(x + 158, y + 46, [t], 50, 10.5, 16))
+    p.append(_box(24, 386, 852, 34, "CYSTIC: large cysts of the mandible, ramus and posterior maxilla", "#94a3b8", 11.5))
+    p.append(_t(450, 448, "In: inside the joint. Out: outside the joint", _WHT, 11) + _t(450, 472, "Joint pain: disc attachment, retrodiscal (back teeth open on that side), capsular, arthritic", _YEL, 11) + _t(450, 496, "Slow painless loss of movement: think of a tumor (DMR p765)", _RED, 11) + '</svg>')
+    return "".join(p)
+
+
+REGISTRY.update({
+    "om_m22_joint_anatomy": _svg_m22_anatomy,
+    "om_m22_ligaments_movements": _svg_m22_ligaments,
+    "om_m22_classification": _svg_m22_classification,
+    "om_m22_diagnostic_criteria": _svg_m22_criteria,
+    "om_m22_imaging": _svg_m22_imaging,
+    "om_m22_condylar_hypoplasia": _svg_m22_hypoplasia,
+    "om_m22_condylar_hyperplasia": _svg_m22_hyperplasia,
+    "om_m22_bifid_coronoid": _svg_m22_bifid,
+    "om_m22_juvenile_arthrosis_remodeling": _svg_m22_juvenile,
+    "om_m22_osteoarthritis": _svg_m22_oa,
+    "om_m22_rheumatoid_arthritis": _svg_m22_ra,
+    "om_m22_psoriatic_ankylosing": _svg_m22_psoriatic,
+    "om_m22_infective_arthritis": _svg_m22_septic,
+    "om_m22_condylar_fracture": _svg_m22_fracture,
+    "om_m22_ankylosis": _svg_m22_ankylosis,
+    "om_m22_dislocation": _svg_m22_dislocation,
+    "om_m22_subluxation": _svg_m22_subluxation,
+    "om_m22_internal_derangement": _svg_m22_disc,
+    "om_m22_gout_steroid": _svg_m22_gout,
+    "om_m22_tumors": _svg_m22_tumors,
+    "om_m22_synovial_chondromatosis": _svg_m22_chondromatosis,
+    "om_m22_loose_bodies_effusion": _svg_m22_loose,
+    "om_m22_mpds_features": _svg_m22_mpds,
+    "om_m22_mpds_management": _svg_m22_mpds_mgmt,
+    "om_m22_drugs_splints_arthrocentesis": _svg_m22_arthrocentesis,
+    "om_m22_pain_trismus": _svg_m22_trismus,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m22_joint_anatomy": {"title": "Ball, Cushion and Ceiling", "analogy": "The condyle is a ball under a curved ceiling with a small cushion between them. The cushion is thin in the middle, so the ball sits in its dent."},
+    "om_m22_ligaments_movements": {"title": "Door Hinge on a Drawer", "analogy": "First the door swings on its hinge, then the whole hinge slides forward like a drawer. The ligaments are the stoppers."},
+    "om_m22_classification": {"title": "Is the Fault in the Lock or the Door?", "analogy": "A door that will not open may have a broken lock (inside the joint) or something pushing on it from outside (muscle, tooth or ear)."},
+    "om_m22_diagnostic_criteria": {"title": "Track of a Drawer", "analogy": "A straight track is healthy, a track that jerks and corrects has a slipping cushion, and a track that stops halfway is jammed."},
+    "om_m22_imaging": {"title": "The Right Camera", "analogy": "CT photographs the walls, MRI photographs the cushion and the water, and dye finds the leak."},
+    "om_m22_condylar_hypoplasia": {"title": "One Short Table Leg", "analogy": "A table with one short leg tilts to that side. The chin leans to the side of the small condyle."},
+    "om_m22_condylar_hyperplasia": {"title": "One Leg Too Long", "analogy": "A leg that keeps growing tilts the table to the other side. First check whether it is still growing, then cut it."},
+    "om_m22_bifid_coronoid": {"title": "Fork and Long Horn", "analogy": "A bifid condyle is a spoon that became a fork and still works. A long coronoid is a horn that hits the door frame."},
+    "om_m22_juvenile_arthrosis_remodeling": {"title": "Shoe Sole", "analogy": "A sole that flattens to fit the walker is remodeling. A young sole that melts into a mushroom shape is juvenile arthrosis."},
+    "om_m22_osteoarthritis": {"title": "Worn Hinge", "analogy": "After years of use the hinge loses its polish, grows rusty spikes and drops small chips. It creaks most at the end of the day."},
+    "om_m22_rheumatoid_arthritis": {"title": "Weeds Over a Stone", "analogy": "The lining grows like a weed over the stone and eats it from the edges until only a sharpened pencil is left."},
+    "om_m22_psoriatic_ankylosing": {"title": "Silver Paint and Bamboo", "analogy": "Psoriasis is flaking silver paint that bleeds when scraped. Spondylitis turns a flexible chain into a stiff bamboo pole."},
+    "om_m22_infective_arthritis": {"title": "Water Under the Lid", "analogy": "Pus fills the pan and lifts the lid, so the teeth on that side cannot meet. Later the lid may rust shut."},
+    "om_m22_condylar_fracture": {"title": "Fuse of the Skull", "analogy": "The thin condylar neck is a fuse. It breaks first so that the brain above is not hit."},
+    "om_m22_ankylosis": {"title": "Hinge Welded Shut", "analogy": "Fibrous ankylosis is a hinge stuck with glue: pulling hurts. Bony ankylosis is a weld: nothing moves and nothing hurts."},
+    "om_m22_dislocation": {"title": "Drawer Off Its Rail", "analogy": "The drawer was pulled too far and dropped in front of the stopper. Press down, push back, and it goes home."},
+    "om_m22_subluxation": {"title": "Loose Drawer", "analogy": "The drawer jumps over the stopper and slides back with a bang. Tighten the rail and it stops."},
+    "om_m22_internal_derangement": {"title": "Carpet Slipping Under a Chair", "analogy": "The mat slides in front of the chair leg. At first the leg hops back on it with a click; later the mat bunches up and blocks the chair."},
+    "om_m22_gout_steroid": {"title": "Sugar Crystals in Syrup", "analogy": "When syrup is too strong, crystals drop out. Uric acid does the same in a joint, and each crystal is a needle."},
+    "om_m22_tumors": {"title": "Knob and Moth", "analogy": "A benign tumor is an extra knob on the door. A malignant one is a moth eating the wood from the middle."},
+    "om_m22_synovial_chondromatosis": {"title": "Pearls in an Oyster", "analogy": "The lining makes small pearls that drop into the joint and harden. Remove the pearls and the lining that makes them."},
+    "om_m22_loose_bodies_effusion": {"title": "What Is in the Pocket?", "analogy": "Chips, pearls, sand or water: shake the pocket and the picture tells which one it is."},
+    "om_m22_mpds_features": {"title": "Cramp in the Calf", "analogy": "The joint is innocent. A tired muscle is in cramp and shouts so loudly that the pain is heard in the ear and temple."},
+    "om_m22_mpds_management": {"title": "Calming a Clenched Fist", "analogy": "Talk to the person, warm the hand, stretch it slowly, and put something soft in it. Do not start with a knife."},
+    "om_m22_drugs_splints_arthrocentesis": {"title": "Flushing a Blocked Pipe", "analogy": "One needle brings clean water in, the other lets dirty water out, and the stuck valve moves again."},
+    "om_m22_pain_trismus": {"title": "Jammed Gate", "analogy": "A gate may jam because of a broken hinge, a swollen post, a tree growing on it, or a guard who will not let go."},
+})
+
+FLASHCARDS.update({
+    "om_m22_joint_anatomy": [{"q": "What type of joint is the TMJ?", "a": "Ginglymodiarthrodial synovial joint (TOM p590)."}, {"q": "What covers the articular surfaces?", "a": "Avascular fibrous connective tissue with a variable number of cartilage cells, called fibrocartilage (TOM p590)."}, {"q": "Name the three regions of the fossa surface.", "a": "Posterior slope of the eminence, preglenoid plane and entaglenoid process (TOM p591)."}, {"q": "What bounds the fossa medially?", "a": "The entaglenoid process (TOM p591)."}, {"q": "Which lamina is rich in elastin?", "a": "The superior lamina (DMR p717)."}],
+    "om_m22_ligaments_movements": [{"q": "Name the functional ligaments of the TMJ.", "a": "Collateral, capsular and temporomandibular (TOM p592)."}, {"q": "What is the other name of the collateral ligaments?", "a": "Discal ligaments (TOM p592)."}, {"q": "Which ligament limits mouth opening?", "a": "The outer oblique part of the temporomandibular ligament (TOM p592)."}, {"q": "Volumes of the upper and lower joint cavities?", "a": "1.2 and 0.8 mL (TOM p592)."}, {"q": "What does the jaw opening reflex do?", "a": "It inhibits the closing muscles and prevents injury (DMR p719)."}],
+    "om_m22_classification": [{"q": "Who gave the first classification in the book?", "a": "Weldon Bell (TOM p594)."}, {"q": "Where does MPD belong?", "a": "Masticatory muscle disorders in Bell's scheme; extracapsular in the second (TOM p594)."}, {"q": "Name two types of contracture of elevator muscles.", "a": "Myostatic and myofibrotic (TOM p594)."}, {"q": "Name three conventional views of the TMJ.", "a": "Transcranial, transorbital and transpharyngeal (TOM p593)."}, {"q": "Four categories in the Clark classification?", "a": "Muscle and facial, TMJ, mandibular mobility, and maxillomandibular growth disorders (DMR p727)."}],
+    "om_m22_diagnostic_criteria": [{"q": "What is deviation in form?", "a": "Painless mechanical dysfunction from irregular form of the articular tissues (DMR p730)."}, {"q": "Where is the noise in displacement with reduction?", "a": "Usually at variable positions (DMR p730)."}, {"q": "What may T2-weighted MRI show in synovitis?", "a": "Joint fluid (DMR p730)."}, {"q": "What relieves myofascial pain?", "a": "Local anesthetic injection or vapocoolant spray with stretch (DMR p730)."}, {"q": "How does a contracture feel on passive stretch?", "a": "Unyielding and firm (DMR p731)."}],
+    "om_m22_imaging": [{"q": "What is the method of choice for disc position?", "a": "MRI (DMR p722)."}, {"q": "Which plane shows medial or lateral disc displacement?", "a": "Coronal (DMR p722)."}, {"q": "What does reduced marrow signal mean?", "a": "Sclerosis or fibrosis (DMR p723)."}, {"q": "Into which space is contrast usually injected in arthrography?", "a": "The lower joint space (DMR p721)."}, {"q": "What is radioisotope scanning used for?", "a": "To detect condylar hyperplasia and raised metabolic activity (DMR p723)."}],
+    "om_m22_condylar_hypoplasia": [{"q": "Define hypoplasia of the condyle.", "a": "Underdevelopment of the mandibular condyle which can be congenital or acquired (TOM p593)."}, {"q": "Name three hereditary causes.", "a": "Achondroplasia, mandibulofacial dysostosis and progeria (TOM p594)."}, {"q": "How does the face look on the unaffected side?", "a": "Flat, with an elongated body of the mandible (TOM p594)."}, {"q": "How does the coronoid look?", "a": "Relatively large, heavier and directed posteriorly (TOM p595)."}, {"q": "Which mouth anomaly does DMR list with condylar agenesis?", "a": "Microstomia, while TOM prints macrostomia (DMR p731)."}],
+    "om_m22_condylar_hyperplasia": [{"q": "What is condylar hyperplasia?", "a": "A rare disorder characterized by excessive growth of condyles (TOM p596)."}, {"q": "To which side does the chin shift?", "a": "The unaffected side (TOM p596)."}, {"q": "Which endocrine disorder can cause it?", "a": "Gigantism (TOM p596)."}, {"q": "What shapes may the condyle take?", "a": "Conical, spherical, pear-shaped or lobulated (TOM p596)."}, {"q": "Which bite may be seen on the affected side?", "a": "Posterior open bite (DMR p723)."}],
+    "om_m22_bifid_coronoid": [{"q": "What divides a bifid condyle?", "a": "An anteroposterior groove (TOM p597)."}, {"q": "Sex ratio of bifid condyle?", "a": "Females to males 3 to 2 (TOM p597)."}, {"q": "Sex ratio of coronoid hyperplasia?", "a": "Males 5 to 1 (TOM p598)."}, {"q": "To which side does the mandible deviate in unilateral coronoid hyperplasia?", "a": "The affected side (TOM p598)."}, {"q": "Which CT position shows coronoid interference?", "a": "Axial CT with the mouth wide open (DMR p733)."}],
+    "om_m22_juvenile_arthrosis_remodeling": [{"q": "Other names of juvenile arthrosis?", "a": "Boering's arthrosis and arthrosis deformans juvenilis (DMR p732)."}, {"q": "Which sex is more affected?", "a": "Females (DMR p732)."}, {"q": "Which notch deepens in juvenile arthrosis?", "a": "The antegonial notch (DMR p733)."}, {"q": "Which aspect of the joint is affected first?", "a": "The lateral aspect (DMR p735)."}, {"q": "When is remodeling treated?", "a": "Only when there are clinical signs and symptoms (DMR p735)."}],
+    "om_m22_osteoarthritis": [{"q": "Synonyms of osteoarthritis?", "a": "Osteoarthrosis and degenerative arthritis (TOM p598)."}, {"q": "Why does the aging joint become brittle?", "a": "Matrix holds less water and marrow blood flow falls (TOM p598)."}, {"q": "When is the pain worse?", "a": "In the evening (TOM p599)."}, {"q": "What is eburnation?", "a": "Dense radiopaque subchondral sclerosis of the condylar head (TOM p599)."}, {"q": "Why may osteoarthritis cause an open bite?", "a": "A large fossa and small condyle let the condyle move forwards and upwards (DMR p738)."}],
+    "om_m22_rheumatoid_arthritis": [{"q": "Where does rheumatoid arthritis start in the joint?", "a": "In the synovial membrane (TOM p600)."}, {"q": "Which age and sex is most affected?", "a": "Women from 20 to 50 years (TOM p600)."}, {"q": "Most frequent finding in chronic TMJ cases?", "a": "Crepitus (TOM p601)."}, {"q": "Radiological stage I?", "a": "Periarticular osteoporosis (TOM p601)."}, {"q": "What does contrast MRI show in active disease?", "a": "Enhancement of the synovial membrane and pannus (DMR p741)."}],
+    "om_m22_psoriatic_ankylosing": [{"q": "What is Auspitz's sign?", "a": "Small bleeding points left when the scales are scraped (TOM p602)."}, {"q": "Common sites of skin lesions?", "a": "Trunk, arms, face and scalp (TOM p602)."}, {"q": "Joint space in psoriatic arthritis?", "a": "Diminished with proliferative changes (TOM p602)."}, {"q": "Other names of ankylosing spondylitis?", "a": "Marie-Strumpell disease and rheumatoid spondylitis (TOM p604)."}, {"q": "Name a drug other than NSAIDs for ankylosing spondylitis.", "a": "Sulfasalazine (DMR p743)."}],
+    "om_m22_infective_arthritis": [{"q": "Another name for infective arthritis?", "a": "Septic arthritis (TOM p603)."}, {"q": "Which tooth infection can spread to the joint?", "a": "Maxillary molar (TOM p603)."}, {"q": "Which sign separates it from other TMJ disorders?", "a": "Tender cervical lymph nodes on the side of infection (TOM p603)."}, {"q": "Where is erosion usually seen?", "a": "Anterior and superior aspect of the condyle (TOM p603)."}, {"q": "What follows after the infection subsides?", "a": "Osseous ankylosis (DMR p742)."}],
+    "om_m22_condylar_fracture": [{"q": "Which muscle displaces the fractured condyle?", "a": "The lateral pterygoid, medially, inferiorly and anteriorly (TOM p604)."}, {"q": "What is a parade ground fracture?", "a": "Bilateral condylar fracture from falling on the chin, as when a soldier faints on parade (TOM p605)."}, {"q": "Which fracture is seen in children?", "a": "Greenstick fracture (TOM p605)."}, {"q": "Why may the lower lip be numb?", "a": "Blood tracks to the foramen ovale and presses on the mandibular nerve (TOM p605)."}, {"q": "What decides the degree of hypoplasia after childhood fracture?", "a": "The stage of mandibular development at the time of injury (DMR p747)."}],
+    "om_m22_ankylosis": [{"q": "What does ankylosis mean?", "a": "A Greek word for fusion of a body part (TOM p607)."}, {"q": "Define false ankylosis.", "a": "Limited mobility from pathologic conditions outside the joint (TOM p607)."}, {"q": "Which congenital infection can cause ankylosis?", "a": "Congenital syphilis (TOM p607)."}, {"q": "To which side is the chin deviated?", "a": "The affected side (TOM p608)."}, {"q": "What is created surgically to restore movement?", "a": "A pseudarthrosis (DMR p751)."}],
+    "om_m22_dislocation": [{"q": "Does the condyle leave the capsule in dislocation?", "a": "No, it remains within the capsule (TOM p611)."}, {"q": "What is spontaneous dislocation?", "a": "Dislocation from excessive opening while eating, yawning or singing (TOM p611)."}, {"q": "Why does saliva drool?", "a": "The patient has great difficulty in swallowing (TOM p611)."}, {"q": "Why is posterior dislocation commoner in the elderly?", "a": "Their gonial angle is increased (TOM p611)."}, {"q": "Why is clinical information needed to diagnose dislocation?", "a": "A normal condyle may also pass the summit of the eminence (DMR p745)."}],
+    "om_m22_subluxation": [{"q": "Define subluxation simply.", "a": "Self-reducing incomplete dislocation with the condyle anterior to the eminence (TOM p612)."}, {"q": "Name a dental cause.", "a": "Long continuous mouth opening in the dental chair (TOM p612)."}, {"q": "Radiographic sign?", "a": "Excessive excursion of the condyle on wide opening (TOM p612)."}, {"q": "How often is the injection repeated?", "a": "Every 2 to 3 weeks until fibrosis occurs (TOM p612)."}, {"q": "Differential diagnosis of subluxation on the film?", "a": "Normal range of motion of the condyle (DMR p747)."}],
+    "om_m22_internal_derangement": [{"q": "In which direction is the disc usually displaced?", "a": "Anteromedially (TOM p612)."}, {"q": "Which eminence shape raises the risk?", "a": "A very steep articular eminence (TOM p613)."}, {"q": "What causes the first click?", "a": "The condyle suddenly meets the intermediate zone on opening (TOM p613)."}, {"q": "What is retrodiscitis?", "a": "Inflammation of the retrodiscal tissue from pressure of the condylar head (TOM p613)."}, {"q": "What may mimic the disc on MRI?", "a": "Fibrotic change of the bilaminar zone (DMR p757)."}],
+    "om_m22_gout_steroid": [{"q": "Which crystals are deposited in gout?", "a": "Monosodium urate (TOM p615)."}, {"q": "When does the pain get worse?", "a": "At night (TOM p615)."}, {"q": "Radiographic sign in the condyle?", "a": "Punched out radiolucency (TOM p616)."}, {"q": "Dose of colchicine?", "a": "0.5 mg every 2 hours to a maximum of 6 mg in 24 hours (TOM p616)."}, {"q": "Which hormone did triamcinolone raise in animal studies?", "a": "Parathyroid hormone (DMR p760)."}],
+    "om_m22_tumors": [{"q": "Two benign tumors of the TMJ?", "a": "Osteoma and osteochondroma (TOM p616)."}, {"q": "Radiograph of a benign condylar tumor?", "a": "Bony mass protruding from the condyle (TOM p616)."}, {"q": "Example of an extrinsic malignant tumor?", "a": "Neoplasm of the parotid gland (TOM p616)."}, {"q": "Which sense may be affected?", "a": "Hearing is diminished (TOM p616)."}, {"q": "How does malignancy differ from degenerative disease on the film?", "a": "Central destruction with a soft tissue mass and no proliferative change (DMR p760)."}],
+    "om_m22_synovial_chondromatosis": [{"q": "Another name for synovial chondromatosis?", "a": "Chondrometaplasia (TOM p617)."}, {"q": "Does it resolve by itself?", "a": "No (TOM p617)."}, {"q": "Which joints are usually affected?", "a": "Large joints like knee, elbow, hip and shoulder (TOM p617)."}, {"q": "Main radiographic sign?", "a": "Radiopaque loose bodies in the joint (TOM p617)."}, {"q": "Which malignant lesion is in the differential?", "a": "Chondrosarcoma, which shows severe bone destruction (DMR p743)."}],
+    "om_m22_loose_bodies_effusion": [{"q": "Name four sources of articular loose bodies.", "a": "Joint mice, synovial chondromatosis, pseudogout and tumoral calcinosis (DMR p743)."}, {"q": "Which crystals are seen in pseudogout?", "a": "Calcium pyrophosphate dihydrate (DMR p743)."}, {"q": "How do its opacities differ from chondromatosis?", "a": "They are finer and more evenly distributed (DMR p743)."}, {"q": "Ear symptoms of effusion?", "a": "Sensation of fluid, tinnitus and hearing difficulty (DMR p744)."}, {"q": "Main differential diagnosis of effusion?", "a": "Septic arthritis (DMR p744)."}],
+    "om_m22_mpds_features": [{"q": "How does MPDS begin?", "a": "As spasm of one or more masticatory muscles (TOM p618)."}, {"q": "Two organic changes from persistent myospasm?", "a": "Degenerative arthritis and contracture (TOM p618)."}, {"q": "Which acid accumulates in the muscle?", "a": "Lactic acid (TOM p618)."}, {"q": "Who is mostly affected?", "a": "Middle-aged women (TOM p618)."}, {"q": "How does MPDS pain differ from neuralgia?", "a": "Constant dull ache, not sudden sharp shooting pain (DMR p760)."}],
+    "om_m22_mpds_management": [{"q": "First step in managing MPDS?", "a": "Education and reassurance of the patient (TOM p619)."}, {"q": "Principle of voluntary resistance?", "a": "Reciprocal muscle inhibition (TOM p619)."}, {"q": "What is a Lucia jig?", "a": "A smooth acrylic rim on the lingual of the upper incisors that disoccludes posterior teeth (TOM p620)."}, {"q": "What is stress impasse III?", "a": "Severe symptoms resulting in TMJ damage (TOM p620)."}, {"q": "Name three surgical procedures used.", "a": "Eminectomy, menisectomy and high condylectomy (TOM p620)."}],
+    "om_m22_drugs_splints_arthrocentesis": [{"q": "For how long are NSAIDs given?", "a": "14 to 21 days (DMR p762)."}, {"q": "Dose of ibuprofen?", "a": "200 to 600 mg three times a day (DMR p762)."}, {"q": "Dose of ultrasound?", "a": "0.7 to 1 watt per square cm for 10 minutes on alternate days (DMR p762)."}, {"q": "How long is a relaxation splint used?", "a": "Up to 4 weeks (DMR p763)."}, {"q": "Which drugs are given after arthrocentesis?", "a": "Naproxen sodium 275 mg thrice daily and diazepam at bedtime for 2 weeks (DMR p763)."}],
+    "om_m22_pain_trismus": [{"q": "Define trismus.", "a": "Motor disturbance of the trigeminal nerve producing muscle spasm with difficulty in opening the mouth (DMR p765)."}, {"q": "Four types of TMJ arthralgic pain?", "a": "Disc attachment, retrodiscal, capsular and arthritic (DMR p763)."}, {"q": "When does capsular pain occur?", "a": "Whenever translation stretches the capsule (DMR p765)."}, {"q": "Seven groups of causes of trismus?", "a": "Traumatic, inflammatory, neoplastic, cystic, systemic, developmental and miscellaneous (DMR p764)."}, {"q": "Which oral premalignant condition is in the miscellaneous group?", "a": "Oral submucous fibrosis (DMR p764)."}],
 })
