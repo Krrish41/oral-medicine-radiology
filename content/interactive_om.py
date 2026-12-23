@@ -2011,3 +2011,23 @@ PAIRS.extend([
     {'id': 'comp_m39_an', 'title': 'Analgin versus Nimesulide (TOM p960)', 'table': [['Analgin', 'Bone marrow depression'], ['Nimesulide', 'Liver damage']]},
 ])
 # ---- END TOM Chapter 39
+
+
+# ---- BEGIN TOM Chapter 40
+PRESETS.update({
+    'om_m40_principles': {'title': 'Uses of Anticancer Drugs (TOM p962, p966)', 'types': [{'name': 'Curative', 'badge': 'Remission', 'hemodynamics': 'Leukemia | Wilms | Burkitt', 'summary': 'Prolonged remission is now possible.'}, {'name': 'Palliative', 'badge': 'Comfort', 'hemodynamics': 'Breast | Prostate', 'summary': 'Shrinks tumor and relieves symptoms.'}, {'name': 'Adjuvant', 'badge': 'After', 'hemodynamics': 'Surgery | Radiotherapy', 'summary': 'Mops up residual cells.'}, {'name': 'Neoadjuvant', 'badge': 'Before', 'hemodynamics': 'Reduces bulk', 'summary': 'Permits more radical local therapy.'}]},
+    'om_m40_alkylating': {'title': 'Alkylating Agents (TOM p962-963)', 'types': [{'name': 'Alkyl sulfonate', 'badge': 'Myeloid', 'hemodynamics': 'Busulfan', 'summary': 'Chronic myeloid leukemia.'}, {'name': 'Nitrogen mustard', 'badge': 'Crosslink', 'hemodynamics': 'Cyclophosphamide | Melphalan', 'summary': 'Two chloroethyl arms.'}, {'name': 'Nitrosourea', 'badge': 'Brain', 'hemodynamics': 'BCNU | CCNU', 'summary': 'Lipid soluble.'}, {'name': 'Triazine', 'badge': 'Melanoma', 'hemodynamics': 'Dacarbazine', 'summary': 'Blocks RNA and protein.'}, {'name': 'Platinum', 'badge': 'Head and neck', 'hemodynamics': 'Cisplatin | Carboplatin', 'summary': 'Crosslinks guanine.'}]},
+    'om_m40_treatment_toxicity': {'title': 'Drug and the Organ It Harms (TOM p966)', 'types': [{'name': 'Heart', 'badge': 'Arrhythmia', 'hemodynamics': 'Daunorubicin', 'summary': 'Cardiomyopathy too.'}, {'name': 'Lung', 'badge': 'Fibrosis', 'hemodynamics': 'Bleomycin | Busulfan', 'summary': 'Also methotrexate, cyclophosphamide.'}, {'name': 'Kidney', 'badge': 'Low magnesium', 'hemodynamics': 'Cisplatin', 'summary': 'High-dose methotrexate too.'}, {'name': 'Nerve', 'badge': 'Neuropathy', 'hemodynamics': 'Vincristine', 'summary': 'Reflexes go first.'}, {'name': 'Marrow', 'badge': 'Day 10 to 14', 'hemodynamics': 'Most drugs', 'summary': 'Mitomycin at 4 to 5 weeks.'}]},
+})
+SPOTTERS.extend([
+    {'id': 'spot_m40_mtx', 'title': 'Ulcers on Treatment', 'clue': 'A patient treated for leukemia with a folate antagonist has diarrhea and painful mouth ulcers.', 'diagnosis': 'Methotrexate toxicity.', 'viva_pearl': 'Reversed by folic acid in the book (TOM p963).'},
+    {'id': 'spot_m40_vcr', 'title': 'Tingling Fingers', 'clue': 'During treatment of childhood leukemia the tendon reflexes disappear and fingers tingle.', 'diagnosis': 'Vincristine neuropathy.', 'viva_pearl': 'Reduce the dose (TOM p966).'},
+    {'id': 'spot_m40_bleo', 'title': 'Breathless and Pigmented', 'clue': 'Dark streaks of the skin and lung infiltrates after an antibiotic for head and neck cancer.', 'diagnosis': 'Bleomycin toxicity.', 'viva_pearl': 'It may go on to fibrosis (TOM p964, p966).'},
+    {'id': 'spot_m40_cis', 'title': 'Ringing Ears, Low Magnesium', 'clue': 'Severe vomiting, then deafness and failing kidneys during treatment of a head and neck tumor.', 'diagnosis': 'Cisplatin toxicity.', 'viva_pearl': 'Carboplatin spares the kidney but lowers platelets (TOM p965).'},
+])
+PAIRS.extend([
+    {'id': 'comp_m40_vt', 'title': 'Vinca versus Taxane (TOM p964)', 'table': [['Vinca', 'Tubulin does not assemble'], ['Taxane', 'Microtubules do not break down']]},
+    {'id': 'comp_m40_cc', 'title': 'Cisplatin versus Carboplatin (TOM p965)', 'table': [['Cisplatin', 'Kidney and ear'], ['Carboplatin', 'Platelets']]},
+    {'id': 'comp_m40_na', 'title': 'Neoadjuvant versus Adjuvant (TOM p962, p966)', 'table': [['Neoadjuvant', 'Before the main treatment'], ['Adjuvant', 'After the main treatment']]},
+])
+# ---- END TOM Chapter 40

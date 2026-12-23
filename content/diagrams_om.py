@@ -14752,3 +14752,109 @@ LAYMAN_ANALOGIES.update({"om_m39_" + k: {"title": t, "analogy": a} for k, t, a i
 )})
 FLASHCARDS.update(_cards25(_chapters_of("om_banned_drugs")))
 # ---- END TOM Chapter 39
+
+
+# ---- BEGIN TOM Chapter 40
+# ---------------------------------------------------------------- TOM Chapter 40 (anticancer drugs)
+
+def _dna40(x, y, n=7, over="", w=30, gap=22):
+    """Flat DNA ladder, horizontal."""
+    x0 = x - gap * (n - 1) / 2
+    r = _line(x0 - 12, y - w, x0 + gap * (n - 1) + 12, y - w, "#f472b6") + _line(x0 - 12, y + w, x0 + gap * (n - 1) + 12, y + w, "#38bdf8")
+    for i in range(n):
+        r += f'<rect x="{x0 + gap * i - 4}" y="{y - w}" width="8" height="{w - 2}" fill="{("#fbbf24", "#a78bfa")[i % 2]}"/><rect x="{x0 + gap * i - 4}" y="{y + 2}" width="8" height="{w - 2}" fill="{("#a78bfa", "#fbbf24")[i % 2]}"/>'
+    return r + over
+
+
+def _svg_m40_principles():
+    p = _open14(450, "CELL CYCLE DRUGS AND THE CELL KILL RULE (TOM p961-962)")
+    p.append(_panel(24, 50, 400, 300, "WHERE IN THE CYCLE"))
+    import math as _m
+    for i, (n, d, c) in enumerate((("G1", "vinblastine", "#38bdf8"), ("S", "hydroxyurea, methotrexate", "#fbbf24"), ("G2", "bleomycin", "#a78bfa"), ("M", "vincristine", "#f472b6"))):
+        a0, a1 = _m.radians(-90 + 90 * i + 4), _m.radians(-4 + 90 * i)
+        x0, y0, x1, y1 = 200 + 76 * _m.cos(a0), 205 + 76 * _m.sin(a0), 200 + 76 * _m.cos(a1), 205 + 76 * _m.sin(a1)
+        am = (a0 + a1) / 2
+        p.append(_path(f"M{x0:.0f} {y0:.0f} A76 76 0 0 1 {x1:.0f} {y1:.0f}", c, 16) + _t(round(200 + 50 * _m.cos(am)), round(209 + 50 * _m.sin(am)), n, c, 14, weight="700"))
+        p.append(_t(100 if i > 1 else 300, 108 if i in (0, 3) else 314, d, c, 11))
+    p.append(_box(320, 188, 90, 34, "G0: resting", "#94a3b8", 11) + _t(224, 338, "Any phase and G0: cyclophosphamide, chlorambucil", _WHT, 11))
+    p.append(_panel(436, 50, 440, 300, "SAME FRACTION EACH DOSE (SKIPPER)"))
+    for i, (h, n) in enumerate(((200, "10^9"), (165, "10^7"), (130, "10^5"), (95, "10^3"), (60, "10"), (25, "0"))):
+        x = 470 + 64 * i
+        p.append(f'<rect x="{x}" y="{310 - h}" width="50" height="{h}" fill="{"#ef4444" if h > 25 else "#34d399"}" opacity="0.8"/>' + _t(x + 25, 304 - h, n, _WHT, 12) + _t(x + 25, 328, f"dose {i}", "#94a3b8", 10))
+    p.append(_line(534, 102, 850, 102, _YEL, True) + _t(846, 96, "below here the tumor cannot be felt", _YEL, 11, "end"))
+    p.append(_t(450, 384, "Norton-Simon: raise the intensity as the tumor shrinks.   Goldie-Goldman 1979: resistance by random mutation", _WHT, 12) + _t(450, 412, "Stop at the yellow line and the tumor comes back", _RED, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m40_alkylating():
+    p = _open14(440, "ALKYLATING AGENTS TIE THE STRANDS (TOM p962-963)")
+    inter = _path("M428 126 Q450 156 472 186", "#ef4444", 0) + _line(439, 128, 461, 184, "#ef4444") + _dots([(439, 128), (461, 184)], 7, "#ef4444")
+    p.append(_dna40(450, 156, 16, _line(362, 128, 384, 184, "#ef4444") + _dots([(362, 128), (384, 184)], 7, "#ef4444") + _path("M560 126 Q582 86 604 126", "#fb923c", 3) + _dots([(560, 126), (604, 126)], 7, "#fb923c"), 34, 22))
+    p.append(_t(373, 214, "INTERSTRAND link", _RED, 12, weight="700") + _t(582, 82, "INTRASTRAND link", "#fb923c", 12, weight="700") + _t(140, 100, "Target: N7 of guanine (yellow)", _YEL, 12))
+    for i, (a, b, c) in enumerate((("BUSULFAN", "Chronic myeloid leukemia", "#fbbf24"), ("CHLORAMBUCIL", "Chronic lymphocytic leukemia", "#34d399"), ("MELPHALAN", "Multiple myeloma", "#38bdf8"), ("DACARBAZINE", "Malignant melanoma", "#a78bfa"), ("BCNU, CCNU", "Cross into the brain", "#f472b6"))):
+        x = 24 + 172 * i
+        p.append(f'<rect x="{x}" y="240" width="164" height="66" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(x + 82, 266, a, c, 12, weight="700") + _t(x + 82, 288, b, _WHT, 11))
+    p.append(_box(24, 324, 420, 40, "CISPLATIN: kidney, ear, vomiting. 50 to 100 mg/m2", "#f87171", 12) + _box(456, 324, 420, 40, "CARBOPLATIN: platelets fall. 400 mg/m2", "#fb923c", 12))
+    p.append(_t(450, 396, "Not phase specific; a fixed percentage of cells dies at each dose", _WHT, 12) + _t(450, 420, "Both platinum drugs are used in head and neck carcinoma", _GRN, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m40_antimetabolites():
+    p = _open14(400, "WHERE ANTIMETABOLITES BLOCK (TOM p963)")
+    xs = (24, 196, 368, 540, 712)
+    for i, n in enumerate(("Folic acid", "Dihydrofolate", "Tetrahydrofolate", "Thymidylate", "DNA and RNA")):
+        p.append(_box(xs[i], 90, 140, 40, n, "#93c5fd", 12))
+        if i < 4:
+            p.append(_arr(xs[i] + 142, 110, xs[i + 1] - 3, 110))
+    p.append(f'<rect x="346" y="78" width="10" height="64" fill="#ef4444"/><rect x="690" y="78" width="10" height="64" fill="#ef4444"/>' + _t(351, 166, "METHOTREXATE", _RED, 13, weight="700") + _t(695, 166, "5-FLUOROURACIL, CYTARABINE", _RED, 13, weight="700"))
+    p.append(_box(300, 200, 200, 38, "Inosine monophosphate", "#93c5fd", 12) + _arr(502, 219, 556, 219) + _box(562, 200, 220, 38, "Adenine, guanine nucleotides", "#93c5fd", 12) + f'<rect x="524" y="190" width="10" height="58" fill="#ef4444"/>' + _t(529, 268, "6-MERCAPTOPURINE, 6-THIOGUANINE", _RED, 13, weight="700"))
+    p.append(_lips17(130, 250) + _oval(116, 262, 9, 5, "#fef3c7", "#ef4444", 2) + _oval(146, 264, 7, 4, "#fef3c7", "#ef4444", 2) + _t(130, 314, "Oral ulcers warn of toxicity", _YEL, 12))
+    p.append(_t(450, 346, "Methotrexate: S phase; intrathecal for CSF; not in ascites or pleural effusion; reversed by folic acid", _WHT, 12) + _t(450, 374, "All: marrow depression", _RED, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m40_antibiotics():
+    ins = lambda x, y: _dna40(x, y, 9, f'<rect x="{x - 15}" y="{y - 24}" width="8" height="48" rx="3" fill="#ef4444"/><rect x="{x + 29}" y="{y - 24}" width="8" height="48" rx="3" fill="#ef4444"/>')
+    arm = lambda x, y: f'<rect x="{x - 90}" y="{y - 24}" width="180" height="48" rx="22" fill="#c9a58c"/>' + "".join(_path(f"M{x - 60 + 30 * i} {y - 16} l14 30", "#7c4a2d", 5) for i in range(5))
+    return _m12("ANTITUMOR ANTIBIOTICS (TOM p964, p966)", [("WEDGED IN DNA", ins, [("Red: flat drug between base pairs", _RED)]), ("DOXORUBICIN: HEART", lambda x, y: _heart30(x, y, 1.0), [("Arrhythmia, cardiomyopathy", _RED)]), ("BLEOMYCIN: SKIN, LUNG", lambda x, y: arm(x, y - 34) + _lungs29(x, y + 34), [("Pigment streaks; lung fibrosis", _RED)])],
+        [("Actinomycin D: Wilms' tumor", _WHT), ("Daunorubicin: acute leukemia", _WHT), ("Mithramycin: lowers calcium", _YEL), ("Mitomycin: late nadir", _YEL)], [("Head and neck cancer: bleomycin, mitomycin C", _GRN)], cap=30, art=160)
+
+
+def _svg_m40_plant_misc():
+    def sp(x, y, k):
+        r = _oval(x, y, 92, 54, "#1e293b", "#94a3b8", 2)
+        if k != "none":
+            r += "".join(_path(f"M{x - 76} {y} Q{x} {y + d} {x + 76} {y}", "#fbbf24" if k == "ok" else "#ef4444", 2 if k == "ok" else 5) for d in (-70, -36, 0, 36, 70))
+        else:
+            r += "".join(f'<rect x="{x + a}" y="{y + b}" width="12" height="6" rx="3" fill="#fbbf24" transform="rotate({c} {x + a} {y + b})"/>' for a, b, c in ((-66, -14, 20), (-50, 20, 80), (40, -28, 40), (54, 16, 120), (-34, -34, 160), (28, 34, 10)))
+        return r + "".join(_path(f"M{x + a} {y + b} l5 7 l5 -7", "#f472b6", 4) for a, b in ((-22, -20), (-5, -4), (12, 12), (-5, -24)))
+    return _m12("SPINDLE DRUGS (TOM p964-965)", [("NORMAL SPINDLE", lambda x, y: sp(x, y, "ok"), [("Tubulin fibers pull chromosomes", _WHT)]), ("VINCA: NOT BUILT", lambda x, y: sp(x, y, "none"), [("Vincristine, vinblastine", _RED)]), ("TAXANE: FROZEN", lambda x, y: sp(x, y, "froz"), [("Paclitaxel, docetaxel", _RED)])],
+        [("Vincristine: neuropathy", _YEL), ("Etoposide: stops G2 to M", _WHT), ("Hydroxyurea: S phase", _WHT), ("Asparaginase: skin test first", _RED)], [("Asparaginase starves leukemic cells that cannot make asparagine", _GRN)], cap=30, art=140)
+
+
+def _svg_m40_treatment_toxicity():
+    def body(x, y):
+        it = [(6, -98, "hair: scalp cooling", _YEL, 1), (-12, -40, "lung: bleomycin", _RED, -1), (10, -34, "heart: daunorubicin", _RED, 1), (-10, -4, "gut: vomiting, ileus", _YEL, -1), (12, -2, "kidney: cisplatin", _RED, 1), (-14, 50, "marrow: most drugs", _RED, -1), (14, 70, "nerve: vincristine", _RED, 1)]
+        return _person(x, y, 1.7) + _lb30(x, y, it, 64, 12)
+    def cur(x, y):
+        r = _line(x - 150, y + 70, x + 160, y + 70, "#e2e8f0") + _line(x - 150, y + 70, x - 150, y - 80, "#e2e8f0") + _t(x - 146, y - 86, "white cells", _WHT, 11, "start")
+        r += _path(f"M{x - 150} {y - 50} Q{x - 110} {y - 50} {x - 84} {y + 20} Q{x - 66} {y + 60} {x - 44} {y + 20} Q{x - 10} {y - 50} {x + 40} {y - 50} H{x + 160}", "#34d399", 3)
+        r += _path(f"M{x - 150} {y - 50} H{x - 20} Q{x + 40} {y - 44} {x + 70} {y + 26} Q{x + 86} {y + 52} {x + 104} {y + 20} Q{x + 124} {y - 30} {x + 160} {y - 40}", "#fb923c", 3, dash="6,4")
+        return r + _t(x - 66, y + 90, "10-14 days", _GRN, 12) + _t(x + 84, y + 90, "4-5 weeks", "#fdba74", 12) + _t(x + 84, y + 106, "mitomycin, nitrosourea", "#fdba74", 11)
+    p = _open14(420, "TOXICITY OF CHEMOTHERAPY (TOM p966)")
+    _cases(p, 50, 290, [("ORGANS", body, []), ("LOWEST COUNT (NADIR)", cur, [])], False, 236)
+    p.append(_t(450, 368, "Leakage injures tissue: daunorubicin, mitomycin, mustine.   Lung also busulfan, cyclophosphamide, methotrexate", _WHT, 12) + _t(450, 394, "Neoadjuvant before, adjuvant after the main treatment.   Late: second malignancy, infertility", _YEL, 12) + '</svg>')
+    return "".join(p)
+
+
+REGISTRY.update({"om_m40_" + k: v for k, v in {"principles": _svg_m40_principles, "alkylating": _svg_m40_alkylating, "antimetabolites": _svg_m40_antimetabolites, "antibiotics": _svg_m40_antibiotics, "plant_misc": _svg_m40_plant_misc, "treatment_toxicity": _svg_m40_treatment_toxicity}.items()})
+LAYMAN_ANALOGIES.update({"om_m40_" + k: {"title": t, "analogy": a} for k, t, a in (
+    ('principles', 'Emptying a Pond With a Sieve', 'Each pass removes nine tenths of the fish, never a fixed number. Stop when you see none and the pond fills again.'),
+    ('alkylating', 'Two-Handed Handcuff', 'One hand grips one strand, the other hand the second. The zip of DNA cannot open.'),
+    ('antimetabolites', 'Counterfeit Coins', 'The machine takes the false coin, jams, and sells nothing.'),
+    ('antibiotics', 'Card Between the Gears', 'A flat card slipped between two teeth of the wheel stops the whole machine.'),
+    ('plant_misc', 'Scaffold Trouble', 'One drug hides the poles, another welds them. In both cases the work stops.'),
+    ('treatment_toxicity', 'Weedkiller on a Lawn', 'It hits what grows fast: weeds, but also new grass. Hair, gut and marrow are the new grass.'),
+)})
+FLASHCARDS.update(_cards25(_chapters_of("om_anticancer_drugs")))
+# ---- END TOM Chapter 40

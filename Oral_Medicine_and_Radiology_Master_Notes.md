@@ -757,133 +757,139 @@
 752. [Prescribing Analgesics: WHO Ladder and Postoperative Analgesia](#om_m38_prescribing) - *Oral Medicine: Drugs*
 753. [Banned Drugs: Definitions, Pharmacovigilance and Reasons for Banning](#om_m39_reasons) - *Oral Medicine: Drugs*
 754. [Globally Banned and Irrational Drugs Available in India](#om_m39_lists) - *Oral Medicine: Drugs*
-755. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-756. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-757. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-758. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-759. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-760. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-761. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-762. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-763. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-764. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-765. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-766. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-767. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-768. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-769. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-770. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-771. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-772. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-773. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-774. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-775. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-776. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-777. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-778. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-779. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-780. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-781. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-782. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-783. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-784. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-785. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-786. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-787. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-788. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-789. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-790. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-791. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-792. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-793. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-794. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-795. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-796. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-797. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-798. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-799. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-800. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-801. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-802. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-803. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
-804. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
-805. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
-806. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
-807. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
-808. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
-809. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
-810. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
-811. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
-812. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
-813. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
-814. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
-815. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
-816. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
-817. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
-818. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
-819. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
-820. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
-821. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
-822. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
-823. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
-824. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
-825. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
-826. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
-827. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
-828. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
-829. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
-830. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
-831. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
-832. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
-833. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
-834. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
-835. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
-836. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
-837. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
-838. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
-839. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
-840. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
-841. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
-842. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
-843. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
-844. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
-845. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
-846. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
-847. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
-848. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
-849. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
-850. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
-851. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
-852. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
-853. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
-854. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
-855. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
-856. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
-857. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
-858. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
-859. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
-860. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
-861. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
-862. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
-863. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
-864. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
-865. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
-866. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
-867. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
-868. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
-869. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
-870. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
-871. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
-872. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
-873. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
-874. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
-875. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
-876. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
-877. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
-878. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
-879. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
-880. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
-881. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+755. [Anticancer Therapy: Kinetics, Hypotheses and Uses](#om_m40_principles) - *Oral Medicine: Drugs*
+756. [Classification of Anticancer Drugs and Alkylating Agents](#om_m40_alkylating) - *Oral Medicine: Drugs*
+757. [Antimetabolites](#om_m40_antimetabolites) - *Oral Medicine: Drugs*
+758. [Antitumor Antibiotics](#om_m40_antibiotics) - *Oral Medicine: Drugs*
+759. [Vinca Alkaloids, Taxanes, Epipodophyllotoxins, Enzyme and Miscellaneous Drugs](#om_m40_plant_misc) - *Oral Medicine: Drugs*
+760. [Principles of Treatment and Toxicity of Chemotherapy](#om_m40_treatment_toxicity) - *Oral Medicine: Drugs*
+761. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+762. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+763. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+764. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+765. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+766. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+767. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+768. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+769. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+770. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+771. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+772. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+773. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+774. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+775. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+776. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+777. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+778. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+779. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+780. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+781. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+782. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+783. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+784. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+785. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+786. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+787. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+788. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+789. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+790. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+791. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+792. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+793. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+794. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+795. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+796. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+797. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+798. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+799. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+800. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+801. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+802. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+803. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+804. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+805. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+806. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+807. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+808. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+809. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
+810. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
+811. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
+812. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
+813. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
+814. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
+815. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
+816. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
+817. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
+818. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
+819. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
+820. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
+821. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
+822. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
+823. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
+824. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
+825. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
+826. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
+827. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
+828. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
+829. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
+830. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
+831. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
+832. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
+833. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
+834. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
+835. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
+836. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
+837. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
+838. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
+839. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
+840. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
+841. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
+842. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
+843. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
+844. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
+845. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
+846. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
+847. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
+848. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
+849. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
+850. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
+851. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
+852. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
+853. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
+854. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
+855. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
+856. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
+857. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
+858. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
+859. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
+860. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
+861. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
+862. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
+863. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
+864. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
+865. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
+866. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
+867. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
+868. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
+869. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
+870. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
+871. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
+872. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
+873. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
+874. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
+875. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
+876. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
+877. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
+878. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
+879. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
+880. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
+881. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
+882. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
+883. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
+884. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
+885. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
+886. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
+887. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -100260,6 +100266,749 @@ The table does not say which label applies to which brand, and does not say that
 
 ---
 
+<a id='om_m40_principles'></a>
+## Anticancer Therapy: Kinetics, Hypotheses and Uses
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Aim: shrink the primary, slow growth, kill metastatic cells (TOM p961).
+- Phase dependent drugs reach a plateau; non-phase dependent do not (TOM p961).
+- Skipper: a dose kills a constant fraction, not a constant number (TOM p962).
+- Norton-Simon: intensify treatment as the tumor shrinks (TOM p962).
+- Goldie-Goldman 1979: resistance arises by random mutation (TOM p962).
+
+> [!TIP]
+> **Clinical Pearl:** A tumor that can no longer be felt still holds about 10 to the power 9 cells: do not stop early (TOM p962).
+
+> [!NOTE]
+> **Layman's Intuition — Emptying a Pond With a Sieve:**
+> Each pass removes nine tenths of the fish, never a fixed number. Stop when you see none and the pond fills again.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p967, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) Principles of anticancer therapy (TB); (b) Cell kill hypothesis of Skipper; (c) Phase dependent and non-phase dependent drugs; (d) Uses of anticancer drugs.
+* **Long Essay (15 Marks):** Discuss the principles of chemotherapy and the uses of anticancer drugs.
+* **Brief Answers (2 Marks each):** (1) Doubling time; (2) Goldie-Goldman model; (3) Adjuvant chemotherapy; (4) Cell cycle specific drugs; (5) Palliative chemotherapy.
+
+### Say It Word for Word
+* **Anticancer drug:** "Anticancer drug is used in the treatment of malignant tumors. It selectively kills tumor cells by virtue of cell kinetic proliferation character and cell biology." *(TOM p961)*
+* **Adjuvant chemotherapy:** "These are used to mop up any residual malignant cells after surgery or radiotherapy" *(TOM p962)*
+
+
+#### 2. Goal and Factors
+
+### Goal *(TOM p961)*
+Cancer cells adapt quickly to a toxic environment, alter themselves to survive and promote cellular immortality. Chemotherapy aims to **shrink the primary, slow the growth rate and kill cells that have spread**. It kills healthy cells too. It is used with surgery or radiotherapy, or as palliation; alone it produces only temporary or partial regression in many tumors.
+
+### Factors Affecting the Response *(TOM p961)*
+
+| Factor | Effect |
+| :--- | :--- |
+| **Cells synthesizing DNA** | Response is proportional to their number |
+| **Doubling time** | The shorter, the better the response |
+| **Size** | The larger the tumor, the harder to cure |
+
+
+#### 3. Kinetic Classification
+
+### Two Kinds of Drug *(TOM p961)*
+
+| Point | Phase dependent (cell cycle specific) | Non-phase dependent |
+| :--- | :--- | :--- |
+| **Kill** | Exponential at low dose, **plateau** at high dose | Exponential with increasing dose |
+| **Cells hit** | One part of the cycle | All stages and **G0** |
+| **Examples** | G1 vinblastine; **S hydroxyurea**; G2 daunorubicin (printed G daunorbicin); **M vincristine** | Nitrogen mustard, cyclophosphamide, chlorambucil, dacarbazine |
+
+### Why Combine Drugs *(TOM p961-962)*
+1. Maximum cell kill within tolerated toxicity.
+2. Broad cover of resistant lines in a mixed tumor population.
+3. Prevents or slows new resistant lines.
+
+
+#### 4. Three Hypotheses
+
+### Cell Kill Hypothesis of Skipper *(TOM p962)*
+From leukemia in mice:
+
+* Survival is inversely related to tumor burden; **a single leukemic cell can kill the host**.
+* A clear relation exists between dose and eradication.
+* A dose kills a **constant fraction**: the same amount takes a million cells to 10 as takes 1 lakh to 1.
+* So treat when small, and continue **until the last cell** is gone. If stopped when the tumor is no longer detectable, at least **10 to the power 9** cells remain and relapse is inevitable.
+
+### Norton-Simon Hypothesis *(TOM p962)*
+In **Gompertzian** growth, regrowth speeds up as the tumor shrinks. A dose that starts regression may not maintain it: **increase the intensity as the tumor becomes smaller**, sometimes with radiotherapy and marrow transplantation. Multidrug regimens attack the resistant residue.
+
+### Goldie-Goldman Model, 1979 *(TOM p962)*
+Tumor cells become resistant **at random, by spontaneous mutation**.
+
+About **20 percent** of all new cancers are treated by chemotherapy alone.
+
+
+#### 5. Uses
+
+### Four Uses *(TOM p962)*
+
+| Use | Tumors or purpose |
+| :--- | :--- |
+| **Cure or prolonged remission** | Acute leukemia, Wilms' tumor, Ewing sarcoma, retinoblastoma, rhabdomyosarcoma, choriocarcinoma, lymphosarcoma, Burkitt's lymphoma, testicular teratoma |
+| **Palliation** | Breast, prostate, small cell lung cancer, chronic lymphatic and myeloid leukemia, non-Hodgkin's lymphoma |
+| **Adjuvant** | Mops up residual cells after surgery or radiotherapy |
+| **Combination** | Active alone, different mechanisms, minimally overlapping toxicity |
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Small tumor:** more cells in cycle, fewer resistant cells, better penetration *(TOM p966)*.
+
+**Must-draw:** Cell cycle circle G1, S, G2, M with one drug at each phase and G0 outside; beside it the staircase of cell kill down to one cell. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Phase Dependent versus Non-phase Dependent (TOM p961)
+
+| Point | Phase dependent | Non-phase dependent |
+| --- | --- | --- |
+| High dose | Plateau | Kill goes on rising |
+| G0 cells | Spared | Killed |
+| Example | Vincristine | Cyclophosphamide |
+
+
+##### Skipper versus Norton-Simon (TOM p962)
+
+| Point | Skipper | Norton-Simon |
+| --- | --- | --- |
+| Idea | Constant fraction killed | Regrowth speeds as tumor shrinks |
+| Rule | Continue to the last cell | Raise the intensity late |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Cell cycle circle G1, S, G2, M with one drug at each phase and G0 outside; beside it the staircase of cell kill down to one cell.
+
+
+### High-Yield Viva Voce Pearls
+- Goal of chemotherapy? (Answer: Shrink the primary, slow growth and kill metastatic cells [TOM p961].)
+- What is the response proportional to? (Answer: Number of cells synthesizing DNA [TOM p961].)
+- Short doubling time means? (Answer: Better response [TOM p961].)
+- Drug acting in the M phase? (Answer: Vincristine [TOM p961].)
+- Drug acting in the S phase? (Answer: Hydroxyurea [TOM p961].)
+- Which drugs also kill G0 cells? (Answer: Non-phase dependent, such as cyclophosphamide [TOM p961].)
+- Skipper's main rule? (Answer: A dose kills a constant fraction of cells [TOM p962].)
+- Cells left when a tumor is just undetectable? (Answer: At least 10 to the power 9 [TOM p962].)
+- Norton-Simon advice? (Answer: Increase the intensity as the tumor becomes smaller [TOM p962].)
+- Type of tumor growth curve in that hypothesis? (Answer: Gompertzian [TOM p962].)
+- Goldie-Goldman model explains what? (Answer: Resistance by random spontaneous mutation [TOM p962].)
+- Year of that model? (Answer: 1979 [TOM p962].)
+- Four tumors that may be cured by drugs? (Answer: Acute leukemia, Wilms' tumor, choriocarcinoma and Burkitt's lymphoma [TOM p962].)
+- What is adjuvant chemotherapy? (Answer: Drugs to mop up residual cells after surgery or radiotherapy [TOM p962].)
+- New cancers treated by chemotherapy alone? (Answer: 20 percent [TOM p962].)
+
+
+---
+
+<a id='om_m40_alkylating'></a>
+## Classification of Anticancer Drugs and Alkylating Agents
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Eight classes from alkylating agents to miscellaneous (TOM p962).
+- Alkyl group links to N7 of guanine (TOM p963).
+- Busulfan: chronic myeloid leukemia; chlorambucil: chronic lymphocytic leukemia (TOM p963).
+- Melphalan: multiple myeloma; dacarbazine: melanoma (TOM p963).
+- Nitrosoureas cross the blood-brain barrier (TOM p963).
+
+> [!TIP]
+> **Clinical Pearl:** Two arms, two strands: a nitrogen mustard ties DNA together so it cannot open (TOM p963).
+
+> [!NOTE]
+> **Layman's Intuition — Two-Handed Handcuff:**
+> One hand grips one strand, the other hand the second. The zip of DNA cannot open.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p967, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) Alkylating agent (TB); (b) Cyclophosphamide; (c) Nitrosoureas; (d) Platinum compounds.
+* **Long Essay (15 Marks):** Classify anticancer drugs. Describe alkylating agents.
+* **Brief Answers (2 Marks each):** (1) Site of alkylation; (2) First nitrogen mustard; (3) Drug of choice for chronic myeloid leukemia in the book; (4) Dose of melphalan; (5) Thio-TEPA.
+
+
+#### 2. Classification
+
+### Anticancer Drugs *(TOM p962)*
+
+| Class | Drugs |
+| :--- | :--- |
+| **1. Alkylating agents** | |
+| Alkyl sulfonate | Busulfan |
+| Nitrogen mustards | Mustine HCl, cyclophosphamide, melphalan, chlorambucil |
+| Nitrosoureas | Carmustine (BCNU), lomustine (CCNU), semustine (methyl-CCNU), streptozocin |
+| Triazine | Dacarbazine |
+| Ethylenimine | Thio-TEPA |
+| Platinum complexes | Carboplatin, cisplatin, oxaliplatin |
+| **2. Antimetabolites** | Purine: 6-mercaptopurine, 6-thioguanine, fludarabine. Folate: methotrexate. Pyrimidine: 5-fluorouracil, cytarabine |
+| **3. Antibiotics** | Actinomycin D (dactinomycin), mitoxantrone, bleomycin, daunorubicin, doxorubicin, mithramycin, mitomycin C, Doxil |
+| **4. Vinca alkaloids** | Vinblastine, vincristine |
+| **5. Taxanes** | Paclitaxel, docetaxel |
+| **6. Epipodophyllotoxins** | Etoposide, teniposide |
+| **7. Enzyme** | L-asparaginase |
+| **8. Miscellaneous** | Hydroxyurea, procarbazine, hexamethylamine; cisplatin and carboplatin are listed here as well |
+
+
+#### 3. Mechanism
+
+### How They Act *(TOM p963)*
+* Link an **alkyl group (R-CH2)** covalently to DNA, RNA and protein. The electron-rich **nitrogen at position 7 of guanine** is most susceptible.
+* Depend on proliferation but are **not phase specific**; a fixed percentage of cells dies at a given dose.
+* **Nitrogen mustards** have two chloroethyl side chains. One forms a reactive cyclic ammonium ion that binds N7 of guanine; the other **crosslinks** within a strand or between strands. Impaired DNA replication is the main effect, worst in the **S phase**, when there is less time to excise the damage.
+
+
+#### 4. Individual Drugs
+
+### Use and Dose *(TOM p963)*
+
+| Drug | Special point | Use | Dose |
+| :--- | :--- | :--- | :--- |
+| **Busulfan** | Specific for myeloid cells: granulocyte precursors, then platelets and red cells | **Chronic myeloid leukemia** (drug of choice in the book) | 2 to 6 mg/day oral |
+| **Mustine HCl** | First nitrogen mustard; highly reactive, **vesicant** | | 0.4 mg/kg IV in 1 to 4 days |
+| **Cyclophosphamide** | Marked **immunosuppressant** | | 2 to 3 mg/kg/day oral; 10 to 15 mg/kg IV every 7 to 10 days |
+| **Chlorambucil** | Slow; active on lymphoid tissue | **Chronic lymphocytic leukemia** | 4 to 10 mg daily for 3 to 6 weeks, then 2 mg |
+| **Melphalan** | | **Multiple myeloma** | 10 mg daily for 7 days, or 6 mg/day for 2 to 3 weeks; after a 4-week gap 2 to 4 mg daily |
+| **Nitrosoureas** | Lipid soluble, unstable; reach the **CNS**; also link to cell protein | (Brain, implied) | BCNU 50 to 200, CCNU 100 to 130, methyl CCNU 100 to 200 mg/m2 |
+| **Dacarbazine** | Mainly blocks **RNA and protein**; activated in the liver | **Malignant melanoma** | 3.5 mg/kg/day IV for 10 days, repeat after 4 weeks |
+| **Thio-TEPA** | Needs no active intermediate; very toxic, seldom used | | 0.3 to 0.4 mg/kg IV every 1 to 4 weeks |
+
+
+#### 5. Platinum Compounds
+
+### Cisplatin and Carboplatin *(TOM p965)*
+
+| Point | Cisplatin | Carboplatin |
+| :--- | :--- | :--- |
+| **Action** | Active only in the **cis** form; loses chloride in the cell, crosslinks guanine | Less reactive second generation |
+| **Kinetics** | IV, protect from light; half-life 40 minutes, then 60 hours; 90 percent protein bound; not into brain; renal excretion | IV over 15 to 60 minutes |
+| **Toxicity** | **Kidney, ear**, severe vomiting, magnesium loss, sensory neuropathy | **Thrombocytopenia**, less often neutropenia; little renal, ear or nerve damage |
+| **Use** | Testis, ovary, bladder, **head and neck**, small cell bronchus, osteosarcoma | Ovary, **squamous cell carcinoma of head and neck**, small lung cancer, seminoma |
+| **Dose** | 50 to 100 mg/m2 every 3 to 4 weeks | 400 mg/m2, repeat only after 4 weeks |
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **The chapter's MCQ offers imatinib** for chronic myeloid leukemia *(TOM p967)*; the text gives busulfan *(TOM p963)*.
+
+**Must-draw:** DNA ladder with guanine N7 marked; a two-armed mustard joining both strands; labels interstrand and intrastrand. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Busulfan versus Chlorambucil (TOM p963)
+
+| Point | Busulfan | Chlorambucil |
+| --- | --- | --- |
+| Cell line | Myeloid | Lymphoid |
+| Leukemia | Chronic myeloid | Chronic lymphocytic |
+
+
+##### Cisplatin versus Carboplatin (TOM p965)
+
+| Point | Cisplatin | Carboplatin |
+| --- | --- | --- |
+| Main toxicity | Kidney and ear | Platelets |
+| Tolerance | Poor, vomiting | Better |
+| Dose | 50 to 100 mg/m2 | 400 mg/m2 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** DNA ladder with guanine N7 marked; a two-armed mustard joining both strands; labels interstrand and intrastrand.
+
+
+### High-Yield Viva Voce Pearls
+- Site of alkylation in DNA? (Answer: Nitrogen 7 of guanine [TOM p963].)
+- Are alkylating agents phase specific? (Answer: No [TOM p963].)
+- First nitrogen mustard? (Answer: Mustine hydrochloride [TOM p963].)
+- Alkylating drug for chronic myeloid leukemia? (Answer: Busulfan [TOM p963].)
+- Drug for chronic lymphocytic leukemia? (Answer: Chlorambucil [TOM p963].)
+- Drug for multiple myeloma? (Answer: Melphalan [TOM p963].)
+- Drug for malignant melanoma? (Answer: Dacarbazine [TOM p963].)
+- Alkylating agent with strong immunosuppression? (Answer: Cyclophosphamide [TOM p963].)
+- Oral dose of cyclophosphamide? (Answer: 2 to 3 mg/kg/day [TOM p963].)
+- Why do nitrosoureas reach the brain? (Answer: They are lipid soluble [TOM p963].)
+- Three platinum compounds? (Answer: Cisplatin, carboplatin and oxaliplatin [TOM p962].)
+- Two main toxicities of cisplatin? (Answer: Nephrotoxicity and ototoxicity [TOM p965].)
+- Dose-limiting toxicity of carboplatin? (Answer: Thrombocytopenia [TOM p965].)
+- Platinum drugs in the head and neck? (Answer: Both are used for squamous cell carcinoma [TOM p965].)
+- Which electrolyte is wasted with cisplatin? (Answer: Magnesium [TOM p965].)
+- Why is S phase most vulnerable? (Answer: Less time to excise the damaged DNA [TOM p963].)
+
+
+---
+
+<a id='om_m40_antimetabolites'></a>
+## Antimetabolites
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Purine, folate and pyrimidine antagonists (TOM p962).
+- Methotrexate blocks dihydrofolate to tetrahydrofolate; S phase (TOM p963).
+- Toxic to marrow, gut and mucosa: oral ulcers (TOM p963).
+- Avoid in ascites and pleural effusion (TOM p963).
+- Fluorouracil: stomatitis, alopecia, myelosuppression (TOM p963).
+
+> [!TIP]
+> **Clinical Pearl:** Mouth ulcers in a patient on methotrexate are drug toxicity until proved otherwise (TOM p963).
+
+> [!NOTE]
+> **Layman's Intuition — Counterfeit Coins:**
+> The machine takes the false coin, jams, and sells nothing.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe antimetabolites used in cancer: mechanism, uses, toxicity and dose.
+* **Short Notes (5 Marks each):** (a) Methotrexate; (b) 5-fluorouracil; (c) Purine antagonists.
+* **Brief Answers (2 Marks each):** (1) Intrathecal methotrexate; (2) Reversal of methotrexate toxicity; (3) Methotrexate in ascites; (4) Dose of 6-mercaptopurine; (5) Use of cytarabine.
+
+
+#### 2. Purine Antagonists
+
+### Mercaptopurine and Thioguanine *(TOM p963)*
+* Inhibit conversion of **inosine monophosphate** to adenine and guanine nucleotides.
+* **Use:** childhood acute leukemia, choriocarcinoma.
+* **Toxicity:** marrow depression, developing slowly.
+* **Dose:** 6-mercaptopurine **2.5 mg/kg/day**; 6-thioguanine **2 mg/kg/day**.
+
+
+#### 3. Folate Antagonist: Methotrexate
+
+### Methotrexate *(TOM p963)*
+
+| Point | Details |
+| :--- | :--- |
+| **Action** | Blocks **dihydrofolate to tetrahydrofolate**; no thymidylate, so no DNA or RNA; **S phase specific** |
+| **Kinetics** | Oral up to 100 mg, higher doses IV; half-life 45 minutes, then 3 hours, then a very long terminal phase |
+| **CSF** | Does not enter at usual dose: **intrathecal 10 mg/m2** |
+| **Toxicity** | Marrow depression, diarrhea, **oral ulceration**; reversed by **folic acid** (as printed) |
+| **Avoid** | **Ascites, pleural effusion**: collects in the fluid and is released slowly |
+| **Use** | Acute leukemia, non-Hodgkin's lymphoma, breast cancer, osteogenic sarcoma, choriocarcinoma |
+| **Dose** | Choriocarcinoma 15 to 30 mg/day for 5 days oral, or 20 to 40 mg/m2 IM or IV twice a week; leukemia maintenance in children 2.5 to 15 mg/day |
+
+High doses may damage the kidney *(TOM p966)*. (Folinic acid, leucovorin, is the usual rescue: extra.)
+
+
+#### 4. Pyrimidine Antagonists
+
+### Fluorouracil and Cytarabine *(TOM p963-964)*
+
+| Point | Details |
+| :--- | :--- |
+| **Action** | Mimic or antagonize pyrimidine metabolites; block nucleic acid synthesis |
+| **Route** | Oral absorption unpredictable; **IV** |
+| **Toxicity** | Nausea, vomiting, **stomatitis**, alopecia, myelosuppression |
+| **Use** | Breast and GI cancer, Hodgkin's and non-Hodgkin's lymphoma, acute leukemia |
+| **Fluorouracil** | 1 g oral on alternate days for 6 days, then 1 g weekly; or 12 mg/kg/day IV for 4 days |
+| **Cytarabine** | 1.5 to 3 mg/kg IV twice daily for 5 to 10 days |
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **False brick:** an antimetabolite resembles the natural substrate and blocks its use *(explanation added)*.
+
+**Must-draw:** Pathway: folic acid, dihydrofolate, tetrahydrofolate, thymidylate, DNA; methotrexate bar at the second arrow, fluorouracil bar at thymidylate. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Methotrexate versus Fluorouracil (TOM p963)
+
+| Point | Methotrexate | Fluorouracil |
+| --- | --- | --- |
+| Antagonist of | Folic acid | Pyrimidine |
+| Mouth | Ulceration | Stomatitis |
+| Rescue | Folic acid | None given |
+
+
+##### Mercaptopurine versus Thioguanine (TOM p963)
+
+| Point | 6-MP | 6-TG |
+| --- | --- | --- |
+| Dose | 2.5 mg/kg/day | 2 mg/kg/day |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Pathway: folic acid, dihydrofolate, tetrahydrofolate, thymidylate, DNA; methotrexate bar at the second arrow, fluorouracil bar at thymidylate.
+
+
+### High-Yield Viva Voce Pearls
+- Three types of antimetabolite? (Answer: Purine, folate and pyrimidine antagonists [TOM p962].)
+- Step blocked by methotrexate? (Answer: Dihydrofolate to tetrahydrofolate [TOM p963].)
+- Phase of action of methotrexate? (Answer: S phase [TOM p963].)
+- How is it given for CSF disease? (Answer: Intrathecally, 10 mg/m2 [TOM p963].)
+- Oral sign of toxicity? (Answer: Ulceration [TOM p963].)
+- What reverses methotrexate toxicity in the book? (Answer: Folic acid [TOM p963].)
+- Why avoid it in ascites? (Answer: It collects in the fluid and is released slowly [TOM p963].)
+- Dose of 6-mercaptopurine? (Answer: 2.5 mg/kg/day [TOM p963].)
+- Step blocked by purine antagonists? (Answer: Inosine monophosphate to adenine and guanine nucleotides [TOM p963].)
+- Two uses of purine antagonists? (Answer: Childhood acute leukemia and choriocarcinoma [TOM p963].)
+- Four toxic effects of fluorouracil? (Answer: Vomiting, stomatitis, alopecia and myelosuppression [TOM p963].)
+- Dose of cytarabine? (Answer: 1.5 to 3 mg/kg IV twice daily for 5 to 10 days [TOM p964].)
+- Why is fluorouracil given IV? (Answer: Oral absorption is unpredictable [TOM p963].)
+
+
+---
+
+<a id='om_m40_antibiotics'></a>
+## Antitumor Antibiotics
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Most insert between DNA strands (TOM p964).
+- Doxorubicin, daunorubicin: heart (TOM p964).
+- Bleomycin: skin and lung; used in head and neck cancer (TOM p964, p966).
+- Mithramycin lowers calcium (TOM p964).
+- Mitomycin: crosslinks and alkylates DNA (TOM p964).
+
+> [!TIP]
+> **Clinical Pearl:** Red drug, watch the heart; bleomycin, watch the lung (TOM p964, p966).
+
+> [!NOTE]
+> **Layman's Intuition — Card Between the Gears:**
+> A flat card slipped between two teeth of the wheel stops the whole machine.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe antitumor antibiotics with action, indications, toxicity and dose.
+* **Short Notes (5 Marks each):** (a) Bleomycin; (b) Doxorubicin; (c) Actinomycin D.
+* **Brief Answers (2 Marks each):** (1) Intercalation; (2) Mithramycin; (3) Topoisomerase II; (4) Cardiotoxic drugs; (5) Dose of bleomycin.
+
+
+#### 2. Six Drugs Compared
+
+### Action, Use, Toxicity, Dose *(TOM p964)*
+Practically all **intercalate between DNA strands** and interfere with template function.
+
+| Drug | Action | Use | Toxicity | Dose |
+| :--- | :--- | :--- | :--- | :--- |
+| **Actinomycin D** | From *Streptomyces*; between guanine and cytosine; blocks transcription | Rhabdomyosarcoma, Wilms' tumor, Ewing's sarcoma, teratoma | Vomiting, mucositis, diarrhea, myelosuppression | 15 mcg/kg IV daily for 5 days, or with cyclophosphamide and vincristine |
+| **Mitoxantrone** | Binds DNA; half-life 36 hours | Acute non-lymphocytic (printed non-hemolytic) leukemia, chronic myelogenous leukemia, non-Hodgkin lymphoma, breast, ovary | Myelosuppression, cardiomyopathy, alopecia | 12 mg/m2 IV, repeat at 3 weeks |
+| **Bleomycin** | Glycopeptide mixture; breaks DNA; **G2 phase** | Testis, **head and neck**, Hodgkin's lymphoma, in combination | Skin pigmentation, erythema, vesicles, fibrosis | 30 mg twice weekly IV |
+| **Doxorubicin, daunorubicin** | Break DNA through **topoisomerase II** and quinone radicals | Doxorubicin: Hodgkin's, small cell, breast. Daunorubicin: acute leukemia only | Vomiting, alopecia, diarrhea, **cardiotoxicity** (ECG change, arrhythmia, hypotension) | Doxorubicin 60 to 75 mg/m2 every 3 weeks; daunorubicin 30 to 60 mg/m2 daily for 3 days |
+| **Mithramycin** | Lowers serum calcium by direct action on bone | Embryonal testicular tumor, bony metastasis with **hypercalcemia** | | 25 mcg/kg slow IV daily or alternate days |
+| **Mitomycin C** | From *Streptomyces*; crosslinks and alkylates | Breast, stomach, cervix, pancreas, **head and neck** | Myelosuppression, cumulative thrombocytopenia, renal | 20 mg/m2 every 6 to 8 weeks; 5 to 10 mg/m2 every 6 weeks in combination |
+
+
+#### 3. Kinetics Worth Knowing
+
+### Points *(TOM p964)*
+* **Bleomycin** can be given subcutaneously or intramuscularly because it is **non-vesicant**; half-life 30 minutes, cleared in 2 to 9 hours by the kidney; does not enter CSF.
+* **Doxorubicin and daunorubicin** are metabolized in the **liver** and leave in bile: great care in liver dysfunction.
+* **Extravasation** injury: daunorubicin, mitomycin, mustine *(TOM p966)*.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Pulmonary fibrosis:** bleomycin, busulfan, cyclophosphamide, methotrexate *(TOM p966)*.
+
+**Must-draw:** DNA ladder with a flat drug molecule wedged between two rungs; icons of heart, lung and skin with their drug. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Bleomycin versus Doxorubicin (TOM p964, p966)
+
+| Point | Bleomycin | Doxorubicin |
+| --- | --- | --- |
+| Organ at risk | Skin, lung | Heart |
+| Vesicant | No | Family member daunorubicin is |
+| Excreted by | Kidney | Liver, bile |
+
+
+##### Doxorubicin versus Daunorubicin (TOM p964)
+
+| Point | Doxorubicin | Daunorubicin |
+| --- | --- | --- |
+| Use | Solid tumors, lymphoma | Acute leukemia only |
+| Dose | 60 to 75 mg/m2 | 30 to 60 mg/m2 for 3 days |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** DNA ladder with a flat drug molecule wedged between two rungs; icons of heart, lung and skin with their drug.
+
+
+### High-Yield Viva Voce Pearls
+- How do most antitumor antibiotics act? (Answer: Intercalate between DNA strands [TOM p964].)
+- Where does actinomycin D insert? (Answer: Between guanine and cytosine pairs [TOM p964].)
+- Three childhood tumors treated with it? (Answer: Rhabdomyosarcoma, Wilms' tumor and Ewing's sarcoma [TOM p964].)
+- Phase of action of bleomycin? (Answer: G2 [TOM p964].)
+- Why can bleomycin be given intramuscularly? (Answer: It is non-vesicant [TOM p964].)
+- Skin effects of bleomycin? (Answer: Pigmentation, erythema, vesicles and fibrosis [TOM p964].)
+- Lung effect of bleomycin? (Answer: Pulmonary fibrosis [TOM p966].)
+- Enzyme activated by doxorubicin? (Answer: Topoisomerase II [TOM p964].)
+- Main toxicity of doxorubicin? (Answer: Cardiotoxicity [TOM p964].)
+- Daunorubicin is limited to what? (Answer: Acute leukemia [TOM p964].)
+- Why care in liver disease with doxorubicin? (Answer: It is metabolized in the liver and excreted in bile [TOM p964].)
+- Special action of mithramycin? (Answer: Lowers serum calcium [TOM p964].)
+- Antitumor antibiotics used in head and neck cancer? (Answer: Bleomycin and mitomycin C [TOM p964].)
+
+
+---
+
+<a id='om_m40_plant_misc'></a>
+## Vinca Alkaloids, Taxanes, Epipodophyllotoxins, Enzyme and Miscellaneous Drugs
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Vinca: block assembly of tubulin (TOM p964).
+- Taxanes: stabilize microtubules, block disassembly (TOM p964).
+- Vincristine: nerves; vinblastine: marrow too (TOM p964).
+- Asparaginase starves leukemic cells; skin test first (TOM p965).
+- Hydroxyurea: ribonucleotide reductase, S phase (TOM p965).
+
+> [!TIP]
+> **Clinical Pearl:** Vinca stops the scaffold going up; taxane stops it coming down; either way mitosis is stuck (TOM p964).
+
+> [!NOTE]
+> **Layman's Intuition — Scaffold Trouble:**
+> One drug hides the poles, another welds them. In both cases the work stops.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the plant alkaloids used in cancer chemotherapy.
+* **Short Notes (5 Marks each):** (a) Vinca alkaloids; (b) Paclitaxel; (c) L-asparaginase; (d) Hydroxyurea.
+* **Brief Answers (2 Marks each):** (1) Vincristine toxicity; (2) Source of paclitaxel; (3) Etoposide phase of action; (4) Procarbazine; (5) Hexamethylamine.
+
+### Say It Word for Word
+* **Vinca alkaloids:** "They are mitotic inhibitors, which bind to 'tubulin' (proteins of the cellular microtubules) to cause disruption of mitotic spindle and interfere with cytoskeletal function." *(TOM p964)*
+
+
+#### 2. Vinca Alkaloids
+
+### Mitotic Inhibitors *(TOM p964)*
+Bind **tubulin**, block assembly of its two subunits, and disrupt the mitotic spindle.
+
+| Point | Vinblastine | Vincristine |
+| :--- | :--- | :--- |
+| **Use** | Testis, lymphoma, breast, Kaposi's sarcoma, bladder, kidney | Fast remission in **childhood acute leukemia**; Hodgkin's disease, small cell bronchus, breast |
+| **Toxicity** | Alopecia, neurotoxicity, **myelosuppression** | **Peripheral neuropathy**, alopecia |
+| **Dose** | 0.1 to 0.15 mg/kg IV weekly, 3 doses | 1.5 mg/m2 IV weekly |
+
+Vinblastine is IV and a **vesicant**; half-life in three phases: 4 minutes, 1 hour, 16 hours. The group can cause **constipation and paralytic ileus** *(TOM p966)*.
+
+
+#### 3. Taxanes and Epipodophyllotoxins
+
+### Taxanes *(TOM p964-965)*
+* **Paclitaxel:** diterpene from the bark of the **Western yew**. Enhances polymerization of tubulin and prevents depolymerization. Metastatic ovary and breast after first-line failure, **head and neck**, small cell lung. **175 mg/m2** IV over 3 to 24 hours every 3 weeks.
+* **Docetaxel:** same mechanism; refractory breast cancer; **neutropenia**.
+
+### Etoposide and Teniposide *(TOM p965)*
+* Stop cells going **from G2 into mitosis**. Erratic oral absorption, up to 50 percent. Etoposide is highly bound, in urine within 72 hours; teniposide acts alone in small cell lung cancer.
+* Use: testis, leukemia, lymphoma. Toxicity: alopecia, myelosuppression, mucositis, neuropathy. **100 mg in 5 mL, or 120 mg/m2 IV over 30 minutes.**
+
+
+#### 4. Enzyme and Miscellaneous
+
+### Others *(TOM p965)*
+
+| Drug | Action | Use | Toxicity | Dose |
+| :--- | :--- | :--- | :--- | :--- |
+| **L-asparaginase** | From *E. coli*; removes asparagine from cells that lack its synthetase | Acute lymphocytic leukemia | **Anaphylaxis (skin test first)**, pancreatitis, hypoglycemia, hypoproteinemia, encephalopathy | 50 to 200 KU/kg IV daily, 2 to 4 weeks |
+| **Hydroxyurea** | Blocks ribonucleoside diphosphate reductase; S phase; enters CSF | Chronic granulocytic leukemia, polycythemia vera | Neutropenia, gut disturbance | 20 to 30 mg daily for 8 weeks (as printed) |
+| **Procarbazine** | Weak MAO inhibitor; blocks DNA, RNA, proline; enters CSF | Hodgkin's disease, brain tumor | Vomiting, leukopenia | 100 to 300 mg oral daily, 2 weeks |
+| **Hexamethylamine** | | Ovary, cervix | Cramps, diarrhea, leukopenia, altered mental state, convulsions | 12 mg/kg/day oral, 14 days |
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Loss of tendon reflexes and tingling fingers** on vincristine: reduce the dose *(TOM p966)*.
+
+**Must-draw:** Three spindles: normal, not formed (vinca), frozen (taxane); below, a leukemic cell starved of asparagine. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Vinca Alkaloid versus Taxane (TOM p964)
+
+| Point | Vinca | Taxane |
+| --- | --- | --- |
+| Microtubule | Not formed | Cannot break down |
+| Source | Vinca (extra: periwinkle) | Western yew bark |
+| Example | Vincristine | Paclitaxel |
+
+
+##### Vincristine versus Vinblastine (TOM p964)
+
+| Point | Vincristine | Vinblastine |
+| --- | --- | --- |
+| Main toxicity | Nerve | Marrow and nerve |
+| Known for | Childhood leukemia | Testicular tumor |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three spindles: normal, not formed (vinca), frozen (taxane); below, a leukemic cell starved of asparagine.
+
+
+### High-Yield Viva Voce Pearls
+- Protein bound by vinca alkaloids? (Answer: Tubulin [TOM p964].)
+- Main toxicity of vincristine? (Answer: Peripheral neuropathy [TOM p964].)
+- Best known use of vincristine? (Answer: Remission in childhood acute leukemia [TOM p964].)
+- Dose of vincristine? (Answer: 1.5 mg/m2 IV weekly [TOM p964].)
+- How does paclitaxel act? (Answer: Stabilizes microtubules and prevents their breakdown [TOM p964].)
+- Source of paclitaxel? (Answer: Bark of the Western yew tree [TOM p964].)
+- Dose of paclitaxel? (Answer: 175 mg/m2 over 3 to 24 hours every 3 weeks [TOM p964].)
+- Major toxicity of docetaxel? (Answer: Neutropenia [TOM p965].)
+- Where in the cycle does etoposide act? (Answer: Stops cells entering mitosis from G2 [TOM p965].)
+- Source of L-asparaginase? (Answer: E. coli [TOM p965].)
+- What must precede asparaginase? (Answer: A skin test for hypersensitivity [TOM p965].)
+- Enzyme blocked by hydroxyurea? (Answer: Ribonucleoside diphosphate reductase [TOM p965].)
+- Two drugs here that enter CSF? (Answer: Hydroxyurea and procarbazine [TOM p965].)
+- Which drug is a weak MAO inhibitor? (Answer: Procarbazine [TOM p965].)
+
+
+---
+
+<a id='om_m40_treatment_toxicity'></a>
+## Principles of Treatment and Toxicity of Chemotherapy
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Intravenous route is commonest (TOM p965).
+- Chemotherapy before the definitive treatment is neoadjuvant (TOM p966).
+- Marrow suppression is the most important dose-limiting toxicity: lowest at 10 to 14 days (TOM p966).
+- Mitomycin and nitrosoureas: late nadir, 4 to 5 weeks (TOM p966).
+- Long term: second malignancy and infertility (TOM p966).
+
+> [!TIP]
+> **Clinical Pearl:** Plan an extraction away from day 10 to 14, when the blood count is lowest (nadir from TOM p966; the dental advice is added).
+
+> [!NOTE]
+> **Layman's Intuition — Weedkiller on a Lawn:**
+> It hits what grows fast: weeds, but also new grass. Hair, gut and marrow are the new grass.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss the toxicity of cancer chemotherapy.
+* **Short Notes (5 Marks each):** (a) Combination chemotherapy; (b) Hematological toxicity; (c) Neoadjuvant chemotherapy; (d) Routes of administration of cytotoxic drugs.
+* **Brief Answers (2 Marks each):** (1) Nadir; (2) Scalp cooling; (3) Extravasation; (4) Drugs causing pulmonary fibrosis; (5) Neuropathy of vinca alkaloids.
+
+### Say It Word for Word
+* **Neoadjuvant chemotherapy (printed neoadjacent):** "The chemotherapy given before the definite primary treatment is called as neoadjacent chemotherapy." *(TOM p966)*
+
+
+#### 2. Pharmacology and Routes
+
+### What Decides Cell Kill *(TOM p965)*
+Sensitivity of the cell, whether it is in cycle, and whether enough drug reaches it for long enough. This depends on absorption, binding, distribution, metabolism, excretion, tumor size and vascularity. A higher dose gives better response, relapse-free interval and survival.
+
+### Routes *(TOM p965-966)*
+
+| Route | Comment |
+| :--- | :--- |
+| **Intravenous** | Commonest: a known concentration is delivered |
+| **Oral** | Infrequent: compliance and absorption vary |
+| **SC, IM** | Rare: drug unstable, large volume, risk with thrombocytopenia |
+| **Intraperitoneal** | Small nodules on the peritoneum; access is hard to maintain |
+
+
+#### 3. Combination, Schedule and Timing
+
+### Combination: Three Rules *(TOM p966)*
+1. Active against the tumor alone.
+2. Different mechanisms of action.
+3. Minimally overlapping toxicity. Then each dose stays close to the single-agent dose.
+
+### Schedule and Timing *(TOM p966)*
+* Mostly IV injection or short infusion; longer infusion to lower toxicity or raise efficiency.
+* Early tumors respond best: higher growth fraction, less resistance, smaller load, better penetration.
+* **Neoadjuvant** (printed neoadjacent): **before** the definitive primary treatment, to reduce bulk and permit more radical local therapy. Radiotherapy may be combined.
+
+
+#### 4. Toxicity by System
+
+### Short Term *(TOM p966)*
+
+| System | Effect | Drugs |
+| :--- | :--- | :--- |
+| **Local** | Severe reaction on extravasation; trained staff only | Daunorubicin, mitomycin, mustine |
+| **Blood** | Suppression greatest at **10 to 14 days** | Most |
+| Blood, delayed | Nadir at **4 to 5 weeks** | Mitomycin, nitrosoureas |
+| Blood, cumulative | Falls for weeks, slow recovery | Chlorambucil, busulfan, melphalan |
+| **Gut** | Vomiting through the trigger zone, may begin within 2 hours: prophylactic antiemetic | Many |
+| Gut | Constipation, paralytic ileus, usually self-resolving | Vinca alkaloids |
+| **Hair** | Alopecia, high turnover of follicles; **scalp cooling** helps | Daunorubicin and others |
+| **Lung** | Infiltrate, fibrosis | Bleomycin, busulfan, cyclophosphamide, methotrexate |
+| **Heart** | Cardiomyopathy, arrhythmia | Daunorubicin |
+| **Kidney** | Lower filtration, low calcium and magnesium | Cisplatin; high-dose methotrexate |
+| **Nerve** | Lost reflexes, paresthesia: reduce the dose. Myalgia, neuritic pain, sensory loss: **stop** | Vinca alkaloids |
+| **Brain** | Drowsiness, confusion, encephalopathy | Cyclophosphamide, procarbazine, dacarbazine |
+
+### Long Term *(TOM p966)*
+**Secondary malignancy** and infertility.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **In the mouth:** ulceration with methotrexate, stomatitis with fluorouracil, mucositis with actinomycin D and etoposide *(TOM p963-965)*.
+
+**Must-draw:** Body outline labelled hair, lung, heart, marrow, gut, kidney, nerve with one drug each; below, a white cell curve with nadir at day 10 to 14. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Neoadjuvant versus Adjuvant (TOM p962, p966)
+
+| Point | Neoadjuvant | Adjuvant |
+| --- | --- | --- |
+| When | Before main treatment | After main treatment |
+| Aim | Reduce bulk | Kill residual cells |
+
+
+##### Early versus Delayed Nadir (TOM p966)
+
+| Point | Early | Delayed |
+| --- | --- | --- |
+| Time | 10 to 14 days | 4 to 5 weeks |
+| Drugs | Most | Mitomycin, nitrosoureas |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Body outline labelled hair, lung, heart, marrow, gut, kidney, nerve with one drug each; below, a white cell curve with nadir at day 10 to 14.
+
+
+### High-Yield Viva Voce Pearls
+- Commonest route for cytotoxic drugs? (Answer: Intravenous [TOM p965].)
+- Three rules for combination? (Answer: Active alone, different mechanisms and minimally overlapping toxicity [TOM p966].)
+- What is neoadjuvant chemotherapy? (Answer: Given before the definitive primary treatment to reduce bulk [TOM p966].)
+- Most important dose-limiting toxicity? (Answer: Bone marrow suppression [TOM p966].)
+- When is it maximal? (Answer: 10 to 14 days [TOM p966].)
+- Two drugs with a delayed nadir? (Answer: Mitomycin and nitrosoureas [TOM p966].)
+- Drugs with cumulative marrow effect? (Answer: Chlorambucil, busulfan and melphalan [TOM p966].)
+- How is alopecia reduced? (Answer: Scalp cooling, by local vasospasm [TOM p966].)
+- Four drugs harming the lung? (Answer: Bleomycin, busulfan, cyclophosphamide and methotrexate [TOM p966].)
+- Which drugs cause ileus? (Answer: Vinca alkaloids [TOM p966].)
+- Nephrotoxic cytotoxic drugs? (Answer: Cisplatin and high-dose methotrexate [TOM p966].)
+- When is vinca therapy stopped? (Answer: Myalgia, neuritic pain or sensory loss [TOM p966].)
+- Drugs that injure tissue on leakage? (Answer: Daunorubicin, mitomycin and mustine [TOM p966].)
+- Two long-term effects? (Answer: Second malignancy and infertility [TOM p966].)
+- Why are early tumors better treated? (Answer: Higher growth fraction, less resistance and smaller load [TOM p966].)
+
+
+---
+
 <a id='rad_r01_discovery_and_pioneers'></a>
 ## Discovery of X-rays and the Pioneers of Dental Radiology
 **Category:** Radiology: Physics and Biology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
@@ -123271,6 +124020,22 @@ The radiologist should be **closely involved** in office implant imaging, and th
 | **Analgin; nimesulide** | Marrow depression; liver damage | Painkillers (TOM p960) |
 | **Phenylpropanolamine; droperidol** | Brain hemorrhage; irregular heart beat | Human placenta extract: infection (TOM p960) |
 | **2005 Commission** | 10 of 25 top brands irrational, non-essential or hazardous | Becosules first (TOM p959-960) |
+
+
+#### TOM Chapter 40: Anticancer Drugs
+
+| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Skipper** | Constant fraction killed | 10 to the power 9 cells left when undetectable (TOM p962) |
+| **Norton-Simon; Goldie-Goldman** | Intensify as tumor shrinks; random mutation 1979 | Resistance (TOM p962) |
+| **Phase** | S hydroxyurea, methotrexate; M vincristine; G2 bleomycin | Cyclophosphamide: any phase (TOM p961-964) |
+| **Alkylating site** | N7 of guanine | Busulfan CML; chlorambucil CLL; melphalan myeloma (TOM p963) |
+| **Methotrexate** | Blocks dihydrofolate to tetrahydrofolate | Oral ulcers; not in ascites (TOM p963) |
+| **Fluorouracil** | Pyrimidine antagonist | Stomatitis, alopecia (TOM p963) |
+| **Heart; lung** | Doxorubicin, daunorubicin; bleomycin | Fibrosis also busulfan, methotrexate (TOM p964, p966) |
+| **Vinca; taxane** | No assembly; no breakdown of tubulin | Vincristine neuropathy (TOM p964) |
+| **Cisplatin; carboplatin** | Kidney, ear; platelets | Both for head and neck (TOM p965) |
+| **Nadir** | 10 to 14 days | Mitomycin, nitrosourea 4 to 5 weeks (TOM p966) |
 
 
 ### High-Yield Viva Voce Pearls

@@ -1412,6 +1412,21 @@ CHAPTERS = [
 | **Analgin; nimesulide** | Marrow depression; liver damage | Painkillers (TOM p960) |
 | **Phenylpropanolamine; droperidol** | Brain hemorrhage; irregular heart beat | Human placenta extract: infection (TOM p960) |
 | **2005 Commission** | 10 of 25 top brands irrational, non-essential or hazardous | Becosules first (TOM p959-960) |"""
+            },
+            {
+                "title": "TOM Chapter 40: Anticancer Drugs",
+                "content": """| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Skipper** | Constant fraction killed | 10 to the power 9 cells left when undetectable (TOM p962) |
+| **Norton-Simon; Goldie-Goldman** | Intensify as tumor shrinks; random mutation 1979 | Resistance (TOM p962) |
+| **Phase** | S hydroxyurea, methotrexate; M vincristine; G2 bleomycin | Cyclophosphamide: any phase (TOM p961-964) |
+| **Alkylating site** | N7 of guanine | Busulfan CML; chlorambucil CLL; melphalan myeloma (TOM p963) |
+| **Methotrexate** | Blocks dihydrofolate to tetrahydrofolate | Oral ulcers; not in ascites (TOM p963) |
+| **Fluorouracil** | Pyrimidine antagonist | Stomatitis, alopecia (TOM p963) |
+| **Heart; lung** | Doxorubicin, daunorubicin; bleomycin | Fibrosis also busulfan, methotrexate (TOM p964, p966) |
+| **Vinca; taxane** | No assembly; no breakdown of tubulin | Vincristine neuropathy (TOM p964) |
+| **Cisplatin; carboplatin** | Kidney, ear; platelets | Both for head and neck (TOM p965) |
+| **Nadir** | 10 to 14 days | Mitomycin, nitrosourea 4 to 5 weeks (TOM p966) |"""
             }
         ]
     }
