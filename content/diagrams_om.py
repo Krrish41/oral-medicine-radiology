@@ -2,7 +2,7 @@
 """
 Original inline SVG schematics, analogies and flashcards for Part A (Oral Medicine, TOM Reference).
 Merged into the registries of diagrams_data.py. Zero textbook images, radiographs or Unicode emojis.
-Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27), 14, 15, 16 (with DMR Reference Chapter 24), 17, 18 (with DMR Reference Chapter 21) and 21 (with DMR Reference Chapter 22), 19.
+Coverage so far: TOM Reference Chapters 8, 9, 10 (with DMR Reference Chapter 25), 11 and 12 (with DMR Reference Chapter 26), 13 (with DMR Reference Chapter 27), 14, 15, 16 (with DMR Reference Chapter 24), 17, 18 (with DMR Reference Chapter 21) and 21 (with DMR Reference Chapter 22), 19, 20.
 """
 
 _SVG_OPEN = '<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:\'Plus Jakarta Sans\',sans-serif; background:#0b1329; border-radius:12px;">'
@@ -6629,4 +6629,311 @@ FLASHCARDS.update({
     "om_m19_paralysis_taste": [{"q": "What is glossoplegia?", "a": "Paralysis of the tongue (TOM p541)."}, {"q": "To which side does the protruded tongue deviate?", "a": "The paralyzed side (TOM p541)."}, {"q": "How can an artery paralyze the tongue?", "a": "A tortuous internal carotid compresses the nerve (TOM p541)."}, {"q": "Radiographic sign of oropharyngeal dysphagia?", "a": "Contrast retained in the valleculae (TOM p541)."}, {"q": "What is the outcome after the cause is removed?", "a": "Taste returns to normal (TOM p542)."}],
     "om_m19_leukoplakia_tongue": [{"q": "What is leukoplakia of the tongue called?", "a": "Chronic superficial glossitis (TOM p542)."}, {"q": "Which part of the tongue is affected?", "a": "Anterior two-thirds (TOM p542)."}, {"q": "What happens in course of time?", "a": "Atrophy; the surface becomes smooth and red (TOM p542)."}, {"q": "What is stage III?", "a": "Small nodules and warty outgrowths with desquamation (TOM p542)."}, {"q": "When do you suspect carcinoma?", "a": "Local thickening, bleeding and pain (TOM p542)."}],
     "om_m19_carcinoma_pigmentation": [{"q": "Which is the most common oral carcinoma?", "a": "Squamous cell carcinoma of the tongue (TOM p542)."}, {"q": "Mean age at presentation?", "a": "About 60 years (TOM p543)."}, {"q": "Name the four varieties.", "a": "Ulcerative, warty, indurated plaque or mass, and fissure (TOM p543)."}, {"q": "How do patients die?", "a": "Cachexia, starvation, bronchopneumonia, asphyxia and hemorrhage (TOM p543-544)."}, {"q": "Why is endogenous pigment rarely seen on the dorsum?", "a": "The epithelium is thick (TOM p545)."}],
+})
+
+
+# ---------------------------------------------------------------- TOM Chapter 20 (diseases of lip)
+
+_SKN = "#c9a58c"
+
+
+def _lip20(cx, cy, s=1.0, over="", skin=True):
+    """Closed lips on a patch of skin, about 150 units wide at s=1."""
+    b = f'<rect x="{cx - 86 * s:.0f}" y="{cy - 60 * s:.0f}" width="{172 * s:.0f}" height="{120 * s:.0f}" rx="12" fill="{_SKN}"/>' if skin else ""
+    return b + _lips17(cx, cy, s=s) + over
+
+
+def _nose20(cx, cy, s=1.0, cleft="", over=""):
+    """Upper lip with nostrils. cleft: list drawn by the caller."""
+    r = f'<rect x="{cx - 86 * s:.0f}" y="{cy - 62 * s:.0f}" width="{172 * s:.0f}" height="{124 * s:.0f}" rx="12" fill="{_SKN}"/>'
+    r += _path(f"M{cx - 34 * s:.0f} {cy - 62 * s:.0f} Q{cx - 44 * s:.0f} {cy - 24 * s:.0f} {cx - 20 * s:.0f} {cy - 24 * s:.0f} Q{cx:.0f} {cy - 14 * s:.0f} {cx + 20 * s:.0f} {cy - 24 * s:.0f} Q{cx + 44 * s:.0f} {cy - 24 * s:.0f} {cx + 34 * s:.0f} {cy - 62 * s:.0f}", "#7c5a45", 1.5, "#d9b8a0")
+    r += "".join(_oval(round(cx + k * 17 * s), round(cy - 29 * s), 8 * s, 5 * s, "#3b1f12", "none", 0) for k in (-1, 1))
+    return r + _lips17(cx, round(cy + 30 * s), s=0.9 * s) + cleft + over
+
+
+def _pal20(cx, cy, soft="", over=""):
+    """Palate from below: teeth arch in front (top), soft palate behind."""
+    r = _path(f"M{cx - 52} {cy + 34} Q{cx - 56} {cy - 58} {cx} {cy - 60} Q{cx + 56} {cy - 58} {cx + 52} {cy + 34} Z", "#881337", 1.5, "#fda4af")
+    r += _path(f"M{cx - 44} {cy + 30} Q{cx - 46} {cy - 44} {cx} {cy - 47} Q{cx + 46} {cy - 44} {cx + 44} {cy + 30}", "#fecdd3", 1.5)
+    r += _path(f"M{cx - 52} {cy + 30} Q{cx - 30} {cy + 46} {cx - 8} {cy + 44} Q{cx} {cy + 66} {cx + 8} {cy + 44} Q{cx + 30} {cy + 46} {cx + 52} {cy + 30} Z", "#881337", 1.2, "#e11d48")
+    return r + _path(f"M{cx - 50} {cy + 12} H{cx + 50}", "#9f1239", 1, "none", "4,3") + over + _oval(cx, cy - 34, 3, 3, "#fde047", "#713f12", 1)
+
+
+def _svg_m20_anatomy():
+    p = _open14(440, "LIP: DEVELOPMENT, LANDMARKS AND DRAINAGE (TOM p547-548)")
+    p.append(_panel(24, 50, 300, 370, "FACIAL PROCESSES, 6TH WEEK"))
+    p.append(_oval(174, 190, 104, 112, _SKN, "#7c5a45", 1.5) + _oval(150, 172, 17, 28, "#fbbf24", "#92400e", 1.2) + _oval(198, 172, 17, 28, "#fbbf24", "#92400e", 1.2) + _oval(120, 160, 13, 22, "#a7f3d0", "#065f46", 1.2) + _oval(228, 160, 13, 22, "#a7f3d0", "#065f46", 1.2))
+    p.append(_oval(106, 214, 32, 22, "#7dd3fc", "#0c4a6e", 1.2) + _oval(242, 214, 32, 22, "#7dd3fc", "#0c4a6e", 1.2) + _path("M112 246 Q174 222 236 246 Q174 262 112 246 Z", "#4c0519", 1.5, "#4c0519") + _oval(174, 278, 48, 15, "#c4b5fd", "#4c1d95", 1.2))
+    p.append(_t(174, 176, "medial nasal", _INK, 9.5) + _t(106, 218, "maxillary", _INK, 9.5) + _t(242, 218, "maxillary", _INK, 9.5) + _t(174, 282, "mandibular", _INK, 9.5) + _t(174, 138, "lateral nasal: green", _INK, 9.5))
+    p.append(_wrap(174, 334, [("Upper lip: one-third medial nasal, two-thirds maxillary", _YEL), "Merged medial nasal processes: intermaxillary segment, later the philtrum"], 44, 10.5, 16))
+    p.append(_panel(334, 50, 542, 370, "LANDMARKS AND LYMPH NODES"))
+    p.append(f'<rect x="440" y="84" width="330" height="216" rx="16" fill="{_SKN}"/>' + _path("M562 84 Q550 118 580 122 Q605 134 630 122 Q660 118 648 84", "#7c5a45", 1.5, "#d9b8a0") + _path("M596 128 L590 152 M614 128 L620 152", "#7c5a45", 2))
+    p.append(_lips17(605, 190, s=1.35) + _path("M556 262 Q605 246 654 262", "#7c5a45", 2.5) + _path("M540 112 Q500 150 490 186 M670 112 Q710 150 720 186", "#7c5a45", 2.5))
+    p.append(_line(790, 108, 612, 142) + _t(824, 111, "philtrum", _WHT, 10))
+    p.append(_line(506, 190, 432, 190) + _t(390, 186, "commissure", _WHT, 10) + _line(496, 160, 432, 136) + _t(388, 132, "nasolabial groove", _WHT, 10) + _line(560, 262, 432, 262) + _t(388, 260, "labiomental", _WHT, 10) + _t(388, 273, "groove", _WHT, 10) + _line(690, 206, 782, 176) + _t(826, 174, "vermilion zone", _WHT, 10))
+    p.append(_arr(605, 236, 605, 322) + _t(605, 340, "Center of lower lip: submental node", _YEL, 11) + _arr(676, 226, 786, 262, "#7dd3fc") + _t(822, 262, "Rest:", "#7dd3fc", 10.5) + _t(822, 276, "submandibular", "#7dd3fc", 10.5))
+    p.append(_wrap(605, 366, [("Orbicularis oris inside; no hair or sweat glands in the vermilion; Fordyce's spots at its border", _WHT), ("Groups: developmental, cheilitis (nine types), carcinoma, miscellaneous", _GRN)], 90, 10.5, 16) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m20_pits():
+    pit = lambda x, y: _oval(x, y, 5, 4, "#3b0a18", "#fecdd3", 1.5)
+
+    def con(cx, cy):
+        return _lip20(cx, cy, over=pit(cx - 14, cy + 22) + pit(cx + 14, cy + 22) + _path(f"M{cx + 14} {cy + 27} q4 8 0 13 q-5 -5 0 -13", "#7dd3fc", 1, "#bae6fd"))
+
+    def com(cx, cy):
+        return _lip20(cx, cy, over=pit(cx - 66, cy) + pit(cx + 66, cy))
+
+    def dou(cx, cy):
+        o = _path(f"M{cx - 52} {cy + 2} Q{cx - 28} {cy + 20} {cx} {cy + 6} Q{cx + 28} {cy + 20} {cx + 52} {cy + 2} Q{cx + 24} {cy - 8} {cx} {cy - 4} Q{cx - 24} {cy - 8} {cx - 52} {cy + 2} Z", "#881337", 1.5, "#fda4af")
+        return f'<rect x="{cx - 86}" y="{cy - 60}" width="172" height="120" rx="12" fill="{_SKN}"/>' + _path(f"M{cx - 70} {cy} Q{cx - 34} {cy - 38} {cx - 10} {cy - 30} Q{cx} {cy - 24} {cx + 10} {cy - 30} Q{cx + 34} {cy - 38} {cx + 70} {cy} Q{cx} {cy + 2} {cx - 70} {cy} Z", "#881337", 1.5, "#e58aa5") + _path(f"M{cx - 62} {cy + 6} Q{cx} {cy + 30} {cx + 62} {cy + 6} Q{cx + 36} {cy + 52} {cx} {cy + 52} Q{cx - 36} {cy + 52} {cx - 62} {cy + 6} Z", "#881337", 1.5, "#e58aa5") + o
+    return _m12("LIP PITS AND DOUBLE LIP (TOM p548-549)",
+                [("CONGENITAL LIP PITS", con, ["Beside the midline of the lower lip; mucus on pressure; females"]), ("COMMISSURAL PITS", com, ["At the corners; males; right side if single"]), ("DOUBLE LIP", dou, ["Extra inner fold: cupid bow when the lip is tensed"])],
+                [("3-4 mm wide, 2 cm deep", "#f472b6"), ("Dimple to 4 mm tract", "#38bdf8"), ("Autosomal dominant pits", "#a78bfa"), ("Treatment: excision", "#10b981")],
+                [("Van der Woude: lip pits, cleft lip, cleft palate. Popliteal pterygium: webbing, clefts, syngnathia", _YEL), ("Ascher: double lip, blepharochalasis, non-toxic thyroid enlargement", _WHT)])
+
+
+def _svg_m20_cleft_dev():
+    def fac(cx, cy):
+        r = _oval(cx, cy, 76, 62, _SKN, "#7c5a45", 1.2) + _oval(cx - 13, cy - 14, 11, 18, "#fbbf24", "#92400e", 1) + _oval(cx + 13, cy - 14, 11, 18, "#fbbf24", "#92400e", 1) + _oval(cx - 44, cy + 8, 23, 15, "#7dd3fc", "#0c4a6e", 1) + _oval(cx + 44, cy + 8, 23, 15, "#7dd3fc", "#0c4a6e", 1) + _oval(cx, cy + 44, 36, 11, "#c4b5fd", "#4c1d95", 1)
+        r += _path(f"M{cx - 26} {cy - 16} L{cx - 18} {cy + 18} M{cx + 26} {cy - 16} L{cx + 18} {cy + 18}", "#dc2626", 3.5, "none", "5,3") + _path(f"M{cx} {cy - 34} V{cy + 6}", "#7c3aed", 3, "none", "4,3")
+        return r
+
+    def pal(cx, cy):
+        o = _path(f"M{cx} {cy - 34} L{cx - 22} {cy - 58} M{cx} {cy - 34} L{cx + 22} {cy - 58}", "#fbbf24", 3, "none", "5,3") + _path(f"M{cx} {cy - 30} V{cy + 58}", "#38bdf8", 3, "none", "5,3")
+        return _pal20(cx, cy, over=o) + _t(cx - 26, cy - 20, "shelf", _INK, 9) + _t(cx + 26, cy - 20, "shelf", _INK, 9)
+
+    def why(cx, cy):
+        it = [("Heredity, polygenic", "#f472b6"), ("Riboflavin deficiency", "#fbbf24"), ("Large tongue in the way", "#fb923c"), ("Ischemia, infection", "#ef4444"), ("Steroid, alcohol, toxins", "#a78bfa")]
+        return "".join(_box(cx - 104, cy - 62 + i * 26, 208, 22, a, c, 10) for i, (a, c) in enumerate(it))
+    return _m12("HOW CLEFTS FORM (TOM p549-550)",
+                [("LIP: FAILED FUSION LINES", fac, ["Red: maxillary with medial nasal (common). Violet: median cleft"]), ("PALATE FROM BELOW", pal, ["Yellow dot: incisive foramen. Yellow lines: primary palate. Blue: secondary palate"]), ("ETIOLOGY", why, ["Tissue is deficient, not merely displaced"])],
+                [("Yellow: medial nasal", "#fbbf24"), ("Blue: maxillary", "#7dd3fc"), ("Violet: mandibular", "#c4b5fd"), ("Lower lip cleft: 5 weeks", "#94a3b8")],
+                [("Secondary palate closes one week later in females: isolated cleft palate is commoner in them", _YEL)])
+
+
+def _svg_m20_cleft_class():
+    p = _open14(500, "VEAU'S CLASSIFICATION OF CLEFT LIP AND CLEFT PALATE (TOM p550)")
+    G = "#101a33"
+    lips = [("LIP I", "Vermilion notch", lambda x, y: _path(f"M{x + 18} {y + 4} L{x + 25} {y + 18} L{x + 11} {y + 18} Z", "#7f1d1d", 1, G)),
+            ("LIP II", "Into the lip, not the nose", lambda x, y: _path(f"M{x + 17} {y - 10} L{x + 27} {y + 24} L{x + 9} {y + 24} Z", "#7f1d1d", 1.2, G)),
+            ("LIP III", "Into the floor of the nose", lambda x, y: _path(f"M{x + 13} {y - 26} L{x + 21} {y - 26} L{x + 29} {y + 26} L{x + 7} {y + 26} Z", "#7f1d1d", 1.2, G)),
+            ("LIP IV", "Any bilateral cleft", lambda x, y: "".join(_path(f"M{x + k * 13} {y - 26} L{x + k * 21} {y - 26} L{x + k * 29} {y + 26} L{x + k * 9} {y + 26} Z", "#7f1d1d", 1.2, G) for k in (-1, 1)))]
+    pals = [("PALATE I", "Soft palate only", lambda x, y: _path(f"M{x} {y + 34} L{x + 10} {y + 66} L{x - 10} {y + 66} Z", "#7f1d1d", 1, G)),
+            ("PALATE II", "Soft and hard, not alveolus", lambda x, y: _path(f"M{x} {y - 28} L{x + 11} {y + 66} L{x - 11} {y + 66} Z", "#7f1d1d", 1, G)),
+            ("PALATE III", "And alveolus of one side", lambda x, y: _path(f"M{x + 18} {y - 62} L{x + 28} {y - 60} L{x + 6} {y - 26} L{x + 11} {y + 66} L{x - 11} {y + 66} L{x - 4} {y - 30} Z", "#7f1d1d", 1, G)),
+            ("PALATE IV", "And alveolus on both sides", lambda x, y: _path(f"M{x + 18} {y - 62} L{x + 28} {y - 60} L{x + 6} {y - 26} L{x + 11} {y + 66} L{x - 11} {y + 66} L{x - 6} {y - 26} L{x - 28} {y - 60} L{x - 18} {y - 62} L{x} {y - 38} Z", "#7f1d1d", 1, G))]
+    for r, row in enumerate((lips, pals)):
+        for i, (h, c, f) in enumerate(row):
+            x, y = 24 + i * 216, 50 + r * 200
+            p.append(_panel(x, y, 204, 190, h) + (_nose20(x + 102, y + 92, 0.92) if r == 0 else _pal20(x + 102, y + 96)) + f(x + 102, y + (92 if r == 0 else 96)) + _t(x + 102, y + 180, c, _WHT, 10))
+    p.append(_t(450, 466, "Left side in 70 percent; males; isolated cleft palate in females. Letters B, F, M, P, V are defective", _YEL, 11))
+    p.append(_t(450, 486, "Pierre Robin syndrome: micrognathia, cleft palate, glossoptosis (TOM p552)", _GRN, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m20_cleft_mgmt():
+    return _flow16("CLEFT LIP AND PALATE: TREATMENT TIME LINE (TOM p553)",
+                   [("FEEDING PLATE", "First weeks: acts as an obturator, stops nasal reflux", "#38bdf8"), ("CHEILOPLASTY", "Rule of tens: 10 weeks, 10 pounds, 10 g Hb. Obturator impression at the same time", "#f472b6"), ("OBTURATOR", "3rd to 9th month: cross-arch stability, prevents collapse of the arch", "#fbbf24"),
+                    ("PALATOPLASTY", "About 1 year: one stage, or soft palate first and hard palate later", "#ef4444"), ("BONE GRAFT AND ORTHODONTICS", "Close the bony cleft; correct the malocclusion", "#10b981"), ("CLEFT RHINOPLASTY", "Improves nasal function and distortion", "#a78bfa")],
+                   [("Speech therapy and psychotherapy run alongside", _GRN), ("Film: missing maxillary lateral incisor, supernumerary teeth, extent of the bony defect (TOM p552)", _YEL)])
+
+
+def _svg_m20_glandular():
+    def lip(cx, cy):
+        r = f'<rect x="{cx - 86}" y="{cy - 60}" width="172" height="120" rx="12" fill="{_SKN}"/>' + _path(f"M{cx - 62} {cy - 26} Q{cx} {cy - 58} {cx + 62} {cy - 26} Q{cx} {cy - 14} {cx - 62} {cy - 26} Z", "#881337", 1.5, "#e58aa5")
+        r += _path(f"M{cx - 70} {cy - 18} Q{cx} {cy - 4} {cx + 70} {cy - 18} Q{cx + 70} {cy + 48} {cx} {cy + 50} Q{cx - 70} {cy + 48} {cx - 70} {cy - 18} Z", "#881337", 1.5, "#fb7185")
+        pts = [(-44, 4), (-22, 10), (0, 12), (22, 10), (44, 4), (-34, 24), (-11, 29), (12, 29), (34, 24)]
+        return r + "".join(_oval(cx + a, cy + b, 3.6, 3, "#991b1b", "#fecaca", 1) for a, b in pts) + "".join(_path(f"M{cx + a} {cy + b + 3} q4 7 0 11 q-4 -4 0 -11", "#7dd3fc", 0.8, "#e0f2fe") for a, b in pts[5:])
+
+    def sec(kind):
+        def f(cx, cy):
+            r = f'<rect x="{cx - 78}" y="{cy - 40}" width="156" height="96" fill="#5b3a4a"/><rect x="{cx - 78}" y="{cy - 48}" width="156" height="11" fill="#fda4af"/>'
+            w = 9 if kind == 1 else 5
+            r += "".join(_oval(cx + x, cy + 16, 15, 11, "#a78bfa", "#4c1d95", 1) + _path(f"M{cx + x} {cy + 6} V{cy - 48}", "#e0f2fe", w) for x in (-44, 0, 44))
+            if kind == 2:
+                r += _path(f"M{cx - 70} {cy - 48} L{cx - 50} {cy - 62} L{cx - 30} {cy - 50} L{cx - 6} {cy - 62} L{cx + 16} {cy - 50} L{cx + 40} {cy - 62} L{cx + 66} {cy - 48} Z", "#92400e", 1, "#ca8a04") + _glow(cx, cy - 34, 60, 9, "#ef4444", 0.6)
+            if kind == 3:
+                r += _oval(cx + 4, cy + 24, 34, 22, _PUS, "#dc2626", 2) + _path(f"M{cx + 22} {cy + 6} Q{cx + 40} {cy - 20} {cx + 26} {cy - 48}", _PUS, 6)
+            return r
+        return f
+    return _m12("GLANDULAR CHEILITIS (TOM p553-554)",
+                [("EVERTED LOWER LIP", lip, ["Red dilated duct openings; mucus on pressure"]), ("SIMPLE", sec(1), ["Dilated canals, pinhead lesions"]), ("SUPERFICIAL", sec(2), ["Baelz's disease: crust and shallow ulcer"]), ("DEEP", sec(3), ["Myxadenitis labialis: abscess, fistula, scar"])],
+                [("Sun, tobacco, dust", "#f59e0b"), ("Familial", "#a78bfa"), ("Volkmann's: severe form", "#ef4444"), ("Carcinoma: 18 to 35 percent", "#dc2626")],
+                [("Vermilionectomy (lip shave); elliptical excision if the lip is grossly enlarged", _GRN)])
+
+
+def _svg_m20_granulomatous():
+    def pro(cx, cy):
+        return _prof(cx + 8, cy, 0.95) + _path(f"M{cx - 38} {cy + 20} Q{cx - 72} {cy + 16} {cx - 64} {cy + 34} Q{cx - 58} {cy + 44} {cx - 36} {cy + 40} Z", "#881337", 1.5, "#fb7185")
+
+    def tri(cx, cy):
+        f = _path(f"M{cx - 24} {cy - 26} V{cy + 20} M{cx - 24} {cy - 12} l-12 -5 M{cx - 24} {cy - 12} l12 -5 M{cx - 24} {cy + 4} l-12 -5 M{cx - 24} {cy + 4} l12 -5", "#4c0519", 2)
+        return _tng(cx - 24, cy - 6, 0.62, v=False, mid=False, over=f) + _face(cx + 54, cy, 0.7) + _path(f"M{cx + 44} {cy + 23} Q{cx + 60} {cy + 18} {cx + 70} {cy + 32}", "#1e293b", 3) + _t(cx - 24, cy + 54, "fissured tongue", _WHT, 9.5) + _t(cx + 56, cy + 60, "facial palsy", _WHT, 9.5)
+
+    def inj(cx, cy):
+        return _lip20(cx, cy + 6, 0.9, over=_path(f"M{cx + 78} {cy - 58} L{cx + 24} {cy + 18}", "#e2e8f0", 2) + _path(f"M{cx + 82} {cy - 62} L{cx + 50} {cy - 18}", "#7dd3fc", 9))
+    return _m12("GRANULOMATOUS CHEILITIS, OROFACIAL GRANULOMATOSIS (TOM p554)",
+                [("DIFFUSE LIP SWELLING", pro, ["Soft, no pitting; later like hard rubber"]), ("MELKERSSON-ROSENTHAL", tri, ["Swollen lip with fissured tongue and facial paralysis"]), ("TREATMENT", inj, ["0.1 percent triamcinolone acetonide, weekly for 7 to 10 weeks"])],
+                [("Gland openings: cheilitis glandularis", "#f472b6"), ("Antihistaminic works: angioedema", "#38bdf8"), ("Bowel symptoms: Crohn's", "#f59e0b"), ("Fatigue: sarcoidosis", "#a78bfa")],
+                [("Miescher, 1945; females; dental infection, allergy, tuberculosis, chronic granulomatous disease", _YEL)])
+
+
+def _svg_m20_angular():
+    def les(cx, cy):
+        o = "".join(_path(f"M{cx + k * 56} {cy} L{cx + k * 84} {cy - 18} L{cx + k * 84} {cy + 20} Z", "none", 0, "#dc2626") + _path(f"M{cx + k * 60} {cy} L{cx + k * 80} {cy - 6} M{cx + k * 60} {cy + 2} L{cx + k * 80} {cy + 10}", "#450a0a", 2.2) for k in (-1, 1))
+        return _lip20(cx, cy, over=o)
+
+    def ver(cx, cy):
+        r = _prof(cx - 40, cy, 0.72) + _prof(cx + 52, cy, 0.72)
+        r += _path(f"M{cx + 20} {cy + 16} Q{cx + 30} {cy + 20} {cx + 26} {cy + 30}", "#dc2626", 4)
+        return r + _t(cx - 40, cy + 62, "normal height", _GRN, 9.5) + _t(cx + 52, cy + 62, "overclosed: fold", _RED, 9.5)
+
+    def rx(cx, cy):
+        it = [("Correct the denture height", "#38bdf8"), ("Vitamin B and iron", "#f59e0b"), ("Staphylococci: fusidic acid", "#10b981"), ("Candida: miconazole", "#a78bfa"), ("Gentian violet", "#7c3aed")]
+        return "".join(_box(cx - 104, cy - 62 + i * 26, 208, 22, a, c, 10) for i, (a, c) in enumerate(it))
+    return _m12("ANGULAR CHEILITIS, PERLECHE (TOM p554-555)",
+                [("TRIANGULAR ERYTHEMA", les, ["Both angles; fissures (rhagades) radiate outward"]), ("MECHANICAL CAUSE", ver, ["Saliva collects in the fold; skin macerates and is infected"]), ("TREATMENT", rx, ["Swab first; fusidic acid at least four times a day"])],
+                [("Candida albicans", "#a78bfa"), ("Staphylococci, streptococci", "#ef4444"), ("Riboflavin, folate, iron", "#f59e0b"), ("Atopic dermatitis", "#38bdf8")],
+                [("Dryness and burning; fissures do not tend to bleed; tendency to spontaneous remission", _YEL)])
+
+
+def _svg_m20_contact():
+    it = [("LIPSTICK", "Lanolin, castor oil, azo dyes, eosin, perfume, sunscreen", "#f472b6"), ("LIP SALVES", "Lanolin, phenyl salicylates, antibiotics", "#fb923c"), ("MOUTHWASH, DENTIFRICE", "Peppermint, cinnamon, clove, spearmint, propolis", "#22d3ee"),
+          ("DENTAL MATERIALS", "Mercury, eugenol, epimine", "#94a3b8"), ("FOODS", "Orange, mango, artichoke", "#facc15"), ("OBJECTS", "Metal hair clip, metal pencil, cobalt blue paint", "#60a5fa")]
+    p = _open14(440, "CONTACT CHEILITIS: WHAT TOUCHES THE LIP (TOM p555-556)")
+    p.append(_lip20(450, 190, 1.05, over=_glow(450, 196, 84, 34, "#dc2626", 0.35) + _dots([(420, 206), (446, 214), (476, 208), (430, 176), (470, 176)], 4, "#fef3c7")) + _t(450, 276, "edema, scaling, vesicles", _WHT, 10.5))
+    for i, (h, c, col) in enumerate(it):
+        x, y = (24 if i % 2 == 0 else 606), 54 + (i // 2) * 86
+        p.append(f'<rect x="{x}" y="{y}" width="270" height="74" rx="8" fill="{_PANEL}" stroke="{col}" stroke-width="1.5"/>' + _t(x + 135, y + 22, h, col, 12, weight="700") + _wrap(x + 135, y + 42, [c], 44, 10.5, 15))
+        p.append(_arr(298, y + 37, 352, 150 + 34 * (i // 2), col) if i % 2 == 0 else _arr(602, y + 37, 548, 150 + 34 * (i // 2), col))
+    _strip(p, 322, [("Patch test if allergy is suspected", "#38bdf8"), ("Trace and avoid the substance", "#10b981"), ("1 percent triamcinolone acetonide", "#a78bfa")])
+    p.append(_t(450, 384, "Eczematous cheilitis: atopic eczema; emollient and topical steroid", _YEL, 11) + _t(450, 408, "Drug-induced: retinoids dry and crack the lips; hemorrhagic crusts mean Stevens-Johnson syndrome (TOM p557)", _RED, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m20_actinic():
+    p = _open14(440, "ACTINIC CHEILITIS (TOM p556-557)")
+    p.append(_panel(24, 50, 420, 300, "LOWER LIP: NORMAL HALF AND SUN-DAMAGED HALF"))
+    p.append(f'<rect x="50" y="86" width="368" height="180" rx="14" fill="{_SKN}"/>' + _path("M70 130 Q234 96 398 130 Q360 226 234 226 Q108 226 70 130 Z", "none", 0, "#e58aa5") + _path("M70 130 Q108 226 234 226", "#881337", 4) + _path("M70 130 Q234 96 398 130", "#881337", 2))
+    p.append(_glow(330, 196, 76, 40, "#d6b3a0", 0.75) + "".join(_path(f"M{x} {y} l10 -5 l9 6 l-8 6 Z", "#a8a29e", 1, "#f5f5f4") for x, y in ((262, 150), (290, 170), (322, 148), (350, 166), (270, 192), (306, 204))) + _path("M284 136 L280 178 M340 140 L338 170", "#7f1d1d", 2.4) + _oval(326, 186, 14, 9, "#991b1b", "#fecaca", 2) + _oval(366, 146, 13, 7, "#f8fafc", "#94a3b8", 1))
+    p.append(_line(234, 86, 234, 266, "#0b1329", True) + _t(140, 250, "sharp vermilion line", _INK, 10.5) + _t(330, 250, "blurred line", _INK, 10.5))
+    p.append(_wrap(234, 288, ["Scales that bleed in tiny points, vertical fissures, grayish white plaque, erosion", ("Alarm: ulcer, induration, blotchy red and white, atrophy, persistent crust", _RED)], 70, 10.5, 16))
+    p.append(_panel(454, 50, 422, 300, "TREATMENT"))
+    it = [("5 percent fluorouracil", "Three times daily, 10 days; heals in 3 weeks", "#10b981"), ("CO2 snow or liquid nitrogen", "Superficial lesions, on a swab stick", "#38bdf8"), ("CO2 laser", "No paresthesia or significant scar", "#a78bfa"), ("Vermilionectomy", "Mucosa advanced to skin; paresthesia, itching, scar tension", "#f59e0b"), ("Sunscreen salve", "Para-aminobenzoic acid prevents recurrence", "#f472b6")]
+    for i, (h, c, col) in enumerate(it):
+        y = 84 + i * 52
+        p.append(f'<rect x="470" y="{y}" width="390" height="44" rx="7" fill="#0b1329" stroke="{col}" stroke-width="1.5"/>' + _t(665, y + 18, h, col, 11.5, weight="700") + _t(665, y + 34, c, _WHT, 10))
+    _strip(p, 362, [("Farmer's lip, sailor's lip", "#f59e0b"), ("Lower lip, fair skin", "#38bdf8"), ("Lipstick and melanin protect", "#10b981"), ("Premalignant", "#ef4444")])
+    p.append('</svg>')
+    return "".join(p)
+
+
+def _svg_m20_exfoliative():
+    def exf(cx, cy):
+        o = _glow(cx, cy + 6, 82, 50, "#ef4444", 0.28) + "".join(_path(f"M{cx + x} {cy + y} l8 -4 l8 5 l-7 5 Z", "#a8a29e", 1, "#fafaf9") for x, y in ((-10, 22), (-34, 20), (14, 20), (-20, 34), (6, 34), (-52, 12), (36, 12), (-22, -18), (12, -18)))
+        return _lip20(cx, cy, over=o + _arr(cx - 14, cy + 50, cx - 52, cy + 38, "#ffffff") + _arr(cx + 14, cy + 50, cx + 52, cy + 38, "#ffffff"))
+
+    def pla(cx, cy):
+        return _lip20(cx, cy, over=_oval(cx + 10, cy + 24, 28, 12, "#b91c1c", "#fecaca", 1))
+
+    def cel(cx, cy):
+        r = f'<rect x="{cx - 100}" y="{cy - 56}" width="200" height="112" fill="#fbcfe8"/><rect x="{cx - 100}" y="{cy - 56}" width="200" height="24" fill="#f472b6"/>'
+        for j, y in enumerate(range(-20, 52, 18)):
+            for x in range(-84 + (j % 2) * 12, 92, 25):
+                r += _oval(cx + x, cy + y, 9, 6.5, "#a5b4fc", "#4338ca", 1) + _oval(cx + x - 4, cy + y, 3.6, 3.6, "#1e1b4b", "none", 0)
+        return r
+    return _m12("EXFOLIATIVE AND PLASMA CELL CHEILITIS (TOM p557)",
+                [("EXFOLIATIVE", exf, ["Starts in the middle of the lower lip and spreads; red perioral skin"]), ("PLASMA CELL", pla, ["Circumscribed red patch, elderly"]), ("PLASMA CELL HISTOLOGY", cel, ["Dense plasma cells with eccentric nuclei (nuclear detail is extra)"])],
+                [("Young girls", "#f472b6"), ("Lip sucking, stress", "#f59e0b"), ("Histology is essential", "#38bdf8"), ("Idiopathic, benign", "#a78bfa")],
+                [("Exfoliative: reassurance, psychotherapy, hydrocortisone with iodoquinol", _GRN), ("Plasma cell: powerful topical steroid or intradermal triamcinolone", _GRN)])
+
+
+def _svg_m20_carcinoma():
+    def cra(cx, cy):
+        return _lip20(cx, cy, over=_oval(cx + 28, cy + 20, 21, 14, "#b91c1c", "#fecdd3", 5) + _path(f"M{cx} {cy - 58} V{cy + 58}", "#0b1329", 1, "none", "4,4"))
+
+    def pap(cx, cy):
+        return _muc(cx, cy + 4, 160, 50) + _blob(cx, cy - 16, 28, "#7f1d1d", "#fca5a5", 1.5) + _path(f"M{cx - 20} {cy + 10} Q{cx} {cy + 24} {cx + 20} {cy + 10}", "#7f1d1d", 1, "#fca5a5")
+
+    def ulc(cx, cy):
+        return _muc(cx, cy - 20, 160, 74) + _path(f"M{cx - 34} {cy - 22} Q{cx - 26} {cy - 34} {cx - 18} {cy - 18} Q{cx} {cy + 6} {cx + 18} {cy - 18} Q{cx + 26} {cy - 34} {cx + 34} {cy - 22} L{cx + 24} {cy + 30} L{cx + 8} {cy + 18} L{cx} {cy + 46} L{cx - 12} {cy + 20} L{cx - 26} {cy + 32} Z", "#7f1d1d", 1.2, "#fca5a5")
+
+    def nod(cx, cy):
+        r = _face(cx, cy - 12, 0.85) + _oval(cx + 6, cy + 18, 5, 4, "#dc2626", "#fecdd3", 1)
+        r += "".join(_oval(cx + x, cy + y, 5, 5, c, "#0b1329", 1) for x, y, c in ((0, 46, "#fbbf24"), (28, 38, "#fbbf24"), (44, 50, "#fb923c")))
+        return r + _path(f"M{cx + 8} {cy + 22} L{cx + 1} {cy + 42} M{cx + 10} {cy + 20} L{cx + 25} {cy + 35} M{cx + 32} {cy + 40} L{cx + 41} {cy + 47}", "#fde047", 1.6)
+    return _m12("CARCINOMA OF THE LIP (TOM p558-559)",
+                [("USUAL SITE", cra, ["Lower lip, to one side of the midline; rolled border"]), ("PAPILLARY", pap, ["Slow; deep invasion late"]), ("ULCERATIVE", ulc, ["Invades early"]), ("NODES", nod, ["Submental and submaxillary, then deep cervical; same side"])],
+                [("6th and 7th decades", "#38bdf8"), ("Males, fair skin, sun", "#f59e0b"), ("Preceded by actinic cheilitis", "#f472b6"), ("Well differentiated", "#10b981")],
+                [("Upper lip carcinoma metastasizes earlier and more often", _RED), ("Early lesion: remove the entire lip mucosal field", _GRN)])
+
+
+def _svg_m20_misc():
+    def cha(cx, cy):
+        return _lip20(cx, cy, over="".join(_path(f"M{cx + x} {cy + 8} l3 10 l-4 9 l3 10", "#7f1d1d", 2.4) for x in (-32, -8, 18, 38)) + "".join(_path(f"M{cx + x} {cy + 16} l7 -3 l6 5 Z", "#a8a29e", 1, "#fafaf9") for x in (-24, 6, 26)))
+
+    def ela(cx, cy):
+        return f'<rect x="{cx - 86}" y="{cy - 58}" width="172" height="116" rx="12" fill="#b08968"/>' + "".join(_path(f"M{cx - 86} {cy - 28 + 28 * i} L{cx + 86} {cy - 54 + 28 * i} M{cx - 86} {cy - 54 + 28 * i} L{cx + 86} {cy - 28 + 28 * i}", "#6b4226", 1.8) for i in range(4))
+
+    def nar(cx, cy):
+        r = _muc(cx, cy - 40, 172, 96)
+        return r + _path(f"M{cx - 86} {cy + 40} H{cx - 20}", "#dc2626", 14) + _path(f"M{cx - 20} {cy + 40} L{cx + 14} {cy + 18} M{cx - 20} {cy + 40} L{cx + 20} {cy + 44}", "#dc2626", 7) + _path(f"M{cx + 14} {cy + 18} L{cx + 36} {cy - 14} M{cx + 14} {cy + 18} L{cx + 54} {cy + 12} M{cx + 20} {cy + 44} L{cx + 66} {cy + 36}", "#dc2626", 3)
+
+    def per(cx, cy):
+        r = _muc(cx, cy - 40, 172, 96) + _path(f"M{cx - 86} {cy + 42} Q{cx - 50} {cy + 40} {cx - 40} {cy + 6} Q{cx - 34} {cy - 14} {cx} {cy - 14} H{cx + 86}", "#dc2626", 14)
+        return r + _path(f"M{cx - 16} {cy - 42} Q{cx + 4} {cy - 18} {cx + 24} {cy - 42} Z", "#7f1d1d", 1.5, "#fde68a") + _arr(cx - 16, cy + 14, cx - 46, cy + 14, "#ffffff") + _arr(cx + 22, cy + 14, cx + 52, cy + 14, "#ffffff")
+    return _m12("CHAPPING, ACTINIC ELASTOSIS, CALIBER PERSISTENT ARTERY (TOM p559-560)",
+                [("CHAPPED LIP", cha, ["Cold or hot dry wind; petroleum jelly"]), ("CUTIS RHOMBOIDALIS", ela, ["Rhomboidal furrows of actinic elastosis"]), ("NORMAL ARTERY", nar, ["Branches and narrows toward the surface"]), ("CALIBER PERSISTENT", per, ["Stays wide under the surface; ulcer; lateral pulsation"])],
+                [("Do not lick or pick", "#f59e0b"), ("UV: collagen degenerates", "#a78bfa"), ("Dubreuilh's: plaque", "#38bdf8"), ("Mimics carcinoma", "#ef4444")],
+                [("Caliber persistent artery needs no treatment; biopsy only to avoid misdiagnosis", _GRN)])
+
+
+REGISTRY.update({
+    "om_m20_lip_anatomy": _svg_m20_anatomy,
+    "om_m20_lip_pits_double_lip": _svg_m20_pits,
+    "om_m20_cleft_development": _svg_m20_cleft_dev,
+    "om_m20_cleft_classification": _svg_m20_cleft_class,
+    "om_m20_cleft_management": _svg_m20_cleft_mgmt,
+    "om_m20_glandular_cheilitis": _svg_m20_glandular,
+    "om_m20_granulomatous_cheilitis": _svg_m20_granulomatous,
+    "om_m20_angular_cheilitis": _svg_m20_angular,
+    "om_m20_contact_cheilitis": _svg_m20_contact,
+    "om_m20_actinic_cheilitis": _svg_m20_actinic,
+    "om_m20_exfoliative_plasma": _svg_m20_exfoliative,
+    "om_m20_carcinoma_lip": _svg_m20_carcinoma,
+    "om_m20_chapping_artery": _svg_m20_misc,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m20_lip_anatomy": {"title": "Three-piece Curtain", "analogy": "A short middle curtain (medial nasal) and two wide side curtains (maxillary) are sewn together. The seams are where clefts open."},
+    "om_m20_lip_pits_double_lip": {"title": "Pockets and Pleats", "analogy": "Pits are tiny pockets the tailor forgot to close. A double lip is an extra pleat that shows when the cloth is stretched."},
+    "om_m20_cleft_development": {"title": "Zip That Stops Halfway", "analogy": "The face closes like zips. If the cloth is short or something is caught in the teeth of the zip, the gap below stays open."},
+    "om_m20_cleft_classification": {"title": "Tear in a Page", "analogy": "Veau asks how far the tear runs: the edge, into the page, right through, or on both sides."},
+    "om_m20_cleft_management": {"title": "Repairing a House", "analogy": "Close the front door first (lip), prop the walls (obturator), then the ceiling (palate), and at last the paint and windows (nose and teeth)."},
+    "om_m20_glandular_cheilitis": {"title": "Leaking Taps", "analogy": "Rows of small taps on the inner lip have widened. Press the pipe and each one drips mucus."},
+    "om_m20_granulomatous_cheilitis": {"title": "Sponge Turning to Rubber", "analogy": "At first the lip is a soft sponge, but it does not dent. After many attacks it is a piece of hard rubber."},
+    "om_m20_angular_cheilitis": {"title": "Wet Fold in a Shoe", "analogy": "Leather cracks where it folds and stays damp, and then mould grows. Fix the fold, or the mould returns."},
+    "om_m20_contact_cheilitis": {"title": "Detective Work", "analogy": "The lip is the scene of the crime. The culprit touched it: go through the handbag, the bathroom shelf and the fruit bowl."},
+    "om_m20_actinic_cheilitis": {"title": "Sun-bleached Fence", "analogy": "Years of sun make the paint flake and the edge fade. Repaint and shade it, or the wood itself will rot."},
+    "om_m20_exfoliative_plasma": {"title": "Picking at Wallpaper", "analogy": "The wall would be fine if the hand stopped picking. Calm the hand and the wall heals."},
+    "om_m20_carcinoma_lip": {"title": "Slow Below, Fast Above", "analogy": "The common thief works slowly on the lower floor. The rare one on the upper floor is gone over the roof before you notice."},
+    "om_m20_chapping_artery": {"title": "Main Pipe Under Thin Plaster", "analogy": "Pipes should get narrower before they reach the wall surface. A main pipe just under the plaster shakes it until it cracks."},
+})
+
+FLASHCARDS.update({
+    "om_m20_lip_anatomy": [{"q": "Which processes merge to form the intermaxillary segment?", "a": "The two medial nasal processes (TOM p547)."}, {"q": "What does the center of the upper lip become?", "a": "The philtrum (TOM p547)."}, {"q": "What is the labiomental groove?", "a": "The groove between the lower lip and chin, convex superiorly (TOM p547)."}, {"q": "Lymph drainage of the central lower lip?", "a": "Submental node (TOM p548)."}, {"q": "How many types of cheilitis are listed?", "a": "Nine (TOM p547)."}],
+    "om_m20_lip_pits_double_lip": [{"q": "Give synonyms of congenital lip pits.", "a": "Paramedian lip pit and congenital fistula (TOM p548)."}, {"q": "Where are they usually seen?", "a": "Vermilion border of the lower lip, beside the midline (TOM p548)."}, {"q": "What is syngnathia?", "a": "Congenital bands connecting the upper and lower jaws (TOM p548)."}, {"q": "What is double lip?", "a": "A fold of excess tissue on the inner mucosal surface of the lip (TOM p549)."}, {"q": "Treatment of double lip?", "a": "Surgical excision (TOM p549)."}],
+    "om_m20_cleft_development": [{"q": "Define cleft lip.", "a": "A birth defect with a unilateral or bilateral opening in the upper lip between mouth and nose (TOM p549)."}, {"q": "Which processes fail to fuse in unilateral cleft lip?", "a": "Maxillary process and medial nasal process (TOM p549)."}, {"q": "What causes median cleft of the upper lip?", "a": "The medial nasal processes fail to merge (TOM p549)."}, {"q": "Why is isolated cleft palate commoner in females?", "a": "Their secondary palate closes one week later (TOM p550)."}, {"q": "Name a mechanical cause.", "a": "Size of the tongue preventing union (TOM p550)."}],
+    "om_m20_cleft_classification": [{"q": "What is Veau class I cleft lip?", "a": "Unilateral notching of the vermilion border not extending into the lip (TOM p550)."}, {"q": "What is Veau class IV cleft lip?", "a": "Any bilateral cleft, complete or incomplete (TOM p550)."}, {"q": "Which side is commoner?", "a": "Left, 70 percent (TOM p550)."}, {"q": "How does a complete cleft lip differ?", "a": "It extends into the nostril, often with the palate (TOM p550)."}, {"q": "Name associated anomalies.", "a": "Congenital heart disease, polydactyly, hydrocephalus, clubfoot, spina bifida (TOM p552)."}],
+    "om_m20_cleft_management": [{"q": "State the rule of tens.", "a": "10 weeks of age, 10 pounds of weight and 10 g of hemoglobin (TOM p553)."}, {"q": "When is the obturator worn?", "a": "Between the 3rd and 9th months (TOM p553)."}, {"q": "Which part is closed first in two stages?", "a": "Soft palate (TOM p553)."}, {"q": "What may be completely separated on the film?", "a": "Premaxilla and maxilla (TOM p552)."}, {"q": "Which therapies continue alongside?", "a": "Speech therapy and psychotherapy (TOM p553)."}],
+    "om_m20_glandular_cheilitis": [{"q": "Define cheilitis.", "a": "Inflammation of the lip (TOM p553)."}, {"q": "Name the three types.", "a": "Simple, superficial suppurative and deep suppurative (TOM p553)."}, {"q": "What is Volkmann's cheilitis?", "a": "A more severe suppurative form with permanent enlargement (TOM p553)."}, {"q": "Is it premalignant?", "a": "Yes, epidermoid carcinoma in 18 to 35 percent (TOM p553)."}, {"q": "What if the lip is grossly enlarged?", "a": "Excision of an elongated ellipse of tissue (TOM p554)."}],
+    "om_m20_granulomatous_cheilitis": [{"q": "Give synonyms of granulomatous cheilitis.", "a": "Orofacial granulomatosis, Miescher's syndrome, cheilitis granulomatosa (TOM p554)."}, {"q": "Name the systemic causes.", "a": "Chronic granulomatous disease, Crohn's disease, sarcoidosis and tuberculosis (TOM p554)."}, {"q": "What does it feel like later?", "a": "Hard rubber (TOM p554)."}, {"q": "How is angioedema separated?", "a": "It subsides with an antihistaminic (TOM p554)."}, {"q": "What is applied before the injection?", "a": "Topical anesthetic gel (TOM p554)."}],
+    "om_m20_angular_cheilitis": [{"q": "Give synonyms of angular cheilitis.", "a": "Perleche, angular cheilosis and cheilocandidiasis (TOM p554)."}, {"q": "Which bacteria may be involved?", "a": "Staphylococci and streptococci (TOM p554)."}, {"q": "Which skin disease is associated?", "a": "Atopic dermatitis of the face (TOM p554)."}, {"q": "Do the fissures bleed?", "a": "They do not tend to bleed (TOM p555)."}, {"q": "Which supplements are given?", "a": "Vitamin B and iron (TOM p555)."}],
+    "om_m20_contact_cheilitis": [{"q": "Define contact cheilitis.", "a": "Inflammatory reaction of the lips to irritants or sensitizers in direct contact (TOM p555)."}, {"q": "What is lanolin for in lipstick?", "a": "Emollient preservative (TOM p555)."}, {"q": "Which dental materials may cause it?", "a": "Mercury, eugenol and epimine containing materials (TOM p555)."}, {"q": "Which topical steroid is named?", "a": "1 percent triamcinolone acetonide (TOM p556)."}, {"q": "Which drugs dry and crack the lips?", "a": "Etretinate and isotretinoin (TOM p557)."}],
+    "om_m20_actinic_cheilitis": [{"q": "Give other names of actinic cheilitis.", "a": "Actinic cheilosis, farmer's lip and sailor's lip (TOM p556)."}, {"q": "Why is the lower lip affected more?", "a": "It receives more solar radiation (TOM p556)."}, {"q": "What is seen when scales are removed?", "a": "Tiny bleeding points (TOM p556)."}, {"q": "Fluorouracil regimen?", "a": "5 percent, three times daily for 10 days (TOM p556)."}, {"q": "Which sunscreen agent is preferred?", "a": "Para-aminobenzoic acid (TOM p557)."}],
+    "om_m20_exfoliative_plasma": [{"q": "Synonym of exfoliative cheilitis?", "a": "Factitious cheilitis (TOM p557)."}, {"q": "Which habits cause it?", "a": "Lip sucking and chewing (TOM p557)."}, {"q": "What is seen on the perioral skin?", "a": "Erythema (TOM p557)."}, {"q": "Define plasma cell cheilitis.", "a": "Idiopathic benign inflammation with dense plasma cell infiltrate near a body orifice (TOM p557)."}, {"q": "How is it treated?", "a": "Powerful topical steroids or intradermal triamcinolone (TOM p557)."}],
+    "om_m20_carcinoma_lip": [{"q": "Commonest malignancy of the vermilion zone?", "a": "Squamous cell carcinoma (TOM p558)."}, {"q": "Commoner sex?", "a": "Males (TOM p558)."}, {"q": "Which lesion precedes it?", "a": "Actinic cheilitis (TOM p558)."}, {"q": "Which form invades early?", "a": "Ulcerative (TOM p558)."}, {"q": "What gives the best result in early lesions?", "a": "Removal of the entire lip mucosal field (TOM p559)."}],
+    "om_m20_chapping_artery": [{"q": "What causes chapping?", "a": "Freezing cold or hot dry wind (TOM p559)."}, {"q": "What makes chapping worse?", "a": "Licking the lips and picking the scales (TOM p559)."}, {"q": "Which tissue degenerates?", "a": "Collagen in the dermis (TOM p559)."}, {"q": "Why is it seen in adults?", "a": "Loss of tone in the connective tissue (TOM p559)."}, {"q": "In which direction does it pulsate?", "a": "Lateral (TOM p560)."}],
 })

@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20.
 """
 
 CHAPTERS = [
@@ -591,6 +591,30 @@ CHAPTERS = [
 | **Paralysis** | Deviates to the paralyzed side | Curls to the healthy side at rest (TOM p541) |
 | **Leukoplakia** | Six S, four stages | Chronic superficial glossitis (TOM p542) |
 | **Carcinoma** | 60 percent anterior two-thirds | Margin 1 cm; jaw within 2 cm; survival 25 percent (TOM p542-544) |"""
+            },
+            {
+                "title": "27. Oral Medicine Chapter 20: Diseases of Lip",
+                "content": """| Item | Value | Highest-Yield Note |
+|---|---|---|
+| **Upper lip** | 6th week; one-third nasal, two-thirds maxillary | Philtrum from the intermaxillary segment (TOM p547) |
+| **Lymph of the lower lip** | Center submental, rest submandibular | Vermilion has no hair or sweat glands (TOM p548) |
+| **Congenital lip pits** | 3 to 4 mm, up to 2 cm deep | Van der Woude's syndrome (TOM p548) |
+| **Commissural pits** | Males; right side if single | Failed maxillary and mandibular fusion (TOM p548) |
+| **Double lip** | Cupid bow | Ascher's: lid and thyroid too (TOM p549) |
+| **Cleft side** | Left 70 percent, males | Isolated cleft palate in females (TOM p550) |
+| **Landmark** | Incisive foramen | Primary palate in front, secondary behind (TOM p550) |
+| **Veau** | Four lip and four palate classes | Class IV is bilateral (TOM p550) |
+| **Labial letters** | B, F, M, P, V | Defective in cleft lip (TOM p550) |
+| **Rule of tens** | 10 weeks, 10 pounds, 10 g Hb | Cheiloplasty (TOM p553) |
+| **Obturator; palatoplasty** | 3rd to 9th month; about 1 year | Soft palate first in two stages (TOM p553) |
+| **Glandular cheilitis** | Carcinoma in 18 to 35 percent | Baelz's, Volkmann's; lip shave (TOM p553) |
+| **Granulomatous cheilitis** | Miescher, 1945 | 0.1 percent triamcinolone weekly, 7 to 10 weeks (TOM p554) |
+| **Angular cheilitis** | Perleche, rhagades | Fusidic acid four times a day; miconazole (TOM p554-555) |
+| **Contact cheilitis** | Lipstick, propolis, eugenol | Patch test; 1 percent triamcinolone (TOM p555-556) |
+| **Actinic cheilitis** | 5 percent fluorouracil three times daily, 10 days | Premalignant; blurred margin (TOM p556) |
+| **Exfoliative cheilitis** | Young girls, lip biting | Reassure; hydrocortisone with iodoquinol (TOM p557) |
+| **Carcinoma of the lip** | 6th and 7th decades, lower lip | Upper lip spreads earlier (TOM p558) |
+| **Caliber persistent artery** | Lateral pulsation | Ulcer mimics carcinoma (TOM p559-560) |"""
             }
         ]
     }

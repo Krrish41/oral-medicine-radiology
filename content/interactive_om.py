@@ -1088,3 +1088,44 @@ PAIRS.extend([
     {"id": "comp_m19_thyroid_cyst", "title": "Lingual Thyroid versus Thyroglossal Duct Cyst (TOM p532-533)", "table": [["Lingual thyroid", "Tongue base, females 7:1", "Thyroxin, then excision"], ["Thyroglossal duct cyst", "Midline of the neck, yellow fluid", "Excision or enucleation"]]},
     {"id": "comp_m19_ulcer_ca", "title": "Traumatic Ulcer versus Carcinoma of the Tongue (TOM p538, p543)", "table": [["Traumatic ulcer", "Soft, well circumscribed, painful", "Remove the sharp edge"], ["Carcinoma", "Indurated, everted, painless at first", "Biopsy, surgery or radiotherapy"]]},
 ])
+
+# ---- TOM Chapter 20 (diseases of lip)
+PRESETS.update({
+    "om_m20_cleft_classification": {"title": "Veau's Classes (TOM p550)", "types": [
+        {"name": "Class I", "badge": "Lip: vermilion notch", "hemodynamics": "Palate: soft palate only", "summary": "Smallest extent in both schemes."},
+        {"name": "Class II", "badge": "Lip: into the lip", "hemodynamics": "Palate: soft and hard", "summary": "Nasal floor and alveolus are not involved."},
+        {"name": "Class III", "badge": "Lip: nasal floor", "hemodynamics": "Palate: alveolus of one side", "summary": "Unilateral complete picture."},
+        {"name": "Class IV", "badge": "Lip: bilateral", "hemodynamics": "Palate: alveolus on both sides", "summary": "Both sides of the premaxilla."},
+    ]},
+    "om_m20_glandular_cheilitis": {"title": "Types of Glandular Cheilitis (TOM p553)", "types": [
+        {"name": "Simple", "badge": "Painless", "hemodynamics": "Pinhead lesions", "summary": "Central depression and dilated canals."},
+        {"name": "Superficial suppurative", "badge": "Baelz's disease", "hemodynamics": "Crust and ulcer", "summary": "Painless swelling and induration."},
+        {"name": "Deep suppurative", "badge": "Myxadenitis labialis", "hemodynamics": "Abscess and fistula", "summary": "Ends in a scar."},
+        {"name": "Volkmann's cheilitis", "badge": "Severe", "hemodynamics": "Permanent enlargement", "summary": "Episodes of pain and tenderness under crusts."},
+    ]},
+    "om_m20_contact_cheilitis": {"title": "Sources of Contact Cheilitis (TOM p555)", "types": [
+        {"name": "Lipstick", "badge": "Cosmetic", "hemodynamics": "Lanolin, azo dyes, eosin", "summary": "Usually starts at the vermilion border."},
+        {"name": "Dentifrice", "badge": "Hygiene", "hemodynamics": "Peppermint, cinnamon, propolis", "summary": "Essential oils and bactericidal agents."},
+        {"name": "Dental material", "badge": "Clinic", "hemodynamics": "Mercury, eugenol, epimine", "summary": "Cheilitis even without stomatitis."},
+        {"name": "Food", "badge": "Diet", "hemodynamics": "Orange, mango, artichoke", "summary": "Also dermatitis around the lips."},
+    ]},
+    "om_m20_chapping_artery": {"title": "Forms of Actinic Elastosis (TOM p559)", "types": [
+        {"name": "Cutis rhomboidalis", "badge": "Furrows", "hemodynamics": "Thickened skin", "summary": "Rhomboidal network."},
+        {"name": "Dubreuilh's elastoma", "badge": "Plaque", "hemodynamics": "Diffuse", "summary": "Plaque-like lesions."},
+        {"name": "Nodular elastoidosis", "badge": "Nodule", "hemodynamics": "Localized", "summary": "Nodular lesion."},
+    ]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m20_pits", "title": "Two Dimples on the Lower Lip", "clue": "Girl with two pits beside the midline of the lower lip that yield mucus, and a repaired cleft palate.", "diagnosis": "Van der Woude's syndrome.", "viva_pearl": "Autosomal dominant lip pits with clefts (TOM p548)."},
+    {"id": "spot_m20_double", "title": "Second Lip on Smiling", "clue": "Fold of tissue under the upper lip on smiling, droopy upper lids and a painless thyroid swelling.", "diagnosis": "Ascher's syndrome.", "viva_pearl": "Cupid bow appearance (TOM p549)."},
+    {"id": "spot_m20_actinic", "title": "Farmer's Blurred Lip", "clue": "Farmer with a dry scaly lower lip; scales bleed in tiny points and the vermilion line is lost.", "diagnosis": "Actinic cheilitis.", "viva_pearl": "Premalignant; 5 percent fluorouracil for mild cases (TOM p556)."},
+    {"id": "spot_m20_artery", "title": "Ulcer With a Pulse", "clue": "Chronic lower lip ulcer over a linear ridge that pulsates sideways.", "diagnosis": "Caliber persistent artery.", "viva_pearl": "Mimics squamous cell carcinoma (TOM p560)."},
+    {"id": "spot_m20_granulomatous", "title": "Rubbery Lip, Fissured Tongue", "clue": "Woman with a firm non-pitting lower lip, fissured tongue and facial palsy.", "diagnosis": "Melkersson-Rosenthal syndrome with cheilitis granulomatosa.", "viva_pearl": "Triamcinolone injections weekly for 7 to 10 weeks (TOM p554)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m20_pits", "title": "Congenital Lip Pit versus Commissural Pit (TOM p548-549)", "table": [["Congenital lip pit", "Paramedian lower lip, females, clefts", "Excision for cosmetics"], ["Commissural pit", "Corner of the mouth, males, no clefts", "Excision only if severe"]]},
+    {"id": "comp_m20_gland_gran", "title": "Glandular versus Granulomatous Cheilitis (TOM p553-554)", "table": [["Glandular", "Mucus from red duct openings; premalignant", "Vermilionectomy"], ["Granulomatous", "Non-pitting diffuse swelling", "Triamcinolone injection"]]},
+    {"id": "comp_m20_actinic_exfol", "title": "Actinic versus Exfoliative Cheilitis (TOM p556-557)", "table": [["Actinic", "Sun, outdoor worker, blurred margin", "Fluorouracil, vermilionectomy"], ["Exfoliative", "Lip biting, young girls, flakes", "Reassurance, hydrocortisone"]]},
+])
