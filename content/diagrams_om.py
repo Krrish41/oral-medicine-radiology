@@ -14858,3 +14858,148 @@ LAYMAN_ANALOGIES.update({"om_m40_" + k: {"title": t, "analogy": a} for k, t, a i
 )})
 FLASHCARDS.update(_cards25(_chapters_of("om_anticancer_drugs")))
 # ---- END TOM Chapter 40
+
+
+# ---- BEGIN TOM Chapter 41
+# ---------------------------------------------------------------- TOM Chapter 41 (antiviral drugs)
+
+def _vir41(x, y, r=16, col="#a78bfa"):
+    """Small enveloped virus with spikes."""
+    import math as _m
+    s = "".join(_line(round(x + r * _m.cos(a), 1), round(y + r * _m.sin(a), 1), round(x + (r + 6) * _m.cos(a), 1), round(y + (r + 6) * _m.sin(a), 1), col) for a in [_m.pi * i / 5 for i in range(10)])
+    return s + _oval(x, y, r, r, "#1e1b4b", col, 2) + _path(f"M{x - r * .5} {y} q{r * .25} {-r * .5} {r * .5} 0 t{r * .5} 0", "#f472b6", 2)
+
+
+def _stop41(x, y, r=11):
+    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="#ef4444"/><rect x="{x - r * .6}" y="{y - 2}" width="{r * 1.2}" height="4" fill="#ffffff"/>'
+
+
+def _pill41(x, y, col="#38bdf8"):
+    return f'<rect x="{x - 16}" y="{y - 8}" width="32" height="16" rx="8" fill="{col}" stroke="#e2e8f0"/>' + _line(x, y - 8, x, y + 8, "#e2e8f0")
+
+
+def _svg_m41_principles():
+    p = _open14(470, "WHERE ANTIVIRAL DRUGS BLOCK THE LIFE CYCLE (TOM p968-969)")
+    p.append(f'<rect x="150" y="70" width="600" height="290" rx="60" fill="{_PANEL}" stroke="#94a3b8" stroke-width="3"/>' + _oval(450, 250, 120, 62, "#1e293b", "#64748b", 2) + _t(450, 340, "HOST CELL", "#94a3b8", 11))
+    p.append(_vir41(90, 130) + _arr(114, 134, 176, 146))
+    st = [(230, 150, "1. Fusion", "Enfuvirtide, maraviroc"), (350, 120, "2. Uncoating", "Amantadine"), (560, 120, "3. Early proteins", "DNA polymerase"), (450, 250, "4. Nucleic acid", "Acyclovir, lamivudine"), (250, 300, "5. Assembly", "Protease inhibitors"), (660, 280, "6. Release", "Oseltamivir")]
+    for x, y, a, b in st:
+        p.append(_t(x, y, a, _WHT, 13, weight="700") + _t(x, y + 18, b, _YEL if b != "DNA polymerase" else "#94a3b8", 11))
+    p.append(_vir41(620, 210, 11) + _vir41(690, 210, 11) + _arr(712, 214, 790, 214) + _vir41(816, 214) + _t(816, 252, "neuraminidase", "#94a3b8", 10) + _t(816, 266, "frees the virus", "#94a3b8", 10))
+    p.append(_t(450, 396, "Herpes: acyclovir group.   Influenza: amantadine, oseltamivir.   HIV: five classes", _WHT, 12) + _t(450, 422, "Non-selective: interferon alpha, ribavirin, lamivudine", _GRN, 12) + _t(450, 448, "The virus borrows the cell's machinery, so harming the virus alone is hard", _RED, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m41_acyclovir():
+    p = _open14(440, "ACYCLOVIR: SWITCHED ON BY THE VIRUS (TOM p969)")
+    for i, (a, b, c) in enumerate((("ACYCLOVIR", "guanosine analogue", "#93c5fd"), ("MONOPHOSPHATE", "infected cell only", "#fbbf24"), ("TRIPHOSPHATE", "active drug", "#34d399"))):
+        x = 40 + 320 * i
+        p.append(f'<rect x="{x}" y="70" width="180" height="60" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="2"/>' + _t(x + 90, 96, a, c, 13, weight="700") + _t(x + 90, 116, b, _WHT, 11))
+        if i < 2:
+            p.append(_arr(x + 186, 100, x + 312, 100) + _t(x + 250, 84, ("viral", "cell")[i], _YEL if i == 0 else _WHT, 11, weight="700") + _t(x + 250, 122, ("thymidine kinase", "kinases")[i], _YEL if i == 0 else _WHT, 11))
+    p.append(_arr(770, 134, 770, 168))
+    y = 210
+    p.append(_line(120, y - 24, 760, y - 24, "#f472b6"))
+    for i in range(12):
+        p.append(f'<rect x="{140 + 48 * i}" y="{y - 24}" width="26" height="30" rx="3" fill="{("#fbbf24", "#a78bfa", "#38bdf8")[i % 3]}"/>')
+    p.append(f'<rect x="716" y="{y - 24}" width="34" height="30" rx="3" fill="#ef4444"/>' + _t(733, y - 4, "ACV", "#ffffff", 11, weight="700") + _t(440, y + 30, "New viral DNA", _WHT, 12) + _t(733, y + 30, "chain ends", _RED, 12, weight="700"))
+    for i, (a, b, c) in enumerate((("PRIMARY HSV", "200 mg five times a day", "#38bdf8"), ("LABIALIS", "400 mg x 4, 5 days", "#34d399"), ("ZOSTER", "800 mg every 4 h, 7-14 days", "#fbbf24"), ("TOPICAL", "5 percent x 4, 4 days", "#a78bfa"))):
+        x = 24 + 215 * i
+        p.append(f'<rect x="{x}" y="272" width="206" height="56" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(x + 103, 295, a, c, 12, weight="700") + _t(x + 103, 315, b, _WHT, 11))
+    p.append(_t(450, 360, "HSV-1 > HSV-2 > zoster = EBV.   Not CMV", _WHT, 12) + _t(450, 386, "Start within 72 hours of the vesicles", _GRN, 12) + _t(450, 412, "Injected: kidney and nerve toxicity; keep the patient hydrated", _RED, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m41_congeners():
+    p = _open14(440, "PRODRUGS AND THE TIME TO TREAT (TOM p969-970)")
+    for i, (a, b, c, d) in enumerate((("VALACYCLOVIR", "ACYCLOVIR", "#38bdf8", "3-4 times the absorption"), ("FAMCICLOVIR", "PENCICLOVIR", "#34d399", "lasts 10-20 h in the cell"))):
+        x = 24 + 436 * i
+        p.append(_box(x, 56, 150, 40, a, c, 13) + _arr(x + 156, 76, x + 250, 76) + _box(x + 256, 56, 150, 40, b, c, 13) + _t(x + 203, 118, d, _WHT, 11))
+    p.append(_line(70, 270, 830, 270, "#e2e8f0"))
+    for i, (n, sp) in enumerate((("tingle", ()), ("vesicles", ((-28, 10, 6, "#fde68a"), (-16, 18, 6, "#fde68a"), (-22, 26, 5, "#fde68a"))), ("ulcer", ((-22, 18, 14, "#7f1d1d"),)), ("crust", ((-22, 18, 15, "#a16207"),)))):
+        x = 140 + 206 * i
+        p.append(_lips17(x, 200, sp, 0.9) + _dots([(x, 270)], 6, "#fbbf24") + _t(x, 292, n, _WHT, 12))
+    p.append(_path("M106 196 l8 -6 l-4 10 l8 -4", "#fbbf24", 2) + f'<rect x="70" y="304" width="250" height="28" rx="6" fill="#065f46"/>' + _t(195, 323, "TREAT HERE", "#ffffff", 12, weight="700") + f'<rect x="330" y="304" width="500" height="28" rx="6" fill="#7f1d1d"/>' + _t(580, 323, "erythema multiforme may no longer be aborted", "#ffffff", 12))
+    p.append(_t(450, 362, "Zoster, 7 days: valacyclovir 1 g x 3, or famciclovir 500 mg x 3", _YEL, 12) + _t(450, 388, "Penciclovir: 1 percent cream every 2 hours for 4 days", _WHT, 12) + _t(450, 414, "Valacyclovir in an immunocompromised patient: hemolytic uremic syndrome", _RED, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m41_other_antiherpes():
+    def doc(x, y):
+        return _path(f"M{x - 100} {y + 34} Q{x} {y - 6} {x + 100} {y + 34}", "#94a3b8", 6) + _vir41(x, y - 34, 18) + f'<rect x="{x - 50}" y="{y - 4}" width="100" height="9" rx="4" fill="#ef4444"/>' + _t(x, y + 54, "cell", "#94a3b8", 11)
+    def eye(x, y):
+        return _path(f"M{x - 70} {y} Q{x} {y - 58} {x + 70} {y} Q{x} {y + 58} {x - 70} {y} Z", "#e2e8f0", 2, "#fee2e2") + _oval(x, y, 24, 24, "#0369a1") + _oval(x, y, 10, 10, "#0b1329") + _path(f"M{x - 12} {y - 14} l6 8 l-4 6 l10 6 l-2 8 M{x - 6} {y - 6} l10 -4 M{x} {y + 6} l10 2", "#fde047", 2) + _path(f"M{x - 56} {y + 4} q14 -8 26 -2 M{x + 56} {y + 4} q-14 -8 -26 -2", "#ef4444", 2)
+    def iv(x, y):
+        return f'<rect x="{x - 96}" y="{y - 60}" width="40" height="56" rx="6" fill="#1e3a8a" stroke="#93c5fd"/>' + _path(f"M{x - 76} {y - 4} V{y + 56} H{x - 50}", "#93c5fd", 2) + _kv37(x + 36, y, [("Ganciclovir", "CMV", _GRN), ("toxic to", "marrow", _RED), ("Foscarnet", "resistant HSV", _GRN), ("toxic to", "kidney", _RED)], 136, 26, 11)
+    return _m12("OTHER ANTI-HERPES DRUGS (TOM p970)", [("DOCOSANOL: AT THE DOOR", doc, [("Envelope cannot fuse", _WHT)]), ("INTRAVENOUS PAIR", iv, [("Foscarnet needs no phosphorylation", _YEL)]), ("IDOXURIDINE: EYE", eye, [("Herpes keratitis; at most 3 weeks", _WHT)])],
+        [("Docosanol 10 percent x 5", _WHT), ("Idoxuridine 0.1 percent, 2 hourly", _WHT), ("Fomivirsen: CMV retinitis", _WHT), ("Foscarnet: low calcium", _RED)], [("CMV: ganciclovir first. Acyclovir-resistant HSV: foscarnet", _GRN)], cap=30, art=150)
+
+
+def _svg_m41_hepatitis():
+    p = _open14(410, "VIRAL HEPATITIS: WHO GETS WHAT (TOM p970-971)")
+    p.append(_t(300, 70, "HEPATITIS B: stop replication", "#fbbf24", 13, weight="700") + _t(690, 70, "HEPATITIS C: eradicate", "#38bdf8", 13, weight="700"))
+    d = {(0, 0): ("No antiviral", "Symptomatic care", "#34d399"), (1, 0): ("Peginterferon + ribavirin", "", "#38bdf8"), (0, 1): ("ENTECAVIR", "or lamivudine, adefovir, tenofovir, telbivudine;|interferon alpha-2b, peginterferon alpha-2a", "#fbbf24"), (1, 1): ("PEGINTERFERON + RIBAVIRIN", "Treatment of choice", "#38bdf8")}
+    for (i, j), (a, b, c) in d.items():
+        x, y = 110 + 390 * i, 86 + 110 * j
+        p.append(f'<rect x="{x}" y="{y}" width="378" height="98" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(x + 189, y + 38, a, c, 13, weight="700") + "".join(_t(x + 189, y + 60 + 18 * k, s, _WHT, 11) for k, s in enumerate(b.split("|"))))
+    p.append(_t(60, 140, "ACUTE", _WHT, 13, weight="700") + _t(60, 250, "CHRONIC", _WHT, 13, weight="700"))
+    p.append(_liver35(120, 352, 0.62) + _t(500, 336, "Interferon alpha: JAK STAT pathway, antiviral protein, natural killer cells", _WHT, 12) + _t(500, 362, "Interferon alfa-2b in chronic B: 4-6 months, remission in 25-50 percent", _GRN, 12) + _t(500, 388, "Pegylated forms are superior", _YEL, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m41_art_principles():
+    p = _open14(480, "FIVE PLACES TO STOP HIV (TOM p969, p971-973)")
+    p.append(f'<rect x="130" y="60" width="640" height="250" rx="56" fill="{_PANEL}" stroke="#94a3b8" stroke-width="3"/>' + _oval(520, 200, 130, 70, "#1e293b", "#64748b", 2) + _t(520, 256, "nucleus", "#94a3b8", 10) + _t(210, 296, "CD4 CELL", "#94a3b8", 11))
+    p.append(_vir41(74, 130, 20) + _arr(102, 132, 160, 136))
+    for x, y, a, b, c in ((222, 116, "ENTRY", "Enfuvirtide gp41", "#f472b6"), (222, 134, "", "Maraviroc CCR5", "#f472b6"), (270, 200, "REVERSE TRANSCRIPTASE", "NRTI: zidovudine", "#fbbf24"), (520, 178, "INTEGRASE", "Raltegravir", "#a78bfa"), (690, 120, "PROTEASE", "Ritonavir", "#34d399")):
+        p.append((_t(x, y - 4, a, c, 13, weight="700") if a else "") + _t(x, y + (16 if a else 14), b, _WHT, 11))
+    p.append(_t(270, 232, "NNRTI: efavirenz", _WHT, 11) + _t(270, 182, "", _WHT) + _arr(326, 210, 384, 210) + _arr(652, 180, 676, 148) + _path("M470 214 q14 -14 28 0 t28 0 t28 0 t28 0", "#38bdf8", 3) + _path("M518 214 q7 -8 14 0", "#ef4444", 4) + _arr(746, 124, 804, 128) + _vir41(836, 130, 20) + _t(836, 172, "immature:", "#94a3b8", 10) + _t(836, 186, "not infectious", "#94a3b8", 10))
+    for i, (a, b, c) in enumerate((("AZT", "anemia", "#ef4444"), ("d4T", "mitochondria", "#fb923c"), ("EFV", "brain; not in pregnancy", "#a78bfa"), ("NVP", "liver, skin", "#fbbf24"))):
+        x = 24 + 215 * i
+        p.append(_box(x, 328, 206, 34, f"{a}: {b}", c, 12))
+    p.append(_t(450, 392, "HAART: 2 NRTI + 1 NNRTI, or 2 NRTI + 1 PI, or 3 NRTI", _YEL, 13, weight="700") + _t(450, 420, "Start: acute syndrome, symptoms, pregnancy, or CD4 below 350 per microL", _GRN, 12) + _t(450, 446, "Never one drug alone: resistance", _RED, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m41_nrti():
+    p = _open14(430, "NRTI: A BRICK WITH NO HOOK (TOM p971-972)")
+    p.append(_panel(24, 50, 400, 290, "CHAIN TERMINATION"))
+    for i, c in enumerate(("#38bdf8", "#a78bfa", "#34d399", "#ef4444")):
+        x = 50 + 72 * i
+        p.append(f'<rect x="{x}" y="130" width="54" height="40" rx="5" fill="{c}"/>')
+        if i < 3:
+            p.append(_line(x + 54, 150, x + 72, 150, "#fbbf24") + _dots([(x + 63, 150)], 4, "#fbbf24"))
+    p.append(_t(293, 154, "NRTI", "#ffffff", 11, weight="700") + _path("M332 138 l14 24 M346 138 l-14 24", "#ef4444", 3) + f'<rect x="362" y="130" width="50" height="40" rx="5" fill="#475569" stroke="#94a3b8" stroke-dasharray="4,3"/>' + _t(387, 154, "next", _WHT, 11))
+    p.append(_t(224, 108, "Yellow: 3' OH hook", _YEL, 12) + _t(224, 204, "No 3' OH on the drug: the chain ends", _RED, 12) + _t(224, 246, "Host kinase makes the triphosphate", _WHT, 12) + _t(224, 270, "It also competes for reverse transcriptase", _WHT, 12) + _t(224, 306, "Tenofovir is a nucleotide: 300 mg once a day", _GRN, 12))
+    p.append(_panel(436, 50, 440, 290, "DRUG AND ITS MARK") + _kv37(656, 206, [("Zidovudine", "marrow: anemia", _RED), ("Didanosine", "pancreas; empty stomach", _YEL), ("Stavudine", "nerve, lactic acid, fat loss", _RED), ("Lamivudine", "best tolerated; also HBV", _GRN), ("Emtricitabine", "M184V resistance; HBV", _GRN), ("Zalcitabine", "oral ulcers, stomatitis", _RED), ("Abacavir", "HLA B-5701: never restart", _RED)], 380, 32, 12))
+    p.append(_t(450, 372, "Rifampicin lowers zidovudine; paracetamol raises its toxicity; avoid ganciclovir with it", _WHT, 12) + _t(450, 400, "Always in combination", _YEL, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m41_nnrti_pi_pep():
+    p = _open14(450, "AFTER A NEEDLESTICK (TOM p972)")
+    p.append(_hand28(110, 130) + _path("M176 70 L140 104", "#e2e8f0", 3) + f'<rect x="172" y="50" width="54" height="16" rx="3" fill="#93c5fd" transform="rotate(-43 176 66)"/>' + _dots([(138, 106)], 4, "#ef4444"))
+    p.append(_t(480, 74, "Rinse a splashed eye at once with a sterile rinse", _WHT, 12) + _t(480, 100, "Judge the clinical risk; do not wait for the source's test", _WHT, 12) + _pill41(400, 134, "#38bdf8") + _t(400, 164, "zidovudine", _WHT, 11) + _t(480, 139, "+", _WHT, 16) + _pill41(560, 134, "#34d399") + _t(560, 164, "lamivudine", _WHT, 11) + _t(740, 139, "expanded: + nelfinavir", _YEL, 12))
+    p.append('<rect x="60" y="226" width="390" height="26" fill="#059669"/><rect x="450" y="226" width="195" height="26" fill="#d97706"/><rect x="645" y="226" width="195" height="26" fill="#b91c1c"/>')
+    for x, n in ((60, "0"), (450, "48 h"), (645, "72 h")):
+        p.append(_line(x, 218, x, 262, "#e2e8f0") + _t(x, 280, n, _WHT, 12))
+    p.append(_t(255, 244, "START: virus still in the node", "#ffffff", 12, weight="700") + _t(547, 244, "virus in blood", "#ffffff", 12, weight="700") + _t(742, 244, "of no use", "#ffffff", 12, weight="700"))
+    p.append(_t(450, 312, "Continue for 4 weeks", _GRN, 13, weight="700"))
+    p.append(_box(24, 330, 420, 36, "NNRTI: allosteric site, no phosphorylation needed", "#fbbf24", 12) + _box(456, 330, 420, 36, "PROTEASE INHIBITOR: virions do not mature", "#34d399", 12))
+    p.append(_t(450, 396, "Not in PEP: nevirapine (life-threatening toxicity). Efavirenz: not if pregnancy is possible", _RED, 12) + _t(450, 424, "Nevirapine in labor: 200 mg to the mother, 2 mg/kg to the neonate within 3 days", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+REGISTRY.update({"om_m41_" + k: v for k, v in {"principles": _svg_m41_principles, "acyclovir": _svg_m41_acyclovir, "congeners": _svg_m41_congeners, "other_antiherpes": _svg_m41_other_antiherpes, "hepatitis": _svg_m41_hepatitis, "art_principles": _svg_m41_art_principles, "nrti": _svg_m41_nrti, "nnrti_pi_pep": _svg_m41_nnrti_pi_pep}.items()})
+LAYMAN_ANALOGIES.update({"om_m41_" + k: {"title": t, "analogy": a} for k, t, a in (
+    ('principles', 'Burglar in the House', 'He uses your own tools. Lock the door, hide the tools or block the exit, but do not burn the house.'),
+    ('acyclovir', 'Trap Sprung by the Thief', 'The trap opens only when the thief turns its key. Honest people walk past it.'),
+    ('congeners', 'Parcel With a Better Wrapper', 'Inside is the same gift; the wrapper gets it through the gut.'),
+    ('other_antiherpes', 'Doorman and Gunman', 'Docosanol keeps the virus at the door. Foscarnet shoots inside without waiting for orders.'),
+    ('hepatitis', 'Two Kinds of Tenant', 'Hepatitis B is kept quiet; hepatitis C is thrown out.'),
+    ('art_principles', 'Three Locks on One Door', 'The virus can pick one lock, seldom three together.'),
+    ('nrti', 'Brick Without a Hook', 'The wall takes the brick, but the next brick has nothing to hold.'),
+    ('nnrti_pi_pep', 'Fire in the Waste Bin', 'In the first two days a cup of water does it. After three the house is on fire.'),
+)})
+FLASHCARDS.update(_cards25(_chapters_of("om_antiviral_drugs")))
+# ---- END TOM Chapter 41

@@ -763,133 +763,141 @@
 758. [Antitumor Antibiotics](#om_m40_antibiotics) - *Oral Medicine: Drugs*
 759. [Vinca Alkaloids, Taxanes, Epipodophyllotoxins, Enzyme and Miscellaneous Drugs](#om_m40_plant_misc) - *Oral Medicine: Drugs*
 760. [Principles of Treatment and Toxicity of Chemotherapy](#om_m40_treatment_toxicity) - *Oral Medicine: Drugs*
-761. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-762. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-763. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-764. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-765. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-766. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-767. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-768. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-769. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-770. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-771. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-772. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-773. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-774. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-775. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-776. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-777. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-778. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-779. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-780. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-781. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-782. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-783. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-784. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-785. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-786. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-787. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-788. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-789. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-790. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-791. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-792. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-793. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-794. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-795. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-796. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-797. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-798. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-799. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-800. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-801. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-802. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-803. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-804. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-805. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-806. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-807. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-808. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-809. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
-810. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
-811. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
-812. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
-813. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
-814. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
-815. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
-816. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
-817. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
-818. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
-819. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
-820. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
-821. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
-822. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
-823. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
-824. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
-825. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
-826. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
-827. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
-828. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
-829. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
-830. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
-831. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
-832. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
-833. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
-834. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
-835. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
-836. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
-837. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
-838. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
-839. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
-840. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
-841. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
-842. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
-843. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
-844. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
-845. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
-846. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
-847. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
-848. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
-849. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
-850. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
-851. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
-852. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
-853. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
-854. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
-855. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
-856. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
-857. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
-858. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
-859. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
-860. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
-861. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
-862. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
-863. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
-864. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
-865. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
-866. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
-867. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
-868. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
-869. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
-870. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
-871. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
-872. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
-873. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
-874. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
-875. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
-876. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
-877. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
-878. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
-879. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
-880. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
-881. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
-882. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
-883. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
-884. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
-885. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
-886. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
-887. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+761. [Antiviral Drugs: Viral Replication, Targets and Classification](#om_m41_principles) - *Oral Medicine: Drugs*
+762. [Acyclovir](#om_m41_acyclovir) - *Oral Medicine: Drugs*
+763. [Valacyclovir, Penciclovir and Famciclovir](#om_m41_congeners) - *Oral Medicine: Drugs*
+764. [Ganciclovir, Foscarnet, Docosanol and Idoxuridine](#om_m41_other_antiherpes) - *Oral Medicine: Drugs*
+765. [Anti-hepatitis Drugs](#om_m41_hepatitis) - *Oral Medicine: Drugs*
+766. [Antiretroviral Therapy: Principles, Classes and HAART](#om_m41_art_principles) - *Oral Medicine: Drugs*
+767. [Nucleoside and Nucleotide Reverse Transcriptase Inhibitors](#om_m41_nrti) - *Oral Medicine: Drugs*
+768. [NNRTIs, Protease Inhibitors and Post-exposure Prophylaxis](#om_m41_nnrti_pi_pep) - *Oral Medicine: Drugs*
+769. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+770. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+771. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+772. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+773. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+774. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+775. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+776. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+777. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+778. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+779. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+780. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+781. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+782. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+783. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+784. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+785. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+786. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+787. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+788. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+789. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+790. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+791. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+792. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+793. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+794. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+795. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+796. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+797. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+798. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+799. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+800. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+801. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+802. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+803. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+804. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+805. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+806. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+807. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+808. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+809. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+810. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+811. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+812. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+813. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+814. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+815. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+816. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+817. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
+818. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
+819. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
+820. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
+821. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
+822. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
+823. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
+824. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
+825. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
+826. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
+827. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
+828. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
+829. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
+830. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
+831. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
+832. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
+833. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
+834. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
+835. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
+836. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
+837. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
+838. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
+839. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
+840. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
+841. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
+842. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
+843. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
+844. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
+845. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
+846. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
+847. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
+848. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
+849. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
+850. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
+851. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
+852. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
+853. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
+854. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
+855. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
+856. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
+857. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
+858. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
+859. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
+860. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
+861. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
+862. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
+863. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
+864. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
+865. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
+866. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
+867. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
+868. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
+869. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
+870. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
+871. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
+872. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
+873. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
+874. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
+875. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
+876. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
+877. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
+878. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
+879. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
+880. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
+881. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
+882. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
+883. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
+884. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
+885. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
+886. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
+887. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
+888. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
+889. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
+890. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
+891. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
+892. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
+893. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
+894. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
+895. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -101011,6 +101019,991 @@ Sensitivity of the cell, whether it is in cycle, and whether enough drug reaches
 
 ---
 
+<a id='om_m41_principles'></a>
+## Antiviral Drugs: Viral Replication, Targets and Classification
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- A virus uses the host's machinery, so selective drugs are hard to make (TOM p968).
+- Steps: fusion, uncoating, early proteins, nucleic acid, assembly, release (TOM p968).
+- Groups: anti-herpes, anti-HIV, anti-influenza, non-selective (TOM p968).
+- Amantadine blocks uncoating; oseltamivir blocks neuraminidase (TOM p969).
+- Enfuvirtide blocks fusion; maraviroc blocks a co-receptor (TOM p969).
+
+> [!TIP]
+> **Clinical Pearl:** Name the step first, the drug second: every antiviral is a block at one step of the viral life cycle (TOM p968).
+
+> [!NOTE]
+> **Layman's Intuition — Burglar in the House:**
+> He uses your own tools. Lock the door, hide the tools or block the exit, but do not burn the house.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Classify antiviral drugs. Describe viral replication and the site of action of each group.
+* **Short Notes (5 Marks each):** (a) Targets of antiviral drugs; (b) Classification of antiviral drugs; (c) Anti-influenza drugs.
+* **Brief Answers (2 Marks each):** (1) Uncoating inhibitors; (2) Neuraminidase inhibitors; (3) Fomivirsen; (4) Non-selective antiviral drugs; (5) Why viral chemotherapy is difficult.
+
+### Say It Word for Word
+* **Sites of action:** "Antiviral drug can act at any stage of viral replication." *(TOM p968)*
+
+
+#### 2. Why Viral Chemotherapy Is Difficult
+
+### The Problem *(TOM p968)*
+* It requires **interference with cellular metabolism in the host**.
+* The opening: infected cells contain **virus directed enzymes**, and some viruses have enzymes of their own with a higher affinity for some inhibitors than the cell's enzymes.
+* Wide use over the past decade has led to **resistance**.
+
+
+#### 3. Viral Replication
+
+### Steps in Order *(TOM p968)*
+1. **Fusion** of the virus with the host cell membrane and penetration.
+2. **Uncoating.**
+3. Synthesis of **early proteins**, such as DNA polymerase.
+4. Synthesis and processing of **nucleic acids**.
+5. **Packaging and assembly.**
+6. **Release** with the help of **neuraminidase**, then infection of other cells.
+
+Drugs can act at any of these steps.
+
+
+#### 4. Classification
+
+### By Virus *(TOM p968)*
+
+| Group | Drugs |
+| :--- | :--- |
+| **Anti-herpes** | Acyclovir, famciclovir, ganciclovir, foscarnet, idoxuridine |
+| **Antiretroviral (anti-HIV)** | See the antiretroviral topics |
+| **Anti-influenza** | Amantadine, rimantadine |
+| **Non-selective** | Interferon alpha, ribavirin, lamivudine |
+
+
+#### 5. Targets and Strategies
+
+### Table 41.1 *(TOM p969)*
+Drugs marked (dev) are printed in italics: still in development when the table was made (Anderson et al, 2009).
+
+| Target | Mechanism | Drugs | Virus |
+| :--- | :--- | :--- | :--- |
+| **Viral enzyme** | Polymerase | Acyclovir, ganciclovir, penciclovir | Herpes |
+| | Polymerase | Lamivudine, adefovir, entecavir | HBV |
+| | Polymerase | Valopicitabine (dev) | HCV |
+| | Protease | Amprenavir, atazanavir, ritonavir, tipranavir | HIV |
+| | Protease | VX-950 (dev) | HCV |
+| | Neuraminidase | Oseltamivir, zanamivir | Influenza |
+| **Cellular** | Receptor or co-receptor | Maraviroc; vicriviroc, TNX-355, Pro-140 (dev) | HIV |
+| | Capping enzyme | Ribavirin | HCV |
+| | Immune response | Interferons | HBV, HCV |
+| | Immune response | Actilon (dev) | HCV |
+| **Other viral** | Attachment proteins | BMS-488043 (dev) | HIV |
+| | Fusion proteins | Enfuvirtide | HIV |
+| | Uncoating | Amantadine, rimantadine | Influenza |
+| | Uncoating | Pleconaril (dev) | Picornaviruses |
+| | Virion maturation | Bevirimat, UK-201844 (dev) | HIV |
+| **Novel** | Antisense RNA; ribozymes | Fomivirsen | CMV retinitis |
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Interferon and ribavirin** act through the host cell, so they work on more than one virus *(TOM p968-969)*.
+
+**Must-draw:** One host cell with a virus entering at the left and leaving at the right; six numbered steps, one drug beside each. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Viral versus Cellular Targets (TOM p969)
+
+| Point | Viral target | Cellular target |
+| --- | --- | --- |
+| Example | Polymerase, protease, neuraminidase | Receptor, capping enzyme, immune response |
+| Drug | Acyclovir, ritonavir, oseltamivir | Maraviroc, ribavirin, interferon |
+
+
+##### Two Kinds of Influenza Drug (TOM p969)
+
+| Point | Amantadine, rimantadine | Oseltamivir, zanamivir |
+| --- | --- | --- |
+| Step | Uncoating | Release (neuraminidase) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** One host cell with a virus entering at the left and leaving at the right; six numbered steps, one drug beside each.
+
+
+### High-Yield Viva Voce Pearls
+- Why is viral chemotherapy difficult? (Answer: It interferes with the metabolism of the host cell [TOM p968].)
+- First step of viral replication? (Answer: Fusion with the host cell membrane [TOM p968].)
+- Which enzyme helps release of virus? (Answer: Neuraminidase [TOM p968].)
+- Example of an early protein? (Answer: DNA polymerase [TOM p968].)
+- Two drugs that block uncoating? (Answer: Amantadine and rimantadine [TOM p969].)
+- Two neuraminidase inhibitors? (Answer: Oseltamivir and zanamivir [TOM p969].)
+- Which virus do neuraminidase inhibitors treat? (Answer: Influenza [TOM p969].)
+- Name three non-selective antiviral drugs. (Answer: Interferon alpha, ribavirin and lamivudine [TOM p968].)
+- Name an HIV fusion inhibitor. (Answer: Enfuvirtide [TOM p969].)
+- Target of maraviroc? (Answer: A co-receptor on the host cell [TOM p969].)
+- Target of ribavirin? (Answer: Capping enzyme [TOM p969].)
+- What is fomivirsen used for? (Answer: CMV retinitis [TOM p969].)
+- Mechanism of fomivirsen? (Answer: Antisense RNA [TOM p969].)
+- Name four anti-herpes drugs. (Answer: Acyclovir, famciclovir, ganciclovir and foscarnet [TOM p968].)
+
+
+---
+
+<a id='om_m41_acyclovir'></a>
+## Acyclovir
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Guanosine analogue; needs viral thymidine kinase (TOM p968-969).
+- Most sensitive: HSV-1, then HSV-2, then zoster and EBV; not CMV (TOM p969).
+- Primary HSV: 200 mg five times a day (TOM p969).
+- HZV: 800 mg every 4 hours for 7 to 14 days (TOM p969).
+- Nephrotoxic when injected: keep the patient hydrated (TOM p969).
+
+> [!TIP]
+> **Clinical Pearl:** Start within 72 hours of the vesicles; after that the virus has already done its copying (TOM p969).
+
+> [!NOTE]
+> **Layman's Intuition — Trap Sprung by the Thief:**
+> The trap opens only when the thief turns its key. Honest people walk past it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the mechanism, uses, dose and adverse effects of acyclovir.
+* **Short Notes (5 Marks each):** (a) Mechanism of action of acyclovir; (b) Drug treatment of herpes labialis; (c) Adverse effects of acyclovir.
+* **Brief Answers (2 Marks each):** (1) Role of thymidine kinase; (2) Oral bioavailability of acyclovir; (3) Topical acyclovir; (4) Dose in herpes zoster; (5) Prophylactic dose.
+
+### Say It Word for Word
+* **Acyclovir:** "Acyclovir (ZOVIRAX) is a guanosine analogue active against herpes simplex virus (HSV1 and HSV2) and varicella zoster virus." *(TOM p968-969)*
+* **Antiherpes drugs:** "These drugs are mostly antimetabolite and inhibit DNA polymerase after bioactivation by kinase." *(TOM p968)*
+
+
+#### 2. Mechanism
+
+### Three Phosphates, Two Kinases *(TOM p969)*
+1. **Herpes-specific thymidine kinase** turns acyclovir into the **monophosphate**. Only infected cells have this enzyme.
+2. **Cellular kinases** make the **triphosphate**.
+3. The triphosphate **competitively inhibits herpes DNA polymerase**.
+4. It is also built into viral DNA and causes **chain termination**.
+
+So it has little activity in cells without virus.
+
+### Spectrum *(TOM p969)*
+**H. simplex I > H. simplex II > herpes zoster = EBV.** Not active against **CMV**.
+
+
+#### 3. Kinetics
+
+### Points *(TOM p969)*
+* Topical, oral or intravenous.
+* Oral bioavailability **20 percent only** (also given as 10 to 20 percent).
+* Very short half-life; intracellular half-life **less than one hour**: multiple daily doses.
+* Excreted mainly by the **kidney**. **Dehydration increases nephrotoxicity**, so maintain hydration.
+* These limits led to **famciclovir and valacyclovir**.
+
+
+#### 4. Uses and Dose
+
+### Doses *(TOM p969)*
+
+| Use | Dose |
+| :--- | :--- |
+| **Primary HSV** | 200 mg five times a day |
+| **Primary HSV in children** | 15 mg/kg: fewer days of fever and viral shedding |
+| **Oral, to shorten healing** | 200 to 400 mg: less pain, smaller lesion, less shedding |
+| **Recurrent herpes labialis, salivary viral infection** | 400 mg four times a day for 5 days |
+| **Herpes zoster** | 800 mg every 4 hours for 7 to 14 days |
+| **Topical** | **5 percent** cream or ointment four times a day for 4 days |
+| **Prophylaxis of HSV** | 200 mg three times or 400 mg twice a day |
+
+It is the drug of choice for herpes infections; also used for mucocutaneous and genital herpes. It helps if the patient comes **within 72 hours** of the vesicles.
+
+
+#### 5. Adverse Effects
+
+### By Route *(TOM p969-970)*
+
+| Route | Effects |
+| :--- | :--- |
+| **Topical** | Stinging, burning after each application |
+| **Oral** | Headache, nausea, malaise |
+| **Parenteral** | **Nephrotoxicity**, dose dependent; neurotoxicity |
+| **Others** | Rash, sweating, emesis, tremor, lethargy, disorientation, hallucination, convulsion, coma |
+
+**Contraindication:** hypersensitivity.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Selective toxicity in one line:** the virus itself switches the drug on *(TOM p969)*.
+
+**Must-draw:** Arrow from acyclovir to monophosphate (viral thymidine kinase) to triphosphate (cell kinase), then a DNA chain stopped by a red cap. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### First versus Later Phosphorylation (TOM p969)
+
+| Point | First phosphate | Second and third |
+| --- | --- | --- |
+| Enzyme | Viral thymidine kinase | Cellular kinase |
+| Where | Infected cell only | Any cell |
+
+
+##### Acyclovir Dose: Simplex versus Zoster (TOM p969)
+
+| Point | Primary simplex | Zoster |
+| --- | --- | --- |
+| Dose | 200 mg five times a day | 800 mg every 4 hours |
+| Duration | Not stated | 7 to 14 days |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Arrow from acyclovir to monophosphate (viral thymidine kinase) to triphosphate (cell kinase), then a DNA chain stopped by a red cap.
+
+
+### High-Yield Viva Voce Pearls
+- Acyclovir is an analogue of what? (Answer: Guanosine [TOM p968].)
+- Which enzyme activates acyclovir first? (Answer: Viral thymidine kinase [TOM p969].)
+- What is the active form? (Answer: Acyclovir triphosphate [TOM p969].)
+- Two actions of the triphosphate? (Answer: Inhibits herpes DNA polymerase and terminates the DNA chain [TOM p969].)
+- Most sensitive virus? (Answer: Herpes simplex I [TOM p969].)
+- Which herpes group virus is not covered? (Answer: CMV [TOM p969].)
+- Oral bioavailability of acyclovir? (Answer: About 20 percent [TOM p969].)
+- Dose in primary HSV? (Answer: 200 mg five times a day [TOM p969].)
+- Dose in children with primary HSV? (Answer: 15 mg/kg [TOM p969].)
+- Dose in zoster? (Answer: 800 mg every 4 hours for 7 to 14 days [TOM p969].)
+- Strength of topical acyclovir? (Answer: 5 percent [TOM p969].)
+- Within how many hours should treatment start? (Answer: 72 hours of vesicle eruption [TOM p969].)
+- Major toxicity by the parenteral route? (Answer: Nephrotoxicity [TOM p970].)
+- Why keep the patient hydrated? (Answer: Dehydration increases nephrotoxicity [TOM p969].)
+- Local effect of the cream? (Answer: Stinging and burning [TOM p969].)
+
+
+---
+
+<a id='om_m41_congeners'></a>
+## Valacyclovir, Penciclovir and Famciclovir
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Valacyclovir: ester of acyclovir, 3 to 4 times the bioavailability (TOM p970).
+- Penciclovir: 1 percent cream every 2 hours for 4 days (TOM p970).
+- Famciclovir: oral prodrug of penciclovir, 500 mg three times a day for 7 days in zoster (TOM p970).
+- Penciclovir stays active 10 to 20 hours in the infected cell (TOM p970).
+- Valacyclovir in immunocompromised patients: hemolytic uremic syndrome (TOM p970).
+
+> [!TIP]
+> **Clinical Pearl:** The tingle is the time to treat: once the lip lesion shows, erythema multiforme may no longer be aborted (TOM p970).
+
+> [!NOTE]
+> **Layman's Intuition — Parcel With a Better Wrapper:**
+> Inside is the same gift; the wrapper gets it through the gut.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the newer anti-herpes drugs and their advantages over acyclovir.
+* **Short Notes (5 Marks each):** (a) Valacyclovir; (b) Famciclovir; (c) Penciclovir cream; (d) Prevention of herpes associated erythema multiforme.
+* **Brief Answers (2 Marks each):** (1) Prodrug of penciclovir; (2) Dose of valacyclovir in herpes labialis; (3) Prophylactic valacyclovir; (4) Contraindications of valacyclovir; (5) Adverse effects of famciclovir.
+
+### Say It Word for Word
+* **Valacyclovir (printed valganciclovir):** "valganciclovir is the L-valyl ester of acyclovir." *(TOM p970)*
+* **Penciclovir (printed Pencyclovir):** "Pencyclovir (Denavir) is a cyclic nucleoside analog similar to ACV." *(TOM p970)*
+
+
+#### 2. Valacyclovir
+
+### Profile *(TOM p970)*
+The **L-valyl ester of acyclovir** (the paragraph opens with the misprint "valganciclovir"). Long half-life; converted to acyclovir in the liver; oral bioavailability **3 to 4 times** that of acyclovir. The book adds use in systemic CMV infection.
+
+| Use | Dose |
+| :--- | :--- |
+| **Recurrent herpes labialis** | 2 g/day; 2 g once shortens the episode and pain, 1 g twice the next day gives fewer lesions |
+| **Zoster and salivary viral infection** | 1 g three times a day for 7 days |
+| **Abortive, in erythema multiforme** | 500 mg twice a day, begun in the **prodrome** |
+| **Prophylaxis** | 500 mg once a day |
+
+### Contraindications *(TOM p970)*
+* **Immunocompromised patients:** risk of **hemolytic uremic syndrome**.
+* Hypersensitivity to valacyclovir or ganciclovir (printed galcyclovir).
+* Cytopenia: absolute neutrophils below **500/mm3**, platelets below **2500/mm3** (as printed), hemoglobin below **8 g/dL**.
+
+
+#### 3. Penciclovir
+
+### Penciclovir (Denavir) *(TOM p970)*
+* Cyclic nucleoside analog. **Viral thymidine kinase** makes the monophosphate, host kinases the active triphosphate, which inhibits viral DNA polymerase.
+* **1 percent cream every 2 hours for 4 days** from the first prodrome.
+* Active form more stable than acyclovir: half-life **10 to 20 hours** in infected cells; better than topical acyclovir with less frequent dosing.
+* Oral form: poor bioavailability, not available.
+
+
+#### 4. Famciclovir
+
+### Famciclovir (Famtrex) *(TOM p970)*
+* **Prodrug converted to penciclovir**; good oral bioavailability.
+* Inhibits simplex and zoster, **not acyclovir-resistant strains**.
+* **Zoster (shingles):** 500 mg three times a day for 7 days, within **72 hours** of the rash.
+* Also recurrent herpes labialis, first and recurrent genital herpes.
+* **HIV with recurrent mucocutaneous herpes:** 500 mg twice daily for 7 days, comparable to acyclovir 400 mg five times daily.
+* Reduce the dose in **renal impairment**.
+* Adverse: headache **9.3**, nausea **4.5**, diarrhea **2.4** percent; vomiting, abdominal pain.
+
+
+#### 5. Herpes and Erythema Multiforme
+
+### Principle *(TOM p970)*
+Early treatment of recurrent HSV prevents recurrent attacks of erythema multiforme. It depends on starting in the **prodrome**, such as tingling of the lip. If the drug starts after the lesion appears, erythema multiforme may not be aborted.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Two prodrugs:** valacyclovir gives acyclovir, famciclovir gives penciclovir *(TOM p970)*.
+
+**Must-draw:** Two prodrug arrows: valacyclovir to acyclovir, famciclovir to penciclovir; below, a lip time line from tingle to ulcer with TREAT HERE at the tingle. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Valacyclovir versus Famciclovir (TOM p970)
+
+| Point | Valacyclovir | Famciclovir |
+| --- | --- | --- |
+| Becomes | Acyclovir | Penciclovir |
+| Zoster dose | 1 g three times a day, 7 days | 500 mg three times a day, 7 days |
+| Caution | Immunocompromised patient | Renal impairment |
+
+
+##### Topical Penciclovir versus Acyclovir (TOM p969-970)
+
+| Point | Penciclovir | Acyclovir |
+| --- | --- | --- |
+| Strength | 1 percent | 5 percent |
+| Use | Every 2 hours, 4 days | Four times a day, 4 days |
+| Half-life in the cell | 10 to 20 hours | Under 1 hour |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two prodrug arrows: valacyclovir to acyclovir, famciclovir to penciclovir; below, a lip time line from tingle to ulcer with TREAT HERE at the tingle.
+
+
+### High-Yield Viva Voce Pearls
+- What is valacyclovir chemically? (Answer: L-valyl ester of acyclovir [TOM p970].)
+- Bioavailability compared with acyclovir? (Answer: 3 to 4 times greater [TOM p970].)
+- Where is it converted? (Answer: In the liver [TOM p970].)
+- Dose of valacyclovir in zoster? (Answer: 1 g three times a day for 7 days [TOM p970].)
+- Prophylactic dose of valacyclovir? (Answer: 500 mg once a day [TOM p970].)
+- Risk in immunocompromised patients? (Answer: Hemolytic uremic syndrome [TOM p970].)
+- Neutrophil limit for valacyclovir? (Answer: Not below 500/mm3 [TOM p970].)
+- Strength and frequency of penciclovir cream? (Answer: 1 percent, every 2 hours for 4 days [TOM p970].)
+- Why is penciclovir not given orally? (Answer: Poor bioavailability [TOM p970].)
+- Prodrug of penciclovir? (Answer: Famciclovir [TOM p970].)
+- Dose of famciclovir in zoster? (Answer: 500 mg three times a day for 7 days [TOM p970].)
+- Commonest adverse effect of famciclovir? (Answer: Headache, 9.3 percent [TOM p970].)
+- When is erythema multiforme best aborted? (Answer: Antiviral started in the prodrome of herpes [TOM p970].)
+- Is famciclovir useful in acyclovir resistance? (Answer: No [TOM p970].)
+
+
+---
+
+<a id='om_m41_other_antiherpes'></a>
+## Ganciclovir, Foscarnet, Docosanol and Idoxuridine
+**Category:** Oral Medicine: Drugs | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Ganciclovir: drug of choice for CMV, IV only (TOM p970).
+- Ganciclovir's dose limiting effect is myelosuppression (TOM p970).
+- Foscarnet: needs no phosphorylation; for acyclovir-resistant HSV (TOM p970).
+- Docosanol stops the envelope fusing with the cell (TOM p970).
+- Idoxuridine: eye only, at most 3 weeks (TOM p970).
+
+> [!TIP]
+> **Clinical Pearl:** If the herpes virus has lost its thymidine kinase, use the drug that needs no kinase: foscarnet (TOM p970; the reason for resistance is added).
+
+> [!NOTE]
+> **Layman's Intuition — Doorman and Gunman:**
+> Docosanol keeps the virus at the door. Foscarnet shoots inside without waiting for orders.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Ganciclovir; (b) Foscarnet; (c) Docosanol; (d) Idoxuridine.
+* **Brief Answers (2 Marks each):** (1) Drug of choice for CMV; (2) Drug for acyclovir-resistant HSV; (3) Mode of action of docosanol; (4) Dose limiting toxicity of ganciclovir; (5) Topical drug for herpes keratoconjunctivitis.
+
+### Say It Word for Word
+* **Docosanol:** "Docosanol (also known as n-docosanol or behenyl alcohol) is a saturated primary alcohol that has in vitro inhibitory effects against enveloped viruses such as HSV-1, HSV-2, CMV and human herpes virus 6." *(TOM p970)*
+
+
+#### 2. Intravenous Drugs
+
+### Ganciclovir and Foscarnet *(TOM p970)*
+
+| Point | Ganciclovir | Foscarnet |
+| :--- | :--- | :--- |
+| **Action** | Inhibits DNA polymerase | **Not an antimetabolite; needs no phosphorylation** |
+| **Route** | IV only | IV |
+| **Use** | **Drug of choice for CMV**; active on HSV | CMV; **drug of choice for acyclovir-resistant HSV** in immunocompromised patients |
+| **Toxicity** | **Myelosuppression** (dose limiting) | Nephrotoxicity, diabetes-like condition, hypocalcemia, anemia |
+
+
+#### 3. Topical Drugs
+
+### Docosanol *(TOM p970)*
+* Prevents entry by inhibiting **fusion of the viral envelope with the cell membrane**.
+* Topical only; approved by the FDA and sold over the counter in the USA (Abreva) for herpes labialis.
+* **10 percent cream five times a day until the lesion heals** (the same paragraph also prints 1 percent).
+
+### Idoxuridine *(TOM p970)*
+* Only for **herpes simplex keratoconjunctivitis**: 0.1 percent every 2 hours, 0.5 percent every 4 hours in the acute stage, for at most **3 weeks**.
+
+### Others Named *(TOM p970)*
+Fomivirsen and vidarabine.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Docosanol acts outside the cell**, the others inside *(TOM p970)*.
+
+**Must-draw:** Cell with three blocks: docosanol at the membrane, ganciclovir and foscarnet at DNA polymerase; note K for kinase crossed out beside foscarnet. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Ganciclovir versus Foscarnet (TOM p970)
+
+| Point | Ganciclovir | Foscarnet |
+| --- | --- | --- |
+| First choice for | CMV | Acyclovir-resistant HSV |
+| Toxic to | Marrow | Kidney |
+
+
+##### Docosanol versus Acyclovir Cream (TOM p969-970)
+
+| Point | Docosanol | Acyclovir |
+| --- | --- | --- |
+| Blocks | Entry into the cell | DNA synthesis |
+| Times a day | Five | Four |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Cell with three blocks: docosanol at the membrane, ganciclovir and foscarnet at DNA polymerase; note K for kinase crossed out beside foscarnet.
+
+
+### High-Yield Viva Voce Pearls
+- Drug of choice for CMV infection? (Answer: Ganciclovir [TOM p970].)
+- Route of ganciclovir? (Answer: Intravenous only [TOM p970].)
+- Dose limiting toxicity of ganciclovir? (Answer: Myelosuppression [TOM p970].)
+- Drug for acyclovir-resistant HSV? (Answer: Foscarnet [TOM p970].)
+- Does foscarnet need phosphorylation? (Answer: No [TOM p970].)
+- Major toxicity of foscarnet? (Answer: Nephrotoxicity [TOM p970].)
+- Effect of foscarnet on calcium? (Answer: Hypocalcemia [TOM p970].)
+- Mode of action of docosanol? (Answer: Prevents fusion of the viral envelope with the cell membrane [TOM p970].)
+- How often is docosanol applied? (Answer: Five times a day until healed [TOM p970].)
+- Trade name of docosanol? (Answer: Abreva [TOM p970].)
+- Indication of idoxuridine? (Answer: Herpes simplex keratoconjunctivitis [TOM p970].)
+- Longest course of idoxuridine? (Answer: 3 weeks [TOM p970].)
+- Which viruses does docosanol inhibit? (Answer: Enveloped viruses such as HSV, CMV and human herpes virus 6 [TOM p970].)
+
+
+---
+
+<a id='om_m41_hepatitis'></a>
+## Anti-hepatitis Drugs
+**Category:** Oral Medicine: Drugs | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- HBV: aim to stop replication; HCV: aim to eradicate (TOM p970).
+- Interferon alpha works by the JAK STAT pathway and natural killer cells (TOM p970).
+- Chronic HBV: entecavir is the drug of choice in the flow chart (TOM p971).
+- Chronic HCV: peginterferon alpha with ribavirin (TOM p971).
+- Acute symptomatic HBV needs no antiviral (TOM p971).
+
+> [!TIP]
+> **Clinical Pearl:** Acute hepatitis B is watched, acute hepatitis C is treated (TOM p971).
+
+> [!NOTE]
+> **Layman's Intuition — Two Kinds of Tenant:**
+> Hepatitis B is kept quiet; hepatitis C is thrown out.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss the drug treatment of viral hepatitis.
+* **Short Notes (5 Marks each):** (a) Interferon alpha; (b) Drugs in chronic hepatitis B; (c) Treatment of hepatitis C.
+* **Brief Answers (2 Marks each):** (1) JAK STAT pathway; (2) Pegylated interferon; (3) Drug of choice in chronic HBV; (4) Ribavirin; (5) Treatment of acute HBV.
+
+### Say It Word for Word
+* **Interferon alpha:** "It is a low molecular weight glycoprotein cytokines produced by host cells in response to viral infections and some other inducers." *(TOM p970)*
+
+
+#### 2. Drugs and Aim
+
+### Drugs *(TOM p970)*
+Interferon alpha, lamivudine, ribavirin, entecavir, adefovir (printed aleofovir). In **HBV** they inhibit **replication**; in **HCV** the aim is viral **eradication**.
+
+
+#### 3. Interferon Alpha
+
+### Points *(TOM p970)*
+* **JAK STAT** pathway (Janus Kinase-Signal Transducers and Activators of Transcription) raises antiviral protein; also promotes **natural killer cells**.
+* **Interferon alfa-2b** is the only approved therapy with lasting effect in chronic HBV: 4 to 6 months gives remission in **25 to 50 percent**.
+* With **oral ribavirin** in HCV the response lasts significantly longer than with one drug.
+* **Pegylated** alpha-2a and 2b are superior to the conventional forms.
+* Lamivudine, ribavirin, entecavir and adefovir in low dose are combined with it.
+
+
+#### 4. Treatment Protocol
+
+### Flow Chart 41.2 *(TOM p971)*
+
+| Hepatitis | Treatment |
+| :--- | :--- |
+| **Acute HBV** | Symptomatic; no antiviral required |
+| **Acute HCV** | Peginterferon alpha + ribavirin |
+| **Chronic HBV** | **Entecavir** is the drug of choice. Alternatives: oral lamivudine, adefovir, tenofovir, telbivudine; subcutaneous interferon alpha-2b, peginterferon alpha-2a |
+| **Chronic HCV** | **Peginterferon alpha + ribavirin** is the treatment of choice |
+
+(Direct-acting tablets now used in hepatitis C are not in this chapter: extra.)
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Drugs shared with HIV:** lamivudine, tenofovir and emtricitabine also act on HBV *(TOM p972)*.
+
+**Must-draw:** Two by two box: HBV and HCV across, acute and chronic down, with the treatment in each cell; a liver at the center. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Hepatitis B versus Hepatitis C (TOM p970-971)
+
+| Point | HBV | HCV |
+| --- | --- | --- |
+| Aim | Stop replication | Eradicate virus |
+| Acute | No antiviral | Peginterferon + ribavirin |
+| Chronic | Entecavir | Peginterferon + ribavirin |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two by two box: HBV and HCV across, acute and chronic down, with the treatment in each cell; a liver at the center.
+
+
+### High-Yield Viva Voce Pearls
+- Aim of treatment in HBV? (Answer: Inhibit viral replication [TOM p970].)
+- Aim of treatment in HCV? (Answer: Viral eradication [TOM p970].)
+- What type of molecule is interferon alpha? (Answer: A low molecular weight glycoprotein cytokine [TOM p970].)
+- Pathway of interferon alpha? (Answer: JAK STAT [TOM p970].)
+- Which immune cells does it promote? (Answer: Natural killer cells [TOM p970].)
+- Remission with interferon alfa-2b in chronic HBV? (Answer: 25 to 50 percent [TOM p970].)
+- Length of that treatment? (Answer: 4 to 6 months [TOM p970].)
+- Partner of interferon in HCV? (Answer: Ribavirin [TOM p970].)
+- Which interferon is superior? (Answer: Pegylated alpha-2a and 2b [TOM p970].)
+- Drug of choice for chronic HBV? (Answer: Entecavir [TOM p971].)
+- Antiviral for acute HBV? (Answer: None required [TOM p971].)
+- Treatment of choice for chronic HCV? (Answer: Peginterferon alpha with ribavirin [TOM p971].)
+- Two oral alternatives in chronic HBV? (Answer: Lamivudine and adefovir [TOM p971].)
+
+
+---
+
+<a id='om_m41_art_principles'></a>
+## Antiretroviral Therapy: Principles, Classes and HAART
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Drugs prolong life; they do not cure HIV (TOM p970).
+- Start: acute syndrome, symptoms, pregnancy, CD4 below 350 (TOM p971).
+- Never as monotherapy: resistance (TOM p971).
+- HAART: two NRTIs with an NNRTI or a PI (TOM p972).
+- Efavirenz regimens are contraindicated in pregnancy (TOM p973).
+
+> [!TIP]
+> **Clinical Pearl:** Three drugs from two classes: the virus cannot mutate in three directions at once (rule from TOM p972; the reasoning is added).
+
+> [!NOTE]
+> **Layman's Intuition — Three Locks on One Door:**
+> The virus can pick one lock, seldom three together.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p974, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) HAART therapy (TB); (b) Indications for antiretroviral therapy; (c) Classification of anti-HIV drugs.
+* **Long Essay (15 Marks):** Classify antiretroviral drugs. Describe HAART with its regimens, advantages and disadvantages.
+* **Brief Answers (2 Marks each):** (1) CD4 count for starting therapy; (2) Integrase inhibitors; (3) Entry inhibitors; (4) Components of HAART; (5) Regimen safe in pregnancy.
+
+### Say It Word for Word
+* **HAART:** "Highly active antiretroviral therapy (HAART) with combination of three or more drugs replaces monotherapy, it consists of two NRTIs combined with an NNRTI or a PI." *(TOM p972)*
+* **Aim:** "The ideal goal of treatment would be to eradicate all virus infected cells and cure the infection." *(TOM p970)*
+
+
+#### 2. Classification
+
+### Flow Chart 41.1 *(TOM p969)*
+
+| Class | Drugs |
+| :--- | :--- |
+| **NRTI, nucleoside** | Zidovudine (AZT), stavudine (d4T), lamivudine (3TC), zalcitabine, didanosine, abacavir, emtricitabine |
+| **NRTI, nucleotide** | Tenofovir |
+| **NNRTI** | Efavirenz (EFV), etravirine, nevirapine (NVP), delavirdine |
+| **Protease inhibitor** | Saquinavir, ritonavir, indinavir, nelfinavir (NFV), fosamprenavir, lopinavir, atazanavir, darunavir, tipranavir |
+| **Entry inhibitor** | Enfuvirtide, maraviroc |
+| **Integrase inhibitor** | Raltegravir, elvitegravir |
+
+### Where They Act: Figure 41.2 *(TOM p971)*
+Enfuvirtide at **gp41**; maraviroc at the **CCR5** co-receptor; NRTI and NNRTI at **reverse transcriptase**; raltegravir and elvitegravir at **integrase**; protease inhibitors where viral **protein is activated**.
+
+
+#### 3. When to Start
+
+### Indications *(TOM p971)*
+1. **Acute infection syndrome.**
+2. **Chronic infection:** symptomatic disease, including HIV-associated nephropathy; or asymptomatic with **CD4+ T cells below 350/microL**, or **pregnancy**.
+3. **Post-exposure prophylaxis.**
+
+None of these drugs should be used alone.
+
+
+#### 4. HAART
+
+### Make-up *(TOM p972)*
+
+| Regimen | Used for |
+| :--- | :--- |
+| **3 NRTIs** | Initial or less advanced cases, viral load above 10000 RNA copies/mL |
+| **2 NRTIs + 1 NNRTI** | Advanced cases, short life expectancy, repeated failure, risk of multidrug resistance, high toxicity |
+| **2 NRTIs + 1 PI** | The same |
+
+Sometimes two PIs are combined; heavily treated patients with resistant strains may need several drugs from many classes.
+
+
+#### 5. Four Regimens Compared
+
+### Advantages and Disadvantages *(TOM p973)*
+All four are **simple and highly potent**.
+
+| Regimen | For | Against |
+| :--- | :--- | :--- |
+| **AZT + 3TC + EFV** | Less mitochondrial toxicity; less skin and liver toxicity than NVP; may be more potent than NVP | **Not in pregnancy or possible pregnancy**; CNS effects of EFV; anemia of AZT |
+| **AZT + 3TC + NVP** | Well tolerated; less mitochondrial toxicity; **allowed in pregnancy**; fewer CNS effects | More liver and skin toxicity; anemia of AZT; may be less potent |
+| **d4T + 3TC + EFV** | Well tolerated; **unlikely to cause anemia**; less skin and liver toxicity; may be more potent | **Not in pregnancy**; CNS effects; more mitochondrial toxicity |
+| **d4T + 3TC + NVP** | Well tolerated; no anemia; allowed in pregnancy; fewer CNS effects | More liver, skin and mitochondrial toxicity; may be less potent |
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Read a regimen by its letters:** AZT anemia, d4T mitochondria, EFV brain and fetus, NVP liver and skin *(TOM p973)*.
+
+**Must-draw:** HIV life cycle in one CD4 cell: gp41, CCR5, reverse transcriptase, integrase, protease, each with its drug class. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Efavirenz versus Nevirapine Regimens (TOM p973)
+
+| Point | EFV | NVP |
+| --- | --- | --- |
+| Pregnancy | Contraindicated | Allowed |
+| Toxicity | CNS | Liver, skin |
+| Potency | May be greater | May be less |
+
+
+##### Zidovudine versus Stavudine Regimens (TOM p973)
+
+| Point | AZT | d4T |
+| --- | --- | --- |
+| Anemia | Possible | Unlikely |
+| Mitochondrial toxicity | Less | More |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** HIV life cycle in one CD4 cell: gp41, CCR5, reverse transcriptase, integrase, protease, each with its drug class.
+
+
+### High-Yield Viva Voce Pearls
+- Does antiretroviral therapy cure HIV? (Answer: No, it prolongs and improves life [TOM p970].)
+- What does HAART stand for? (Answer: Highly active antiretroviral therapy [TOM p970].)
+- Usual make-up of HAART? (Answer: Two NRTIs with an NNRTI or a PI [TOM p972].)
+- CD4 count for starting in an asymptomatic patient? (Answer: Below 350/microL [TOM p971].)
+- Three groups in whom therapy is started regardless of count? (Answer: Acute syndrome, symptomatic disease and pregnancy [TOM p971].)
+- Why not monotherapy? (Answer: Resistance develops [TOM p971].)
+- Site of action of enfuvirtide? (Answer: gp41 [TOM p971].)
+- Site of action of maraviroc? (Answer: CCR5 co-receptor [TOM p971].)
+- Two integrase inhibitors? (Answer: Raltegravir and elvitegravir [TOM p969].)
+- Only nucleotide inhibitor listed? (Answer: Tenofovir [TOM p969].)
+- Which NNRTI is avoided in pregnancy? (Answer: Efavirenz [TOM p973].)
+- Main risk with nevirapine regimens? (Answer: Liver and skin toxicity [TOM p973].)
+- Which regimens spare the marrow? (Answer: Those with stavudine in place of zidovudine [TOM p973].)
+- When is a 3 NRTI regimen used? (Answer: Initial or less advanced cases [TOM p972].)
+- Four protease inhibitors? (Answer: Saquinavir, ritonavir, indinavir and nelfinavir [TOM p969].)
+
+
+---
+
+<a id='om_m41_nrti'></a>
+## Nucleoside and Nucleotide Reverse Transcriptase Inhibitors
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Prodrugs: host kinase makes the triphosphate (TOM p971).
+- Lack of a 3' hydroxyl group stops the DNA chain (TOM p971).
+- Zidovudine: marrow; didanosine: pancreas; stavudine: nerves and fat (TOM p972).
+- Zalcitabine: oral ulcers and stomatitis (TOM p972).
+- Abacavir: hypersensitivity with HLA B-5701; never restart (TOM p972).
+
+> [!TIP]
+> **Clinical Pearl:** Mouth ulcers in a patient on zalcitabine may be the drug, not the virus (TOM p972).
+
+> [!NOTE]
+> **Layman's Intuition — Brick Without a Hook:**
+> The wall takes the brick, but the next brick has nothing to hold.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the nucleoside reverse transcriptase inhibitors.
+* **Short Notes (5 Marks each):** (a) Zidovudine; (b) Lamivudine; (c) Abacavir; (d) Tenofovir.
+* **Brief Answers (2 Marks each):** (1) Chain termination; (2) Drug causing oral ulceration; (3) Interactions of zidovudine; (4) HLA B-5701; (5) Didanosine and food.
+
+### Say It Word for Word
+* **NRTI:** "These group of antireteroviral drugs are prodrugs, activated by host cell kinase to form triphosphates." *(TOM p971)*
+* **Tenofovir:** "Tenofovir is an acyclic nucleoside phosphonate diester analog of adenosine monophosphate." *(TOM p972)*
+
+
+#### 2. Mechanism
+
+### Two Hits *(TOM p971)*
+1. Triphosphates **competitively inhibit reverse transcriptase**.
+2. **Chain termination:** built into DNA, they lack the **3' hydroxyl group** on the ribose ring, so the next nucleotide cannot attach.
+
+Resistance emerges rapidly if used alone. All doses below are for combination use.
+
+
+#### 3. Zidovudine
+
+### Zidovudine, AZT (Retrovir) *(TOM p971-972)*
+* **Prototype; thymidine analog.** First antiretroviral approved for children.
+* **Uses:** HIV, needlestick prophylaxis, prevention of vertical transmission.
+* **Dose:** adult 200 mg every 8 hours or 300 mg twice a day; child 90 to 180 mg/m2 every 6 to 8 hours; with at least two other drugs.
+* **Adverse:** **marrow suppression**: megaloblastic anemia, thrombocytopenia, neutropenia; myopathy, lactic acidosis.
+* **Interactions:** ganciclovir (thrombocytopenia, avoid); **rifampicin** increases clearance; **paracetamol** increases toxicity by competing for glucuronidation.
+
+
+#### 4. Other Nucleosides
+
+### Compared *(TOM p972)*
+
+| Drug | Analog of | Special point | Adverse effect | Dose |
+| :--- | :--- | :--- | :--- | :--- |
+| **Didanosine** | Purine; competes with ATP | **Empty stomach**, 30 minutes before a meal | **Pancreatitis**, dose-related neuropathy, diarrhea, neutropenia, electrolytes | 200 mg twice a day above 60 kg; 125 mg below |
+| **Stavudine** | Thymidine | Strongest link with **lipodystrophy** | Dose limiting **neuropathy**, **lactic acidosis** (highest), pancreatitis | 1 mg/kg twice a day; 40 mg above 60 kg, 30 mg below |
+| **Lamivudine** | Deoxycytidine | **Best tolerated**; also HBV | Headache, fatigue, nausea, anorexia; no neuropathy or pancreatitis | 150 mg HIV, 100 mg hepatitis; child 4 mg/kg |
+| **Emtricitabine** | Cytidine with fluorine at position 5 | Longer half-life than lamivudine; HBV; resistance by **M184V** | | With tenofovir and efavirenz |
+| **Zalcitabine** | | **Least effective** | **Oral ulceration, stomatitis** | |
+| **Abacavir** | Guanosine, carbocyclic | Metabolized by **alcohol dehydrogenase**, others by the kidney | **Hypersensitivity** (fever, rash, fatigue, gut) with **HLA B-5701**: stop, never restart; myocardial infarction | |
+
+
+#### 5. Nucleotide: Tenofovir
+
+### Tenofovir *(TOM p972)*
+* Analog of adenosine monophosphate; the book says it needs **no bioactivation by kinase**.
+* Kidney excretion; absorption **increases with meals**; also acts on HBV.
+* Well tolerated; **flatulence** is the only significant side effect. **300 mg once a day.**
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Food rule:** didanosine without food, tenofovir with food *(TOM p972)*.
+
+**Must-draw:** DNA chain with a last block lacking its 3' OH hook; next nucleotide cannot attach. Beside it a list: drug and organ harmed. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Zidovudine versus Stavudine (TOM p971-972)
+
+| Point | Zidovudine | Stavudine |
+| --- | --- | --- |
+| Analog | Thymidine | Thymidine |
+| Main toxicity | Marrow | Peripheral nerve |
+| Also | Myopathy | Lipodystrophy |
+
+
+##### Nucleoside versus Nucleotide (TOM p971-972)
+
+| Point | Nucleoside | Nucleotide |
+| --- | --- | --- |
+| Activation | Host kinase needed | None, says the book |
+| Example | Lamivudine | Tenofovir |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** DNA chain with a last block lacking its 3' OH hook; next nucleotide cannot attach. Beside it a list: drug and organ harmed.
+
+
+### High-Yield Viva Voce Pearls
+- Which group is missing in NRTIs? (Answer: The 3' hydroxyl group [TOM p971].)
+- What activates NRTIs? (Answer: Host cell kinase [TOM p971].)
+- Prototype NRTI? (Answer: Zidovudine [TOM p971].)
+- Main toxicity of zidovudine? (Answer: Bone marrow suppression with anemia [TOM p972].)
+- Why avoid paracetamol with zidovudine? (Answer: It competes for glucuronidation and raises toxicity [TOM p972].)
+- First antiretroviral approved for children? (Answer: Zidovudine [TOM p971].)
+- Why is didanosine taken on an empty stomach? (Answer: Food reduces its bioavailability [TOM p972].)
+- NRTI causing pancreatitis? (Answer: Didanosine [TOM p972].)
+- NRTI most linked with lipodystrophy? (Answer: Stavudine [TOM p972].)
+- Best tolerated NRTI? (Answer: Lamivudine [TOM p972].)
+- NRTI causing oral ulceration? (Answer: Zalcitabine [TOM p972].)
+- Gene linked with abacavir hypersensitivity? (Answer: HLA B-5701 [TOM p972].)
+- How is abacavir metabolized? (Answer: By alcohol dehydrogenase [TOM p972].)
+- Dose of tenofovir? (Answer: 300 mg once a day [TOM p972].)
+- Mutation giving emtricitabine resistance? (Answer: M184V in reverse transcriptase [TOM p972].)
+- Two uses of zidovudine besides treatment? (Answer: Needlestick prophylaxis and preventing vertical transmission [TOM p971].)
+
+
+---
+
+<a id='om_m41_nnrti_pi_pep'></a>
+## NNRTIs, Protease Inhibitors and Post-exposure Prophylaxis
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- NNRTIs act at an allosteric site without phosphorylation (TOM p972).
+- Nevirapine: single dose to mother and neonate (TOM p972).
+- Protease inhibitors stop maturation of virions (TOM p972).
+- PEP: zidovudine + lamivudine within 48 hours, for 4 weeks (TOM p972).
+- After 72 hours PEP is of no use (TOM p972).
+
+> [!TIP]
+> **Clinical Pearl:** Needlestick in the clinic: wash, report, and take the first dose now; do not wait for the patient's HIV result (timing from TOM p972; washing the wound is added).
+
+> [!NOTE]
+> **Layman's Intuition — Fire in the Waste Bin:**
+> In the first two days a cup of water does it. After three the house is on fire.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe post-exposure prophylaxis for HIV in dental practice.
+* **Short Notes (5 Marks each):** (a) Non-nucleoside reverse transcriptase inhibitors; (b) Nevirapine; (c) Protease inhibitors; (d) Post-exposure prophylaxis.
+* **Brief Answers (2 Marks each):** (1) Allosteric inhibition; (2) Etravirine; (3) Two-drug PEP regimen; (4) Drugs avoided in PEP; (5) Why 48 hours matters.
+
+### Say It Word for Word
+* **Protease inhibitors:** "Protease inhibitors are drugs that acts by inhibiting enzyme protease required in maturation of infectious virions by inhibiting the post-translational modification of viral particles." *(TOM p972)*
+* **NNRTI:** "These are nucleoside unrelated compound that directly inhibits reverse transcriptase by acting at an allosteric site different from NRTIs, without the need for phosphorylation." *(TOM p972)*
+
+
+#### 2. NNRTIs
+
+### Class *(TOM p972)*
+* **Nevirapine, delavirdine, efavirenz, etravirine.**
+* Resistance and cross resistance by **point mutation** develop very rapidly.
+* Common: skin rash, headache, nausea.
+* **Etravirine** is second generation and works against HIV resistant to the first three.
+
+### Nevirapine *(TOM p972)*
+* Well absorbed; metabolized in the liver.
+* **Vertical transmission:** single **200 mg** to the mother in labor and single **2 mg/kg** to the neonate within 3 days of birth. The book compares 13 percent with 21.5 percent for zidovudine.
+* **Stevens-Johnson syndrome, toxic epidermal necrolysis, hepatotoxicity**; with its lesser effect these limit its use.
+* Dose 200 mg/day, later raised to 400 mg/day.
+
+
+#### 3. Protease Inhibitors
+
+### Class *(TOM p972)*
+Block the **protease** needed for maturation of infectious virions. Saquinavir, ritonavir, indinavir, nelfinavir, amprenavir, lopinavir, darunavir, tipranavir.
+
+
+#### 4. Post-exposure Prophylaxis
+
+### Dentist at Risk *(TOM p972)*
+**Needlestick injury** and **bloody saliva splashed in the eyes**.
+
+1. Rinse the eyes immediately and thoroughly with a sterile rinse.
+2. Decide on **clinical risk only**. Do not wait for the source patient's HIV test.
+3. Start a **two-drug regimen, AZT + 3TC, within 48 hours**.
+4. Continue for **4 weeks**: the optimal course is not known, but this appears to protect.
+
+| Question | Answer |
+| :--- | :--- |
+| **Why 48 hours?** | HIV multiplies in CD4+ cells of the regional nodes and reaches the blood by 48 hours |
+| **After 72 hours?** | Of no use, not recommended |
+| **Expanded regimen** | AZT, 3TC, **nelfinavir**; efavirenz may be considered |
+| **Avoid efavirenz** | In women who may be pregnant: teratogenic |
+| **Avoid nevirapine** | Life-threatening toxicity |
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Nevirapine paradox:** good for the newborn as a single dose, not allowed in PEP *(TOM p972)*.
+
+**Must-draw:** Time line 0, 48, 72 hours, 4 weeks: node to blood, green up to 48, red after 72; above it the needlestick and the two tablets. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### NRTI versus NNRTI (TOM p971-972)
+
+| Point | NRTI | NNRTI |
+| --- | --- | --- |
+| Site on the enzyme | Active site, competitive | Allosteric site |
+| Phosphorylation | Needed | Not needed |
+| Example | Zidovudine | Nevirapine |
+
+
+##### Basic versus Expanded PEP (TOM p972)
+
+| Point | Basic | Expanded |
+| --- | --- | --- |
+| Drugs | AZT + 3TC | Add nelfinavir or efavirenz |
+| Start | Within 48 hours | Within 48 hours |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Time line 0, 48, 72 hours, 4 weeks: node to blood, green up to 48, red after 72; above it the needlestick and the two tablets.
+
+
+### High-Yield Viva Voce Pearls
+- Where do NNRTIs bind? (Answer: An allosteric site on reverse transcriptase [TOM p972].)
+- Do NNRTIs need phosphorylation? (Answer: No [TOM p972].)
+- Four NNRTIs? (Answer: Nevirapine, delavirdine, efavirenz and etravirine [TOM p972].)
+- Second generation NNRTI? (Answer: Etravirine [TOM p972].)
+- Nevirapine dose to the mother in labor? (Answer: Single 200 mg [TOM p972].)
+- Nevirapine dose to the neonate? (Answer: Single 2 mg/kg within 3 days [TOM p972].)
+- Severe skin reactions of nevirapine? (Answer: Stevens-Johnson syndrome and toxic epidermal necrolysis [TOM p972].)
+- How do protease inhibitors act? (Answer: Prevent maturation of infectious virions [TOM p972].)
+- Two-drug PEP regimen? (Answer: Zidovudine and lamivudine [TOM p972].)
+- PEP must begin within? (Answer: 48 hours [TOM p972].)
+- PEP is useless after? (Answer: 72 hours [TOM p972].)
+- Duration of PEP? (Answer: 4 weeks [TOM p972].)
+- Two exposures that put a dentist at risk? (Answer: Needlestick and bloody saliva in the eyes [TOM p972].)
+- Drug never included in PEP? (Answer: Nevirapine [TOM p972].)
+- Why avoid efavirenz in women who may be pregnant? (Answer: Teratogenicity [TOM p972].)
+- Should PEP wait for the source's HIV test? (Answer: No [TOM p972].)
+
+
+---
+
 <a id='rad_r01_discovery_and_pioneers'></a>
 ## Discovery of X-rays and the Pioneers of Dental Radiology
 **Category:** Radiology: Physics and Biology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
@@ -124038,6 +125031,21 @@ The radiologist should be **closely involved** in office implant imaging, and th
 | **Vinca; taxane** | No assembly; no breakdown of tubulin | Vincristine neuropathy (TOM p964) |
 | **Cisplatin; carboplatin** | Kidney, ear; platelets | Both for head and neck (TOM p965) |
 | **Nadir** | 10 to 14 days | Mitomycin, nitrosourea 4 to 5 weeks (TOM p966) |
+
+
+#### TOM Chapter 41: Antiviral Drugs
+
+| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Acyclovir** | Viral thymidine kinase, then chain termination | HSV 200 mg x 5; zoster 800 mg every 4 hours (TOM p969) |
+| **Topicals** | Acyclovir 5 percent, penciclovir 1 percent, docosanol 10 percent | Penciclovir every 2 hours, 4 days (TOM p969-970) |
+| **Prodrugs** | Valacyclovir to acyclovir; famciclovir to penciclovir | Zoster 1 g x 3 or 500 mg x 3, 7 days (TOM p970) |
+| **CMV; resistant HSV** | Ganciclovir; foscarnet | Marrow; kidney (TOM p970) |
+| **Hepatitis** | Chronic B entecavir; C peginterferon with ribavirin | Acute B: no antiviral (TOM p971) |
+| **Start ART** | CD4 below 350, symptoms, pregnancy | Never one drug (TOM p971) |
+| **HAART** | 2 NRTI + NNRTI or PI | EFV not in pregnancy (TOM p972-973) |
+| **NRTI toxicity** | AZT marrow; ddI pancreas; d4T nerve | Zalcitabine: oral ulcers; abacavir: HLA B-5701 (TOM p972) |
+| **PEP** | AZT + 3TC within 48 hours, 4 weeks | Useless after 72 hours; no nevirapine (TOM p972) |
 
 
 ### High-Yield Viva Voce Pearls

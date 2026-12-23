@@ -1427,6 +1427,20 @@ CHAPTERS = [
 | **Vinca; taxane** | No assembly; no breakdown of tubulin | Vincristine neuropathy (TOM p964) |
 | **Cisplatin; carboplatin** | Kidney, ear; platelets | Both for head and neck (TOM p965) |
 | **Nadir** | 10 to 14 days | Mitomycin, nitrosourea 4 to 5 weeks (TOM p966) |"""
+            },
+            {
+                "title": "TOM Chapter 41: Antiviral Drugs",
+                "content": """| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Acyclovir** | Viral thymidine kinase, then chain termination | HSV 200 mg x 5; zoster 800 mg every 4 hours (TOM p969) |
+| **Topicals** | Acyclovir 5 percent, penciclovir 1 percent, docosanol 10 percent | Penciclovir every 2 hours, 4 days (TOM p969-970) |
+| **Prodrugs** | Valacyclovir to acyclovir; famciclovir to penciclovir | Zoster 1 g x 3 or 500 mg x 3, 7 days (TOM p970) |
+| **CMV; resistant HSV** | Ganciclovir; foscarnet | Marrow; kidney (TOM p970) |
+| **Hepatitis** | Chronic B entecavir; C peginterferon with ribavirin | Acute B: no antiviral (TOM p971) |
+| **Start ART** | CD4 below 350, symptoms, pregnancy | Never one drug (TOM p971) |
+| **HAART** | 2 NRTI + NNRTI or PI | EFV not in pregnancy (TOM p972-973) |
+| **NRTI toxicity** | AZT marrow; ddI pancreas; d4T nerve | Zalcitabine: oral ulcers; abacavir: HLA B-5701 (TOM p972) |
+| **PEP** | AZT + 3TC within 48 hours, 4 weeks | Useless after 72 hours; no nevirapine (TOM p972) |"""
             }
         ]
     }

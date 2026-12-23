@@ -2031,3 +2031,23 @@ PAIRS.extend([
     {'id': 'comp_m40_na', 'title': 'Neoadjuvant versus Adjuvant (TOM p962, p966)', 'table': [['Neoadjuvant', 'Before the main treatment'], ['Adjuvant', 'After the main treatment']]},
 ])
 # ---- END TOM Chapter 40
+
+
+# ---- BEGIN TOM Chapter 41
+PRESETS.update({
+    'om_m41_principles': {'title': 'Block One Step (TOM p968-969)', 'types': [{'name': 'Entry', 'badge': 'HIV', 'hemodynamics': 'Enfuvirtide | Maraviroc', 'summary': 'Fusion protein and co-receptor.'}, {'name': 'Uncoating', 'badge': 'Influenza', 'hemodynamics': 'Amantadine | Rimantadine', 'summary': 'Virus cannot open its shell.'}, {'name': 'Polymerase', 'badge': 'Herpes, HBV', 'hemodynamics': 'Acyclovir | Lamivudine', 'summary': 'Nucleic acid is not copied.'}, {'name': 'Protease', 'badge': 'HIV', 'hemodynamics': 'Ritonavir | Atazanavir', 'summary': 'Virions do not mature.'}, {'name': 'Release', 'badge': 'Influenza', 'hemodynamics': 'Oseltamivir | Zanamivir', 'summary': 'Neuraminidase is blocked.'}]},
+    'om_m41_acyclovir': {'title': 'Acyclovir by Use (TOM p969)', 'types': [{'name': 'Primary HSV', 'badge': 'Five times a day', 'hemodynamics': '200 mg', 'summary': 'Child 15 mg/kg.'}, {'name': 'Herpes labialis', 'badge': '5 days', 'hemodynamics': '400 mg four times a day', 'summary': 'Topical 5 percent also.'}, {'name': 'Zoster', 'badge': '7 to 14 days', 'hemodynamics': '800 mg every 4 hours', 'summary': 'Highest oral dose.'}, {'name': 'Prophylaxis', 'badge': 'HSV', 'hemodynamics': '200 mg x 3 | 400 mg x 2', 'summary': 'Prevents recurrence.'}]},
+    'om_m41_art_principles': {'title': 'Classes of Anti-HIV Drug (TOM p969, p971)', 'types': [{'name': 'NRTI', 'badge': 'Chain ends', 'hemodynamics': 'Zidovudine | Lamivudine', 'summary': 'False nucleoside.'}, {'name': 'NNRTI', 'badge': 'Allosteric', 'hemodynamics': 'Efavirenz | Nevirapine', 'summary': 'No phosphorylation.'}, {'name': 'PI', 'badge': 'Maturation', 'hemodynamics': 'Ritonavir | Nelfinavir', 'summary': 'Protease blocked.'}, {'name': 'Entry', 'badge': 'gp41, CCR5', 'hemodynamics': 'Enfuvirtide | Maraviroc', 'summary': 'Virus stays outside.'}, {'name': 'Integrase', 'badge': 'Viral DNA', 'hemodynamics': 'Raltegravir | Elvitegravir', 'summary': 'Not joined to host DNA.'}]},
+})
+SPOTTERS.extend([
+    {'id': 'spot_m41_zosk', 'title': 'Failing Kidneys on Treatment', 'clue': 'A dehydrated patient on an intravenous antiviral for severe herpes passes little urine.', 'diagnosis': 'Acyclovir nephrotoxicity.', 'viva_pearl': 'Hydration prevents it (TOM p969).'},
+    {'id': 'spot_m41_azt', 'title': 'Pale Patient on Therapy', 'clue': 'An HIV patient on combination treatment becomes pale, with low neutrophils and platelets.', 'diagnosis': 'Zidovudine marrow suppression.', 'viva_pearl': 'Paracetamol adds to the toxicity (TOM p972).'},
+    {'id': 'spot_m41_aba', 'title': 'Fever and Rash in the First Weeks', 'clue': 'Fever, rash and gut upset soon after starting a guanosine analog; HLA B-5701 positive.', 'diagnosis': 'Abacavir hypersensitivity.', 'viva_pearl': 'Stop and never restart (TOM p972).'},
+    {'id': 'spot_m41_needle', 'title': 'Pricked by a Used Needle', 'clue': 'A dentist is pricked during treatment of an HIV positive patient two hours ago.', 'diagnosis': 'Post-exposure prophylaxis is indicated.', 'viva_pearl': 'AZT with 3TC within 48 hours, for 4 weeks (TOM p972).'},
+])
+PAIRS.extend([
+    {'id': 'comp_m41_vf', 'title': 'Two Prodrugs (TOM p970)', 'table': [['Valacyclovir', 'Becomes acyclovir'], ['Famciclovir', 'Becomes penciclovir']]},
+    {'id': 'comp_m41_gf', 'title': 'Ganciclovir versus Foscarnet (TOM p970)', 'table': [['Ganciclovir', 'CMV; marrow'], ['Foscarnet', 'Resistant HSV; kidney']]},
+    {'id': 'comp_m41_nn', 'title': 'NRTI versus NNRTI (TOM p971-972)', 'table': [['NRTI', 'Competes at the active site'], ['NNRTI', 'Binds an allosteric site']]},
+])
+# ---- END TOM Chapter 41
