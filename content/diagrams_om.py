@@ -12602,3 +12602,176 @@ LAYMAN_ANALOGIES.update({
 })
 
 FLASHCARDS.update(_cards25(_chapters_of("om_introduction")))
+
+
+# ---------------------------------------------------------------- TOM Chapter 2 (neoplasm)
+
+def _nuc02(x, y, r=11, dark=False, rx=None):
+    return _oval(x, y, rx or r, r, "#4c1d95" if dark else "#a78bfa", "#1e1b4b", 1)
+
+
+def _svg_m02_bm():
+    b = lambda x, y: _field(x, y, 220, 130) + _oval(x, y, 58, 46, "#f9a8d4", "#fde047", 5) + "".join(_nuc02(x + a, y + c, 6) for a, c in ((-34, -8), (-16, -24), (4, -28), (24, -18), (36, 2), (18, 12), (-4, 4), (-24, 18), (4, 28), (26, 28))) + "".join(_path(f"M{x + k * 72} {y - 46} Q{x + k * 90} {y} {x + k * 72} {y + 46}", "#fda4af", 3) for k in (-1, 1))
+    m = lambda x, y: _field(x, y, 220, 130) + _rag(x, y, 74, 50, "#f9a8d4", "#ef4444") + "".join(_nuc02(x + a, y + c, r, True) for a, c, r in ((-34, -8, 9), (-14, -22, 6), (8, -24, 12), (32, -10, 8), (18, 10, 7), (-6, 4, 13), (-28, 18, 7), (6, 28, 9))) + _path(f"M{x - 18} {y + 24} l10 8 M{x - 18} {y + 32} l10 -8", "#fbbf24", 2.5) + _path(f"M{x + 60} {y - 62} V{y + 62}", "#dc2626", 9) + _dots([(x + 60, y - 6), (x + 60, y + 22), (x + 60, y + 44)], 5, "#4c1d95")
+    return _m12("BENIGN AND MALIGNANT TUMOR (TOM p30-31)", [("BENIGN: suffix OMA", b, [("Capsule; pushes the tissue; typical mitosis", _GRN)]), ("MALIGNANT", m, [("No capsule; invades vessel; atypical mitosis", _RED)])],
+        [("Sarcoma: mesenchyme", _YEL), ("Carcinoma: epithelium", _YEL), ("Cancer: crab in Latin", _WHT), ("Polarity lost", _RED)],
+        [("Growth exceeds, is uncoordinated and persists after the stimulus has stopped", _WHT)], cap=34, art=165)
+
+
+def _svg_m02_cycle():
+    import math as _m
+    def c(x, y):
+        r, a0 = "", -90
+        for n, span, col in (("G1", 150, "#60a5fa"), ("S", 110, "#f472b6"), ("G2", 65, "#fbbf24"), ("M", 35, "#34d399")):
+            a1 = a0 + span
+            p = lambda a, k: (x + k * _m.cos(_m.radians(a)), y + k * _m.sin(_m.radians(a)))
+            s, e, mid = p(a0 + 2, 64), p(a1 - 2, 64), p((a0 + a1) / 2, 88)
+            r += _path(f"M{s[0]:.0f} {s[1]:.0f} A64 64 0 0 1 {e[0]:.0f} {e[1]:.0f}", col, 18) + _t(round(mid[0]), round(mid[1]) + 4, n, col, 15, weight="700")
+            a0 = a1
+        return r + _t(x, y - 2, "DNA made", _WHT, 11) + _t(x, y + 14, "only in S", _WHT, 11) + _arr(x + 78, y - 78, x + 124, y - 90) + _t(x + 150, y - 88, "G0 rest", "#cbd5e1", 12)
+    def g(x, y):
+        r = _path(f"M{x - 150} {y - 90} V{y + 60} H{x + 160}", "#94a3b8", 2) + _path(f"M{x - 150} {y + 56} C{x + 10} {y + 50} {x + 40} {y + 10} {x + 60} {y - 8} S{x + 100} {y - 60} {x + 140} {y - 82}", "#ef4444", 3)
+        r += _line(x + 60, y - 8, x + 60, y + 60, _YEL, True) + _line(x + 140, y - 82, x + 140, y + 60, _RED, True)
+        r += _t(x + 60, y + 78, "30 doublings", _YEL, 11.5) + _t(x + 140, y + 78, "40", _RED, 12) + _t(x + 22, y - 22, "1 g: found", _YEL, 12) + _t(x + 78, y - 84, "1 kg: death", _RED, 12) + _t(x - 104, y + 40, "one cell", _WHT, 11.5)
+        return r
+    return _m12("CELL CYCLE AND TUMOR GROWTH (TOM p30, p34)", [("CELL CYCLE", c, []), ("GROWTH", g, [])],
+        [("Oncogene switched on", _RED), ("Anti-oncogene switched off", _RED), ("Growth fraction", _WHT), ("Production exceeds loss", _YEL)],
+        [("Transformation, growth, local invasion, distant metastasis", _GRN)], cap=12, art=215)
+
+
+def _svg_m02_epi():
+    def b(x, y):
+        r = _person(x, y + 6, 1.5)
+        for i, (n, o, c) in enumerate((("Cigarette", "mouth to lung, pancreas, bladder", "#94a3b8"), ("Alcohol", "esophagus, liver", "#fbbf24"), ("Betel nut", "cheek, tongue", "#ef4444"), ("Fat, low fiber", "colon", "#fb923c"))):
+            yy = y - 74 + 44 * i
+            r += _box(x - 300, yy, 130, 30, n, c, 12) + _arr(x - 164, yy + 15, x - 52, yy + 15, c) + _arr(x + 52, yy + 15, x + 84, yy + 15, c) + _t(x + 92, yy + 19, o, _WHT, 12, "start")
+        return r
+    return _m12("PREDISPOSING FACTORS (TOM p30-32)", [("HABIT AND CANCER", b, [])],
+        [("Relatives: risk 3 times", _YEL), ("Genetic: up to 5 percent", _WHT), ("Japan: stomach 5 times", _WHT), ("Past the fifth decade", _WHT)],
+        [("Men more, except breast, gallbladder, thyroid", _WHT), ("Preneoplastic: leukoplakia, atrophic glossitis, cirrhosis, chronic irritation, neurofibromas", _RED)], cap=12, art=190)
+
+
+def _svg_m02_chem():
+    return _flow16("CHEMICAL CARCINOGENESIS (TOM p32)", [
+        ("Procarcinogen", "Benzapyrene, aflatoxin, aromatic amines", _YEL), ("P-450 oxidase", "Metabolic activation; direct agents skip this step", None), ("Electrophile", "Electron deficient, binds electron rich parts", None),
+        ("DNA damage", "Miscoding error: INITIATION, mostly irreversible", _RED), ("One division", "Damage becomes permanent: the initiated cell", _RED), ("Promoter", "Phorbol, phenol, phenobarbital, saccharine: no DNA damage", _GRN),
+        ("Clone", "Initiated cell proliferates", _GRN), ("Tumor", "Two initiators together are cocarcinogens", _RED), ("Pyrrhic victory", "Alkylating drug cures one cancer, evokes leukemia", "#c084fc")],
+        [("The promoter works only after the initiator", _YEL)])
+
+
+def _svg_m02_phys():
+    def r1(x, y):
+        s = _oval(x + 30, y, 92, 66, "#1e3a5f", "#93c5fd", 2) + _oval(x + 62, y, 38, 34, "#312e81", "#a78bfa", 2)
+        s += _path(" ".join(f"M{x + 40 + 9 * i} {y - 14 + (i % 2) * 28} L{x + 49 + 9 * i} {y + 14 - (i % 2) * 28}" for i in range(5)), "#f472b6", 3)
+        s += _arr(x - 160, y - 34, x + 24, y - 10, _YEL, 3) + _arr(x - 160, y + 24, x - 34, y + 24, _YEL, 3) + _oval(x - 18, y + 26, 13, 11, "#38bdf8", "#e0f2fe") + _t(x - 18, y + 30, "H2O", "#0c4a6e", 9, weight="700") + _arr(x - 2, y + 24, x + 24, y + 12, _RED, 2.5)
+        return s + _t(x - 130, y - 48, "direct", _YEL, 12) + _t(x - 104, y + 46, "through water", _YEL, 12) + _t(x + 4, y + 48, "free radical", "#fca5a5", 11) + _t(x + 62, y + 50, "DNA", "#f472b6", 11)
+    def h(x, y):
+        s = _person(x, y, 1.35)
+        return s + _dots([(x, y - 44)], 4, _YEL) + _oval(x - 9, y - 18, 5, 5, "#f472b6") + _oval(x + 9, y - 18, 5, 5, "#f472b6") + _oval(x - 7, y - 3, 8, 5, "#9a3412", "#fdba74") + _oval(x, y + 14, 6, 6, "#ef4444") + _lb30(x, y, [(4, -44, "thyroid", _YEL, 1), (14, -18, "breast", "#f472b6", 1), (-14, -3, "liver: steroids, pill", "#fdba74", -1), (6, 14, "endometrium: estrogen", "#f87171", 1)], 48)
+    return _m12("PHYSICAL AND HORMONAL CARCINOGENESIS (TOM p32-33)", [("RADIATION AND THE CELL", r1, []), ("HORMONE SENSITIVE ORGANS", h, [])],
+        [("Leukemia, thyroid, skin", _RED), ("Breast, lung, salivary", _RED), ("Long latent period", _YEL), ("Low dose can be repaired", _GRN)],
+        [("Mother on estrogen in pregnancy: vaginal adenocarcinoma in the daughter", _WHT)], cap=12, art=190)
+
+
+def _svg_m02_virus():
+    def c(x, y):
+        s = _oval(x, y, 210, 82, "#1e3a5f", "#93c5fd", 2.5) + _oval(x + 74, y, 88, 56, "#312e81", "#a78bfa", 2) + _hiv32(x - 262, y - 30, 0.55) + _arr(x - 226, y - 26, x - 184, y - 18)
+        s += _path(f"M{x - 172} {y - 12} q10 -10 20 0 t20 0", "#fbbf24", 3) + _t(x - 152, y - 28, "RNA", _YEL, 12) + _arr(x - 126, y - 12, x - 96, y - 12) + _path(f"M{x - 88} {y - 12} h44", "#f472b6", 3) + _t(x - 66, y - 26, "one strand", "#f472b6", 11) + _t(x - 112, y + 12, "reverse transcriptase", _GRN, 11)
+        s += _arr(x - 40, y - 12, x - 8, y - 12) + _path(f"M{x} {y - 16} h48 M{x} {y - 8} h48", "#f472b6", 3) + _t(x + 28, y - 26, "provirus", _WHT, 11)
+        s += _path(f"M{x + 22} {y + 20} h100 M{x + 22} {y + 28} h100", "#c4b5fd", 3) + _path(f"M{x + 56} {y + 20} h36 M{x + 56} {y + 28} h36", "#f472b6", 4) + _arr(x + 40, y - 2, x + 66, y + 14) + _t(x + 74, y + 44, "joined to host DNA", _WHT, 11)
+        return s + _arr(x + 166, y + 6, x + 226, y - 6, _RED) + _hiv32(x + 262, y - 12, 0.5) + _t(x + 262, y + 34, "budding", _WHT, 11.5)
+    return _m12("VIRAL CARCINOGENESIS (TOM p33-34)", [("RNA VIRUS IN THE CELL", c, [])],
+        [("gag: core", _YEL), ("env: envelope", _YEL), ("pol: reverse transcriptase", _YEL), ("20 percent of cancers", _RED)],
+        [("RNA: acute, slow, HTLV.   DNA: papova, herpes, adeno, pox, hepadna", _WHT), ("DNA virus: replication lyses the cell; integration transforms it.   Vitamins C and E scavenge free radicals", _GRN)], cap=12, art=190)
+
+
+def _svg_m02_theory():
+    p = _open14(470, "THEORIES OF CARCINOGENESIS (TOM p34-36)")
+    data = (("TISSUE", _YEL, (("Cohnheim 1875", "misplaced embryonic cells"), ("Waldeyer, Thiersch", "connective tissue loses check"), ("Ribbert 1911", "tissue tension lost"))),
+            ("CELL", "#fb923c", (("Boveri", "abnormal chromosomes"), ("Hansmann", "return to embryonic type"), ("Haddow", "adaptation; enzyme poison"))),
+            ("GENE", "#f472b6", (("Genetic: most popular", "c-onc on, anti-onc off"), ("Epigenetic", "switches, not the gene"), ("Feedback deletion", "repressor changed"))),
+            ("VIRUS, IMMUNITY", "#93c5fd", (("Gye, Barnand 1925", "virus takes part"), ("Surveillance", "guard fails: AIDS"), ("Self-marker", "lost, so unseen"))),
+            ("CLONE", _GRN, (("Monoclonal", "G6PD in leiomyoma"), ("Polyclonal", "several cells interact"), ("Multistep", "dysplasia, in situ, invasive"))))
+    p.append(_line(104, 66, 796, 66, "#94a3b8") + _line(450, 46, 450, 66, "#94a3b8"))
+    for i, (n, c, rows) in enumerate(data):
+        x = 104 + 173 * i
+        p.append(_line(x, 66, x, 80, c) + _box(x - 80, 80, 160, 34, n, c, 12))
+        for j, (a, b) in enumerate(rows):
+            y = 128 + 98 * j
+            p.append(_line(x, y - 14, x, y, c) + f'<rect x="{x - 80}" y="{y}" width="160" height="84" rx="7" fill="#13223e" stroke="{c}" stroke-width="1"/>' + _t(x, y + 26, a, c, 11.5, weight="700") + _wrap(x, y + 48, [b], 24, 11, 15))
+    p.append(_t(450, 446, "Normal cells hold the secret of cancer as proto-oncogenes", _WHT, 12) + "</svg>")
+    return "".join(p)
+
+
+def _svg_m02_meta():
+    def s(x, y):
+        r = _path(f"M{x - 200} {y + 30} H{x + 200} M{x - 200} {y + 66} H{x + 200}", "#ef4444", 3) + f'<rect x="{x - 200}" y="{y + 32}" width="400" height="32" fill="#7f1d1d" opacity="0.5"/>'
+        r += _rag(x - 140, y - 38, 44, 34, "#c084fc", "#f5d0fe") + _dots([(x - 92, y - 10), (x - 82, y + 6), (x - 76, y + 26)], 7, "#c084fc") + _dots([(x - 30, y + 48), (x - 16, y + 52), (x - 20, y + 42), (x + 36, y + 48), (x + 48, y + 46)], 7, "#c084fc") + _dots([(x + 92, y + 28), (x + 100, y + 8)], 7, "#c084fc") + _rag(x + 144, y - 36, 38, 30, "#c084fc", "#f5d0fe")
+        r += _path(f"M{x + 150} {y + 30} Q{x + 172} {y + 4} {x + 158} {y - 12}", "#ef4444", 3)
+        for n, a, b in (("1 break", -140, -82), ("2 invade", -46, -8), ("3 enter", -112, 86), ("4 survive", 0, 86), ("5 emerge", 100, 86), ("6 multiply", 144, -78)):
+            r += _t(x + a, y + b, n, _YEL, 12)
+        return r
+    def b(x, y):
+        return _person(x, y, 1.45) + _dots([(x - 8, y - 48)], 4, _RED) + _oval(x - 12, y - 34, 4, 4, "#fbbf24") + _oval(x - 9, y - 15, 7, 10, "#93c5fd") + _oval(x + 9, y - 15, 7, 10, "#93c5fd") + _oval(x - 7, y + 3, 9, 5, "#9a3412", "#fdba74") + _lb30(x, y, [(-12, -44, "mouth to neck nodes", _YEL, -1), (16, -15, "body veins to lung", "#93c5fd", 1), (-16, 3, "gut to liver", "#fdba74", -1)], 44)
+    return _m12("METASTASIS (TOM p36-37)", [("SIX STEPS", s, []), ("USUAL PLACES", b, [])],
+        [("Lymph: carcinoma", _YEL), ("Blood: veins", _RED), ("Cavities, nerve sheath", _WHT), ("Seed and soil: Ewing", _GRN)],
+        [("Control: proteolysis, adhesion, angiogenesis, cell immunity, genes", _WHT)], cap=12, art=200)
+
+
+def _svg_m02_grade():
+    def f(k):
+        def d(x, y):
+            r = _field(x, y, 176, 116)
+            if k == 1: r += "".join(_oval(x + a, y + b, 22, 20, "#fecaca", "#fb7185", 2) + _oval(x + a, y + b, 14, 12, "#fde68a", "#f97316", 2) + _oval(x + a, y + b, 6, 5, "#f97316", "none", 0) for a, b in ((-46, -18), (8, 18), (54, -24)))
+            if k == 2: r += _oval(x - 40, y - 12, 18, 16, "#fecaca", "#fb7185", 2) + _oval(x - 40, y - 12, 8, 7, "#f97316", "none", 0)
+            n = {1: ((-70, 30, 5), (-10, -36, 5), (-34, 34, 5), (66, 24, 5)), 2: ((0, -30, 7), (26, -8, 6), (56, -28, 7), (10, 24, 6), (-20, 34, 7), (50, 26, 8), (-62, 32, 6)), 3: tuple((-66 + 22 * (i % 7), -36 + 24 * (i // 7) + (i % 3) * 4, 6 + (i * 5) % 4) for i in range(24)), 4: tuple((-72 + 16 * (i % 10), -42 + 17 * (i // 10) + (i % 3) * 5, 6 + (i * 7) % 6) for i in range(48))}[k]
+            return r + "".join(_nuc02(x + a, y + b, c, k > 1) for a, b, c in n)
+        return d
+    w = _m12("GRADING (TOM p37)", [("BRODER I", f(1), [("Below 25 percent. Keratin pearls", _GRN)]), ("BRODER II", f(2), [("25 to 50 percent. Some keratin", _YEL)]), ("BRODER III", f(3), [("50 to 75 percent. No keratin", "#fb923c")]), ("BRODER IV", f(4), [("Over 75 percent. Origin unclear", _RED)])],
+        [("CIN I: below 1/3", _GRN), ("CIN II: 1/3 to 2/3", _YEL), ("CIN III: full, in situ", _RED)],
+        [("Percent of anaplastic cells.   Warren: 1-2, 3-5, 6 or more abnormal mitoses per high power field", _WHT)], cap=36, art=130)
+    return w
+
+
+def _svg_m02_stage():
+    def r1(x, y):
+        s = ""
+        for i, (n, sz, c) in enumerate((("T1", 10, _GRN), ("T2", 20, _YEL), ("T3", 30, "#fb923c"))):
+            s += _rag(x - 88 + 74 * i + 8 * i, y - 46, sz, sz * 0.86, "#7e22ce", c) + _t(x - 88 + 82 * i, y + 4, n, c, 13, weight="700")
+        s += _t(x - 88, y + 20, "to 2 cm", _WHT, 10.5) + _t(x - 6, y + 20, "2 to 4 cm", _WHT, 10.5) + _t(x + 76, y + 20, "over 4 cm", _WHT, 10.5)
+        return s + _box(x - 118, y + 44, 236, 30, "T4: any size, invades bone, nerve, skin", _RED, 11)
+    def n1(x, y):
+        s = _prof(x - 56, y, 1.0) + _node27(x - 46, y + 44, 8, _YEL)
+        for i, (n, t, c) in enumerate((("N1", "one, under 3 cm", _YEL), ("N2a", "one, 3 to 6 cm", "#fb923c"), ("N2b", "many, same side", "#fb923c"), ("N2c", "other or both sides", "#fb923c"), ("N3", "over 6 cm, fixed", _RED))):
+            s += _t(x + 22, y - 62 + 30 * i, n, c, 12, "start", "700") + _t(x + 50, y - 62 + 30 * i, t, _WHT, 9.5, "start")
+        return s
+    def st(x, y):
+        s = ""
+        for i, (a, b, c) in enumerate((("1", "T1 N0", _GRN), ("2", "T2 N0", "#a3e635"), ("3", "T3 N0, or N1", _YEL), ("4A", "T4, or N2", "#fb923c"), ("4B", "N3", "#f87171"), ("4C", "M1", _RED))):
+            w = 90 + 26 * i
+            s += f'<rect x="{x - 118}" y="{y - 84 + 28 * i}" width="{w}" height="23" rx="4" fill="#13223e" stroke="{c}" stroke-width="1.5"/>' + _t(x - 108, y - 68 + 28 * i, a, c, 12, "start", "700") + _t(x - 82, y - 68 + 28 * i, b, _WHT, 10.5, "start")
+        return s
+    return _m12("STAGING (TOM p37-39)", [("TUMOR", r1, []), ("NODE", n1, []), ("AJC STAGE", st, [])],
+        [("Denoix 1940s; UICC", _WHT), ("Dukes: 100, 70, 30 percent cure", _YEL), ("STNMP adds site, pathology", _WHT)],
+        [("Objectives: plan, prognosis, evaluate, exchange information, investigate", _GRN)], cap=12, art=185)
+
+
+REGISTRY.update({
+    "om_m02_neoplasm_benign_malignant": _svg_m02_bm, "om_m02_cell_cycle_tumor_growth": _svg_m02_cycle, "om_m02_epidemiologic_factors_preneoplastic": _svg_m02_epi, "om_m02_chemical_carcinogenesis": _svg_m02_chem, "om_m02_physical_hormonal_carcinogenesis": _svg_m02_phys,
+    "om_m02_viral_oxidative_carcinogenesis": _svg_m02_virus, "om_m02_theories_carcinogenesis": _svg_m02_theory, "om_m02_metastasis": _svg_m02_meta, "om_m02_grading_of_tumors": _svg_m02_grade, "om_m02_staging_of_tumors": _svg_m02_stage,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m02_neoplasm_benign_malignant": {"title": "Balloon and Weed", "analogy": "A benign tumor is a balloon swelling in a box. A malignant one is a weed whose roots creep into the neighbor's garden."},
+    "om_m02_cell_cycle_tumor_growth": {"title": "Lily Pond", "analogy": "Lilies double each day. For most of the month nobody notices; then in a few days the pond is full."},
+    "om_m02_epidemiologic_factors_preneoplastic": {"title": "Seed, Soil and Weather", "analogy": "Family gives a little of the risk. Habit, food and place give most of it."},
+    "om_m02_chemical_carcinogenesis": {"title": "Spark and Bellows", "analogy": "The initiator strikes the spark. The promoter is the bellows: useless without a spark, dangerous after it."},
+    "om_m02_physical_hormonal_carcinogenesis": {"title": "Sunburnt Page and Overworked Machine", "analogy": "Radiation burns letters off the instruction page. Hormones run the copying machine day and night until it prints an error."},
+    "om_m02_viral_oxidative_carcinogenesis": {"title": "Page Slipped into the Manual", "analogy": "The virus slips its own page into the cell's manual. The cell reads on and follows the wrong orders."},
+    "om_m02_theories_carcinogenesis": {"title": "Many Witnesses, One Crime", "analogy": "One saw a lost cell, one a broken gene, one a sleeping guard. Each saw part of the same event."},
+    "om_m02_metastasis": {"title": "Seeds on the Wind", "analogy": "Many seeds blow away, few land, and only the one on the right soil grows."},
+    "om_m02_grading_of_tumors": {"title": "Copy of a Copy", "analogy": "A first copy still looks like the original. After many copies nobody can tell what the picture was."},
+    "om_m02_staging_of_tumors": {"title": "Map of a Fire", "analogy": "Which room, how far into the corridor, has it jumped to the next house: tumor, node, metastasis."},
+})
+
+FLASHCARDS.update(_cards25(_chapters_of("om_neoplasm")))

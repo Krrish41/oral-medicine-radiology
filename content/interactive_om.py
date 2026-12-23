@@ -1791,3 +1791,25 @@ SPOTTERS.extend([
 PAIRS.extend([
     {"id": "comp_m01_dx", "title": "Diagnosis versus Oral Diagnosis (TOM p28)", "table": [["Diagnosis", "Process and opinion"], ["Oral diagnosis", "Art of identifying oral disease"]]},
 ])
+
+
+# ---- TOM Chapter 2 (neoplasm)
+PRESETS.update({
+    "om_m02_chemical_carcinogenesis": {"title": "Groups of Carcinogens (TOM p32-33)", "types": [{"name": "Chemical", "badge": "Initiator or promoter", "hemodynamics": "Direct | Indirect | Promoter", "summary": "Alkylating agents, hydrocarbons, amines, aflatoxin."}, {"name": "Physical", "badge": "Radiation", "hemodynamics": "UV | Ionizing | Injury", "summary": "Leukemia, thyroid, skin, breast, lung, salivary glands."}, {"name": "Hormonal", "badge": "Estrogen", "hemodynamics": "Endometrium | Breast | Liver", "summary": "Organs that proliferate under excess hormone."}, {"name": "Biologic", "badge": "Virus", "hemodynamics": "RNA | DNA", "summary": "About 20 percent of all cancers."}]},
+    "om_m02_viral_oxidative_carcinogenesis": {"title": "DNA Oncogenic Viruses (TOM p33)", "types": [{"name": "Papovavirus", "badge": "HPV", "hemodynamics": "Papilloma | Polyoma | SV-40", "summary": "Human papilloma virus group."}, {"name": "Herpes virus", "badge": "EBV", "hemodynamics": "EBV | HHV | CMV", "summary": "Also Lucke's frog and Marek's disease virus."}, {"name": "Adenovirus", "badge": "Not in man", "hemodynamics": "Pharyngitis", "summary": "Sarcoma in hamsters only."}, {"name": "Poxvirus", "badge": "Skin", "hemodynamics": "Molluscum contagiosum", "summary": "Myxomatosis in rabbits."}, {"name": "Hepadnavirus", "badge": "HBV", "hemodynamics": "Hepatitis | Cirrhosis", "summary": "Hepatocellular carcinoma."}]},
+    "om_m02_grading_of_tumors": {"title": "Broder's Classification (TOM p37)", "types": [{"name": "Grade I", "badge": "Below 25 percent", "hemodynamics": "Keratin pearls", "summary": "Well differentiated."}, {"name": "Grade II", "badge": "25 to 50 percent", "hemodynamics": "Occasional keratin", "summary": "Moderately differentiated."}, {"name": "Grade III", "badge": "50 to 75 percent", "hemodynamics": "No keratinization", "summary": "Disorderly, poorly differentiated cells."}, {"name": "Grade IV", "badge": "Over 75 percent", "hemodynamics": "Origin not identifiable", "summary": "Poorly differentiated."}]},
+    "om_m02_staging_of_tumors": {"title": "AJC Stage Grouping (TOM p38)", "types": [{"name": "Stage 1", "badge": "T1 N0", "hemodynamics": "Up to 2 cm", "summary": "No node."}, {"name": "Stage 2", "badge": "T2 N0", "hemodynamics": "2 to 4 cm", "summary": "No node."}, {"name": "Stage 3", "badge": "T3 or N1", "hemodynamics": "Over 4 cm, or one small node", "summary": "T3 N0; T1 to T3 with N1."}, {"name": "Stage 4", "badge": "A, B, C", "hemodynamics": "T4 or N2 | N3 | M1", "summary": "4A, 4B and 4C."}]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m02_pearl", "title": "Pink Onion Rings", "clue": "Biopsy of a tongue ulcer: sheets of mature squamous cells with round layered pink bodies and few odd nuclei.", "diagnosis": "Broder's grade I squamous cell carcinoma.", "viva_pearl": "Less than 25 percent anaplastic cells, keratin pearls (TOM p37)."},
+    {"id": "spot_m02_stage", "title": "Stage This Patient", "clue": "Tumor of 3 cm on the tongue, one mobile node of 2 cm on the same side, no distant spread.", "diagnosis": "T2 N1 M0: stage 3.", "viva_pearl": "N1 is a single ipsilateral node under 3 cm (TOM p38)."},
+    {"id": "spot_m02_pyrr", "title": "Cured, Then Ill Again", "clue": "Years after cyclophosphamide for one cancer the patient has leukemia.", "diagnosis": "Alkylating agent carcinogenesis: Pyrrhic victory.", "viva_pearl": "Direct-acting carcinogen, no activation needed (TOM p32)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m02_bm", "title": "Benign versus Malignant (TOM p31)", "table": [["Benign", "Capsule", "No metastasis"], ["Malignant", "No capsule", "Metastasis"]]},
+    {"id": "comp_m02_ip", "title": "Initiation versus Promotion (TOM p32)", "table": [["Initiation", "DNA mutated"], ["Promotion", "DNA not damaged"]]},
+    {"id": "comp_m02_gs", "title": "Grading versus Staging (TOM p37)", "table": [["Grading", "Differentiation under the microscope"], ["Staging", "Extent of spread in the patient"]]},
+    {"id": "comp_m02_ge", "title": "Genetic versus Epigenetic (TOM p35)", "table": [["Genetic", "Change in DNA"], ["Epigenetic", "Change in activators or suppressors"]]},
+])

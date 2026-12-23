@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2.
 """
 
 CHAPTERS = [
@@ -1070,6 +1070,25 @@ CHAPTERS = [
 | **Goal** | Education, research, service | For professionals and the public (TOM p28) |
 | **Compromised patients** | Four reasons for the rise | Age, ambulatory care, longer life, access (TOM p29) |
 | **Imaging** | Useful in orofacial pain | Not in mucosal soft-tissue lesions (TOM p29) |"""
+            },
+            {
+                "title": "44. Oral Medicine Chapter 2: Neoplasm",
+                "content": """| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Neoplasm** | Exceeds, uncoordinated, persists | Benign oma, sarcoma, carcinoma (TOM p30) |
+| **Cell cycle** | G1, S, G2, M; G0 rest | DNA is made only in S (TOM p30) |
+| **Growth** | 30 doublings 1 g; 10 more 1 kg | Detectable; maximum compatible with life (TOM p34) |
+| **Heredity** | Relatives 3 times | Genetic cancers up to 5 percent (TOM p30) |
+| **Carcinogens** | Chemical, physical, hormonal, biologic | Initiator first, promoter after (TOM p32) |
+| **Radiation cancers** | Leukemia, thyroid, skin, breast, lung, salivary | Long latent period (TOM p33) |
+| **Viral cancers** | 20 percent | RNA three groups, DNA five groups (TOM p33) |
+| **Theories** | Cohnheim 1875, Ribbert 1911, Gye 1925 | Genetic theory most popular (TOM p34-35) |
+| **Metastasis** | Six steps | Mouth to neck nodes; gut to liver; systemic to lung (TOM p36) |
+| **Broder** | Below 25, 25-50, 50-75, over 75 percent | Grade I has keratin pearls (TOM p37) |
+| **CIN; Warren** | Thirds of epithelium; 1-2, 3-5, 6 or more mitoses | CIN III is carcinoma in situ (TOM p37) |
+| **TNM** | T 2 and 4 cm; N 3 and 6 cm | Denoix 1940s, UICC (TOM p38) |
+| **AJC stages** | 3: T3 or N1; 4A: T4 or N2; 4B: N3; 4C: M1 | Stage 1 T1, stage 2 T2 (TOM p38) |
+| **Dukes** | A 100, B 70, C 30 percent cure | Bowel cancer (TOM p38) |"""
             }
         ]
     }
