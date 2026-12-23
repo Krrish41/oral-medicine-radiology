@@ -1581,6 +1581,20 @@ CHAPTERS = [
 | **Behcet, Reiter** | Genital ulcer, uveitis; urethritis, arthritis | (TOM p1043, p1050) |
 | **Melkersson, Grinspan** | Lip, palsy, tongue; lichen, sugar, pressure | (TOM p1046, p1048) |
 | **Frey, Horner, Ramsay Hunt** | Sweat on eating; small pupil; zoster | (TOM p1043-1050) |"""
+            },
+            {
+                "title": "TOM Chapter 52: Geriatrics: Role of the Oral Physician",
+                "content": """| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Age groups** | 65-74, 75-84, 85 and above | Young-old, old, old-old (TOM p1054) |
+| **Disability groups** | Well, frail, dependent, severely disabled | Winkler: hardy, senile (TOM p1054) |
+| **Saliva in age** | Ptyalin low, mucus high | Poor starch digestion, loose denture (TOM p1054) |
+| **Bone in age** | 3 percent a decade; 9 after menopause | Porosity 4 to 10 percent (TOM p1054) |
+| **Heart** | 6 months after infarct; amoxicillin 2 g | Raise chair slowly (TOM p1056) |
+| **Warfarin** | INR within 24 hours | Azoles, NSAIDs increase it (TOM p1056) |
+| **Diabetes** | Low sugar shows as confusion | Treat infection fast (TOM p1056) |
+| **Cancer** | Biopsy at 3 to 4 weeks | Extract before radiotherapy (TOM p1057) |
+| **Dry mouth** | Pilocarpine, fluoride, 2 percent methylcellulose | Nystatin 50 percent sugar (TOM p1057-1058) |"""
             }
         ]
     }

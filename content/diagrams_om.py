@@ -16277,3 +16277,97 @@ LAYMAN_ANALOGIES.update({"om_m51_" + k: {"title": t, "analogy": a} for k, t, a i
 )})
 FLASHCARDS.update(_cards25(_chapters_of("om_syndromes")))
 # ---- END TOM Chapter 51
+
+
+# ---- BEGIN TOM Chapter 52
+# ---------------------------------------------------------------- TOM Chapter 52 (geriatrics)
+
+def _svg_m52_classification():
+    p = _open14(460, "CLASSIFICATION OF THE ELDERLY (TOM p1054)")
+    p.append(_line(70, 100, 830, 100, "#94a3b8"))
+    for x, a, n, c in ((190, "65-74", "YOUNG-OLD", _GRN), (450, "75-84", "OLD", _YEL), (710, "85 and above", "OLD-OLD", _RED)):
+        p.append(_oval(x, 100, 8, 8, "#38bdf8", "#e2e8f0", 1.5) + _t(x, 82, n, c, 14, weight="700") + _t(x, 128, a, _WHT, 13))
+    for i, (n, a, b, c) in enumerate((("WELL", "one or two minor illnesses", "independent", _GRN), ("FRAIL", "minor and major, on drugs", "lives with support", _YEL), ("DEPENDENT", "incapacitated", "homebound", "#fdba74"), ("SEVERELY DISABLED", "steady maintenance", "skilled nursing", _RED))):
+        x, y = 40 + 208 * i, 160 + 34 * i
+        p.append(f'<rect x="{x}" y="{y}" width="196" height="{366 - y}" rx="6" fill="{_PANEL}" stroke="{_ACCENT}"/>' + _t(x + 98, y + 24, n, c, 13, weight="700") + _t(x + 98, y + 48, a, _WHT, 12) + _t(x + 98, y + 68, b, _WHT, 12))
+    p.append(_t(450, 396, "Sheldon Winkler: hardy elderly (excellent body and mind) and senile elderly (senile aged syndrome)", _WHT, 12.5) + _t(450, 420, "WHO goal: 20 teeth present (p1055)", _GRN, 12.5) + _t(450, 444, "Treat the step, not the birthday", _YEL, 12.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m52_age_changes():
+    def tooth(x, y, old):
+        r = _path(f"M{x - 24} {y - 20} Q{x - 32} {y - 56} {x - 14} {y - 58} L{x} {y - 50} L{x + 14} {y - 58} Q{x + 32} {y - 56} {x + 24} {y - 20} L{x + 18} {y + 50} H{x + 7} L{x} {y + 12} L{x - 7} {y + 50} H{x - 18} Z", "#a16207", 1.5, "#fde68a" if old else "#fef9c3")
+        w = 3 if old else 9
+        r += _path(f"M{x - w} {y - 30} H{x + w} L{x + w + 3} {y - 6} L{x + 13} {y + 44} M{x - w} {y - 30} L{x - w - 3} {y - 6} L{x - 13} {y + 44}", "#ef4444", 2 if old else 5) + (_oval(x, y - 22, 4, 5, "#f8fafc", "#a16207", 1) if old else f'<rect x="{x - 9}" y="{y - 32}" width="18" height="24" rx="4" fill="#ef4444"/>')
+        g = 24 if old else 0
+        return r + "".join(_path(f"M{x + k * 58} {y - 18 + g} Q{x + k * 32} {y - 26 + g} {x + k * (22 - g * 0.1)} {y - 12 + g} L{x + k * 17} {y + 56} H{x + k * 58} Z", "#be185d", 1, "#f9a8d4") for k in (-1, 1)) + (_oval(x + 21, y - 8, 5, 7, "#451a03", "none", 0) if old else "")
+    def tongue(x, y):
+        return _tng(x - 46, y, 0.62, v=False) + f'<g transform="translate({x + 46} {y})">' + _tng(0, 0, 0.62, fill="#fda4af", v=False, mid=False) + _path("M-14 -22 q-8 10 0 18 q8 8 -2 20 q-6 8 2 16 M14 -22 q8 10 0 18 q-8 8 2 20 q6 8 -2 16", "#4338ca", 4) + '</g>' + _t(x - 46, y + 58, "smooth top", _WHT, 11) + _t(x + 46, y + 58, "varicosities below", "#a5b4fc", 11)
+    return _m12("AGE CHANGES (TOM p1054)", [("YOUNG TOOTH", lambda x, y: tooth(x, y, False), [("Large pulp, high gingiva", _GRN)]), ("OLD TOOTH", lambda x, y: tooth(x, y, True), [("Small pulp, stone, root caries", _RED)]), ("TONGUE", tongue, [("Filiform papillae lost", _YEL)]), ("SALIVA AND BONE", lambda x, y: _kv37(x, y, [("Ptyalin", "down", _RED), ("Mucus", "up", _YEL), ("Flow", "down", _RED), ("Porosity", "4 to 10%", _WHT), ("Loss, over 40", "3%", _WHT), ("Menopause", "9%", _RED)], 176, 22, 12), [("Bone loss is per decade", _YEL)])],
+        [("Mucosa thin, dry", _WHT), ("Healing slow", _WHT), ("Taste, smell less", _WHT), ("Edge-to-edge bite", _WHT)], [("Low saliva: cracked lips, sore denture, poor retention, soft diet, infection, achlorhydria with gastritis", _YEL)], cap=30, art=164)
+
+
+def _svg_m52_common_diseases():
+    p = _open14(420, "FROM THE GINGIVA TO THE HEART (TOM p1054-1055)")
+    p.append(_panel(24, 50, 270, 220, "CHRONIC PERIODONTITIS") + _gum21(159, 160, 8, gum="#dc2626", n=4, tw=40) + _t(159, 254, "red, swollen, infected", _RED, 12))
+    p.append(_arr(298, 160, 326, 160, _YEL, 3))
+    p.append(_panel(330, 50, 240, 220, "IN THE BLOOD") + _kv37(450, 158, [("C-reactive protein", "up", _RED), ("Fibrinogen", "up", _RED), ("TNF-alpha", "up", _RED), ("Triglyceride", "up", _RED), ("HDL", "down", "#7dd3fc")], 206, 30, 13))
+    p.append(_arr(574, 160, 602, 160, _YEL, 3))
+    p.append(_panel(606, 50, 270, 220, "ARTERY") + _oval(741, 158, 74, 68, "#fca5a5", "#991b1b", 6) + _path("M741 96 Q808 98 810 158 Q808 218 741 220 Q690 214 706 180 Q726 160 706 132 Q690 104 741 96 Z", "#a16207", 1.5, "#fde68a") + _oval(692, 158, 16, 28, "#7f1d1d", "none", 0) + _t(758, 162, "plaque", "#1c1917", 13, weight="700") + _t(741, 254, "thrombus: stroke, infarction", _RED, 12))
+    p.append(_t(450, 302, "Drugs: xerostomia, lichenoid reaction, gingival hyperplasia.   Bisphosphonates: osteonecrosis of the jaw", _WHT, 12.5) + _t(450, 328, "Oral cancer: 90 percent squamous; tongue, lips, buccal mucosa, floor of mouth, posterior oropharynx", _RED, 12.5) + _t(450, 354, "Diabetes: microangiopathy, weak neutrophils, collagen breakdown.   Gut disease: erosion", _WHT, 12.5) + _t(450, 380, "Smell and taste: Alzheimer's, Parkinson's, multiple sclerosis, diabetes, reflux", _YEL, 12.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m52_medical_heart():
+    def chair(x, y):
+        r = ""
+        for a, h, c in ((-60, 10, "#475569"), (0, 40, "#64748b"), (58, 68, "#38bdf8")):
+            r += _path(f"M{x + a - 22} {y + 38} H{x + a + 14} L{x + a + 14 + (68 - h) * 0.4} {y + 38 - h}", c, 8) + _line(x + a - 4, y + 42, x + a - 4, y + 56, c, 4)
+        return r + _arr(x - 60, y - 48, x + 60, y - 48, _YEL, 2) + _t(x, y - 56, "slowly", _YEL, 12)
+    def heart(x, y):
+        return f'<g transform="translate({x} {y - 6}) scale(1.1)">' + _path("M0 46 Q-52 8 -46 -22 Q-36 -48 -8 -34 L0 -26 L8 -34 Q36 -48 46 -22 Q52 8 0 46 Z", "#7f1d1d", 2, "#ef4444") + _path("M-40 0 H-18 L-10 -18 L0 20 L8 -6 L14 0 H40", "#ffffff", 2.5) + '</g>' + _t(x, y + 64, "wait 6 months", _RED, 13, weight="700")
+    def inr(x, y):
+        return f'<rect x="{x - 44}" y="{y - 56}" width="88" height="104" rx="6" fill="#f8fafc"/>' + _t(x, y - 30, "INR", "#0f172a", 18, weight="700") + "".join(_line(x - 30, y - 14 + 14 * i, x + 30, y - 14 + 14 * i, "#94a3b8", 2) for i in range(4)) + _t(x, y + 68, "same day or last 24 hours", _WHT, 11)
+    def sug(x, y):
+        return _hd07(x, y - 6, mouth="down", hair="thin") + _t(x + 58, y - 44, "?", _YEL, 28, weight="700") + _t(x - 58, y - 44, "?", _YEL, 28, weight="700")
+    return _m12("HEART, BLOOD AND DIABETES (TOM p1056)", [("RAISE THE CHAIR", chair, [("Prevents orthostatic fall", _GRN)]), ("INFARCTION", heart, [("Elective care after that", _YEL)]), ("ANTICOAGULANT", inr, [("Aspirin, azoles add effect", _RED)]), ("LOW SUGAR", sug, [("Confused, agitated, no tremor", _RED)])],
+        [("Train all staff in CPR", _WHT), ("Stress reduction", _WHT), ("Angina persists: hospital", _RED), ("Fasting: call physician", _WHT)], [("Endocarditis risk: amoxicillin 2 g, 1 hour before; allergy: clindamycin 600 mg (as printed; check current guideline)", _YEL)], cap=30, art=170)
+
+
+def _svg_m52_medical_neuro():
+    def clock(x, y):
+        return _oval(x, y - 4, 50, 50, "#f8fafc", "#64748b", 4) + _path(f"M{x} {y - 4} L{x - 23} {y - 44} A46 46 0 0 1 {x + 40} {y - 27} Z", "none", 0, "#86efac") + _line(x, y - 4, x - 15, y - 30, "#0f172a", 4) + _line(x, y - 4, x, y - 42, "#0f172a", 2.5) + _t(x, y + 66, "about 11 to 2 (extra)", _GRN, 11)
+    def spine(x, y):
+        return _path(f"M{x + 10} {y + 54} Q{x + 14} {y + 10} {x + 6} {y - 10} Q{x - 6} {y - 40} {x - 30} {y - 44}", "#e2e8f0", 12) + "".join(_oval(a, b, 8, 5, "#94a3b8", "#475569", 1) for a, b in ((x + 11, y + 44), (x + 13, y + 28), (x + 12, y + 12), (x + 7, y - 6), (x - 2, y - 24), (x - 16, y - 38))) + _oval(x - 44, y - 40, 15, 17, _SKN, "#7c2d12", 1.5) + _oval(x + 42, y - 8, 14, 24, "#7dd3fc", "#0369a1", 1.5) + _oval(x + 40, y + 36, 14, 14, "#7dd3fc", "#0369a1", 1.5) + _t(x + 4, y + 74, "blue: pillows", "#7dd3fc", 11)
+    def park(x, y):
+        return _oval(x - 22, y - 46, 13, 15, _SKN, "#7c2d12", 1.5) + _path(f"M{x - 14} {y - 32} Q{x + 12} {y - 20} {x + 12} {y + 10} L{x + 4} {y + 32} L{x + 8} {y + 58} M{x + 10} {y + 12} L{x + 22} {y + 34} L{x + 18} {y + 58} M{x - 4} {y - 24} L{x - 10} {y + 4} L{x - 34} {y + 4}", "#94a3b8", 9) + "".join(_path(f"M{x - 44 - 7 * i} {y - 8} q-5 12 0 24", "#fbbf24", 2) for i in range(3)) + _t(x - 44, y + 30, "rest tremor", _YEL, 11)
+    def rad(x, y):
+        return _line(x - 84, y, x + 84, y, "#94a3b8", 3) + _oval(x, y, 20, 20, "#fbbf24", "#a16207", 2) + _t(x, y + 5, "RT", "#1c1917", 13, weight="700") + _tooth(x - 56, y - 30, 40) + _tooth(x + 56, y - 30, 40) + _tick44(x - 56, y + 30, True) + _tick44(x + 56, y + 30, False) + _t(x - 56, y + 58, "extract before", _GRN, 11) + _t(x + 56, y + 58, "avoid after", _RED, 11)
+    return _m12("ARTHRITIS, BONE, NERVE AND CANCER (TOM p1055-1057)", [("ARTHRITIS", clock, [("Late morning, early afternoon", _GRN)]), ("OSTEOPOROSIS", spine, [("Support, gentle force", _GRN)]), ("PARKINSONISM", park, [("Rigid, slow, stooped", _RED)]), ("RADIOTHERAPY", rad, [("Risk: osteoradionecrosis", _RED)])],
+        [("Stroke: wait 6 months", _WHT), ("Aphasia: short words", _WHT), ("Dyskinesia: neuroleptics", _WHT), ("Lesion 3-4 weeks: biopsy", _RED)], [("During chemotherapy: ask the oncologist, check platelets and white cells", _YEL)], cap=30, art=176)
+
+
+def _svg_m52_dental_care():
+    def brush(x, y):
+        return f'<rect x="{x - 74}" y="{y - 4}" width="82" height="26" rx="13" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/><rect x="{x + 6}" y="{y + 4}" width="60" height="9" rx="4" fill="#e2e8f0"/>' + "".join(f'<rect x="{x + 40 + 6 * i}" y="{y - 12}" width="4" height="16" fill="#86efac"/>' for i in range(5)) + _t(x - 34, y + 46, "thick handle", "#7dd3fc", 11) + _t(x, y - 40, "electric or sonic", _WHT, 11)
+    def fl(x, y):
+        return "".join(f'<rect x="{x - 72 + 38 * i}" y="{y + 42 - 24 * (i + 1)}" width="30" height="{24 * (i + 1)}" fill="#34d399"/>' + _t(x - 57 + 38 * i, y + 58, a, _WHT, 11) for i, a in enumerate(("1000", "1500", "2000", "2500"))) + _t(x, y + 76, "ppm fluoride", _WHT, 11)
+    def dry(x, y):
+        return _tng(x, y - 4, 0.9, v=False, over=_path(f"M{x - 18} {y - 10} l8 14 l-6 12 M{x + 14} {y - 14} l-6 14 l8 12 M{x - 4} {y + 22} l6 14", "#7f1d1d", 2.5)) + _path(f"M{x + 62} {y - 50} q-12 20 0 26 q12 -6 0 -26 Z", "#0284c7", 1.5, "#7dd3fc")
+    def nys(x, y):
+        return f'<rect x="{x - 62}" y="{y - 30}" width="46" height="76" rx="6" fill="#fbbf24" stroke="#a16207" stroke-width="2"/><rect x="{x - 52}" y="{y - 46}" width="26" height="18" rx="3" fill="#e2e8f0"/>' + _t(x - 39, y + 12, "nystatin", "#1c1917", 10.5, weight="700") + "".join(f'<rect x="{x + 4 + 26 * (i % 3)}" y="{y + 22 - 26 * (i // 3)}" width="22" height="22" rx="2" fill="#f8fafc" stroke="#94a3b8"/>' for i in range(6)) + _t(x + 42, y - 20, "50% sugar", _RED, 12, weight="700")
+    return _m12("CARE OF THE OLDER MOUTH (TOM p1057-1058)", [("PLAQUE CONTROL", brush, [("For arthritis and stroke", _GRN)]), ("FLUORIDE STEPS", fl, [("Each 500 ppm: less caries", _GRN)]), ("DRY MOUTH", dry, [("Water, pilocarpine, varnish", _GRN)]), ("HIDDEN SUGAR", nys, [("Not for repeated use", _RED)])],
+        [("Recall: 6 months", _WHT), ("Clotrimazole 10 mg x 5", _WHT), ("Chlorhexidine 0.12%", _WHT), ("Burning: amitriptyline", _WHT)], [("Always clear acute infection and pain, whatever the level of function", _RED), ("Nutrition, aging and health: one triad.   Chewable antacids also hold sugar; xylitol lowers caries", _YEL)], cap=30, art=170)
+
+
+REGISTRY.update({"om_m52_" + k: v for k, v in {"classification": _svg_m52_classification, "age_changes": _svg_m52_age_changes, "common_diseases": _svg_m52_common_diseases, "medical_heart": _svg_m52_medical_heart, "medical_neuro": _svg_m52_medical_neuro, "dental_care": _svg_m52_dental_care}.items()})
+LAYMAN_ANALOGIES.update({"om_m52_" + k: {"title": t, "analogy": a} for k, t, a in (
+    ('classification', 'Staircase, Not a Birthday', 'Two people of the same age may stand on different steps; treat the step.'),
+    ('age_changes', 'Old River Bed', 'When the river of saliva dries, the banks crack and everything carried by it stops.'),
+    ('common_diseases', 'Small Fire, Smoke Everywhere', 'The gum burns quietly, but its smoke reaches the vessels.'),
+    ('medical_heart', 'Old Car on a Hill', 'Start slowly, check the brakes and the fuel before moving.'),
+    ('medical_neuro', 'Rearranging the Room', 'You do not change the guest; you change the chair, the clock and the words.'),
+    ('dental_care', 'Watering Can and Shield', 'Moisten the dry field and protect the roots with fluoride.'),
+)})
+FLASHCARDS.update(_cards25(_chapters_of("om_geriatrics")))
+# ---- END TOM Chapter 52

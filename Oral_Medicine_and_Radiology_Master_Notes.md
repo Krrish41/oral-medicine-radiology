@@ -841,133 +841,139 @@
 836. [Immune, Ulcer and Skin Syndromes](#om_m51_immune_mucosa) - *Oral Medicine: Miscellaneous*
 837. [Hormone, Metabolic, Blood and General Syndromes](#om_m51_metabolic_blood) - *Oral Medicine: Miscellaneous*
 838. [Nerve, Pain, Joint and Tooth Syndromes](#om_m51_nerve_pain) - *Oral Medicine: Miscellaneous*
-839. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-840. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-841. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-842. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-843. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-844. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-845. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-846. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-847. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-848. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-849. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-850. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-851. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-852. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-853. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-854. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-855. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-856. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-857. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-858. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-859. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-860. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-861. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-862. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-863. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-864. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-865. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-866. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-867. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-868. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-869. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-870. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-871. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-872. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-873. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-874. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-875. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-876. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-877. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-878. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-879. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-880. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-881. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-882. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-883. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-884. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-885. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-886. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-887. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
-888. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
-889. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
-890. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
-891. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
-892. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
-893. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
-894. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
-895. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
-896. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
-897. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
-898. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
-899. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
-900. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
-901. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
-902. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
-903. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
-904. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
-905. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
-906. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
-907. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
-908. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
-909. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
-910. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
-911. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
-912. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
-913. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
-914. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
-915. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
-916. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
-917. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
-918. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
-919. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
-920. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
-921. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
-922. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
-923. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
-924. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
-925. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
-926. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
-927. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
-928. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
-929. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
-930. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
-931. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
-932. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
-933. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
-934. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
-935. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
-936. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
-937. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
-938. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
-939. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
-940. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
-941. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
-942. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
-943. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
-944. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
-945. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
-946. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
-947. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
-948. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
-949. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
-950. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
-951. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
-952. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
-953. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
-954. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
-955. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
-956. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
-957. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
-958. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
-959. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
-960. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
-961. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
-962. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
-963. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
-964. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
-965. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+839. [Geriatric Dentistry: Definition and Classification](#om_m52_classification) - *Oral Medicine: Miscellaneous*
+840. [Age Changes in the Oral Cavity](#om_m52_age_changes) - *Oral Medicine: Miscellaneous*
+841. [Common Oral Diseases in the Elderly](#om_m52_common_diseases) - *Oral Medicine: Miscellaneous*
+842. [Heart, Blood and Diabetes in the Older Patient](#om_m52_medical_heart) - *Oral Medicine: Miscellaneous*
+843. [Arthritis, Osteoporosis, Nerve Disease and Cancer](#om_m52_medical_neuro) - *Oral Medicine: Miscellaneous*
+844. [Treatment and Prevention in the Elderly](#om_m52_dental_care) - *Oral Medicine: Miscellaneous*
+845. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+846. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+847. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+848. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+849. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+850. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+851. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+852. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+853. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+854. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+855. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+856. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+857. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+858. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+859. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+860. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+861. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+862. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+863. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+864. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+865. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+866. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+867. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+868. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+869. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+870. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+871. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+872. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+873. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+874. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+875. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+876. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+877. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+878. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+879. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+880. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+881. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+882. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+883. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+884. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+885. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+886. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+887. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+888. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+889. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+890. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+891. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+892. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+893. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
+894. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
+895. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
+896. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
+897. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
+898. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
+899. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
+900. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
+901. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
+902. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
+903. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
+904. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
+905. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
+906. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
+907. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
+908. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
+909. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
+910. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
+911. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
+912. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
+913. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
+914. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
+915. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
+916. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
+917. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
+918. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
+919. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
+920. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
+921. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
+922. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
+923. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
+924. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
+925. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
+926. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
+927. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
+928. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
+929. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
+930. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
+931. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
+932. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
+933. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
+934. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
+935. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
+936. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
+937. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
+938. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
+939. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
+940. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
+941. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
+942. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
+943. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
+944. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
+945. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
+946. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
+947. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
+948. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
+949. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
+950. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
+951. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
+952. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
+953. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
+954. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
+955. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
+956. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
+957. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
+958. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
+959. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
+960. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
+961. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
+962. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
+963. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
+964. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
+965. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
+966. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
+967. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
+968. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
+969. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
+970. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
+971. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -110967,6 +110973,795 @@ Acquired immunodeficiency syndrome, caused by the human immunodeficiency virus: 
 
 ---
 
+<a id='om_m52_classification'></a>
+## Geriatric Dentistry: Definition and Classification
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Care of the aged with chronic disease (TOM p1053).
+- Age groups: 65 to 74, 75 to 84, 85 and above (TOM p1054).
+- Four disability groups, well to severely disabled (TOM p1054).
+- Winkler: hardy and senile elderly (TOM p1054).
+- WHO goal: 20 teeth present (TOM p1055).
+
+> [!TIP]
+> **Clinical Pearl:** Plan by function, not by birthday: the frail 66-year-old needs more care than the hardy 80-year-old (groups TOM p1054; advice added).
+
+> [!NOTE]
+> **Layman's Intuition — Staircase, Not a Birthday:**
+> Two people of the same age may stand on different steps; treat the step.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define geriatric dentistry. Classify the geriatric population and state the goals of the oral physician.
+* **Short Notes (5 Marks each):** (a) Classification of the elderly by age; (b) Classification by disability; (c) Sheldon Winkler's classification; (d) Role of the oral physician.
+* **Brief Answers (2 Marks each):** (1) Old-old group; (2) Frail elderly; (3) Hardy elderly; (4) Senile aged syndrome; (5) WHO oral health goal.
+
+### Say It Word for Word
+* **Geriatric dentistry:** "Geriatric dentistry refers to the branch of dentistry that lays stress on dental care for the aged with a special attention on patients suffering from chronic diseases and morbid ailments in addition to other physiological, physical and/or psychological changes." *(TOM p1053)*
+
+
+#### 2. Why It Matters
+
+### Numbers and Aims *(TOM p1053)*
+* **WHO "active aging":** policies that improve health, independence and productivity of older people.
+* Oral health is a **benchmark and a determinant** of quality of life. Longer life is not always healthy life.
+* It is **hard to separate** normal aging from disease: some problems are tissue changes, some are ordinary diseases made worse by age.
+* Oral disease causes pain, poor speech, chewing, swallowing and diet, changed looks, anxiety, depression.
+* **Oral cancer:** nearly 8,000 deaths a year, more than half at 65 or over.
+* **India:** 81 million elderly in 2002, projected 137 million by 2021. Life expectancy 63 years in 2000, projected 74 by 2045 to 2050.
+* WHO asks for care of oral conditions to restore **chewing**.
+
+
+#### 3. Classification
+
+### A. By Age *(TOM p1054)*
+
+| Group | Age |
+| :--- | :--- |
+| **Young-old** | 65 to 74 |
+| **Old** | 75 to 84 |
+| **Old-old** | 85 and above |
+
+### B. By Disability, D.C.N.A. *(TOM p1054)*
+
+| Group | Health | Living |
+| :--- | :--- | :--- |
+| **Well** | One or two **minor** chronic conditions | Independent |
+| **Frail** | Minor and **major** debilitating conditions, with drugs | Self-sufficient **with support**; few in institutions |
+| **Functionally dependent** | Same, but incapacitated | **Homebound** or institution |
+| **Severely disabled, medically compromised** | Needs steady maintenance | Sanatorium, **skilled nursing** |
+
+### C. Sheldon Winkler *(TOM p1054)*
+* **Hardy elderly:** excellent body and mind.
+* **Senile elderly (senile aged syndrome):** disabled physically and emotionally; handicapped, chronically ill, truly aged.
+
+
+#### 4. Role of the Oral Physician
+
+### Goals *(TOM p1055, p1058)*
+* **20 teeth present** is a WHO goal.
+* Know the patient's **whole health** and how it links to the mouth.
+* Give **time, listening**, emotional and physical support: doctor and friend.
+* **Team:** medical, dental, nursing, social worker, occupational therapist, paramedical staff; **mobile and portable units** for the homebound.
+* Teach geriatric dentistry before and after graduation, and to doctors, nurses, caregivers and patients.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **65, 75, 85:** ten-year steps give the three age groups *(TOM p1054)*.
+
+**Must-draw:** Age line marked 65, 75 and 85 above a four-step staircase from well to severely disabled. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Well versus Frail Elderly (TOM p1054)
+
+| Point | Well | Frail |
+| --- | --- | --- |
+| Conditions | One or two minor | Minor and major, on drugs |
+| Living | Independent | With support |
+
+
+##### Hardy versus Senile Elderly (TOM p1054)
+
+| Point | Hardy | Senile |
+| --- | --- | --- |
+| Body and mind | Excellent | Disabled |
+
+
+##### Dependent versus Severely Disabled (TOM p1054)
+
+| Point | Functionally dependent | Severely disabled |
+| --- | --- | --- |
+| Place | Home or institution | Skilled nursing |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Age line marked 65, 75 and 85 above a four-step staircase from well to severely disabled.
+
+
+### High-Yield Viva Voce Pearls
+- Young-old age range? (Answer: 65 to 74 years [TOM p1054].)
+- Old age range? (Answer: 75 to 84 years [TOM p1054].)
+- Old-old age range? (Answer: 85 years and above [TOM p1054].)
+- Who are the frail elderly? (Answer: Those with minor and major chronic conditions on drugs, living with support [TOM p1054].)
+- Who are functionally dependent? (Answer: Incapacitated patients who cannot live alone [TOM p1054].)
+- Winkler's two groups? (Answer: Hardy and senile elderly [TOM p1054].)
+- Other name of senile elderly? (Answer: Senile aged syndrome [TOM p1054].)
+- WHO oral health goal for the elderly? (Answer: 20 teeth present [TOM p1055].)
+- Where are the severely disabled cared for? (Answer: Sanatorium or skilled nursing facility [TOM p1054].)
+- Life expectancy in India in 2000? (Answer: 63 years [TOM p1053].)
+- Which WHO policy supports older people? (Answer: Active aging [TOM p1053].)
+- Who needs mobile dental units? (Answer: Homebound and hospitalized patients [TOM p1058].)
+
+
+---
+
+<a id='om_m52_age_changes'></a>
+## Age Changes in the Oral Cavity
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Pulp shrinks; canals may sclerose (TOM p1054).
+- Recession exposes roots to caries (TOM p1054).
+- Mucosa thin, smooth, dry; slow healing (TOM p1054).
+- Saliva less, ropy, low in ptyalin (TOM p1054).
+- Bone loss 3 percent per decade after 40, 9 after menopause (TOM p1054).
+
+> [!TIP]
+> **Clinical Pearl:** Look for the canal on the film before opening an old tooth: it may be sclerosed (TOM p1054; advice added).
+
+> [!NOTE]
+> **Layman's Intuition — Old River Bed:**
+> When the river of saliva dries, the banks crack and everything carried by it stops.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p1059, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Discuss the age change affecting the structure of oral cavity. (TB)
+* **Short Notes (5 Marks each):** (a) Age changes in salivary glands; (b) Age changes in bone; (c) Age changes in the tongue and taste; (d) Age changes in teeth.
+* **Brief Answers (2 Marks each):** (1) Effect of low ptyalin; (2) Bone loss per decade; (3) Lingual varicosities; (4) Root caries in the elderly; (5) Achlorhydria.
+
+
+#### 2. Teeth, Periodontium and Mucosa
+
+### Hard and Soft Tissue *(TOM p1054)*
+
+| Part | Change | Result |
+| :--- | :--- | :--- |
+| **Enamel** | Loses translucency, **perikymata, imbrication lines** | Flat, smooth look |
+| **Pulp** | **Secondary dentin, pulp stones** | Small pulp, sclerosed canals |
+| **Periodontium** | More disease, **recession** | **Root caries** |
+| **Mucosa** | **Thin, smooth, dry**; altered immunity | Easy injury, **slow healing** |
+
+Mucosal **atrophy** comes from dietary deficiency.
+
+
+#### 3. Salivary Glands
+
+### From Duct Atrophy to Gastritis *(TOM p1054)*
+1. **Intermediate duct cells atrophy**.
+2. Flow falls; **ptyalin down, mucus up**; saliva viscous and ropy.
+3. Dry inelastic mucosa, **cracked lips, fissured tongue**.
+4. Sore spots under the denture, **poor retention**.
+5. Hard to chew and swallow: soft or liquid diet; **cooked starch** poorly digested.
+6. No cleansing: food sticks, **infection**.
+7. Often with **achlorhydria**, which causes gastritis, most common in the **edentulous**.
+
+
+#### 4. Bone and Joint
+
+### Bone Numbers *(TOM p1054)*
+
+| Point | Value |
+| :--- | :--- |
+| **Cortical porosity, age 40 to 80** | **4 to 10 percent** |
+| **Bone loss after 40** | **3 percent** a decade |
+| **After menopause** | **9 percent** a decade |
+
+* Cortex thins; trabeculae are lost.
+* Mandible **moves forward: edge-to-edge** incisors, faster attrition.
+* Extraction and alveolar atrophy change the **profile**.
+* Mandible resorbs; chewing muscles and their bony processes shrink.
+* **TMJ** may show arthritic change.
+
+
+#### 5. Taste, Smell and Tongue
+
+### Senses *(TOM p1054)*
+* Smell and taste decrease; oral motor skill is disturbed.
+* **Filiform papillae lost: smooth tongue**.
+* Next most common: **varicosities** on the ventral surface.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **One cause, many effects:** start with low saliva and you can explain caries, sore spots, loose dentures and poor diet *(TOM p1054)*.
+
+**Must-draw:** Young and old tooth in section side by side; mandible young and old; tongue smooth on top with ventral varicosities. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Young versus Old Tooth (TOM p1054)
+
+| Point | Young | Old |
+| --- | --- | --- |
+| Pulp | Large | Small, stones |
+| Surface | Perikymata seen | Smooth |
+
+
+##### Normal versus Aged Saliva (TOM p1054)
+
+| Point | Normal | Aged |
+| --- | --- | --- |
+| Ptyalin | Normal | Low |
+| Mucus | Normal | High |
+| Texture | Watery (extra) | Ropy |
+
+
+##### Bone Loss: After 40 versus After Menopause (TOM p1054)
+
+| Point | After 40 | After menopause |
+| --- | --- | --- |
+| Per decade | 3 percent | 9 percent |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Young and old tooth in section side by side; mandible young and old; tongue smooth on top with ventral varicosities.
+
+
+### High-Yield Viva Voce Pearls
+- Two surface marks lost from old enamel? (Answer: Perikymata and imbrication lines [TOM p1054].)
+- Why does the pulp become small? (Answer: Secondary dentin and pulp stones [TOM p1054].)
+- Why is root caries common? (Answer: Gingival recession exposes the root [TOM p1054].)
+- Describe aged mucosa. (Answer: Thin, smooth, dry and easily injured [TOM p1054].)
+- Which gland cells atrophy? (Answer: Lining cells of the intermediate ducts [TOM p1054].)
+- Two changes in saliva? (Answer: Less ptyalin and more mucus [TOM p1054].)
+- Effect of low ptyalin? (Answer: Poor digestion of cooked starch [TOM p1054].)
+- Which stomach problem goes with xerostomia? (Answer: Achlorhydria with gastritis [TOM p1054].)
+- Cortical porosity at 40 and 80? (Answer: About 4 and 10 percent [TOM p1054].)
+- Bone loss per decade after 40? (Answer: About 3 percent [TOM p1054].)
+- Bone loss per decade after menopause? (Answer: 9 percent [TOM p1054].)
+- Which papillae are lost? (Answer: Filiform [TOM p1054].)
+- Second most common tongue change? (Answer: Ventral varicosities [TOM p1054].)
+- Incisor relation in old age? (Answer: Edge-to-edge [TOM p1054].)
+
+
+---
+
+<a id='om_m52_common_diseases'></a>
+## Common Oral Diseases in the Elderly
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Periodontal inflammation is a risk factor for heart disease (TOM p1054-1055).
+- C-reactive protein, fibrinogen, TNF-alpha rise; HDL falls (TOM p1054-1055).
+- 90 percent of oral cancers are squamous cell carcinoma (TOM p1055).
+- Drugs cause xerostomia, lichenoid reaction, gingival growth (TOM p1055).
+- Bisphosphonates: osteonecrosis of the jaw (TOM p1055).
+
+> [!TIP]
+> **Clinical Pearl:** Before extracting for an osteoporosis patient ask about bisphosphonates (risk TOM p1055; advice added).
+
+> [!NOTE]
+> **Layman's Intuition — Small Fire, Smoke Everywhere:**
+> The gum burns quietly, but its smoke reaches the vessels.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the common oral diseases of geriatric patients.
+* **Short Notes (5 Marks each):** (a) Periodontal disease and cardiovascular disease; (b) Classification of oral lesions in the elderly; (c) Oral cancer in the elderly; (d) Drug-induced oral changes.
+* **Brief Answers (2 Marks each):** (1) C-reactive protein; (2) Bisphosphonate-related osteonecrosis; (3) Denture associated lesions; (4) Causes of dysphagia; (5) Tongue lesions of the elderly.
+
+
+#### 2. Periodontal Disease and the Heart
+
+### The Link *(TOM p1054-1055)*
+
+| Substance | Change | Effect |
+| :--- | :--- | :--- |
+| **C-reactive protein** | Up | Marker of systemic inflammation; also up in heart disease |
+| **Fibrinogen** | Up | **Thrombus**: stroke, infarction |
+| **TNF-alpha** | Up | Liver makes more **triglyceride**, less **HDL** |
+| **Cytokines** | Up | Start or worsen cardiovascular disease |
+
+* Periodontal microbes have been found in **arterial plaques**.
+* **Organisms:** *S. mutans, Lactobacillus, P. gingivalis, T. denticola, S. aureus, S. viridans*: caries, periodontal disease, salivary infection.
+* Many systemic diseases show **first in the mouth**.
+
+
+#### 3. Common Oral Lesions
+
+### Table 52.1 *(TOM p1055)*
+
+| Class | Lesions |
+| :--- | :--- |
+| **1. Normal variation** | Linea alba, Fordyce's granules, leukoedema |
+| **2. Tongue** | Fissured, coated, atrophic, geographic, hairy; varicosities |
+| **3. Reactive** | Fibrous hyperplasia, traumatic fibroma, traumatic ulcer, pyogenic granuloma |
+| **4. Premalignant, malignant** | Leukoplakia, lichen planus, nicotine stomatitis, actinic cheilitis, betel chewers mucosa, submucous fibrosis, squamous cell carcinoma |
+| **5. Pigmented** | Hemangioma, melanotic macule, amalgam tattoo, nevus |
+| **6. Inflammatory** | Atrophic glossitis, angular cheilitis, erythematous candidiasis, papillary hyperplasia |
+| **7. Infectious** | Pseudomembranous candidiasis, squamous papilloma |
+| **8. Vesiculobullous** | Aphthae, recurrent herpes, pemphigus vulgaris, cicatricial pemphigoid |
+| **9. Salivary** | Sialadenitis, Sjogren's, mucocele |
+| **10. Denture** | Stomatitis, hyperplasia, suction irritation |
+| **11. Bony** | Torus palatinus |
+| **12. Dental, periodontal** | Root and coronal caries, recession, furcation, mobility, drifting |
+
+
+#### 4. Mucosa, Cancer and Systemic Effects
+
+### Main Points *(TOM p1055)*
+* **Benign:** varices, melanotic macules, fibromas, Fordyce's granules, exostoses, tori. Tongue enlarged in the edentulous.
+* **Drugs:** xerostomia, lichenoid reaction, gingival hyperplasia.
+* **Prone to:** ulcers, fungi, herpes simplex and zoster, erosive lichen planus, pemphigus, pemphigoid, burning mouth. **Why:** weak immunity, poor nutrition, chronic disease, cognitive change.
+* **Oral cancer:** tongue, lips, buccal mucosa, floor of mouth, posterior oropharynx. **90 percent squamous**; 10 percent salivary, bone, lymphoid.
+* **Long-term bisphosphonate:** osteonecrosis of the jaw.
+* **Diabetes:** gingival **microangiopathy**, altered neutrophils, collagen breakdown: advanced periodontitis.
+* **Chronic gut disease:** tooth **erosion**.
+* **Arthritis:** 49 percent at 65 and over; osteoarthritis commonest, rheumatoid mainly in women; condyle degenerates.
+* **Smell and taste loss:** Alzheimer's, Parkinson's, multiple sclerosis; diabetes; reflux, ulcers.
+* **Dysphagia:** more than a third; neuromuscular disease, smoking, head and neck surgery.
+* **Orofacial pain:** mainly neuropathic.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **HDL falls, the rest rise** in chronic periodontitis *(TOM p1054-1055)*.
+
+**Must-draw:** Inflamed gingiva with arrows to blood (CRP, fibrinogen, TNF-alpha up; HDL down), then to a narrowed artery, heart and brain. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Osteoarthritis versus Rheumatoid Arthritis (TOM p1055)
+
+| Point | Osteoarthritis | Rheumatoid |
+| --- | --- | --- |
+| Frequency | Commonest | Less |
+| Sex | Not stated | Mainly female |
+| Condyle | Degenerates | Degenerates |
+
+
+##### Denture Lesion versus Reactive Lesion (TOM p1055)
+
+| Point | Denture | Reactive |
+| --- | --- | --- |
+| Examples | Stomatitis, suction irritation | Fibroma, pyogenic granuloma |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Inflamed gingiva with arrows to blood (CRP, fibrinogen, TNF-alpha up; HDL down), then to a narrowed artery, heart and brain.
+
+
+### High-Yield Viva Voce Pearls
+- Marker of systemic inflammation raised in gingivitis? (Answer: C-reactive protein [TOM p1054].)
+- Why is raised fibrinogen dangerous? (Answer: It favors thrombus with stroke or infarction [TOM p1054].)
+- Effect of TNF-alpha on lipids? (Answer: More triglycerides, less HDL [TOM p1054-1055].)
+- Where were periodontal microbes found? (Answer: In arterial plaques [TOM p1054].)
+- Commonest oral cancer in the elderly? (Answer: Squamous cell carcinoma, about 90 percent [TOM p1055].)
+- Typical sites of oral cancer? (Answer: Tongue, lips, buccal mucosa, floor of mouth and posterior oropharynx [TOM p1055].)
+- Jaw risk of long-term bisphosphonates? (Answer: Osteonecrosis [TOM p1055].)
+- Three drug effects in the mouth? (Answer: Xerostomia, lichenoid reaction and gingival hyperplasia [TOM p1055].)
+- Why is periodontitis advanced in diabetes? (Answer: Microangiopathy, altered neutrophils and collagen breakdown [TOM p1055].)
+- Tooth change in chronic gastrointestinal disease? (Answer: Erosion [TOM p1055].)
+- Share of people of 65 with arthritis? (Answer: About 49 percent [TOM p1055].)
+- Three denture lesions? (Answer: Stomatitis, hyperplasia and suction irritation [TOM p1055].)
+- Three nerve diseases that affect smell and taste? (Answer: Alzheimer's, Parkinson's and multiple sclerosis [TOM p1055].)
+
+
+---
+
+<a id='om_m52_medical_heart'></a>
+## Heart, Blood and Diabetes in the Older Patient
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Raise the chair slowly to avoid orthostatic hypotension (TOM p1056).
+- No elective care for 6 months after infarction (TOM p1056).
+- Endocarditis: amoxicillin 2 g, 1 hour before (TOM p1056).
+- Check INR the same day or within 24 hours (TOM p1056).
+- Low sugar in the old: confusion, not anxiety (TOM p1056).
+
+> [!TIP]
+> **Clinical Pearl:** An old diabetic who suddenly becomes confused in the chair has low sugar until proved otherwise (TOM p1056; advice added).
+
+> [!NOTE]
+> **Layman's Intuition — Old Car on a Hill:**
+> Start slowly, check the brakes and the fuel before moving.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss the dental management of an elderly patient with cardiovascular disease and diabetes.
+* **Short Notes (5 Marks each):** (a) Dental care after myocardial infarction; (b) Infective endocarditis prophylaxis; (c) Patient on anticoagulants; (d) Hypoglycemia in the elderly.
+* **Brief Answers (2 Marks each):** (1) Orthostatic hypotension; (2) INR; (3) Drugs that increase warfarin effect; (4) Low-molecular-weight heparin; (5) Angina not relieved by nitroglycerin.
+
+
+#### 2. Heart and Blood Pressure
+
+### Chairside Rules *(TOM p1056)*
+
+| Condition | Do this |
+| :--- | :--- |
+| **Hypertension** | Treat **reclined**; raise the chair **gradually**; sit a while before standing |
+| **Heart failure, coronary disease** | **Stress reduction protocol** |
+| **All staff** | Trained in **cardiopulmonary resuscitation** |
+| **Angina** | Judge severity; **not relieved by nitroglycerin: emergency department** |
+| **Myocardial infarction** | **No elective care for 6 months**: risk of angina, arrhythmia, new infarction |
+
+
+#### 3. Infective Endocarditis
+
+### Prophylaxis *(TOM p1056)*
+* **Who:** previous endocarditis, prosthetic valve or implant, valvular heart disease.
+* **Standard:** **amoxicillin 2 g, 1 hour before**.
+* **Penicillin allergy:** clindamycin **600 mg**.
+
+*Extra: newer guidelines advise against clindamycin for this use and limit prophylaxis to the highest-risk hearts; follow the current guideline.*
+
+
+#### 4. Aspirin and Anticoagulants
+
+### Bleeding *(TOM p1056)*
+* **Aspirin** lowers platelet aggregation. **Antibiotics for 7 days or more** and **NSAIDs** also raise bleeding.
+* **INR** must be optimal: check on the **day** or in the last **24 hours**.
+* **Warfarin is increased by** aspirin, NSAIDs, antibiotics, **azole antifungals**.
+* **Low-molecular-weight heparin:** no aPTT monitoring, but costlier. Heparin stops when the oral dose gives the target INR.
+
+
+#### 5. Diabetes Mellitus
+
+### Older Patients Differ *(TOM p1056)*
+* Poor control harms **memory**, so compliance falls.
+* **Hypoglycemia:** young: tremor, seizure, loss of consciousness. Old: **confused, agitated**, focal nerve signs.
+* **Fasting** or cannot eat after treatment: consult the physician, monitor sugar more, **reduce the drug dose**.
+* Infections are more likely: treat with **urgency**.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Six months** is the waiting time after both infarction and stroke *(TOM p1056)*.
+
+**Must-draw:** Dental chair raised in three steps with a clock; beside it a calendar of 6 months and an INR slip dated within 24 hours. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Low Sugar: Young versus Old (TOM p1056)
+
+| Point | Young | Old |
+| --- | --- | --- |
+| Signs | Tremor, seizure, faint | Confusion, agitation, focal signs |
+| Easy to see | Yes | No, subtle |
+
+
+##### Low-Molecular-Weight versus Unfractionated Heparin (TOM p1056)
+
+| Point | Low-molecular-weight | Unfractionated |
+| --- | --- | --- |
+| aPTT monitoring | Not needed | Needed |
+| Cost | Higher | Lower |
+
+
+##### Amoxicillin versus Clindamycin in This Book (TOM p1056)
+
+| Point | Amoxicillin | Clindamycin |
+| --- | --- | --- |
+| Dose | 2 g | 600 mg |
+| Use | Standard | Penicillin allergy |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Dental chair raised in three steps with a clock; beside it a calendar of 6 months and an INR slip dated within 24 hours.
+
+
+### High-Yield Viva Voce Pearls
+- How do you prevent orthostatic hypotension? (Answer: Raise the chair gradually and let the patient sit before standing [TOM p1056].)
+- Position for hypertensive patients? (Answer: Reclined [TOM p1056].)
+- Delay after myocardial infarction? (Answer: At least 6 months for elective care [TOM p1056].)
+- Angina not relieved by nitroglycerin? (Answer: Send to the emergency department [TOM p1056].)
+- Endocarditis prophylaxis dose? (Answer: Amoxicillin 2 g 1 hour before [TOM p1056].)
+- Dose in penicillin allergy in this book? (Answer: Clindamycin 600 mg [TOM p1056].)
+- Who needs endocarditis prophylaxis in this book? (Answer: Previous endocarditis, prosthetic valve or implant, valvular disease [TOM p1056].)
+- When is INR checked? (Answer: On the day or in the preceding 24 hours [TOM p1056].)
+- Three drug groups that enhance warfarin? (Answer: NSAIDs, antibiotics and azole antifungals [TOM p1056].)
+- Advantage of low-molecular-weight heparin? (Answer: No aPTT monitoring [TOM p1056].)
+- Signs of hypoglycemia in the elderly? (Answer: Confusion, agitation and focal nerve signs [TOM p1056].)
+- Which skill must all staff have? (Answer: Cardiopulmonary resuscitation [TOM p1056].)
+- Why treat diabetic infections urgently? (Answer: They are more likely, especially with poor control [TOM p1056].)
+
+
+---
+
+<a id='om_m52_medical_neuro'></a>
+## Arthritis, Osteoporosis, Nerve Disease and Cancer
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Arthritis: short visits late morning or early afternoon (TOM p1056).
+- Osteoporosis: pillows, gentle force (TOM p1056).
+- Parkinsonism: tremor, rigidity, bradykinesia, posture (TOM p1056).
+- Stroke: 6 months; short instructions for aphasia (TOM p1056-1057).
+- Mucosal lesion of 3 to 4 weeks: biopsy (TOM p1057).
+
+> [!TIP]
+> **Clinical Pearl:** Remove hopeless teeth before radiotherapy, never casually after it (TOM p1057; wording added).
+
+> [!NOTE]
+> **Layman's Intuition — Rearranging the Room:**
+> You do not change the guest; you change the chair, the clock and the words.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the dental management of elderly patients with parkinsonism, stroke and cancer.
+* **Short Notes (5 Marks each):** (a) Dental care in arthritis; (b) Osteoporosis; (c) Parkinsonism; (d) Tardive dyskinesia; (e) Role of the dentist in cancer care.
+* **Brief Answers (2 Marks each):** (1) Four signs of parkinsonism; (2) Best appointment time in arthritis; (3) Fragility fracture; (4) Aphasia; (5) Osteoradionecrosis.
+
+### Say It Word for Word
+* **Parkinsonism:** "Parkinsonism refers to the constellation of symptoms that present primarily as disturbances in motor function due to pathological changes originating outside of the nervous system’s pyramidal tracts." *(TOM p1056)*
+
+
+#### 2. Arthritis
+
+### Joint Care *(TOM p1055-1056)*
+* 49 percent over 65 in the United States; limits activity in **11.6 percent**.
+* **Rheumatoid:** poor hand skill, poor hygiene; **cervical spine instability**: take care in positioning.
+* Stiffness improves in the day: **short visits, late morning or early afternoon**.
+* Think of **bleeding, corticosteroid supplement, antibiotic cover** before invasive work.
+
+
+#### 3. Osteoporosis
+
+### Weak Bone, Normal Chemistry *(TOM p1056)*
+* Less density and mass; **chemical composition unchanged**. Fragility fracture from minimal trauma.
+* **Estrogen** lack: more resorption, more urinary calcium; up to **half** of a woman's lifetime bone loss.
+* **Not a contraindication**. Spine deformity: **pillows or folded blankets** for head and low back; protect neck and jaws from force.
+
+
+#### 4. Movement Disorders
+
+### Parkinsonism and Tardive Dyskinesia *(TOM p1056)*
+
+| Point | Parkinsonism | Tardive dyskinesia |
+| :--- | :--- | :--- |
+| **Signs** | **Rest tremor, rigidity, bradykinesia, posture** | **Spasms** of tongue, face, jaw muscles |
+| **Who** | 1 percent over 60; onset about 55; **men 2 to 1** | Increasing **age**; **neuroleptic** drugs; affective disorders, sometimes spontaneous |
+| **Dental** | Prostheses hard to use; **sharp and rotating tools risky**; poor hygiene, poor access | Chewing, swallowing trouble; **tooth wear, TMJ** dysfunction; poor cooperation |
+
+
+#### 5. Stroke
+
+### Cerebrovascular Accident *(TOM p1056-1057)*
+* Major cause of disability over 65; **weak muscles** in and around the mouth.
+* Dental procedures at least **6 months after** the stroke.
+* **Aphasia:** simple short instructions, writing, **visual cues**.
+
+
+#### 6. Cancer
+
+### Before, During, After *(TOM p1057)*
+
+| Time | Do this |
+| :--- | :--- |
+| **Screening** | Lesion that lasts **3 to 4 weeks** after the cause is removed: **biopsy**. **Yearly** head, neck, oral exam even if edentulous |
+| **Before** | Full clinical and radiographic exam as **early** as possible; **extract** unrestorable and hopeless periodontal teeth |
+| **During** | Consult the **oncologist** first; check **platelets and white cells** |
+| **After** | Extraction after radiotherapy may cause **osteoradionecrosis**; smooth rough prostheses, **reline or remake** poor ones |
+
+* Good oral health limits **mucositis, gland dysfunction, osteoradionecrosis**.
+* Reconstruction may not restore form and function; **physical therapy** helps.
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **Parkinson hands shake at rest** *(TOM p1056)*; hold the jaw and use a rubber dam and suction *(extra)*.
+
+**Must-draw:** Four figures: arthritic hand with a clock, bent spine on pillows, stooped trembling patient, and a radiotherapy time line (extract before, avoid after). View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Parkinsonism versus Tardive Dyskinesia (TOM p1056)
+
+| Point | Parkinsonism | Tardive dyskinesia |
+| --- | --- | --- |
+| Movement | Slow, rigid, tremor | Spasms |
+| Cause | Outside pyramidal tracts | Often neuroleptics |
+
+
+##### Extraction Before versus After Radiotherapy (TOM p1057)
+
+| Point | Before | After |
+| --- | --- | --- |
+| Advice | Do it | Avoid |
+| Risk | Low | Osteoradionecrosis |
+
+
+##### Arthritis versus Osteoporosis in the Chair (TOM p1056)
+
+| Point | Arthritis | Osteoporosis |
+| --- | --- | --- |
+| Aid | Timing of visit | Pillows, gentle force |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four figures: arthritic hand with a clock, bent spine on pillows, stooped trembling patient, and a radiotherapy time line (extract before, avoid after).
+
+
+### High-Yield Viva Voce Pearls
+- Best appointment time in arthritis? (Answer: Late morning or early afternoon [TOM p1056].)
+- Neck risk in rheumatoid arthritis? (Answer: Cervical spine instability [TOM p1055].)
+- What stays normal in osteoporosis? (Answer: Basic chemical composition of bone [TOM p1056].)
+- Main hormone cause of osteoporosis? (Answer: Estrogen deficiency [TOM p1056].)
+- Is osteoporosis a contraindication to dental care? (Answer: No [TOM p1056].)
+- Four signs of parkinsonism? (Answer: Rest tremor, rigidity, bradykinesia and postural abnormality [TOM p1056].)
+- Mean age of onset of parkinsonism? (Answer: About 55 years [TOM p1056].)
+- Sex ratio in parkinsonism? (Answer: Two men to one woman [TOM p1056].)
+- Drugs linked to tardive dyskinesia? (Answer: Neuroleptics [TOM p1056].)
+- Muscles affected in tardive dyskinesia? (Answer: Lingual, facial and oromandibular [TOM p1056].)
+- Wait after a stroke? (Answer: At least 6 months [TOM p1056].)
+- How do you talk to a patient with aphasia? (Answer: Short simple instructions, writing and visual cues [TOM p1057].)
+- When is a mucosal lesion biopsied? (Answer: If it lasts 3 to 4 weeks after causes are removed [TOM p1057].)
+- How often are edentulous patients examined? (Answer: At least yearly [TOM p1057].)
+- Blood tests before emergency care in chemotherapy? (Answer: Platelets and white blood cells [TOM p1057].)
+
+
+---
+
+<a id='om_m52_dental_care'></a>
+## Treatment and Prevention in the Elderly
+**Category:** Oral Medicine: Miscellaneous | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Visits at least every 6 months (TOM p1057).
+- Fluoride: caries falls with each 500 ppm rise, 1000 to 2500 (TOM p1058).
+- Nystatin suspension has nearly 50 percent sugar (TOM p1058).
+- Chlorhexidine course every 3 to 6 months in high risk (TOM p1058).
+- Nutrition, aging and health are one triad (TOM p1058).
+
+> [!TIP]
+> **Clinical Pearl:** Dry mouth with natural teeth and candidiasis: avoid repeated nystatin suspension, it is half sugar (TOM p1058).
+
+> [!NOTE]
+> **Layman's Intuition — Watering Can and Shield:**
+> Moisten the dry field and protect the roots with fluoride.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss the dental treatment considerations for the elderly patient.
+* **Short Notes (5 Marks each):** (a) Management of xerostomia in the elderly; (b) Management of oral candidiasis in the elderly; (c) Plaque control in the elderly; (d) Nutrition in the elderly; (e) Drugs for burning mouth syndrome.
+* **Brief Answers (2 Marks each):** (1) Salivary stimulants; (2) Fluoride in toothpaste; (3) Sugar in nystatin; (4) Dose of clotrimazole troche; (5) Atraumatic restorative treatment.
+
+
+#### 2. Common Disorders and Treatment
+
+### Table 52.2 *(TOM p1057)*
+
+| Disease | Treatment |
+| :--- | :--- |
+| **Oral cancer** | Surgery, chemotherapy, radiotherapy |
+| **Traumatic lesions** | Rinses: viscous **lidocaine 2 percent**, diphenhydramine 12.5 mg per 5 mL, dyclonine 1 percent, sucralfate. Systemic: penicillin, amoxicillin, erythromycin 500 mg qid |
+| **Candidiasis** | Topical: **clotrimazole troche 10 mg, 5 times daily**; nystatin suspension 500,000 units, pastille 100,000 units. Systemic: **fluconazole 100 mg**, itraconazole 10 mg per mL, ketoconazole 200 to 400 mg daily |
+| **Xerostomia** | Topical fluoride, hygiene. Substitutes: water, rinses, gels, artificial saliva. **Stimulants:** sugarless gum, mints, electrical, **pilocarpine, bromhexidine, cevimeline** |
+| **Vesiculobullous, erosive** | Pain: lidocaine 2 percent or diphenhydramine, **5 mL, 4 to 5 times** daily, spit out; both with Kaopectate or Maalox **1:1:1**; dyclonine 0.1 percent; benzydamine; systemic analgesia. Support: fluids, ice, bland diet, ibuprofen. Systemic: **prednisolone** 5 mg, **azathioprine** 50 mg, 1 to 2 tablets |
+| **Periodontal** | Brush and floss after meals, electric brush, floss holder, water irrigator, **chlorhexidine 0.12 percent**; metronidazole, tetracycline, clindamycin; surgery |
+| **Edentulousness** | Prevent tooth loss; well-retained prostheses; **implants**; regular checks for stomatitis, ulcer, hyperplasia |
+| **Neuropathic pain, burning mouth** | **Amitriptyline**, trazodone, paroxetine; clonazepam, gabapentin; **capsaicin**; alpha lipoic acid; electroconvulsive, cognitive behavioral, mind-body therapy; diet, life style |
+
+
+#### 3. Recall and Plaque Control
+
+### Prevention First *(TOM p1057-1058)*
+* **Always remove acute infection and pain**, whatever the function level.
+* Visit every **6 months**; more often if self-care is poor; edentulous patients too.
+* Esthetic care improves self-esteem.
+* **Brushes:** special handles, electric, sonic; holding devices after stroke or in arthritis. **Floss:** wide, Teflon-coated, holders, proximal brush, electric.
+* **Chlorhexidine:** drug-related gingival growth or gingivitis; high caries risk: a course every **3 to 6 months**.
+
+
+#### 4. Caries and Periodontal Care
+
+### Fluoride and Materials *(TOM p1058)*
+* Less caries with every **500 ppm** more fluoride, **1000 to 2500 ppm**.
+* Severe caries: fluoride glass ionomer for **Atraumatic Restorative Treatment (ART)**.
+* **Hybrid or resin ionomer**; implants if bone is enough.
+* **Poor surgical candidates:** bleeding disorder, heart-lung disease, immunosuppression: use **scaling, root planing, topical drugs**, sometimes systemic.
+
+
+#### 5. Dry Mouth
+
+### Plan *(TOM p1058)*
+* **2 percent methylcellulose** lubricant, sips of water, stimulants.
+* Chlorhexidine, fluoride paste or gel, **varnish on roots**.
+* Check often for **candidiasis**. **Nystatin suspension: nearly 50 percent sugar**, not for repeated use with natural teeth.
+
+
+#### 6. Mind, Nutrition and Stomach
+
+### The Whole Patient *(TOM p1058)*
+* **Two abilities:** give good service, and create **appreciation** for it. Success often depends on the patient's emotional state.
+* **Nutrition, aging, health: one triad.** Less sugar and carbohydrate, more water. **Chewable antacids** hold much sugar. **Xylitol** lowers caries.
+* **Over 70, more:** calcium, magnesium, vitamin D, fluoride, thiamine, niacin, folate, vitamin B, pantothenic acid, biotin, choline, vitamins C, E. **Less:** phosphorus, riboflavin, vitamin B, selenium (as printed).
+* **NSAID gastropathy:** less mucosal **prostaglandin** and bicarbonate, slow emptying.
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **Hidden sugar:** nystatin suspension and chewable antacids *(TOM p1058)*.
+
+**Must-draw:** Four panels: modified toothbrush, fluoride steps from 1000 to 2500 ppm, dry mouth plan, and sugar cubes beside a nystatin bottle. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Salivary Substitute versus Stimulant (TOM p1057-1058)
+
+| Point | Substitute | Stimulant |
+| --- | --- | --- |
+| Examples | Water, gel, artificial saliva | Gum, pilocarpine, cevimeline |
+| Needs working gland | No (extra) | Yes (extra) |
+
+
+##### Nystatin Suspension versus Clotrimazole Troche (TOM p1057-1058)
+
+| Point | Nystatin suspension | Clotrimazole troche |
+| --- | --- | --- |
+| Dose | 500,000 units | 10 mg, 5 times daily |
+| Sugar | Nearly 50 percent | Not stated |
+
+
+##### Surgical versus Local Periodontal Care (TOM p1058)
+
+| Point | Surgery | Local care |
+| --- | --- | --- |
+| For | Fit patients | Bleeding, heart-lung, immune problems |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four panels: modified toothbrush, fluoride steps from 1000 to 2500 ppm, dry mouth plan, and sugar cubes beside a nystatin bottle.
+
+
+### High-Yield Viva Voce Pearls
+- Recall interval for the elderly? (Answer: At least every 6 months [TOM p1057].)
+- Clotrimazole troche dose? (Answer: 10 mg five times daily [TOM p1057].)
+- Nystatin suspension dose? (Answer: 500,000 units [TOM p1057].)
+- Fluconazole dose in the table? (Answer: 100 mg [TOM p1057].)
+- Three drugs that stimulate saliva? (Answer: Pilocarpine, bromhexidine and cevimeline [TOM p1057].)
+- Mixture for painful mucosal lesions? (Answer: Viscous lidocaine, diphenhydramine and a covering agent, 1 to 1 to 1 [TOM p1057].)
+- Chlorhexidine strength for periodontal disease? (Answer: 0.12 percent [TOM p1057].)
+- First drug listed for burning mouth syndrome? (Answer: Amitriptyline [TOM p1057].)
+- Which fluoride rise lowers caries? (Answer: Each 500 ppm from 1000 to 2500 ppm [TOM p1058].)
+- Why avoid nystatin suspension with natural teeth? (Answer: It is nearly 50 percent sugar [TOM p1058].)
+- Lubricant for xerostomia? (Answer: 2 percent methylcellulose [TOM p1058].)
+- Which over-the-counter tablets hide sugar? (Answer: Mouth dissolving antacids [TOM p1058].)
+- Sugar substitute that lowers caries? (Answer: Xylitol [TOM p1058].)
+- Who is a poor candidate for periodontal surgery? (Answer: Patients with bleeding disorders, heart-lung disease or immunosuppression [TOM p1058].)
+- Why are NSAIDs riskier in old age? (Answer: Less gastric prostaglandin and bicarbonate [TOM p1058].)
+
+
+---
+
 <a id='rad_r01_discovery_and_pioneers'></a>
 ## Discovery of X-rays and the Pioneers of Dental Radiology
 **Category:** Radiology: Physics and Biology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
@@ -134159,6 +134954,21 @@ The radiologist should be **closely involved** in office implant imaging, and th
 | **Behcet, Reiter** | Genital ulcer, uveitis; urethritis, arthritis | (TOM p1043, p1050) |
 | **Melkersson, Grinspan** | Lip, palsy, tongue; lichen, sugar, pressure | (TOM p1046, p1048) |
 | **Frey, Horner, Ramsay Hunt** | Sweat on eating; small pupil; zoster | (TOM p1043-1050) |
+
+
+#### TOM Chapter 52: Geriatrics: Role of the Oral Physician
+
+| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Age groups** | 65-74, 75-84, 85 and above | Young-old, old, old-old (TOM p1054) |
+| **Disability groups** | Well, frail, dependent, severely disabled | Winkler: hardy, senile (TOM p1054) |
+| **Saliva in age** | Ptyalin low, mucus high | Poor starch digestion, loose denture (TOM p1054) |
+| **Bone in age** | 3 percent a decade; 9 after menopause | Porosity 4 to 10 percent (TOM p1054) |
+| **Heart** | 6 months after infarct; amoxicillin 2 g | Raise chair slowly (TOM p1056) |
+| **Warfarin** | INR within 24 hours | Azoles, NSAIDs increase it (TOM p1056) |
+| **Diabetes** | Low sugar shows as confusion | Treat infection fast (TOM p1056) |
+| **Cancer** | Biopsy at 3 to 4 weeks | Extract before radiotherapy (TOM p1057) |
+| **Dry mouth** | Pilocarpine, fluoride, 2 percent methylcellulose | Nystatin 50 percent sugar (TOM p1057-1058) |
 
 
 ### High-Yield Viva Voce Pearls

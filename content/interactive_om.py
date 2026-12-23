@@ -2256,3 +2256,24 @@ PAIRS.extend([
     {'id': 'comp_m51_m23', 'title': 'MEN 2 versus MEN 3 (TOM p1048-1049)', 'table': [['MEN 2', 'Parathyroid disease'], ['MEN 3', 'Mucosal neuromas']]},
 ])
 # ---- END TOM Chapter 51
+
+
+# ---- BEGIN TOM Chapter 52
+PRESETS.update({
+    'om_m52_classification': {'title': 'Which Group? (TOM p1054)', 'types': [{'name': 'Independent, minor illness', 'badge': 'Well elderly', 'hemodynamics': 'Routine care', 'summary': 'Recall.'}, {'name': 'Support, many drugs', 'badge': 'Frail elderly', 'hemodynamics': 'Short visits', 'summary': 'Drug list.'}, {'name': 'Homebound', 'badge': 'Functionally dependent', 'hemodynamics': 'Portable unit', 'summary': 'Caregiver.'}, {'name': 'Skilled nursing', 'badge': 'Severely disabled', 'hemodynamics': 'Relieve pain, infection', 'summary': 'Team care.'}]},
+    'om_m52_medical_heart': {'title': 'Before You Start (TOM p1056)', 'types': [{'name': 'Infarct 3 months ago', 'badge': 'Wait', 'hemodynamics': '6 months', 'summary': 'Emergency care only (extra).'}, {'name': 'Prosthetic valve', 'badge': 'Prophylaxis', 'hemodynamics': 'Amoxicillin 2 g | 1 hour before', 'summary': 'Allergy: see guideline.'}, {'name': 'On warfarin', 'badge': 'INR', 'hemodynamics': 'Same day or 24 hours', 'summary': 'Avoid azoles, NSAIDs.'}, {'name': 'Diabetic, confused', 'badge': 'Low sugar', 'hemodynamics': 'Give sugar (extra)', 'summary': 'Subtle in the old.'}]},
+    'om_m52_medical_neuro': {'title': 'Adapt the Visit (TOM p1055-1057)', 'types': [{'name': 'Arthritis', 'badge': 'Late morning', 'hemodynamics': 'Short visit | Neck care', 'summary': 'Hygiene aids.'}, {'name': 'Osteoporosis', 'badge': 'Pillows', 'hemodynamics': 'Gentle force', 'summary': 'Ask bisphosphonate.'}, {'name': 'Parkinsonism', 'badge': 'Care with sharp tools', 'hemodynamics': 'Denture skill poor', 'summary': 'Tremor at rest.'}, {'name': 'Stroke', 'badge': 'Wait 6 months', 'hemodynamics': 'Short words | Pictures', 'summary': 'Weak muscles.'}, {'name': 'Before radiotherapy', 'badge': 'Extract hopeless teeth', 'hemodynamics': 'Early exam', 'summary': 'Prevents osteoradionecrosis.'}]},
+    'om_m52_dental_care': {'title': 'Problem to Treatment (TOM p1057-1058)', 'types': [{'name': 'Dry mouth', 'badge': 'Moisten and stimulate', 'hemodynamics': 'Fluoride | Pilocarpine', 'summary': 'Watch candida.'}, {'name': 'Candidiasis', 'badge': 'Clotrimazole', 'hemodynamics': '10 mg, 5 times', 'summary': 'Nystatin has sugar.'}, {'name': 'Burning mouth', 'badge': 'Amitriptyline', 'hemodynamics': 'Clonazepam | Capsaicin', 'summary': 'No lesion.'}, {'name': 'Cannot hold brush', 'badge': 'Handle aid', 'hemodynamics': 'Electric brush', 'summary': 'Arthritis, stroke.'}]},
+})
+SPOTTERS.extend([
+    {'id': 'spot_m52_tongue', 'title': 'Blue Worms Under the Tongue', 'clue': 'Bluish tortuous vessels on the ventral surface in a 72-year-old.', 'diagnosis': 'Lingual varicosities.', 'viva_pearl': 'Second commonest tongue change of age (TOM p1054).'},
+    {'id': 'spot_m52_pulp', 'title': 'Where Did the Canal Go?', 'clue': 'Radiograph of an old molar with tiny pulp and calcified body.', 'diagnosis': 'Secondary dentin and pulp stone.', 'viva_pearl': 'Canals may be fully sclerosed (TOM p1054).'},
+    {'id': 'spot_m52_root', 'title': 'Brown Cavities at the Neck', 'clue': 'Dry mouth, recession, soft brown lesions on exposed roots.', 'diagnosis': 'Root surface caries.', 'viva_pearl': 'Fluoride varnish, saliva care (TOM p1054, p1058).'},
+    {'id': 'spot_m52_conf', 'title': 'Suddenly Confused in the Chair', 'clue': 'Diabetic of 78, fasted for the visit, agitated.', 'diagnosis': 'Hypoglycemia.', 'viva_pearl': 'Old patients may show no tremor (TOM p1056).'},
+])
+PAIRS.extend([
+    {'id': 'comp_m52_bd', 'title': 'Before versus After Radiotherapy (TOM p1057)', 'table': [['Before', 'Extract hopeless teeth'], ['After', 'Risk of osteoradionecrosis']]},
+    {'id': 'comp_m52_pt', 'title': 'Parkinsonism versus Tardive Dyskinesia (TOM p1056)', 'table': [['Parkinsonism', 'Tremor, slow, rigid'], ['Tardive dyskinesia', 'Spasms, neuroleptics']]},
+    {'id': 'comp_m52_yo', 'title': 'Hypoglycemia: Young versus Old (TOM p1056)', 'table': [['Young', 'Tremor, seizure'], ['Old', 'Confusion']]},
+])
+# ---- END TOM Chapter 52
