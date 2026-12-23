@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 20; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5, 6 (with DMR Chapter 23), 7 (with DMR Chapter 34).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 20 and 36; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5, 6 (with DMR Chapter 23), 7 (with DMR Chapter 34).
 """
 
 CHAPTERS = [
@@ -1339,6 +1339,33 @@ CHAPTERS = [
 | **Facial nerve** | Just lateral to the retromandibular vein | 8.5 mm behind the ramus (DMR p409-410) |
 | **Retroantral fat pad** | Lost = transmural spread | (DMR p411) |
 | **Mandibular canal on dentascan** | Cortical niche, triangulation, interpolation | Distance from the inferior cortex is constant (DMR p412) |"""
+            },
+            {
+                "title": "57. Radiology Chapter 36: Implant Radiology",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Implant types** | Root form, blade form, subperiosteal | Pseudo ligament implants did poorly (DMR p897) |
+| **Phases of imaging** | Preprosthetic; surgical and interventional; post prosthetic | Prosthetically driven (DMR p897-898) |
+| **Milestones** | Radon 1917, Hounsfield 1970, Denta Scan 1987, interactive CT 1993 | (DMR p898) |
+| **Table 36.1** | Planning month -1; surgery 0; healing 0-3; remodeling 4-12; maintenance 13+ | Then about every 3 years (DMR p899) |
+| **Periapical** | No. 2 film 25 x 40 mm; magnification under 10 percent | Canal not seen in 25 percent (DMR p901-902) |
+| **Occlusal** | Mandibular shows the widest, not crestal, width | Maxillary: no quantitative use (DMR p903-904) |
+| **Cephalogram** | 10 percent magnification; 60 and 6 inches | Cross section at the midsagittal plane (DMR p904) |
+| **Panoramic** | 10 percent vertical, 20 percent horizontal; trough 20 mm behind, 6 mm in front | 5 mm balls; true height in 17 percent (DMR p905-906) |
+| **Tomography** | Linear 3-5 mm; hypocycloidal about 1 mm; magnification 10-30 percent | Best for a single site; factor 2.5 (DMR p907-908) |
+| **CT need** | 14 percent mandibular, 72 percent maxillary | Dose 100 times tomography (DMR p909, p911) |
+| **Reformatted CT** | Mandible 20-40 slices, 1-1.5 mm; maxilla 1.5 mm | Average error 0.8 mm (DMR p912) |
+| **Dentascan** | Six points; 1 mm, 140 kV, 70 mA, 15 cm, 512 x 512 | Window 3000-4000, level 300-500 (DMR p913-914) |
+| **Mandible height** | Anterior to the inferior cortex; posterior to the roof of the canal | Beware the forward genu (DMR p917-918) |
+| **Maxilla** | Sinus floor behind, nasal floor in front; dense pyramid at the lateral nasal wall | Destroyed sinus floor = abscess, treat first (DMR p919-920) |
+| **CBCT, SIM/Plant** | 18 seconds, low mA; July 1993 | Cup = mean CT number around the implant (DMR p920, p923) |
+| **MRI** | No radiation; cortex black | Remove magnets; turbo SE; titanium safe at 1.5 T (DMR p925, p940) |
+| **Guides** | Lead strips, gutta percha, metal sleeve | Circumferential strip is imaging only; sleeve most precise (DMR p926-927) |
+| **CAS** | Infrared optical tracking, at least 4 markers | Error under 1 mm; mandible unsatisfactory (DMR p928) |
+| **CPI** | AB tooth, CD ridge, ED implant compatible line | Width 5 mm; vertical 25 percent; cantilever 5-7 mm (DMR p930-931) |
+| **Bone quality** | Lekholm and Zarb types 1-4; Klemetti C1-C3 | QCT modality of choice, DXA gold standard (DMR p933-934) |
+| **Failing implant** | Halo along the entire length | One side: wrong angulation; crest: plaque or loading (DMR p939) |
+| **Dose** | Panoramic 6.7 microsievert, 0.21 per million; full mouth 0.5 per million | Sites raise tomography dose, arches raise CT dose (DMR p940) |"""
             }
         ]
     }

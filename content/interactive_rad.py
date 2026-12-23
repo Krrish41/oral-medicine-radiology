@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Explorer presets, spotters and comparison pairs for Part B Radiology, DMR Reference Chapters 14 to 20. Merged at the end of interactive_data.py."""
+"""Explorer presets, spotters and comparison pairs for Part B Radiology, DMR Reference Chapters 14 to 20 and 36. Merged at the end of interactive_data.py."""
 
 PRESETS = {
     "rad_r14_ct_generations": {
@@ -242,4 +242,49 @@ PAIRS.extend([
     {"id": "comp_r20_t1_t2", "title": "T1 versus T2 Weighted Images (DMR p400-401)", "table": [["T1", "Short TR, short TE", "Fat bright, water dark"], ["T2", "Long TR, long TE", "Water bright, fat intermediate"]]},
     {"id": "comp_r20_parotid_submandibular", "title": "Parotid versus Submandibular Gland on CT (DMR p408-410)", "table": [["Parotid", "-10 to 10 HU, fibro-fatty", "Triangular"], ["Submandibular", "35-60 HU, like muscle", "L-shaped, divided by mylohyoid"]]},
     {"id": "comp_r20_level_width", "title": "Window Level versus Window Width (DMR p398-399)", "table": [["Level", "CT number of the central gray", "Decides which tissue is seen"], ["Width", "Range of CT numbers shown", "Wide window = less contrast"]]},
+])
+
+
+# ---------------------------------------------------------------- DMR Chapter 36
+PRESETS.update({
+    "rad_r36_bone_density": {
+        "title": "Bone Quality Index of Lekholm and Zarb (DMR p933)",
+        "types": [
+            {"name": "Type 1", "badge": "All Compact", "hemodynamics": "Homogeneous compact bone", "summary": "Homogeneous compact bone."},
+            {"name": "Type 2", "badge": "Thick Cortex", "hemodynamics": "Thick compact | Dense core", "summary": "Thick compact bone surrounds a core of dense trabecular bone."},
+            {"name": "Type 3", "badge": "Thin Cortex", "hemodynamics": "Thin compact | Dense trabeculae", "summary": "Thin compact bone with dense trabecular bone of good strength."},
+            {"name": "Type 4", "badge": "Poor Strength", "hemodynamics": "Very thin compact | Low density", "summary": "Very thin compact bone with low density trabecular bone of poor strength."},
+        ]
+    },
+    "rad_r36_templates_guides": {
+        "title": "Guides Used with CT (DMR p926-927)",
+        "types": [
+            {"name": "Circumferential lead strip", "badge": "Imaging Only", "hemodynamics": "Not surgical | Least specific", "summary": "Delineates the prosthesis over the site but does not guide the osteotomy."},
+            {"name": "Vertical lead strip", "badge": "Imaging + Surgical", "hemodynamics": "Buccolingual latitude", "summary": "More confining than the circumferential strip; angulation may still be unacceptable."},
+            {"name": "Gutta percha", "badge": "Imaging + Surgical", "hemodynamics": "Access hole guides the drill", "summary": "Maintains the prosthetic angulation unless the access hole is altered."},
+            {"name": "Metal sleeve", "badge": "Highest Precision", "hemodynamics": "Rigid | Stainless steel sleeve", "summary": "The osteotomy has the same orientation as the hole in the cast."},
+            {"name": "Set-up disks", "badge": "Spacing", "hemodynamics": "Even spacing | Edentulous areas", "summary": "Can be used instead of conventional diagnostic wax-ups."},
+        ]
+    },
+    "rad_r36_objectives_phases": {
+        "title": "Phases of Implant Imaging (DMR p898)",
+        "types": [
+            {"name": "Preprosthetic", "badge": "Phase 1", "hemodynamics": "Bone | Critical structures | Disease", "summary": "Quantity, quality and angulation of bone, critical structures and disease at the site."},
+            {"name": "Surgical and interventional", "badge": "Phase 2", "hemodynamics": "Position | Orientation | Healing", "summary": "Evaluates the surgical sites, implant position, healing, abutment position and prosthesis fabrication."},
+            {"name": "Post prosthetic", "badge": "Phase 3", "hemodynamics": "Fixation | Crestal bone", "summary": "Long-term maintenance of rigid fixation and crestal bone, as long as the implants remain."},
+        ]
+    },
+})
+
+SPOTTERS.extend([
+    {"id": "spot_r36_failed_halo", "title": "Dark Line All Round an Implant", "clue": "A thin radiolucent area closely follows the entire outline of an endosseous implant.", "diagnosis": "Failure of the implant to integrate with the adjoining bone.", "viva_pearl": "A faint halo only near the mucosal border can be seen with an integrated implant (DMR p938-939)."},
+    {"id": "spot_r36_ball_marker", "title": "Round Metal Shadow over an Edentulous Site", "clue": "A panoramic film shows round radiopaque balls over the edentulous areas.", "diagnosis": "5 mm ball bearings used to correct variable magnification at proposed implant sites.", "viva_pearl": "Panoramic magnification is about 10 percent vertically and 20 percent horizontally (DMR p905)."},
+    {"id": "spot_r36_one_side_loss", "title": "Bone Lost on One Side of an Implant", "clue": "The alveolar bone has migrated apically along only one side of the implant.", "diagnosis": "Nonaxial loading resulting from improper angulation of the implant.", "viva_pearl": "Loss all round the coronal portion points to plaque, adverse loading or both (DMR p939)."},
+    {"id": "spot_r36_sinus_dome", "title": "Dome Shadow in the Sinus with Intact Floor", "clue": "CT for implants shows a smooth dome in the maxillary sinus, air at its margins and an intact bony floor.", "diagnosis": "Retention cyst or polyp.", "viva_pearl": "Generally does not complicate implantation; a destroyed floor means a dental abscess that needs treatment first (DMR p920)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_r36_tomography_ct", "title": "Conventional Tomography versus Reformatted CT (DMR p907-911, p938)", "table": [["Tomography", "Single site, lower dose and cost", "No bone density"], ["Reformatted CT", "Multiple sites and arches", "Bone density, metal streaks, higher dose"]]},
+    {"id": "comp_r36_success_failure", "title": "Integrated versus Failed Implant on CT (DMR p938-939)", "table": [["Integrated", "Intimate contact", "Faint halo only near the mucosal border"], ["Failed", "Loose in bone", "Halo along the entire length"]]},
+    {"id": "comp_r36_bqi_mci", "title": "BQI versus MCI (DMR p933)", "table": [["BQI", "Lekholm and Zarb, types 1 to 4", "Cortical thickness and trabecular pattern"], ["MCI", "Klemetti et al, C1 to C3", "Lower border cortex on a panoramic film"]]},
 ])

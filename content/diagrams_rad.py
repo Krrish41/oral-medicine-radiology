@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Original inline SVG schematics, analogies and flashcards for Part B Radiology, DMR Reference Chapters 14 to 20.
+Original inline SVG schematics, analogies and flashcards for Part B Radiology, DMR Reference Chapters 14 to 20 and 36.
 Merged into the registries of diagrams_data.py. Zero textbook images, radiographs or Unicode emojis.
 """
 
@@ -1639,5 +1639,460 @@ FLASHCARDS.update({
         {"q": "Clivus and torus?", "a": "Pharynx level (p405)."},
         {"q": "Foramen spinosum on?", "a": "Axial section of the maxillary sinus (p411)."},
         {"q": "Uvula and palatine tonsil?", "a": "Mandible level (p407)."},
+    ],
+})
+
+
+# ---------------------------------------------------------------- DMR Chapter 36
+
+def _lines(x, y, rows, gap=20, size=11.5, col=None, anchor="start"):
+    return "".join(_t(x, y + i * gap, s, col or _W, size, anchor) for i, s in enumerate(rows))
+
+
+def _fixture(x, y, h=90, w=22, col="#93c5fd"):
+    """Threaded implant, top center at x, y."""
+    out = _rect(x - w / 2, y, w, 10, col, "#1e3a6e")
+    pts = [f"M{x - w / 2} {y + 10}"]
+    n = int((h - 10) / 10)
+    for i in range(n):
+        yy = y + 10 + i * 10
+        pts.append(f"L{x - w / 2 - 4} {yy + 5} L{x - w / 2} {yy + 10}")
+    pts.append(f"Q{x} {y + h + 10} {x + w / 2} {y + 10 + n * 10}")
+    for i in range(n - 1, -1, -1):
+        yy = y + 10 + i * 10
+        pts.append(f"L{x + w / 2 + 4} {yy + 5} L{x + w / 2} {yy}")
+    return out + _path(" ".join(pts) + " Z", col, 1.5, "#1e3a6e")
+
+
+def _svg_r36_phases():
+    p = []
+    data = [("1. PREPROSTHETIC", _Y, ["Bone quantity and quality", "Bone angulation", "Critical structures", "Disease at the site"]), ("2. SURGICAL, INTERVENTIONAL", _GREEN, ["Evaluate surgical sites", "Position and orientation", "Healing and integration", "Abutment and prosthesis fit"]), ("3. POST PROSTHETIC", _V, ["Rigid fixation, function", "Crestal bone levels", "Implant complex", "As long as implants remain"])]
+    for i, (h, c, rows) in enumerate(data):
+        x = 24 + i * 292
+        p += [_panel(x, 50, 268, 180, h), _lines(x + 134, 100, rows, 28, 12.5, _W, "middle"), f'<rect x="{x}" y="50" width="268" height="180" rx="8" fill="none" stroke="{c}" stroke-width="2"/>']
+        if i:
+            p.append(_arr(x - 23, 140, x - 2, 140))
+    p += [_panel(24, 246, 852, 174, "MODALITIES BY SECTION OBTAINED")]
+    for i, (h, c, rows) in enumerate([("TWO DIMENSIONAL", "#60a5fa", ["Periapical, occlusal", "Cephalometric, panoramic", "Pixel (when digital)"]), ("QUASI THREE-DIMENSIONAL", _Y, ["Tomography", "Cross sectional", "panoramic images"]), ("THREE DIMENSIONAL", _GREEN, ["CT, MRI", "Interactive CT", "Voxel, has depth"])]):
+        x = 44 + i * 276
+        p += [_rect(x, 284, 260, 122, c, "#0b1329"), _t(x + 130, 308, h, c, 12.5, "middle", 700), _lines(x + 130, 334, rows, 24, 12, _W, "middle")]
+    return _svg(900, 440, "PHASES AND MODALITIES OF IMPLANT IMAGING (DMR p898-899)", p)
+
+
+def _svg_r36_schedule():
+    p = [_panel(24, 50, 852, 250, "RADIOGRAPHIC SCHEDULE IN MONTHS (TABLE 36.1)"), _line(60, 150, 846, 150, _W, False, 3)]
+    for i, (n, m, c, f) in enumerate([("Planning", "-1", _Y, ["PA, pan, tomo,", "CT, ceph"]), ("Surgery", "0", _GREEN, ["PA, pan, tomo,", "CT, ceph for", "problems"]), ("Healing", "0 to 3", _GREEN, ["PA, pan, tomo,", "CT, ceph for", "problems"]), ("Remodeling", "4 to 12", "#60a5fa", ["PA, pan"]), ("Maintenance", "13+", _V, ["PA, pan about", "every 3 years"])]):
+        x = 120 + i * 165
+        p += [_circ(x, 150, 11, c, "#0b1329", 3), _t(x, 106, n, c, 13, "middle", 700), _t(x, 128, m, _W, 12.5), _lines(x, 190, f, 20, 12, _W, "middle")]
+    p += [_t(450, 280, "Complications at any time: PA, pan, CT as indicated", "#fca5a5", 13, "middle", 700)]
+    p += [_panel(24, 314, 852, 106, "WHICH CASE SUITS WHICH FILM (TABLE 36.2)")]
+    for i, (a, b) in enumerate([("Periapical", "S M E A"), ("Occlusal", "S M A"), ("Panoramic", "S M E A"), ("Tomography", "S M E A"), ("Reformatted CT", "M E A")]):
+        x = 110 + i * 170
+        p += [_t(x, 360, a, _W, 12), _t(x, 380, b, _Y, 13, "middle", 700)]
+    p += [_t(450, 408, "S single, M multiple (2 to 5), E edentulous (6+), A augmentation", _G, 11.5)]
+    return _svg(900, 440, "WHEN AND WHAT TO IMAGE (DMR p899, p938)", p)
+
+
+def _svg_r36_periapical():
+    p = [_panel(24, 50, 416, 370, "PARALLELING: USE"), _panel(460, 50, 416, 370, "BISECTING ANGLE: AVOID")]
+    for i in range(2):
+        x = 24 + i * 436
+        p += [_path(f"M{x + 170} 356 Q{x + 160} 230 {x + 188} 176 Q{x + 208} 156 {x + 228} 176 Q{x + 252} 230 {x + 244} 356 Z", _W, 3, "#334155"), _circ(x + 208, 312, 9, _RED, "#050a18", 2), _circ(x + 208, 146, 9, _W, "#e2e8f0")]
+        if i == 0:
+            p += [_line(x + 300, 130, x + 300, 360, "#60a5fa", False, 6), _t(x + 340, 250, "Film", "#93c5fd", 12), _arr(x + 40, 240, x + 290, 240), _t(x + 90, 226, "Central ray", "#fde68a", 12), _t(x + 208, 390, "Ray at 90 degrees to alveolus and film", "#6ee7b7", 12.5)]
+        else:
+            p += [_line(x + 256, 150, x + 330, 350, "#60a5fa", False, 6), _t(x + 350, 270, "Film", "#93c5fd", 12), _arr(x + 40, 150, x + 288, 246), _t(x + 90, 146, "Oblique ray", "#fde68a", 12), _t(x + 208, 390, "Vertical dimension distorted", "#fca5a5", 12.5)]
+    p += [_t(120, 150, "Metallic ball", _W, 11.5), _line(158, 146, 220, 146, _G), _t(120, 316, "Canal", "#fca5a5", 11.5), _line(140, 312, 222, 312, _G)]
+    return _svg(900, 440, "PERIAPICAL FILM AT AN IMPLANT SITE (DMR p901-902)", p)
+
+
+def _svg_r36_occlusal_ceph():
+    p = [_panel(24, 50, 416, 370, "MANDIBULAR OCCLUSAL")]
+    p += [_path("M170 300 Q150 220 206 160 Q222 146 240 160 Q300 220 280 300 Q226 336 170 300 Z", _W, 3, "#334155"), _line(130, 128, 330, 128, "#60a5fa", False, 6), _t(384, 132, "Film", "#93c5fd", 12)]
+    p += [_arr(166, 386, 166, 140), _arr(286, 386, 286, 140), _line(204, 176, 244, 176, _GREEN, False, 3), _line(166, 250, 286, 250, _RED, False, 3), _line(248, 176, 304, 176, _G, True), _t(342, 180, "Crest width", "#6ee7b7", 11.5), _t(362, 254, "Widest width", "#fca5a5", 11.5), _t(232, 408, "Film records the widest width, not the crest", _Y, 12)]
+    p += [_panel(460, 50, 416, 370, "LATERAL CEPHALOGRAM")]
+    p += [_circ(496, 210, 9, _Y, "#3a2f10"), _t(500, 186, "Source", "#fde68a", 11.5), _ell(730, 210, 50, 66, _BONE, "#1b2540"), _t(730, 214, "Skull", _W, 12), _line(816, 130, 816, 290, "#60a5fa", False, 6), _t(816, 118, "Film", "#93c5fd", 12), _arr(508, 210, 676, 210)]
+    p += [_line(496, 312, 730, 312, _GREEN, False, 2), _line(730, 312, 816, 312, _V, False, 2), _t(612, 332, "60 inches", "#6ee7b7", 12.5), _t(776, 332, "6 inches", "#ddd6fe", 12.5), _t(668, 366, "10% magnification", _Y, 13, "middle", 700), _t(668, 392, "Cross section of the ridge at the midsagittal plane", _W, 12)]
+    return _svg(900, 440, "OCCLUSAL AND CEPHALOMETRIC VIEWS (DMR p903-904)", p)
+
+
+def _svg_r36_panoramic():
+    p = [_panel(24, 50, 500, 370, "FOCAL TROUGH FROM ABOVE")]
+    p += [_path("M92 372 Q112 122 274 112 Q436 122 456 372 L386 372 Q372 160 274 142 Q176 160 162 372 Z", _ACCENT, 1.5, "#14284f"), _path("M127 372 Q144 142 274 127 Q404 142 421 372", _W, 3, "none", True)]
+    for x, y in ((138, 292), (166, 202), (394, 226)):
+        p.append(_circ(x, y, 8, _W, "#e2e8f0"))
+    p += [_t(274, 98, "6 mm in front", "#6ee7b7", 13, "middle", 700), _t(274, 330, "20 mm behind", "#6ee7b7", 13, "middle", 700), _arr(130, 338, 97, 338, _GREEN), _arr(130, 338, 162, 338, _GREEN), _arr(418, 338, 386, 338, _GREEN), _arr(418, 338, 451, 338, _GREEN), _t(274, 232, "5 mm ball bearings", _W, 12), _t(274, 250, "at the proposed sites", _W, 12), _t(274, 402, "Posterior maxilla is the least distorted region", _Y, 12)]
+    p += [_panel(540, 50, 336, 176, "NEGATIVE BEAM ANGLE"), _path("M690 200 Q684 140 700 112 Q716 100 728 112 Q742 140 738 200 Z", _W, 2.5, "#334155"), _circ(680, 150, 9, _RED, "#4c1d2b", 2), _t(626, 202, "Lingual torus", "#fca5a5", 11.5), _line(832, 86, 832, 206, "#60a5fa", False, 5), _arr(572, 184, 826, 98), _t(778, 214, "Projected higher", "#fde68a", 11.5)]
+    p += [_panel(540, 240, 336, 180, "NUMBERS"), _lines(560, 288, ["Vertical magnification about 10%", "Horizontal about 20%, variable", "True height in only 17% of cases", "No bone quality, no third dimension", "Hardest area: anterior maxilla"], 27, 12.5)]
+    return _svg(900, 440, "PANORAMIC FILM IN IMPLANT PLANNING (DMR p904-906)", p)
+
+
+def _svg_r36_tomography():
+    p = [_panel(24, 50, 416, 370, "TUBE AND FILM ABOUT THE FULCRUM")]
+    p += [_line(110, 110, 350, 346, _Y, False, 2), _line(350, 110, 110, 346, _V, False, 2), _rect(84, 92, 52, 24, _Y, "#3a2f10"), _rect(324, 92, 52, 24, _V, "#241f45"), _arr(146, 104, 314, 104, _Y), _t(230, 94, "Tube", "#fde68a", 12), _line(320, 350, 384, 350, _Y, False, 6), _line(80, 350, 144, 350, _V, False, 6), _arr(312, 350, 152, 350, _V), _t(230, 372, "Film", "#ddd6fe", 12)]
+    p += [_rect(90, 216, 280, 24, _GREEN, "#0f3b33"), _circ(230, 228, 7, _RED, _RED), _t(346, 208, "Sharp layer at the fulcrum", "#6ee7b7", 11.5), _t(232, 402, "Longer travel = thinner section", _Y, 12.5)]
+    p += [_panel(460, 50, 416, 230, "SECTION PERPENDICULAR TO THE ARCH"), _path("M520 262 Q530 104 668 100 Q806 104 816 262", _W, 16, "none"), _line(668, 82, 668, 130, _GREEN, False, 4), _line(520, 172, 572, 190, _GREEN, False, 4), _line(764, 190, 816, 172, _GREEN, False, 4), _line(734, 96, 760, 162, _RED, True, 3), _t(668, 170, "Green: correct", "#6ee7b7", 12.5), _t(668, 192, "Red: oblique, width false", "#fca5a5", 12.5), _t(668, 226, "Best for one implant site", _W, 12.5)]
+    p += [_panel(460, 294, 416, 126, "SLICE THICKNESS"), _t(564, 340, "Linear", _Y, 13, "middle", 700), _t(564, 362, "3 to 5 mm, streaks", _W, 12), _t(772, 340, "Hypocycloidal", _GREEN, 13, "middle", 700), _t(772, 362, "Approaching 1 mm", _W, 12), _t(668, 398, "Magnification 10 to 30%", "#93c5fd", 12.5)]
+    return _svg(900, 440, "CONVENTIONAL TOMOGRAPHY OF IMPLANT SITES (DMR p906-907)", p)
+
+
+def _svg_r36_ct():
+    p = [_panel(24, 50, 272, 330, "1. SCOUT AND SCAN PLANE")]
+    p += [_path("M70 262 L214 236 Q240 234 238 262 Q200 300 96 316 L74 306 Z", _W, 2, "#334155"), _path("M212 238 L226 150 L254 154 L238 262 Z", _W, 2, "#334155")]
+    for i in range(5):
+        p.append(_rect(78 + i * 26, 238 - i * 4.7, 18, 24, _W, "#cbd5e1"))
+    for i in range(5):
+        p.append(_line(50, 262 + i * 14, 266, 222 + i * 14, _GREEN, True, 1.5))
+    p += [_t(160, 340, "Parallel to the occlusal surface", "#6ee7b7", 12), _t(160, 360, "(or to the edentulous ridge)", _W, 11.5)]
+    p += [_arr(298, 215, 314, 215), _panel(316, 50, 268, 330, "2. AXIAL STACK")]
+    for i in range(6):
+        y = 270 - i * 24
+        p.append(_path(f"M362 {y} Q382 {y - 62} 450 {y - 62} Q518 {y - 62} 538 {y} L510 {y} Q500 {y - 42} 450 {y - 42} Q400 {y - 42} 390 {y} Z", "#60a5fa", 1.4, "#1e3a6e"))
+    p += [_lines(450, 306, ["Mandible: 20 to 40 slices,", "1 to 1.5 mm apart", "Maxilla: 1.5 mm every 1.5 mm"], 22, 12, _W, "middle")]
+    p += [_arr(586, 215, 602, 215), _panel(604, 50, 272, 330, "3. REFORMATTED SECTIONS"), _jaw(676, 150), _jaw(804, 180), _t(740, 366, "All cross sections from one scan", _W, 12)]
+    p += [_t(450, 410, "Swallowing or movement spoils the measurement. Average error about 0.8 mm.", _Y, 13, "middle", 700)]
+    return _svg(900, 430, "REFORMATTED CT EXAMINATION (DMR p911-912)", p)
+
+
+def _svg_r36_dentascan():
+    p = [_panel(24, 50, 470, 370, "AXIAL IMAGE AT THE ROOT LEVEL"), _path("M96 380 Q104 112 259 104 Q414 112 422 380 L366 380 Q352 166 259 158 Q166 166 152 380 Z", _W, 2.5, "#334155"), _path("M124 380 Q134 140 259 131 Q384 140 394 380", _RED, 3)]
+    for x, y in ((126, 340), (150, 216), (216, 140), (302, 140), (368, 216), (392, 340)):
+        p.append(_circ(x, y, 6, _Y, _Y))
+    for a, b, c, d in ((94, 296, 164, 304), (102, 250, 174, 264), (120, 196, 186, 222), (158, 142, 206, 190), (214, 106, 230, 166), (288, 166, 304, 106), (312, 190, 360, 142), (332, 222, 398, 196), (344, 264, 416, 250), (354, 304, 424, 296)):
+        p.append(_line(a, b, c, d, _GREEN, False, 2))
+    p += [_lines(259, 250, ["Yellow: about 6 points", "Red: curved line", "Green: numbered lines", "at 90 degrees, 2 mm apart"], 24, 12.5, _W, "middle")]
+    p += [_panel(510, 50, 366, 116, "RED CURVE: PANORAMIC IMAGES"), _path("M540 104 Q693 126 846 104 L838 146 Q693 160 548 146 Z", _W, 1.8, "#334155"), _path("M556 130 Q693 146 830 130", _RED, 2, "none", True)]
+    p += [_panel(510, 178, 366, 128, "GREEN LINES: CROSS SECTIONS")]
+    for i in range(5):
+        x = 556 + i * 68
+        p += [_path(f"M{x - 16} 288 Q{x - 22} 240 {x - 10} 218 Q{x} 208 {x + 10} 218 Q{x + 22} 240 {x + 16} 288 Q{x} 300 {x - 16} 288 Z", _W, 2, "#334155"), _circ(x + 2, 274, 4, _RED, "#050a18")]
+    p += [_panel(510, 318, 366, 102, "OUTPUT AND FACTORS"), _lines(693, 362, ["30-50 axial, 40-100 cross sectional, 5 panoramic", "1 mm slices, 140 kV, 70 mA, 512 x 512, 15 cm"], 24, 12, _W, "middle")]
+    return _svg(900, 440, "RUNNING THE DENTASCAN PROGRAM (DMR p913)", p)
+
+
+def _svg_r36_mandible():
+    p = [_panel(24, 50, 200, 370, "ANTERIOR"), _panel(236, 50, 200, 370, "POSTERIOR")]
+    p += [_jaw(124, 140, False), _line(88, 326, 160, 326, _GREEN, True, 2), _arr(124, 230, 124, 144, _GREEN), _arr(124, 230, 124, 324, _GREEN), _t(124, 366, "Crest to internal edge", _W, 12), _t(124, 384, "of the inferior cortex", _W, 12), _t(124, 406, "Implants can be long", "#6ee7b7", 11.5)]
+    p += [_jaw(336, 140), _line(300, 260, 376, 260, _RED, True, 2), _arr(336, 200, 336, 144, _GREEN), _arr(336, 200, 336, 257, _GREEN), _t(336, 366, "Crest to the roof", _W, 12), _t(336, 384, "of the canal", _W, 12), _t(336, 406, "Error: paresthesia", "#fca5a5", 11.5)]
+    p += [_panel(448, 50, 428, 216, "FORWARD GENU"), _path("M476 124 Q640 110 846 116 L850 220 Q660 242 484 218 Z", _W, 2, "#334155"), _path("M846 176 Q720 206 610 200 Q556 196 552 176 Q558 156 604 158", _RED, 4), _circ(606, 158, 9, _Y, "#0b1329", 2.5), _t(646, 144, "Mental foramen", "#fde68a", 11.5), _line(552, 184, 552, 246, _G), _t(610, 256, "Nerve lies in front of the foramen", "#fca5a5", 12), _t(500, 142, "Front", _G, 11), _t(824, 138, "Back", _G, 11)]
+    p += [_panel(448, 278, 428, 142, "CANAL NOT SEEN"), _lines(468, 322, ["1. Line along the superior margin: canal lies below it", "2. Cortical niche: continuous notch on the lingual cortex", "3. Triangulation with the scale marks", "Niche on one image only is not a niche"], 24, 12)]
+    return _svg(900, 440, "CT OF THE MANDIBLE FOR IMPLANTS (DMR p917-918)", p)
+
+
+def _svg_r36_maxilla():
+    p = [_panel(24, 50, 500, 370, "WHERE THE BONE IS")]
+    p += [_path("M70 330 L70 120 L478 120 L478 330 Q430 356 274 350 Q118 356 70 330 Z", _W, 2, "#334155"), _path("M96 134 L236 134 Q250 210 206 262 Q150 306 96 280 Z", _W, 2, "#050a18"), _path("M300 134 L460 134 L460 268 L330 268 Q306 210 300 134 Z", _W, 2, "#050a18"), _t(160, 196, "Maxillary sinus", _W, 12.5), _t(388, 196, "Nasal cavity", _W, 12.5)]
+    p += [_path("M256 344 L228 276 L268 212 L304 276 Z", _GREEN, 2, "#0f3b33"), _t(266, 270, "Dense", "#6ee7b7", 11, "middle", 700), _t(266, 284, "pyramid", "#6ee7b7", 11, "middle", 700)]
+    p += [_arr(130, 320, 130, 294, _Y), _arr(130, 320, 130, 344, _Y), _arr(400, 310, 400, 271, _Y), _arr(400, 310, 400, 346, _Y), _t(150, 376, "Ridge to sinus floor", "#fde68a", 12), _t(400, 376, "Ridge to nasal floor", "#fde68a", 12), _t(274, 406, "Measure parallel to the residual teeth", _W, 12)]
+    p += [_panel(540, 50, 336, 370, "DOME IN THE SINUS: LOOK AT THE FLOOR")]
+    for i, (h, c, a) in enumerate([("Retention cyst", _GREEN, "Floor intact: implants possible"), ("Dental abscess", _RED, "Floor destroyed: treat first")]):
+        y = 96 + i * 158
+        p += [_rect(570, y, 276, 86, _G, "#050a18"), _path(f"M640 {y + 86} Q708 {y + 8} 776 {y + 86} Z", c, 2, "#475569")]
+        p += [_line(570, y + 86, 846, y + 86, _W, False, 6)] if i == 0 else [_line(570, y + 86, 672, y + 86, _W, False, 6), _line(744, y + 86, 846, y + 86, _W, False, 6), _circ(708, y + 94, 14, _RED, "#4c1d2b")]
+        p += [_t(708, y + 22, h, c, 12.5, "middle", 700), _t(708, y + 124, a, _W, 12.5)]
+    p += [_t(708, 408, "Mucocele: fills the sinus, no air at the margin", "#ddd6fe", 12)]
+    return _svg(900, 440, "CT OF THE MAXILLA FOR IMPLANTS (DMR p919-920)", p)
+
+
+def _svg_r36_ict():
+    p = [_panel(24, 50, 560, 370, "ONE SCREEN, LINKED WINDOWS")]
+    for i, (n, x, y) in enumerate([("Axial", 44, 86), ("Panoramic", 308, 86), ("Cross sections", 44, 248), ("3D model", 308, 248)]):
+        p += [_rect(x, y, 256, 154, _G, "#050a18"), _t(x + 128, y + 18, n, "#93c5fd", 12, "middle", 700)]
+    p += [_path("M96 230 Q104 122 172 118 Q240 122 248 230 L222 230 Q214 146 172 144 Q130 146 122 230 Z", _W, 2, "#334155"), _circ(118, 180, 7, "#93c5fd", "#1e3a6e", 2), _path("M326 150 Q436 172 546 150 L540 218 Q436 232 332 218 Z", _W, 2, "#334155"), _path("M340 198 Q436 214 532 198", _RED, 4), _rect(376, 158, 11, 34, "#93c5fd", "#1e3a6e")]
+    for i in range(3):
+        x = 92 + i * 78
+        p += [_path(f"M{x - 22} 380 Q{x - 28} 318 {x - 13} 292 Q{x} 282 {x + 13} 292 Q{x + 28} 318 {x + 22} 380 Q{x} 396 {x - 22} 380 Z", _W, 2, "#334155"), _circ(x + 3, 368, 5, _RED, _RED)]
+    p += [_rect(163, 290, 14, 54, "#93c5fd", "#1e3a6e"), _path("M157 290 L157 352 L183 352 L183 290", _Y, 2, "none", True)]
+    p += [_path("M342 300 Q436 262 530 300 L524 362 Q436 400 348 362 Z", _W, 2, "#64748b"), _path("M372 312 Q436 288 500 312 L494 340 Q436 362 378 340 Z", _W, 1.5, "#0b1329"), _rect(398, 280, 10, 30, "#93c5fd", "#1e3a6e")]
+    p += [_panel(600, 50, 276, 220, "TOOLS"), _legend(622, 92, [("Graphic implant, any size", "#60a5fa"), ("Cup: mean CT number", _Y), ("3D pencil marks the canal", _RED), ("Tape measure and angle tool", _W), ("Sinus fill: graft volume", _GREEN), ("Abutment and force values", _V)], 29, 12)]
+    p += [_panel(600, 282, 276, 138, "CBCT"), _lines(738, 326, ["Scan as low as 18 sec, low mA", "Dose near dental imaging", "Slight underestimate; significant", "only at the skull base"], 24, 12, _W, "middle")]
+    return _svg(900, 440, "INTERACTIVE CT AND CBCT (DMR p920-923)", p)
+
+
+def _svg_r36_mri():
+    p = []
+    for i, (h, cort, mar, note, c) in enumerate([("CT", "#ffffff", "#475569", "Cortex white, metal gives streaks", _Y), ("MRI", "#000000", "#cbd5e1", "Cortex black, marrow fat bright", "#60a5fa")]):
+        x = 24 + i * 292
+        p += [_panel(x, 50, 276, 290, h), _rect(x + 20, 84, 236, 210, _G, "#1f2937" if i == 0 else "#64748b")]
+        cx = x + 138
+        p += [_path(f"M{cx - 44} 268 Q{cx - 56} 190 {cx - 32} 128 Q{cx} 104 {cx + 32} 128 Q{cx + 54} 190 {cx + 42} 268 Q{cx} 292 {cx - 44} 268 Z", cort, 9, mar), _circ(cx + 6, 236, 11, _RED, "#1f2937", 2.5)]
+        if i == 0:
+            p += [_line(x + 24, 100 + k * 26, x + 252, 90 + k * 34, "#e5e7eb", False, 1) for k in range(4)]
+        p += [_t(cx, 320, note, _W, 12)]
+    p += [_panel(608, 50, 268, 290, "WITH IMPLANTS IN PLACE"), _lines(742, 100, ["Pure titanium: no torque or", "migration at 1.5 T", "Remove fixation magnets", "and magnet keepers", "Use turbo SE", "Avoid fast field-echo", "Doubt? Change the encoding", "direction: artifacts move"], 28, 12.5, _W, "middle")]
+    p += [_panel(24, 352, 852, 70, "DO NOT USE MRI WITH"), _t(450, 402, "Certain surgical clips, cardiac pacemakers, cochlear implants, first trimester of pregnancy", "#fca5a5", 12.5)]
+    return _svg(900, 440, "MRI IN IMPLANTOLOGY (DMR p924-925, p940)", p)
+
+
+def _svg_r36_guides():
+    p = []
+    for i, (n, c, r, note, spread) in enumerate([("LEAD STRIP ROUND CROWN", _RED, "Imaging only", "Least specific", 34), ("VERTICAL LEAD STRIP", _Y, "Imaging + surgical", "Buccolingual latitude", 22), ("GUTTA PERCHA", "#60a5fa", "Imaging + surgical", "Access hole guides drill", 11), ("METAL SLEEVE", _GREEN, "Imaging + surgical", "Rigid, high precision", 0)]):
+        x = 24 + i * 216
+        cx = x + 102
+        p += [_panel(x, 50, 204, 300, n), _path(f"M{cx - 40} 296 Q{cx - 44} 224 {cx - 26} 206 Q{cx} 192 {cx + 26} 206 Q{cx + 44} 224 {cx + 40} 296 Z", _W, 2, "#334155"), _path(f"M{cx - 26} 188 Q{cx - 36} 146 {cx - 20} 122 Q{cx} 134 {cx + 20} 122 Q{cx + 36} 146 {cx + 26} 188 Z", _W, 1.5, "#64748b")]
+        if i == 0:
+            p.append(_path(f"M{cx - 26} 188 Q{cx - 36} 146 {cx - 20} 122 Q{cx} 134 {cx + 20} 122 Q{cx + 36} 146 {cx + 26} 188", c, 5))
+        elif i == 1:
+            p.append(_line(cx - 28, 126, cx - 28, 188, c, False, 5))
+        elif i == 2:
+            p.append(_rect(cx - 6, 128, 12, 60, c, "#93c5fd"))
+        else:
+            p += [_rect(cx - 10, 118, 5, 70, c, "#a7f3d0"), _rect(cx + 5, 118, 5, 70, c, "#a7f3d0")]
+        p += [_line(cx, 192, cx - spread, 280, "#fde68a", True, 2), _line(cx, 192, cx + spread, 280, "#fde68a", True, 2)]
+        p += [_t(cx, 318, r, c, 12.5, "middle", 700), _t(cx, 338, note, _W, 11.5)]
+    p += [_arr(60, 374, 840, 374, _GREEN, 3), _t(450, 396, "Freedom of the drill (yellow) becomes less, control becomes greater", _W, 13), _t(450, 420, "Markers: gutta percha is thermoplastic, spheres show magnification, barium shows the outline", "#93c5fd", 12)]
+    return _svg(900, 440, "IMAGING AND SURGICAL GUIDES (DMR p926-927)", p)
+
+
+def _svg_r36_cas():
+    p = [_panel(24, 50, 500, 370, "OPERATING ROOM"), _rect(218, 88, 110, 26, _RED, "#4c1d2b"), _t(273, 106, "Infrared camera", "#fca5a5", 11.5)]
+    p += [_line(240, 116, 146, 196, _RED, True), _line(273, 116, 290, 268, _RED, True), _line(306, 116, 420, 208, _RED, True)]
+    p += [_ell(146, 296, 52, 62, _BONE, "#1b2540"), _t(146, 312, "Patient", _W, 12), _path("M98 268 Q146 214 194 268", _Y, 6), _circ(146, 202, 6, _W, "#fff"), _circ(126, 218, 6, _W, "#fff"), _circ(166, 218, 6, _W, "#fff"), _line(146, 202, 146, 238, _G), _t(92, 186, "Referencing star: 3", "#fde68a", 11.5)]
+    p += [_line(214, 322, 312, 268, "#60a5fa", False, 4), _circ(284, 284, 6, _W, "#fff"), _circ(306, 271, 6, _W, "#fff"), _t(374, 316, "Probe: 2 spheres", "#93c5fd", 11.5), _rect(386, 216, 84, 20, _GREEN, "#0f3b33"), _line(392, 236, 392, 268, _GREEN, False, 4), _circ(430, 208, 6, _W, "#fff"), _circ(452, 208, 6, _W, "#fff"), _t(428, 288, "Hand piece with spheres", "#6ee7b7", 11.5), _t(274, 382, "Headgear with radiopaque markers, at least 4 registered", _W, 12), _t(274, 404, "Check at the anterior nasal spine", _W, 12)]
+    p += [_arr(526, 200, 540, 200), _panel(542, 50, 334, 236, "MONITOR: FOUR QUADRANTS")]
+    for i, n in enumerate(["Axial", "Coronal", "Sagittal", "3D model"]):
+        x, y = 562 + (i % 2) * 150, 84 + (i // 2) * 98
+        p += [_rect(x, y, 144, 92, "#60a5fa", "#050a18"), _t(x + 72, y + 80, n, "#93c5fd", 12), _ell(x + 72, y + 38, 30, 24, _BONE, "#334155"), _line(x + 72, y + 10, x + 72, y + 40, _GREEN, False, 3)]
+    p += [_panel(542, 298, 334, 122, "REMEMBER"), _lines(709, 342, ["Error margin under 1 mm", "Methylene blue marks conventional sites", "Mandible: still unsatisfactory"], 26, 12.5, _W, "middle")]
+    return _svg(900, 440, "COMPUTER ASSISTED IMPLANT SURGERY (DMR p927-928)", p)
+
+
+def _svg_r36_cpi():
+    p = [_panel(24, 50, 500, 370, "CROSS SECTION WITH THE PROFILE IMAGE")]
+    p += [_path("M292 392 L234 292 Q216 252 246 238 Q286 224 314 262 L396 380 Q346 400 292 392 Z", _W, 3, "#334155")]
+    p += [_path("M166 214 Q156 150 190 104 Q206 92 226 106 Q262 150 264 214 Z", _Y, 2.5, "#3a2f10", True), _line(158, 90, 158, 262, _RED, False, 3), _t(98, 100, "Labial contour", "#fca5a5", 11.5)]
+    p += [_line(196, 104, 221, 258, _Y, False, 2.5), _line(192, 146, 346, 381, "#60a5fa", False, 2.5), _line(218, 106, 340, 372, _GREEN, False, 2.5), _line(158, 214, 300, 214, _RED, False, 2)]
+    p += ['<polygon points="272,251 292,241 338,341 318,351" fill="none" stroke="#a7f3d0" stroke-width="2" stroke-dasharray="4,3"/>']
+    for x, y, n, c, tc, dx, dy in ((196, 104, "A", _Y, "#fde68a", -14, 0), (218, 106, "E", _GREEN, "#6ee7b7", 16, 2), (214, 214, "B", _Y, "#fde68a", -14, 17), (268, 214, "H", _GREEN, "#6ee7b7", 16, -8), (272, 268, "C", "#60a5fa", "#93c5fd", -16, 6), (340, 372, "D", "#60a5fa", "#93c5fd", 18, 2), (206, 168, "G", _W, _W, -16, 5)):
+        p += [_circ(x, y, 5, c, c), _t(x + dx, y + dy, n, tc, 13.5, "middle", 700)]
+    p += [_line(158, 250, 268, 250, _V, False, 2), _line(158, 244, 158, 256, _V), _line(268, 244, 268, 256, _V), _t(140, 280, "Cantilever to H", "#ddd6fe", 11.5), _t(462, 300, "Ridge", _W, 12), _line(442, 296, 346, 304, _G), _t(450, 250, "Implant along ED", "#a7f3d0", 11.5), _line(400, 252, 306, 280, _G), _t(126, 402, "Schematic, not to scale", _G, 10)]
+    p += [_panel(540, 50, 336, 200, "LINES"), _lines(560, 94, ["AB: long axis of the tooth profile"], 1, 12.5, "#fde68a"), _lines(560, 122, ["CD: center of the ridge"], 1, 12.5, "#93c5fd"), _lines(560, 150, ["ED: implant compatible line"], 1, 12.5, "#6ee7b7"), _lines(560, 178, ["G: where AB meets CD, ridge angle", "H: ED at the level of the cervix"], 28, 12.5), _t(708, 238, "A larger angle at G = a longer cantilever", _Y, 12)]
+    p += [_panel(540, 262, 336, 158, "LIMITS"), _lines(560, 306, ["Ridge width: at least 5 mm", "Vertical loss: up to 25% of crown length", "Beyond 25%: hybrid or overdenture", "Cantilever over 5-7 mm: augment"], 27, 12.5)]
+    return _svg(900, 440, "COMPUTER PROFILE IMAGE ANALYSIS (DMR p929-931)", p)
+
+
+def _svg_r36_density():
+    p = [_panel(24, 50, 852, 230, "BONE QUALITY INDEX, LEKHOLM AND ZARB")]
+    for i, (n, cw, dots, a, b) in enumerate([("TYPE 1", 26, 0, "Homogeneous", "compact bone"), ("TYPE 2", 13, 40, "Thick cortex,", "dense core"), ("TYPE 3", 5, 40, "Thin cortex,", "dense, good strength"), ("TYPE 4", 2, 11, "Very thin cortex,", "sparse, poor strength")]):
+        cx = 110 + i * 208
+        p += [_path(f"M{cx - 34} 210 Q{cx - 46} 140 {cx - 24} 100 Q{cx} 84 {cx + 24} 100 Q{cx + 46} 140 {cx + 34} 210 Q{cx} 230 {cx - 34} 210 Z", "#f8fafc", cw, "#f8fafc" if i == 0 else "#0b1329")]
+        cols = 5
+        for k in range(dots):
+            step = 1 if dots > 20 else 3.4
+            j = int(k * step)
+            xx, yy = cx - 18 + (j % cols) * 9 + (j // cols % 2) * 3, 116 + (j // cols) * 11
+            if yy < 208:
+                p.append(_circ(xx, yy, 2.6, "#cbd5e1", "#cbd5e1", 0.5))
+        p += [_t(cx + 80, 128, n, _Y, 12.5, "middle", 700), _t(cx, 250, a, _W, 11.5), _t(cx, 266, b, _W, 11.5)]
+    p += [_panel(24, 292, 852, 128, "MANDIBULAR CORTICAL INDEX, KLEMETTI ET AL")]
+    for i, (n, d, s) in enumerate([("C1", "Even, sharp margin", ""), ("C2", "Semilunar defects, 1-3 layers", "lac"), ("C3", "Heavy residues, porous cortex", "por")]):
+        x = 60 + i * 276
+        p += [_rect(x, 336, 230, 34, "#f8fafc", "#e2e8f0"), _t(x + 115, 400, f"{n}: {d}", _W, 12)]
+        if s == "lac":
+            p += [_ell(x + 30 + k * 44, 336, 10, 9, "#0b1329", "#101a33") for k in range(5)]
+        elif s == "por":
+            p += [_ell(x + 16 + k * 23, 342 + (k % 3) * 9, 8, 4.5, "#0b1329", "#101a33") for k in range(10)] + [_line(x + 6, 328, x + 224, 328, "#e2e8f0", True, 3)]
+    return _svg(900, 440, "JAW BONE QUALITY FOR IMPLANTS (DMR p933)", p)
+
+
+def _svg_r36_followup():
+    p = [_panel(24, 50, 416, 370, "VIEWED FROM ABOVE")]
+    p += [_circ(232, 228, 44, "#93c5fd", "#1e3a6e", 3)] + [_arr(188 - 0 + k * 44, 392, 188 + k * 44, 118, _Y) for k in (0, 1, 2)]
+    p += [_line(140, 108, 324, 108, "#60a5fa", False, 6), _t(368, 112, "Film", "#93c5fd", 12), _circ(188, 228, 7, _GREEN, _GREEN), _circ(276, 228, 7, _GREEN, _GREEN), _t(112, 222, "Mesial:", "#6ee7b7", 12.5), _t(112, 240, "visible", "#6ee7b7", 12.5), _t(350, 222, "Distal:", "#6ee7b7", 12.5), _t(350, 240, "visible", "#6ee7b7", 12.5), _t(330, 160, "Lingual: hidden", "#fca5a5", 12.5), _t(330, 306, "Buccal: hidden", "#fca5a5", 12.5), _t(232, 410, "Interface shows only where the ray is tangent", _W, 12)]
+    p += [_panel(460, 50, 416, 240, "VIEWED ON THE FILM"), _path("M540 128 L650 128 L650 272 L540 272 Z", "#94a3b8", 1.5, "#334155"), _fixture(595, 118, 120, 26), _rect(530, 112, 130, 44, _Y, "none", 2), _t(770, 124, "Superior one third:", "#fde68a", 12.5), _t(770, 142, "region of interest", "#fde68a", 12.5), _t(770, 180, "Smooth collar", _W, 12), _t(770, 198, "0.8 to 2 mm", _W, 12), _t(770, 236, "Vertical bitewing", "#6ee7b7", 12.5), _t(770, 254, "often ideal", "#6ee7b7", 12.5)]
+    p += [_panel(460, 302, 416, 118, "BEYOND THE PLAIN FILM"), _lines(668, 344, ["Subtraction: also buccal and lingual changes", "CT: pain, perforation, new sites, sinus graft", "Titanium behaves like calcium: no streaks"], 25, 12.5, _W, "middle")]
+    return _svg(900, 440, "FOLLOW UP OF A PLACED IMPLANT (DMR p935-937)", p)
+
+
+def _svg_r36_failure():
+    p = []
+    data = [("SUCCESS", _GREEN, ["Intimate contact"]), ("ALL ROUND", _RED, ["Failure to", "integrate"]), ("CRESTAL", _Y, ["Plaque, adverse", "loading or both"]), ("ONE SIDE", _Y, ["Wrong angulation,", "nonaxial load"]), ("NEXT TOOTH", _V, ["Wide ligament: poor", "stress distribution"]), ("FRACTURE", _RED, ["Unfavorable stress", "in function"])]
+    for i, (h, c, rows) in enumerate(data):
+        x = 24 + i * 144
+        cx = x + 66
+        p += [_panel(x, 50, 132, 300, h), _rect(x + 8, 130, 116, 160, "#94a3b8", "#475569")]
+        if i == 1:
+            p.append(_path(f"M{cx - 21} 128 L{cx - 21} 232 Q{cx} 262 {cx + 21} 232 L{cx + 21} 128 Z", "#0b1329", 1, "#0b1329"))
+        if i == 2:
+            p.append(_path(f"M{cx - 44} 129 Q{cx - 26} 176 {cx} 178 Q{cx + 26} 176 {cx + 44} 129 Z", "#101a33", 1.5, "#101a33"))
+        if i == 3:
+            p.append(_path(f"M{cx + 8} 129 L{cx + 10} 214 Q{cx + 30} 200 {cx + 44} 129 Z", "#101a33", 1.5, "#101a33"))
+        ix = cx - 26 if i == 4 else cx
+        p.append(_fixture(ix, 122, 104, 20))
+        if i == 4:
+            p += [_path(f"M{cx + 14} 122 Q{cx + 14} 210 {cx + 30} 240 Q{cx + 46} 210 {cx + 46} 122 Z", "#0b1329", 8, "#e2e8f0")]
+        if i == 5:
+            p.append(_path(f"M{cx - 18} 176 L{cx - 6} 168 L{cx + 4} 182 L{cx + 18} 172", _RED, 4))
+        p += [_lines(cx, 312, rows, 18, 11, _W, "middle"), f'<rect x="{x}" y="50" width="132" height="300" rx="8" fill="none" stroke="{c}" stroke-width="2"/>']
+    p += [_t(450, 380, "CT: a faint halo only near the mucosal border can be normal; a halo along the entire length is failure", _Y, 13), _t(450, 408, "Failure is commoner in the maxilla; below 5% in the mandible", _W, 13)]
+    return _svg(900, 440, "SUCCESSFUL AND FAILING IMPLANTS (TABLE 36.3, DMR p938-939)", p)
+
+
+def _svg_r36_dose():
+    p = [_panel(24, 50, 416, 250, "DOSE AND NUMBER OF SITES"), _line(80, 90, 80, 256, _W), _line(80, 256, 416, 256, _W), _t(248, 280, "Number of implant sites", _W, 12), _t(54, 100, "Dose", _W, 11.5), _line(80, 244, 400, 160, _Y, False, 3), _path("M80 146 L250 146 L250 106 L410 106", _RED, 3), _t(318, 232, "Tomography: each site adds", "#fde68a", 12), _t(164, 136, "CT, one arch", "#fca5a5", 12), _t(334, 96, "CT, both arches", "#fca5a5", 12)]
+    p += [_panel(24, 312, 416, 108, "FATAL CANCER RISK PER MILLION"), _t(140, 362, "0.5", _Y, 20, "middle", 700), _t(140, 388, "Full mouth, E speed,", _W, 11.5), _t(140, 404, "rectangular collimation", _W, 11.5), _t(324, 362, "0.21", _GREEN, 20, "middle", 700), _t(324, 388, "Panoramic, 6.7 microsievert,", _W, 11.5), _t(324, 404, "rare earth screens", _W, 11.5)]
+    p += [_panel(460, 50, 416, 370, "AAOMR: SIX STEPS OF TOMOGRAPHY"), _flow(484, 88, 368, 38, ["1. Scout film: planes and angles", "2. Stent with radiopaque indicators", "3. Beam lights and cephalostat", "4. Cross sections at 90 degrees to the jaw", "5. Longitudinal or panoramic images too", "6. Report with tracings, measurements"], 16)]
+    p += [_t(248, 434, "Graph is schematic", _G, 10)]
+    return _svg(900, 440, "DOSE AND STEPS OF IMPLANT IMAGING (DMR p940-941)", p)
+
+
+REGISTRY.update({
+    "rad_r36_objectives_phases": _svg_r36_phases,
+    "rad_r36_preprosthetic_selection": _svg_r36_schedule,
+    "rad_r36_periapical_digital": _svg_r36_periapical,
+    "rad_r36_occlusal_cephalometric": _svg_r36_occlusal_ceph,
+    "rad_r36_panoramic": _svg_r36_panoramic,
+    "rad_r36_conventional_tomography_tact": _svg_r36_tomography,
+    "rad_r36_ct_reformatted": _svg_r36_ct,
+    "rad_r36_dentascan": _svg_r36_dentascan,
+    "rad_r36_ct_mandible": _svg_r36_mandible,
+    "rad_r36_ct_maxilla": _svg_r36_maxilla,
+    "rad_r36_cbct_interactive_ct": _svg_r36_ict,
+    "rad_r36_mri": _svg_r36_mri,
+    "rad_r36_templates_guides": _svg_r36_guides,
+    "rad_r36_computer_assisted_surgery": _svg_r36_cas,
+    "rad_r36_computer_profile_image": _svg_r36_cpi,
+    "rad_r36_bone_density": _svg_r36_density,
+    "rad_r36_surgical_postprosthetic": _svg_r36_followup,
+    "rad_r36_evaluation_failed_implants": _svg_r36_failure,
+    "rad_r36_dosimetry_aaomr": _svg_r36_dose,
+})
+
+LAYMAN_ANALOGIES.update({
+    "rad_r36_objectives_phases": {"title": "Building a House", "analogy": "Survey the ground, watch the foundation being laid, then inspect the house every few years. Those are the three phases of implant imaging."},
+    "rad_r36_preprosthetic_selection": {"title": "Survey Before Digging", "analogy": "A quick look tells you which plots are easy, which need filling and which have a problem underground. The detailed survey comes only where it is needed."},
+    "rad_r36_periapical_digital": {"title": "A Coin in the Photograph", "analogy": "Put a coin of known size beside an object and any photograph becomes a measurement. The metal ball does the same on the film."},
+    "rad_r36_occlusal_cephalometric": {"title": "The Shadow of a Vase", "analogy": "Light from below throws a shadow as wide as the belly of the vase, not its narrow neck. The occlusal film shows the belly, but the implant goes in at the neck."},
+    "rad_r36_panoramic": {"title": "A World Map", "analogy": "Everything is on one sheet, but sizes are stretched. Use it to find the place, not to measure it."},
+    "rad_r36_conventional_tomography_tact": {"title": "Reading Through a Moving Fence", "analogy": "Drive past a fence and the pickets blur while the house behind stays clear. Tomography blurs every layer except the one at the fulcrum."},
+    "rad_r36_ct_reformatted": {"title": "One Loaf, Any Slice", "analogy": "Bake the loaf once and cut it in any direction later. One scan gives every cross section of the ridge."},
+    "rad_r36_dentascan": {"title": "Slicing a Curved Cucumber", "analogy": "Draw a line along the curve, then cut straight across it at every step. Each round slice is a cross section of the jaw."},
+    "rad_r36_ct_mandible": {"title": "Digging Above a Water Pipe", "analogy": "Where there is no pipe you can dig to the bedrock. Where there is one, stop above it, and remember that it may bend forward past the marker."},
+    "rad_r36_ct_maxilla": {"title": "A Stain on the Ceiling", "analogy": "Check whether the ceiling itself is broken. Intact bone under a dome is a harmless cyst; a hole in the floor means infection from below."},
+    "rad_r36_cbct_interactive_ct": {"title": "A Flight Simulator", "analogy": "You can fly the whole route on the screen and correct mistakes. The hard part is flying the same route in the real aircraft."},
+    "rad_r36_mri": {"title": "A Photographic Negative", "analogy": "What is white on CT is black on MRI. Hard bone gives no signal, while the fat inside it shines."},
+    "rad_r36_templates_guides": {"title": "From a Fence to a Tunnel", "analogy": "A fence only shows where the plot is. A tunnel lets you travel in one direction only. The metal sleeve is the tunnel."},
+    "rad_r36_computer_assisted_surgery": {"title": "Satellite Navigation", "analogy": "The camera is the satellite, the spheres are the receiver and the scan is the map. If the map is laid over the wrong place, every turn is wrong."},
+    "rad_r36_computer_profile_image": {"title": "Hang the Lamp, Then Find the Beam", "analogy": "Decide where the lamp must hang and look for a beam above it. If there is none, add support or change the lamp."},
+    "rad_r36_bone_density": {"title": "Wood for a Screw", "analogy": "Very soft wood does not hold a screw. Very hard wood burns under the drill. Know the wood before you start."},
+    "rad_r36_surgical_postprosthetic": {"title": "The Edges of a Pillar", "analogy": "Shine a torch at a pillar and its shadow shows only the two side edges. Cracks on the front and back stay hidden."},
+    "rad_r36_evaluation_failed_implants": {"title": "A Post in the Ground", "analogy": "A little loose soil at the top is expected. A gap all the way down means the post is not held at all."},
+    "rad_r36_dosimetry_aaomr": {"title": "Taxi or Day Pass", "analogy": "Tomography is a taxi: every trip costs more. CT is a day pass: costly at once, but extra stops in the same arch are free."},
+})
+
+FLASHCARDS.update({
+    "rad_r36_objectives_phases": [
+        {"q": "Three phases of implant imaging?", "a": "Preprosthetic, surgical and interventional, post prosthetic (p898)."},
+        {"q": "Three basic implant types?", "a": "Root form, blade form, subperiosteal (p897)."},
+        {"q": "Voxel?", "a": "Volume element of a 3D digital image (p899)."},
+        {"q": "Interactive CT introduced?", "a": "1993 (p898)."},
+    ],
+    "rad_r36_preprosthetic_selection": [
+        {"q": "Maintenance films?", "a": "PA and pan, about every 3 years from month 13 (p899)."},
+        {"q": "Letter M in Table 36.2?", "a": "Multiple implants, 2 to 5 (p938)."},
+        {"q": "MRI in planning?", "a": "Secondary technique (p900)."},
+        {"q": "First image?", "a": "Screening radiograph (p899-900)."},
+    ],
+    "rad_r36_periapical_digital": [
+        {"q": "Field of a No. 2 film?", "a": "25 x 40 mm (p901)."},
+        {"q": "Canal not seen on IOPA?", "a": "25 percent (p902)."},
+        {"q": "Magnification, long cone paralleling?", "a": "Less than 10 percent (p902)."},
+        {"q": "Digital sensor saves?", "a": "75-90 percent exposure (p903)."},
+    ],
+    "rad_r36_occlusal_cephalometric": [
+        {"q": "Maxillary occlusal for implants?", "a": "No quantitative use (p903)."},
+        {"q": "Width on the mandibular occlusal?", "a": "Widest, not crestal (p904)."},
+        {"q": "Cephalogram magnification?", "a": "10 percent (p904)."},
+        {"q": "Cephalogram distances?", "a": "60 inches and 6 inches (p904)."},
+    ],
+    "rad_r36_panoramic": [
+        {"q": "Marker size?", "a": "5 mm ball bearings (p905)."},
+        {"q": "Trough thickness?", "a": "20 mm posterior, 6 mm anterior (p906)."},
+        {"q": "True osseous height?", "a": "Only 17 percent of cases (p906)."},
+        {"q": "Horizontal magnification?", "a": "About 20 percent (p905)."},
+    ],
+    "rad_r36_conventional_tomography_tact": [
+        {"q": "Linear slice?", "a": "3 to 5 mm (p907)."},
+        {"q": "Hypocycloidal slice?", "a": "Approaching 1 mm (p907)."},
+        {"q": "Best indication?", "a": "Single implant site (p907-908)."},
+        {"q": "Schropp's factor?", "a": "2.5 (p908)."},
+    ],
+    "rad_r36_ct_reformatted": [
+        {"q": "Patients who need CT?", "a": "14 percent mandible, 72 percent maxilla (p909)."},
+        {"q": "Scan plane?", "a": "Parallel to the occlusal surface or the ridge (p911)."},
+        {"q": "MPR introduced by?", "a": "William Glenn, 1975 (p912)."},
+        {"q": "Average error?", "a": "About 0.8 mm (p912)."},
+    ],
+    "rad_r36_dentascan": [
+        {"q": "Points on the curve?", "a": "About six (p913)."},
+        {"q": "kV and mA?", "a": "140 kV, 70 mA (p913)."},
+        {"q": "Cross section spacing?", "a": "Generally 2 mm (p913)."},
+        {"q": "Window and level?", "a": "3000-4000 and 300-500 (p914)."},
+    ],
+    "rad_r36_ct_mandible": [
+        {"q": "Anterior height measured to?", "a": "Internal edge of the inferior cortex (p917)."},
+        {"q": "Posterior height measured to?", "a": "Superior edge of the canal (p917)."},
+        {"q": "Commonest mandible on CT?", "a": "Heterogeneous (p917)."},
+        {"q": "Danger in front of the mental foramen?", "a": "Forward projecting genu (p918)."},
+    ],
+    "rad_r36_ct_maxilla": [
+        {"q": "Dense bony pyramid?", "a": "Base of the lateral nasal wall at the anterior sinus wall (p919)."},
+        {"q": "Retention cyst floor?", "a": "Intact (p920)."},
+        {"q": "Abscess floor?", "a": "Locally destroyed; treat first (p920)."},
+        {"q": "Normal sinus mucosa on CT?", "a": "Invisible (p919)."},
+    ],
+    "rad_r36_cbct_interactive_ct": [
+        {"q": "CBCT scan time?", "a": "As low as 18 seconds (p920)."},
+        {"q": "SIM/Plant released?", "a": "July 1993 (p923)."},
+        {"q": "Cup around the implant?", "a": "Average CT number (p923)."},
+        {"q": "Main limitation of ICT?", "a": "Transfer of the plan to surgery (p924)."},
+    ],
+    "rad_r36_mri": [
+        {"q": "Cortical bone on MRI?", "a": "Low signal, no artifact (p925)."},
+        {"q": "Remove before MRI?", "a": "Fixation magnets and keepers (p940)."},
+        {"q": "Preferred sequence?", "a": "Turbo SE (p940)."},
+        {"q": "Contraindications?", "a": "Certain clips, pacemaker, cochlear implant, first trimester (p925)."},
+    ],
+    "rad_r36_templates_guides": [
+        {"q": "Imaging only guide?", "a": "Circumferential lead strip (p926)."},
+        {"q": "Most precise guide?", "a": "Metal sleeve (p927)."},
+        {"q": "Gutta percha advantage?", "a": "Thermoplasticity (p926)."},
+        {"q": "Set-up disks?", "a": "Space implants evenly (p927)."},
+    ],
+    "rad_r36_computer_assisted_surgery": [
+        {"q": "Error margin?", "a": "Less than 1 mm (p928)."},
+        {"q": "Tracking?", "a": "Infrared optical with reflective spheres (p928)."},
+        {"q": "Markers registered?", "a": "At least four (p928)."},
+        {"q": "Weak area?", "a": "Mandible (p928)."},
+    ],
+    "rad_r36_computer_profile_image": [
+        {"q": "Line ED?", "a": "Implant compatible line (p930)."},
+        {"q": "Minimum ridge width?", "a": "5 mm (p930)."},
+        {"q": "Vertical loss limit?", "a": "25 percent of the average crown length (p931)."},
+        {"q": "Cantilever limit?", "a": "5-7 mm (p931)."},
+    ],
+    "rad_r36_bone_density": [
+        {"q": "Type 1 bone?", "a": "Homogeneous compact (p933)."},
+        {"q": "Type 4 bone?", "a": "Very thin cortex, low density trabeculae (p933)."},
+        {"q": "MCI devised by?", "a": "Klemetti et al (p933)."},
+        {"q": "Gold standard for BMD?", "a": "DXA (p934)."},
+    ],
+    "rad_r36_surgical_postprosthetic": [
+        {"q": "Best view for crestal bone?", "a": "Vertical bitewing (p937)."},
+        {"q": "Smooth crestal region?", "a": "0.8-2 mm (p936)."},
+        {"q": "Subtraction adds?", "a": "Buccal and lingual changes (p937)."},
+        {"q": "Titanium on CT?", "a": "Behaves like calcium, virtually no artifact (p937)."},
+    ],
+    "rad_r36_evaluation_failed_implants": [
+        {"q": "Failure on CT?", "a": "Halo along the entire length (p939)."},
+        {"q": "One sided bone migration?", "a": "Improper angulation, nonaxial loading (p939)."},
+        {"q": "Black space between implants?", "a": "Beam hardening (p938)."},
+        {"q": "Mandibular failure rate?", "a": "Less than 5 percent (p939)."},
+    ],
+    "rad_r36_dosimetry_aaomr": [
+        {"q": "Panoramic effective dose?", "a": "6.7 microsievert (p940)."},
+        {"q": "Full mouth survey risk?", "a": "0.5 per million (p940)."},
+        {"q": "CT dose rises when?", "a": "Both arches are imaged (p940)."},
+        {"q": "First AAOMR step?", "a": "Scout film (p941)."},
     ],
 })
