@@ -15371,18 +15371,151 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 102,
-    "readingTime": "102 min read",
+    "id": "digital-radiography-definition-purpose-radiation-exposure-intraoral-and-extraoral-methods-and-equipment",
+    "title": "Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "omr",
     "portalName": "Oral Medicine and Radiology Pro",
     "paper": "Year IV \u00b7 OMR",
     "chapter": 810,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/digital-radiography-definition-purpose-radiation-exposure-intraoral-and-extraoral-methods-and-equipment",
+    "order": 810,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "digital-radiography-definition-purpose-radiation-exposure-intraoral-and-extraoral-methods-and-equipment"
+    ]
+  },
+  {
+    "id": "digital-image-formation-analog-versus-digital-pixels-analog-to-digital-conversion-terminology-and-detector-characteristics",
+    "title": "Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 811,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/digital-image-formation-analog-versus-digital-pixels-analog-to-digital-conversion-terminology-and-detector-characteristics",
+    "order": 811,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "digital-image-formation-analog-versus-digital-pixels-analog-to-digital-conversion-terminology-and-detector-characteristics"
+    ]
+  },
+  {
+    "id": "digital-detectors-charge-coupled-device-cmos-charge-injection-device-photostimulable-phosphor-plates-and-flat-panel-detectors",
+    "title": "Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 812,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/digital-detectors-charge-coupled-device-cmos-charge-injection-device-photostimulable-phosphor-plates-and-flat-panel-detectors",
+    "order": 812,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "digital-detectors-charge-coupled-device-cmos-charge-injection-device-photostimulable-phosphor-plates-and-flat-panel-detectors"
+    ]
+  },
+  {
+    "id": "film-versus-ccd-cmos-versus-psp-clinical-handling-physical-properties-and-radiation-dose-ranges",
+    "title": "Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 813,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/film-versus-ccd-cmos-versus-psp-clinical-handling-physical-properties-and-radiation-dose-ranges",
+    "order": 813,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "film-versus-ccd-cmos-versus-psp-clinical-handling-physical-properties-and-radiation-dose-ranges"
+    ]
+  },
+  {
+    "id": "digital-image-display-and-processing-restoration-enhancement-analysis-compression-and-synthesis",
+    "title": "Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 814,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/digital-image-display-and-processing-restoration-enhancement-analysis-compression-and-synthesis",
+    "order": 814,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "digital-image-display-and-processing-restoration-enhancement-analysis-compression-and-synthesis"
+    ]
+  },
+  {
+    "id": "digital-subtraction-radiography-principle-technique-interpretation-and-applications",
+    "title": "Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 815,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/digital-subtraction-radiography-principle-technique-interpretation-and-applications",
+    "order": 815,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "digital-subtraction-radiography-principle-technique-interpretation-and-applications"
+    ]
+  },
+  {
+    "id": "digital-radiography-advantages-disadvantages-and-other-clinical-applications-of-digital-imaging",
+    "title": "Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging",
+    "category": "Radiology: Advanced Imaging",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 816,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/digital-radiography-advantages-disadvantages-and-other-clinical-applications-of-digital-imaging",
+    "order": 816,
+    "tags": [
+      "Radiology: Advanced Imaging",
+      "omr",
+      "digital-radiography-advantages-disadvantages-and-other-clinical-applications-of-digital-imaging"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
+    "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 103,
+    "readingTime": "103 min read",
+    "portal": "omr",
+    "portalName": "Oral Medicine and Radiology Pro",
+    "paper": "Year IV \u00b7 OMR",
+    "chapter": 817,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-medicine-radiology/#/topic/rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
-    "order": 810,
+    "order": 817,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omr",

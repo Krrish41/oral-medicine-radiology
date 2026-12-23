@@ -774,3 +774,171 @@ FLASHCARDS.update({
         {"q": "Sialolith view?", "a": "Occlusal (p351)."},
     ],
 })
+
+
+# ---------------------------------------------------------------- DMR Chapter 17
+
+def _svg_r17_methods():
+    p = []
+    for i, (h, steps, note, col) in enumerate([("DIRECT", ["X-ray source", "Sensor in the mouth", "Cable to computer", "Image within seconds"], "Endodontics, implants", _GREEN), ("STORAGE PHOSPHOR (PSP)", ["X-ray source", "Reusable phosphor plate", "High-speed scanner", "Image on the screen"], "Wireless, flexible plate", _V), ("INDIRECT", ["X-ray source", "Conventional film, processed", "Scanned by CCD camera", "Image on the screen"], "Uses an existing film", _Y)]):
+        x = 24 + i * 290
+        p += [_panel(x, 50, 272, 310, h), _flow(x + 26, 84, 220, 42, steps, 20, [_G, col, col, "#60a5fa"]), _t(x + 136, 344, note, "#cbd5e1", 11)]
+    p += [_t(450, 386, "Exposure time 50 to 80 percent less than with E-speed film", _Y, 13, "middle", 700), _t(450, 410, "Extraoral: PSP (computed radiography, CR) is most used; CCD (DR) is very expensive", "#cbd5e1", 11)]
+    return _svg(900, 440, "THREE WAYS TO OBTAIN A DIGITAL IMAGE (DMR p352-353)", p)
+
+
+def _svg_r17_formation():
+    g = [[9, 9, 9, 9, 9, 9], [9, 9, 4, 3, 9, 9], [9, 4, 1, 1, 4, 9], [9, 3, 1, 0, 3, 9], [9, 5, 2, 2, 5, 9], [9, 9, 6, 6, 9, 9]]
+    p = [_panel(20 + i * 217, 50, 209, 230, h) for i, h in enumerate(["A. X-RAY SHADOW", "B. ON THE PIXEL GRID", "C. NUMBERS", "D. SCREEN IMAGE"])]
+    p += [_rect(46, 90, 156, 156, _G, "#e2e8f0"), '<ellipse cx="124" cy="170" rx="50" ry="56" fill="#475569"/><ellipse cx="124" cy="166" rx="26" ry="30" fill="#0b1329"/>']
+    p += [_rect(263, 90, 156, 156, _G, "#e2e8f0"), '<ellipse cx="341" cy="170" rx="50" ry="56" fill="#475569"/><ellipse cx="341" cy="166" rx="26" ry="30" fill="#0b1329"/>']
+    p += [_line(263 + i * 26, 90, 263 + i * 26, 246, _ACCENT) + _line(263, 90 + i * 26, 419, 90 + i * 26, _ACCENT) for i in range(7)]
+    for r in range(6):
+        for c in range(6):
+            v = g[r][c]; s = 25 + v * 24
+            p += [_rect(480 + c * 26, 90 + r * 26, 26, 26, "#334155", "#13223e"), _t(493 + c * 26, 108 + r * 26, str(v), _W, 12), f'<rect x="{697 + c * 26}" y="{90 + r * 26}" width="26" height="26" fill="rgb({s},{s},{s})"/>']
+    for i, s in enumerate(["continuous (analog)", "charge in each well", "sampled and quantized", "each number = one gray"]):
+        p.append(_t(124 + i * 217, 266, s, "#cbd5e1", 11))
+    p += [_panel(20, 292, 425, 128, "ANALOG-TO-DIGITAL CONVERSION"), _box(36, 326, 190, 46, "1. Sampling|range of voltages = one value", _Y, 10), _arr(228, 349, 240, 349), _box(242, 326, 188, 46, "2. Quantization|each signal given a number", _GREEN, 10), _t(232, 400, "The computer puts each pixel in its place with its gray", _W)]
+    p += [_panel(455, 292, 425, 128, "RESOLUTION")]
+    for i in range(5):
+        p.append(_rect(480 + i * 32, 328, 16, 40, _W, _W))
+    p += [_t(560, 388, "line + space = one line pair", "#cbd5e1"), _t(764, 338, "At least two pixels", "#fde68a", 11), _t(764, 354, "resolve one line pair", "#fde68a", 11), _t(764, 380, "Smaller pixel = finer detail", _W, 11), _t(667, 410, "Numbers and grays are illustrative", _G)]
+    return _svg(900, 440, "HOW A DIGITAL IMAGE IS FORMED (DMR p354-355)", p)
+
+
+def _svg_r17_detectors():
+    p = [_panel(24, 50, 420, 180, "CCD: BUCKET BRIGADE")]
+    for i in range(5):
+        p += [_rect(50 + i * 58, 100, 46, 40, "#60a5fa", "#13223e"), _circ(66 + i * 58, 124, 4, _Y, _Y), _circ(80 + i * 58, 118, 4, _Y, _Y)]
+        p.append(_arr(97 + i * 58, 120, 107 + i * 58, 120, _GREEN, 1.6))
+    p += [_box(342, 94, 90, 50, "Amplifier|then ADC", _V, 10), _t(234, 170, "Charge packets pass from pixel to pixel along the row", _W, 11), _t(234, 192, "Silicon wafer; pixel 20 to 70 microns", "#cbd5e1", 11), _t(234, 212, "Scintillating layer raises X-ray absorption", "#cbd5e1", 11)]
+    p += [_panel(24, 242, 420, 178, "CMOS: EACH PIXEL READ ON ITS OWN")]
+    for i in range(5):
+        x = 70 + i * 70
+        p += [_rect(x, 282, 46, 32, "#60a5fa", "#13223e"), _circ(x + 23, 298, 4, _Y, _Y), _line(x + 23, 314, x + 23, 326, _GREEN), _box(x - 2, 326, 50, 22, "transistor", _GREEN, 9)]
+    p += [_t(234, 372, "Read by a frame grabber", _W, 11), _t(234, 390, "Believed 25% more resolution; cheaper, more durable", "#6ee7b7", 11), _t(234, 410, "CID: like CCD, but no computer needed", "#cbd5e1", 11)]
+    p += [_panel(456, 50, 420, 270, "PSP: STORE, THEN RELEASE"), _flow(490, 84, 352, 34, ["X-rays lift electrons of europium", "Trapped at halogen vacancies = latent image", "Red light (about 600 nm) frees them", "Light of 300 to 500 nm given off", "Photomultiplier tube, then ADC"], 15, [_Y, "#60a5fa", _RED, _GREEN, _V])]
+    p += [_panel(456, 332, 420, 88, "REMEMBER"), _t(666, 374, "Erase PSP plates first: ghost images. Scan soon after exposure", "#fde68a", 11), _t(666, 394, "Flat panel: indirect = screen and light; direct = selenium", _W, 11), _t(666, 412, "Flat panel pixels are under 100 microns", "#cbd5e1")]
+    return _svg(900, 440, "DIGITAL DETECTORS (DMR p355-358)", p)
+
+
+def _svg_r17_compare():
+    p = []
+    for i, (h, rows, note) in enumerate([("SPATIAL RESOLUTION (INTRAORAL)", [("Film", 200, _Y), ("CCD = CMOS", 140, "#60a5fa"), ("PSP", 80, _V)], "Panoramic: all three are equal"), ("EXPOSURE LATITUDE", [("PSP", 200, _V), ("CCD = CMOS", 95, "#60a5fa"), ("Film", 60, _Y)], "PSP can hide overexposure"), ("SPEED OF IMAGE", [("CCD = CMOS", 200, "#60a5fa"), ("PSP = film", 70, _V)], "Useful in endodontics, implants")]):
+        x = 24 + i * 290
+        p.append(_panel(x, 50, 272, 200, h))
+        for j, (n, w, c) in enumerate(rows):
+            p += [_t(x + 20, 92 + j * 44, n, _W, 11, "start"), f'<rect x="{x + 20}" y="{98 + j * 44}" width="{w}" height="14" rx="4" fill="{c}"/>']
+        p.append(_t(x + 136, 238, note, "#cbd5e1", 11))
+    p += [_panel(24, 262, 852, 134, "HANDLING")]
+    for i, (h, a, b, c, col) in enumerate([("Film", "Can be bent to fit", "Dark room, chemicals", "Copies always inferior", "#fde68a"), ("CCD / CMOS", "Rigid, bulky, cable; sleeve", "Activate the computer first", "Image almost immediate", "#93c5fd"), ("PSP", "Do not bend; erase first", "Plastic envelope; dim light", "Scanned, then displayed", "#ddd6fe")]):
+        x = 166 + i * 284
+        p += [_t(x, 306, h, col, 12, "middle", 700), _t(x, 328, a, _W, 11), _t(x, 348, b, _W, 11), _t(x, 368, c, _W, 11)]
+    p += [_t(450, 418, "Bars show the order only, not measured values", _G)]
+    return _svg(900, 440, "FILM, CCD/CMOS AND PSP COMPARED (DMR p356-357)", p)
+
+
+def _svg_r17_processing():
+    p = [_box(310, 48, 280, 36, "DIGITAL IMAGE PROCESSING", _V, 12)]
+    for i, (h, a, items, col) in enumerate([("RESTORATION", "Correct raw data", ["System defects", "Geometric", "transformation"], "#60a5fa"), ("ENHANCEMENT", "Easier to look at", ["Contrast", "Filtering", "Subtraction", "Color"], _GREEN), ("ANALYSIS", "Extract information", ["Measurement", "Segmentation", "Feature extraction", "Classification"], _Y), ("COMPRESSION", "Smaller files", ["Lossless: reversible", "Lossy: irreversible"], _RED), ("SYNTHESIS", "New images, 3D", ["Tomosynthesis", "TACT", "Localized CT"], _V)]):
+        x = 20 + i * 173
+        p += [_line(450, 84, x + 84, 110, _G), _rect(x, 110, 168, 190, col, "#101a33", 1.8), _t(x + 84, 134, h, _W, 12, "middle", 700), _t(x + 84, 156, a, "#cbd5e1", 11)]
+        p += [_t(x + 84, 190 + j * 24, s, _W, 11.5) for j, s in enumerate(items)]
+    p += [_panel(20, 314, 425, 106, "DISPLAY"), _t(232, 358, "CRT: computer monitor. TFT: laptop, flat panel", _W, 11.5), _t(232, 380, "Split screen: compare before and after", _W, 11.5), _t(232, 402, "Magnification: measure root length", _W, 11.5)]
+    p += [_panel(455, 314, 425, 106, "DRUM SCAN SYSTEM FOR FILMS"), _t(667, 358, "Drum scan (reading, writing) + mini computer", _W, 11.5), _t(667, 380, "Better contrast, fine marrow spaces seen", "#6ee7b7", 11.5), _t(667, 402, "Artifacts and noise in periapical films", "#fca5a5", 11.5)]
+    return _svg(900, 440, "DIGITAL IMAGE DISPLAY AND PROCESSING (DMR p359-362)", p)
+
+
+def _svg_r17_subtraction():
+    p = []
+
+    def img(x, head, lvl, note):
+        o = [_panel(x, 50, 250, 250, head), _rect(x + 20, 84, 210, 170, _G, "#1e293b")]
+        o += [_rect(x + 20, lvl[0], 105, 254 - lvl[0], "#64748b", "#64748b"), _rect(x + 125, lvl[1], 105, 254 - lvl[1], "#64748b", "#64748b")]
+        o += [_path(f"M{x + 108} 96 L{x + 142} 96 L{x + 138} 160 L{x + 125} 236 L{x + 112} 160 Z", _W, 1.5, "#cbd5e1"), _t(x + 125, 280, note, _W, 11)]
+        return o
+    p += img(24, "1. BASELINE (REFERENCE)", (180, 140), "digitized, made positive") + [_t(287, 176, "-", _Y, 26, "middle", 700)]
+    p += img(300, "2. FOLLOW-UP", (150, 170), "same angle, aligned") + [_t(563, 176, "=", _Y, 26, "middle", 700)]
+    p += [_panel(576, 50, 300, 250, "3. SUBTRACTION IMAGE"), _rect(596, 84, 260, 170, _G, "#64748b"), _rect(596, 150, 118, 30, "#f1f5f9", "#f1f5f9"), _rect(738, 140, 118, 30, "#0b1329", "#0b1329"), _t(655, 169, "GAIN: light", "#0b1329", 11, "middle", 700), _t(797, 159, "LOSS: dark", _W, 11, "middle", 700), _t(726, 230, "unchanged anatomy cancels out", _W, 11), _t(726, 280, "only the change is left", _W, 11)]
+    p += [_t(450, 334, "Loss of bone = dark areas. Gain of bone = light areas.", _Y, 14, "middle", 700), _t(450, 362, "Uses: bone level before and after periodontal therapy; periapical region; superior surface of the condyle", _W, 11.5), _t(450, 386, "Noise = normal structures that hide the change", "#cbd5e1", 11.5), _t(450, 414, "Illustrative sketch", _G)]
+    return _svg(900, 440, "DIGITAL SUBTRACTION RADIOGRAPHY (DMR p360-361)", p)
+
+
+def _svg_r17_merits():
+    p = [_panel(24, 50, 420, 230, "ADVANTAGES"), _panel(456, 50, 420, 230, "DISADVANTAGES")]
+    for i, s in enumerate(["Reduced exposure to radiation", "Speed of viewing", "Superior gray scale resolution", "Enhancement and enlargement", "No chemical processing losses", "Three dimensional visualization", "Patient education"]):
+        p += [_circ(70, 94 + i * 25, 4, _GREEN, _GREEN), _t(86, 98 + i * 25, s, _W, 12, "start")]
+    for i, (a, b) in enumerate([("Costly set-up", ""), ("Image quality still debated", ""), ("Sensor thicker than film", "less comfortable"), ("Infection control", "plastic wrapper each time"), ("Legal issues", "image can be manipulated")]):
+        p += [_circ(502, 94 + i * 34, 4, _RED, _RED), _t(518, 98 + i * 34, a, _W, 12, "start"), _t(700, 98 + i * 34, b, "#cbd5e1", 11, "start")]
+    p += [_panel(24, 292, 852, 128, "OTHER CLINICAL APPLICATIONS")]
+    for i, s in enumerate(["Microscope|camera", "Intraoral|camera", "Fiberoptic probe|0.7 mm in the canal", "PPR: accurate|trial file length", "Digital|photography"]):
+        p.append(_box(40 + i * 165, 332, 155, 62, s, _V, 11.5))
+    return _svg(900, 440, "DIGITAL RADIOGRAPHY: FOR AND AGAINST (DMR p359-360)", p)
+
+
+REGISTRY.update({
+    "rad_r17_digital_methods_equipment": _svg_r17_methods,
+    "rad_r17_digital_image_formation": _svg_r17_formation,
+    "rad_r17_detector_types": _svg_r17_detectors,
+    "rad_r17_receptor_comparison": _svg_r17_compare,
+    "rad_r17_display_processing": _svg_r17_processing,
+    "rad_r17_subtraction_radiography": _svg_r17_subtraction,
+    "rad_r17_merits_other_applications": _svg_r17_merits,
+})
+
+LAYMAN_ANALOGIES.update({
+    "rad_r17_digital_methods_equipment": {"title": "Phone Photo, Scanned Print, or Memory Card", "analogy": "Direct imaging is a phone photo seen at once. Indirect is scanning an old print. A phosphor plate is a memory card you take out and put in a reader."},
+    "rad_r17_digital_image_formation": {"title": "A Picture in Floor Tiles", "analogy": "Lay tiles in rows and paint each one a single shade by number. From far away it looks like a photograph; up close you see only tiles. Smaller tiles, finer picture."},
+    "rad_r17_detector_types": {"title": "Passing Buckets or Opening Taps", "analogy": "A CCD passes buckets of water down a line of people to one measuring jug. A CMOS sensor gives every person a jug. A phosphor plate freezes the water until red light melts it."},
+    "rad_r17_receptor_comparison": {"title": "Three Kinds of Shoes", "analogy": "Film bends to your foot and shows the finest detail but takes time; the sensor is instant but stiff; the phosphor plate fits like film and forgives every step, even the ones that were too heavy."},
+    "rad_r17_display_processing": {"title": "Editing a Photograph", "analogy": "Restoration removes the dust, enhancement adjusts the light, analysis measures what is in it, compression makes it small enough to send, and synthesis builds a new view from many shots."},
+    "rad_r17_subtraction_radiography": {"title": "Spot the Difference", "analogy": "Lay two nearly identical pictures over each other and remove everything that matches. Only the difference is left, light where bone came and dark where it went."},
+    "rad_r17_merits_other_applications": {"title": "Moving From Letters to Email", "analogy": "Faster, cheaper to copy and easy to send, but you must buy the computer first, keep backups, and accept that a message can be altered."},
+})
+
+FLASHCARDS.update({
+    "rad_r17_digital_methods_equipment": [
+        {"q": "Exposure reduction?", "a": "50 to 80 percent less than E-speed film (p352)."},
+        {"q": "Three intraoral methods?", "a": "Direct, indirect, storage phosphor (p352)."},
+        {"q": "Commonest extraoral system?", "a": "PSP (p353)."},
+        {"q": "Components?", "a": "X-ray source, sensor, display (p353)."},
+    ],
+    "rad_r17_digital_image_formation": [
+        {"q": "Pixel?", "a": "Well holding electrons; equivalent of a silver crystal (p354)."},
+        {"q": "ADC steps?", "a": "Sampling, quantization (p355)."},
+        {"q": "Pixels per line pair?", "a": "At least two (p355)."},
+        {"q": "Digital term for density?", "a": "Brightness (p353)."},
+    ],
+    "rad_r17_detector_types": [
+        {"q": "CCD reading?", "a": "Bucket brigade (p358)."},
+        {"q": "CMOS reading?", "a": "A transistor for each pixel (p358)."},
+        {"q": "PSP material?", "a": "Europium doped barium fluorohalide (p358)."},
+        {"q": "Ghost images?", "a": "Plate not erased (p358)."},
+        {"q": "Direct flat panel?", "a": "Selenium (p358)."},
+    ],
+    "rad_r17_receptor_comparison": [
+        {"q": "Best intraoral resolution?", "a": "Film (p357)."},
+        {"q": "Widest latitude?", "a": "PSP (p357)."},
+        {"q": "Fastest?", "a": "CCD and CMOS (p357)."},
+        {"q": "Risk with PSP?", "a": "Unnoticed overexposure (p361)."},
+    ],
+    "rad_r17_display_processing": [
+        {"q": "CRT and TFT?", "a": "Monitor; laptop and flat panel (p359)."},
+        {"q": "Segmentation?", "a": "Separates foreground from background (p359)."},
+        {"q": "Lossy?", "a": "Irreversible compression (p359)."},
+        {"q": "Micro-CT?", "a": "In vitro study of mineral tissue (p359)."},
+    ],
+    "rad_r17_subtraction_radiography": [
+        {"q": "Bone loss?", "a": "Dark (p361)."},
+        {"q": "Bone gain?", "a": "Light (p361)."},
+        {"q": "Noise?", "a": "Normal structures without diagnostic information (p361)."},
+        {"q": "Main use?", "a": "Bone level before and after periodontal therapy (p361)."},
+    ],
+    "rad_r17_merits_other_applications": [
+        {"q": "Legal issue?", "a": "Image can be manipulated (p360)."},
+        {"q": "Sensor hygiene?", "a": "Disposable plastic wrapper (p360)."},
+        {"q": "Root canal probe?", "a": "0.7 mm fiberoptic (p360)."},
+        {"q": "PPR use?", "a": "Trial file length (p360)."},
+    ],
+})

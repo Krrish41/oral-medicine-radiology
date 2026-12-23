@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 16; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5, 6 (with DMR Chapter 23), 7 (with DMR Chapter 34).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 17; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3, 4, 5, 6 (with DMR Chapter 23), 7 (with DMR Chapter 34).
 """
 
 CHAPTERS = [
@@ -1266,6 +1266,23 @@ CHAPTERS = [
 | **Sialography volume** | Parotid 0.76-1.00 ml; submandibular 0.0-0.75 ml as printed | Stop at mild discomfort (DMR p350) |
 | **Contrast media** | Water soluble: Hydropaque, Renografin; fat soluble: Ethidol | Avoid in acute inflammation, iodine sensitivity (DMR p349-350) |
 | **Emptying** | 100 percent in 5 minutes | Lemon or gum as sialagogue (DMR p351) |"""
+            },
+            {
+                "title": "53. Radiology Chapter 17: Digital Radiography",
+                "content": """| Item | Value | Highest-Yield Note |
+| :--- | :--- | :--- |
+| **Exposure** | 50 to 80 percent less than E-speed film | Sensor more sensitive than film (DMR p352) |
+| **Methods** | Direct, indirect, storage phosphor | CR = PSP; DR = CCD (DMR p352) |
+| **Pixel** | Digital equivalent of a silver crystal | 20 to 70 microns in a CCD (DMR p354, p357) |
+| **ADC** | Sampling, then quantization | Number sets the gray level (DMR p355) |
+| **Line pair** | At least two pixels | Unit: lp/mm (DMR p355) |
+| **CCD / CMOS** | Bucket brigade / a transistor per pixel | CMOS cheaper, more durable (DMR p358) |
+| **PSP** | Europium doped barium fluorohalide | Red light 600 nm; erase first (DMR p358) |
+| **Resolution** | Film > CCD = CMOS > PSP | Intraoral (DMR p357) |
+| **Latitude** | PSP >> CCD = CMOS > film | Hidden overexposure with PSP (DMR p357, p361) |
+| **Processing** | Restoration, enhancement, analysis, compression, synthesis | Lossless reversible, lossy not (DMR p359-360) |
+| **Subtraction** | Loss dark, gain light | Periodontal bone level (DMR p361) |
+| **Disadvantages** | Set-up cost, thick sensor, wrapper, legal doubt | (DMR p360) |"""
             }
         ]
     }

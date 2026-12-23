@@ -119,3 +119,28 @@ PAIRS.extend([
     {"id": "comp_r16_contrast_media", "title": "Water Soluble versus Fat Soluble Sialographic Media (DMR p349-350)", "table": [["Water soluble", "Low viscosity, low pressure, less pain", "Rapid excretion; weaker opacity; Renografin"], ["Fat soluble", "Viscous, high pressure, painful", "Slow excretion; good opacity; foreign body reaction"]]},
     {"id": "comp_r16_scan_sialogram", "title": "Salivary Scan versus Sialogram (DMR p342)", "table": [["Salivary scan", "Functional; 99m Tc tracer", "Done first"], ["Sialogram", "Anatomic; contrast medium", "Done second"]]},
 ])
+
+
+# ---------------------------------------------------------------- DMR Chapter 17
+PRESETS.update({
+    "rad_r17_detector_types": {
+        "title": "Digital Detectors (DMR p355-358)",
+        "types": [
+            {"name": "CCD", "badge": "Silicon Wafer", "hemodynamics": "Bucket Brigade | 20-70 Microns", "summary": "Usually wired; fast; large sizes very expensive."},
+            {"name": "CMOS", "badge": "Transistor per Pixel", "hemodynamics": "Frame Grabber", "summary": "Believed 25% more resolution; cheaper and more durable than the CCD."},
+            {"name": "CID", "badge": "Like the CCD", "hemodynamics": "No Computer Needed", "summary": "Uses the docking platform of the intraoral camera."},
+            {"name": "PSP", "badge": "Europium Phosphor", "hemodynamics": "Red Light | Photomultiplier", "summary": "Wireless; wide latitude; must be erased before use."},
+            {"name": "Flat panel", "badge": "Large Matrix", "hemodynamics": "Under 100 Microns", "summary": "Indirect uses a screen and light; direct uses selenium."},
+        ]
+    },
+})
+
+SPOTTERS.extend([
+    {"id": "spot_r17_ghost", "title": "Faint Second Image on a Phosphor Plate", "clue": "A periapical image from a phosphor plate shows a faint extra set of teeth behind the main image.", "diagnosis": "Ghost image: the plate was not erased after the previous exposure.", "viva_pearl": "Erase every PSP plate before use (DMR p358)."},
+    {"id": "spot_r17_subtraction", "title": "Gray Image with One Light Patch", "clue": "A uniform gray image made from two standardized radiographs shows a light patch at the alveolar crest.", "diagnosis": "Digital subtraction radiograph showing gain of bone.", "viva_pearl": "Loss of bone would be dark (DMR p361)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_r17_ccd_psp", "title": "CCD versus PSP (DMR p355-358)", "table": [["CCD", "Silicon; cable; immediate image", "Rigid; narrow exposure range"], ["PSP", "Europium phosphor; wireless; scanned", "Flexible but must not be bent; wide latitude"]]},
+    {"id": "comp_r17_analog_digital", "title": "Analog versus Digital Image (DMR p354)", "table": [["Analog", "Silver crystals, random", "Continuous density"], ["Digital", "Pixels, ordered", "Discrete numbers and grays"]]},
+])
