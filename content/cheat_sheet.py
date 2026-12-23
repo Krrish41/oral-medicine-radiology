@@ -1384,6 +1384,24 @@ CHAPTERS = [
 | **Ciprofloxacin** | 250 to 500 mg twice daily; DNA gyrase | Not in pregnancy or before puberty (TOM p946) |
 | **Child dose** | Young: age x dose / (age + 12) | Clarke: weight x dose / 150 (TOM p947) |
 | **Special patients** | Pregnancy: penicillin, cephalosporin, erythromycin | Child: no chloramphenicol, no tetracycline (TOM p947-948) |"""
+            },
+            {
+                "title": "TOM Chapter 38: Analgesic and Anti-inflammatory Drugs",
+                "content": """| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Pain fibers** | A delta fast; C slow | Enkephalin and serotonin relieve (TOM p950) |
+| **COX** | COX-1 constitutive, COX-2 inducible | Nimesulide, meloxicam, nabumetone prefer COX-2 (TOM p951) |
+| **Aspirin doses** | 60-100 mg; 0.3-0.6 g; 3-5 g a day | Platelet; pain; inflammation (TOM p952) |
+| **Aspirin and extraction** | Stop 1 week before; FDA protocol 4 to 5 days | Both printed (TOM p951, p953) |
+| **Reye's syndrome** | Aspirin below 12 with influenza or chickenpox | Coma, brain damage (TOM p952) |
+| **Ibuprofen** | 400 mg three times daily | Child 5-10 mg/kg, maximum 40 mg/kg a day (TOM p953) |
+| **Diclofenac** | 100 to 150 mg a day, divided | Half-life 2 hours (TOM p953, p956) |
+| **Ketorolac** | 10 to 20 mg 6 hourly | At most 5 days (TOM p954, p956) |
+| **Nimesulide** | 100 mg twice daily | Hepatic failure (TOM p954) |
+| **Paracetamol** | 0.5 to 1 g; child 10-15 mg/kg | Centrilobular necrosis 12-18 hours after overdose (TOM p954) |
+| **Opioid** | Miosis, slow breathing, constipation | Not in head injury, asthma (TOM p954-955) |
+| **WHO ladder** | NSAID; codeine combination; morphine | Oral; by the clock (TOM p955) |
+| **Meperidine** | 48 hours, 600 mg a day | Morphine IV first after surgery (TOM p956) |"""
             }
         ]
     }

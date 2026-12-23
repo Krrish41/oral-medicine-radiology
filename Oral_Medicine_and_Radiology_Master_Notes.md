@@ -748,133 +748,140 @@
 743. [Quinolones](#om_m37_quinolones) - *Oral Medicine: Drugs*
 744. [Local Antimicrobial Therapy in Periodontitis](#om_m37_local_therapy) - *Oral Medicine: Drugs*
 745. [Antibiotic Dosage, Toxicity and Special Patients](#om_m37_dose_tables) - *Oral Medicine: Drugs*
-746. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-747. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-748. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-749. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-750. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-751. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-752. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-753. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-754. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-755. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-756. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-757. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-758. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-759. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-760. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-761. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-762. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-763. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-764. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-765. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-766. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-767. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-768. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-769. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-770. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-771. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-772. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-773. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-774. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-775. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-776. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-777. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-778. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-779. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-780. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-781. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-782. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-783. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-784. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-785. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-786. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-787. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-788. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-789. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-790. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-791. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-792. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-793. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-794. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
-795. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
-796. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
-797. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
-798. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
-799. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
-800. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
-801. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
-802. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
-803. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
-804. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
-805. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
-806. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
-807. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
-808. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
-809. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
-810. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
-811. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
-812. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
-813. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
-814. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
-815. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
-816. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
-817. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
-818. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
-819. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
-820. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
-821. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
-822. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
-823. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
-824. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
-825. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
-826. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
-827. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
-828. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
-829. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
-830. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
-831. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
-832. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
-833. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
-834. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
-835. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
-836. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
-837. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
-838. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
-839. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
-840. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
-841. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
-842. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
-843. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
-844. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
-845. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
-846. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
-847. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
-848. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
-849. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
-850. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
-851. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
-852. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
-853. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
-854. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
-855. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
-856. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
-857. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
-858. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
-859. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
-860. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
-861. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
-862. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
-863. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
-864. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
-865. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
-866. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
-867. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
-868. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
-869. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
-870. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
-871. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
-872. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+746. [Analgesics: Pain, Definition and Classification](#om_m38_classification) - *Oral Medicine: Drugs*
+747. [NSAIDs: Mechanism, Actions and Adverse Effects](#om_m38_nsaid_action) - *Oral Medicine: Drugs*
+748. [Aspirin and Salicylates](#om_m38_aspirin) - *Oral Medicine: Drugs*
+749. [Ibuprofen, Diclofenac, Ketorolac and Other NSAIDs](#om_m38_other_nsaids) - *Oral Medicine: Drugs*
+750. [Paracetamol (Acetaminophen)](#om_m38_paracetamol) - *Oral Medicine: Drugs*
+751. [Opioid Analgesics](#om_m38_opioids) - *Oral Medicine: Drugs*
+752. [Prescribing Analgesics: WHO Ladder and Postoperative Analgesia](#om_m38_prescribing) - *Oral Medicine: Drugs*
+753. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+754. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+755. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+756. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+757. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+758. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+759. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+760. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+761. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+762. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+763. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+764. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+765. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+766. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+767. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+768. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+769. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+770. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+771. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+772. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+773. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+774. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+775. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+776. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+777. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+778. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+779. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+780. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+781. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+782. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+783. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+784. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+785. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+786. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+787. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+788. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+789. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+790. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+791. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+792. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+793. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+794. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+795. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+796. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+797. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+798. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+799. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+800. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+801. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
+802. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
+803. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
+804. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
+805. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
+806. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
+807. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
+808. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
+809. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
+810. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
+811. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
+812. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
+813. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
+814. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
+815. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
+816. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
+817. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
+818. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
+819. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
+820. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
+821. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
+822. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
+823. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
+824. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
+825. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
+826. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
+827. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
+828. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
+829. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
+830. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
+831. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
+832. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
+833. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
+834. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
+835. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
+836. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
+837. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
+838. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
+839. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
+840. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
+841. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
+842. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
+843. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
+844. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
+845. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
+846. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
+847. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
+848. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
+849. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
+850. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
+851. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
+852. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
+853. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
+854. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
+855. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
+856. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
+857. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
+858. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
+859. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
+860. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
+861. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
+862. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
+863. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
+864. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
+865. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
+866. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
+867. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
+868. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
+869. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
+870. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
+871. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
+872. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
+873. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
+874. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
+875. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
+876. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
+877. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
+878. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
+879. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -99089,6 +99096,935 @@ Erythromycin estolate, tetracycline, ampicillin, chloramphenicol, metronidazole,
 
 ---
 
+<a id='om_m38_classification'></a>
+## Analgesics: Pain, Definition and Classification
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Analgesic: relieves pain without significantly altering consciousness (TOM p950).
+- A delta: fast, acute pain; C fibers: slow, chronic pain (TOM p950).
+- Three NSAID groups by COX: non-selective, preferential COX-2, selective COX-2 (TOM p950-951).
+- Paracetamol, metamizol, nefopam: poor anti-inflammatory action (TOM p951).
+- Treat the cause first; avoid polypharmacy (TOM p951).
+
+> [!TIP]
+> **Clinical Pearl:** A tablet hides the toothache; opening the pulp ends it: identify and treat the cause (TOM p951).
+
+> [!NOTE]
+> **Layman's Intuition — Alarm, Wire and Control Room:**
+> NSAIDs quiet the alarm at the site; opioids turn down the speaker in the control room.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p958, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) Use of analgesics in dentistry (TB); (b) Classification of analgesics; (c) General principles of use of analgesics.
+* **Long Essay (15 Marks):** Define analgesic. Classify analgesics and discuss the principles of their use in dentistry.
+* **Brief Answers (2 Marks each):** (1) A delta and C fibers; (2) Four pain mediators; (3) Transmitters of the analgesic system; (4) Two selective COX-2 inhibitors; (5) Two indole derivatives.
+
+### Say It Word for Word
+* **Analgesics:** "Analgesics are the drugs that selectively relieve pain by acting in CNS or on peripheral pain mechanisms, without significantly altering consciousness." *(TOM p950)*
+* **Pain:** "Pain is ill-defined, unpleasant sensation usually evoked by external or internal noxious stimulus." *(TOM p950)*
+
+
+#### 2. Pain Pathway
+
+### Receptors and Fibers *(TOM p950)*
+* Pain is the commonest complaint in dentistry. Receptors are mainly **free nerve endings**, superficial and deep.
+* After tissue injury chemical mediators cause pain: **bradykinin, prostaglandin (PG), prostacyclin (PGI2), thromboxane (TXA2), histamine, acetylcholine, proteolytic enzymes**.
+* **A delta fibers:** fast, acute pain. **C fibers:** slow, chronic pain.
+* Transmitters of the body's own analgesic system: **enkephalin and serotonin**.
+
+
+#### 3. Classification
+
+### Non-opioid Analgesics *(TOM p950-951)*
+
+| Group | Drugs |
+| :--- | :--- |
+| **A. Non-selective COX inhibitors (conventional NSAIDs)** | |
+| Salicylates | Aspirin, calcium carbaspirin, choline salicylate |
+| Propionic acid | Ibuprofen, naproxen, ketoprofen, flurbiprofen, oxaprozin |
+| Anthranilic acid | Mephenamic acid |
+| Aryl acetic acid | Diclofenac |
+| Oxicam | Piroxicam, tenoxicam |
+| Pyrrolo-pyrrole | Ketorolac |
+| Indole | Indomethacin, sulindac, tolmetin, etodolac |
+| Pyrazolone | Phenylbutazone, oxyphenbutazone |
+| **B. Preferential COX-2 inhibitors** | Nimesulide, meloxicam, nabumetone |
+| **C. Selective COX-2 inhibitors** | Celecoxib, rofecoxib, valdecoxib, etoricoxib |
+| **D. Analgesic-antipyretics with poor anti-inflammatory action** | Para-aminophenol: paracetamol (acetaminophen). Pyrazolone: metamizol, propiphenazone. Benzoxazocine: nefopam |
+
+**Opioid analgesics** are the other main family *(TOM p954)*.
+
+
+#### 4. General Principles of Use
+
+### Five Rules *(TOM p951)*
+1. **Treat the cause** of pain where possible.
+2. **Psychological management:** relieve fatigue, anxiety and depression, which lower the pain threshold.
+3. **Regular analgesia** for chronic pain.
+4. Use **simple analgesics** first.
+5. **Avoid polypharmacy**.
+
+### Instructions with NSAIDs *(TOM p954)*
+* Take with a **full glass of water** and **with food**.
+* Caution with driving: drowsiness, dizziness.
+* If pain does not subside in a few days, consult the dentist.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Pain threshold** falls with fatigue, anxiety and depression *(TOM p951)*.
+
+**Must-draw:** Tree of analgesics: opioid and non-opioid; the non-opioid branch splits into four groups with one drug on each. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### A Delta versus C Fibers (TOM p950)
+
+| Point | A delta | C |
+| --- | --- | --- |
+| Speed | Fast | Slow |
+| Pain | Acute | Chronic |
+
+
+##### NSAID versus Opioid (TOM p951, p954)
+
+| Point | NSAID | Opioid |
+| --- | --- | --- |
+| Site | Mainly peripheral, COX | CNS receptors |
+| Fever | Lowered | Not an antipyretic group |
+| Danger | Gastric ulcer | Respiratory depression |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Tree of analgesics: opioid and non-opioid; the non-opioid branch splits into four groups with one drug on each.
+
+
+### High-Yield Viva Voce Pearls
+- Define analgesic? (Answer: A drug that relieves pain centrally or peripherally without significantly altering consciousness [TOM p950].)
+- Main pain receptors? (Answer: Free nerve endings [TOM p950].)
+- Which fibers carry fast pain? (Answer: A delta fibers [TOM p950].)
+- Which fibers carry slow pain? (Answer: C fibers [TOM p950].)
+- Four chemical mediators of pain? (Answer: Bradykinin, prostaglandin, histamine and thromboxane [TOM p950].)
+- Two transmitters of the analgesic system? (Answer: Enkephalin and serotonin [TOM p950].)
+- Three preferential COX-2 inhibitors? (Answer: Nimesulide, meloxicam and nabumetone [TOM p950].)
+- Four selective COX-2 inhibitors? (Answer: Celecoxib, rofecoxib, valdecoxib and etoricoxib [TOM p951].)
+- Group of diclofenac? (Answer: Aryl acetic acid derivative [TOM p950].)
+- Group of ketorolac? (Answer: Pyrrolo-pyrrole derivative [TOM p950].)
+- Group of paracetamol? (Answer: Para-aminophenol derivative [TOM p951].)
+- First rule in using an analgesic? (Answer: Treat the cause of pain [TOM p951].)
+- What lowers the pain threshold? (Answer: Fatigue, anxiety and depression [TOM p951].)
+- How should NSAIDs be taken? (Answer: With food and a full glass of water [TOM p954].)
+
+
+---
+
+<a id='om_m38_nsaid_action'></a>
+## NSAIDs: Mechanism, Actions and Adverse Effects
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Block cyclooxygenase, so less prostaglandin (TOM p951).
+- COX-1 constitutive: vessels, stomach, kidney; COX-2 inducible at inflammation (TOM p951).
+- Stop aspirin 4 to 5 days before surgery (FDA protocol) (TOM p951).
+- Suspend COX inhibitors in week 12 of pregnancy, as printed (TOM p951).
+- Risks: ulcer, bleeding, kidney, asthma, blood pressure (TOM p951).
+
+> [!TIP]
+> **Clinical Pearl:** COX-1 guards the stomach; COX-2 makes the pain. Trouble begins when a drug hits both (TOM p951).
+
+> [!NOTE]
+> **Layman's Intuition — Two Taps From One Tank:**
+> One tap waters the garden of the stomach, the other floods the inflamed house. Most drugs shut both.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p958, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Describe the mechanism of action, pharmacological actions and adverse effects of NSAIDs.
+* **Short Notes (5 Marks each):** (a) NSAID (TB); (b) COX-1 versus COX-2; (c) NSAIDs and bleeding; (d) NSAIDs in pregnancy.
+* **Brief Answers (2 Marks each):** (1) Arachidonic acid; (2) Ductus arteriosus; (3) Dysmenorrhea; (4) Aspirin-induced asthma; (5) Paracetamol and blood pressure.
+
+
+#### 2. Mechanism
+
+### Cyclooxygenase *(TOM p951)*
+Arachidonic acid is changed to prostaglandin by **cyclooxygenase (COX)**.
+
+| Form | Where | Role |
+| :--- | :--- | :--- |
+| **COX-1** | Constitutive: blood vessels, stomach, kidney | Physiological, as mucus secretion |
+| **COX-2** | **Induced** at the site of inflammation by cytokines | Inflammation and pain |
+
+Prostaglandins give the erythema, edema and fever of inflammation. They cause pain directly, by **sensitizing pain receptors**, or with bradykinin and histamine from damaged tissue. NSAIDs block COX-1 and COX-2. **Nabumetone, nimesulide and meloxicam** have a greater affinity for COX-2.
+
+
+#### 3. Actions
+
+### Useful Actions *(TOM p951)*
+
+| Action | How | Use |
+| :--- | :--- | :--- |
+| **Analgesic** | Blocks the pain sensitization set up by bradykinin, tumor necrosis factor alpha and interleukins; does not affect tenderness from direct prostaglandin | Dental caries, post-extraction pain |
+| **Antipyretic** | Pyrogens induce prostaglandin; the drug blocks this | Fever |
+| **Anti-inflammatory** | Less prostaglandin at the injury; potency follows COX inhibition, except **nimesulide**: potent anti-inflammatory, weak COX inhibitor | Inflammation |
+| **Dysmenorrhea** | Prostaglandin causes uncoordinated contraction and uterine ischemia | Relief in about **70 percent**; also headache, muscle ache, nausea |
+| **Closure of ductus arteriosus** | PGE2 and PGI2 keep it open | Small dose of indomethacin or aspirin after birth |
+| **Antiplatelet** | Blocks TXA2; acetylates platelet COX in the portal circulation | |
+
+
+#### 4. Adverse Effects
+
+### System by System *(TOM p951)*
+
+| System | Effect |
+| :--- | :--- |
+| **Stomach** | Loss of COX-1 protection: less mucus and bicarbonate, back diffusion of hydrogen ions, irritation and ulcer. Not with paracetamol or selective COX-2 drugs |
+| **Kidney** | Less renal blood flow; sodium and water retention; worse in heart failure, hypovolemia, cirrhosis |
+| **Blood pressure** | Hypertension; over **500 mg a day of paracetamol** also linked |
+| **Bleeding** | Platelet aggregation falls |
+| **Allergy** | Aspirin asthma, angioneurotic swelling, urticaria, rhinitis. Asthma: constrictors (PGD2, TXA2, LT) outweigh dilators (PGE2, PGI2) |
+| **Pregnancy** | Premature closure of the ductus: indomethacin and aspirin contraindicated; suspend COX inhibitors in **week 12** (as printed) |
+
+### Stopping before Surgery: FDA Protocol *(TOM p951)*
+
+| Drug | Days before |
+| :--- | :--- |
+| **Aspirin** | **4 to 5** |
+| Once a day NSAID | 3 to 4 |
+| 2 to 3 times a day | 2 to 3 |
+| 4 to 6 times a day | 1 to 2 |
+
+(The aspirin section of the same chapter says **1 week** before extraction *(TOM p953)*.)
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **The more often a drug is taken, the shorter it lasts, the later it can be stopped** *(TOM p951)*.
+
+**Must-draw:** Arachidonic acid at the top; COX-1 to the left (stomach, kidney, platelet), COX-2 to the right (pain, fever, swelling); NSAID as a bar across both. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### COX-1 versus COX-2 (TOM p951)
+
+| Point | COX-1 | COX-2 |
+| --- | --- | --- |
+| Presence | Always | Induced |
+| Site | Stomach, vessels, kidney | Inflamed tissue |
+| If blocked | Ulcer, bleeding | Relief of pain |
+
+
+##### Prostaglandins That Open and Close the Airway (TOM p951)
+
+| Effect | Mediator |
+| --- | --- |
+| Constrict | PGD2, TXA2, leukotriene |
+| Dilate | PGE2, PGI2 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Arachidonic acid at the top; COX-1 to the left (stomach, kidney, platelet), COX-2 to the right (pain, fever, swelling); NSAID as a bar across both.
+
+
+### High-Yield Viva Voce Pearls
+- Enzyme blocked by NSAIDs? (Answer: Cyclooxygenase [TOM p951].)
+- Substrate of COX? (Answer: Arachidonic acid [TOM p951].)
+- Where is COX-1 found? (Answer: Blood vessels, stomach and kidney [TOM p951].)
+- What induces COX-2? (Answer: Cytokines and other inflammatory mediators [TOM p951].)
+- How do prostaglandins cause pain? (Answer: Directly and by sensitizing pain receptors [TOM p951].)
+- How do NSAIDs lower fever? (Answer: They block the prostaglandin induced by pyrogens [TOM p951].)
+- Potent anti-inflammatory but weak COX inhibitor? (Answer: Nimesulide [TOM p951].)
+- Relief rate in dysmenorrhea? (Answer: About 70 percent [TOM p951].)
+- Drug to close a patent ductus? (Answer: Small dose of indomethacin or aspirin [TOM p951].)
+- Why are they avoided in pregnancy? (Answer: Premature closure of the ductus arteriosus [TOM p951].)
+- Aspirin is stopped how long before surgery by the FDA protocol? (Answer: 4 to 5 days [TOM p951].)
+- A drug taken 4 to 6 times a day is stopped when? (Answer: 1 to 2 days before [TOM p951].)
+- Why do ulcers form? (Answer: Loss of COX-1 dependent mucus and bicarbonate [TOM p951].)
+- Two analgesic groups that spare the stomach? (Answer: Paracetamol and selective COX-2 inhibitors [TOM p951].)
+- Renal effect? (Answer: Less renal blood flow with sodium and water retention [TOM p951].)
+- Cause of aspirin asthma? (Answer: Constrictor prostaglandins outweigh the dilators [TOM p951].)
+
+
+---
+
+<a id='om_m38_aspirin'></a>
+## Aspirin and Salicylates
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Acetylsalicylic acid, Bayer 1899, from the willow (TOM p951).
+- Acetylates COX: irreversible (TOM p952).
+- Analgesic 0.3 to 0.6 g; anti-inflammatory 3 to 5 g a day; antiplatelet 60 to 100 mg a day (TOM p952).
+- Reye's syndrome: not below 12 with influenza or chickenpox (TOM p952).
+- Stop 1 week before extraction (TOM p953).
+
+> [!TIP]
+> **Clinical Pearl:** Dose decides the effect: milligrams for platelets, half a gram for pain, grams for joints (TOM p952).
+
+> [!NOTE]
+> **Layman's Intuition — One Drug, Three Volumes:**
+> A whisper for platelets, a normal voice for pain, a shout for joints. The shout hurts the ears.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss aspirin: mechanism, uses, dose, adverse effects and contraindications.
+* **Short Notes (5 Marks each):** (a) Reye's syndrome; (b) Salicylism; (c) Acute salicylate poisoning; (d) Drug interactions of aspirin.
+* **Brief Answers (2 Marks each):** (1) Antiplatelet dose; (2) Aspirin before extraction; (3) Fatal dose; (4) Half-life of aspirin; (5) Why vitamin K in aspirin bleeding.
+
+### Say It Word for Word
+* **Aspirin:** "Aspirin is acetylsalicylic acid." *(TOM p951)*
+
+
+#### 2. Origin and Mechanism
+
+### Source *(TOM p951)*
+Developed by **Bayer in 1899**. Named after *Salix*, Latin for the willow tree. Rapidly deacetylated in the body while it acetylates other molecules, such as platelet COX.
+
+### Mechanism *(TOM p952)*
+* Acts centrally, but mainly **peripherally**. **Low dose:** analgesic and antipyretic. **High dose:** anti-inflammatory.
+* **Irreversibly acetylates the active site of COX:** less PG and TXA2; blocks peripheral pain impulses, and acts on thalamus and hypothalamus.
+* Bradykinin and histamine from damaged tissue (**pulpitis**) are opposed: anti-inflammatory action.
+
+
+#### 3. Actions and Doses
+
+### Dose by Effect *(TOM p952)*
+
+| Effect | Mechanism | Dose |
+| :--- | :--- | :--- |
+| **Analgesic** | Less PGE2 at nerve endings | **0.3 to 0.6 g**, 6 to 8 hourly |
+| **Anti-inflammatory, antirheumatic** | Less vasodilation and permeability; lysosomes not released, cartilage spared | **3 to 5 g a day** |
+| **Antipyretic** | Less PGE in the hypothalamus; profuse sweating | |
+| **Antiplatelet** | Acetylates platelet COX, less thromboxane; the platelet has no nucleus, so the loss is permanent | **60 to 100 mg a day** |
+
+(The page says both "nucleated" and "non-nucleated" platelets; platelets have no nucleus, extra.)
+
+### Uses *(TOM p952)*
+
+| Use | Dose or note |
+| :--- | :--- |
+| Headache, backache, myalgia, joint pain, **toothache**, neuralgia | 0.3 to 0.6 g, 6 to 8 hourly |
+| Fever | Any kind |
+| **Acute rheumatic fever** | First drug: 4 to 6 g or 75 to 100 mg/kg/day; relief in 1 to 3 days; then 50 mg/kg/day for 2 to 3 weeks; withdraw over 2 weeks |
+| **Rheumatoid arthritis** | 3 to 6 g a day |
+| Osteoarthritis | Symptomatic only |
+| **After myocardial infarction** | 100 to 300 mg a day for 12 weeks; fewer reinfarctions and transient ischemic attacks |
+| Patent ductus arteriosus | Closes within hours |
+
+
+#### 4. Adverse Effects
+
+### List *(TOM p952)*
+
+| Effect | Details |
+| :--- | :--- |
+| **Peptic ulcer** | Less protective mucus. Treat with **misoprostol** (PG analog) |
+| **Asthma** | Imbalance of PGD2, TXA2 and PGE2, PGI2 |
+| **Hemorrhage** | Vitamin K |
+| **Salicylism** (3 to 5 g a day) | Headache, dizziness, **tinnitus**, confusion, vertigo, reversible loss of hearing and vision, sweating, palpitation, hyperventilation |
+| **Reye's syndrome** | Children **below 12** with **influenza or chickenpox**: vomiting, lethargy, delirium, coma, death or irreversible brain damage. Prohibited in children in India |
+
+### Acute Poisoning *(TOM p952)*
+* Suicidal dose **10 to 30 g** in adults; fatal in children **4 mL** (as printed). Toxic above **50 mg/dL** serum.
+* **Features:** vomiting, dehydration, electrolyte imbalance, acidotic breathing, abdominal pain, anorexia; then skin eruption, hyperpyrexia, restlessness, vertigo, tremor, hallucination, convulsion, coma; death by respiratory failure and cardiovascular collapse. Severe hypoglycemia in children.
+* **Treatment:** gastric lavage; activated charcoal; IV fluid; **bicarbonate** for alkaline diuresis; IV **glucose** for ketosis and hypoglycemia; blood or **vitamin K** for hemorrhage.
+
+
+#### 5. Contraindications, Kinetics and Interactions
+
+### Contraindications *(TOM p952-953)*
+
+| Condition | Reason |
+| :--- | :--- |
+| Peptic ulcer, bleeding tendency | Bleeding |
+| Pregnancy | Early closure of the ductus, delayed and prolonged labor, more postpartum bleeding, low birth weight |
+| Nursing mother | Not prescribed |
+| **G6PD deficiency** | Hemolysis |
+| **Before extraction or major surgery** | Stop **1 week** before |
+| Chronic liver disease | Hepatic necrosis |
+| Diabetes | Hypoglycemic action |
+| Hepatic damage, vitamin K deficiency, **hemophilia** | Hypoprothrombinemia |
+| Chickenpox, influenza in children | Reye's syndrome |
+
+### Kinetics *(TOM p953)*
+From stomach and small intestine; **80 percent** protein bound. Half-life: **15 to 20 minutes** at therapeutic dose, **8 to 12 hours** at anti-inflammatory dose, **30 hours** in poisoning.
+
+### Interactions *(TOM p953)*
+
+| Direction | Drugs |
+| :--- | :--- |
+| Aspirin **increases** toxicity of | Oral anticoagulants, heparin, naproxen, oral antidiabetics, phenytoin, thiopental, indomethacin, valproic acid, methotrexate; antiplatelets, insulin, sulfonylureas |
+| Aspirin **decreases** | Probenecid, sulfinpyrazone, beta blockers |
+| **Increase aspirin** | Ascorbic acid, ammonium chloride; furosemide (less excretion) |
+| **Decrease aspirin** | Sodium bicarbonate, phenobarbital, antacid, activated charcoal |
+| **More GI bleeding** | Steroids, alcohol, indomethacin, pyrazolones |
+
+**Trade names** *(TOM p953, p956)*: Aspirin 350 mg; Ecosprin 75, 150, 325 mg; Disprin (35 mg as printed); Loprin 75 mg; Anacin, Colsprin, Biospirin.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **The summary chart lists gout as a contraindication** *(TOM p956)*.
+
+**Must-draw:** Ladder of doses: 60 mg platelet, 0.6 g tooth, 5 g joint; beside it a crossed-out child with chickenpox. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three Doses of Aspirin (TOM p952)
+
+| Aim | Dose |
+| --- | --- |
+| Platelets | 60 to 100 mg a day |
+| Pain and fever | 0.3 to 0.6 g, 6 to 8 hourly |
+| Inflammation | 3 to 5 g a day |
+
+
+##### Aspirin versus Paracetamol (TOM p952, p954)
+
+| Point | Aspirin | Paracetamol |
+| --- | --- | --- |
+| Anti-inflammatory | Yes, high dose | No |
+| Stomach | Ulcer | Safe |
+| Clotting | Disturbed | Not affected |
+| Overdose hits | Acid-base, brain | Liver |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Ladder of doses: 60 mg platelet, 0.6 g tooth, 5 g joint; beside it a crossed-out child with chickenpox.
+
+
+### High-Yield Viva Voce Pearls
+- Chemical name of aspirin? (Answer: Acetylsalicylic acid [TOM p951].)
+- Who developed it, and when? (Answer: Bayer in 1899 [TOM p951].)
+- Action on COX? (Answer: Irreversible acetylation of the active site [TOM p952].)
+- Analgesic dose? (Answer: 0.3 to 0.6 g, 6 to 8 hourly [TOM p952].)
+- Anti-inflammatory dose? (Answer: 3 to 5 g a day [TOM p952].)
+- Antiplatelet dose? (Answer: 60 to 100 mg a day [TOM p952].)
+- Dose after myocardial infarction? (Answer: 100 to 300 mg a day for 12 weeks [TOM p952].)
+- What is salicylism? (Answer: Headache, tinnitus, vertigo, confusion and hearing loss from large doses [TOM p952].)
+- What is Reye's syndrome? (Answer: Brain damage and coma in a child given aspirin during influenza or chickenpox [TOM p952].)
+- Suicidal dose in adults? (Answer: 10 to 30 g [TOM p952].)
+- Toxic serum level? (Answer: More than 50 mg/dL [TOM p952].)
+- Why bicarbonate in poisoning? (Answer: For alkaline diuresis [TOM p952].)
+- Drug to heal aspirin ulcers? (Answer: Misoprostol [TOM p952].)
+- When is aspirin stopped before extraction in this section? (Answer: 1 week before [TOM p953].)
+- Danger in G6PD deficiency? (Answer: Hemolysis [TOM p953].)
+- Half-life at therapeutic dose? (Answer: 15 to 20 minutes [TOM p953].)
+- Half-life in poisoning? (Answer: 30 hours [TOM p953].)
+- Two drugs whose toxicity it raises? (Answer: Oral anticoagulants and methotrexate [TOM p953].)
+
+
+---
+
+<a id='om_m38_other_nsaids'></a>
+## Ibuprofen, Diclofenac, Ketorolac and Other NSAIDs
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Ibuprofen 400 mg three times daily; child 5 to 10 mg/kg, maximum 40 mg/kg a day (TOM p953).
+- Diclofenac 100 to 200 mg a day in divided doses; half-life 2 hours (TOM p953).
+- Piroxicam: half-life 2 days, so once a day (TOM p953).
+- Ketorolac: for acute dental pain, not over 5 days (TOM p954, p956).
+- Nimesulide 100 mg twice daily; watch the liver (TOM p954).
+
+> [!TIP]
+> **Clinical Pearl:** Long half-life, few doses; short half-life, many: piroxicam once, ibuprofen three times (TOM p953).
+
+> [!NOTE]
+> **Layman's Intuition — Candles of Different Length:**
+> Short candles need lighting three times a day; the long piroxicam candle burns for two days.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the NSAIDs commonly used in dentistry with dose, uses, adverse effects and contraindications.
+* **Short Notes (5 Marks each):** (a) Ibuprofen; (b) Diclofenac; (c) Ketorolac; (d) Nimesulide; (e) Fixed combinations of analgesics.
+* **Brief Answers (2 Marks each):** (1) Dose of ibuprofen; (2) Half-life of piroxicam; (3) Limit of ketorolac therapy; (4) Dose of etoricoxib; (5) Serratiopeptidase.
+
+
+#### 2. Propionic and Anthranilic Acid Drugs
+
+### Ibuprofen *(TOM p953)*
+* Analgesic, antipyretic, anti-inflammatory: rheumatoid and osteoarthritis, ankylosing spondylitis, **dental inflammation**, musculoskeletal disorders.
+* **Dose: 400 mg three times daily**; chart 200 to 600 mg *(TOM p956)*. **Child: 5 to 10 mg/kg every 6 to 8 hours, maximum 40 mg/kg a day.**
+* Fewer adverse effects than aspirin: gastric discomfort, nausea, vomiting, headache, dizziness, blurred vision, tinnitus, depression; precipitates aspirin-induced asthma. **Avoid** in pregnancy, lactation, peptic ulcer.
+* 99 percent protein bound; half-life 2 hours; crosses the blood-brain barrier and placenta. Aggravates aspirin and antiplatelet drugs; weakens diuretics, beta blockers, thiazides. (Brufen 200, 400, 600, 800 mg; Ibugesic 100 mg/5 mL.)
+
+### Others *(TOM p953)*
+
+| Drug | Points | Dose |
+| :--- | :--- | :--- |
+| **Naproxen** | Half-life 12 to 15 hours; Naprosyn, Xenobid | 250 mg twice daily after food |
+| **Flurbiprofen** | Suppresses PGE2 and PGF2 alpha; inhibits leukocyte migration; 99 percent bound; eye inflammation; Arflur, Flurofen, Ocuflur | 0.03 percent eye drop, 1 drop 6 hourly; tablets 50, 100 mg |
+| **Ketoprofen** | Ostofen *(TOM p956)* | 50 mg twice daily |
+| **Mephenamic acid** | Muscle, joint, soft tissue pain; very effective in dysmenorrhea; slow absorption; half-life 2 to 4 hours; Meftal, Ponstan, Medol | **500 mg three times daily**; child analgesic 10 to 25 mg/kg/day in 6 hourly doses, antipyretic 3 mg/kg 6 hourly |
+
+**Mephenamic acid, adverse effects:** diarrhea, dizziness, rash, hemolytic anemia, agranulocytosis, thrombocytopenic purpura, megaloblastic anemia. Avoid in GI ulcer, renal impairment, seizures.
+
+
+#### 3. Acetic Acid, Oxicam and Pyrrolo-pyrrole Drugs
+
+### Compare *(TOM p953-954, p956)*
+
+| Point | Diclofenac | Piroxicam | Ketorolac | Indomethacin (chart) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Half-life** | 2 hours | **2 days** | 5 to 7 hours | |
+| **Use** | Arthritis, bursitis, post-traumatic and postoperative inflammation, ankylosing spondylitis | Arthritis, ankylosing spondylitis, **postextraction pain, pulpitis** | Postoperative, **dental**, acute musculoskeletal pain, bony metastasis, migraine | Dental pain, arthritis, ankylosing spondylitis |
+| **Dose** | 100 to 200 mg "BID or TDS" (as printed); chart **100 to 150 mg daily in 2 to 3 doses**; child 2 to 3 mg/kg/day | 20 mg twice daily for 2 days, then once daily | **10 to 20 mg 6 hourly**; 15 to 30 mg IM or IV every 4 to 6 hours. Chart: 20 mg then 10 mg 4 to 6 hourly; 30 to 60 mg IM then 10 to 30 mg | 25 to 50 mg, 2 to 4 times a day; neonate 0.2 mg/kg |
+| **Adverse** | Epigastric pain, nausea, headache, dizziness, rash; rarely kidney damage | Heartburn, nausea, anorexia | Nausea, pain, ulceration, loose stools, drowsiness, injection site pain | Gastric irritation, diarrhea, asthma |
+| **Avoid** | Peptic ulcer, pregnancy, lactation, asthma | Pregnancy, lactation, child below 6, asthma | Nasal polyp syndrome, peptic ulcer, coagulation disorder, angioedema | Epilepsy, kidney disease, pregnancy, psychiatric cases |
+| **Trade** | Voveran, Diclomax | Pirox, Dolonex | Ketorol, Toralac, Ketanov | Indocap, Indoflam |
+
+**Tenoxicam:** 20 mg once daily *(TOM p953)*. **Ketorolac: not more than 5 consecutive days** *(TOM p956)*.
+
+
+#### 4. COX-2 Drugs and Combinations
+
+### Nimesulide and Etoricoxib *(TOM p954)*
+* **Nimesulide:** weak on PG synthesis, selective for COX-2, inhibits **histamine release**. Postoperative dental pain, dysmenorrhea, ear and throat inflammation. **100 mg twice daily**; child 5 mg/kg/day. 99 percent bound; half-life 2 to 5 hours. Nausea, loose motions, rash, pruritus, dizziness, **hepatic failure**. Avoid in peptic ulcer, liver impairment, pregnancy *(TOM p956)*. It is also on the banned list for liver damage *(TOM p960)*.
+* **Etoricoxib: 60 to 120 mg once daily.**
+
+### Fixed Combinations *(TOM p957)*
+
+| Combination | Dose | Use | Avoid |
+| :--- | :--- | :--- | :--- |
+| **Paracetamol + ibuprofen** | 325 to 500 mg + 400 mg; child 125 + 100 mg; three times daily | Chronic pain, dental inflammation | Active ulcer, recent GI bleeding |
+| **Aceclofenac + paracetamol** | 100 + 500 mg | Inhibits PGE2, **stimulates GAG** synthesis | Hypersensitivity, pregnancy, ulcer |
+| **Paracetamol + nimesulide** | 500 + 100 mg | Mild to moderate pain, fever | Same |
+| **Aceclofenac + paracetamol + serratiopeptidase** | 100 + 325 + 15 mg | Inflammation, pain, **edema** | Blood coagulation disorders |
+
+Adverse effects: nausea, vomiting, headache, vertigo, tinnitus; rash and vision disturbance with ibuprofen; rash and diarrhea with serratiopeptidase.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **For swelling after a third molar** the combination with serratiopeptidase is aimed at edema *(TOM p957; the third molar example is added here)*.
+
+**Must-draw:** Bar chart of half-lives: ibuprofen and diclofenac 2 h, nimesulide 2 to 5, ketorolac 5 to 7, naproxen 12 to 15, piroxicam 48. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Ibuprofen versus Diclofenac (TOM p953)
+
+| Point | Ibuprofen | Diclofenac |
+| --- | --- | --- |
+| Dose | 400 mg three times daily | 100 to 150 mg a day, divided |
+| Half-life | 2 hours | 2 hours |
+| Group | Propionic acid | Aryl acetic acid |
+
+
+##### Ketorolac versus Nimesulide (TOM p954)
+
+| Point | Ketorolac | Nimesulide |
+| --- | --- | --- |
+| Injection | Yes | No, tablet |
+| Warning | 5 days at most | Liver |
+| COX | Non-selective | COX-2 preferential |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Bar chart of half-lives: ibuprofen and diclofenac 2 h, nimesulide 2 to 5, ketorolac 5 to 7, naproxen 12 to 15, piroxicam 48.
+
+
+### High-Yield Viva Voce Pearls
+- Adult dose of ibuprofen? (Answer: 400 mg three times daily [TOM p953].)
+- Child dose of ibuprofen? (Answer: 5 to 10 mg/kg every 6 to 8 hours, maximum 40 mg/kg a day [TOM p953].)
+- Dose of naproxen? (Answer: 250 mg twice daily after food [TOM p953].)
+- Half-life of piroxicam? (Answer: 2 days [TOM p953].)
+- Dose of piroxicam? (Answer: 20 mg twice daily for 2 days, then once daily [TOM p953].)
+- Dose of mephenamic acid? (Answer: 500 mg three times daily [TOM p953].)
+- Best known use of mephenamic acid? (Answer: Dysmenorrhea [TOM p953].)
+- Blood effects of mephenamic acid? (Answer: Hemolytic anemia, agranulocytosis and thrombocytopenic purpura [TOM p953].)
+- Oral dose of ketorolac? (Answer: 10 to 20 mg 6 hourly [TOM p954].)
+- Longest course of ketorolac? (Answer: 5 consecutive days [TOM p956].)
+- Dose of nimesulide? (Answer: 100 mg twice daily [TOM p954].)
+- Serious effect of nimesulide? (Answer: Hepatic failure [TOM p954].)
+- Extra action of nimesulide? (Answer: Inhibits histamine release [TOM p954].)
+- Dose of etoricoxib? (Answer: 60 to 120 mg once daily [TOM p954].)
+- Strength of paracetamol with ibuprofen? (Answer: 325 to 500 mg with 400 mg [TOM p957].)
+- When is serratiopeptidase avoided? (Answer: Blood coagulation disorders [TOM p957].)
+- NSAID eye drop? (Answer: Flurbiprofen 0.03 percent [TOM p953].)
+
+
+---
+
+<a id='om_m38_paracetamol'></a>
+## Paracetamol (Acetaminophen)
+**Category:** Oral Medicine: Drugs | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Analgesic and antipyretic, not anti-inflammatory (TOM p954).
+- Acts on brain COX, where peroxide is absent (TOM p954).
+- 0.5 to 1 g, 6 hourly or three times daily; at most 5 doses a day (TOM p954).
+- Child 10 to 15 mg/kg every 4 to 6 hours (TOM p954).
+- Overdose: centrilobular liver necrosis after 12 to 18 hours (TOM p954).
+
+> [!TIP]
+> **Clinical Pearl:** The drug to choose when aspirin is contraindicated; the organ to guard is the liver (TOM p954).
+
+> [!NOTE]
+> **Layman's Intuition — Phone Jammed Near the Fire:**
+> Peroxide at the fire jams the signal, so the drug works only in the quiet brain.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Paracetamol; (b) Paracetamol poisoning; (c) Why paracetamol is not anti-inflammatory.
+* **Long Essay (15 Marks):** Discuss paracetamol: action, dose, uses and toxicity.
+* **Brief Answers (2 Marks each):** (1) Parent drug of paracetamol; (2) Child dose; (3) Maximum doses a day; (4) Effect on clotting; (5) First-line drug in osteoarthritis.
+
+
+#### 2. Action
+
+### Why It Differs *(TOM p954)*
+* **Deethylated active metabolite of phenacetin.**
+* Analgesic and antipyretic; **no anti-inflammatory action**. It cannot inhibit COX in the presence of **peroxide**, made at the inflamed site. Peroxide is absent in the **brain**, so it acts there.
+* **No effect on blood clotting**; no gastric mucosal damage *(TOM p951)*.
+
+
+#### 3. Use and Dose
+
+### Uses *(TOM p954)*
+Headache, musculoskeletal pain, dysmenorrhea; **first choice in osteoarthritis**; patients in whom **aspirin is contraindicated**.
+
+### Dose *(TOM p954, p956)*
+
+| Patient | Dose |
+| :--- | :--- |
+| **Adult** | **0.5 to 1 g** 6 hourly or three times daily; not over **5 doses a day** |
+| **Child** | **10 to 15 mg/kg** every 4 to 6 hours |
+| Infant | 50 mg |
+| 1 to 3 years | 60 to 80 mg |
+| 4 to 8 years | 240 to 320 mg |
+| 9 to 12 years | 300 to 600 mg |
+
+Half-life 2 hours; well absorbed orally. Trade names: Crocin, Calpol, Metacin, Pacimol, Febrinil (300 mg/2 mL injection).
+
+
+#### 4. Toxicity
+
+### Adverse Effects *(TOM p954, p956)*
+Safer than others: nausea, rash, leukopenia; **liver damage on prolonged use**. No absolute contraindication; special precaution in hepatic and renal failure.
+
+### Acute Poisoning *(TOM p954)*
+1. **Early:** nausea, vomiting, abdominal pain.
+2. **After 12 to 18 hours:** **centrilobular hepatic necrosis**, renal tubular necrosis, hyperglycemia (as printed), coma.
+3. **Treatment:** induce vomiting or gastric lavage; activated charcoal. (The antidote N-acetylcysteine appears only as an option in the chapter's MCQ *(TOM p958)*.)
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Over 500 mg a day** has been linked with hypertension *(TOM p951)*.
+
+**Must-draw:** Brain with paracetamol acting and inflamed gum with peroxide blocking it; liver with a dark center for overdose. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Paracetamol versus Ibuprofen (TOM p953-954)
+
+| Point | Paracetamol | Ibuprofen |
+| --- | --- | --- |
+| Anti-inflammatory | No | Yes |
+| Peptic ulcer | Can be used | Avoid |
+| Child dose | 10 to 15 mg/kg | 5 to 10 mg/kg |
+
+
+##### Brain versus Inflamed Tissue (TOM p954)
+
+| Site | Peroxide | Paracetamol |
+| --- | --- | --- |
+| Brain | Absent | Works |
+| Inflamed tissue | Present | Fails |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Brain with paracetamol acting and inflamed gum with peroxide blocking it; liver with a dark center for overdose.
+
+
+### High-Yield Viva Voce Pearls
+- Parent compound of paracetamol? (Answer: Phenacetin [TOM p954].)
+- Which action is missing? (Answer: Anti-inflammatory [TOM p954].)
+- Why does it fail in inflamed tissue? (Answer: Peroxide there stops it from inhibiting COX [TOM p954].)
+- Where does it act best? (Answer: On COX in the brain [TOM p954].)
+- Adult dose? (Answer: 0.5 to 1 g 6 hourly or three times daily [TOM p954].)
+- Child dose? (Answer: 10 to 15 mg/kg every 4 to 6 hours [TOM p954].)
+- Maximum number of doses a day? (Answer: Five [TOM p954].)
+- Effect on clotting? (Answer: None [TOM p954].)
+- First-choice use? (Answer: Osteoarthritis [TOM p954].)
+- Liver lesion in poisoning? (Answer: Centrilobular necrosis [TOM p954].)
+- When does it appear? (Answer: After 12 to 18 hours [TOM p954].)
+- Treatment of poisoning in the text? (Answer: Induce vomiting or lavage, then activated charcoal [TOM p954].)
+- Half-life? (Answer: 2 hours [TOM p954].)
+
+
+---
+
+<a id='om_m38_opioids'></a>
+## Opioid Analgesics
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Opium: resin of the poppy capsule; two alkaloid groups (TOM p954).
+- Raise the pain threshold and change the reaction to pain (TOM p954).
+- Pinpoint pupils and slow breathing: overdose (TOM p954-955).
+- Avoid in head injury, asthma, respiratory insufficiency, shock (TOM p955).
+- In dentistry: severe postoperative pain not relieved by NSAIDs (TOM p955).
+
+> [!TIP]
+> **Clinical Pearl:** Pinpoint pupils in a drowsy patient: count the breaths before anything else (TOM p955).
+
+> [!NOTE]
+> **Layman's Intuition — Turning Down the Radio:**
+> The news is the same, but it no longer troubles you. Turn too far and the breathing goes silent too.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p958, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) Opioid analgesic (TB); (b) Contraindications of opioids; (c) Pharmacological actions of morphine.
+* **Long Essay (15 Marks):** Describe opioid analgesics: actions, adverse effects, contraindications and uses, with their place in dentistry.
+* **Brief Answers (2 Marks each):** (1) Opium; (2) Miosis; (3) CTZ; (4) Opioids in head injury; (5) Neuroleptanalgesia.
+
+### Say It Word for Word
+* **Opium:** "The dark brown, resinous material obtained from poppy capsule is called 'Opium'." *(TOM p954)*
+
+
+#### 2. Source
+
+### Alkaloids *(TOM p954)*
+**Phenanthrene** and **benzoisoquinoline** derivatives. Also called **narcotics**, from the Greek word for **stupor**. They bind receptors in the central nervous system and alter the perception of, and response to, pain.
+
+
+#### 3. Pharmacological Actions
+
+### System by System *(TOM p954)*
+
+| System | Action |
+| :--- | :--- |
+| **Analgesia** | Severe pain, as visceral pain and trauma. Raise the threshold by inhibiting release of excitatory transmitters from primary afferents; alter the emotional reaction; produce sleep |
+| **CNS** | Depressant and stimulant at different sites. **Euphoria** in pain, **dysphoria** without pain; sleep in larger dose |
+| **Respiration** | Depressed: medullary center less sensitive to CO2; rate and tidal volume fall |
+| **Pupil** | **Miosis**, pinpoint |
+| **CTZ** | Nausea and vomiting, especially on a full stomach |
+| **Cough** | Center depressed |
+| **Endocrine** | Sex hormones and corticosteroids lowered in the short term; morphine releases **ADH**, less urine |
+| **Gut** | More tone and segmentation, less propulsion, spasm of sphincters; less HCl and intestinal secretion; more water absorbed: **constipation** |
+| **Biliary tract** | Pressure rises: colic |
+| **Circulation** | Vasodilation (less vessel tone, histamine release, vasomotor depression); hypotension at toxic dose; relieves dyspnea of **left ventricular failure** |
+
+
+#### 4. Kinetics and Adverse Effects
+
+### Kinetics *(TOM p955)*
+* Said to be absorbed well by mouth, then slow and incomplete from the gut (both printed); also from lungs, nose and oral mucosa; quick after subcutaneous injection.
+* Partly protein bound; reach the **fetus**. Conjugated with **glucuronic acid** in the liver; excreted in urine within **24 hours**.
+
+### Adverse Effects *(TOM p955)*
+Constipation; **respiratory depression** (dose related); nausea and vomiting; miosis; urinary retention; anxiety, restlessness; postural hypotension, bradycardia, syncope; biliary colic; **apnea of the newborn** when given in labor; **addiction**, in proportion to strength (little risk with dental use); rash, urticaria; tremor, delirium, sedation, mental clouding.
+
+
+#### 5. Precautions and Uses
+
+### Avoid or Take Care *(TOM p955)*
+
+| Patient | Why |
+| :--- | :--- |
+| **Infants, elderly** | Respiratory depression |
+| **Head injury** | Less ventilation, vasodilation, raised **intracranial pressure** |
+| **Respiratory insufficiency** | Sudden death |
+| **Bronchial asthma** | Morphine releases histamine |
+| **Hypotension, hypovolemia** | Blood pressure falls |
+
+### Uses *(TOM p955)*
+Severe pain (traumatic, visceral, ischemic, postoperative, burns, cancer); preanesthetic (morphine, pethidine); balanced anesthesia and **neuroleptanalgesia** (morphine, pethidine, fentanyl); anxiety in myocardial infarction and internal bleeding; **acute left ventricular failure**; dry cough (**codeine**); diarrhea (codeine).
+
+**In dentistry:** severe postoperative pain unresponsive to anti-inflammatory analgesics.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **They relieve the symptom, never the cause** *(TOM p955)*.
+
+**Must-draw:** Body outline with labels: pinpoint pupil, slow breathing, vomiting center, spasm of bile duct, sluggish bowel, full bladder. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Opioid versus NSAID in Dental Pain (TOM p951, p955)
+
+| Point | Opioid | NSAID |
+| --- | --- | --- |
+| Pain | Severe, after NSAID failure | Mild to moderate |
+| Addiction | Possible | No |
+| Bowel | Constipation | Ulcer |
+
+
+##### Euphoria versus Dysphoria (TOM p954)
+
+| State | Effect of opioid |
+| --- | --- |
+| In pain | Euphoria |
+| Without pain | Dysphoria |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Body outline with labels: pinpoint pupil, slow breathing, vomiting center, spasm of bile duct, sluggish bowel, full bladder.
+
+
+### High-Yield Viva Voce Pearls
+- What is opium? (Answer: Dark brown resin from the poppy capsule [TOM p954].)
+- Two groups of its alkaloids? (Answer: Phenanthrene and benzoisoquinoline derivatives [TOM p954].)
+- Meaning of narcotic? (Answer: From the Greek word for stupor [TOM p954].)
+- Where do opioids bind? (Answer: Receptors in the central nervous system [TOM p954].)
+- Effect on the pupil? (Answer: Miosis, pinpoint pupils [TOM p954].)
+- Why do they depress breathing? (Answer: The medullary center becomes less sensitive to carbon dioxide [TOM p954].)
+- Why do they cause vomiting? (Answer: They stimulate the chemoreceptor trigger zone [TOM p955].)
+- Why constipation? (Answer: Less propulsion, spasm and more water absorbed [TOM p954].)
+- Why not in head injury? (Answer: Intracranial pressure rises [TOM p955].)
+- Why not in asthma? (Answer: Histamine release may start an attack [TOM p955].)
+- Risk to the newborn? (Answer: Apnea [TOM p955].)
+- Metabolism? (Answer: Conjugation with glucuronic acid in the liver [TOM p955].)
+- Opioid for dry cough? (Answer: Codeine [TOM p955].)
+- Why morphine in acute left ventricular failure? (Answer: It lowers preload by vasodilation [TOM p955].)
+- Main dental use? (Answer: Severe postoperative pain not relieved by NSAIDs [TOM p955].)
+- Three drugs in neuroleptanalgesia? (Answer: Morphine, pethidine and fentanyl [TOM p955].)
+
+
+---
+
+<a id='om_m38_prescribing'></a>
+## Prescribing Analgesics: WHO Ladder and Postoperative Analgesia
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- WHO ladder: NSAID, weak opioid with non-opioid, strong opioid (TOM p955).
+- Oral route preferred; avoid intramuscular (TOM p955).
+- Constant pain: by the clock; intermittent: as needed (TOM p955).
+- Morphine for the immediate postoperative period (TOM p956).
+- Ketorolac 5 days; meperidine 48 hours and 600 mg a day (TOM p956).
+
+> [!TIP]
+> **Clinical Pearl:** Climb one step at a time, by the clock and by the mouth (TOM p955).
+
+> [!NOTE]
+> **Layman's Intuition — Three-Step Ladder:**
+> Do not jump to the top when the first step reaches the shelf.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss the principles for prescribing analgesics and postoperative pain control.
+* **Short Notes (5 Marks each):** (a) WHO three-step ladder; (b) Routes of analgesic administration; (c) Postoperative analgesia.
+* **Brief Answers (2 Marks each):** (1) Around the clock dosing; (2) Transdermal fentanyl; (3) Limit of meperidine; (4) Bowel regimen; (5) Why not intramuscular.
+
+
+#### 2. Route
+
+### Order of Preference *(TOM p955)*
+1. **Oral**, when the patient can take it.
+2. **Buccal, sublingual, rectal** before parenteral, except in the immediate postoperative period.
+3. **IV or subcutaneous** when a parenteral route is needed.
+4. **Avoid IM:** more painful, variable absorption.
+
+**Transdermal fentanyl:** severe continuous pain when the oral route is impossible; **not for postoperative pain**.
+
+
+#### 3. WHO Three-Step Ladder
+
+### By the Patient's Report *(TOM p955)*
+
+| Step | Pain | Drugs |
+| :--- | :--- | :--- |
+| **1** | Mild | NSAID, acetaminophen |
+| **2** | Moderate | Opioid with non-opioid, weak opioids: propoxyphene, **codeine** (Tylenol #3), oxycodone, hydrocodone combinations |
+| **3** | Severe | Long-acting opioids: Oramorph SR, MS Contin, Oxycontin, transdermal fentanyl, methadone, **morphine** |
+
+### Dosing Policies *(TOM p955)*
+* **Constant pain:** around the clock, not as needed. **Intermittent pain:** as needed (prn).
+* Only **one** opioid with non-opioid combination and only **one** long-acting opioid at a time.
+* Short-acting opioids or combinations on prn: dosing interval **not greater than every 4 hours**.
+* **Bowel regimen** for every patient on opioids.
+
+
+#### 4. Postoperative Analgesia
+
+### Five Rules *(TOM p956)*
+1. **Morphine** is the preferred opioid in the immediate postoperative period and for later parenteral analgesia.
+2. **Intravenous** route; avoid intramuscular.
+3. No long-acting oral opioid in the first **12 to 24 hours**.
+4. **Ketorolac** not more than **5 consecutive days**.
+5. **Meperidine** only for short-term, procedure-related pain: not over **48 hours**, not over **600 mg in 24 hours**.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Ask the patient:** the ladder follows the reported pain, not the dentist's guess *(TOM p955)*.
+
+**Must-draw:** Three-step ladder with drugs on each step, a clock for constant pain and 'prn' for intermittent pain. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Around the Clock versus As Needed (TOM p955)
+
+| Point | Around the clock | As needed |
+| --- | --- | --- |
+| Pain | Constant | Intermittent |
+
+
+##### Steps 1, 2 and 3 (TOM p955)
+
+| Step | Pain | Example |
+| --- | --- | --- |
+| 1 | Mild | Paracetamol, NSAID |
+| 2 | Moderate | Codeine combination |
+| 3 | Severe | Morphine |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three-step ladder with drugs on each step, a clock for constant pain and 'prn' for intermittent pain.
+
+
+### High-Yield Viva Voce Pearls
+- Steps of the WHO ladder? (Answer: Non-opioid, weak opioid combination and strong opioid [TOM p955].)
+- Drug for mild pain? (Answer: NSAID or acetaminophen [TOM p955].)
+- Drug for moderate pain? (Answer: Codeine or oxycodone combination [TOM p955].)
+- Drug for severe pain? (Answer: Morphine or another long-acting opioid [TOM p955].)
+- Preferred route? (Answer: Oral [TOM p955].)
+- Why avoid the intramuscular route? (Answer: Painful with variable absorption [TOM p955].)
+- Dosing in constant pain? (Answer: Around the clock [TOM p955].)
+- Dosing in intermittent pain? (Answer: As needed [TOM p955].)
+- How many combination products at a time? (Answer: One [TOM p955].)
+- What must accompany opioids? (Answer: A bowel regimen [TOM p955].)
+- Is transdermal fentanyl used after surgery? (Answer: No [TOM p955].)
+- Preferred opioid just after surgery? (Answer: Morphine, intravenously [TOM p956].)
+- When may long-acting oral opioids start? (Answer: Not in the first 12 to 24 hours [TOM p956].)
+- Limits of meperidine? (Answer: 48 hours and 600 mg in 24 hours [TOM p956].)
+- Limit of ketorolac? (Answer: 5 consecutive days [TOM p956].)
+
+
+---
+
 <a id='rad_r01_discovery_and_pioneers'></a>
 ## Discovery of X-rays and the Pioneers of Dental Radiology
 **Category:** Radiology: Physics and Biology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
@@ -122070,6 +123006,25 @@ The radiologist should be **closely involved** in office implant imaging, and th
 | **Ciprofloxacin** | 250 to 500 mg twice daily; DNA gyrase | Not in pregnancy or before puberty (TOM p946) |
 | **Child dose** | Young: age x dose / (age + 12) | Clarke: weight x dose / 150 (TOM p947) |
 | **Special patients** | Pregnancy: penicillin, cephalosporin, erythromycin | Child: no chloramphenicol, no tetracycline (TOM p947-948) |
+
+
+#### TOM Chapter 38: Analgesic and Anti-inflammatory Drugs
+
+| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Pain fibers** | A delta fast; C slow | Enkephalin and serotonin relieve (TOM p950) |
+| **COX** | COX-1 constitutive, COX-2 inducible | Nimesulide, meloxicam, nabumetone prefer COX-2 (TOM p951) |
+| **Aspirin doses** | 60-100 mg; 0.3-0.6 g; 3-5 g a day | Platelet; pain; inflammation (TOM p952) |
+| **Aspirin and extraction** | Stop 1 week before; FDA protocol 4 to 5 days | Both printed (TOM p951, p953) |
+| **Reye's syndrome** | Aspirin below 12 with influenza or chickenpox | Coma, brain damage (TOM p952) |
+| **Ibuprofen** | 400 mg three times daily | Child 5-10 mg/kg, maximum 40 mg/kg a day (TOM p953) |
+| **Diclofenac** | 100 to 150 mg a day, divided | Half-life 2 hours (TOM p953, p956) |
+| **Ketorolac** | 10 to 20 mg 6 hourly | At most 5 days (TOM p954, p956) |
+| **Nimesulide** | 100 mg twice daily | Hepatic failure (TOM p954) |
+| **Paracetamol** | 0.5 to 1 g; child 10-15 mg/kg | Centrilobular necrosis 12-18 hours after overdose (TOM p954) |
+| **Opioid** | Miosis, slow breathing, constipation | Not in head injury, asthma (TOM p954-955) |
+| **WHO ladder** | NSAID; codeine combination; morphine | Oral; by the clock (TOM p955) |
+| **Meperidine** | 48 hours, 600 mg a day | Morphine IV first after surgery (TOM p956) |
 
 
 ### High-Yield Viva Voce Pearls

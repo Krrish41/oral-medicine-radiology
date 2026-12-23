@@ -1979,3 +1979,22 @@ PAIRS.extend([
     {'id': 'comp_m37_pc', 'title': 'Penicillin versus Cephalosporin Nucleus (TOM p943-944)', 'table': [['Penicillin', '6-APA'], ['Cephalosporin', '7-ACA']]},
 ])
 # ---- END TOM Chapter 37
+
+
+# ---- BEGIN TOM Chapter 38
+PRESETS.update({
+    'om_m38_classification': {'title': 'Analgesic Groups (TOM p950-951, p954)', 'types': [{'name': 'Non-selective COX', 'badge': 'Conventional', 'hemodynamics': 'Aspirin | Ibuprofen | Diclofenac', 'summary': 'Block both COX-1 and COX-2.'}, {'name': 'Preferential COX-2', 'badge': 'Middle', 'hemodynamics': 'Nimesulide | Meloxicam', 'summary': 'Greater affinity for COX-2.'}, {'name': 'Selective COX-2', 'badge': 'Stomach spared', 'hemodynamics': 'Celecoxib | Etoricoxib', 'summary': 'Little effect on gastric mucosa.'}, {'name': 'Poor anti-inflammatory', 'badge': 'Pain and fever', 'hemodynamics': 'Paracetamol | Nefopam', 'summary': 'Works on COX in the brain.'}, {'name': 'Opioid', 'badge': 'Central', 'hemodynamics': 'Morphine | Codeine', 'summary': 'Severe pain; depresses respiration.'}]},
+    'om_m38_prescribing': {'title': 'WHO Three-Step Ladder (TOM p955)', 'types': [{'name': 'Step 1', 'badge': 'Mild', 'hemodynamics': 'NSAID | Paracetamol', 'summary': 'Start here.'}, {'name': 'Step 2', 'badge': 'Moderate', 'hemodynamics': 'Codeine | Oxycodone', 'summary': 'Weak opioid with a non-opioid.'}, {'name': 'Step 3', 'badge': 'Severe', 'hemodynamics': 'Morphine | Methadone', 'summary': 'Long-acting opioid, by the clock.'}]},
+})
+SPOTTERS.extend([
+    {'id': 'spot_m38_ring', 'title': 'Ringing Ears', 'clue': 'A patient on large doses for joint pain has tinnitus, headache and giddiness.', 'diagnosis': 'Salicylism.', 'viva_pearl': 'Seen at 3 to 5 g a day (TOM p952).'},
+    {'id': 'spot_m38_reye', 'title': 'Vomiting After Chickenpox', 'clue': 'A 7-year-old given a fever tablet during chickenpox becomes lethargic and delirious.', 'diagnosis': "Reye's syndrome from aspirin.", 'viva_pearl': 'Not below 12 years with influenza or chickenpox (TOM p952).'},
+    {'id': 'spot_m38_pin', 'title': 'Pinpoint Pupils', 'clue': 'A drowsy patient breathes slowly and the pupils are tiny.', 'diagnosis': 'Opioid overdose.', 'viva_pearl': 'Miosis is the sign to look for (TOM p955).'},
+    {'id': 'spot_m38_liver', 'title': 'Quiet Day, Then Jaundice', 'clue': 'A handful of fever tablets, vomiting, then liver failure after half a day.', 'diagnosis': 'Paracetamol poisoning.', 'viva_pearl': 'Centrilobular necrosis after 12 to 18 hours (TOM p954).'},
+])
+PAIRS.extend([
+    {'id': 'comp_m38_c12', 'title': 'COX-1 versus COX-2 (TOM p951)', 'table': [['COX-1', 'Always present, protects the stomach'], ['COX-2', 'Induced by inflammation']]},
+    {'id': 'comp_m38_ap', 'title': 'Aspirin versus Paracetamol (TOM p952, p954)', 'table': [['Aspirin', 'Anti-inflammatory; ulcer and bleeding'], ['Paracetamol', 'No anti-inflammatory action; liver']]},
+    {'id': 'comp_m38_ac', 'title': 'A Delta versus C Fibers (TOM p950)', 'table': [['A delta', 'Fast, acute'], ['C', 'Slow, chronic']]},
+])
+# ---- END TOM Chapter 38

@@ -14626,3 +14626,102 @@ LAYMAN_ANALOGIES.update({"om_m37_" + k: {"title": t, "analogy": a} for k, t, a i
 )})
 FLASHCARDS.update(_cards25(_chapters_of("om_antibiotics")))
 # ---- END TOM Chapter 37
+
+
+# ---- BEGIN TOM Chapter 38
+# ---------------------------------------------------------------- TOM Chapter 38 (analgesics)
+
+def _brain38(x, y, s=1.0, fill="#9d5c7a"):
+    return f'<g transform="translate({x} {y}) scale({s})">' + _path("M-46 10 Q-60 -14 -38 -28 Q-28 -50 0 -44 Q26 -54 40 -32 Q62 -20 50 6 Q48 26 22 24 L16 46 H4 L2 26 Q-34 36 -46 10 Z", "#fbcfe8", 2, fill) + _path("M-34 -8 q12 -12 22 0 t22 -4 t22 6 M-22 -28 q12 6 20 -4 t24 4 M-26 12 q14 6 26 -2 t28 0", "#fbcfe8", 1.5) + "</g>"
+
+
+def _stom38(x, y, s=1.0, fill="#be5a70", ulcer=False):
+    r = f'<g transform="translate({x} {y}) scale({s})">' + _path("M-18 -48 L-8 -48 L-6 -26 Q24 -46 38 -14 Q46 30 6 38 Q-18 42 -32 28 L-42 34 L-46 24 Q-24 10 -14 12 Q-26 -10 -18 -48 Z", "#fecdd3", 2, fill)
+    return r + (_oval(14, 14, 11, 7, "#450a0a", _YEL, 2) if ulcer else "") + "</g>"
+
+
+def _svg_m38_classification():
+    p = _open14(480, "FAMILY TREE OF ANALGESICS (TOM p950-951, p954)")
+    p.append(_box(360, 50, 180, 34, "ANALGESICS", "#e2e8f0", 13) + _line(450, 84, 450, 104) + _line(150, 104, 680, 104) + _line(150, 104, 150, 122) + _line(680, 104, 680, 122))
+    p.append(_box(50, 122, 200, 36, "OPIOID: central", "#fca5a5", 12) + _wrap(150, 184, [("Morphine, codeine, pethidine, fentanyl", _WHT), ("Severe pain", _YEL)], 26, 11, 16))
+    p.append(_brain38(150, 300, 1.3))
+    p.append(_box(560, 122, 240, 36, "NON-OPIOID: mainly peripheral", "#93c5fd", 12) + _line(680, 158, 680, 178) + _line(368, 178, 802, 178))
+    for i, (h, d, c) in enumerate((("NON-SELECTIVE", "Aspirin, ibuprofen, naproxen, diclofenac, mephenamic acid, piroxicam, ketorolac, indomethacin", "#fbbf24"), ("PREFERENTIAL COX-2", "Nimesulide, meloxicam, nabumetone", "#34d399"), ("SELECTIVE COX-2", "Celecoxib, rofecoxib, valdecoxib, etoricoxib", "#38bdf8"), ("LITTLE ANTI-INFLAMM.", "Paracetamol, metamizol, propiphenazone, nefopam", "#c4b5fd"))):
+        x = 298 + 145 * i
+        p.append(_line(x + 70, 178, x + 70, 198, c) + f'<rect x="{x}" y="198" width="139" height="150" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="1.5"/>' + _t(x + 70, 220, h, c, 9.5, weight="700") + _wrap(x + 70, 246, [d], 21, 10.5, 16))
+    p.append(_t(560, 384, "A delta fiber: fast, acute pain.   C fiber: slow, chronic pain", _WHT, 12) + _t(560, 410, "Treat the cause, simple drugs first, no polypharmacy", _GRN, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m38_nsaid_action():
+    p = _open14(470, "HOW NSAIDS ACT AND HARM (TOM p951)")
+    p.append(_box(340, 50, 220, 34, "ARACHIDONIC ACID", "#e2e8f0", 12) + _arr(410, 84, 240, 136) + _arr(490, 84, 660, 136))
+    p.append(_box(120, 140, 230, 36, "COX-1: always present", "#34d399", 12) + _box(550, 140, 230, 36, "COX-2: induced by cytokines", "#f87171", 12))
+    p.append(f'<rect x="90" y="192" width="720" height="26" rx="6" fill="#1d4ed8"/>' + _t(450, 210, "N S A I D   blocks here", "#ffffff", 13, weight="700") + _arr(235, 220, 235, 246) + _arr(665, 220, 665, 246))
+    p.append(_panel(60, 250, 350, 160, "PROTECTION LOST") + _stom38(130, 335, 0.9, ulcer=True) + _kid30(230, 335, 0.8) + _dots([(320, 318), (338, 326), (326, 340), (344, 346), (314, 350)], 7, "#fde68a") + _t(130, 396, "ulcer", _RED, 11) + _t(230, 396, "salt, water kept", _RED, 11) + _t(330, 396, "platelets: bleeding", _RED, 11))
+    p.append(_panel(490, 250, 350, 160, "RELIEF GAINED") + _kv37(665, 340, [("Pain", "caries, extraction", _GRN), ("Fever", "pyrogen blocked", _GRN), ("Swelling", "less prostaglandin", _GRN), ("Dysmenorrhea", "70 percent relief", _GRN)], 270, 26))
+    p.append(_t(450, 442, "Pregnancy: ductus closes early.   Asthma: PGD2, TXA2 and leukotrienes outweigh PGE2, PGI2", _YEL, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m38_aspirin():
+    lad = lambda x, y: "".join(f'<rect x="{x - 120 + 80 * i}" y="{y + 60 - h}" width="76" height="{h}" fill="{c}" opacity="0.85"/>' + _t(x - 82 + 80 * i, y + 52 - h, a, _WHT, 12, weight="700") for i, (h, a, c) in enumerate(((26, "60-100 mg", "#fbbf24"), (62, "0.3-0.6 g", "#34d399"), (108, "3-5 g a day", "#f87171")))) + "".join(_t(x - 82 + 80 * i, y + 78, b, _WHT, 11) for i, b in enumerate(("platelets", "toothache", "joints")))
+    kid = lambda x, y: _person(x, y + 6, 0.9, "#c9a58c") + _dots([(x - 8, y - 8), (x + 6, y - 14), (x + 2, y + 2), (x - 4, y - 40), (x + 4, y - 34)], 3, "#ef4444") + _path(f"M{x - 52} {y - 56} L{x + 52} {y + 60}", "#ef4444", 6)
+    return _m12("ASPIRIN: DOSE DECIDES THE EFFECT (TOM p952-953)", [("THREE DOSES", lad, []), ("REYE'S SYNDROME", kid, [("Below 12 with chickenpox or influenza", _RED)]), ("STOMACH", lambda x, y: _stom38(x, y, 1.4, ulcer=True), [("Less mucus; misoprostol heals", _YEL)])],
+        [("Irreversible COX acetylation", _WHT), ("Tinnitus: salicylism", _YEL), ("Stop 1 week before extraction", _RED), ("G6PD: hemolysis", _RED)], [("Poisoning: lavage, charcoal, bicarbonate diuresis, glucose, vitamin K", _GRN)], cap=34, art=160)
+
+
+def _svg_m38_other_nsaids():
+    p = _open14(440, "HALF-LIFE AND DOSE OF COMMON NSAIDS (TOM p953-954, p956)")
+    rows = (("Ibuprofen", 2, "2 h", "400 mg x 3", "#fbbf24"), ("Diclofenac", 2, "2 h", "100-150 mg a day, divided", "#fbbf24"), ("Mephenamic acid", 4, "2-4 h", "500 mg x 3", "#fb923c"), ("Nimesulide", 5, "2-5 h", "100 mg x 2", "#34d399"), ("Ketorolac", 7, "5-7 h", "10-20 mg 6 hourly", "#38bdf8"), ("Naproxen", 15, "12-15 h", "250 mg x 2", "#a78bfa"), ("Piroxicam", 48, "2 days", "20 mg x 1", "#f472b6"))
+    for i, (n, h, a, d, c) in enumerate(rows):
+        y = 66 + 40 * i
+        w = 60 + h * 7.4
+        p.append(_t(160, y + 18, n, _WHT, 13, "end", "700") + f'<rect x="176" y="{y}" width="{w:.0f}" height="26" rx="5" fill="{c}" opacity="0.85"/>' + _t(186, y + 18, a, "#0b1329", 12, "start", "700") + _t(870, y + 18, d, c, 12, "end"))
+    p.append(_t(450, 372, "Ketorolac: at most 5 days.   Nimesulide: liver.   Mephenamic acid: blood, seizures.   All: ulcer, pregnancy", _RED, 12) + _t(450, 400, "Combinations: paracetamol with ibuprofen, nimesulide or aceclofenac; serratiopeptidase for edema", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m38_paracetamol():
+    gum = lambda x, y: _gum21(x, y, 0) + _glow(x, y + 6, 70, 26) + _dots([(x - 40, y + 4), (x - 10, y + 12), (x + 20, y + 2), (x + 46, y + 10)], 6, _YEL)
+    liv = lambda x, y: _liver35(x, y, 1.1) + _oval(x - 18, y, 16, 11, "#1c1917", _YEL, 2) + _oval(x + 22, y - 6, 11, 8, "#1c1917", _YEL, 2)
+    return _m12("PARACETAMOL (TOM p954)", [("WORKS HERE", lambda x, y: _brain38(x, y, 1.3), [("No peroxide in the brain", _GRN)]), ("FAILS HERE", gum, [("Peroxide in inflamed tissue", _RED)]), ("OVERDOSE", liv, [("Centrilobular necrosis, 12 to 18 h", _RED)])],
+        [("Adult 0.5 to 1 g", _GRN), ("Child 10 to 15 mg/kg", _GRN), ("At most 5 doses a day", _YEL), ("No effect on clotting", _WHT)], [("Not anti-inflammatory.   Use when aspirin is contraindicated", _WHT)], cap=30, art=140)
+
+
+def _svg_m38_opioids():
+    def body(x, y):
+        it = [(4, -86, "pinpoint pupils", _YEL, 1), (-4, -78, "vomiting center", _YEL, -1), (8, -34, "slow breathing", _RED, 1), (-10, -12, "bile duct spasm", _YEL, -1), (6, 6, "constipation", _YEL, 1), (-4, 26, "urine retained", _YEL, -1)]
+        return _person(x, y, 1.7) + _dots([(x - 5, y - 84), (x + 5, y - 84)], 1.8, "#f8fafc") + _lb30(x, y, it, 52, 11)
+    ax = lambda x, y: _kv37(x, y, [("Head injury", "pressure rises", _RED), ("Asthma", "histamine", _RED), ("Weak lungs", "sudden death", _RED), ("Shock", "pressure falls", _RED), ("Infant, elderly", "breathing", _RED), ("Labor", "newborn apnea", _RED)], 250, 30, 12)
+    us = lambda x, y: _kv37(x, y, [("Severe pain", "morphine", _GRN), ("Dry cough", "codeine", _GRN), ("Diarrhea", "codeine", _GRN), ("LV failure", "less preload", _GRN), ("Anesthesia", "fentanyl", _GRN), ("Dentistry", "NSAID failed", _GRN)], 250, 30, 12)
+    p = _open14(420, "OPIOID ANALGESICS (TOM p954-955)")
+    _cases(p, 50, 290, [("EFFECTS", body, []), ("AVOID IN", ax, []), ("USES", us, [])], False, 230)
+    p.append(_t(450, 368, "Opium: resin of the poppy capsule.   Phenanthrene and benzoisoquinoline alkaloids", _WHT, 12) + _t(450, 394, "In pain: euphoria.   Without pain: dysphoria", _YEL, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m38_prescribing():
+    p = _open14(440, "WHO LADDER AND POSTOPERATIVE RULES (TOM p955-956)")
+    for i, (h, a, d, c) in enumerate(((70, "MILD", "NSAID or paracetamol", "#34d399"), (140, "MODERATE", "Weak opioid + non-opioid: codeine, oxycodone, hydrocodone", "#fbbf24"), (210, "SEVERE", "Morphine, methadone, fentanyl patch", "#f87171"))):
+        x = 40 + 176 * i
+        p.append(f'<rect x="{x}" y="{330 - h}" width="172" height="{h}" fill="{_PANEL}" stroke="{c}" stroke-width="2"/>' + _t(x + 86, 354 - h, f"{i + 1}. {a}", c, 13, weight="700") + _wrap(x + 86, 374 - h, [d], 25, 10.5, 14))
+    p.append(_arr(60, 220, 330, 80, "#e2e8f0") + _t(150, 116, "pain persists: climb", _WHT, 12))
+    p.append(_panel(590, 60, 286, 270, "RULES"))
+    p.append(_kv37(733, 214, [("Route", "oral first, no IM", _GRN), ("Constant pain", "by the clock", _GRN), ("Intermittent", "as needed", _GRN), ("Combination", "one at a time", _WHT), ("After surgery", "IV morphine", _YEL), ("Ketorolac", "5 days", _RED), ("Meperidine", "48 h, 600 mg a day", _RED), ("Any opioid", "bowel regimen", _WHT)], 256, 28, 12))
+    p.append(_t(450, 370, "No long-acting oral opioid in the first 12 to 24 hours after surgery", _YEL, 12) + _t(450, 398, "Fentanyl patch: continuous severe pain only, not postoperative pain", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+REGISTRY.update({"om_m38_" + k: v for k, v in {"classification": _svg_m38_classification, "nsaid_action": _svg_m38_nsaid_action, "aspirin": _svg_m38_aspirin, "other_nsaids": _svg_m38_other_nsaids, "paracetamol": _svg_m38_paracetamol, "opioids": _svg_m38_opioids, "prescribing": _svg_m38_prescribing}.items()})
+LAYMAN_ANALOGIES.update({"om_m38_" + k: {"title": t, "analogy": a} for k, t, a in (
+    ('classification', 'Alarm, Wire and Control Room', 'NSAIDs quiet the alarm at the site; opioids turn down the speaker in the control room.'),
+    ('nsaid_action', 'Two Taps From One Tank', 'One tap waters the garden of the stomach, the other floods the inflamed house. Most drugs shut both.'),
+    ('aspirin', 'One Drug, Three Volumes', 'A whisper for platelets, a normal voice for pain, a shout for joints. The shout hurts the ears.'),
+    ('other_nsaids', 'Candles of Different Length', 'Short candles need lighting three times a day; the long piroxicam candle burns for two days.'),
+    ('paracetamol', 'Phone Jammed Near the Fire', 'Peroxide at the fire jams the signal, so the drug works only in the quiet brain.'),
+    ('opioids', 'Turning Down the Radio', 'The news is the same, but it no longer troubles you. Turn too far and the breathing goes silent too.'),
+    ('prescribing', 'Three-Step Ladder', 'Do not jump to the top when the first step reaches the shelf.'),
+)})
+FLASHCARDS.update(_cards25(_chapters_of("om_analgesics")))
+# ---- END TOM Chapter 38
