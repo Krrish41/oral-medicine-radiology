@@ -230,6 +230,7 @@ Most effective method: **"short term administrations of a narrow spectrum antibi
         _lq([("L", "Discuss the principles for choosing the appropriate antibiotic."), ("S", "(a) Microbiology of odontogenic infection; (b) Indications for culture and sensitivity; (c) Advantages of bactericidal drugs; (d) Empirical therapy."), ("B", "(1) MIC; (2) Fusobacterium with Streptococcus milleri; (3) Why narrow spectrum; (4) Drug with no activity against Streptococcus; (5) When is a newer antibiotic justified.")]),
         _sec("Identify the Organism", """### Laboratory or Empirical *(TOM p940)*
 The organism is identified by isolation from pus, blood or tissue, or empirically from knowledge of the infection. Therapy is **initial** or **definitive** accordingly. Initial empirical therapy is allowed if:
+
 1. The site and features of the infection are well defined.
 2. The circumstances leading to it are well known.
 3. The organisms that commonly cause it are known.
@@ -314,6 +315,7 @@ Only when they offer a clear advantage: active where no other drug works (as **m
 
 ### Combination *(TOM p942)*
 Avoid as a routine: it depresses normal flora and favors resistant bacteria. **Indications:**
+
 1. Life-threatening infection of unknown cause.
 2. To increase the bactericidal effect on a specific organism.
 3. To prevent rapid emergence of resistant bacteria.
