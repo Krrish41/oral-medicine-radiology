@@ -1639,3 +1639,28 @@ PAIRS.extend([
     {"id": "comp_m30_bt", "title": "B Cell versus T Cell Defect (TOM p804-805)", "table": [["B cell", "Bacteria", "Gammaglobulin"], ["T cell", "Virus and fungus", "Candidiasis, herpes"]]},
     {"id": "comp_m30_faint", "title": "Syncope versus Shock (TOM p806-807)", "table": [["Syncope", "Transient", "Legs up"], ["Shock", "Persists", "Fluid, steroid, adrenaline"]]},
 ])
+
+
+# ---- TOM Chapter 32 (acquired immunodeficiency syndrome)
+PRESETS.update({
+    "om_m32_hiv_cdc_classification": {"title": "CDC 1993 Categories (TOM p844-845)", "types": [{"name": "Category A", "badge": "No symptoms", "hemodynamics": "Asymptomatic | PGL | Acute infection", "summary": "The mildest letter."}, {"name": "Category B", "badge": "Symptoms, not AIDS", "hemodynamics": "Thrush | Hairy leukoplakia | Zoster | ITP", "summary": "Takes precedence over A."}, {"name": "Category C", "badge": "AIDS indicator", "hemodynamics": "Esophageal candidiasis | Kaposi | Pneumocystis", "summary": "Defines AIDS."}]},
+    "om_m32_hiv_who_staging": {"title": "WHO Clinical Stages (TOM p845)", "types": [{"name": "Stage 1", "badge": "No symptoms", "hemodynamics": "Asymptomatic | PGL", "summary": "Nodes only."}, {"name": "Stage 2", "badge": "Weight loss under 10 percent", "hemodynamics": "Zoster | Angular cheilitis | Oral ulcers", "summary": "Minor signs."}, {"name": "Stage 3", "badge": "Weight loss over 10 percent", "hemodynamics": "Thrush | Hairy leukoplakia | Necrotizing gingivitis", "summary": "The stage a dentist can recognize."}, {"name": "Stage 4", "badge": "AIDS", "hemodynamics": "Wasting | Pneumocystis | Kaposi", "summary": "Severe disease."}]},
+    "om_m32_hiv_candidiasis": {"title": "Candidiasis in HIV (TOM p848)", "types": [{"name": "Pseudomembranous", "badge": "Wipes off", "hemodynamics": "Creamy white plaque", "summary": "Red mucosa below."}, {"name": "Erythematous", "badge": "Easily missed", "hemodynamics": "Flat red patch", "summary": "Palate and dorsum of tongue."}, {"name": "Hyperplastic", "badge": "Does not scrape", "hemodynamics": "Firm white plaque", "summary": "Looks like leukoplakia."}, {"name": "Angular cheilitis", "badge": "Corner of the mouth", "hemodynamics": "Redness | Fissure", "summary": "One or both sides."}]},
+    "om_m32_kaposi_sarcoma": {"title": "Types of Kaposi's Sarcoma (TOM p850-851)", "types": [{"name": "Classic", "badge": "Older men", "hemodynamics": "Lower limb | Slow", "summary": "Blue-black macule."}, {"name": "African", "badge": "Endemic", "hemodynamics": "Children or adults", "summary": "Cutaneous, nodular, florid, lymphadenopathic."}, {"name": "With AIDS", "badge": "Male 20:1", "hemodynamics": "Skin | Palate | Viscera", "summary": "May be the first sign."}, {"name": "Iatrogenic", "badge": "Transplant", "hemodynamics": "Loss of cellular immunity", "summary": "Follows immunosuppression."}]},
+    "om_m32_hiv_management": {"title": "Antiretroviral Classes (TOM p854)", "types": [{"name": "NRTI", "badge": "Zidovudine", "hemodynamics": "Competes with nucleoside", "summary": "Faulty proviral DNA."}, {"name": "NNRTI", "badge": "Nevirapine", "hemodynamics": "Non-competitive block", "summary": "Same enzyme, another way."}, {"name": "Protease inhibitor", "badge": "Indinavir", "hemodynamics": "Non-infective virus", "summary": "Immune system can clear it."}, {"name": "Fusion inhibitor", "badge": "Enfuvirtide", "hemodynamics": "Fourth class of Table 32.3", "summary": "The newest class in the book."}]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m32_band", "title": "Red Band in a Clean Mouth", "clue": "Bright red line along the gingival margin with almost no plaque.", "diagnosis": "Linear gingival erythema.", "viva_pearl": "Also called HIV-related gingivitis (TOM p848-849)."},
+    {"id": "spot_m32_hairy", "title": "White Folds on the Tongue Border", "clue": "Corrugated white lesion on both lateral borders that does not rub off.", "diagnosis": "Hairy leukoplakia.", "viva_pearl": "Epstein-Barr virus; arrange an HIV evaluation (TOM p849-850)."},
+    {"id": "spot_m32_purple", "title": "Purple Patch on the Palate", "clue": "Young man with a flat purple palatal lesion and a similar one on the tip of the nose.", "diagnosis": "Kaposi's sarcoma.", "viva_pearl": "Human herpes virus 8 (TOM p850-851)."},
+    {"id": "spot_m32_missing", "title": "Bone Exposed Without a Pocket", "clue": "Severe pain, bone and gingiva lost together in days.", "diagnosis": "Necrotizing ulcerative periodontitis.", "viva_pearl": "No pocket forms (TOM p849)."},
+    {"id": "spot_m32_blot", "title": "Three Bands on a Strip", "clue": "env, pol and gag bands on a nitrocellulose strip.", "diagnosis": "Positive Western blot.", "viva_pearl": "Confirms a positive ELISA (TOM p853)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m32_tests", "title": "ELISA versus Western Blot (TOM p852-853)", "table": [["ELISA", "Sensitive", "Screening"], ["Western blot", "Specific", "Confirmation"]]},
+    {"id": "comp_m32_white", "title": "Thrush versus Hairy Leukoplakia (TOM p848-850)", "table": [["Thrush", "Candida", "Rubs off"], ["Hairy leukoplakia", "Epstein-Barr virus", "Does not rub off"]]},
+    {"id": "comp_m32_cand", "title": "Mouth versus Esophagus (TOM p844-845)", "table": [["Oral candidiasis", "CDC category B"], ["Esophageal candidiasis", "CDC category C"]]},
+    {"id": "comp_m32_time", "title": "Two Limits after a Prick (TOM p855)", "table": [["2 hours", "Start PEP"], ["72 hours", "Too late for PEP"]]},
+])

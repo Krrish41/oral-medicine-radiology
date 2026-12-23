@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32.
 """
 
 CHAPTERS = [
@@ -924,6 +924,27 @@ CHAPTERS = [
 | **Immune deficiency** | B: bacteria. T: virus, fungus | IgA-depleted blood (TOM p804-805) |
 | **Anaphylaxis** | Epinephrine 1:1000 IM | Aminophylline 250 mg over 10 minutes (TOM p805-806) |
 | **Syncope; shock** | Fast then slow pulse; thready pulse | Legs up; Ringer's lactate (TOM p806-807) |"""
+            },
+            {
+                "title": "38. Oral Medicine Chapter 32: AIDS",
+                "content": """| Item | Value | Note |
+| :--- | :--- | :--- |
+| **AIDS** | First cases June 1981; sexual route 90 percent | Perinatal 13 percent; saliva rare (TOM p842-843) |
+| **HIV** | Retrovirus, 90 to 120 nm | RNA; reverse transcriptase, integrase, protease (TOM p843) |
+| **Mechanism** | gp120 to CD4 with CCR-5 | Below 200 CD4: AIDS; window 1 to 3 months (TOM p844) |
+| **CDC 1993** | A, B, C by 1, 2, 3 | Cut-offs 500 and 200 per microliter (TOM p844) |
+| **WHO staging** | Four clinical stages, no CD4 | Thrush and hairy leukoplakia: stage 3 (TOM p845) |
+| **ARC** | Two symptoms, two tests, 3 months | Weight loss 15 lb or 10 percent (TOM p846) |
+| **EC group 1** | Candidiasis, hairy leukoplakia, Kaposi's, lymphoma, periodontal | Strongly associated (TOM p847) |
+| **Candidiasis** | Four patterns | Clotrimazole 10 mg troche 5 times daily (TOM p847-848) |
+| **Periodontal disease** | Red band; crater; no pocket | Metronidazole 250 mg four times daily (TOM p848-849) |
+| **Herpes** | Wider simplex, longer zoster | Acyclovir; foscarnet (TOM p849) |
+| **Hairy leukoplakia** | Epstein-Barr virus, lateral tongue | Does not rub off (TOM p849-850) |
+| **Kaposi's sarcoma** | HHV-8; hard palate | Vinblastine 0.1 to 0.2 mg/mL; 800 cGy (TOM p850-851) |
+| **Uncommon lesions** | HPV, CMV, aphthae, DILS, ITP | Thalidomide short term (TOM p851-852) |
+| **Tests** | ELISA screens, Western blot confirms | env, pol, gag bands (TOM p852-853) |
+| **HAART** | Two NRTI with PI or NNRTI | CD4 and load every 3 to 4 months (TOM p854) |
+| **Needle prick** | Soap and water; PEP in 2 hours | Not after 72 hours; 4 weeks (TOM p855) |"""
             }
         ]
     }

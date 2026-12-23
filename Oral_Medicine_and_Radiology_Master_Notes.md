@@ -498,55 +498,71 @@
 493. [Skeletal Fluorosis (Fluoride Toxicity)](#om_m31_skeletal_fluorosis) - *Oral Medicine: Systemic Diseases*
 494. [Generalized Cortical Hyperostosis (Van Buchem Disease)](#om_m31_generalized_cortical_hyperostosis) - *Oral Medicine: Systemic Diseases*
 495. [Massive Osteolysis (Gorham Syndrome)](#om_m31_massive_osteolysis) - *Oral Medicine: Systemic Diseases*
-496. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-497. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-498. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-499. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-500. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-501. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-502. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-503. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-504. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-505. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-506. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-507. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-508. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-509. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-510. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-511. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-512. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-513. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-514. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-515. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-516. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-517. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-518. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-519. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-520. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-521. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-522. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-523. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-524. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-525. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-526. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-527. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-528. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-529. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-530. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-531. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-532. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-533. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-534. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-535. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-536. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-537. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-538. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-539. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-540. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-541. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-542. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-543. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-544. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+496. [AIDS: Definition, Epidemiology and Transmission](#om_m32_aids_introduction) - *Oral Medicine: Systemic Diseases*
+497. [The Human Immunodeficiency Virus](#om_m32_hiv_virus) - *Oral Medicine: Systemic Diseases*
+498. [Mechanism of Action of HIV and the Window Period](#om_m32_hiv_pathogenesis) - *Oral Medicine: Systemic Diseases*
+499. [1993 Revised CDC Classification of HIV Infection](#om_m32_hiv_cdc_classification) - *Oral Medicine: Systemic Diseases*
+500. [WHO Clinical Staging and Other Classifications of HIV](#om_m32_hiv_who_staging) - *Oral Medicine: Systemic Diseases*
+501. [AIDS-Related Complex and Clinical Features of AIDS](#om_m32_arc_clinical_features) - *Oral Medicine: Systemic Diseases*
+502. [Oral Manifestations of HIV: Overview and EC-Clearinghouse Classification](#om_m32_hiv_oral_overview) - *Oral Medicine: Systemic Diseases*
+503. [Candidiasis in HIV Infection](#om_m32_hiv_candidiasis) - *Oral Medicine: Systemic Diseases*
+504. [Atypical Periodontal Disease in HIV](#om_m32_hiv_periodontal) - *Oral Medicine: Systemic Diseases*
+505. [Herpes Simplex and Herpes Zoster in HIV](#om_m32_hiv_herpes) - *Oral Medicine: Systemic Diseases*
+506. [Hairy Leukoplakia](#om_m32_hairy_leukoplakia) - *Oral Medicine: Systemic Diseases*
+507. [Kaposi's Sarcoma](#om_m32_kaposi_sarcoma) - *Oral Medicine: Systemic Diseases*
+508. [Uncommon Oral Manifestations of AIDS](#om_m32_hiv_uncommon_oral) - *Oral Medicine: Systemic Diseases*
+509. [Diagnostic Tests for AIDS](#om_m32_hiv_diagnostic_tests) - *Oral Medicine: Systemic Diseases*
+510. [Management of AIDS and HAART](#om_m32_hiv_management) - *Oral Medicine: Systemic Diseases*
+511. [Preventing HIV in the Dental Clinic and Post-Exposure Prophylaxis](#om_m32_hiv_dental_safety) - *Oral Medicine: Systemic Diseases*
+512. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+513. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+514. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+515. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+516. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+517. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+518. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+519. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+520. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+521. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+522. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+523. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+524. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+525. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+526. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+527. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+528. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+529. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+530. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+531. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+532. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+533. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+534. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+535. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+536. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+537. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+538. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+539. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+540. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+541. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+542. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+543. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+544. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+545. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+546. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+547. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+548. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+549. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+550. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+551. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+552. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+553. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+554. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+555. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+556. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+557. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+558. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+559. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+560. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -68856,6 +68872,1842 @@ A **proliferative vascular and connective tissue response** of unknown mechanism
 
 ---
 
+<a id='om_m32_aids_introduction'></a>
+## AIDS: Definition, Epidemiology and Transmission
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Acquired, Immune, Deficiency, Syndrome; caused by HIV; incurable viral STD (TOM p842).
+- First detected June 1981: five young homosexual men with Pneumocystis carinii lung infection (TOM p842).
+- Sexual transmission in 90 percent of cases (TOM p843).
+- Perinatal transmission in 13 percent of children of seropositive mothers (TOM p843).
+- Saliva: virus present, transmission rare (TOM p843).
+
+> [!TIP]
+> **Clinical Pearl:** The patient infects the dentist more easily than the dentist infects the patient: the needle is the danger, not the saliva (TOM p843).
+
+> [!NOTE]
+> **Layman's Intuition — Thief Who Needs an Open Door:**
+> The thief does not come through walls. He needs an open door: blood, sex, birth or a needle. Saliva is a door that is almost always locked.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Define AIDS. Describe its epidemiology, risk groups and modes of transmission.
+* **Short Notes (5 Marks each):** (a) WHO definition of AIDS; (b) Modes of transmission of HIV; (c) Risk groups.
+* **Brief Answers (2 Marks each):** (1) Expand AIDS; (2) Perinatal transmission; (3) HIV in saliva.
+
+### Say It Word for Word
+* **WHO definition, part 1:** "One or more opportunistic infections listed in clinical features that are at least moderately indicative of underlying cellular immune deficiency" *(TOM p842)*
+* **WHO definition, part 2:** "Absence of all known underlying causes of cellular immune deficiency (other than HIV infection) and absence of all other causes of reduced resistance reported to be associated with at least one of those opportunistic diseases" *(TOM p843)*
+* **WHO definition, part 3:** "AIDS is defined as a disease indicative of a defect in cell mediated immunity occurring in a person with no known cause for immunodeficiency other than the presence of HIV." *(TOM p843)*
+
+
+#### 2. The Name and First Cases
+
+### What AIDS Stands For *(TOM p842)*
+
+| Letter | Meaning |
+| :--- | :--- |
+| **A** | Acquired: contagious, not inherited |
+| **I** | Immune: power to resist disease |
+| **D** | Deficiency |
+| **S** | Syndrome: a number of signs and complaints that point to one disease |
+
+* **June 1981:** five young homosexual men with a rare lung infection by *Pneumocystis carinii*.
+* **India:** first described in Chennai, where 6 of 125 screened women of a high-risk group of prostitutes were HIV positive.
+* Appears endemic in central and equatorial Africa; may be an old, unrecognized disease there.
+* Oral and perioral lesions are common, are often the presenting feature, and may go with deterioration of health and a poor prognosis.
+
+
+#### 3. Epidemiology
+
+### Who and Where *(TOM p843)*
+* More common in Africa and Western countries, particularly the United States. Largest groups: homosexuals, intravenous drug users, and heterosexuals in contact with AIDS patients; also transfusion patients.
+* **92 percent male, 6.5 percent female, 1 percent children. Age 25 to 49 years.**
+* **67 percent** of all people living with HIV are in Sub-Saharan Africa.
+* **India:** first reported case January 1986. Uneven spread: worse in the south (Andhra Pradesh, Maharashtra, Tamil Nadu, Karnataka) and far northeast (Manipur, Nagaland).
+
+These figures are the book's own and are dated.
+
+
+#### 4. Transmission
+
+### Routes *(TOM p843)*
+
+| Route | Detail |
+| :--- | :--- |
+| **Sexual** | **90 percent.** Depends on number of partners, receptive anal intercourse and other STDs. Prostitution is a major heterosexual factor; homosexuals have more risk of transmitting |
+| **Blood products** | Shared needles of drug users, transfusion, clotting concentrate, organ transplant |
+| **Perinatal** | **13 percent** of children of seropositive mothers |
+| **Nosocomial** | Reused, contaminated, shared needles |
+| **Professional** | Patient to healthcare worker is likelier than the reverse |
+| **Saliva** | Virus is present, but saliva reduces its ability to infect: rare |
+
+
+#### 5. Six Risk Groups
+
+### Groups at Risk *(TOM p844)*
+1. Homosexuals or bisexuals: **71.4 percent**
+2. Intravenous drug users: **18.4 percent**
+3. Hemophilia
+4. Recipients of multiple transfusions
+5. Infants of parents in the first three groups
+6. Heterosexual contacts of a high-risk group
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Acquired means caught, not inherited** *(TOM p842)*.
+* **Six risk groups, six routes** *(TOM p843-844)*.
+
+**Must-draw:** A central virus with six arrows: sexual, blood, mother to child, shared needle, healthcare worker and saliva (dotted, rare). View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Saliva versus Blood (TOM p843)
+
+| Feature | Saliva | Blood |
+| --- | --- | --- |
+| Virus | Present | Present |
+| Risk | Rare: saliva reduces infectivity | High: needles, transfusion |
+
+
+##### Two Largest Risk Groups (TOM p844)
+
+| Group | Share |
+| --- | --- |
+| Homosexuals or bisexuals | 71.4 percent |
+| Intravenous drug users | 18.4 percent |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A central virus with six arrows: sexual, blood, mother to child, shared needle, healthcare worker and saliva (dotted, rare).
+
+
+### High-Yield Viva Voce Pearls
+- Expand AIDS. (Answer: Acquired immunodeficiency syndrome [TOM p842].)
+- What does acquired mean here? (Answer: Contagious, not inherited [TOM p842].)
+- When were the first cases detected? (Answer: June 1981 [TOM p842].)
+- Which organism infected the first patients? (Answer: Pneumocystis carinii [TOM p842].)
+- Where was it first described in India? (Answer: Chennai [TOM p842].)
+- First reported case in India? (Answer: January 1986 [TOM p843].)
+- Commonest route? (Answer: Sexual, 90 percent [TOM p843].)
+- Perinatal transmission rate? (Answer: 13 percent [TOM p843].)
+- Why is spread by saliva rare? (Answer: Saliva reduces the ability of HIV to infect its target cells [TOM p843].)
+- Commonest age group? (Answer: 25 to 49 years [TOM p843].)
+- Largest risk group? (Answer: Homosexuals or bisexuals, 71.4 percent [TOM p844].)
+- Which immunity is defective in the definition? (Answer: Cell-mediated immunity [TOM p843].)
+- Share of victims who are male? (Answer: About 92 percent [TOM p843].)
+
+
+---
+
+<a id='om_m32_hiv_virus'></a>
+## The Human Immunodeficiency Virus
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Lymphotropic retrovirus; primary target is the T4 cell (TOM p843).
+- Spherical, enveloped, 90 to 120 nm (TOM p843).
+- Icosahedral shell, cone-shaped core (TOM p843).
+- Two identical single-stranded RNA copies; reverse transcriptase, integrase, protease (TOM p843).
+- Very sensitive to heat: boiling and autoclaving inactivate it (TOM p843).
+
+> [!TIP]
+> **Clinical Pearl:** The virus is feared but fragile: heat, 2 percent glutaraldehyde and bleach all inactivate it (TOM p843, p854).
+
+> [!NOTE]
+> **Layman's Intuition — Letter Written Backward:**
+> Cells copy DNA into RNA. This letter is RNA and brings its own clerk to copy it back into DNA and file it in your cabinet.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the structure and nomenclature of HIV.
+* **Short Notes (5 Marks each):** (a) Structure of HIV; (b) History of the name HIV.
+* **Brief Answers (2 Marks each):** (1) Provirus; (2) HTLV-III; (3) Enzymes of HIV.
+
+
+#### 2. History of the Name
+
+### From HTLV to HIV *(TOM p843)*
+* Loss of **T4 helper cells**, in number and quality, led to a search for a virus with a tropism for them.
+* **HTLV-I:** a type C retrovirus of adult T-cell leukemia/lymphoma. It causes lymph **proliferation**; AIDS is a disease of lympho**depletion**.
+* **HTLV-III:** the type D retrovirus of the same family that explained AIDS.
+* **LAV:** lymphadenopathy associated virus, isolated in Europe.
+* Both are **cytopathic human T-lymphotropic viruses**, selective for the helper/inducer T cell (reactive with monoclonal antibody T4 or Leu3).
+* **HIV:** the single name adopted to end the confusion. Family: retroviruses.
+
+
+#### 3. Structure
+
+### From Outside to Inside *(TOM p843)*
+
+| Part | Detail |
+| :--- | :--- |
+| **Size and shape** | Spherical, enveloped, **90 to 120 nm**, much smaller than bacteria |
+| **Nucleocapsid** | Outer **icosahedral shell**, inner **cone-shaped core** with ribonucleoproteins |
+| **Genome** | Diploid: two identical single-stranded, positive sense **RNA** copies |
+| **Enzymes in the core** | **Reverse transcriptase, integrase, protease**: replication and maturation |
+
+
+#### 4. Replication and Resistance
+
+### RNA to Provirus *(TOM p843)*
+Viral RNA, then **single-stranded DNA**, then **double-stranded DNA (provirus)**, which is integrated into the host chromosome.
+
+### Weakness *(TOM p843)*
+Extremely sensitive to **heat**: boiling and autoclaving are very effective.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Retro means backward: RNA makes DNA** *(TOM p843)*.
+
+**Must-draw:** Section of the virus: envelope with gp120 knobs, icosahedral shell, cone-shaped core with two RNA strands and enzymes. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### HTLV-I versus HIV (TOM p843)
+
+| Feature | HTLV-I | HIV (HTLV-III, LAV) |
+| --- | --- | --- |
+| Effect on T cells | Proliferation | Depletion |
+| Disease | Adult T-cell leukemia/lymphoma | AIDS |
+| Type of retrovirus | C | D (as printed) |
+
+
+##### Three Enzymes (TOM p843, p854)
+
+| Enzyme | Work |
+| --- | --- |
+| Reverse transcriptase | RNA to DNA; target of zidovudine |
+| Integrase | Inserts provirus (extra: the work is not spelled out) |
+| Protease | Maturation; target of indinavir |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Section of the virus: envelope with gp120 knobs, icosahedral shell, cone-shaped core with two RNA strands and enzymes.
+
+
+### High-Yield Viva Voce Pearls
+- Family of HIV? (Answer: Retroviruses [TOM p843].)
+- Size of HIV? (Answer: 90 to 120 nm [TOM p843].)
+- Primary target cell? (Answer: T4 (CD4) cell [TOM p843].)
+- Shape of the core? (Answer: Cone-shaped [TOM p843].)
+- Shape of the outer shell? (Answer: Icosahedral [TOM p843].)
+- Genome of HIV? (Answer: Two identical single-stranded positive sense RNA copies [TOM p843].)
+- Three enzymes? (Answer: Reverse transcriptase, integrase and protease [TOM p843].)
+- What is a provirus? (Answer: Double-stranded viral DNA integrated into the host chromosome [TOM p843].)
+- What does LAV mean? (Answer: Lymphadenopathy associated virus [TOM p843].)
+- What does HTLV-I cause? (Answer: Adult T-cell leukemia/lymphoma [TOM p843].)
+- How is the virus best inactivated? (Answer: By heat: boiling or autoclaving [TOM p843].)
+- Why was the name HIV chosen? (Answer: To avoid different names for one virus [TOM p843].)
+
+
+---
+
+<a id='om_m32_hiv_pathogenesis'></a>
+## Mechanism of Action of HIV and the Window Period
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Virus evokes antigenic stimulation; CD4 cells rise first, giving more targets (TOM p844).
+- gp120 binds CD4 with the help of CCR-5 (TOM p844).
+- Dormant in the cell: incubation period (TOM p844).
+- CD4 below 200/mm3: immune collapse, AIDS (TOM p844).
+- Window period 1 to 3 months: infectious but test negative (TOM p844).
+
+> [!TIP]
+> **Clinical Pearl:** A negative test in the window period does not make the patient safe. Treat every patient as infectious (TOM p844).
+
+> [!NOTE]
+> **Layman's Intuition — Burglar Who Attacks the Police:**
+> He rings the alarm, more police arrive, and each new policeman is his next victim. When fewer than 200 are left, every other thief walks in.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the mechanism of action of HIV and how AIDS develops.
+* **Short Notes (5 Marks each):** (a) Window period; (b) Role of CD4 cells in AIDS.
+* **Brief Answers (2 Marks each):** (1) gp120; (2) CCR-5; (3) CD4 count that defines AIDS.
+
+### Say It Word for Word
+* **Window period:** "It is time interval between entry of virus into the body and the blood test becoming positive." *(TOM p844)*
+
+
+#### 2. Normal Defense
+
+### How a Virus Is Usually Cleared *(TOM p844)*
+Virus is identified by a **macrophage**, which activates **T lymphocytes**. These become **T4 helper** and **T8 suppressor** cells. T4 cells secrete **lymphokines**; lymphocytes become **plasma cells**; specific **antibodies** destroy the virus.
+
+
+#### 3. Mechanism in AIDS
+
+### Step by Step *(TOM p844)*
+1. **Antigenic stimulation** in blood activates CD4 T helper lymphocytes and macrophages.
+2. They secrete growth factors, **tumor necrosis factor and interleukin-6**. CD4 cells increase, so more cells are open to HIV.
+3. **Adherence:** viral **gp120** surface glycoprotein binds the CD4 receptor, helped by the transmembrane protein **CCR-5** (chemokine receptor-5).
+4. **Replication** in the CD4 cell, which is itself proliferating.
+5. **Incubation period:** viral genes in the cell's DNA stay dormant for an indefinite time.
+6. **Fate of CD4:** at first CD4 cells reduce the virus by cellular and humoral attack. Continued replication **destroys the lymph nodes**; unchecked replication lowers the CD4 count.
+7. **Below 200/mm3** the immune system collapses and infections appear: **AIDS**.
+
+
+#### 4. Window Period
+
+### Infectious but Negative *(TOM p844)*
+About **1 to 3 months**. The person can infect others.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **HIV uses the alarm it sets off: more CD4 cells, more homes** *(TOM p844)*.
+
+**Must-draw:** A CD4 cell with the virus docking by gp120 on CD4 and CCR-5, and a falling CD4 curve crossing the 200 line. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Window Period versus Incubation Period (TOM p844)
+
+| Feature | Window period | Incubation period |
+| --- | --- | --- |
+| Meaning | Entry of virus to positive blood test | Dormant viral genes without effects |
+| Length | 1 to 3 months | Indefinite |
+| Infectious | Yes | Not stated here |
+
+
+##### Normal Defense versus AIDS (TOM p844)
+
+| Step | Normal | AIDS |
+| --- | --- | --- |
+| T4 cell | Directs the attack | Is the target |
+| Result | Virus destroyed | Lymph nodes destroyed |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A CD4 cell with the virus docking by gp120 on CD4 and CCR-5, and a falling CD4 curve crossing the 200 line.
+
+
+### High-Yield Viva Voce Pearls
+- What is the window period? (Answer: The time between entry of the virus and a positive blood test [TOM p844].)
+- Its length? (Answer: 1 to 3 months [TOM p844].)
+- Is the person infectious then? (Answer: Yes [TOM p844].)
+- Which viral protein binds CD4? (Answer: gp120 [TOM p844].)
+- Which co-receptor helps? (Answer: CCR-5 [TOM p844].)
+- Two factors secreted by stimulated cells? (Answer: Tumor necrosis factor and interleukin-6 [TOM p844].)
+- Why does the early rise of CD4 cells help HIV? (Answer: It gives more cells to infect [TOM p844].)
+- Which organ is destroyed by continuous replication? (Answer: Lymph nodes [TOM p844].)
+- CD4 count that marks AIDS? (Answer: Below 200/mm3 [TOM p844].)
+- Which cell first identifies a virus normally? (Answer: Macrophage [TOM p844].)
+- What do T4 cells secrete? (Answer: Lymphokines [TOM p844].)
+- What are T8 cells called here? (Answer: T suppressor cells [TOM p844].)
+
+
+---
+
+<a id='om_m32_hiv_cdc_classification'></a>
+## 1993 Revised CDC Classification of HIV Infection
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Three CD4 ranges by three clinical categories: nine boxes (TOM p844).
+- Category 1 over 500, category 2 200 to 499, category 3 below 200 per microliter (TOM p844).
+- A asymptomatic, PGL or acute; B symptomatic; C AIDS indicator (TOM p844).
+- Hairy leukoplakia and oral thrush are category B; esophageal candidiasis is C (TOM p844-845).
+- Added in 1993: pulmonary tuberculosis, recurrent pneumonia, invasive cervical cancer (TOM p844).
+
+> [!TIP]
+> **Clinical Pearl:** Candida in the mouth is B. Candida one step lower, in the esophagus, is C (TOM p844-845).
+
+> [!NOTE]
+> **Layman's Intuition — Seat Number in a Hall:**
+> The letter is the row of illness, the number is the seat of CD4. Row C or seat 3 puts you in the AIDS block.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the 1993 revised classification system for HIV infection.
+* **Short Notes (5 Marks each):** (a) Category B conditions; (b) Category C conditions; (c) CD4 categories.
+* **Brief Answers (2 Marks each):** (1) A3; (2) Three conditions added in 1993.
+
+
+#### 2. The Grid
+
+### Table 32.1 *(TOM p844)*
+
+| CD4 T cell category | A: asymptomatic, acute HIV, PGL | B: symptomatic, not A or C | C: AIDS indicator |
+| :--- | :--- | :--- | :--- |
+| **1: over 500/uL (over 28 percent)** | A1 | B1 | C1 |
+| **2: 200 to 499/uL (14 to 28 percent)** | A2 | B2 | C2 |
+| **3: below 200/uL (below 14 percent)** | A3 | B3 | C3 |
+
+* The case definition was widened to **all HIV-infected persons with fewer than 200 CD4 cells/uL, or a CD4 percentage below 14**.
+* The CD4 count guides clinical and therapeutic management.
+
+
+#### 3. Category A
+
+### Adolescent or Adult, 13 Years and Over *(TOM p844)*
+Documented HIV infection, without B or C conditions:
+* Asymptomatic infection
+* Persistent generalized lymphadenopathy
+* Acute (primary) infection with illness, or a history of it
+
+
+#### 4. Category B
+
+### Symptomatic *(TOM p844)*
+Attributed to HIV or to defective cell-mediated immunity, or with a course or management complicated by HIV. Examples:
+* Bacillary angiomatosis
+* **Oropharyngeal candidiasis (thrush)**
+* Vulvovaginal candidiasis: persistent, frequent or poorly responsive
+* Cervical dysplasia (moderate or severe) or carcinoma in situ
+* Fever of 38.5 degrees C or diarrhea for more than 1 month
+* **Oral hairy leukoplakia**
+* **Herpes zoster:** at least two episodes or more than one dermatome
+* **Idiopathic thrombocytopenic purpura**
+* Listeriosis
+* Pelvic inflammatory disease, particularly with tubo-ovarian abscess
+* Peripheral neuropathy
+
+**Rule:** B takes precedence over A. A patient treated for oral candidiasis who is now symptom free stays in B.
+
+
+#### 5. Category C
+
+### AIDS Surveillance Conditions *(TOM p845)*
+
+| Group | Conditions |
+| :--- | :--- |
+| **Fungal** | Candidiasis of bronchi, trachea, lungs, esophagus; coccidioidomycosis, cryptococcosis, histoplasmosis (extrapulmonary or disseminated); *Pneumocystis carinii* pneumonia |
+| **Protozoal** | Chronic intestinal cryptosporidiosis and isosporiasis (over 1 month); toxoplasmosis of brain |
+| **Viral** | Cytomegalovirus (other than liver, spleen, nodes) and retinitis with loss of vision; herpes simplex ulcer over 1 month, or bronchitis, pneumonitis, esophagitis; HIV encephalopathy; progressive multifocal leukoencephalopathy |
+| **Bacterial** | *Mycobacterium avium* complex, *M. kansasii*, *M. tuberculosis* at any site (pulmonary*), other mycobacteria; recurrent pneumonia*; recurrent *Salmonella* septicemia |
+| **Tumors** | Kaposi's sarcoma; Burkitt's, immunoblastic and primary brain lymphoma; invasive cervical cancer* |
+| **Other** | Wasting syndrome due to HIV |
+
+*Added in 1993.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **The letter is the illness, the number is the CD4** *(TOM p844)*.
+* **500 and 200 are the two cut-offs** *(TOM p844)*.
+
+**Must-draw:** The three by three grid with A, B, C across and 1, 2, 3 down, and row 3 shaded. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Category B versus Category C (TOM p844-845)
+
+| Condition | B | C |
+| --- | --- | --- |
+| Candidiasis | Mouth, vulva | Esophagus, trachea, bronchi, lung |
+| Cervix | Dysplasia, carcinoma in situ | Invasive cancer |
+| Herpes | Zoster | Simplex ulcer over 1 month |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** The three by three grid with A, B, C across and 1, 2, 3 down, and row 3 shaded.
+
+
+### High-Yield Viva Voce Pearls
+- How many CD4 ranges are used? (Answer: Three [TOM p844].)
+- Range of category 2? (Answer: 200 to 499 per microliter [TOM p844].)
+- Range of category 3? (Answer: Below 200 per microliter, below 14 percent [TOM p844].)
+- In which category is oral hairy leukoplakia? (Answer: B [TOM p844].)
+- In which category is thrush? (Answer: B [TOM p844].)
+- In which category is esophageal candidiasis? (Answer: C [TOM p845].)
+- In which category is Kaposi's sarcoma? (Answer: C [TOM p845].)
+- In which category is PGL? (Answer: A [TOM p844].)
+- Which conditions were added in 1993? (Answer: Pulmonary tuberculosis, recurrent pneumonia and invasive cervical cancer [TOM p844].)
+- Age limit of the adult system? (Answer: 13 years and over [TOM p844].)
+- A treated thrush patient, now well: A or B? (Answer: B [TOM p844].)
+- Zoster rule for category B? (Answer: At least two episodes or more than one dermatome [TOM p844].)
+- What does A3 mean? (Answer: Asymptomatic, acute or PGL patient with CD4 below 200 [TOM p844].)
+
+
+---
+
+<a id='om_m32_hiv_who_staging'></a>
+## WHO Clinical Staging and Other Classifications of HIV
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- WHO: 1990, revised 2007; needs no CD4 count (TOM p845).
+- Stage 1 nodes; stage 2 weight loss under 10 percent, zoster, angular cheilitis (TOM p845).
+- Stage 3: weight loss over 10 percent, thrush, hairy leukoplakia, ANUG (TOM p845).
+- Stage 4: wasting, Pneumocystis, Kaposi's sarcoma (TOM p845).
+- Walter Reed: CD4, skin test, nodes, candidiasis, infections (TOM p845).
+
+> [!TIP]
+> **Clinical Pearl:** The dentist can move a patient to stage 3 by lifting the tongue: thrush or hairy leukoplakia is enough (TOM p845).
+
+> [!NOTE]
+> **Layman's Intuition — Four Stairs Down:**
+> Each stair is known by what you see on it, so you do not need a laboratory lamp to know where you stand.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the WHO clinical staging of HIV/AIDS.
+* **Short Notes (5 Marks each):** (a) WHO clinical stage 3; (b) USPHS-CDC classification; (c) Walter Reed staging.
+* **Brief Answers (2 Marks each):** (1) Oral lesions of stage 2; (2) Platelet limit of stage 3.
+
+
+#### 2. WHO Staging: Principle
+
+### For Resource-Constrained Settings *(TOM p845)*
+Developed 1990, revised 2007. Based on **clinical findings**; no CD4 count needed.
+
+**Primary HIV infection:** asymptomatic, or acute retroviral syndrome.
+
+
+#### 3. Stages 1 to 3
+
+### Clinical Stages *(TOM p845)*
+
+| Stage | Conditions |
+| :--- | :--- |
+| **1** | Asymptomatic; persistent generalized lymphadenopathy |
+| **2** | Moderate unexplained weight loss (**under 10 percent**); recurrent respiratory infection (sinusitis, tonsillitis, bronchitis, otitis media, pharyngitis); **herpes zoster**; minor mucocutaneous signs: **angular cheilitis, recurrent oral ulcers**, seborrheic dermatitis, prurigo, papular pruritic eruption, fungal nail infection |
+| **3** | Severe weight loss (**over 10 percent**); unexplained diarrhea over 1 month; fever above 37.6 degrees C over 1 month; **persistent oral candidiasis; oral hairy leukoplakia**; pulmonary tuberculosis within 2 years; severe bacterial infection (pneumonia, empyema, pyomyositis, bone or joint infection, meningitis, bacteremia); **acute necrotizing ulcerative stomatitis, gingivitis or periodontitis** |
+
+**Stage 3, needing a laboratory test:** anemia (hemoglobin below **8 g/dL**), neutropenia (below **500 cells/uL**), chronic thrombocytopenia (platelets below **50,000/uL**).
+
+
+#### 4. Stage 4
+
+### Clinical Diagnosis *(TOM p845)*
+HIV wasting syndrome; *Pneumocystis jiroveci* (formerly *carinii*) pneumonia; recurrent severe or radiological bacterial pneumonia; **chronic herpes simplex over 1 month**; esophageal candidiasis; extrapulmonary tuberculosis; **Kaposi's sarcoma**; toxoplasmosis of the central nervous system; HIV encephalopathy.
+
+### Needing a Confirmatory Test *(TOM p845)*
+Extrapulmonary cryptococcosis; disseminated nontuberculous mycobacteria; progressive multifocal leukoencephalopathy; candidiasis of trachea, bronchi or lungs; chronic cryptosporidiosis and isosporiasis; visceral herpes simplex, cytomegalovirus; any disseminated mycosis (histoplasmosis, coccidioidomycosis, penicilliosis); recurrent nontyphoidal *Salmonella* bacteremia; lymphoma (cerebral or B-cell non-Hodgkin's); invasive cervical carcinoma; visceral leishmaniasis.
+
+
+#### 5. Other Systems
+
+### Walter Reed *(TOM p845)*
+Uses CD4 count, skin-test response, lymphadenopathy, oral candidiasis and opportunistic infection. Limited predictive value.
+
+### USPHS-CDC *(TOM p845-846)*
+
+| Group | Meaning |
+| :--- | :--- |
+| **I** | Acute infection |
+| **II** | Asymptomatic infection |
+| **III** | Persistent generalized lymphadenopathy |
+| **IV** | Other disease: **A** constitutional; **B** neurological; **C** secondary infection (C1 specified in the CDC definition, C2 other specified); **D** secondary cancer; **E** other |
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **10 percent weight and 1 month are the borders of stage 3** *(TOM p845)*.
+
+**Must-draw:** Four rising steps numbered 1 to 4 with one oral sign written on each. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Stage 2 versus Stage 3 in the Mouth (TOM p845)
+
+| Feature | Stage 2 | Stage 3 |
+| --- | --- | --- |
+| Lesions | Angular cheilitis, recurrent ulcers | Thrush, hairy leukoplakia, necrotizing gingivitis |
+| Weight loss | Under 10 percent | Over 10 percent |
+
+
+##### CDC 1993 versus WHO (TOM p844-845)
+
+| Feature | CDC | WHO |
+| --- | --- | --- |
+| CD4 count | Needed | Not needed |
+| Units | Three letters by three numbers | Four stages |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four rising steps numbered 1 to 4 with one oral sign written on each.
+
+
+### High-Yield Viva Voce Pearls
+- When was the WHO staging revised? (Answer: 2007 [TOM p845].)
+- Does it need a CD4 count? (Answer: No [TOM p845].)
+- WHO stage of thrush? (Answer: 3 [TOM p845].)
+- WHO stage of hairy leukoplakia? (Answer: 3 [TOM p845].)
+- WHO stage of angular cheilitis? (Answer: 2 [TOM p845].)
+- WHO stage of Kaposi's sarcoma? (Answer: 4 [TOM p845].)
+- WHO stage of herpes zoster? (Answer: 2 [TOM p845].)
+- Weight loss in stage 3? (Answer: Over 10 percent [TOM p845].)
+- Hemoglobin limit in stage 3? (Answer: Below 8 g/dL [TOM p845].)
+- Platelet limit in stage 3? (Answer: Below 50,000 per microliter [TOM p845].)
+- New name of Pneumocystis carinii? (Answer: Pneumocystis jiroveci [TOM p845].)
+- What does Walter Reed staging use? (Answer: CD4 count, skin test, nodes, oral candidiasis and opportunistic infection [TOM p845].)
+- USPHS-CDC group III? (Answer: Persistent generalized lymphadenopathy [TOM p845].)
+- Subgroup IV-D? (Answer: Secondary cancer [TOM p846].)
+
+
+---
+
+<a id='om_m32_arc_clinical_features'></a>
+## AIDS-Related Complex and Clinical Features of AIDS
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- ARC: two or more symptoms with two or more abnormal tests, for 3 months (TOM p846).
+- Weight loss of 15 lb or 10 percent, fever 38.5 degrees C, diarrhea, night sweats, candidiasis (TOM p846).
+- Acute illness is like infectious mononucleosis (TOM p846).
+- Pneumocystis carinii is the commonest opportunistic infection (TOM p846).
+- PGL: cervical, occipital and axillary nodes (TOM p846).
+
+> [!TIP]
+> **Clinical Pearl:** An adult with a mononucleosis-like illness deserves a question about risk and, later, a second test (TOM p844, p846).
+
+> [!NOTE]
+> **Layman's Intuition — Storm Warning:**
+> The complex is the dark cloud and wind. AIDS is the storm itself.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the clinical features of AIDS.
+* **Short Notes (5 Marks each):** (a) AIDS-related complex; (b) Persistent generalized lymphadenopathy; (c) Opportunistic infections in AIDS.
+* **Brief Answers (2 Marks each):** (1) Cutaneous anergy; (2) AIDS dementia complex.
+
+### Say It Word for Word
+* **AIDS-related complex:** "It is a term used to describe patient with a HIV infection who has only mild symptoms of illness such as swollen lymph glands." *(TOM p846)*
+* **Anergy:** "Anergy is impaired or inability to react to skin antigens." *(TOM p846)*
+
+
+#### 2. AIDS-Related Complex
+
+### Rule: Two and Two for Three Months *(TOM p846)*
+
+| Clinical findings | Laboratory findings |
+| :--- | :--- |
+| Lymphadenopathy | Fewer T helper cells |
+| Weight loss of **15 lb or 10 percent** | Lower ratio of T helper to T suppressor |
+| Fever of **38.5 degrees C**, intermittent or continuous | Anemia, leukopenia, thrombocytopenia, lymphopenia |
+| Diarrhea, fatigue, malaise, night sweats | Raised serum globulin |
+| **Oral candidiasis** | Less blastogenic response to mitogen; more circulating immune complex |
+
+**Cutaneous anergy** to multiple skin test antigens.
+
+
+#### 3. Acute Symptoms
+
+### Like Infectious Mononucleosis *(TOM p846)*
+Sore throat, fever, headache, myalgia, arthralgia, diarrhea, photophobia, maculopapular rash, peripheral neuropathy.
+
+
+#### 4. Opportunistic Infections
+
+### By Organism *(TOM p846)*
+
+| Group | Infection |
+| :--- | :--- |
+| **Protozoa and helminths** | ***Pneumocystis carinii***, commonest: pneumonia, CNS or disseminated; toxoplasmosis; intestinal cryptosporidiosis with diarrhea over 1 month |
+| **Fungi** | Esophageal, bronchial, pulmonary candidiasis; cryptococcosis of the CNS; disseminated histoplasmosis |
+| **Bacteria** | *Mycobacterium avium intracellulare* beyond lung and node; tuberculosis |
+| **Viruses** | Cytomegalovirus of organs other than liver, spleen, nodes; chronic herpes simplex ulcers over 1 month |
+
+
+#### 5. Other Features
+
+### Brain, Nodes, Tumors *(TOM p846)*
+* **AIDS dementia complex:** progressive encephalopathy; called the most common manifestation.
+* **Persistent generalized lymphadenopathy** in the silent phase: cervical, occipital, axillary.
+* **Kaposi's sarcoma:** commonest vascular malignancy, usually in homosexuals. **Non-Hodgkin's lymphoma**, most often of the CNS.
+* Hair loss and skin rash.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **2 symptoms + 2 tests + 3 months = ARC** *(TOM p846)*.
+
+**Must-draw:** Body outline with brain, eye, mouth, nodes, lung, gut and skin labeled with the infection of each. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### ARC versus AIDS (TOM p844-846)
+
+| Feature | ARC | AIDS |
+| --- | --- | --- |
+| Illness | Mild symptoms | Opportunistic infection or tumor |
+| CD4 cells | Decreased | Severely depleted, below 200/mm3 |
+
+
+##### Acute HIV versus Infectious Mononucleosis (TOM p751-752, p846)
+
+| Feature | Acute HIV | Mononucleosis |
+| --- | --- | --- |
+| Virus | HIV | Epstein-Barr |
+| Throat | Sore | Sore with tonsil exudate |
+| Rash | Maculopapular | Palatal petechiae |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Body outline with brain, eye, mouth, nodes, lung, gut and skin labeled with the infection of each.
+
+
+### High-Yield Viva Voce Pearls
+- What does ARC stand for? (Answer: AIDS-related complex [TOM p846].)
+- Criteria of ARC? (Answer: Two or more symptoms and two or more abnormal laboratory findings for at least 3 months [TOM p846].)
+- Weight loss in ARC? (Answer: 15 lb or 10 percent of body weight [TOM p846].)
+- Which oral lesion belongs to ARC? (Answer: Candidiasis [TOM p846].)
+- What is anergy? (Answer: Impaired or absent reaction to skin antigens [TOM p846].)
+- Which disease does acute HIV resemble? (Answer: Infectious mononucleosis [TOM p846].)
+- Commonest opportunistic infection? (Answer: Pneumocystis carinii [TOM p846].)
+- Commonest vascular tumor? (Answer: Kaposi's sarcoma [TOM p846].)
+- Where does the lymphoma most often occur? (Answer: Central nervous system [TOM p846].)
+- Nodes of PGL? (Answer: Cervical, occipital and axillary [TOM p846].)
+- What is the AIDS dementia complex? (Answer: Progressive encephalopathy [TOM p846].)
+- Bacterial infection beyond the lung? (Answer: Mycobacterium avium intracellulare [TOM p846].)
+
+
+---
+
+<a id='om_m32_hiv_oral_overview'></a>
+## Oral Manifestations of HIV: Overview and EC-Clearinghouse Classification
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- 95 percent have head and neck lesions; 55 percent have important oral ones (TOM p846).
+- Early sign, changes the stage, predicts progression (TOM p846).
+- Group 1, strongly associated: candidiasis, hairy leukoplakia, Kaposi's sarcoma, lymphoma, periodontal disease (TOM p847).
+- Group 2, less common; group 3, seen (TOM p847).
+- Recurrent aphthae and facial palsy are group 3 (TOM p847).
+
+> [!TIP]
+> **Clinical Pearl:** Group 1 has five names. Learn them first; they are the usual start of every AIDS viva (TOM p847).
+
+> [!NOTE]
+> **Layman's Intuition — Notice Board at the Gate:**
+> The mouth is the notice board. Trouble inside the house is often posted there first.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p856, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Describe oral manifestation of AIDS in detail. (TB)
+* **Short Notes (5 Marks each):** (a) EC-Clearinghouse classification; (b) Lesions strongly associated with HIV.
+* **Brief Answers (2 Marks each):** (1) Group 1 lesions; (2) Fungal lesions other than candidiasis.
+
+
+#### 2. Why They Matter
+
+### Value of the Oral Examination *(TOM p846)*
+Common; may be the early indicator of immunodeficiency; may **change the stage**; **predict progression**. Early recognition and treatment reduce morbidity. **95 percent** have a head and neck lesion, **55 percent** an important oral one.
+
+
+#### 3. By Cause
+
+### Table 32.2 *(TOM p847)*
+
+| Cause | More common | Less common |
+| :--- | :--- | :--- |
+| **Fungal** | Candidiasis | Aspergillosis, histoplasmosis, *Cryptococcus neoformans*, geotrichosis |
+| **Bacterial** | HIV gingivitis, HIV periodontitis, necrotizing gingivitis | *M. avium intracellulare*, *Klebsiella pneumoniae*, *Enterobacterium cloacae*, *E. coli*, *Salmonella enteritidis*, sinusitis, exacerbated apical periodontitis, submandibular cellulitis |
+| **Viral** | Herpes simplex, varicella zoster, Epstein-Barr with hairy leukoplakia | HPV, CMV, pox virus |
+| **Neoplasm** | Kaposi's sarcoma | Non-Hodgkin's lymphoma, squamous cell carcinoma |
+| **Neurologic** | | Paresthesia, facial palsy, hyperesthesia, dysphagia |
+| **Miscellaneous** | | Recurrent aphthae, progressive necrotizing ulceration, toxic epidermolysis, delayed healing, thrombocytopenia, xerostomia and sicca-type syndrome, HIV embryopathy, hyperpigmentation, granuloma annulare, exfoliative cheilitis, lichenoid and other drug reactions |
+
+Lymphadenopathy is listed on its own.
+
+
+#### 4. EC-Clearinghouse Classification
+
+### Adults *(TOM p847)*
+
+| Group | Lesions |
+| :--- | :--- |
+| **1: strongly associated** | Candidiasis (erythematous, pseudomembranous, angular cheilitis); hairy leukoplakia; Kaposi's sarcoma; non-Hodgkin's lymphoma; periodontal disease (linear gingival erythema, necrotizing periodontitis) |
+| **2: less commonly associated** | *M. avium intracellulare*, *M. tuberculosis*; melanotic hyperpigmentation; necrotizing ulcerative stomatitis; salivary gland disease (dry mouth, swelling of major glands); thrombocytopenic purpura; ulcers not otherwise specified; herpes simplex, human papillomavirus, varicella-zoster |
+| **3: seen in HIV** | *Actinomyces israelii*, *E. coli*, *Klebsiella*; cat-scratch disease and bacillary angiomatosis (*Bartonella henselae*); drug reactions (ulcer, erythema multiforme, lichenoid, toxic epidermolysis); *Cryptococcus*, *Geotrichum*, *Histoplasma*, Mucoraceae, *Aspergillus flavus*; facial palsy, trigeminal neuralgia; recurrent aphthous stomatitis; cytomegalovirus, molluscum contagiosum |
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Five of group 1: Candida, hairy tongue, Kaposi, lymphoma, gums** *(TOM p847)*.
+* **Lymphoma is "less common" in Table 32.2 but group 1 in the EC list: association is not the same as frequency** *(TOM p847)*.
+
+**Must-draw:** A face with an open mouth: thrush on the palate, hairy white folds on the tongue border, a purple palatal patch and a red gingival band. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Group 1 versus Group 3 (TOM p847)
+
+| Kind | Group 1 | Group 3 |
+| --- | --- | --- |
+| Fungus | Candidiasis | Cryptococcus, Aspergillus and others |
+| Virus | Hairy leukoplakia | Cytomegalovirus, molluscum |
+| Ulcer | Necrotizing periodontal disease | Recurrent aphthae |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A face with an open mouth: thrush on the palate, hairy white folds on the tongue border, a purple palatal patch and a red gingival band.
+
+
+### High-Yield Viva Voce Pearls
+- How many AIDS patients have head and neck lesions? (Answer: 95 percent [TOM p846].)
+- How many have important oral lesions? (Answer: About 55 percent [TOM p846].)
+- Name the five group 1 lesions. (Answer: Candidiasis, hairy leukoplakia, Kaposi's sarcoma, non-Hodgkin's lymphoma and periodontal disease [TOM p847].)
+- Which group holds melanotic pigmentation? (Answer: 2 [TOM p847].)
+- Which group holds herpes simplex? (Answer: 2 [TOM p847].)
+- Which group holds recurrent aphthae? (Answer: 3 [TOM p847].)
+- Which group holds facial palsy? (Answer: 3 [TOM p847].)
+- Organism of cat-scratch disease? (Answer: Bartonella henselae [TOM p847].)
+- Commonest oral neoplasm of HIV? (Answer: Kaposi's sarcoma [TOM p847].)
+- Commonest oral fungal infection? (Answer: Candidiasis [TOM p847].)
+- Which periodontal lesions are group 1? (Answer: Linear gingival erythema and necrotizing periodontitis [TOM p847].)
+- Two neurologic signs? (Answer: Facial palsy and paresthesia [TOM p847].)
+
+
+---
+
+<a id='om_m32_hiv_candidiasis'></a>
+## Candidiasis in HIV Infection
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Commonest with a falling CD4 count, though also in acute infection (TOM p847).
+- Hard palate, tongue, soft palate (TOM p847).
+- Pseudomembranous, erythematous, hyperplastic, angular cheilitis (TOM p847-848).
+- Clotrimazole troche 10 mg, five times daily (TOM p848).
+- Fluconazole 200 mg first day, then 100 mg for 12 days (TOM p848).
+
+> [!TIP]
+> **Clinical Pearl:** Red patches on the palate and tongue are missed far more often than white ones (TOM p848).
+
+> [!NOTE]
+> **Layman's Intuition — Mold in a Damp Room:**
+> Mold was always in the air. It covers the walls only when the room is no longer kept dry.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the clinical types and management of oral candidiasis in HIV infection.
+* **Short Notes (5 Marks each):** (a) Erythematous candidiasis; (b) Treatment of candidiasis in AIDS.
+* **Brief Answers (2 Marks each):** (1) Thrush; (2) Angular cheilitis in HIV.
+
+
+#### 2. Occurrence
+
+### When and Where *(TOM p847-848)*
+* Acute stage, but mostly the **middle and late stages** as CD4 falls. Most patients carry a **single strain** of *Candida*, active or not.
+* **Hard palate, tongue, soft palate.**
+* **Burning mouth**, trouble with spicy food, change in taste. More than one form may occur together.
+
+
+#### 3. Four Patterns
+
+### Clinical Types *(TOM p848)*
+
+| Type | Look |
+| :--- | :--- |
+| **Pseudomembranous (thrush)** | Creamy white **removable** plaques of hyphae, desquamated epithelium and inflammatory cells; red mucosa below; any part of mouth or pharynx |
+| **Erythematous** | Flat red patches on palate and dorsum of tongue; subtle, easily overlooked; may persist for weeks |
+| **Angular cheilitis** | Redness, ulcer, fissure at one or both corners; alone or with another form |
+| **Hyperplastic** | Firm; does not scrape off |
+
+
+#### 4. Management
+
+### Topical *(TOM p848)*
+* **Clotrimazole, treatment of choice:** 10 mg troche, one dissolved **five times daily**; 50 troches.
+* Itraconazole oral rinse; nystatin 2 lakh units; clotrimazole 1 percent cream.
+
+### Systemic Azole *(TOM p848)*
+When there is no effective antiretroviral therapy and the CD4 count is "below 50%" *(as printed)*.
+
+| Drug | Dose |
+| :--- | :--- |
+| **Ketoconazole** | 200 mg, two tablets first day, then one daily for 12 days |
+| **Fluconazole** | 100 mg, two tablets first day, then one daily for 12 days |
+
+Itraconazole is also used. **Many drug interactions.**
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **White that wipes, red that hides, white that stays, corners that crack** *(TOM p848)*.
+* The general chapter on Candida gives the full classification: see Candidiasis in the white lesions chapter *(extra: pointer)*.
+
+**Must-draw:** Four small panels: wiped white plaque, red palate, cracked corner, and firm white plaque. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Pseudomembranous versus Hyperplastic (TOM p848)
+
+| Feature | Pseudomembranous | Hyperplastic |
+| --- | --- | --- |
+| Scraping | Comes off | Does not |
+| Feel | Creamy | Firm |
+
+
+##### Hyperplastic Candidiasis versus Hairy Leukoplakia (TOM p848-850)
+
+| Feature | Hyperplastic candidiasis | Hairy leukoplakia |
+| --- | --- | --- |
+| Cause | Candida | Epstein-Barr virus |
+| Surface | Firm plaque | Corrugated, hair-like |
+| Site | Palate, tongue | Lateral border of the tongue |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four small panels: wiped white plaque, red palate, cracked corner, and firm white plaque.
+
+
+### High-Yield Viva Voce Pearls
+- Commonest sites in HIV? (Answer: Hard palate, tongue and soft palate [TOM p847].)
+- Four patterns? (Answer: Pseudomembranous, erythematous, hyperplastic and angular cheilitis [TOM p847].)
+- Which type wipes off? (Answer: Pseudomembranous [TOM p848].)
+- What lies under the plaque? (Answer: Red mucosa [TOM p848].)
+- Which type is easily overlooked? (Answer: Erythematous [TOM p848].)
+- Which type cannot be scraped off? (Answer: Hyperplastic [TOM p848].)
+- Drug of choice? (Answer: Topical clotrimazole [TOM p848].)
+- Dose of the troche? (Answer: 10 mg, five times a day [TOM p848].)
+- Fluconazole dose? (Answer: 200 mg the first day, then 100 mg daily for 12 days [TOM p848].)
+- Why be careful with azoles? (Answer: Many drug interactions [TOM p848].)
+- What is the plaque made of? (Answer: Hyphae, desquamated epithelium and inflammatory cells [TOM p848].)
+- Three symptoms? (Answer: Burning, trouble with spicy food and altered taste [TOM p848].)
+
+
+---
+
+<a id='om_m32_hiv_periodontal'></a>
+## Atypical Periodontal Disease in HIV
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Linear gingival erythema, necrotizing gingivitis, necrotizing periodontitis (TOM p848-849).
+- Red band in a clean mouth (TOM p849).
+- Punched papillae heal as craters (TOM p849).
+- NUP: rapid loss of bone and soft tissue without pockets (TOM p849).
+- Debride, povidone-iodine, chlorhexidine, metronidazole 250 mg four times daily (TOM p849).
+
+> [!TIP]
+> **Clinical Pearl:** Severe pain, sudden onset and fast loss in an extremely clean mouth: ask for an HIV test (TOM p849).
+
+> [!NOTE]
+> **Layman's Intuition — Bank That Falls Into the River:**
+> Usually the river digs under the bank and leaves a hollow, the pocket. Here bank and grass fall together, so no hollow is seen.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the types, clinical features and management of HIV-associated periodontal disease.
+* **Short Notes (5 Marks each):** (a) Linear gingival erythema; (b) Necrotizing ulcerative periodontitis; (c) HIV and non-HIV periodontitis.
+* **Brief Answers (2 Marks each):** (1) Cratered papilla; (2) Antibiotic for NUP.
+
+
+#### 2. Three Types and a Complication
+
+### Clinical Features *(TOM p848-849)*
+
+| Type | Features |
+| :--- | :--- |
+| **Linear gingival erythema (HIV-related gingivitis)** | Distinct **red band** in a clean mouth with little plaque or calculus; red edematous gingiva; sometimes punctate or diffuse redness of alveolar mucosa |
+| **Necrotizing ulcerative gingivitis** | Ulcers at the **tips of papillae** and along the margin, severe pain, spontaneous bleeding; heals with **cratered papillae** |
+| **Necrotizing ulcerative periodontitis (HIV-associated periodontitis)** | Rapid simultaneous loss of attachment, bone and soft tissue, **no pocket formation**; sometimes isolated areas; teeth loosen and fall; other sites healthy |
+| **Necrotizing stomatitis** | Necrotic bone along the margin that may **sequestrate**; resembles **noma** |
+
+
+#### 3. Diagnosis
+
+### How It Differs From Ordinary Disease *(TOM p849)*
+History and appearance. **Severe pain, rapid onset and rapid destruction in an extremely clean mouth** are unusual for non-HIV disease.
+
+
+#### 4. Management
+
+### Steps *(TOM p849)*
+1. **Debridement** of necrotic tissue, then irrigation with **povidone-iodine**.
+2. **Maintenance:** scaling and root planing; chlorhexidine rinse once or twice daily.
+3. **Antimicrobial for NUP**, one of:
+
+| Drug | Dose |
+| :--- | :--- |
+| **Metronidazole** | 250 mg four times daily |
+| **Amoxicillin with clavulanate** | 250 mg three times daily |
+| **Clindamycin** | 300 mg three times daily |
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Bone and gingiva go together, so no pocket forms** *(TOM p849)*.
+
+**Must-draw:** Three gingival drawings: red band, punched papillae, and a bare root with bone and gingiva lost together. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### HIV versus Ordinary Periodontitis (TOM p849)
+
+| Feature | HIV-related | Non-HIV |
+| --- | --- | --- |
+| Plaque | Often extremely clean mouth | Plaque and calculus |
+| Pain | Severe | Unusual |
+| Speed | Rapid | Slow (implied) |
+| Pocket | None | Present (implied) |
+
+
+##### Linear Gingival Erythema versus NUG (TOM p848-849)
+
+| Feature | Linear erythema | NUG |
+| --- | --- | --- |
+| Lesion | Red band | Ulcer of papilla |
+| Pain | Not stressed | Severe |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three gingival drawings: red band, punched papillae, and a bare root with bone and gingiva lost together.
+
+
+### High-Yield Viva Voce Pearls
+- Other name for linear gingival erythema? (Answer: HIV-related gingivitis [TOM p848].)
+- What is typical of the mouth in linear gingival erythema? (Answer: It is clean, with little plaque [TOM p849].)
+- Where do NUG ulcers begin? (Answer: At the tip of the interdental papilla [TOM p849].)
+- How do NUG lesions heal? (Answer: With cratered papillae [TOM p849].)
+- Why are there no pockets in NUP? (Answer: Bone and soft tissue are lost together [TOM p849].)
+- What does necrotizing stomatitis resemble? (Answer: Noma [TOM p849].)
+- What may happen to necrotic bone? (Answer: It sequestrates [TOM p849].)
+- Irrigant after debridement? (Answer: Povidone-iodine [TOM p849].)
+- Metronidazole dose? (Answer: 250 mg four times daily [TOM p849].)
+- Clindamycin dose? (Answer: 300 mg three times daily [TOM p849].)
+- Mouth rinse for maintenance? (Answer: Chlorhexidine once or twice daily [TOM p849].)
+- Three clues to HIV periodontitis? (Answer: Severe pain, rapid onset and rapid destruction in a clean mouth [TOM p849].)
+
+
+---
+
+<a id='om_m32_hiv_herpes'></a>
+## Herpes Simplex and Herpes Zoster in HIV
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Herpes labialis and recurrent intraoral herpes; wider than usual (TOM p849).
+- Acyclovir 30 mg/kg/day; foscarnet if resistant (TOM p849).
+- Zoster: more frequent, longer, poor prognosis (TOM p849).
+- Intraoral zoster: bone sequestration, tooth loss, severe pain (TOM p849).
+- Zoster: acyclovir IV 8 hourly for 10 to 15 days (TOM p849).
+
+> [!TIP]
+> **Clinical Pearl:** Shingles in a young adult is a reason to think of HIV (TOM p844-845, p849).
+
+> [!NOTE]
+> **Layman's Intuition — Small Fire, Dry Forest:**
+> The spark is the same as in anyone. The forest is dry, so it burns wider and longer.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe herpes virus infections of the mouth in HIV patients.
+* **Short Notes (5 Marks each):** (a) Herpes zoster in HIV; (b) Herpes simplex in HIV.
+* **Brief Answers (2 Marks each):** (1) Drug for acyclovir resistance; (2) Bone change in intraoral zoster.
+
+
+#### 2. Herpes Simplex
+
+### Two Forms *(TOM p849)*
+* **Herpes labialis:** vesicles on an erythematous base; heal in **7 to 10 days**.
+* **Recurrent intraoral herpes:** more widespread than in other patients.
+* **Treatment:** systemic **acyclovir 30 mg/kg/day** and symptomatic care; **foscarnet** in resistance.
+* An ulcer lasting **over 1 month** is an AIDS indicator *(TOM p845)*.
+
+
+#### 3. Herpes Zoster
+
+### Features *(TOM p849)*
+* More frequent; **poor prognosis**.
+* **Unilateral vesicles** that break and scab; last longer than normal.
+* **Mouth:** bone **sequestration**, loss of teeth, very severe pain.
+* **Acyclovir 15 to 30 mg/kg/day IV, 8 hourly, 10 to 15 days.**
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Simplex spreads wider, zoster stays longer** *(TOM p849)*.
+
+**Must-draw:** Lip with a cluster of vesicles, beside a half palate with vesicles that stop at the midline and a sequestrum. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Herpes Simplex versus Zoster in HIV (TOM p849)
+
+| Feature | Simplex | Zoster |
+| --- | --- | --- |
+| Side | Either or both | One side |
+| Bone | Not described | Sequestration, tooth loss |
+| Acyclovir | 30 mg/kg/day | 15 to 30 mg/kg/day IV |
+| Second drug | Foscarnet | Not given |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Lip with a cluster of vesicles, beside a half palate with vesicles that stop at the midline and a sequestrum.
+
+
+### High-Yield Viva Voce Pearls
+- Two forms of herpes simplex in HIV? (Answer: Herpes labialis and recurrent intraoral herpes [TOM p849].)
+- Healing time of herpes labialis? (Answer: 7 to 10 days [TOM p849].)
+- How does intraoral herpes differ in HIV? (Answer: It is more widespread [TOM p849].)
+- Dose of acyclovir for simplex? (Answer: 30 mg/kg/day [TOM p849].)
+- Drug for resistance? (Answer: Foscarnet [TOM p849].)
+- Prognosis of zoster in HIV? (Answer: Poor [TOM p849].)
+- How are zoster vesicles placed? (Answer: On one side [TOM p849].)
+- Bone effect of intraoral zoster? (Answer: Sequestration with loss of teeth [TOM p849].)
+- Duration of acyclovir for zoster? (Answer: 10 to 15 days [TOM p849].)
+- Route for zoster? (Answer: Intravenous, 8 hourly [TOM p849].)
+- How long must a simplex ulcer last to indicate AIDS? (Answer: Over 1 month [TOM p845].)
+- CDC category of multidermatomal zoster? (Answer: B [TOM p844].)
+
+
+---
+
+<a id='om_m32_hairy_leukoplakia'></a>
+## Hairy Leukoplakia
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Nonmovable corrugated white lesion of the lateral tongue (TOM p849).
+- Epstein-Barr virus (TOM p850).
+- 20 percent of asymptomatic HIV; commoner below 200 CD4 (TOM p849).
+- Pseudo hairy leukoplakia: no EBV (TOM p850).
+- Usually needs no treatment; acyclovir, zidovudine, podophyllin (TOM p850).
+
+> [!TIP]
+> **Clinical Pearl:** White folds on the side of the tongue that do not rub off: arrange an HIV evaluation, not a scraping (TOM p849-850).
+
+> [!NOTE]
+> **Layman's Intuition — Corduroy on the Tongue:**
+> Ridges like corduroy cloth, woven into the tongue. Thrush is only dust on the cloth.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p856, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Describe the etiology, clinical features, diagnosis and management of hairy leukoplakia.
+* **Short Notes (5 Marks each):** Hairy leukoplakia. (TB)
+* **Brief Answers (2 Marks each):** (1) Pseudo hairy leukoplakia; (2) Virus of hairy leukoplakia.
+
+### Say It Word for Word
+* **Oral hairy leukoplakia:** "Oral hairy leukoplakia, which presents as a non-movable, corrugated or “hairy” white lesion on the lateral margins of the tongue occurs in all risk groups for HIV infections, although less commonly in children than in adults." *(TOM p849)*
+
+
+#### 2. Significance
+
+### Marker of HIV *(TOM p849-850)*
+* **20 percent** of people with asymptomatic HIV; commoner as CD4 falls below **200/mm3**.
+* Almost always a sign of HIV: arrange evaluation. All risk groups, less in children; primarily homosexual males.
+
+
+#### 3. Etiology
+
+### Epstein-Barr Virus *(TOM p850)*
+* Exact cause not known, but **EBV** is found in the lesion.
+* **Hypothesis:** basal cells of the lateral tongue normally harbor EBV in most adults. HIV damages **Langerhans cells** by loss of a factor needed for their integrity; EBV reactivates and the epithelium becomes hyperplastic.
+
+
+#### 4. Clinical Features
+
+### Look and Site *(TOM p850)*
+* **Lateral border of the tongue**, one or both sides; also dorsum, buccal mucosa, floor, retromolar area, soft palate.
+* **Corrugated, white, does not rub off**; folds or projections like hairs; some areas smooth and flat.
+* May spread to the ventral surface, where it is **flat**.
+* **Pseudo hairy leukoplakia:** meets the clinical criteria but EBV is absent.
+
+
+#### 5. Management
+
+### Often None *(TOM p850)*
+* Usually asymptomatic; no treatment needed.
+* **Acyclovir** high dose, "2.5 to 3 mg per day" *(as printed; grams are likely meant: extra)* for 2 to 3 weeks; descyclovir.
+* **Zidovudine:** significant regression.
+* **Topical retinoid, podophyllin resin:** temporary remission.
+* Phosphonoformate; clotrimazole 10 mg five times daily; nystatin 10,000 units/g five times daily; ketoconazole 200 mg twice daily; azidothymidine.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **EBV, lateral border, cannot be wiped** *(TOM p849-850)*.
+* **WHO stage 3, CDC category B, EC group 1** *(TOM p844-847)*.
+
+**Must-draw:** Tongue from above with vertical white folds on both lateral borders, and a section with hair-like keratin projections. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Hairy Leukoplakia versus Thrush (TOM p848-850)
+
+| Feature | Hairy leukoplakia | Thrush |
+| --- | --- | --- |
+| Cause | Epstein-Barr virus | Candida |
+| Rubbing | Does not come off | Comes off |
+| Site | Lateral border of tongue | Any mucosa |
+| Treatment | Usually none | Clotrimazole |
+
+
+##### Hairy versus Pseudo Hairy Leukoplakia (TOM p850)
+
+| Feature | Hairy | Pseudo hairy |
+| --- | --- | --- |
+| Epstein-Barr virus | Present | Absent |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Tongue from above with vertical white folds on both lateral borders, and a section with hair-like keratin projections.
+
+
+### High-Yield Viva Voce Pearls
+- Which virus is found in hairy leukoplakia? (Answer: Epstein-Barr virus [TOM p850].)
+- Commonest site? (Answer: Lateral border of the tongue [TOM p850].)
+- Does it rub off? (Answer: No [TOM p850].)
+- How common is it in asymptomatic HIV? (Answer: About 20 percent [TOM p849].)
+- When does it become commoner? (Answer: When CD4 falls below 200/mm3 [TOM p849].)
+- What is pseudo hairy leukoplakia? (Answer: A similar lesion without EBV [TOM p850].)
+- How does it look on the ventral surface? (Answer: Flat [TOM p850].)
+- Which cell is damaged by HIV in the hypothesis? (Answer: Langerhans cell [TOM p850].)
+- Is treatment always needed? (Answer: No, it is usually asymptomatic [TOM p850].)
+- Which HIV drug causes regression? (Answer: Zidovudine [TOM p850].)
+- Which topical agents give temporary remission? (Answer: Retinoid and podophyllin resin [TOM p850].)
+- What should the clinician arrange? (Answer: Evaluation for HIV disease [TOM p850].)
+- Is it common in children? (Answer: Less than in adults [TOM p849].)
+
+
+---
+
+<a id='om_m32_kaposi_sarcoma'></a>
+## Kaposi's Sarcoma
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Angioreticuloendothelioma: neoplasm of vascular endothelium (TOM p850).
+- Commonest AIDS tumor, one third of patients; HHV-8 (TOM p850).
+- Classic, African, AIDS, iatrogenic (TOM p850-851).
+- Hard palate; red, blue or purple, flat or nodular (TOM p851).
+- Intralesional vinblastine; radiation 800 cGy; antiretrovirals (TOM p851).
+
+> [!TIP]
+> **Clinical Pearl:** Clean the teeth first: removing plaque and calculus improves the response of gingival lesions (TOM p851).
+
+> [!NOTE]
+> **Layman's Intuition — Wine Stain That Grows:**
+> It starts as a flat wine stain on the cloth, thickens, and then becomes a lump.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p856, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Describe the pathogenesis, types, clinical features, oral manifestations and management of Kaposi's sarcoma.
+* **Short Notes (5 Marks each):** Kaposi's sarcoma. (TB)
+* **Brief Answers (2 Marks each):** (1) HHV-8; (2) Classic Kaposi's sarcoma; (3) Vinblastine injection.
+
+### Say It Word for Word
+* **Kaposi's sarcoma:** "It is neoplasm of vascular endothelial origin." *(TOM p850)*
+
+
+#### 2. Pathogenesis
+
+### Three Ideas *(TOM p850)*
+* **Transmissible agent** in homosexual men that stimulates **angiogenesis protein**. Clustered oral lesions suggest direct inoculation.
+* **Cytomegalovirus:** proposed, but antibody studies did not prove it.
+* **Human herpes virus 8:** the present view.
+
+
+#### 3. Types
+
+### Four Settings *(TOM p850-851)*
+
+| Type | Features |
+| :--- | :--- |
+| **Classic** | Rare; older men; blue-black macule of the **legs**; slow; nodes and viscera rarely involved |
+| **African** | **Cutaneous or aggressive:** endemic, children, exophytic on legs and arms, nodes rare. **Nodular:** like the classic. **Florid:** rapid, disseminated, visceral. **Lymphadenopathic:** children of about 10 years, massive nodes and viscera |
+| **With AIDS** | Homosexuals mostly; **male 20:1**; skin, mouth, viscera; may be the first sign |
+| **Iatrogenic immunosuppression** | Organ transplant recipients; loss of cellular immunity |
+
+
+#### 4. Clinical Features
+
+### General *(TOM p851)*
+* Head and neck, with the **tip of the nose** peculiar; nodes, soft tissue, limbs, gut, lung, liver, pancreas, spleen, adrenal.
+* 5th to 7th decade (children in Africa); men mostly.
+* **Multicentric** *(printed multinucleated)*: red or purple **macules**, later **nodules**. Few mm to 1 cm or more; tender.
+
+
+#### 5. Oral Manifestations
+
+### Mouth *(TOM p851)*
+* **Hard palate commonest**; also gingiva, soft palate, cheek, oropharynx.
+* Red, blue or purplish; flat or raised; single or multiple; sometimes a **yellowish rim**. Enlarges, ulcerates, becomes infected; plaque, nodule, necrosis.
+* Pain; trouble with eating and speaking.
+* **Mobile teeth** when bone is invaded.
+
+
+#### 6. Management
+
+### Options *(TOM p851)*
+
+| Method | Detail |
+| :--- | :--- |
+| **Prophylaxis first** | Remove plaque and calculus |
+| **Systemic chemotherapy** | Vinblastine, vincristine, etoposide, alpha-interferon, adriamycin, actinomycin D, doxorubicin |
+| **Intralesional sclerosant** | Sodium tetradecyl sulfate |
+| **Intralesional vinblastine** | **0.1 to 0.2 mg/mL**, one or two injections, small palatal or gingival lesions; pain for several days |
+| **Removal** | Excision, cryotherapy, laser, electrocautery |
+| **Radiation** | Large or multiple: single **800 cGy** or fractionated; xerostomia and mucositis |
+| **Antiretrovirals** | Indinavir, ritonavir, saquinavir: regression |
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **Old man's leg, child's node, AIDS patient's palate, transplant patient's skin** *(TOM p850-851)*.
+* **WHO stage 4, CDC category C** *(TOM p845)*.
+
+**Must-draw:** Palate with purple macule, plaque and nodule in sequence, and a face with a purple patch on the tip of the nose. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Classic versus AIDS-Related Kaposi's Sarcoma (TOM p850-851)
+
+| Feature | Classic | With AIDS |
+| --- | --- | --- |
+| Patient | Older men | Homosexual men, 20:1 |
+| Site | Lower limb | Skin, mouth, viscera |
+| Course | Slow | Disseminates |
+
+
+##### Kaposi's Sarcoma versus Bruise of Thrombocytopenia (TOM p851-852)
+
+| Feature | Kaposi's sarcoma | Purpura |
+| --- | --- | --- |
+| Nature | Vascular tumor | Bleeding into tissue |
+| Course | Grows, becomes nodular | Comes and goes with the platelet count (implied) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Palate with purple macule, plaque and nodule in sequence, and a face with a purple patch on the tip of the nose.
+
+
+### High-Yield Viva Voce Pearls
+- Other name for Kaposi's sarcoma? (Answer: Angioreticuloendothelioma [TOM p850].)
+- Tissue of origin? (Answer: Vascular endothelium [TOM p850].)
+- Which virus is linked? (Answer: Human herpes virus 8 [TOM p850].)
+- How many AIDS patients have it? (Answer: One third [TOM p850].)
+- Commonest oral site? (Answer: Hard palate [TOM p851].)
+- Peculiar facial site? (Answer: Tip of the nose [TOM p851].)
+- Male to female ratio in AIDS? (Answer: 20:1 [TOM p851].)
+- Classic type: patient and site? (Answer: Older men, lower extremities [TOM p850].)
+- Which African type affects children of 10 years? (Answer: Lymphadenopathic [TOM p851].)
+- Vinblastine concentration for injection? (Answer: 0.1 to 0.2 mg/mL [TOM p851].)
+- Radiation dose? (Answer: 800 cGy single dose [TOM p851].)
+- Why do teeth become mobile? (Answer: Bone invasion [TOM p851].)
+- What is done before treating gingival lesions? (Answer: Thorough dental prophylaxis [TOM p851].)
+- Name one sclerosing agent. (Answer: Sodium tetradecyl sulfate [TOM p851].)
+
+
+---
+
+<a id='om_m32_hiv_uncommon_oral'></a>
+## Uncommon Oral Manifestations of AIDS
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- HPV warts, cytomegalovirus, aphthae, salivary disease, purpura, molluscum, lymphoma, carcinoma (TOM p851-852).
+- Major and herpetiform aphthae are commoner than minor (TOM p851).
+- Thalidomide: short term only, may increase HIV (TOM p851).
+- DILS: CD8 lymphocytosis, nodes, salivary enlargement (TOM p852).
+- ITP: blood in the mouth on waking (TOM p852).
+
+> [!TIP]
+> **Clinical Pearl:** Avoid systemic steroid for ulcers in HIV; inject the lesion or paint it (TOM p851).
+
+> [!NOTE]
+> **Layman's Intuition — Uninvited Guests:**
+> When the guard is weak, guests who usually stay outside come to the party: warts, poxes, ulcers and tumors.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the uncommon oral manifestations of AIDS.
+* **Short Notes (5 Marks each):** (a) HIV-associated salivary gland disease; (b) Aphthous ulcers in HIV; (c) Lymphoma in AIDS.
+* **Brief Answers (2 Marks each):** (1) DILS; (2) Thalidomide in HIV.
+
+
+#### 2. Viral Lesions
+
+### HPV, CMV, Pox *(TOM p851-852)*
+
+| Lesion | Features | Management |
+| :--- | :--- | :--- |
+| **Human papilloma virus** | Verruca vulgaris, squamous papilloma; single or multiple nodules, sessile or pedunculated; smooth like focal epithelial hyperplasia, or cauliflower-like; contagious to self and partner | Excision; podophyllin, interferon, cryosurgery, laser, electrocoagulation. Recurs |
+| **Cytomegalovirus** | Prefers salivary glands; inflammation reduces saliva | Ganciclovir or foscarnet |
+| **Molluscum contagiosum** | Pox virus; waxy dome-shaped papule with a central crater; facial skin | Curettage, cryosurgery, cautery; antiretrovirals. Recurs |
+
+
+#### 3. Aphthous Ulcer
+
+### Immune Dysfunction *(TOM p851)*
+* Mostly the **tongue**. **Major and herpetiform** commoner than minor. One report: the pituitary suppresses cortisone production.
+* **Intralesional corticosteroid** works; topical may be used; **avoid systemic steroid**.
+* Resistant: **thalidomide**, short term, as it may raise HIV production.
+
+
+#### 4. Salivary Gland Disease
+
+### Dry Mouth and Swelling *(TOM p851-852)*
+* Xerostomia with or without enlargement, usually **parotid**: soft, not fluctuant; discomfort.
+* Drugs add to dryness: antidepressants, antihistamines, anti-anxiety drugs.
+* **DILS (diffuse infiltrative lymphocytosis syndrome):** CD8 lymphocytosis, lymphadenopathy, gland enlargement. Oral prednisolone with antiretrovirals.
+* **Care:** rarely remove the gland; sugarless gum or candy, not acidic; saliva substitute.
+
+
+#### 5. Purpura and Tumors
+
+### ITP, Lymphoma, Carcinoma *(TOM p852)*
+
+| Condition | Features | Management |
+| :--- | :--- | :--- |
+| **Idiopathic thrombocytopenic purpura** | May be the first sign: petechiae, ecchymosis, hematoma, gingival bleeding, blood on waking | Antiretroviral therapy |
+| **Lymphoma** | Mostly **non-Hodgkin's**, with CNS; swelling of palate or gingiva; periodontal loss and mobile teeth | Chemotherapy, radiation |
+| **Squamous cell carcinoma** | Younger age; HIV accelerates it | Surgery, radiation, chemotherapy |
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Uncommon list: three viruses, one ulcer, one gland, one bleeder, two tumors** *(TOM p851-852)*.
+
+**Must-draw:** Eight small tiles, one for each condition: wart, salivary gland, ulcer, parotid swelling, petechiae, dimpled papule, palatal mass and carcinoma. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Two Uses of Steroid in HIV (TOM p851-852)
+
+| Condition | Steroid |
+| --- | --- |
+| Aphthous ulcer | Local or intralesional; systemic avoided |
+| DILS | Oral prednisolone with antiretrovirals |
+
+
+##### Loose Teeth in HIV (TOM p849-852)
+
+| Cause | Clue |
+| --- | --- |
+| Necrotizing periodontitis | Pain, clean mouth |
+| Kaposi's sarcoma | Purple mass |
+| Lymphoma | Soft tissue swelling of palate or gingiva |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Eight small tiles, one for each condition: wart, salivary gland, ulcer, parotid swelling, petechiae, dimpled papule, palatal mass and carcinoma.
+
+
+### High-Yield Viva Voce Pearls
+- Which aphthae are commoner in HIV? (Answer: Major and herpetiform [TOM p851].)
+- Site of aphthae in HIV? (Answer: Tongue [TOM p851].)
+- Which steroid route is avoided? (Answer: Systemic [TOM p851].)
+- Why is thalidomide short term? (Answer: It may increase HIV production [TOM p851].)
+- Expand DILS. (Answer: Diffuse infiltrative lymphocytosis syndrome [TOM p852].)
+- Which cell increases in DILS? (Answer: CD8 lymphocyte [TOM p852].)
+- Which gland enlarges? (Answer: Parotid [TOM p851].)
+- Why avoid acidic candy? (Answer: It dissolves enamel [TOM p852].)
+- First sign of ITP may be? (Answer: Oral bleeding or petechiae [TOM p852].)
+- Best treatment of ITP in HIV? (Answer: Antiretroviral therapy [TOM p852].)
+- Commonest lymphoma? (Answer: Non-Hodgkin's [TOM p852].)
+- Drugs for cytomegalovirus? (Answer: Ganciclovir or foscarnet [TOM p851].)
+- Look of molluscum? (Answer: Waxy dome-shaped papule with a central crater [TOM p852].)
+
+
+---
+
+<a id='om_m32_hiv_diagnostic_tests'></a>
+## Diagnostic Tests for AIDS
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- ELISA: color reaction, very sensitive, screening (TOM p852-853).
+- Western blot: specific; bands of env, pol, gag; confirms (TOM p853).
+- Viral load: PCR or bDNA; follows progress, not a diagnostic test (TOM p853).
+- False positive ELISA: pregnancies, lyme disease, lupus, syphilis (TOM p853).
+- False negative ELISA: before seroconversion (TOM p853).
+
+> [!TIP]
+> **Clinical Pearl:** ELISA opens the case, Western blot closes it, viral load follows it (TOM p852-853).
+
+> [!NOTE]
+> **Layman's Intuition — Metal Detector and Bag Search:**
+> ELISA is the detector that beeps for keys as well as knives. Western blot opens the bag.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the diagnostic tests for AIDS.
+* **Short Notes (5 Marks each):** (a) ELISA; (b) Western blot; (c) Viral load testing.
+* **Brief Answers (2 Marks each):** (1) Three band rule; (2) OraSure; (3) P24 antigen.
+
+
+#### 2. ELISA
+
+### Enzyme-Linked Immunosorbent Assay *(TOM p852-853)*
+1. Prepared whole HIV particle on the plate is the **antigen**.
+2. Patient's **serum** is added; antibodies bind; the rest is washed off.
+3. A second antibody, the **conjugate**, detects them; washed again.
+4. **Substrate (chromogen)** changes color. **Positive:** color, darker with more antibody. **Negative:** no change.
+
+* **For:** simple, convenient, very sensitive; initial screening.
+* **Against:** not fully specific; false positive **5 to 25 per 1000**. Shows exposure, not whether the virus is still active.
+* **False positive:** multiple pregnancies (antibody to leukocyte antigens), lyme disease, lupus, syphilis. **False negative:** early, before seroconversion.
+
+
+#### 3. Western Blot
+
+### Follow-Up of a Positive ELISA *(TOM p853)*
+1. Viral proteins pass through a **gel**; small ones move faster.
+2. An electric current transfers them to a film strip.
+3. Serum is added; HIV antibodies bind their antigen.
+4. A reagent colors the bands.
+
+| Result | Meaning |
+| :--- | :--- |
+| **Positive** | Band for each of three groups: **env, pol, gag**; three or more bands |
+| **Indeterminate** | Only one of the three groups |
+| **Negative** | No band |
+
+More specific; removes false positives.
+
+
+#### 4. Viral Load
+
+### Copies per Milliliter *(TOM p853)*
+* Two methods: **PCR** and **branched DNA**. Do not switch between them: values are not comparable.
+* **High: 5,000 to one million or more. Low: 200 to 500**, which means slow progress, not cure.
+* Rising count: worse. Falling count: suppression.
+* **Errors:** false positive, especially with PCR. Undetectable does not mean cured.
+* With the CD4 count, it predicts the course and guides treatment.
+
+
+#### 5. Alternative Tests
+
+### Others *(TOM p853)*
+* **Indirect immunofluorescence, microfiltration enzyme assay:** rapid, cheap.
+* **P24 antigen capture assay:** within **45 days** of exposure.
+* **Surrogate markers:** absolute **CD4 count** correlates best; also beta-2-microglobulin *(printed microreceptor)*, p24 antigen, interleukin-2 receptor, IgA, impaired delayed hypersensitivity.
+* **OraSure:** FDA approved; blood-derived fluid **from the gum**, not saliva; as accurate as blood.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Screen with the sensitive test, confirm with the specific one** *(TOM p853)*.
+
+**Must-draw:** Four ELISA wells in order (antigen, serum antibody, conjugate, color), and a blot strip with env, pol and gag bands. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### ELISA versus Western Blot (TOM p852-853)
+
+| Feature | ELISA | Western blot |
+| --- | --- | --- |
+| Use | Screening | Confirmation |
+| Strength | Sensitive | Specific |
+| Antigen | Whole virus particle | Separated viral proteins |
+| Reading | Color | Bands |
+
+
+##### Antibody Test versus Viral Load (TOM p852-853)
+
+| Feature | ELISA, Western blot | Viral load |
+| --- | --- | --- |
+| Measures | Antibody | Amount of virus |
+| Use | Diagnosis | Progress and treatment |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four ELISA wells in order (antigen, serum antibody, conjugate, color), and a blot strip with env, pol and gag bands.
+
+
+### High-Yield Viva Voce Pearls
+- Expand ELISA. (Answer: Enzyme-linked immunosorbent assay [TOM p852].)
+- What is the antigen in ELISA? (Answer: Prepared whole HIV particle [TOM p852].)
+- What does a color change mean? (Answer: Antibodies are present [TOM p852].)
+- False positive rate of ELISA? (Answer: 5 to 25 per 1000 [TOM p853].)
+- Two causes of a false positive? (Answer: Multiple pregnancies and syphilis [TOM p853].)
+- Cause of a false negative? (Answer: Testing before seroconversion [TOM p853].)
+- Which test confirms? (Answer: Western blot [TOM p853].)
+- Three protein groups? (Answer: env, pol and gag [TOM p853].)
+- What is indeterminate? (Answer: Reaction with only one of the three groups [TOM p853].)
+- Two viral load methods? (Answer: PCR and branched DNA [TOM p853].)
+- What is a high viral load? (Answer: 5,000 to one million copies or more [TOM p853].)
+- Does undetectable mean cured? (Answer: No [TOM p853].)
+- How early can p24 detect infection? (Answer: Within 45 days [TOM p853].)
+- Is OraSure a saliva test? (Answer: No, it uses fluid from the gum [TOM p853].)
+
+
+---
+
+<a id='om_m32_hiv_management'></a>
+## Management of AIDS and HAART
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- HAART: two NRTI with one or two protease inhibitors, or with an NNRTI (TOM p854).
+- NRTI zidovudine group; NNRTI nevirapine group; PI indinavir group; fusion inhibitor enfuvirtide (TOM p854).
+- It lowers oral lesions, infection, morbidity and mortality (TOM p854).
+- CD4 and viral load every 3 to 4 months (TOM p854).
+- Adverse: immune reconstitution syndrome (TOM p854).
+
+> [!TIP]
+> **Clinical Pearl:** Remember the endings: -vudine blocks the copier, -navir blocks the cutter (TOM p854).
+
+> [!NOTE]
+> **Layman's Intuition — Guards at Three Gates:**
+> One guard at the entrance, one at the copying desk, one at the packing table. Two guards at the desk and one at packing is the usual team.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the management of AIDS.
+* **Short Notes (5 Marks each):** (a) HAART; (b) Classification of antiretroviral drugs; (c) Immunotherapy in AIDS.
+* **Brief Answers (2 Marks each):** (1) NNRTI; (2) IRIS; (3) Agents that inactivate HIV.
+
+
+#### 2. Antiretroviral Drugs
+
+### Table 32.3 *(TOM p854)*
+
+| Class | Drugs | Action |
+| :--- | :--- | :--- |
+| **Nucleoside or nucleotide analogs (NRTI)** | Abacavir, didanosine, emtricitabine, lamivudine, stavudine, tenofovir, zalcitabine, zidovudine | Compete with natural nucleoside during reverse transcription; faulty proviral DNA |
+| **Non-nucleoside inhibitors (NNRTI)** | Delavirdine, efavirenz, nevirapine | Non-competitive inhibitors of the enzyme |
+| **Protease inhibitors (PI)** | Amprenavir, atazanavir, fosamprenavir, indinavir, lopinavir/ritonavir, nelfinavir, ritonavir, saquinavir | Make non-infective virus that the immune system can destroy |
+| **Fusion inhibitor** | Enfuvirtide | Action not described |
+
+* **Virus adsorption inhibitors:** polyanionic compounds shield gp-120.
+* **Coreceptor antagonists:** act at CXCR4 (X4) and CCR5 (R5).
+
+
+#### 3. HAART
+
+### Highly Active Antiretroviral Therapy *(TOM p854)*
+* **Two NRTI with one or two PI**, or **two NRTI with one NNRTI**.
+* Changed the epidemic: survival up; fewer oral manifestations and opportunistic infections; less morbidity and mortality.
+
+### Flow Chart 32.1 *(TOM p854)*
+Laboratory diagnosis, then initial assessment (clinical evaluation; CD4, viral load and other tests; psychosocial assessment), then **CD4 and viral load every 3 to 4 months**. When indicated: preparation, start of HAART, **lifelong treatment and monitoring**.
+
+**Adverse:** immune restoration disease: IRS, **IRIS** (immune reconstitution inflammatory syndrome), IRD.
+
+
+#### 4. Immune-Based Treatment
+
+### Older Measures in the Book *(TOM p854)*
+
+| Method | Idea |
+| :--- | :--- |
+| **Interferon** | Glycoprotein; antiviral, antiproliferative, immunomodulator. **Type I** alpha and beta: leukocytes and fibroblasts. **Type II** gamma: lymphocytes and monocytes; stimulates macrophages. Low dose raises antibody formation |
+| **Thymic replacement** | Fetal thymus, cultured epithelium or thymic hormone, to mature T cells |
+| **Lymphokines, cytokines** | Interleukin-1 (macrophage) stimulates interleukin-2, which maintains T cells; results not significant in AIDS |
+| **Bone marrow transplant** | Syngeneic or allogenic; success in severe congenital defects |
+| **Monoclonal antibody** | Against T cell antigens; used in T cell leukemia |
+| **Intravenous immunoglobulin** | Fewer bacterial and viral infections; hyperimmune globulin may help AIDS or ARC |
+
+
+#### 5. Inactivating the Virus
+
+### On Instruments *(TOM p854)*
+Autoclave or hot air oven; **glutaraldehyde 2 percent; hypochlorite 10,000 ppm** (1 in 10 household bleach); alcohols.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Copy, cut, enter: the three steps that drugs block** *(TOM p854)*.
+* Drug lists are the book's; several are no longer used (extra).
+
+**Must-draw:** A CD4 cell with four blocked points: fusion at the surface, reverse transcriptase (NRTI and NNRTI), and protease at the exit. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### NRTI versus NNRTI versus PI (TOM p854)
+
+| Feature | NRTI | NNRTI | PI |
+| --- | --- | --- | --- |
+| Enzyme | Reverse transcriptase | Reverse transcriptase | Protease |
+| How | Competes | Non-competitive | Non-infective virus results |
+| Example | Zidovudine | Nevirapine | Indinavir |
+
+
+##### Type I versus Type II Interferon (TOM p854)
+
+| Feature | Type I | Type II |
+| --- | --- | --- |
+| Name | Alpha, beta | Gamma |
+| Source | Leukocyte, fibroblast | Lymphocyte, monocyte |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A CD4 cell with four blocked points: fusion at the surface, reverse transcriptase (NRTI and NNRTI), and protease at the exit.
+
+
+### High-Yield Viva Voce Pearls
+- What does HAART stand for? (Answer: Highly active antiretroviral therapy [TOM p854].)
+- Usual combination? (Answer: Two NRTI with one or two protease inhibitors [TOM p854].)
+- Alternative combination? (Answer: Two NRTI with one NNRTI [TOM p854].)
+- Three NRTI? (Answer: Zidovudine, lamivudine and stavudine [TOM p854].)
+- Three NNRTI? (Answer: Delavirdine, efavirenz and nevirapine [TOM p854].)
+- Name a fusion inhibitor. (Answer: Enfuvirtide [TOM p854].)
+- How do protease inhibitors work? (Answer: They lead to a non-infective virus [TOM p854].)
+- How often are CD4 and viral load checked? (Answer: Every 3 to 4 months [TOM p854].)
+- What is IRIS? (Answer: Immune reconstitution inflammatory syndrome [TOM p854].)
+- Effect of HAART on oral lesions? (Answer: A dramatic reduction [TOM p854].)
+- Source of gamma interferon? (Answer: Lymphocytes and monocytes [TOM p854].)
+- Glutaraldehyde strength against HIV? (Answer: 2 percent [TOM p854].)
+- Hypochlorite strength? (Answer: 10,000 ppm [TOM p854].)
+- Which co-receptors are drug targets? (Answer: CXCR4 and CCR5 [TOM p854].)
+
+
+---
+
+<a id='om_m32_hiv_dental_safety'></a>
+## Preventing HIV in the Dental Clinic and Post-Exposure Prophylaxis
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Sterilize or discard every instrument (TOM p852).
+- Protect from blood aerosol; dispose of clinical waste (TOM p852).
+- After a prick: soap and water, no finger in the mouth, report (TOM p855).
+- PEP within 2 hours; not after 72 hours (TOM p855).
+- Retrovir 200 mg TID, Epivir 150 mg BID, indinavir 800 mg TID for 4 weeks (TOM p855).
+
+> [!TIP]
+> **Clinical Pearl:** Two numbers to know with a needle in your thumb: 2 hours and 72 hours (TOM p855).
+
+> [!NOTE]
+> **Layman's Intuition — Wet Cement:**
+> Footprints can be smoothed while the cement is wet, in the first 2 hours. After 72 hours it has set.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe the prevention of HIV transmission in dental practice and post-exposure prophylaxis.
+* **Short Notes (5 Marks each):** (a) Post-exposure prophylaxis; (b) Guidelines to protect the dentist; (c) Prevention of AIDS in the community.
+* **Brief Answers (2 Marks each):** (1) First aid after a needle prick; (2) Time limits of PEP.
+
+
+#### 2. Protecting the Dental Team
+
+### Five Guidelines *(TOM p852)*
+1. **Redesign** instruments of procedures with a high risk of injury.
+2. **Sterilize** all instruments before reuse, or discard.
+3. **Waste:** protect from blood-contaminated aerosols; proper disposal.
+4. **Injury protocol:** define the risk; vaccine or other preventive measure.
+5. **Know the HIV status** when it matters: for the diagnosis and treatment of oral lesions, and to assess risk after an injury.
+
+
+#### 3. Prevention in the Community
+
+### Public Measures *(TOM p852)*
+Education and counseling; avoid suspect, high-risk and multiple partners, intimate kissing and oral contact; disposable syringes; donor screening; training of healthcare workers.
+
+
+#### 4. After an Exposure
+
+### First Aid *(TOM p855)*
+1. Do not panic. **Do not put the pricked finger in the mouth.**
+2. Wash with **soap and water**; bleach is not required.
+3. **Report** immediately.
+4. Begin PEP **within 2 hours**; not recommended **after 72 hours**.
+
+### Drugs for 4 Weeks *(TOM p855)*
+
+| Drug | Dose |
+| :--- | :--- |
+| **Retrovir** (zidovudine) | 200 mg three times daily |
+| **Epivir** (lamivudine) | 150 mg twice daily |
+| **Crixivan** (indinavir; printed cridvan) | 800 mg three times daily |
+
+**[NOTE]** Current PEP uses other drugs: call the local PEP service (extra).
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Wash, report, start: in that order, inside 2 hours** *(TOM p855)*.
+
+**Must-draw:** A clock from 0 to 72 hours: wash at 0, report, green zone to 2 hours, red bar at 72 hours, with the three drugs for 4 weeks. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Do and Do Not After a Prick (TOM p855)
+
+| Do | Do not |
+| --- | --- |
+| Wash with soap and water | Suck the finger |
+| Report at once | Panic |
+| Start within 2 hours | Start after 72 hours |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** A clock from 0 to 72 hours: wash at 0, report, green zone to 2 hours, red bar at 72 hours, with the three drugs for 4 weeks.
+
+
+### High-Yield Viva Voce Pearls
+- First aid for a needle prick? (Answer: Wash with soap and water [TOM p855].)
+- Is bleach needed? (Answer: No [TOM p855].)
+- What must not be done with the finger? (Answer: Put it in the mouth [TOM p855].)
+- When should PEP begin? (Answer: Within 2 hours [TOM p855].)
+- When is PEP not recommended? (Answer: After 72 hours [TOM p855].)
+- Duration of PEP? (Answer: 4 weeks [TOM p855].)
+- Retrovir dose in PEP? (Answer: 200 mg three times daily [TOM p855].)
+- Epivir dose in PEP? (Answer: 150 mg twice daily [TOM p855].)
+- Third drug in the book? (Answer: Indinavir 800 mg three times daily [TOM p855].)
+- What happens to an unsterilized instrument? (Answer: Sterilize it before further use or discard it [TOM p852].)
+- Two reasons to know the HIV status? (Answer: Diagnosis of oral lesions and assessment of risk after injury [TOM p852].)
+- One step at the blood bank? (Answer: Screen the donor [TOM p852].)
+
+
+---
+
 <a id='rad_r01_discovery_and_pioneers'></a>
 ## Discovery of X-rays and the Pioneers of Dental Radiology
 **Category:** Radiology: Physics and Biology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
@@ -79228,6 +81080,28 @@ Head not centred - ramus and posterior teeth **unequally magnified**: the side *
 | **Immune deficiency** | B: bacteria. T: virus, fungus | IgA-depleted blood (TOM p804-805) |
 | **Anaphylaxis** | Epinephrine 1:1000 IM | Aminophylline 250 mg over 10 minutes (TOM p805-806) |
 | **Syncope; shock** | Fast then slow pulse; thready pulse | Legs up; Ringer's lactate (TOM p806-807) |
+
+
+#### 38. Oral Medicine Chapter 32: AIDS
+
+| Item | Value | Note |
+| :--- | :--- | :--- |
+| **AIDS** | First cases June 1981; sexual route 90 percent | Perinatal 13 percent; saliva rare (TOM p842-843) |
+| **HIV** | Retrovirus, 90 to 120 nm | RNA; reverse transcriptase, integrase, protease (TOM p843) |
+| **Mechanism** | gp120 to CD4 with CCR-5 | Below 200 CD4: AIDS; window 1 to 3 months (TOM p844) |
+| **CDC 1993** | A, B, C by 1, 2, 3 | Cut-offs 500 and 200 per microliter (TOM p844) |
+| **WHO staging** | Four clinical stages, no CD4 | Thrush and hairy leukoplakia: stage 3 (TOM p845) |
+| **ARC** | Two symptoms, two tests, 3 months | Weight loss 15 lb or 10 percent (TOM p846) |
+| **EC group 1** | Candidiasis, hairy leukoplakia, Kaposi's, lymphoma, periodontal | Strongly associated (TOM p847) |
+| **Candidiasis** | Four patterns | Clotrimazole 10 mg troche 5 times daily (TOM p847-848) |
+| **Periodontal disease** | Red band; crater; no pocket | Metronidazole 250 mg four times daily (TOM p848-849) |
+| **Herpes** | Wider simplex, longer zoster | Acyclovir; foscarnet (TOM p849) |
+| **Hairy leukoplakia** | Epstein-Barr virus, lateral tongue | Does not rub off (TOM p849-850) |
+| **Kaposi's sarcoma** | HHV-8; hard palate | Vinblastine 0.1 to 0.2 mg/mL; 800 cGy (TOM p850-851) |
+| **Uncommon lesions** | HPV, CMV, aphthae, DILS, ITP | Thalidomide short term (TOM p851-852) |
+| **Tests** | ELISA screens, Western blot confirms | env, pol, gag bands (TOM p852-853) |
+| **HAART** | Two NRTI with PI or NNRTI | CD4 and load every 3 to 4 months (TOM p854) |
+| **Needle prick** | Soap and water; PEP in 2 hours | Not after 72 hours; 4 weeks (TOM p855) |
 
 
 ### High-Yield Viva Voce Pearls

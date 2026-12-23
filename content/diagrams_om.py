@@ -11112,3 +11112,237 @@ LAYMAN_ANALOGIES.update({
 })
 
 FLASHCARDS.update(_cards25(_chapters_of("om_specific_system_disorders")))
+
+
+# ---------------------------------------------------------------- TOM Chapter 32 (acquired immunodeficiency syndrome)
+
+def _hiv32(x, y, s=1.0, inside=False):
+    """Virus in section: envelope with knobs, shell, cone core."""
+    import math as _m
+    r = "".join(_line(x + 44 * s * _m.cos(a), y + 44 * s * _m.sin(a), x + 54 * s * _m.cos(a), y + 54 * s * _m.sin(a), "#fbbf24") + _oval(x + 57 * s * _m.cos(a), y + 57 * s * _m.sin(a), 4 * s, 4 * s, "#fbbf24", "none", 0) for a in (i * _m.pi / 7 for i in range(14)))
+    r += _oval(x, y, 45 * s, 45 * s, "#7f1d1d", "#fca5a5", 3 * s)
+    r += _path(" ".join(("M" if i == 0 else "L") + f"{x + 34 * s * _m.cos(i * _m.pi / 3 + 0.52):.0f} {y + 34 * s * _m.sin(i * _m.pi / 3 + 0.52):.0f}" for i in range(6)) + " Z", "#93c5fd", 2 * s, "#1e3a8a")
+    r += _path(f"M{x - 15 * s} {y - 19 * s} H{x + 15 * s} L{x + 6 * s} {y + 21 * s} H{x - 6 * s} Z", "#e2e8f0", 1.5 * s, "#475569")
+    return r + "".join(_path(f"M{x + k * s} {y - 13 * s} q{4 * s} {7 * s} 0 {13 * s} q{-4 * s} {6 * s} 0 {12 * s}", c, 2 * s) for k, c in ((-4, "#fde047"), (4, "#fde047")))
+
+
+def _svg_m32_intro():
+    def sp(x, y):
+        r = _hiv32(x, y, 0.85)
+        for a, b, n, t, c in ((-190, -52, "Sexual", "90 percent", _RED), (-190, 2, "Blood", "needles, transfusion", _RED), (-190, 56, "Mother to child", "13 percent", _YEL), (190, -52, "Shared needle in hospital", "patient to patient", _YEL), (190, 2, "Healthcare worker", "patient to worker", _YEL), (190, 56, "Saliva", "rare", _GRN)):
+            k = 1 if a > 0 else -1
+            r += (_arr(x + 58 * k, y + b * 0.5, x + a - 12 * k, y + b, c) if n != "Saliva" else _path(f"M{x + 58} {y + 28} L{x + 178} {y + 56}", _GRN, 2, "none", "5,5")) + _t(x + a, y + b, n, c, 12.5, "start" if k > 0 else "end", "700") + _t(x + a, y + b + 15, t, _WHT, 11, "start" if k > 0 else "end")
+        return r
+    return _m12("AIDS: MODES OF TRANSMISSION (TOM p842-844)", [("SIX ROUTES", sp, [])],
+        [("Acquired", _YEL), ("Immune", _YEL), ("Deficiency", _YEL), ("Syndrome", _YEL)],
+        [("First cases June 1981: five young men with Pneumocystis carinii. Age 25 to 49 years", _WHT)], cap=10, art=170)
+
+
+def _svg_m32_virus():
+    v = lambda x, y: _hiv32(x, y, 1.3) + _lb30(x, y, [(74, -8, "gp120 knob", _YEL, 1), (-50, -28, "envelope", _RED, -1), (-36, 14, "icosahedral shell", "#93c5fd", -1), (6, 18, "cone core, two RNA", _WHT, 1)], 96)
+    s = lambda x, y: _step28(x, y + 10, [("Viral RNA", "#fbbf24"), ("Single-stranded DNA", "#60a5fa"), ("Double-stranded DNA: provirus", "#c084fc"), ("Joins the host chromosome", "#f87171")], 250) + _t(x, y + 93, "reverse transcriptase starts it", _WHT, 11)
+    return _m12("HUMAN IMMUNODEFICIENCY VIRUS (TOM p843)", [("SECTION", v, []), ("RNA TO PROVIRUS", s, [])],
+        [("90 to 120 nm", _WHT), ("Retrovirus", _WHT), ("Target: T4 cell", _RED), ("Killed by heat", _GRN)],
+        [("Core enzymes: reverse transcriptase, integrase, protease", _YEL)], cap=12, art=185)
+
+
+def _svg_m32_mech():
+    def dock(x, y):
+        r = _oval(x + 84, y + 6, 72, 66, "#1e3a8a", "#93c5fd", 2.5) + _oval(x + 100, y + 8, 30, 28, "#3b82f6", "none", 0) + _hiv32(x - 84, y, 0.8)
+        r += _path(f"M{x - 2} {y - 12} H{x + 12} M{x - 2} {y - 20} V{y - 4}", "#86efac", 5) + _path(f"M{x + 2} {y + 26} H{x + 16} M{x + 2} {y + 19} V{y + 33}", "#f472b6", 5)
+        return r + _t(x - 8, y - 32, "CD4", _GRN, 12, weight="700") + _t(x - 8, y + 50, "CCR-5", "#f9a8d4", 12, weight="700") + _t(x - 84, y + 68, "gp120 binds", _YEL, 11.5) + _t(x + 100, y + 12, "T4 cell", _WHT, 12)
+    def cur(x, y):
+        r = _line(x - 160, y - 70, x - 160, y + 56, "#94a3b8") + _line(x - 160, y + 56, x + 165, y + 56, "#94a3b8") + _path(f"M{x - 160} {y - 40} Q{x - 140} {y - 62} {x - 120} {y - 52} Q{x - 40} {y - 34} {x + 40} {y} T{x + 160} {y + 48}", "#60a5fa", 3.5)
+        return r + _line(x - 160, y + 20, x + 165, y + 20, "#ef4444", "5,4") + _t(x - 150, y + 36, "200 per mm3", _RED, 11, "start") + _t(x + 118, y + 6, "AIDS", _RED, 13, weight="700") + _t(x - 20, y - 48, "CD4 count", "#93c5fd", 12, "start") + _t(x, y + 74, "time", _WHT, 11)
+    return _m12("HOW HIV WORKS (TOM p844)", [("DOCKING", dock, []), ("CD4 FALLS", cur, [])],
+        [("TNF and interleukin-6 raise CD4 first", _WHT), ("Lymph nodes destroyed", _RED), ("Dormant: incubation period", _WHT)],
+        [("Window period 1 to 3 months: the test is negative but the person is infectious", _YEL)], cap=14, art=170)
+
+
+def _svg_m32_cdc():
+    def grid(x, y):
+        r = ""
+        for j, (n, t) in enumerate((("A", "no symptoms, PGL, acute"), ("B", "symptoms, not A or C"), ("C", "AIDS indicator"))):
+            r += _t(x - 110 + 170 * j, y - 74, n, _YEL, 16, weight="700") + _t(x - 110 + 170 * j, y - 60, t, _WHT, 11)
+        for i, (a, b) in enumerate((("over 500", "28 percent and over"), ("200 to 499", "14 to 28 percent"), ("below 200", "below 14 percent"))):
+            yy = y - 50 + 46 * i
+            r += _t(x - 210, yy + 18, a, _YEL, 12, "end", "700") + _t(x - 210, yy + 33, b, _WHT, 11, "end")
+            for j, c in enumerate(("#1e3a8a", "#78350f", "#7f1d1d")):
+                r += f'<rect x="{x - 190 + 170 * j}" y="{yy}" width="160" height="40" rx="6" fill="{c if i < 2 else "#b91c1c"}" stroke="#94a3b8"/>' + _t(x - 110 + 170 * j, yy + 26, "ABC"[j] + str(i + 1), "#ffffff", 16, weight="700")
+        return r
+    return _m12("CDC CLASSIFICATION, 1993 (TOM p844-845)", [("CD4 PER MICROLITER BY CLINICAL CATEGORY", grid, [("Bottom row and C column fall in the AIDS definition", _RED)])],
+        [("B: thrush, hairy leukoplakia, zoster, ITP", _YEL), ("C: esophageal Candida, Kaposi's, Pneumocystis", _RED)],
+        [("Added in 1993: pulmonary tuberculosis, recurrent pneumonia, invasive cervical cancer", _WHT)], cap=30, art=190)
+
+
+def _svg_m32_who():
+    def st(x, y):
+        r = ""
+        for i, (a, b, d, c) in enumerate((("1", "Lymph nodes", "or no symptom", "#34d399"), ("2", "Angular cheilitis, ulcers", "zoster; weight under 10 percent", "#fbbf24"), ("3", "Thrush, hairy leukoplakia, ANUG", "weight over 10 percent", "#fb923c"), ("4", "Kaposi's sarcoma", "wasting, Pneumocystis", "#ef4444"))):
+            h = 46 + 34 * i
+            r += f'<rect x="{x - 400 + 202 * i}" y="{y + 84 - h}" width="196" height="{h}" fill="{c}" opacity="0.28"/>' + _line(x - 400 + 202 * i, y + 84 - h, x - 204 + 202 * i, y + 84 - h, c) + _t(x - 302 + 202 * i, y + 74 - h, a, c, 22, weight="700") + _t(x - 302 + 202 * i, y + 102 - h, b, _WHT, 11.5, weight="700") + _t(x - 302 + 202 * i, y + 118 - h, d, _WHT, 11)
+        return r
+    return _m12("WHO CLINICAL STAGING OF HIV (TOM p845)", [("FOUR STEPS", st, [])],
+        [("No CD4 count needed", _GRN), ("1990, revised 2007", _WHT), ("Hemoglobin below 8, platelets below 50,000: stage 3", _YEL)],
+        [("USPHS-CDC groups: I acute, II asymptomatic, III PGL, IV other disease (A to E)", _WHT)], cap=10, art=200)
+
+
+def _svg_m32_arc():
+    b = lambda x, y: _bod30(x, y, [(0, -62, "dementia, toxoplasmosis", _RED, 1), (0, -50, "candidiasis, ulcers", _YEL, -1), (6, -42, "large nodes", _YEL, 1), (-9, -20, "Pneumocystis", _RED, -1), (4, 0, "diarrhea: Cryptosporidium", _WHT, 1), (-12, 26, "skin: rash, Kaposi's", "#d8b4fe", -1)],
+        _oval(x, y - 62, 6, 5, "#f87171", "none", 0) + _oval(x, y - 50, 4, 2.5, "#fde047", "none", 0) + _dots([(x - 7, y - 42), (x + 7, y - 42)], 3.5, "#fbbf24") + _oval(x - 9, y - 20, 7, 11, "#f87171", "none", 0) + _oval(x + 9, y - 20, 7, 11, "#f87171", "none", 0) + _oval(x, y, 10, 7, "#fda4af", "none", 0) + _dots([(x - 12, y + 26), (x - 9, y + 40), (x + 11, y + 32)], 3, "#a855f7"))
+    a = lambda x, y: _oval(x - 86, y - 24, 46, 40, "none", "#fbbf24", 3) + _t(x - 86, y - 24, "2", _YEL, 26, weight="700") + _t(x - 86, y - 4, "symptoms", _WHT, 11) + _oval(x + 10, y - 24, 46, 40, "none", "#60a5fa", 3) + _t(x + 10, y - 24, "2", "#93c5fd", 26, weight="700") + _t(x + 10, y - 4, "tests", _WHT, 11) + _oval(x + 106, y - 24, 46, 40, "none", "#34d399", 3) + _t(x + 106, y - 24, "3", _GRN, 26, weight="700") + _t(x + 106, y - 4, "months", _WHT, 11) + _t(x + 10, y + 44, "weight loss 15 lb or 10 percent; fever 38.5 C", _WHT, 11) + _t(x + 10, y + 62, "low T helper cells, anemia, low platelets", _WHT, 11)
+    return _m12("CLINICAL FEATURES OF AIDS (TOM p846)", [("BODY MAP", b, []), ("AIDS-RELATED COMPLEX", a, [])],
+        [("Acute: like mononucleosis", _WHT), ("PGL: cervical, occipital, axillary", _WHT), ("Lymphoma of the CNS", _RED)],
+        [("Pneumocystis carinii is the commonest opportunistic infection", _RED)], cap=12, art=180)
+
+
+def _svg_m32_oral():
+    def m(x, y):
+        r = _oval(x, y, 120, 84, "#4c0519", "#e58aa5", 8) + _path(f"M{x - 100} {y - 36} Q{x} {y - 84} {x + 100} {y - 36} Q{x} {y - 22} {x - 100} {y - 36} Z", "#881337", 1.5, "#fda4af") + "".join(f'<rect x="{x - 60 + 20 * i}" y="{y + 52}" width="18" height="18" rx="4" fill="#f1f5f9"/>' for i in range(6)) + _path(f"M{x - 62} {y + 72} H{x + 60}", "#ef4444", 5)
+        r += _path(f"M{x - 52} {y + 50} Q{x - 70} {y - 10} {x} {y - 14} Q{x + 70} {y - 10} {x + 52} {y + 50} Z", "#881337", 1.2, _TNG) + "".join(_path(f"M{x + k * (54 - 2 * abs(i - 1))} {y + 4 + 12 * i} l{-k * 14} 5", "#f8fafc", 5) for k in (-1, 1) for i in range(4))
+        r += _pat(x - 38, y - 44, ((-16, -6), (0, -11), (16, -4), (10, 8), (-12, 8)), "#f8fafc") + _pat(x + 40, y - 44, ((-14, -8), (4, -10), (14, 0), (6, 9), (-12, 7)), "#7e22ce")
+        r += _blob(x + 80, y + 18, 15, "#be123c", "#fecdd3", 2)
+        return r + _lb30(x, y, [(-46, -44, "1 candidiasis", _WHT, -1), (50, -44, "3 Kaposi's sarcoma", "#d8b4fe", 1), (-52, 16, "2 hairy leukoplakia", _WHT, -1), (56, 71, "5 red gingival band", _RED, 1), (90, 16, "4 lymphoma: mass of palate or gingiva", _YEL, 1)], 142, 12)
+    return _m12("ORAL MANIFESTATIONS OF HIV (TOM p846-847)", [("EC GROUP 1: STRONGLY ASSOCIATED", m, [])],
+        [("Group 2: pigment, salivary gland, purpura, herpes, HPV", _WHT), ("Group 3: aphthae, facial palsy, CMV, molluscum", _WHT)],
+        [("95 percent have head and neck lesions, 55 percent important oral ones", _YEL)], cap=10, art=195)
+
+
+def _svg_m32_candida():
+    t = lambda ov: (lambda x, y: _tng(x, y, 0.95, over=ov(x, y)))
+    a = t(lambda x, y: "".join(_pat(x + p, y + q, ((-10, -7), (3, -11), (11, 0), (4, 9), (-9, 7)), "#f8fafc") for p, q in ((-20, -2), (12, 8), (-10, 26), (18, -14))) + _oval(x - 2, y + 6, 8, 6, "#dc2626", "none", 0))
+    b = t(lambda x, y: _pat(x, y + 8, ((-24, -26), (0, -34), (24, -24), (22, 16), (0, 30), (-22, 16)), "#dc2626"))
+    c = t(lambda x, y: _pat(x, y + 4, ((-22, -14), (0, -22), (24, -12), (18, 14), (-6, 20), (-24, 10)), "#e2e8f0", "#94a3b8", 3))
+    d = lambda x, y: _lip20(x, y, 0.95, "".join(_glow(x + k * 58, y, 13, 14, "#dc2626", 0.8) + _path(f"M{x + k * 50} {y} L{x + k * 70} {y + 6} M{x + k * 52} {y + 2} L{x + k * 66} {y - 7}", "#450a0a", 2.4) for k in (-1, 1)))
+    return _m12("CANDIDIASIS IN HIV (TOM p847-848)", [("PSEUDOMEMBRANOUS", a, [("Wipes off; red below", _YEL)]), ("ERYTHEMATOUS", b, [("Often overlooked", _RED)]), ("HYPERPLASTIC", c, [("Firm; does not scrape", _YEL)]), ("ANGULAR CHEILITIS", d, ["One or both corners"])],
+        [("Hard palate, tongue, soft palate", _WHT), ("Burning, altered taste", _WHT), ("CD4 falling", _RED)],
+        [("Clotrimazole troche 10 mg five times daily; fluconazole if immunity is very low", _GRN)], cap=40, art=150)
+
+
+def _svg_m32_perio():
+    a = lambda x, y: _gum(x, y, "#dc2626", n=4, tw=42)
+    b = lambda x, y: _gum(x, y, n=4, tw=42) + "".join(_path(f"M{x - 42 + 42 * i - 13} {y + 12} Q{x - 42 + 42 * i} {y + 26} {x - 42 + 42 * i + 13} {y + 12} L{x - 42 + 42 * i + 6} {y - 6} H{x - 42 + 42 * i - 6} Z", "#dc2626", 2, "#fef3c7") for i in range(3))
+    c = lambda x, y: "".join(_tooth(x + d, y - 16, 74, s=1.5) for d in (-46, 0, 46)) + _path(f"M{x - 84} {y + 4} H{x - 62} Q{x - 40} {y + 44} {x} {y + 46} Q{x + 40} {y + 44} {x + 62} {y + 4} H{x + 84} V{y + 66} H{x - 84} Z", "#be185d", 2, "#f9a8d4", "") + _t(x, y + 60, "bone and gingiva gone", "#7f1d1d", 11, weight="700")
+    return _m12("PERIODONTAL DISEASE IN HIV (TOM p848-849)", [("LINEAR GINGIVAL ERYTHEMA", a, [("Red band in a clean mouth", _YEL)]), ("NECROTIZING GINGIVITIS", b, [("Ulcer at the papilla; heals as a crater", _YEL)]), ("NECROTIZING PERIODONTITIS", c, [("Lost together: no pocket", _RED)])],
+        [("Severe pain, rapid onset", _RED), ("Povidone-iodine, chlorhexidine", _GRN), ("Metronidazole 250 mg, 4 times daily", _GRN)],
+        [("Necrotizing stomatitis: dead bone may sequestrate, like noma", _RED)], cap=42, art=155)
+
+
+def _svg_m32_herpes():
+    lip = lambda x, y: _lip20(x, y, 1.05, _glow(x + 34, y - 18, 24, 15, "#dc2626", 0.7) + _ves28(x + 34, y - 18, ((-14, 0), (-4, -7), (6, 1), (14, -6), (-2, 8), (12, 9)), 5))
+    pal = lambda x, y: _pal20(x, y - 4, over=_ves28(x - 22, y - 10, ((-8, -20), (4, -10), (-14, -4), (2, 6), (-10, 14), (6, 20)), 5) + _path(f"M{x} {y - 60} V{y + 44}", "#fde047", 1.6, "none", "5,4") + _path(f"M{x - 52} {y + 4} l10 -8 l8 10 l-6 12 l-10 -2 Z", "#78350f", 1.5, "#fef3c7")) + _lb30(x, y, [(-46, 4, "dead bone", _YEL, -1), (0, -48, "stops at the midline", _YEL, 1)], 66)
+    return _m12("HERPES IN HIV (TOM p849)", [("HERPES SIMPLEX", lip, [("Heals in 7 to 10 days; wider inside the mouth", _WHT)]), ("HERPES ZOSTER", pal, [("Lasts longer; teeth and bone may be lost", _RED)])],
+        [("Simplex: acyclovir 30 mg/kg/day", _GRN), ("Resistant: foscarnet", _GRN), ("Zoster: 15 to 30 mg/kg/day IV, 10 to 15 days", _GRN)],
+        [("A simplex ulcer lasting over 1 month indicates AIDS (TOM p845)", _RED)], cap=36, art=155)
+
+
+def _svg_m32_hairy():
+    t = lambda x, y: _tng(x, y, 1.15, over="".join(_path(f"M{x + k * (59 - abs(i - 2) * 2.2)} {y - 24 + 14 * i} l{-k * 19} 4", "#f8fafc", 6) for k in (-1, 1) for i in range(6))) + _lb30(x, y, [(56, 8, "corrugated white folds", _WHT, 1)], 74)
+    def sec(x, y):
+        r = _path(f"M{x - 120} {y + 14} " + " ".join(f"L{x - 114 + 16 * i} {y - 40 + (i % 3) * 7} L{x - 106 + 16 * i} {y + 4}" for i in range(15)) + f" L{x + 122} {y + 14} Z", "#94a3b8", 1, "#f8fafc") + f'<rect x="{x - 120}" y="{y + 6}" width="242" height="38" fill="#f9a8d4"/><rect x="{x - 120}" y="{y + 44}" width="242" height="22" fill="#5b3a4a"/>'
+        return r + "".join(_oval(x + a, y + 22, 10, 9, "#fdf2f8", "#be185d", 1.2) + _oval(x + a, y + 22, 3.5, 3.5, "#7e22ce", "none", 0) for a in (-92, -52, -12, 28, 68, 104)) + _t(x, y + 84, "hair-like keratin; EBV in the epithelium", _YEL, 11.5)
+    return _m12("HAIRY LEUKOPLAKIA (TOM p849-850)", [("LATERAL BORDER OF THE TONGUE", lambda x, y: t(x - 50, y), []), ("SECTION", sec, [])],
+        [("Does not rub off", _RED), ("20 percent of asymptomatic HIV", _WHT), ("No EBV: pseudo hairy", _YEL), ("Flat on the ventral side", _WHT)],
+        [("Usually no treatment. Acyclovir, zidovudine, podophyllin or retinoid", _GRN)], cap=14, art=175)
+
+
+def _svg_m32_kaposi():
+    p = lambda x, y: _pal20(x, y - 4, over=_pat(x - 24, y - 24, ((-11, -7), (3, -10), (12, 0), (4, 9), (-10, 7)), "#9333ea") + _pat(x + 18, y - 14, ((-13, -10), (6, -12), (16, 2), (4, 12), (-13, 8)), "#7e22ce", "#fde68a", 2.5) + _blob(x + 2, y + 16, 14, "#3b0764", "#6b21a8", 2)) + _lb30(x, y, [(-34, -24, "macule", "#d8b4fe", -1), (32, -16, "plaque", "#d8b4fe", 1), (16, 18, "nodule", "#d8b4fe", 1)], 70)
+    f = lambda x, y: _face(x, y, 1.1) + _pat(x, y + 10, ((-10, -9), (8, -10), (12, 4), (2, 10), (-11, 5)), "#7e22ce") + _lb30(x, y, [(10, 10, "tip of the nose", "#d8b4fe", 1)], 62)
+    ty = lambda x, y: "".join(_t(x - 122, y - 58 + 38 * i, a, c, 12, "start", "700") + _t(x - 122, y - 43 + 38 * i, b, _WHT, 11, "start") for i, (a, b, c) in enumerate((("Classic", "older men, legs, slow", _YEL), ("African", "children, nodes, florid", _RED), ("AIDS", "20:1 male, palate, skin", "#d8b4fe"), ("Transplant", "after immunosuppression", _GRN))))
+    return _m12("KAPOSI'S SARCOMA (TOM p850-851)", [("HARD PALATE", p, []), ("FACE", lambda x, y: f(x - 34, y), []), ("FOUR TYPES", ty, [])],
+        [("HHV-8", _RED), ("Vascular endothelium", _WHT), ("One third of AIDS patients", _WHT), ("Teeth loosen", _RED)],
+        [("Scale the teeth first. Vinblastine 0.1 to 0.2 mg/mL into the lesion; radiation 800 cGy", _GRN)], cap=14, art=170)
+
+
+def _svg_m32_uncommon():
+    def tiles(x, y):
+        def wart(a, b): return _muc(a, b + 12, 120, 20) + "".join(_oval(a + p, b + q, 10, 10, "#f9a8d4", "#be185d", 1) for p, q in ((-16, 4), (-6, -8), (8, -8), (17, 4), (0, 2)))
+        def gland(a, b): return _blob(a, b, 24, "#b45309", "#fbbf24", 1.5) + _oval(a, b, 9, 9, "#7c3aed", "#ddd6fe", 2)
+        def ulc(a, b): return _tng(a, b, 0.48, v=False, over=_oval(a + 6, b + 4, 11, 8, "#fde68a", "#dc2626", 2.5))
+        def par(a, b): return _jowl23(a, b, "#fbbf24", True, 0.5)
+        def pet(a, b): return f'<rect x="{a - 46}" y="{b - 26}" width="92" height="52" rx="10" fill="#fda4af"/>' + _dots([(a - 30, b - 12), (a - 18, b + 6), (a - 4, b - 8), (a + 8, b + 12), (a + 26, b - 14)], 2.6, "#7f1d1d") + _oval(a + 26, b + 8, 11, 7, "#6b21a8", "none", 0)
+        def mol(a, b): return _muc(a, b + 14, 120, 18) + _path(f"M{a - 24} {b + 16} Q{a - 28} {b - 18} {a - 7} {b - 18} Q{a} {b - 6} {a + 7} {b - 18} Q{a + 28} {b - 18} {a + 24} {b + 16} Z", "#be185d", 1.5, "#fecdd3")
+        def lym(a, b): return _pal20(a, b, over=_oval(a + 14, b - 2, 22, 20, "#be123c", "#fecdd3")) if False else _oval(a, b, 44, 27, "#fda4af", "#881337") + _oval(a + 10, b, 21, 17, "#be123c", "#fecdd3")
+        def scc(a, b): return f'<rect x="{a - 46}" y="{b - 26}" width="92" height="52" rx="10" fill="#e58aa0"/>' + _oval(a, b, 24, 16, "#450a0a", "#fecaca", 6)
+        r = ""
+        for i, (n, f, c) in enumerate((("HPV wart", wart, _WHT), ("CMV: salivary gland", gland, _WHT), ("Aphthous ulcer", ulc, _YEL), ("Parotid swelling, DILS", par, _YEL), ("Purpura (ITP)", pet, _RED), ("Molluscum", mol, _WHT), ("Lymphoma", lym, _RED), ("Squamous carcinoma", scc, _RED))):
+            a, b = x - 306 + 204 * (i % 4), y - 54 + 98 * (i // 4)
+            r += f(a, b) + _t(a, b + 48, n, c, 12, weight="700")
+        return r
+    return _m12("UNCOMMON ORAL LESIONS OF AIDS (TOM p851-852)", [("EIGHT CONDITIONS", tiles, [])],
+        [("Major and herpetiform aphthae", _WHT), ("CD8 rises in DILS", _WHT), ("Blood on waking: ITP", _RED), ("Non-Hodgkin's lymphoma", _WHT)],
+        [("Ulcer: steroid locally, not systemically. Thalidomide only for a short time", _YEL)], cap=12, art=205)
+
+
+def _svg_m32_tests():
+    def el(x, y):
+        r = ""
+        for i, (n, k) in enumerate((("antigen", 0), ("serum", 1), ("conjugate", 2), ("color", 3))):
+            cx = x - 141 + 94 * i
+            r += _path(f"M{cx - 34} {y - 44} V{y + 34} Q{cx} {y + 46} {cx + 34} {y + 34} V{y - 44}", "#cbd5e1", 2.5, "#ca8a04" if k == 3 else "#0b1329") + _dots([(cx - 16, y + 28), (cx, y + 31), (cx + 16, y + 28)], 5, "#ef4444")
+            if k: r += "".join(_path(f"M{cx + a} {y + 21} V{y + 12} l-6 -7 M{cx + a} {y + 12} l6 -7", "#60a5fa", 2.5) for a in (-16, 0, 16))
+            if k > 1: r += "".join(_path(f"M{cx + a} {y + 2} V{y - 8} l-6 -7 M{cx + a} {y - 8} l6 -7", "#34d399", 2.5) for a in (-16, 0, 16))
+            r += _t(cx, y + 62, f"{i + 1} {n}", _WHT, 11.5) + (_arr(cx + 38, y, cx + 55, y) if i < 3 else "")
+        return r
+    def wb(x, y):
+        r = ""
+        for i, (n, b, c) in enumerate((("positive", (0, 1, 2), _RED), ("indeterminate", (2,), _YEL), ("negative", (), _GRN))):
+            cx = x - 74 + 92 * i
+            r += f'<rect x="{cx - 20}" y="{y - 62}" width="40" height="112" rx="4" fill="#f1f5f9"/>' + "".join(f'<rect x="{cx - 17}" y="{y - 46 + 36 * k}" width="34" height="8" fill="#1e3a8a"/>' for k in b) + _t(cx, y + 68, n, c, 11.5)
+        return r + "".join(_t(x - 104, y - 38 + 36 * k, n, _WHT, 12, "end") for k, n in enumerate(("env", "pol", "gag")))
+    return _m12("TESTS FOR HIV (TOM p852-853)", [("ELISA: SCREENING", el, []), ("WESTERN BLOT: CONFIRMATION", wb, [])],
+        [("False positive: pregnancies, lupus, syphilis", _WHT), ("False negative: too early", _RED), ("Viral load: PCR, bDNA", _WHT)],
+        [("Viral load follows progress. Undetectable does not mean cured", _YEL)], cap=14, art=160)
+
+
+def _svg_m32_haart():
+    def cell(x, y):
+        r = _oval(x, y, 250, 76, "#0b1f4d", "#93c5fd", 2.5) + _oval(x + 40, y, 80, 48, "#1e40af", "#93c5fd", 1.5) + _hiv32(x - 330, y, 0.6) + _hiv32(x + 330, y, 0.6) + _arr(x - 290, y, x - 256, y) + _arr(x + 256, y, x + 290, y)
+        r += _path(f"M{x - 200} {y} q10 -10 20 0 t20 0 t20 0", "#fde047", 3) + _arr(x - 130, y, x - 96, y) + _path(f"M{x - 84} {y - 6} q9 -8 18 0 t18 0 M{x - 84} {y + 5} q9 8 18 0 t18 0", "#f472b6", 2.5) + _t(x + 50, y + 4, "provirus in the nucleus", _WHT, 11.5) + _arr(x + 124, y, x + 158, y) + _dots([(x + 172, y - 10), (x + 184, y + 6), (x + 198, y - 8), (x + 212, y + 4)], 5, "#fde047")
+        for a, n, t, c in ((-268, "FUSION INHIBITOR", "enfuvirtide", "#34d399"), (-112, "NRTI and NNRTI", "zidovudine; nevirapine", "#fbbf24"), (192, "PROTEASE INHIBITOR", "indinavir", "#f87171")):
+            r += _path(f"M{x + a - 9} {y - 9} L{x + a + 9} {y + 9} M{x + a + 9} {y - 9} L{x + a - 9} {y + 9}", c, 5) + _line(x + a, y - 14, x + a, y - 84, c) + _t(x + a, y - 104, n, c, 12, weight="700") + _t(x + a, y - 90, t, _WHT, 11)
+        return r
+    return _m12("ANTIRETROVIRAL THERAPY (TOM p854)", [("WHERE THE DRUGS BLOCK", lambda x, y: cell(x, y + 24), [])],
+        [("HAART: two NRTI with PI or NNRTI", _GRN), ("CD4 and load every 3 to 4 months", _WHT), ("Lifelong", _WHT), ("Risk: IRIS", _RED)],
+        [("Fewer oral lesions, fewer infections, longer life", _GRN)], cap=8, art=225)
+
+
+def _svg_m32_pep():
+    def tl(x, y):
+        X = lambda h: x - 340 + 620 * (h / 80)
+        r = f'<rect x="{X(0)}" y="{y - 8}" width="{X(8) - X(0)}" height="16" fill="#34d399"/><rect x="{X(8)}" y="{y - 8}" width="{X(72) - X(8)}" height="16" fill="#fbbf24"/><rect x="{X(72)}" y="{y - 8}" width="{x + 340 - X(72)}" height="16" fill="#ef4444"/>'
+        r += _oval(X(0), y, 11, 11, "#f8fafc", "#0b1329", 2) + _oval(X(8), y, 11, 11, "#f8fafc", "#0b1329", 2) + _oval(X(72), y, 11, 11, "#f8fafc", "#0b1329", 2)
+        r += _t(X(0), y - 40, "PRICK", _RED, 12, "middle", "700") + _t(X(0), y - 24, "soap and water", _WHT, 11) + _t(X(8) + 26, y + 32, "2 HOURS: start by now", _GRN, 12, weight="700") + _t(X(40), y - 24, "less and less useful (implied)", _YEL, 11) + _t(X(72) + 10, y + 32, "72 HOURS: not advised", _RED, 12, weight="700")
+        return r + _t(x, y + 62, "not to scale", "#94a3b8", 10)
+    return _m12("AFTER A NEEDLE PRICK (TOM p855)", [("THE CLOCK", tl, [])],
+        [("Do not suck the finger", _RED), ("Report at once", _YEL), ("Bleach is not needed", _WHT), ("4 weeks of drugs", _GRN)],
+        [("Retrovir 200 mg three times, Epivir 150 mg twice, indinavir 800 mg three times daily", _GRN), ("Prevention: sterilize or discard, protect from aerosol, dispose of waste (TOM p852)", _WHT)], cap=8, art=140)
+
+
+REGISTRY.update({
+    "om_m32_aids_introduction": _svg_m32_intro, "om_m32_hiv_virus": _svg_m32_virus, "om_m32_hiv_pathogenesis": _svg_m32_mech, "om_m32_hiv_cdc_classification": _svg_m32_cdc, "om_m32_hiv_who_staging": _svg_m32_who,
+    "om_m32_arc_clinical_features": _svg_m32_arc, "om_m32_hiv_oral_overview": _svg_m32_oral, "om_m32_hiv_candidiasis": _svg_m32_candida, "om_m32_hiv_periodontal": _svg_m32_perio, "om_m32_hiv_herpes": _svg_m32_herpes,
+    "om_m32_hairy_leukoplakia": _svg_m32_hairy, "om_m32_kaposi_sarcoma": _svg_m32_kaposi, "om_m32_hiv_uncommon_oral": _svg_m32_uncommon, "om_m32_hiv_diagnostic_tests": _svg_m32_tests, "om_m32_hiv_management": _svg_m32_haart, "om_m32_hiv_dental_safety": _svg_m32_pep,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m32_aids_introduction": {"title": "Thief Who Needs an Open Door", "analogy": "The thief does not come through walls. He needs an open door: blood, sex, birth or a needle. Saliva is a door that is almost always locked."},
+    "om_m32_hiv_virus": {"title": "Letter Written Backward", "analogy": "Cells copy DNA into RNA. This letter is RNA and brings its own clerk to copy it back into DNA and file it in your cabinet."},
+    "om_m32_hiv_pathogenesis": {"title": "Burglar Who Attacks the Police", "analogy": "He rings the alarm, more police arrive, and each new policeman is his next victim. When fewer than 200 are left, every other thief walks in."},
+    "om_m32_hiv_cdc_classification": {"title": "Seat Number in a Hall", "analogy": "The letter is the row of illness, the number is the seat of CD4. Row C or seat 3 puts you in the AIDS block."},
+    "om_m32_hiv_who_staging": {"title": "Four Stairs Down", "analogy": "Each stair is known by what you see on it, so you do not need a laboratory lamp to know where you stand."},
+    "om_m32_arc_clinical_features": {"title": "Storm Warning", "analogy": "The complex is the dark cloud and wind. AIDS is the storm itself."},
+    "om_m32_hiv_oral_overview": {"title": "Notice Board at the Gate", "analogy": "The mouth is the notice board. Trouble inside the house is often posted there first."},
+    "om_m32_hiv_candidiasis": {"title": "Mold in a Damp Room", "analogy": "Mold was always in the air. It covers the walls only when the room is no longer kept dry."},
+    "om_m32_hiv_periodontal": {"title": "Bank That Falls Into the River", "analogy": "Usually the river digs under the bank and leaves a hollow, the pocket. Here bank and grass fall together, so no hollow is seen."},
+    "om_m32_hiv_herpes": {"title": "Small Fire, Dry Forest", "analogy": "The spark is the same as in anyone. The forest is dry, so it burns wider and longer."},
+    "om_m32_hairy_leukoplakia": {"title": "Corduroy on the Tongue", "analogy": "Ridges like corduroy cloth, woven into the tongue. Thrush is only dust on the cloth."},
+    "om_m32_kaposi_sarcoma": {"title": "Wine Stain That Grows", "analogy": "It starts as a flat wine stain on the cloth, thickens, and then becomes a lump."},
+    "om_m32_hiv_uncommon_oral": {"title": "Uninvited Guests", "analogy": "When the guard is weak, guests who usually stay outside come to the party: warts, poxes, ulcers and tumors."},
+    "om_m32_hiv_diagnostic_tests": {"title": "Metal Detector and Bag Search", "analogy": "ELISA is the detector that beeps for keys as well as knives. Western blot opens the bag."},
+    "om_m32_hiv_management": {"title": "Guards at Three Gates", "analogy": "One guard at the entrance, one at the copying desk, one at the packing table. Two guards at the desk and one at packing is the usual team."},
+    "om_m32_hiv_dental_safety": {"title": "Wet Cement", "analogy": "Footprints can be smoothed while the cement is wet, in the first 2 hours. After 72 hours it has set."},
+})
+
+FLASHCARDS.update(_cards25(_chapters_of("om_aids")))
