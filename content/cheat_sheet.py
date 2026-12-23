@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33).
 """
 
 CHAPTERS = [
@@ -720,6 +720,32 @@ CHAPTERS = [
 | **Tuberosity fracture** | Lone upper third molar | Stop at once (TOM p675-676) |
 | **Oroantral opening** | Apices within 3 mm of the floor | Air blow test: bubbles (TOM p676-677) |
 | **Antrolith** | Laminated | No pulp canal; remove if symptomatic (TOM p678) |"""
+            },
+            {
+                "title": "31. Oral Medicine Chapter 25 with DMR Chapter 33: Traumatic Injuries",
+                "content": """| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Red macule or ecchymosis** | Blanches or not | Remove irritant; no treatment (TOM p681-682) |
+| **Emphysema** | Crepitus, Hamman's crunch | 2 to 5 days (TOM p682) |
+| **Ellis and Davey** | I enamel, II dentin, III pulp, IV nonvital, V lost, VI root, VII displaced, IX deciduous | Class VIII whole crown (TOM p683) |
+| **Splinting** | 7 to 10 days; 2 to 3 weeks; 14 days | Subluxation; extrusive; lateral (TOM p684-685) |
+| **Avulsion** | Dry time 2 hours | Fluoride 5 to 20 minutes if longer (TOM p685) |
+| **Bruxism** | Grinding, tapping, clenching | Nightguard; EMG feedback (TOM p685-687) |
+| **Root fracture** | Middle third commonest | Coronal third: extract (DMR p812, TOM p688) |
+| **Vertical root fracture** | Mandibular molar, pins, posts | Denta scan; hemisection (TOM p690, DMR p814) |
+| **Ankylosis** | Dull muffled percussion | No treatment (TOM p690) |
+| **Facial fractures** | Mandible 61, maxilla 46, zygoma 27, nasal 19 percent | Road traffic accidents (TOM p691) |
+| **Guardsman fracture** | Symphysis and both condyles | Fall on the chin (TOM p692) |
+| **Lip numbness** | Fracture distal to the mandibular foramen | Almost pathognomonic (TOM p692) |
+| **First aid drugs** | Benzyl penicillin 1 mega unit IM 6 hourly | Metronidazole 400 to 800 mg BD; no morphine (TOM p694-695) |
+| **Condyle** | Head goes medially, down and forward | Reverse Towne's, CT (DMR p830-833) |
+| **Le Fort I, II, III** | Horizontal, pyramidal, suprazygomatic | Pterygoid: lower third, halfway, root (TOM p696) |
+| **Hooding of the eye** | Le Fort III | Whitnall's tubercle, Lockwood's ligament (TOM p697) |
+| **ZMC fracture** | Five classes | Arch: submentovertex; whole: Water's, CT (TOM p698) |
+| **Campbell's lines** | Four, on the occipitomental film | Then secondary curves, then antra (DMR p816-817) |
+| **Fracture healing** | Wider at 2 weeks, mineral at 5 to 6 weeks | Callus is rare (DMR p841) |
+| **Non-union** | Eburnation | Infection, poor immobilization (TOM p700) |
+| **Dry socket** | Focal osteomyelitis, clot lost | Zinc oxide eugenol pack (TOM p700-701) |"""
             }
         ]
     }

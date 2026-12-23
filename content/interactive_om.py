@@ -1270,3 +1270,64 @@ PAIRS.extend([
     {"id": "comp_m24_root_lith", "title": "Root Fragment versus Antrolith (TOM p678, DMR p786)", "table": [["Root", "Pulp canal, moves on tilting", "Socket or Caldwell-Luc removal"], ["Antrolith", "Layers, fixed to the wall", "Remove if symptomatic"]]},
     {"id": "comp_m24_opening", "title": "Oroantral Opening versus Fistula (TOM p676-677)", "table": [["Opening", "Fresh, no pathological lining", "Protect the clot or close at once"], ["Fistula", "Dimple, foul taste, polyp", "Drainage, then closure"]]},
 ])
+
+
+# ---- TOM Chapter 25 with DMR Chapter 33 (traumatic injuries)
+PRESETS.update({
+    "om_m25_tooth_classification": {"title": "Ellis and Davey's Classes (TOM p683)", "types": [
+        {"name": "Class I", "badge": "Enamel", "hemodynamics": "Simple crown fracture", "summary": "Only enamel is involved."},
+        {"name": "Class II", "badge": "Dentin", "hemodynamics": "Pulp closed", "summary": "Considerable dentin, no pulp exposure."},
+        {"name": "Class III", "badge": "Pulp", "hemodynamics": "Pulp open", "summary": "Considerable dentin with pulp exposure."},
+        {"name": "Class IV", "badge": "Nonvital", "hemodynamics": "With or without crown loss", "summary": "The traumatized tooth loses its vitality."},
+        {"name": "Class V", "badge": "Lost", "hemodynamics": "Empty socket", "summary": "Tooth lost due to trauma."},
+        {"name": "Class VI", "badge": "Root", "hemodynamics": "With or without crown loss", "summary": "Fracture of the root."},
+        {"name": "Class VII", "badge": "Displaced", "hemodynamics": "No fracture", "summary": "Displacement of the tooth only."},
+        {"name": "Class VIII", "badge": "Whole crown", "hemodynamics": "Printed 'crown and mass'", "summary": "Fracture of the crown en masse (wording extra)."},
+        {"name": "Class IX", "badge": "Deciduous", "hemodynamics": "Milk teeth", "summary": "Fracture of deciduous teeth."},
+    ]},
+    "om_m25_luxation": {"title": "Luxation and Splinting (TOM p684-685)", "types": [
+        {"name": "Subluxation", "badge": "7 to 10 days", "hemodynamics": "Loose, in place", "summary": "Splint if several teeth are involved."},
+        {"name": "Extrusive", "badge": "2 to 3 weeks", "hemodynamics": "Partly out", "summary": "Push back, splint, review monthly."},
+        {"name": "Lateral", "badge": "14 days or more", "hemodynamics": "Apex locked in labial bone", "summary": "Free the apex, then press it home."},
+        {"name": "Intrusive", "badge": "Wait and watch", "hemodynamics": "Driven into bone", "summary": "Root canal therapy in almost all."},
+    ]},
+    "om_m25_mandible_classification": {"title": "Kruger's General Classification (DMR p829)", "types": [
+        {"name": "Simple", "badge": "Closed", "hemodynamics": "Condyle, coronoid, ramus, edentulous body", "summary": "Linear fracture with no opening to the mouth or skin."},
+        {"name": "Compound", "badge": "Open", "hemodynamics": "Tooth-bearing area", "summary": "Opens through the periodontal membrane."},
+        {"name": "Complicated", "badge": "Vital structures", "hemodynamics": "Vessels or nerves (extra)", "summary": "Treatment and prognosis are affected."},
+        {"name": "Comminuted", "badge": "Many pieces", "hemodynamics": "Sharp objects, missiles", "summary": "Usually compound, with tissue loss."},
+        {"name": "Pathological", "badge": "Weak bone", "hemodynamics": "Osteomyelitis, neoplasm", "summary": "Breaks on minimum trauma."},
+        {"name": "Greenstick", "badge": "Children", "hemodynamics": "One cortex", "summary": "Rare variant of simple fracture."},
+    ]},
+    "om_m25_midface_classification": {"title": "Le Fort Fractures (TOM p695-698)", "types": [
+        {"name": "Le Fort I", "badge": "Horizontal", "hemodynamics": "Palate floats", "summary": "Above the nasal floor; lower third of the pterygoid lamina."},
+        {"name": "Le Fort II", "badge": "Pyramidal", "hemodynamics": "Nose and palate move", "summary": "Through the infraorbital margins; moon face."},
+        {"name": "Le Fort III", "badge": "Suprazygomatic", "hemodynamics": "Whole face moves", "summary": "Craniofacial disjunction with hooding of the eyes."},
+    ]},
+    "om_m25_zmc": {"title": "Zygomaticomaxillary Complex Fractures (TOM p698)", "types": [
+        {"name": "Class I", "badge": "Undisplaced", "hemodynamics": "Minimum or none", "summary": "Often needs no treatment."},
+        {"name": "Class II", "badge": "Rotated", "hemodynamics": "Vertical (A) or longitudinal (B) axis", "summary": "Orbital ring inverted or everted, or frontal process displaced."},
+        {"name": "Class III", "badge": "En bloc", "hemodynamics": "Medial, inferior, lateral", "summary": "The bone moves as one piece."},
+        {"name": "Class IV", "badge": "Comminuted", "hemodynamics": "Many fragments", "summary": "Open reduction is indicated."},
+        {"name": "Class V", "badge": "Arch alone", "hemodynamics": "Zygoma in place", "summary": "Submentovertex view shows it."},
+    ]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m25_hooding", "title": "Hooded Eyes", "clue": "Road accident; long flat face, clear fluid from the nose, one eye lower with its lid hanging, and the cheekbones move with the palate.", "diagnosis": "Le Fort III fracture.", "viva_pearl": "The line passes above Whitnall's tubercle (TOM p697)."},
+    {"id": "spot_m25_guardsman", "title": "Soldier on Parade", "clue": "Fainted and fell on the chin; cut chin, anterior open bite, pain in front of both ears.", "diagnosis": "Guardsman fracture: symphysis and both condyles.", "viva_pearl": "It is a multiple fracture by direct and indirect violence (TOM p692)."},
+    {"id": "spot_m25_crackle", "title": "Crackling Cheek", "clue": "Cheek and neck swell within minutes of using an air rotor; the skin crackles on palpation.", "diagnosis": "Cervicofacial emphysema.", "viva_pearl": "It usually resolves in 2 to 5 days (TOM p682)."},
+    {"id": "spot_m25_twolines", "title": "Two Dark Lines", "clue": "Panoramic film shows two dark lines in the body of the mandible that meet at the lower border.", "diagnosis": "One oblique fracture through both cortices.", "viva_pearl": "Confirm with a right-angled view (DMR p837)."},
+    {"id": "spot_m25_cracked", "title": "Old Root Filling, New Ache", "clue": "Lower molar with a post, dull pain on biting for months and bone loss that starts at the crest.", "diagnosis": "Vertical root fracture.", "viva_pearl": "Denta scan shows it best (DMR p814)."},
+    {"id": "spot_m25_socket", "title": "Pain on Day Three", "clue": "Severe pain and foul smell after removal of an impacted lower third molar; bare bone, no pus.", "diagnosis": "Dry socket.", "viva_pearl": "Pack with an obtundent such as zinc oxide eugenol (TOM p701)."},
+    {"id": "spot_m25_arch", "title": "Cannot Open After a Punch", "clue": "Blow to the side of the face, dimple over the cheekbone and limited opening.", "diagnosis": "Zygomatic arch fracture.", "viva_pearl": "Submentovertex view shows three fracture sites (DMR p825)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m25_macule", "title": "Erythematous Macule versus Ecchymosis (TOM p681-682)", "table": [["Erythematous macule", "May blanch on pressure", "Remove the irritant"], ["Ecchymosis", "Does not blanch", "No treatment"]]},
+    {"id": "comp_m25_sub_conc", "title": "Concussion versus Subluxation (TOM p683-684)", "table": [["Concussion", "Tender, not loose", "Relieve the bite"], ["Subluxation", "Loose, not displaced", "Splint 7 to 10 days"]]},
+    {"id": "comp_m25_lf23", "title": "Le Fort II versus Le Fort III (TOM p696-698)", "table": [["Le Fort II", "Nose and palate move, zygoma firm", "Reduction, intermaxillary fixation"], ["Le Fort III", "Whole face moves, hooding", "Airway first, external immobilization"]]},
+    {"id": "comp_m25_favorable", "title": "Favorable versus Unfavorable Fracture (TOM p692)", "table": [["Favorable", "Muscles hold the pieces together", "Little displacement"], ["Unfavorable", "Muscles pull the pieces apart", "Marked displacement"]]},
+    {"id": "comp_m25_line_suture", "title": "Fracture Line versus Suture (TOM p700)", "table": [["Fracture", "No white borders", "Often one side"], ["Suture", "White line on each side", "Usually both sides"]]},
+    {"id": "comp_m25_union", "title": "Non-union versus Fibrous Union (TOM p700)", "table": [["Non-union", "Rounded sclerosed ends", "Infection, poor immobilization"], ["Fibrous union", "Fibrous tissue between ends", "Pseudoarthrosis"]]},
+])

@@ -2577,7 +2577,7 @@ _dmr("om_m22_condylar_fracture", "Trauma to the Developing Condyle and Neonatal 
 * **Differential:** developmental hypoplasia. Usually diagnosed later in life.
 * **Management:** the fracture is usually not treated; asymmetry is corrected by orthodontics and orthognathic surgery.
 
-DMR refers other condylar fractures to its Chapter 33 *(DMR p747)*.""",
+DMR refers other condylar fractures to its Chapter 33 *(DMR p747)*; see the topic **Fractures of the Mandibular Condyle**.""",
      "What causes neonatal condylar fracture?|Use of forceps during delivery [DMR p747]",
      "Radiographic sign of neonatal condylar fracture?|Partly opened pair of scissors [DMR p747]",
      "What decides the degree of hypoplasia after childhood fracture?|The stage of mandibular development at the time of injury [DMR p747]")

@@ -8388,3 +8388,445 @@ FLASHCARDS.update({
     "om_m24_oaf_management": [{"q": "Positive air blow test?", "a": "Bubbles in the socket (TOM p677)."}, {"q": "Radiographic sign?", "a": "Break in the sinus floor (TOM p677)."}, {"q": "Care of a small opening?", "a": "Protect the clot (TOM p677)."}, {"q": "Care of a large opening?", "a": "Immediate flap closure (TOM p677)."}, {"q": "Vessel to avoid?", "a": "Palatine artery (TOM p677)."}],
     "om_m24_antrolith": [{"q": "What is an antrolith?", "a": "Calcific encrustation of an antral foreign body (TOM p678)."}, {"q": "Usual nidus?", "a": "Root tip (TOM p678)."}, {"q": "Inner structure?", "a": "Laminated (TOM p678)."}, {"q": "Difference from a root?", "a": "No pulp canal; does not move (TOM p678)."}, {"q": "When to remove?", "a": "When symptomatic (TOM p678)."}],
 })
+
+
+# ---------------------------------------------------------------- TOM Chapter 25 with DMR Chapter 33 (traumatic injuries)
+
+_FX = "#ef4444"
+_BL25 = "#60a5fa"
+
+
+def _fx25(cx, cy, *ds, col=_FX, w=3, dash=""):
+    """Fracture lines written around 0,0."""
+    return "".join(_path(_pt22(d, cx, cy), col, w, "none", dash) for d in ds)
+
+
+def _inc25(cx, cy, over="", dy=0, bone=True, h=52, col="#e2e8f0"):
+    """Upper incisor: root up in bone, crown down. Neck at cy + 14."""
+    r = _bone(cx - 46, cy - 60, 92, 70) if bone else ""
+    r += _path(f"M{cx - 14} {cy + 12 + dy} L{cx - 9} {cy - 36 + dy} Q{cx} {cy - 48 + dy} {cx + 9} {cy - 36 + dy} L{cx + 14} {cy + 12 + dy} Z", "#0b1329", 5, "none") if bone else ""
+    r += _path(f"M{cx - 13} {cy + 14 + dy} L{cx - 6} {cy + 14 - h + dy} Q{cx} {cy + 8 - h + dy} {cx + 6} {cy + 14 - h + dy} L{cx + 13} {cy + 14 + dy} L{cx + 17} {cy + 50 + dy} H{cx - 17} Z", "#64748b", 1.2, col)
+    r += _path(f"M{cx} {cy + 30 + dy} L{cx} {cy + 20 - h + dy}", "#f87171", 3.5)
+    return r + over
+
+
+def _sk25(cx, cy, over="", s=1.0):
+    """Front view of a skull, about 104 by 132 units."""
+    def art(x, y):
+        r = _oval(x, y - 22, 50, 44, "#475569", "#cbd5e1", 1.5)
+        r += _path(_pt22("M -34 -4 L -50 -2 L -48 12 L -30 20 L -26 34 L 26 34 L 30 20 L 48 12 L 50 -2 L 34 -4 Z", x, y), "#cbd5e1", 1.3, "#526079")
+        r += _path(_pt22("M -44 14 L -40 44 Q -30 64 0 64 Q 30 64 40 44 L 44 14 L 36 16 L 32 38 L -32 38 L -36 16 Z", x, y), "#cbd5e1", 1.3, "#475569")
+        for k in (-1, 1):
+            r += _oval(x + k * 20, y - 10, 12, 10, "#0b1329", "#e2e8f0", 1.3) + _oval(x + k * 21, y + 13, 8, 8, "#334155", "#94a3b8", 0.8)
+        r += _path(_pt22("M 0 -12 L -7 14 L 7 14 Z", x, y), "#e2e8f0", 1.2, "#0b1329")
+        return r + "".join(f'<rect x="{x - 24 + 8 * i}" y="{y + 28}" width="6.5" height="9" rx="2" fill="#f1f5f9"/>' for i in range(6))
+    return _scl22(cx, cy, s, art) + over
+
+
+_LF1 = "M -32 21 L -22 24 L -12 20 L 0 23 L 12 20 L 22 24 L 32 21"
+_LF2 = "M -30 26 L -26 12 L -18 0 L -8 -10 L 0 -20 L 8 -10 L 18 0 L 26 12 L 30 26"
+_LF3 = "M -50 4 L -40 -4 L -34 -16 L -24 -12 L -8 -18 L 0 -22 L 8 -18 L 24 -12 L 34 -16 L 40 -4 L 50 4"
+
+
+def _svg_m25_soft_tissue():
+    def sec(blood, press):
+        def f(cx, cy):
+            r = _muc(cx, cy - 30, 180, 84)
+            if blood:
+                r += _dots([(cx - 60 + 13 * (i % 10), cy - 8 + 15 * (i // 10) + 5 * (i % 3)) for i in range(30)], 3.4, "#dc2626")
+            else:
+                r += "".join(_oval(cx - 56 + 28 * i, cy + 8, 7, 13, "#dc2626" if not press else "#3b1f35", "#fca5a5", 1.3) for i in range(5))
+            return r + (f'<rect x="{cx - 34}" y="{cy - 52}" width="68" height="20" rx="8" fill="#fcd9bd" stroke="#94a3b8"/>' + _arr(cx, cy - 64, cx, cy - 52) if press else "")
+        return f
+    return _m12("RED SPOT: PRESS IT (TOM p681-682)", [
+        ("ERYTHEMATOUS MACULE", sec(False, False), ["Low grade, chronic insult", "Blood is inside vessels (extra)"]),
+        ("PRESSED: MAY BLANCH", sec(False, True), ["Vessels empty", ("Remove the irritant", _GRN)]),
+        ("ECCHYMOSIS: STAYS RED", sec(True, True), ["Blunt force; RBCs lie in the tissue", ("No treatment", _GRN)])],
+        [("Sharp object: laceration", _YEL), ("Blunt object: contusion", _YEL), ("Rubbing: abrasion", _YEL)],
+        [("Unexplained recurrent emphysema: look for puncture marks of self-injury (TOM p683)", _WHT)], cap=60)
+
+
+def _svg_m25_emphysema():
+    air = lambda x, y, n=12, rx=20, ry=16: _dots([(round(x + rx * ((i * 7) % 11 - 5) / 5), round(y + ry * ((i * 5) % 9 - 4) / 4)) for i in range(n)], 3, "#bae6fd")
+    return _m12("CERVICOFACIAL EMPHYSEMA (TOM p682)", [
+        ("AIR ENTERS", lambda x, y: _bone(x - 70, y - 4, 140, 56) + _tooth(x - 34, y - 4, 38) + _path(f"M{x + 20} {y - 4} V{y + 34} H{x + 46} V{y - 4}", "#94a3b8", 1.5, "#0b1329") + _arr(x + 33, y - 54, x + 33, y + 12, "#bae6fd", 3) + air(x + 50, y + 36, 9, 14, 10), ["Extraction, air rotor, compressed air in a canal or pocket", "Mid-facial fracture, surgery"]),
+        ("FACE AND NECK SWELL", lambda x, y: _prof(x, y, 0.95) + _glow(x - 16, y + 34, 26, 20, "#38bdf8", 0.35) + air(x - 16, y + 34) + air(x + 12, y + 56, 8, 14, 6), [("Very rapid, one side; crepitus", _YEL), "Usually gone in 2 to 5 days"]),
+        ("MEDIASTINUM", lambda x, y: _oval(x, y, 62, 56, "#24406f", "#94a3b8") + _oval(x + 8, y + 14, 24, 28, "#dc2626", "#fca5a5") + air(x - 20, y - 14, 12, 18, 24) + air(x + 10, y - 26, 8, 20, 8), [("Hamman's crunch: crepitus with each heartbeat", _RED), "Dysphonia, dysphagia, dyspnea"])],
+        [("Two clues: history and crepitus", _YEL), ("Broad-spectrum antibiotic", _GRN), ("Pneumoparotid: frothy saliva", _WHT)],
+        [("Pneumoparotid: antibiotics, massage, hydration, sialogogues, warm compress", _WHT)], cap=78)
+
+
+def _svg_m25_classification():
+    crown = lambda pts, blood=False: (lambda x, y: _inc25(x, y, _path(_pt22(pts, x, y), "#101a33", 1, _PANEL) + (_dots([(x, y + 32)], 5, _FX) if blood else "")))
+    top = [("I: ENAMEL", crown("M 8 52 L 19 40 L 19 53 Z"), ["Simple crown fracture"]),
+           ("II: DENTIN", crown("M -6 52 L 19 26 L 19 53 Z"), ["No pulp exposure"]),
+           ("III: PULP", crown("M -19 36 L 19 28 L 19 53 L -19 53 Z", True), [("Pulp exposed", _RED)]),
+           ("V: LOST", lambda x, y: _bone(x - 46, y - 60, 92, 70) + _path(f"M{x - 14} {y + 10} L{x - 7} {y - 36} Q{x} {y - 46} {x + 7} {y - 36} L{x + 14} {y + 10} Z", "#e2e8f0", 1.2, "#0b1329"), ["Empty socket"]),
+           ("VI: ROOT", lambda x, y: _inc25(x, y, _fx25(x, y, "M -14 -14 L -4 -18 L 4 -12 L 14 -16")), ["With or without crown loss"]),
+           ("VII: MOVED", lambda x, y: _bone(x - 46, y - 60, 92, 70) + f'<g transform="rotate(16 {x} {y - 20})">' + _inc25(x, y, bone=False, dy=6) + '</g>', ["No fracture"])]
+    return _m12("ELLIS AND DAVEY ON THE UPPER INCISOR (TOM p683)", top,
+                [("IV: tooth becomes nonvital", _YEL), ("VIII: crown fractured as a whole", _YEL), ("IX: deciduous teeth", _YEL)],
+                [("Sharp blow: clean crown fracture. Blunt or cushioned blow: luxation, root or alveolar fracture", _WHT), ("Garcia Godoy: 0 crack, 3 pulp exposed, 6 root, 7 concussion, 10 intrusion, 11 extrusion, 12 avulsion (TOM p684)", _WHT)], cap=48)
+
+
+def _svg_m25_tooth_radiography():
+    ob = "M -14 -2 L 14 -26"
+    beam = lambda x1, y1, x2, y2: (lambda x, y: _inc25(x, y, _fx25(x, y, ob) + _arr(x + x1, y + y1, x + x2, y + y2, _YEL, 3) + _line(x + 58, y - 62, x + 58, y + 46, "#e2e8f0") if y1 == y2 else _inc25(x, y, _fx25(x, y, ob) + _arr(x + x1, y + y1, x + x2, y + y2, _YEL, 3) + _line(x - 50, y + 58, x + 60, y + 58, "#e2e8f0"))))
+    return _m12("ONE FRACTURE, TWO BEAMS (DMR p807-808)", [
+        ("PARALLELING PERIAPICAL", beam(-90, -14, 48, -14), ["Beam crosses the oblique line", ("Fracture missed", _RED)]),
+        ("UPPER OCCLUSAL, 65 DEGREES", beam(48, -60, -34, 8), ["Beam runs along the line", ("Fracture seen", _GRN)]),
+        ("SIGNS ON THE FILM", lambda x, y: _inc25(x, y, _fx25(x, y, "M -14 -10 L 14 -14", col="#0b1329", w=4) + _t(x + 70, y - 34, "line", _YEL) + _t(x + 76, y - 4, "outline", _YEL) + _t(x - 74, y - 4, "ligament", _YEL)), ["Dark line, altered outline, broken ligament shadow"])],
+        [("At least two views", _YEL), ("Reproducible for follow-up", _WHT), ("Lost tooth: chest film", _RED)],
+        [("A normal film does not exclude a fracture (DMR p805)", _WHT)], cap=64)
+
+
+def _svg_m25_concussion():
+    return _m12("CONCUSSION OF A TOOTH (TOM p684, DMR p807)", [
+        ("INJURY", lambda x, y: _inc25(x, y, _glow(x, y - 44, 22, 13) + _arr(x - 80, y + 36, x - 20, y + 36, _FX, 3)), ["Apical vessels and ligament crushed", "Inflammatory edema"]),
+        ("FILM TODAY", lambda x, y: _inc25(x, y, _path(f"M{x - 10} {y - 34} Q{x} {y - 56} {x + 10} {y - 34}", "#0b1329", 8)), [("Ligament space wide at the apex", _YEL), "Tooth slightly lifted"]),
+        ("FILM LATER", lambda x, y: _inc25(x - 50, y, _path(f"M{x - 50} {y + 30} V{y - 30}", "#e2e8f0", 4) + _path(f"M{x - 50} {y + 24} V{y - 20}", "#f87171", 1.2)) + _inc25(x + 50, y, _path(f"M{x + 50} {y + 32} V{y - 32}", "#334155", 7) + _oval(x + 50, y - 46, 13, 10, "#0b1329")), ["Left: pulp lives, canal shrinks", "Right: pulp dies, canal looks wide"])],
+        [("Sore, not loose", _YEL), ("Percussion positive", _YEL), ("Relieve the opposing tooth", _GRN)],
+        [("Repeat vitality tests and films (DMR p807)", _WHT)], cap=66)
+
+
+def _svg_m25_luxation():
+    return _m12("LUXATION: POSITION, LIGAMENT SPACE AND SPLINT (TOM p684-685, DMR p809-810)", [
+        ("SUBLUXATION", lambda x, y: _inc25(x, y, _dots([(x - 18, y + 14), (x + 18, y + 14)], 4, _FX) + _arr(x - 6, y + 58, x + 28, y + 58) + _arr(x + 6, y + 58, x - 28, y + 58)), ["Loose, not displaced", ("Splint 7 to 10 days", _GRN)]),
+        ("EXTRUSIVE", lambda x, y: _bone(x - 46, y - 60, 92, 70) + _path(f"M{x - 14} {y + 10} L{x - 9} {y - 40} Q{x} {y - 52} {x + 9} {y - 40} L{x + 14} {y + 10} Z", "none", 0, "#0b1329") + _inc25(x, y, bone=False, dy=14), ["Wide space at the apex", ("Splint 2 to 3 weeks", _GRN)]),
+        ("LATERAL", lambda x, y: _bone(x - 46, y - 60, 92, 70) + _path(f"M{x - 18} {y + 10} L{x - 20} {y - 40} Q{x} {y - 52} {x + 9} {y - 40} L{x + 16} {y + 10} Z", "none", 0, "#0b1329") + f'<g transform="rotate(12 {x} {y})">' + _inc25(x, y, bone=False) + '</g>', ["Apex locked in the labial bone", ("Splint 14 days or more", _GRN)]),
+        ("INTRUSIVE", lambda x, y: _bone(x - 46, y - 60, 92, 70) + _inc25(x, y, bone=False, dy=-18, h=44) + _arr(x + 32, y + 48, x + 32, y + 6), ["Short crown, space lost", ("Wait for re-eruption; RCT", _GRN)])],
+        [("Upper incisors, two or more teeth", _WHT), ("Bleeding crevice: ligament torn", _RED), ("Review monthly", _YEL)],
+        [("Sequelae: root resorption, ankylosis, canal obliteration, pulp necrosis, marginal bone loss", _WHT)], cap=62)
+
+
+def _svg_m25_avulsion():
+    return _flow16("AVULSED PERMANENT TOOTH (TOM p685, DMR p811)",
+                   [("FIND THE TOOTH", "Not found: film of the lip or tongue, then chest film", "#38bdf8"), ("REPLANT AT ONCE", "Rinse with water if dirty. Do not handle the root", "#10b981"), ("IF NOT POSSIBLE, CARRY IT", "Milk, saline or saliva; water if none is present", "#38bdf8"),
+                    ("DRY UNDER 2 HOURS", "Replant immediately. The same if kept in storage medium", "#10b981"), ("DRY OVER 2 HOURS", "Topical fluoride 5 to 20 minutes, saline rinse, replant", "#f59e0b"), ("SOCKET", "Aspirate gently, irrigate a clot with saline, no flap", "#a78bfa"),
+                    ("MATURE ROOT", "Fill the canals before implantation", "#a78bfa"), ("SPLINT", "Wire, acrylic, bands and arch wire", "#3b82f6"), ("WATCH", "Root resorption: 1 week to 10 years", "#ef4444")],
+                   [("Healed socket mimics: thin dark line like a pulp canal; dense bone like a retained root", _WHT)])
+
+
+def _svg_m25_bruxism():
+    def teeth(cx, cy, flat):
+        r = _bone(cx - 78, cy + 4, 156, 46)
+        for i in range(5):
+            x = cx - 60 + 30 * i
+            top = f"L{x - 12} {cy - 6} H{x + 12}" if flat else f"L{x - 12} {cy - 22} L{x - 6} {cy - 30} L{x} {cy - 22} L{x + 6} {cy - 30} L{x + 12} {cy - 22}"
+            r += _path(f"M{x - 9} {cy + 10} {top} L{x + 9} {cy + 10} Z", "#64748b", 1, "#e2e8f0") + (_path(f"M{x - 8} {cy - 5} H{x + 8}", "#d97706", 4) if flat else "")
+        return r
+    return _m12("BRUXISM (TOM p685-687)", [
+        ("NORMAL CUSPS", lambda x, y: teeth(x, y, False), ["White enamel, sharp cusps"]),
+        ("CHRONIC BRUXER", lambda x, y: teeth(x, y, True), [("Flat, short, yellow dentin", _YEL), "As if filed"]),
+        ("SQUARE JAW", lambda x, y: _face(x, y) + _path(f"M{x - 44} {y + 10} L{x - 46} {y + 44} L{x - 20} {y + 62} H{x + 20} L{x + 46} {y + 44} L{x + 44} {y + 10}", "#cbd5e1", 2) + _glow(x - 38, y + 26, 9, 22) + _glow(x + 38, y + 26, 9, 22), ["Masseter hypertrophy", "It may block the parotid duct"]),
+        ("NIGHTGUARD", lambda x, y: teeth(x, y + 10, True) + _path(f"M{x - 76} {y - 6} H{x + 76} V{y - 24} H{x - 76} Z", "#38bdf8", 2, "#0c4a6e"), [("Splint: commonest treatment", _GRN), "Worn at night"])],
+        [("Grinding: noisy, jaw moves", _YEL), ("Clenching: silent, jaw still", _YEL), ("EMG feedback, relaxation", _WHT)],
+        [("Causes: local, systemic, psychological, occupational", _WHT)], cap=60)
+
+
+def _svg_m25_crown():
+    return _m12("CROWN FRACTURE: HOW DEEP? (TOM p687-688, DMR p811-812)", [
+        ("INFRACTION", lambda x, y: _inc25(x, y, _fx25(x, y, "M 4 50 L 8 40 L 5 32 L 9 24", w=2)), ["Enamel crack, nothing lost", "Seen in indirect light", ("Round off sharp edges", _GRN)]),
+        ("UNCOMPLICATED", lambda x, y: _inc25(x, y, _path(_pt22("M -4 53 L 20 28 L 20 53 Z", x, y), _PANEL, 1, _PANEL) + _path(_pt22("M -4 50 L 17 28", x, y), "#d97706", 4)), ["Enamel or enamel and dentin", "Sensitive dentin", ("Bond, composite, Ca(OH)2 base", _GRN)]),
+        ("COMPLICATED", lambda x, y: _inc25(x, y, _path(_pt22("M -20 38 L 20 26 L 20 53 L -20 53 Z", x, y), _PANEL, 1, _PANEL) + _dots([(x, y + 32), (x + 1, y + 40), (x, y + 47)], 4, _FX)), [("Pulp open and bleeding", _RED), "Immature: cap or pulpotomy", ("Mature: same, or pulpectomy", _GRN)])],
+        [("Oblique is worse than horizontal", _YEL), ("Deciduous with pulp open: extract", _RED), ("Film: pulp, extent, root stage", _WHT)],
+        [("Usual site: mesial or distal corner of the maxillary central incisor", _WHT)], cap=78)
+
+
+def _svg_m25_root():
+    lvl = lambda a: (lambda x, y: _inc25(x, y, _fx25(x, y, f"M -14 {a} L -4 {a - 4} L 4 {a + 2} L 14 {a - 3}")))
+    return _m12("ROOT FRACTURE BY LEVEL (TOM p688, DMR p812-814)", [
+        ("APICAL THIRD", lvl(-26), [("Most stable", _GRN), "Reposition and splint"]),
+        ("MIDDLE THIRD", lvl(-10), [("Commonest level", _YEL), "Reposition and splint"]),
+        ("CORONAL THIRD", lvl(8), [("Poor prognosis", _RED), "Extract"]),
+        ("LIP LINE", lambda x, y: _inc25(x, y, _path(f"M{x - 84} {y + 24} Q{x} {y + 8} {x + 84} {y + 24}", "#94a3b8", 5)), ["Shadow runs beyond the tooth", "Not a fracture"])],
+        [("Beam in the plane: sharp line", _WHT), ("Beam oblique: gray shadow", _WHT), ("Sensitivity back in 6 months", _YEL)],
+        [("Finger on the bone, move the crown: if only the crown moves, suspect root fracture (DMR p813)", _WHT)], cap=52)
+
+
+def _svg_m25_crown_root():
+    def molar(x, y, over=""):
+        r = _bone(x - 74, y - 10, 148, 66)
+        r += _path(_pt22("M -34 -8 L -36 -40 Q -20 -50 0 -42 Q 20 -50 36 -40 L 34 -8 L 26 44 Q 18 50 12 42 L 4 10 L -4 10 L -12 42 Q -18 50 -26 44 Z", x, y), "#64748b", 1.3, "#e2e8f0")
+        return r + over
+    return _m12("CROWN-ROOT AND VERTICAL ROOT FRACTURE (TOM p689-690, DMR p814-815)", [
+        ("CROWN-ROOT, FROM THE SIDE", lambda x, y: _inc25(x, y, _fx25(x, y, "M -19 36 L -4 18 L 14 0")), ["Labial: gingival third of the crown", "Exits below the gingival attachment"]),
+        ("VERTICAL ROOT FRACTURE", lambda x, y: molar(x, y, _path(_pt22("M 34 -8 L 58 -8 L 40 30 L 27 40 Z", x, y), "none", 0, "#0b1329") + _fx25(x, y, "M 18 -44 L 16 -16 L 21 8 L 17 42")), [("Bone loss from the crest down", _YEL), "Mandibular molar, pins, posts, root filling"]),
+        ("HEMISECTION", lambda x, y: _bone(x - 74, y - 10, 148, 66) + _path(_pt22("M -34 -8 L -36 -40 Q -20 -50 -2 -42 L -3 10 L -12 42 Q -18 50 -26 44 Z", x, y), "#64748b", 1.3, "#e2e8f0") + _path(_pt22("M 4 10 L 12 42 Q 18 50 26 44 L 34 -8 L 36 -40 Q 20 -50 4 -42 Z", x, y), _FX, 1.5, "none", "4,3"), ["Sound half: endodontics and crown", ("Broken half: extract", _RED)])],
+        [("Dull pain of long duration", _YEL), ("Failed endodontics", _YEL), ("Denta scan shows it best", _GRN)],
+        [("Single root: extract. Crown-root with only 3 to 4 mm of root left: extract", _WHT)], cap=68)
+
+
+def _svg_m25_perforation():
+    return _m12("PERFORATION AND ANKYLOSIS (TOM p690)", [
+        ("LATERAL PERFORATION", lambda x, y: _tip(x, y, over=_oval(x + 26, y + 6, 13, 11, "#0b1329") + _path(f"M{x} {y - 34} L{x + 2} {y - 10} L{x + 26} {y + 6}", "#fbbf24", 2.5)), ["Wire or broach leaves through the side", ("Radiolucency beside the root", _YEL)]),
+        ("NORMAL TOOTH", lambda x, y: _tip(x, y, over=_pdl(x, y)), ["Dark ligament line all round", "Sharp percussion note"]),
+        ("ANKYLOSIS", lambda x, y: _tip(x, y, under=_oval(x, y + 10, 30, 30, "#94a3b8", "none", 0)), [("No ligament line; bone blends", _YEL), "Dull, muffled note"])],
+        [("Perforation: apex or side of the root", _WHT), ("Ankylosis: difficult extraction", _RED), ("Ankylosis: no treatment", _GRN)],
+        [("Causes of ankylosis: resorption with repair, occlusal trauma, after root canal therapy", _WHT)], cap=60)
+
+
+def _svg_m25_signs():
+    b = lambda x, y: _bone(x - 74, y - 34, 148, 68)
+    dk = "#0b1329"
+    return _m12("SIGNS OF A FRACTURED JAW ON FILM (TOM p690-691, DMR p805-806)", [
+        ("DARK LINE", lambda x, y: b(x, y) + _fx25(x, y, "M -4 -36 L 4 -10 L -4 12 L 4 36", col=dk, w=6), ["Beam in the plane of the fracture"]),
+        ("DOUBLE LINE", lambda x, y: b(x, y) + _fx25(x, y, "M -26 -36 L -8 10 L 0 34", "M 26 -36 L 10 6 L 0 34", col=dk, w=4), [("Meet at the lower border: one fracture", _YEL)]),
+        ("STEP", lambda x, y: _bone(x - 74, y - 40, 72, 62) + _bone(x + 4, y - 20, 70, 62), ["Cortex out of line; occlusal plane broken"]),
+        ("OVERLAP", lambda x, y: _bone(x - 74, y - 34, 90, 68) + _bone(x - 16, y - 30, 90, 68) + f'<rect x="{x - 16}" y="{y - 30}" width="32" height="64" fill="#e2e8f0" opacity="0.7"/>', ["Impacted: density increases"])],
+        [("Line past the bone edge: not a fracture", _RED), ("Greenstick: sharp angle, one cortex", _WHT)],
+        [("Remove the tooth in the line: longitudinal root fracture, dislocation, periapical infection, pericoronitis or periodontitis", _WHT)], cap=54)
+
+
+def _svg_m25_dentoalveolar():
+    def seg(x, y, mv=0, bar=False):
+        r = _bone(x - 100, y - 62, 200, 66)
+        r += "".join(_tooth(x - 78 + 26 * i, y + (mv if 2 <= i <= 4 else 0), 36, up=True, s=0.9) for i in range(7))
+        r += _fx25(x, y, "M -44 6 L -42 -44 L -20 -50 L 10 -44 L 40 -48 L 42 6")
+        return r + (_path(f"M{x - 88} {y + 10} H{x + 88}", "#fbbf24", 4) if bar else "")
+    return _m12("DENTOALVEOLAR FRACTURE (TOM p691, DMR p827-829)", [
+        ("BLOCK OF TEETH MOVES", lambda x, y: seg(x, y, 12) + _arr(x, y + 34, x, y + 56), ["Line above the apices", ("Malocclusion; teeth move together", _YEL)]),
+        ("REDUCED, ARCH BAR", lambda x, y: seg(x, y, 0, True), ["Manual reduction", ("Arch bar or splint", _GRN)]),
+        ("TUBEROSITY", lambda x, y: _bone(x - 90, y - 62, 180, 66) + _oval(x + 24, y - 34, 50, 22, "#0b1329") + _tooth(x + 62, y, 30, up=True) + _fx25(x, y, "M 38 6 L 34 -20 L 88 -30"), ["Lone third molar; sinus floor breaks", ("Nasal discharge on that side", _RED)])],
+        [("Maxilla more than mandible", _WHT), ("Labial plate more than palatal", _WHT), ("Impacted: cracked pot sound", _YEL)],
+        [("Line that stays with the tooth on two angles is a root fracture (DMR p829)", _WHT)], cap=62)
+
+
+def _svg_m25_mand_class():
+    return _m12("FAVORABLE AND UNFAVORABLE FRACTURES (TOM p692, DMR p827, p835)", [
+        ("HORIZONTALLY FAVORABLE", lambda x, y: _mand22(x, y, over=_fx25(x, y, "M 40 -2 L 26 22 L 12 48") + _arr(x + 60, y + 8, x + 60, y - 34)), ["Line resists the elevators", ("Fragments held together", _GRN)]),
+        ("HORIZONTALLY UNFAVORABLE", lambda x, y: _mand22(x, y, over=_fx25(x, y, "M 14 0 L 32 20 L 56 46") + _arr(x + 62, y + 2, x + 62, y - 42, _FX, 3)), ["Slants down and back", ("Ramus segment is pulled up", _RED)]),
+        ("VERTICALLY UNFAVORABLE, ABOVE", lambda x, y: _path(_pt22("M -70 46 Q -60 -50 0 -54 Q 60 -50 70 46", x, y), "#cbd5e1", 18) + _path(_pt22("M -70 46 Q -60 -50 0 -54 Q 60 -50 70 46", x, y), "#475569", 14) + _fx25(x, y, "M 48 -6 L 70 -22") + _arr(x + 56, y + 28, x + 22, y + 22, _FX, 3), ["Medial pterygoid pulls inward", ("Lingual displacement", _RED)])],
+        [("Mandible 61 percent", _YEL), ("Maxilla 46", _WHT), ("Zygoma 27", _WHT), ("Nasal bones 19", _WHT)],
+        [("Guardsman fracture: fall on the chin breaks the symphysis and both condyles", _YEL)], cap=62)
+
+
+def _svg_m25_mand_clinical():
+    return _m12("SIGNS OF A BROKEN MANDIBLE (TOM p692-693, DMR p837)", [
+        ("STEP AND NUMB LIP", lambda x, y: _face(x, y) + _glow(x + 12, y + 40, 14, 8, "#a78bfa", 0.7) + _path(f"M{x - 18} {y + 34} H{x - 2} V{y + 39} H{x + 16}", "#f8fafc", 3), ["Change in the bite", ("Fracture distal to the mandibular foramen", _YEL)]),
+        ("DEVIATION", lambda x, y: _shift22(x, y, 1, 1), ["Toward the broken condyle", "Sound lateral pterygoid is unopposed"]),
+        ("BLOOD UNDER THE TONGUE", lambda x, y: _oval(x, y, 58, 48, "#7f1d1d", "#fca5a5", 2) + _oval(x, y - 16, 34, 24, "#f9a8d4") + _glow(x, y + 24, 34, 12, "#4c1d95", 0.9) + "".join(f'<rect x="{x - 40 + 13.5 * i}" y="{y + 36}" width="12" height="12" rx="3" fill="#f1f5f9"/>' for i in range(6)), ["Body or symphysis"]),
+        ("AIRWAY", lambda x, y: _prof(x, y) + _oval(x - 18, y + 22, 18, 10, "#f472b6") + _arr(x - 30, y + 36, x + 4, y + 30, _FX, 3), [("Both sides broken: tongue falls back", _RED)])],
+        [("Anterior open bite: both condyles", _WHT), ("Long face: bilateral fracture", _WHT), ("Chin back: parasymphysis", _WHT)],
+        [("A body fracture on one side often goes with a condyle fracture on the other (DMR p837)", _YEL)], cap=74)
+
+
+def _svg_m25_mand_rad():
+    p = _open14(470, "VIEW FOR EACH SITE, AND THE AIR LINE TRAP (DMR p837-839, TOM p694)")
+    p.append(_panel(24, 50, 480, 330, "MANDIBLE FROM THE SIDE"))
+    p.append(_scl22(256, 236, 2.0, lambda x, y: _mand22(x, y)))
+    for a, b, c, d in ((392, 128, 392, 102), (344, 150, 250, 122), (386, 310, 400, 336), (230, 306, 230, 344), (112, 300, 100, 344)):
+        p.append(_oval(a, b, 5, 5, _FX, "none", 0) + _line(a, b, c, d, _YEL))
+    p.append(_t(392, 96, "Condyle: reverse Towne's, CT", _YEL, 11) + _t(152, 118, "Coronoid: 0 degree occipitomental", _YEL, 11) + _t(410, 352, "Angle: lateral oblique", _YEL, 11) + _t(256, 360, "Body: PA, occlusal", _YEL, 11) + _t(108, 360, "Symphysis: occlusal 45, 90", _YEL, 11))
+    p.append(_panel(520, 50, 356, 330, "AIR LINE OVER THE ANGLE"))
+    p.append(_scl22(690, 200, 1.7, lambda x, y: _mand22(x, y)) + _path("M740 86 Q800 190 786 318", "#0b1329", 7) + _t(610, 110, "tongue-palate air", _RED, 11) + _line(664, 108, 744, 100, _RED))
+    p.append(_t(698, 336, "The line goes on beyond the bone:", _WHT, 11) + _t(698, 356, "no fracture can do that", _YEL, 11.5))
+    p.append(_t(450, 408, "Always add a right-angled view to the panoramic film. Other mimics: hyoid, neck fat line, vertebral space, nutrient canals", _WHT, 11) + _t(450, 434, "Lower 45 degree occlusal: vertical displacement. Lower 90 degree occlusal: horizontal displacement (DMR p838)", _YEL, 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m25_mand_mgmt():
+    return _flow16("MANAGEMENT OF A MANDIBULAR FRACTURE (TOM p694-695)",
+                   [("CLEAR THE MOUTH", "Teeth fragments, broken fillings, dentures", "#ef4444"), ("AIRWAY", "Suture through the dorsum of the tongue if it may fall back", "#ef4444"), ("BLEEDING", "Artery forceps on facial vessels, temporary dressing", "#ef4444"),
+                    ("SOFT TISSUE", "Suture within 24 hours", "#f59e0b"), ("ANTIBIOTIC", "Benzyl penicillin 1 mega unit IM 6 hourly, 2 to 3 days; oral 1 week", "#f59e0b"), ("REDUCTION", "Restore alignment of the fragments", "#3b82f6"),
+                    ("LITTLE DISPLACED", "Closed reduction and intermaxillary wiring", "#10b981"), ("SEVERELY DISPLACED", "Open reduction and intermaxillary fixation", "#10b981"), ("AFTERCARE", "Sit up, chin forward; oral hygiene", "#a78bfa")],
+                   [("No morphine: it depresses the respiratory center and the cough reflex", _RED), ("Metronidazole 400 to 800 mg BD orally in all mandibular fractures", _WHT)])
+
+
+def _svg_m25_condyle():
+    def con(x, y, kind):
+        r = _path(_pt22("M -26 60 L -22 6 L -12 -10 L 12 -10 L 22 6 L 26 60 Z", x, y), "#cbd5e1", 1.5, "#475569")
+        if kind == "tilt":
+            return r + f'<g transform="rotate(-45 {x - 18} {y - 22})">' + _oval(x - 18, y - 26, 32, 13, "#94a3b8") + '</g>' + _fx25(x, y, "M -16 -10 L -4 -14 L 4 -8 L 16 -11") + _arr(x + 6, y - 46, x - 56, y - 14, _YEL, 3)
+        r += _path(_pt22("M -12 -10 L -34 -26 Q -36 -44 0 -46 Q 36 -44 34 -26 L 12 -10 Z", x, y), "#cbd5e1", 1.5, "#94a3b8")
+        return r + {"levels": _fx25(x, y, "M -34 -24 H 34", col=_YEL, dash="5,3") + _fx25(x, y, "M -24 2 H 24", col=_BL25, dash="5,3") + _t(x + 66, y - 22, "intracapsular", _YEL, 9.5) + _t(x + 62, y + 6, "extracapsular", _BL25, 9.5), "split": _fx25(x, y, "M 2 -46 L -3 -32 L 4 -20 L -1 -8")}[kind]
+    return _m12("CONDYLAR FRACTURE FROM THE FRONT (DMR p830-833)", [
+        ("LEVELS", lambda x, y: con(x - 20, y, "levels"), ["Above or through the neck: high", "Sigmoid notch to the back of the ramus: low"]),
+        ("NECK: COMMONER", lambda x, y: con(x + 10, y, "tilt"), [("Lateral pterygoid pulls the head medially, down and forward", _YEL), "About 45 degrees when dislocated"]),
+        ("HEAD: VERTICAL CLEFT", lambda x, y: con(x, y, "split"), ["Fissure-like split", "Remodels better than the neck"])],
+        [("Deviates to the broken side", _YEL), ("Over half: body also broken", _RED), ("Reverse Towne's, CT", _GRN)],
+        [("Early in life: small mandible on the same side. Late: osteophytes, ankylosis (DMR p833)", _WHT)], cap=72)
+
+
+def _svg_m25_other_mand():
+    return _m12("CORONOID, RAMUS, ANGLE, SYMPHYSIS (TOM p695, DMR p833-837)", [
+        ("CORONOID", lambda x, y: _mand22(x, y, over=_fx25(x, y, "M 30 -14 L 42 -20 L 54 -18") + _arr(x + 36, y - 26, x + 28, y - 60)), ["Temporalis pulls it up", "Pain on protrusion"]),
+        ("RAMUS", lambda x, y: _mand22(x, y, over=_fx25(x, y, "M 34 -8 L 54 4 L 76 -4", "M 54 4 L 50 26 L 74 32") + _path(f"M{x + 38} {y - 40} L{x + 60} {y + 44}", "#f87171", 9, "none", "3,3")), ["Splinted by masseter and medial pterygoid", "Severe trismus"]),
+        ("ANGLE", lambda x, y: _mand22(x, y, over=_fx25(x, y, "M 30 -2 L 44 18 L 62 44") + _path(f"M{x + 8} {y - 10} H{x + 30} V{y - 20} H{x + 44}", _YEL, 2.5)), ["Step behind the last molar", ("Numb lower lip", _YEL)]),
+        ("SYMPHYSIS", lambda x, y: _path(_pt22("M -70 -30 L -60 30 Q -40 52 0 52 Q 40 52 60 30 L 70 -30 L 56 -30 L 48 16 L -48 16 L -56 -30 Z", x, y), "#cbd5e1", 1.5, "#475569") + _fx25(x, y, "M 4 16 L -4 30 L 4 52", "M -72 -20 L -54 -16", "M 72 -20 L 54 -16"), ["Look at both condyles", ("Genioglossus loose: airway", _RED)])],
+        [("Angle: wiring or plate", _GRN), ("Ramus: open reduction", _GRN), ("Coronoid breaks in cyst surgery", _WHT)],
+        [("Symphysis: lower 45 and 90 degree occlusal films (DMR p838)", _WHT)], cap=70)
+
+
+def _svg_m25_mid_class():
+    return _m12("LE FORT LINES (TOM p695-696, DMR p815)", [
+        ("LE FORT I", lambda x, y: _sk25(x, y, _fx25(x, y, _LF1, col=_YEL, w=3.5)), ["Low level, Guerin, floating", "Pterygoid: lower third"]),
+        ("LE FORT II", lambda x, y: _sk25(x, y, _fx25(x, y, _LF2, col="#34d399", w=3.5)), ["Pyramidal, subzygomatic", "Pterygoid: halfway up"]),
+        ("LE FORT III", lambda x, y: _sk25(x, y, _fx25(x, y, _LF3, w=3.5)), ["High, suprazygomatic", "Pterygoid: root"]),
+        ("PTERYGOID LEVELS", lambda x, y: _path(_pt22("M -70 -44 H 10 L 6 34 H -70 Z", x, y), "#cbd5e1", 1.3, "#526079") + _path(_pt22("M 18 -50 H 44 L 38 40 L 22 40 Z", x, y), "#cbd5e1", 1.3, "#475569") + _fx25(x, y, "M -70 24 L 44 26", col=_YEL) + _fx25(x, y, "M -70 -30 L -20 0 L 46 -4", col="#34d399") + _fx25(x, y, "M -70 -50 L 50 -46") + _t(x + 60, y + 30, "I", _YEL, 12) + _t(x + 60, y, "II", "#34d399", 12) + _t(x + 64, y - 42, "III", _FX, 12), ["Side view: maxilla in front, pterygoid plate behind"])],
+        [("Zygomatic complex and arch", _WHT), ("Nasoethmoidal complex", _WHT), ("Orbit: rim, blow-out", _WHT)],
+        [("Midface fractures are rare in children (DMR p815)", _YEL)], cap=56, art=140)
+
+
+def _svg_m25_mid_rad():
+    p = _open14(480, "CAMPBELL'S LINES ON THE OCCIPITOMENTAL FILM (DMR p816-817)")
+    p.append(_panel(24, 50, 480, 340, "RUN THE EYE ALONG FOUR CURVES"))
+    p.append(_sk25(264, 232, s=2.35))
+    for d, c, n, y in (("M130 206 Q264 130 398 206", _YEL, "1", 210), ("M126 250 Q264 168 402 250", "#34d399", "2", 254), ("M138 300 Q264 212 390 300", "#38bdf8", "3", 304), ("M160 350 Q264 276 368 350", "#f472b6", "4", 354)):
+        p.append(_path(d, c, 3.5) + _t(int(d.split()[0][1:]) - 14, y, n, c, 15, weight="700"))
+    p.append(_panel(520, 50, 356, 340, "THREE STEPS"))
+    for i, (a, b, c) in enumerate((("LINE 1", "Frontomalar sutures, supraorbital ridges", _YEL), ("LINE 2", "Zygomatic arches, lower orbital margins, nose", "#34d399"), ("LINE 3", "Condylar necks, coronoids, lateral antral walls", "#38bdf8"), ("LINE 4", "Mandibular angles, occlusal plane", "#f472b6"), ("STEP 2", "Secondary curves: zygoma, arch, orbit, nose", _WHT), ("STEP 3", "Antra: opacity or fluid level", _WHT))):
+        p.append(_t(540, 96 + 48 * i, a, c, 12, "start", "700") + _t(540, 114 + 48 * i, b, _WHT, 11, "start"))
+    p.append(_t(450, 416, "Order: 0 degree OM, 30 degree OM, true lateral skull. CT is the method of choice (DMR p815, p818)", _YEL, 11.5) + _t(450, 442, "A suture or vascular canal has a thin white line on each side; a fracture does not (TOM p700)", _WHT, 11.5) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m25_lefort1():
+    return _m12("LE FORT I (TOM p696-698, DMR p820-821)", [
+        ("FRONT", lambda x, y: _sk25(x, y, _fx25(x, y, _LF1, w=4)), ["Above the nasal floor, below the zygoma", "Lower third of the pterygoid plate"]),
+        ("HIGH LEVEL: OPEN BITE", lambda x, y: _bone(x - 80, y - 56, 150, 34) + "".join(_tooth(x - 66 + 22 * i, y - 22 + i * 3, 22, up=True, s=0.8) for i in range(6)) + "".join(_tooth(x - 66 + 22 * i, y + 34 - i * 2, 20, s=0.8) for i in range(6)) + _bone(x - 80, y + 36, 150, 24) + _arr(x + 78, y - 40, x + 78, y - 6, _FX, 3), ["Pterygoids pull the back down", ("Molars meet first; long face", _YEL)]),
+        ("WATER'S VIEW", lambda x, y: _wat24(x, y, "#94a3b8", "#94a3b8", _line(x - 50, y + 4, x - 20, y + 4, "#f8fafc") + _line(x + 20, y + 4, x + 50, y + 4, "#f8fafc")), ["Both antra cloudy", "Fluid levels"])],
+        [("Cracked pot sound if impacted", _YEL), ("Mandible 54, zygoma 23 percent", _WHT), ("Unites rapidly", _WHT)],
+        [("Low level: intermaxillary fixation. High level: add craniomaxillary fixation", _GRN)], cap=62, art=140)
+
+
+def _svg_m25_lefort2():
+    return _m12("LE FORT II (TOM p696-698, DMR p821-823)", [
+        ("PYRAMID", lambda x, y: _sk25(x, y, _fx25(x, y, _LF2, w=4)), ["Nasal bones, lacrimal bone, infraorbital margin", "Pterygoid laminae halfway up"]),
+        ("MOON FACE", lambda x, y: _glow(x, y + 4, 62, 40, "#5b6b86", 1) + _face(x, y) + _glow(x - 18, y - 14, 15, 12, "#4c1d95", 0.7) + _glow(x + 18, y - 14, 15, 12, "#4c1d95", 0.7), ["Both eyes black within minutes", ("Inner conjunctiva bloodshot", _RED)]),
+        ("TEST", lambda x, y: _prof(x, y) + _arr(x - 84, y - 14, x - 52, y - 10, _YEL, 3) + _arr(x - 30, y + 62, x - 26, y + 30, _YEL, 3), ["Press nose bridge and palate", ("The pyramid moves", _YEL)])],
+        [("CSF: salty taste", _RED), ("Cheek numb: infraorbital nerve", _WHT), ("Step at the infraorbital margin", _YEL)],
+        [("Reduction with intermaxillary fixation, or open reduction and wiring of the rims; antibiotics", _GRN)], cap=62, art=140)
+
+
+def _svg_m25_lefort3():
+    def eye(x, y, low):
+        d = 16 if low else 0
+        r = _path(_pt22("M -58 -34 Q 0 -58 58 -34 L 54 34 Q 0 54 -54 34 Z", x, y), "#cbd5e1", 2, "#334155") + _oval(x, y + d - 4, 27, 25, "#f8fafc") + _oval(x, y + d - 4, 10, 10, "#1e293b", "none", 0)
+        r += _path(f"M{x - 52} {y + 22 + d} Q{x} {y + 38 + d} {x + 52} {y + 22 + d}", "#38bdf8", 4, "none", "" if not low else "6,4")
+        return r + (_path(f"M{x - 34} {y - 30} Q{x} {y - 40} {x + 34} {y - 30} L{x + 30} {y + 8} Q{x} {y + 16} {x - 30} {y + 8} Z", "#cbd5e1", 1.2, "#5b6b86") if low else "")
+    return _m12("LE FORT III: FACE PARTED FROM SKULL (TOM p696-698, DMR p823-825)", [
+        ("LINE", lambda x, y: _sk25(x, y, _fx25(x, y, _LF3, w=4)), ["Frontonasal and frontozygomatic sutures", "Ethmoid with cribriform plate"]),
+        ("NORMAL EYE", lambda x, y: eye(x, y, False), ["Lockwood's ligament (blue) holds the globe"]),
+        ("HOODING", lambda x, y: eye(x, y, True), ["Line above Whitnall's tubercle", ("Globe drops, lid follows", _YEL)])],
+        [("Profuse CSF rhinorrhea", _RED), ("Whole face moves as one block", _YEL), ("Ethmoid, sphenoid cloudy", _WHT)],
+        [("Control bleeding, keep the airway, operate after edema subsides, external immobilization", _GRN)], cap=60, art=140)
+
+
+def _svg_m25_zmc():
+    return _m12("ZYGOMATIC COMPLEX AND ARCH (TOM p698-699, DMR p825-826)", [
+        ("COMPLEX", lambda x, y: _sk25(x, y, _fx25(x, y, "M 32 -20 L 40 -14", "M 22 -2 L 26 10 L 32 22", "M 46 -4 L 52 8", w=4) + _t(x + 74, y - 18, "frontal", _YEL, 9.5) + _t(x + 78, y + 8, "temporal", _YEL, 9.5) + _t(x + 74, y + 28, "maxillary", _YEL, 9.5)), ["Three connections broken", ("Step at the orbital rim, flat cheek", _YEL)]),
+        ("ARCH FROM BELOW", lambda x, y: _path(_pt22("M -80 20 Q -40 -20 -26 -16 L 0 14 L 26 -16 Q 40 -20 80 20", x, y), "#e2e8f0", 9) + _fx25(x, y, "M -30 -26 L -24 -6", "M -6 16 L 6 12", "M 30 -26 L 24 -6") + _oval(x, y + 38, 26, 12, "#94a3b8") + _t(x, y + 42, "coronoid", "#0b1329", 10), ["V-shaped: three fracture sites", ("Coronoid trapped: cannot open", _RED)]),
+        ("EYE", lambda x, y: _oval(x, y, 60, 34, "#f8fafc", "#cbd5e1", 2) + _path(f"M{x + 20} {y - 31} Q{x + 60} {y - 20} {x + 60} {y} Q{x + 60} {y + 20} {x + 20} {y + 31} Q{x + 34} {y} {x + 20} {y - 31} Z", "none", 0, "#dc2626") + _oval(x, y, 20, 20, "#1e3a5f") + _oval(x, y, 8, 8, "#0b1329", "none", 0), ["Blood near the outer canthus", "Diplopia: orbital floor"])],
+        [("I none, II rotated, III en bloc, IV comminuted, V arch", _WHT), ("Arch: submentovertex", _YEL), ("Whole zygoma: Water's, CT", _YEL)],
+        [("Minimal displacement: no treatment. Otherwise three-point reduction with fixation", _GRN)], cap=62, art=140)
+
+
+def _svg_m25_noe():
+    return _m12("NASOETHMOIDAL INJURY AND BLOW-OUT (TOM p700, DMR p840)", [
+        ("BASE OF NOSE DRIVEN BACK", lambda x, y: _prof(x, y) + _arr(x - 92, y - 6, x - 50, y - 6, _FX, 3) + _fx25(x, y, "M -44 -20 L -34 -10 L -42 0 L -32 8"), ["Tip turns up; crease at the base", ("Suspect CSF leak", _RED)]),
+        ("TELECANTHUS", lambda x, y: _oval(x, y, 74, 48, "#5b6b86", "#cbd5e1") + "".join(_oval(x + k * 44, y - 4, 17, 9, "#f8fafc", "#1e293b") + _oval(x + k * 44, y - 4, 5, 5, "#1e293b", "none", 0) for k in (-1, 1)) + _arr(x - 6, y - 24, x - 27, y - 24) + _arr(x + 6, y - 24, x + 27, y - 24) + _path(f"M{x - 8} {y - 10} L{x - 14} {y + 26} H{x + 14} L{x + 8} {y - 10}", "#1e293b", 2), ["Inner canthi pushed apart", "Canthal ligament displaced"]),
+        ("BLOW-OUT", lambda x, y: _oval(x, y - 24, 54, 32, "#1e3a5f", "#f8fafc", 2.5) + _path(f"M{x - 54} {y + 8} H{x + 54} L{x + 40} {y + 58} H{x - 40} Z", "#94a3b8", 1.5, "#0b1329") + _path(f"M{x - 16} {y + 6} Q{x - 18} {y + 30} {x} {y + 34} Q{x + 18} {y + 30} {x + 16} {y + 6} Z", "none", 0, "#fbbf24") + _oval(x, y - 26, 22, 20, "#f8fafc") + _arr(x - 4, y - 66, x - 4, y - 46, _FX, 3), ["Rim intact, floor broken", ("Hanging drop in the antrum", _YEL)])],
+        [("Ethmoidal artery bleeds", _RED), ("Keep every fragment", _WHT), ("Microplates or wires", _GRN)],
+        [("Open reduction early is better than transnasal wires. Skull vault: PA, lateral, Towne's. Odontoid: open mouth AP", _WHT)], cap=60, art=140)
+
+
+def _svg_m25_healing():
+    def st(w, fill="", ends=False):
+        def f(x, y):
+            r = _bone(x - 72, y - 30, 144, 60) + f'<rect x="{x - w / 2}" y="{y - 32}" width="{w}" height="64" fill="#0b1329"/>'
+            if fill:
+                r += f'<rect x="{x - w / 2}" y="{y - 30}" width="{w}" height="60" fill="{fill}"/>'
+            if ends:
+                r += _path(f"M{x - w / 2} {y - 28} Q{x - w / 2 + 9} {y} {x - w / 2} {y + 28}", "#f8fafc", 5, "#475569") + _path(f"M{x + w / 2} {y - 28} Q{x + w / 2 - 9} {y} {x + w / 2} {y + 28}", "#f8fafc", 5, "#475569")
+            return r
+        return f
+    return _m12("HEALING OF A JAW FRACTURE ON FILM (DMR p841, TOM p700)", [
+        ("FRESH", st(4), ["Thin dark line"]), ("2 WEEKS", st(14), [("Wider: ends resorb", _YEL)]), ("5 TO 6 WEEKS", st(12, "#334155"), ["Mineral returns"]), ("MONTHS", st(1, "#475569"), [("Remodeled", _GRN)]), ("NON-UNION", st(26, "", True), [("Rounded white ends: eburnation", _RED)])],
+        [("Callus is rare in the jaws", _YEL), ("Fibrous union: pseudoarthrosis", _WHT), ("Osteomyelitis: sclerosis, sequestra", _RED)],
+        [("Non-union: infection, inadequate immobilization, unsatisfactory apposition", _WHT)], cap=48)
+
+
+def _svg_m25_dry_socket():
+    def so(kind):
+        def f(x, y):
+            r = _bone(x - 74, y - 20, 148, 76) + _path(f"M{x - 80} {y - 20} H{x + 80}", "#f9a8d4", 9)
+            r += _path(f"M{x - 20} {y - 26} L{x - 13} {y + 34} Q{x} {y + 44} {x + 13} {y + 34} L{x + 20} {y - 26} Z", "#f8fafc" if kind == "dry" else "#94a3b8", 3 if kind == "dry" else 1.5, {"clot": "#991b1b", "dry": "#0b1329", "pack": "#fde68a", "fib": "#0b1329"}[kind])
+            if kind == "pack":
+                r += "".join(_path(f"M{x - 13} {y - 12 + 11 * i} Q{x} {y - 18 + 11 * i} {x + 13} {y - 12 + 11 * i}", "#b45309", 2) for i in range(4))
+            if kind == "fib":
+                r = _bone(x - 74, y - 20, 148, 76) + _path(f"M{x - 80} {y - 20} H{x + 80}", "#f9a8d4", 9) + _oval(x, y + 16, 26, 22, "#0b1329", "#f8fafc", 1.5)
+            return r
+        return f
+    return _m12("DRY SOCKET AND FIBROUS HEALING (TOM p700-701)", [
+        ("NORMAL", so("clot"), ["Clot fills the socket"]),
+        ("DRY SOCKET", so("dry"), [("Clot lost, bare bone", _RED), "Severe pain, foul odor, no pus"]),
+        ("PACK", so("pack"), [("Iodoform gauze with zinc oxide eugenol", _GRN)]),
+        ("FIBROUS HEALING", so("fib"), ["Both plates and periosteum lost", "Symptomless; excise"])],
+        [("First few days", _YEL), ("Impacted lower third molar", _WHT), ("Tetracycline in the socket: 0.78 percent", _GRN)],
+        [("Also called alveolitis sicca dolorosa or postoperative osteitis", _WHT)], cap=66)
+
+
+REGISTRY.update({
+    "om_m25_soft_tissue": _svg_m25_soft_tissue, "om_m25_emphysema": _svg_m25_emphysema, "om_m25_tooth_classification": _svg_m25_classification, "om_m25_tooth_radiography": _svg_m25_tooth_radiography, "om_m25_concussion": _svg_m25_concussion,
+    "om_m25_luxation": _svg_m25_luxation, "om_m25_avulsion": _svg_m25_avulsion, "om_m25_bruxism": _svg_m25_bruxism, "om_m25_crown_fracture": _svg_m25_crown, "om_m25_root_fracture": _svg_m25_root,
+    "om_m25_crown_root_vertical": _svg_m25_crown_root, "om_m25_perforation_ankylosis": _svg_m25_perforation, "om_m25_fracture_signs": _svg_m25_signs, "om_m25_dentoalveolar": _svg_m25_dentoalveolar, "om_m25_mandible_classification": _svg_m25_mand_class,
+    "om_m25_mandible_clinical": _svg_m25_mand_clinical, "om_m25_mandible_radiology": _svg_m25_mand_rad, "om_m25_mandible_management": _svg_m25_mand_mgmt, "om_m25_condyle": _svg_m25_condyle, "om_m25_other_mandible": _svg_m25_other_mand,
+    "om_m25_midface_classification": _svg_m25_mid_class, "om_m25_midface_radiology": _svg_m25_mid_rad, "om_m25_lefort1": _svg_m25_lefort1, "om_m25_lefort2": _svg_m25_lefort2, "om_m25_lefort3": _svg_m25_lefort3,
+    "om_m25_zmc": _svg_m25_zmc, "om_m25_nasoethmoidal": _svg_m25_noe, "om_m25_fracture_healing": _svg_m25_healing, "om_m25_dry_socket": _svg_m25_dry_socket,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m25_soft_tissue": {"title": "Ink in the Pipe or on the Paper", "analogy": "Squeeze a rubber tube of red ink and it empties. Red ink spilled on paper stays however hard you press. The first is a red macule, the second an ecchymosis."},
+    "om_m25_emphysema": {"title": "Bubble Wrap Under the Skin", "analogy": "Air pumped under wallpaper lifts it and crackles when you press. Air under the skin of the face does the same."},
+    "om_m25_tooth_classification": {"title": "Nail, Hammer and Pillow", "analogy": "A sharp tap chips the head of a nail. A heavy, padded push bends it or drives it in. Teeth behave the same way."},
+    "om_m25_tooth_radiography": {"title": "Light Through a Cracked Door", "analogy": "You see light through a crack only when you stand in line with it. Move a step and the crack disappears."},
+    "om_m25_concussion": {"title": "A Bruised Fence Post", "analogy": "The post still stands firm, but the ground around it is swollen and sore. Lean on it and it hurts."},
+    "om_m25_luxation": {"title": "Fence Post After a Car Bump", "analogy": "It may wobble, stand higher, lean or be hammered in. Each needs a different repair and a different time in the brace."},
+    "om_m25_avulsion": {"title": "A Plant Pulled From Its Pot", "analogy": "Put it back at once and it may live. Keep its roots wet if you cannot. Never scrub the roots."},
+    "om_m25_bruxism": {"title": "Millstones With No Grain", "analogy": "Two stones that turn all night with nothing between them wear each other flat and tire the motor. The nightguard is the grain."},
+    "om_m25_crown_fracture": {"title": "Scratch, Dent or Leak", "analogy": "A scratch on a pipe needs polish, a dent needs filling, and a leak needs a plumber. Enamel, dentin and pulp follow the same order."},
+    "om_m25_root_fracture": {"title": "Broken Flagpole", "analogy": "Broken deep in the ground, the pole still stands. Broken at ground level, it falls. The level decides the outcome."},
+    "om_m25_crown_root_vertical": {"title": "Wedge in Firewood", "analogy": "A wedge driven into a log splits it along its length. A post or pin can do the same to a root."},
+    "om_m25_perforation_ankylosis": {"title": "Wrong Turn and Welded Bolt", "analogy": "Perforation is a drill that leaves the tunnel through its wall. Ankylosis is a bolt that has rusted solid with its nut."},
+    "om_m25_fracture_signs": {"title": "Cracked Plate", "analogy": "Look for a line, a shifted edge, a changed shape, or a thick spot where two pieces overlap."},
+    "om_m25_dentoalveolar": {"title": "A Row of Posts on a Loose Plank", "analogy": "If one post moves alone, the post is loose. If three move together, the plank has broken."},
+    "om_m25_mandible_classification": {"title": "Slanted Cut in a Pulled Rope", "analogy": "Muscles pull on both pieces. A cut slanted one way locks them together; slanted the other way it lets them slide apart."},
+    "om_m25_mandible_clinical": {"title": "A Door Off Its Hinge", "analogy": "It no longer shuts properly, swings to one side and shows a step at the frame. A broken jaw does all three."},
+    "om_m25_mandible_radiology": {"title": "Shadow on a Broken Wall", "analogy": "A crack stops at the edge of the wall. A shadow runs over the wall and onto the floor."},
+    "om_m25_mandible_management": {"title": "Accident on the Road", "analogy": "Clear the way, stop the leak, then straighten the frame and hold it until it sets."},
+    "om_m25_condyle": {"title": "Lamp With a Bent Neck", "analogy": "The narrow neck gives way first, and the head tips toward the string that pulls it. Here the string is the lateral pterygoid."},
+    "om_m25_other_mandible": {"title": "Pieces on Strings", "analogy": "Every broken piece goes where its own string pulls. If two strings balance, the piece stays."},
+    "om_m25_midface_classification": {"title": "Three Ways to Cut a Cake", "analogy": "Cut off the bottom layer, cut out the middle pyramid, or lift the whole cake off its plate."},
+    "om_m25_midface_radiology": {"title": "Reading Four Lines of Text", "analogy": "You find a misprint by reading each line from left to right, not by staring at the page."},
+    "om_m25_lefort1": {"title": "Loose Bottom Drawer", "analogy": "The drawer with all the teeth slides, while the cupboard above it stays put."},
+    "om_m25_lefort2": {"title": "Keystone Knocked Loose", "analogy": "The nose and palate move together like the central stone of an arch, while the cheekbones stand."},
+    "om_m25_lefort3": {"title": "Mask Off the Head", "analogy": "The whole mask comes away. The eyes sink because the hooks that held them were on the mask."},
+    "om_m25_zmc": {"title": "A Dented Car Door", "analogy": "The panel is pushed in and jams the handle behind it. The zygoma is the panel and the coronoid is the handle."},
+    "om_m25_nasoethmoidal": {"title": "Punched-in Cardboard Box", "analogy": "The front is thin and has a hollow behind it, so one blow crumples it into many pieces."},
+    "om_m25_fracture_healing": {"title": "Mending a Road", "analogy": "Workers first widen the crack to clear the broken edges, and only then fill it."},
+    "om_m25_dry_socket": {"title": "Lost Scab", "analogy": "Pull the scab from a deep cut and the raw surface hurts with every breath of air. The clot is the scab of the socket."},
+})
+
+
+def _cards25(chapters):
+    """Five recall cards per topic, taken evenly from the topic's own viva list."""
+    out = {}
+    for ch in chapters:
+        qs = ch["viva_questions"]
+        pick = [qs[round(i * (len(qs) - 1) / 4)] for i in range(5)]
+        out[ch["id"]] = [dict(zip(("q", "a"), (q.split(" (Answer: ")[0], q.split(" (Answer: ")[1][:-2] + "."))) for q in pick]
+    return out
+
+
+def _chapters_of(name):
+    """Load a chapter module by path, so this file also works when a script loads it outside the package."""
+    import importlib.util as _iu
+    import os as _os
+    spec = _iu.spec_from_file_location("_om_cards_" + name, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), name + ".py"))
+    mod = _iu.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.CHAPTERS
+
+
+FLASHCARDS.update(_cards25(_chapters_of("om_traumatic_injuries")))

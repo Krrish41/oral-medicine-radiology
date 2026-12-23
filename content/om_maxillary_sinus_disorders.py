@@ -1404,7 +1404,7 @@ Through the **tooth socket**, or through the **canine fossa** by the **Caldwell-
 3. The lining tears and bleeds into the antrum.
 4. **Film:** cloudy antrum or a **fluid level**.
 
-DMR covers it further in its Chapter 33, which is a later batch."""),
+DMR covers it further in its Chapter 33: see the topic **Zygomaticomaxillary Complex Fracture**."""),
         _sec("4. Fractured Tuberosity", """### During Extraction *(TOM p675-676, DMR p788)*
 * Inevitably involves the sinus.
 * Most often while extracting a **lone standing upper third molar**.
