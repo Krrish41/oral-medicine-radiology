@@ -15212,3 +15212,94 @@ LAYMAN_ANALOGIES.update({"om_m43_" + k: {"title": t, "analogy": a} for k, t, a i
 )})
 FLASHCARDS.update(_cards25(_chapters_of("om_immunomodulators")))
 # ---- END TOM Chapter 43
+
+
+# ---- BEGIN TOM Chapter 44
+# ---------------------------------------------------------------- TOM Chapter 44 (drugs in pregnancy)
+
+def _fet44(x, y, s=1.0):
+    """Curled fetus with cord."""
+    q = lambda a, b: f"{x + a * s:.0f} {y + b * s:.0f}"
+    return (_path(f"M{q(8, 6)} Q{q(34, 8)} {q(30, 34)} Q{q(26, 58)} {q(-2, 54)} Q{q(-20, 50)} {q(-14, 36)} Q{q(-2, 40)} {q(2, 26)} Z", "#fecdd3", 1.5, "#fda4af")
+            + _oval(x - 6 * s, y - 8 * s, 22 * s, 20 * s, "#fda4af", "#fecdd3") + _dots([(x - 16 * s, y - 8 * s)], 1.8 * s, "#881337")
+            + _path(f"M{q(-4, 30)} q{-14 * s} {-2 * s} {-12 * s} {-12 * s} M{q(-6, 46)} q{-18 * s} 0 {-18 * s} {-12 * s}", "#fecdd3", 5 * s))
+
+
+def _tick44(x, y, ok=True, s=1.0):
+    return _path(f"M{x - 9 * s} {y} l{6 * s} {8 * s} l{12 * s} {-16 * s}", "#34d399", 4) if ok else _path(f"M{x - 8 * s} {y - 8 * s} l{16 * s} {16 * s} M{x + 8 * s} {y - 8 * s} l{-16 * s} {16 * s}", "#ef4444", 4)
+
+
+def _svg_m44_teratogenicity():
+    p = _open14(470, "WHEN A DRUG HARMS THE FETUS (TOM p988-989)")
+    for x, w, c, n in ((40, 40, "#64748b", ""), (80, 130, "#ef4444", "week 3-8: organs"), (210, 110, "#fb923c", ""), (320, 270, "#34d399", "SECOND: best for dental work"), (590, 270, "#fbbf24", "THIRD: sit upright")):
+        p.append(f'<rect x="{x}" y="190" width="{w}" height="34" fill="{c}"/>' + (_t(x + w // 2, 212, n, "#0b1329", 11, weight="700") if n else ""))
+    p.append(_t(180, 244, "FIRST TRIMESTER", _WHT, 12) + _line(320, 182, 320, 232, "#e2e8f0") + _line(590, 182, 590, 232, "#e2e8f0"))
+    p.append(_t(60, 158, "12 days:", "#cbd5e1", 11) + _t(60, 172, "embryo dies", "#cbd5e1", 11) + _oval(60, 124, 13, 13, "#fda4af", "#fecdd3") + _fet44(150, 114, 0.62) + _fet44(456, 104, 0.95) + _fet44(724, 98, 1.25))
+    for i, (a, b) in enumerate((("Thalidomide", "phocomelia"), ("Phenytoin", "cleft lip, palate"), ("Carbamazepine", "spina bifida"), ("Tetracycline", "teeth, bone"), ("Benzodiazepine", "floppy infant"), ("Alcohol", "embryopathy"))):
+        x = 24 + 143 * i
+        p.append(f'<rect x="{x}" y="266" width="136" height="54" rx="8" fill="{_PANEL}" stroke="#ef4444" stroke-width="1.5"/>' + _t(x + 68, 288, a, _RED, 12, weight="700") + _t(x + 68, 307, b, _WHT, 11))
+    p.append(_box(24, 336, 278, 38, "Absorption: slower (progesterone)", "#38bdf8", 12) + _box(311, 336, 278, 38, "Kidney flow +100, filtration +70 percent", "#38bdf8", 12) + _box(598, 336, 278, 38, "Liver enzymes induced", "#38bdf8", 12))
+    p.append(_t(450, 404, "Dental exceptions to avoid at any time: tetracycline and streptomycin", _YEL, 13, weight="700") + _t(450, 432, "No drug unless required, above all in the first trimester", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m44_fda():
+    p = _open14(420, "FDA PREGNANCY CATEGORIES, 1979 (TOM p989)")
+    for i, (k, c, a, b) in enumerate((("A", "#34d399", "Women studied: no risk", "Vitamins B, C, D, E; folic acid"), ("B", "#a3e635", "No proven risk in women", "Penicillins, cephalosporin, erythromycin, paracetamol"), ("C", "#fbbf24", "Harm in animals, women not studied", "Gentamicin, rifampicin, antifungal, antimalarial"), ("D", "#fb923c", "Risk in women; benefit may outweigh", "Tetracycline, streptomycin"), ("X", "#ef4444", "Defects proven: contraindicated", "Never in pregnancy"))):
+        y, x = 54 + 54 * i, 24 + 24 * i
+        p.append(f'<rect x="{x}" y="{y}" width="{852 - 48 * i}" height="46" rx="8" fill="{_PANEL}" stroke="{c}" stroke-width="2"/><rect x="{x}" y="{y}" width="50" height="46" rx="8" fill="{c}"/>' + _t(x + 25, y + 31, k, "#0b1329", 22, weight="700") + _t(x + 66, y + 20, a, c, 13, "start", "700") + _t(x + 66, y + 38, b, _WHT, 12, "start"))
+    p.append(_t(450, 350, "Only X is absolutely contraindicated", _RED, 12) + _t(450, 376, "Aspirin and metronidazole are listed as B, but Table 44.2 says no to both", _YEL, 12) + _t(450, 402, "Follow the trimester table in the clinic", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m44_recommended():
+    p = _open14(440, "WHAT TO GIVE IN PREGNANCY (TOM p990)")
+    p.append(_t(150, 66, "NEED", _ACCENT_TEXT, 12, weight="700") + _t(400, 66, "GIVE", _GRN, 13, weight="700") + _t(706, 66, "AVOID", _RED, 13, weight="700"))
+    for i, (n, g, b) in enumerate((("Local anesthesia", "Lidocaine (first choice)", "Bupivacaine"), ("Pain", "Paracetamol", "Aspirin; ibuprofen after first trimester"), ("Infection", "Penicillin, cephalosporin", "Tetracycline, metronidazole"), ("Penicillin allergy", "Erythromycin", "Erythromycin estolate; clindamycin"), ("Fungus", "Nystatin", "Ketoconazole"), ("Anxiety", "Nitrous oxide after first trimester", "Benzodiazepine"))):
+        y = 80 + 44 * i
+        p.append(f'<rect x="24" y="{y}" width="852" height="38" rx="6" fill="{_PANEL}"/>' + _t(40, y + 24, n, _WHT, 13, "start", "700") + _tick44(270, y + 18) + _t(292, y + 24, g, _GRN, 13, "start") + _tick44(560, y + 19, False, 0.8) + _t(582, y + 24, b, _RED, 13, "start"))
+    p.append(_t(450, 368, "Aspirin: bleeding, long labor, early closure of the ductus arteriosus", _WHT, 12) + _t(450, 394, "Adrenaline: use the cardiac dose. Codeine: limited dose", _WHT, 12) + _t(450, 420, "Only if necessary, lowest dose, short time; rule out pregnancy first", _YEL, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m44_dental_management():
+    def sec(x, y, left):
+        """Cross-section of the trunk: spine behind, vessels, uterus in front."""
+        r = _oval(x, y, 112, 74, "#c9a58c", "#94a3b8")
+        cx = x + (0 if not left else -44)
+        r += _oval(x, y + 50, 20, 15, "#f1f5f9", "#94a3b8") + _t(x, y + 54, "spine", "#0b1329", 10)
+        r += _oval(cx, y - 14, 60, 46, "#9f1239", "#fecdd3") + _t(cx, y - 10, "uterus", "#ffffff", 12)
+        r += (_oval(x + 34, y + 38, 12, 11, "#3b82f6", "#bfdbfe") if left else _oval(x + 34, y + 33, 15, 4, "#3b82f6", "#bfdbfe")) + _oval(x - 32, y + 38, 8, 8, "#ef4444", "#fecaca")
+        return r
+    p = _open14(450, "THE UTERUS ON THE VENA CAVA (TOM p988-989)")
+    p.append(_panel(24, 50, 278, 250, "FLAT: SHE FAINTS") + sec(163, 166, False) + _tick44(163, 272, False, 1.2))
+    p.append(_panel(312, 50, 278, 250, "TURNED TO THE LEFT") + sec(451, 166, True) + _tick44(451, 270, True, 1.2))
+    p.append(_line(198, 199, 240, 238, "#bfdbfe") + _t(236, 254, "vena cava", "#bfdbfe", 11) + _line(485, 210, 520, 238, "#bfdbfe") + _t(526, 254, "vena cava open", "#bfdbfe", 11))
+    p.append(_panel(600, 50, 276, 250, "IN THE CLINIC") + _kv37(738, 180, [("Elective", "after delivery", _WHT), ("Pain", "remove the source", _GRN), ("Best time", "second trimester", _GRN), ("X-ray", "emergency, lead apron", _YEL), ("Chair", "upright, short visit", _WHT), ("Morning", "avoid: nausea", _WHT)], 246, 32, 12))
+    p.append(_t(450, 336, "Fainting: left side, oxygen, lime juice with glucose, check vital signs", _GRN, 13) + _t(450, 364, "Seizure, vaginal bleeding, severe cramps: hospital", _RED, 13) + _t(450, 392, "Prophylaxis at the start of the second and third trimester", _WHT, 12) + _t(450, 420, "Seen from the head end: vena cava on the right of the spine", "#94a3b8", 11) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m44_lactation():
+    p = _open14(420, "DRUGS IN THE NURSING MOTHER (TOM p990-991)")
+    p.append(_panel(24, 50, 278, 250, "TIMING") + f'<circle cx="163" cy="146" r="52" fill="#f8fafc" stroke="#38bdf8" stroke-width="4"/>' + _path("M163 146 V108 M163 146 L190 160", "#0b1329", 3) + "".join(_dots([(163 + a, 146 + b)], 2.5, "#0b1329") for a, b in ((0, -44), (44, 0), (0, 44), (-44, 0))) + _pill41(246, 100, "#38bdf8"))
+    p.append(_t(163, 226, "Tablet just after the feed", _YEL, 13, weight="700") + _t(163, 250, "Short half-life", _WHT, 12) + _t(163, 270, "No sustained release", _WHT, 12) + _t(163, 290, "Infant takes about 1 percent", _WHT, 12))
+    p.append(_panel(312, 50, 278, 250, "ACCEPTABLE") + _panel(600, 50, 276, 250, "NOT ACCEPTABLE"))
+    for i, s in enumerate(("Lidocaine and other amides", "Paracetamol, ibuprofen", "Penicillin, cephalosporin", "Erythromycin", "Nystatin", "Acyclovir", "Nitrous oxide")):
+        p.append(_tick44(336, 94 + 28 * i, True, 0.8) + _t(356, 99 + 28 * i, s, _WHT, 13, "start"))
+    for i, (s, w) in enumerate((("Tetracycline", "teeth"), ("Metronidazole", "cancer in animals"), ("Ketoconazole", "discard milk"), ("Benzodiazepine", "sleepy infant"))):
+        p.append(_tick44(624, 104 + 44 * i, False, 0.8) + _t(644, 102 + 44 * i, s, _RED, 13, "start", "700") + _t(644, 119 + 44 * i, w, _WHT, 11, "start"))
+    p.append(_t(450, 334, "Aspirin: caution, no feeding for 1 hour after the dose", _YEL, 12) + _t(450, 360, "Clindamycin: printed Yes/No; diarrhea and colitis", _WHT, 12) + _t(450, 386, "Opioid in large dose: sedation and poor feeding", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+REGISTRY.update({"om_m44_" + k: v for k, v in {"teratogenicity": _svg_m44_teratogenicity, "fda": _svg_m44_fda, "recommended": _svg_m44_recommended, "dental_management": _svg_m44_dental_management, "lactation": _svg_m44_lactation}.items()})
+LAYMAN_ANALOGIES.update({"om_m44_" + k: {"title": t, "analogy": a} for k, t, a in (
+    ('teratogenicity', 'Building a House', 'A blow while the foundation is laid ruins the plan. The same blow when painting leaves a scratch.'),
+    ('fda', 'Traffic Lights With Five Colors', 'A is green, X is a wall across the road.'),
+    ('recommended', 'Short Shopping List', 'Four safe items do most of the cooking.'),
+    ('dental_management', 'Hose Under a Heavy Bag', 'Lying flat, the uterus stands on the vein. Roll to the left and the water runs again.'),
+    ('lactation', 'Drink After the Child Has Eaten', 'Take the tablet when the feed is over; by the next feed most of it is gone.'),
+)})
+FLASHCARDS.update(_cards25(_chapters_of("om_drugs_pregnancy")))
+# ---- END TOM Chapter 44

@@ -784,133 +784,138 @@
 779. [Prednisolone, Azathioprine, Methotrexate and Mycophenolate](#om_m43_antiproliferative) - *Oral Medicine: Drugs*
 780. [Monoclonal, Antilymphocytic and Antithymocytic Antibodies](#om_m43_antibodies) - *Oral Medicine: Drugs*
 781. [Thalidomide and Levamisole](#om_m43_stimulants) - *Oral Medicine: Drugs*
-782. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-783. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-784. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-785. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-786. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-787. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-788. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-789. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-790. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-791. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-792. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-793. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-794. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-795. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-796. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-797. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-798. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-799. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-800. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-801. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-802. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-803. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-804. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-805. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-806. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-807. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-808. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-809. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-810. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-811. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-812. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-813. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-814. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-815. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-816. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-817. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-818. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-819. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-820. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-821. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-822. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-823. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-824. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-825. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-826. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-827. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-828. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-829. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-830. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
-831. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
-832. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
-833. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
-834. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
-835. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
-836. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
-837. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
-838. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
-839. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
-840. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
-841. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
-842. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
-843. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
-844. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
-845. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
-846. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
-847. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
-848. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
-849. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
-850. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
-851. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
-852. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
-853. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
-854. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
-855. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
-856. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
-857. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
-858. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
-859. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
-860. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
-861. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
-862. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
-863. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
-864. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
-865. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
-866. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
-867. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
-868. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
-869. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
-870. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
-871. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
-872. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
-873. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
-874. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
-875. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
-876. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
-877. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
-878. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
-879. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
-880. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
-881. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
-882. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
-883. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
-884. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
-885. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
-886. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
-887. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
-888. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
-889. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
-890. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
-891. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
-892. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
-893. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
-894. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
-895. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
-896. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
-897. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
-898. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
-899. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
-900. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
-901. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
-902. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
-903. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
-904. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
-905. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
-906. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
-907. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
-908. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+782. [Drugs in Pregnancy: Trimesters, Teratogenicity and Pharmacokinetics](#om_m44_teratogenicity) - *Oral Medicine: Drugs*
+783. [FDA Pregnancy Categories](#om_m44_fda) - *Oral Medicine: Drugs*
+784. [Recommended Dental Drugs in Pregnancy](#om_m44_recommended) - *Oral Medicine: Drugs*
+785. [Dental Management of the Pregnant Patient](#om_m44_dental_management) - *Oral Medicine: Drugs*
+786. [Dental Drugs in the Nursing Mother](#om_m44_lactation) - *Oral Medicine: Drugs*
+787. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+788. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+789. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+790. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+791. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+792. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+793. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+794. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+795. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+796. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+797. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+798. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+799. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+800. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+801. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+802. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+803. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+804. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+805. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+806. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+807. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+808. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+809. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+810. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+811. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+812. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+813. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+814. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+815. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+816. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+817. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+818. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+819. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+820. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+821. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+822. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+823. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+824. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+825. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+826. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+827. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+828. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+829. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+830. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+831. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+832. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+833. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+834. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+835. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
+836. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
+837. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
+838. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
+839. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
+840. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
+841. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
+842. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
+843. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
+844. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
+845. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
+846. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
+847. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
+848. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
+849. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
+850. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
+851. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
+852. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
+853. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
+854. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
+855. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
+856. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
+857. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
+858. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
+859. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
+860. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
+861. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
+862. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
+863. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
+864. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
+865. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
+866. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
+867. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
+868. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
+869. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
+870. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
+871. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
+872. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
+873. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
+874. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
+875. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
+876. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
+877. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
+878. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
+879. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
+880. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
+881. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
+882. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
+883. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
+884. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
+885. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
+886. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
+887. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
+888. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
+889. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
+890. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
+891. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
+892. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
+893. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
+894. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
+895. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
+896. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
+897. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
+898. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
+899. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
+900. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
+901. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
+902. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
+903. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
+904. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
+905. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
+906. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
+907. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
+908. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
+909. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
+910. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
+911. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
+912. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
+913. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -103522,6 +103527,568 @@ The book gives **no dose** for levamisole here.
 
 ---
 
+<a id='om_m44_teratogenicity'></a>
+## Drugs in Pregnancy: Trimesters, Teratogenicity and Pharmacokinetics
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Two concerns: teratogenicity and harm to the near-term fetus (TOM p988).
+- Organogenesis: week 3 to week 8; the most critical time (TOM p988).
+- Tetracycline and streptomycin are the dental exceptions to avoid (TOM p988).
+- Slow absorption, faster renal clearance: flow up 100, filtration up 70 percent (TOM p988).
+- Thalidomide: phocomelia; phenytoin: clefts (TOM p989).
+
+> [!TIP]
+> **Clinical Pearl:** Ask every woman of childbearing age before you write a prescription: the danger weeks come before many know they are pregnant (rule TOM p991; reason added).
+
+> [!NOTE]
+> **Layman's Intuition — Building a House:**
+> A blow while the foundation is laid ruins the plan. The same blow when painting leaves a scratch.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p991, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Discuss in detail about the drugs used in pregnancy (TB).
+* **Short Notes (5 Marks each):** (a) Pharmacokinetics in pregnancy (TB); (b) Teratogenicity; (c) Pregnancy trimesters and dental care.
+* **Brief Answers (2 Marks each):** (1) Teratogen defined; (2) Period of organogenesis; (3) Effect of tetracycline on the fetus; (4) Pre-implantation period; (5) Supine hypotension.
+
+### Say It Word for Word
+* **Teratogen:** "Teratogen can be defined as an agent or factor which can cause congenital malformations." *(TOM p988)*
+* **Teratogenicity:** "It refer to capacity of a drug to cause fetal abnormalities when administered to pregnant mother." *(TOM p989)*
+
+
+#### 2. Why the Fetus Is at Risk
+
+### Principles *(TOM p988)*
+* The term teratogen now also covers abnormal **physiological function or mental development**, before or after birth.
+* The fetus may metabolize a drug by another pathway, bind its product more avidly and **accumulate** it; its organs are immature.
+* **General rule:** no drug unless required, above all in the **first trimester**. Most dental drugs are not contraindicated; **tetracycline and streptomycin** are the exceptions.
+
+
+#### 3. Three Trimesters
+
+### Each 3 Months *(TOM p988-989)*
+
+| Trimester | Fetus | Patient and dentist |
+| :--- | :--- | :--- |
+| **First** (12 to 13 weeks) | First 12 days, **pre-implantation**: harmful drugs can **kill** the embryo. From day 13, **organogenesis**: malformation; most vulnerable **week 3 to 8** | Miscarriage, visible or subtle defect. Prophylaxis, instructions, examination **without X-rays**; avoid morning appointments: nausea |
+| **Second** | Growth of teeth, bone, CNS, endocrine, genitals, immunity | **Best time** for prophylaxis and dental work; assess the periodontium |
+| **Third** | Growth goes on; streptomycin still harmful: retardation, premature labor, neonatal toxicity | Uncomfortable lying; **supine hypotension**: uterus presses the inferior vena cava, syncope; stress may start labor; gingiva over-reacts to irritants; avoid drugs that affect the newborn |
+
+
+#### 4. Pharmacokinetics
+
+### What Changes *(TOM p988-989)*
+
+| Step | Change | Consequence |
+| :--- | :--- | :--- |
+| **Absorption** | **Progesterone** slows gastric emptying and gut motility | Slower; give parenterally for quick response. Compliance poor: nausea, fear |
+| **Metabolism** | Liver enzymes induced | Faster breakdown of lipid soluble drugs; little clinical consequence |
+| **Excretion** | Renal plasma flow **+100 percent**, filtration **+70 percent** | Ampicillin, gentamicin, cephalosporin leave faster |
+| **Volume** | More total blood volume | Distribution, protein binding and placental passage change |
+
+
+#### 5. Drugs and Defects
+
+### Table 44.1 *(TOM p989)*
+A drug can act at three stages: fertilization and implantation, organogenesis, growth and development.
+
+| Drug | Abnormality |
+| :--- | :--- |
+| **Thalidomide** | **Phocomelia** |
+| **Anticancer drugs** | Multiple defects, fetal death |
+| **Tetracycline** | Discolored, deformed teeth; retarded bone growth |
+| **Phenytoin** | Craniofacial and limb defects, **cleft lip and palate** |
+| **Phenobarbitone** | Various malformations |
+| **Carbamazepine** | **Spina bifida**, CNS defects |
+| **Retinoids** | Various abnormalities |
+| **Alcohol** | Fetal alcohol embryopathy |
+| **Benzodiazepines** | **Floppy infant syndrome** |
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **All or none:** in the first 12 days the embryo dies or escapes; malformation starts later *(TOM p989; phrase all or none added)*.
+
+**Must-draw:** Time line of pregnancy: red band week 3 to 8, green second trimester, amber third; drugs and their defects hang from it. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Pre-implantation versus Organogenesis (TOM p988-989)
+
+| Point | Days 0 to 12 | From day 13 |
+| --- | --- | --- |
+| Harm | Death of the embryo | Malformation |
+| Peak risk | Not applicable | Week 3 to 8 |
+
+
+##### Second versus Third Trimester for Dental Care (TOM p988-989)
+
+| Point | Second | Third |
+| --- | --- | --- |
+| Comfort | Best | Poor when lying |
+| Risk | Low | Supine hypotension, premature labor |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Time line of pregnancy: red band week 3 to 8, green second trimester, amber third; drugs and their defects hang from it.
+
+
+### High-Yield Viva Voce Pearls
+- Define teratogen. (Answer: An agent or factor which can cause congenital malformations [TOM p988].)
+- Most critical trimester? (Answer: First [TOM p988].)
+- Weeks of organogenesis? (Answer: 3rd to 8th after fertilization [TOM p988].)
+- What happens if a harmful drug acts in the first 12 days? (Answer: It can kill the embryo [TOM p989].)
+- Best trimester for dental treatment? (Answer: Second [TOM p988].)
+- Two dental antibiotics to avoid? (Answer: Tetracycline and streptomycin [TOM p988].)
+- Why does supine hypotension occur? (Answer: The uterus compresses the inferior vena cava [TOM p988].)
+- Which hormone slows gastric emptying? (Answer: Progesterone [TOM p988].)
+- Rise in renal plasma flow? (Answer: 100 percent [TOM p988].)
+- Rise in glomerular filtration? (Answer: 70 percent [TOM p988].)
+- Defect caused by thalidomide? (Answer: Phocomelia [TOM p989].)
+- Drug causing cleft lip and palate? (Answer: Phenytoin [TOM p989].)
+- Drug causing spina bifida? (Answer: Carbamazepine [TOM p989].)
+- Fetal effect of benzodiazepines? (Answer: Floppy infant syndrome [TOM p989].)
+- Fetal effect of tetracycline? (Answer: Discolored and deformed teeth with retarded bone growth [TOM p989].)
+- Change in the gingiva in pregnancy? (Answer: Exaggerated response to local irritants [TOM p988].)
+
+
+---
+
+<a id='om_m44_fda'></a>
+## FDA Pregnancy Categories
+**Category:** Oral Medicine: Drugs | **Standard:** Short Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Five categories, 1979: A, B, C, D, X (TOM p989).
+- A is safest; X is contraindicated (TOM p989).
+- D: proven risk, but benefit may outweigh it (TOM p989).
+- Penicillins, cephalosporins, erythromycin: B (TOM p989).
+- Tetracycline and streptomycin: D (TOM p989).
+
+> [!TIP]
+> **Clinical Pearl:** A for allowed, B for best of the usual dental drugs, D for danger, X for never (memory aid; categories TOM p989).
+
+> [!NOTE]
+> **Layman's Intuition — Traffic Lights With Five Colors:**
+> A is green, X is a wall across the road.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) FDA categories of drugs in pregnancy; (b) Categories of common dental drugs.
+* **Brief Answers (2 Marks each):** (1) Category X; (2) Category B; (3) Category of metronidazole; (4) Category of tetracycline; (5) Year of the FDA system.
+
+### Say It Word for Word
+* **Category A:** "Adequate, well-controlled studies in pregnant women have not shown an increased risk of fetal abnormalities." *(TOM p989)*
+* **Category B:** "Animal studies have revealed no harm to the fetus, however there are no adequate and wellcontrolled studies in pregnant women or animal studies have shown adverse effect, but adequate and wellcontrolled studies in pregnant women have failed to demonstrate a risk to the fetus." *(TOM p989)*
+* **Category C:** "Animal studies have shown an adverse effect and there are no adequate and well-controlled studies in pregnant women." *(TOM p989)*
+* **Category D:** "Studies, adequate well-controlled or observational, in pregnant women have demonstrated a risk to the fetus. However, the benefits of therapy may outweigh the potential risk." *(TOM p989)*
+* **Category X:** "Studies, adequate well-controlled or observational, in animals or pregnant women have demonstrated positive evidence of fetal abnormalities. The use of the product is contraindicated in women who are or may become pregnant." *(TOM p989)*
+
+
+#### 2. The System
+
+### In One Table *(TOM p989)*
+Made by the Food and Drug Administration in **1979** from the quality of animal and human data. Drugs of A, B, C and D are all used in pregnancy; only **X** is absolutely contraindicated.
+
+| Category | Animal studies | Human studies | Use |
+| :--- | :--- | :--- | :--- |
+| **A** | | No risk shown | Safest |
+| **B** | No harm, or harm | None, or no risk shown | Usual choice |
+| **C** | Harm | None adequate | If benefit is clear |
+| **D** | | **Risk shown** | Benefit may outweigh |
+| **X** | Defects | Defects | **Never** |
+
+
+#### 3. Common Drugs
+
+### Categories *(TOM p989)*
+
+| Group | Drugs | Category |
+| :--- | :--- | :--- |
+| **Analgesics** | Acetaminophen, aspirin | B |
+| | Phenacetin | C |
+| **Antiemetics** | Doxylamine, meclizine, cyclizine, dimenhydrinate | B |
+| **Antibiotics** | Penicillin, ampicillin, amoxicillin, cloxacillin, cephalosporin, erythromycin | **B** |
+| | Metronidazole | B |
+| | Gentamicin | C |
+| | Streptomycin, tetracycline | **D** |
+| **Antimalarial, antifungal** | | C |
+| **Antitubercular** | Ethambutol | B |
+| | Rifampicin, pyrazinamide | C |
+| **Vitamins B, C, D, E, folic acid** | | **A** |
+
+**Conflict inside the chapter:** aspirin and metronidazole are category B here, but Table 44.2 says **No** to both in every trimester *(TOM p990)*. In the clinic follow Table 44.2.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Vitamins are the only A** in the list *(TOM p989)*.
+
+**Must-draw:** Ladder with five steps colored green to red, A to X, one drug on each. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Category D versus X (TOM p989)
+
+| Point | D | X |
+| --- | --- | --- |
+| Human risk | Shown | Shown, or in animals |
+| Use | If benefit outweighs risk | Contraindicated |
+| Dental example | Tetracycline | None listed |
+
+
+##### Category B versus C (TOM p989)
+
+| Point | B | C |
+| --- | --- | --- |
+| Animal harm | None, or not confirmed in women | Shown |
+| Example | Penicillin | Gentamicin |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Ladder with five steps colored green to red, A to X, one drug on each.
+
+
+### High-Yield Viva Voce Pearls
+- Which body made the categories? (Answer: Food and Drug Administration [TOM p989].)
+- In which year? (Answer: 1979 [TOM p989].)
+- Safest category? (Answer: A [TOM p989].)
+- Category absolutely contraindicated? (Answer: X [TOM p989].)
+- Category of penicillin? (Answer: B [TOM p989].)
+- Category of tetracycline? (Answer: D [TOM p989].)
+- Category of gentamicin? (Answer: C [TOM p989].)
+- Category of paracetamol? (Answer: B [TOM p989].)
+- Category of folic acid? (Answer: A [TOM p989].)
+- Category of rifampicin? (Answer: C [TOM p989].)
+- Category of antifungals as a group? (Answer: C [TOM p989].)
+- What defines category D? (Answer: Human risk shown, but benefit may outweigh it [TOM p989].)
+- What defines category C? (Answer: Harm in animals, no adequate human studies [TOM p989].)
+
+
+---
+
+<a id='om_m44_recommended'></a>
+## Recommended Dental Drugs in Pregnancy
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Lidocaine: first choice local anesthetic (TOM p990).
+- Avoid bupivacaine (TOM p990).
+- Paracetamol: yes; aspirin: no; ibuprofen: not after the first trimester (TOM p990).
+- Penicillin, erythromycin (not estolate), cephalosporin: yes (TOM p990).
+- Tetracycline, metronidazole, clindamycin, benzodiazepine: no (TOM p990).
+
+> [!TIP]
+> **Clinical Pearl:** Lidocaine, penicillin, paracetamol, nystatin: four drugs that cover nearly every dental need in pregnancy (each TOM p990).
+
+> [!NOTE]
+> **Layman's Intuition — Short Shopping List:**
+> Four safe items do most of the cooking.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p991, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) Recommended drugs to be used in pregnancy (TB); (b) Guidelines for prescribing drugs in pregnancy (TB); (c) Analgesics in pregnancy.
+* **Long Essay (15 Marks):** Discuss in detail about the drugs used in pregnancy (TB).
+* **Brief Answers (2 Marks each):** (1) Local anesthetic of choice; (2) Why aspirin is avoided; (3) Unsafe form of erythromycin; (4) Nitrous oxide in pregnancy; (5) Antifungal in pregnancy.
+
+
+#### 2. Table 44.2
+
+### Drug by Trimester *(TOM p990)*
+
+| Drug | First | Second and third | Comment |
+| :--- | :--- | :--- | :--- |
+| **Lidocaine** | Yes | Yes | **First choice**; fetal bradycardia near term |
+| Mepivacaine | Yes | Yes | Fetal bradycardia near term |
+| **Bupivacaine** | **No** | **No** | Kills embryos in rabbits; high lipid solubility |
+| Benzocaine | Yes | Yes | Fetal bradycardia near term |
+| Epinephrine | Yes | Yes | Can produce hypoxia: use the cardiac dose |
+| **Paracetamol** | Yes | Yes | Teratogenic in overdose |
+| Codeine | Limited | Limited | Respiratory distress near term; high dose contraindicated |
+| **Aspirin** | **No** | **No** | Bleeding, prolonged parturition, premature closure of the ductus arteriosus |
+| Ibuprofen | Cautiously | **No** | As aspirin |
+| **Penicillin** | Yes | Yes | Safe |
+| Erythromycin | Yes | Yes | Safe **except estolate** |
+| Cephalosporin | Yes | Yes | Safe only if used as indicated |
+| **Tetracycline** | **No** | **No** | Stains teeth, affects bone |
+| Clindamycin | No | No | Only if there is no alternative |
+| Metronidazole | No | No | Carcinogenic and mutagenic in animals |
+| Clotrimazole | No | With caution | Poorly absorbed; liver tests may be abnormal |
+| Ketoconazole | No | No | Embryotoxic in rats |
+| **Nystatin** | Yes | Yes | Safe |
+| **Benzodiazepines** | **No** | **No** | Cleft lip, neural tube defect |
+| Nitrous oxide with 50 percent oxygen | No | Possible | Ensure oxygen; female operators avoid chronic exposure |
+
+
+#### 3. Guidelines for Prescribing
+
+### Four Rules *(TOM p991)*
+1. **Do not use a drug unless absolutely necessary.**
+2. **Rule out pregnancy** in every woman of reproductive age.
+3. Weigh **risk against benefit**.
+4. Use a **lower dose** than usual, for a **short term**.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Ibuprofen turns from caution to no** after the first trimester, because of the ductus arteriosus *(TOM p990)*.
+
+**Must-draw:** Two columns, green and red, five rows: anesthetic, analgesic, antibiotic, antifungal, sedative. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Safe versus Avoid (TOM p990)
+
+| Need | Safe | Avoid |
+| --- | --- | --- |
+| Anesthesia | Lidocaine | Bupivacaine |
+| Pain | Paracetamol | Aspirin |
+| Infection | Penicillin | Tetracycline, metronidazole |
+| Fungus | Nystatin | Ketoconazole |
+| Anxiety | Nitrous oxide after first trimester | Benzodiazepine |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two columns, green and red, five rows: anesthetic, analgesic, antibiotic, antifungal, sedative.
+
+
+### High-Yield Viva Voce Pearls
+- Local anesthetic of first choice? (Answer: Lidocaine [TOM p990].)
+- Local anesthetic never used? (Answer: Bupivacaine [TOM p990].)
+- Analgesic of choice? (Answer: Paracetamol [TOM p990].)
+- Three reasons to avoid aspirin? (Answer: Bleeding, prolonged parturition and premature closure of the ductus arteriosus [TOM p990].)
+- Ibuprofen in the third trimester? (Answer: No [TOM p990].)
+- Unsafe form of erythromycin? (Answer: Estolate [TOM p990].)
+- Why is metronidazole avoided? (Answer: Carcinogenic and mutagenic in animals [TOM p990].)
+- Safe antifungal? (Answer: Nystatin [TOM p990].)
+- Fetal risk of benzodiazepines in Table 44.2? (Answer: Cleft lip and neural tube defect [TOM p990].)
+- Can nitrous oxide be used? (Answer: Not in the first trimester; later with adequate oxygen [TOM p990].)
+- Effect of lidocaine near term? (Answer: Fetal bradycardia [TOM p990].)
+- Codeine near term? (Answer: Respiratory distress of the newborn [TOM p990].)
+- Four prescribing rules? (Answer: Only if necessary, rule out pregnancy, weigh risk and benefit, low dose for a short term [TOM p991].)
+- Is clindamycin allowed? (Answer: Only if there is no alternative [TOM p990].)
+
+
+---
+
+<a id='om_m44_dental_management'></a>
+## Dental Management of the Pregnant Patient
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Postpone elective work; treat emergencies (TOM p989).
+- Second trimester is best (TOM p989).
+- Radiographs only in emergency, with lead shielding (TOM p989).
+- Seat upright, keep visits short (TOM p989).
+- Fainting: turn to the left side, oxygen (TOM p989).
+
+> [!TIP]
+> **Clinical Pearl:** If she feels faint, roll her to the left: the uterus falls off the vena cava (position TOM p989, cause TOM p988).
+
+> [!NOTE]
+> **Layman's Intuition — Hose Under a Heavy Bag:**
+> Lying flat, the uterus stands on the vein. Roll to the left and the water runs again.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p991, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) Dental management of pregnant patient (TB); (b) Supine hypotension syndrome; (c) Radiographs in pregnancy.
+* **Long Essay (15 Marks):** How will you manage a pregnant patient with acute dental pain?
+* **Brief Answers (2 Marks each):** (1) Best position in the chair; (2) Management of fainting; (3) When to refer to hospital; (4) Time of prophylaxis; (5) Best time for dental treatment.
+
+### Say It Word for Word
+* **Preventive dental prophylaxis:** "Preventive dental prophylaxis should be undertaken at the beginning of the 2nd and 3rd trimester" *(TOM p989)*
+
+
+#### 2. Management Plan
+
+### Step by Step *(TOM p989)*
+
+| Item | Rule |
+| :--- | :--- |
+| **Elective treatment** | Postpone until after delivery |
+| **Emergency** | Treat: **remove the source of pain** (caries, infected pulp or tooth) under small doses of local anesthetic, so fewer systemic drugs are needed |
+| **Best time** | **Second trimester** |
+| **Prophylaxis** | Beginning of the second and third trimester |
+| **Radiographs** | Contraindicated except in emergency; **lead shield mandatory** |
+| **Chair time** | Short, to avoid supine hypotension |
+| **Position** | **Sitting up**; a low head position presses the vena cava and aorta |
+
+
+#### 3. Emergencies in the Chair
+
+### Fainting and Worse *(TOM p989)*
+1. Place her on the **left side**, legs and head elevated.
+2. Give **oxygen**; lime juice with glucose may be given.
+3. Monitor vital signs.
+4. **Seizure, vaginal bleeding or severe cramps:** emergency care in **hospital**.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **An untreated abscess is no safer than a careful extraction**: the best treatment is to remove the source of pain *(TOM p989; comparison added)*.
+
+**Must-draw:** Pregnant patient lying flat with the uterus on the vena cava (cross) and turned to the left with the vessel open (tick). View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Elective versus Emergency Care (TOM p989)
+
+| Point | Elective | Emergency |
+| --- | --- | --- |
+| When | After delivery, or second trimester | Any time |
+| Radiograph | No | If needed, shielded |
+
+
+##### Upright versus Flat Position (TOM p988-989)
+
+| Point | Upright | Flat |
+| --- | --- | --- |
+| Vena cava | Free | Compressed |
+| Result | Comfort | Hypotension, syncope |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Pregnant patient lying flat with the uterus on the vena cava (cross) and turned to the left with the vessel open (tick).
+
+
+### High-Yield Viva Voce Pearls
+- What is done with elective treatment? (Answer: Postponed until after delivery [TOM p989].)
+- Best way to treat dental pain in pregnancy? (Answer: Remove its source under local anesthesia [TOM p989].)
+- Best trimester for procedures? (Answer: Second [TOM p989].)
+- When is prophylaxis given? (Answer: At the beginning of the second and third trimester [TOM p989].)
+- Rule for radiographs? (Answer: Only in emergency, with lead shielding [TOM p989].)
+- Best chair position? (Answer: Sitting up [TOM p989].)
+- Which vessel is compressed when lying flat? (Answer: Inferior vena cava [TOM p988].)
+- To which side is a fainting pregnant patient turned? (Answer: Left [TOM p989].)
+- Two things given in fainting? (Answer: Oxygen and lime juice with glucose [TOM p989].)
+- Three signs that need hospital care? (Answer: Seizure, vaginal bleeding and severe cramping [TOM p989].)
+- Why avoid morning appointments in the first trimester? (Answer: Nausea [TOM p988].)
+- What can stress precipitate? (Answer: Premature labor [TOM p988].)
+
+
+---
+
+<a id='om_m44_lactation'></a>
+## Dental Drugs in the Nursing Mother
+**Category:** Oral Medicine: Drugs | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Nearly all drugs reach milk; infant gets about 1 percent of the dose (TOM p991).
+- Choose short half-life; no sustained release; take just after nursing (TOM p991).
+- Safe: amide anesthetics, paracetamol, penicillin, nystatin (TOM p990).
+- Avoid tetracycline, metronidazole, ketoconazole, benzodiazepines (TOM p990).
+- Aspirin: no feeding for 1 hour after the dose (TOM p990).
+
+> [!TIP]
+> **Clinical Pearl:** Take the tablet right after a feed, so the peak in milk has passed by the next one (timing TOM p991; reason added).
+
+> [!NOTE]
+> **Layman's Intuition — Drink After the Child Has Eaten:**
+> Take the tablet when the feed is over; by the next feed most of it is gone.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p991, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) Use of dental drugs by nursing mother (TB); (b) Considerations in lactation.
+* **Brief Answers (2 Marks each):** (1) Dose reaching the infant; (2) Analgesic of choice in lactation; (3) Antibiotics avoided in lactation; (4) Nitrous oxide in lactation; (5) Ketoconazole in lactation.
+
+### Say It Word for Word
+* **Drugs in milk:** "Almost all drugs are excreted into the breast milk to some extent." *(TOM p991)*
+
+
+#### 2. Principles
+
+### Four Rules *(TOM p991)*
+1. The infant takes about **1 percent** of the maternal (printed material) dose.
+2. Choose drugs with a **short half-life**.
+3. Avoid **sustained release** forms.
+4. Take the drug **immediately after nursing**.
+
+
+#### 3. Table 44.3
+
+### Acceptable or Not *(TOM p990)*
+
+| Drug | Acceptable | Watch or do |
+| :--- | :--- | :--- |
+| **Amide anesthetics** | Yes | CNS changes |
+| **Epinephrine** | Yes | Hyperactivity, irritability |
+| **Aspirin** | With caution | No feeding for **1 hour**; chronic high dose is a problem |
+| **NSAID** | With caution | Use **ibuprofen** (little in milk); avoid long acting |
+| **Acetaminophen** | Yes | Small amount, peak 1 to 2 hours |
+| **Opioids** | Yes | Large dose: sedation, poor feeding, constipation |
+| **Penicillin, cephalosporin** | Yes | Allergy, diarrhea |
+| **Erythromycin** | Yes | Diarrhea |
+| **Tetracycline** | **No** | Tooth staining |
+| **Clindamycin** | Yes/No | Diarrhea, pseudomembranous colitis |
+| **Metronidazole** | **No** | Carcinogenic in animals |
+| **Nystatin** | Yes | Not absorbed from mouth or gut |
+| **Clotrimazole** | Yes | In milk; use nystatin first |
+| **Ketoconazole** | **No** | Express and discard milk |
+| **Acyclovir** | Yes | Concentrated in milk |
+| **Nitrous oxide** | Yes | Leaves through the mother's lungs |
+| **Benzodiazepines** | **No** | Sedation; infants metabolize slowly |
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Nitrous oxide:** no in the first trimester, yes in lactation *(TOM p990)*.
+
+**Must-draw:** Mother nursing; clock showing tablet just after the feed; green list and red list of drugs. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Pregnancy versus Lactation (TOM p990)
+
+| Drug | Pregnancy | Lactation |
+| --- | --- | --- |
+| Aspirin | No | With caution |
+| Metronidazole | No | No |
+| Clotrimazole | No in the first trimester | Yes |
+| Nitrous oxide | Not in the first trimester | Yes |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Mother nursing; clock showing tablet just after the feed; green list and red list of drugs.
+
+
+### High-Yield Viva Voce Pearls
+- How much of the mother's dose reaches the infant? (Answer: About 1 percent [TOM p991].)
+- Best time to take a drug when nursing? (Answer: Immediately after nursing [TOM p991].)
+- Which formulations are avoided? (Answer: Sustained release [TOM p991].)
+- Preferred half-life? (Answer: Short [TOM p991].)
+- NSAID of choice in lactation? (Answer: Ibuprofen [TOM p990].)
+- How long is feeding avoided after aspirin? (Answer: 1 hour [TOM p990].)
+- Peak of acetaminophen in milk? (Answer: 1 to 2 hours [TOM p990].)
+- Two antibiotics not acceptable? (Answer: Tetracycline and metronidazole [TOM p990].)
+- Antifungal not acceptable? (Answer: Ketoconazole [TOM p990].)
+- Why is nystatin safe? (Answer: It is not absorbed from the mouth or gut [TOM p990].)
+- Is acyclovir allowed? (Answer: Yes, though concentrated in milk [TOM p990].)
+- Why avoid benzodiazepines? (Answer: They sedate the infant, who metabolizes them slowly [TOM p990].)
+- Sign to watch for with epinephrine? (Answer: Hyperactivity or irritability [TOM p990].)
+
+
+---
+
 <a id='rad_r01_discovery_and_pioneers'></a>
 ## Discovery of X-rays and the Pioneers of Dental Radiology
 **Category:** Radiology: Physics and Biology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
@@ -126593,6 +127160,20 @@ The radiologist should be **closely involved** in office implant imaging, and th
 | **Antilymphocytic serum** | Horse; 1000 units/kg IM | Anaphylaxis, lymphoma (TOM p985-986) |
 | **Thalidomide** | TNF-alpha down; 100-300 mg at night | Teratogenic, neuropathy, DVT (TOM p986) |
 | **Levamisole** | Anthelmintic; T cells up | Agranulocytosis, mouth sores (TOM p986) |
+
+
+#### TOM Chapter 44: Drugs Used in Pregnancy
+
+| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Danger period** | Week 3 to 8 | First 12 days: death of embryo (TOM p988-989) |
+| **Kinetics** | Renal flow +100, filtration +70 percent | Absorption slower (TOM p988) |
+| **Defects** | Thalidomide phocomelia, phenytoin cleft, carbamazepine spina bifida | Tetracycline teeth and bone (TOM p989) |
+| **FDA 1979** | A, B, C, D, X | Tetracycline D; penicillin B; vitamins A (TOM p989) |
+| **Use** | Lidocaine, paracetamol, penicillin, nystatin | All trimesters (TOM p990) |
+| **Avoid** | Aspirin, tetracycline, metronidazole, benzodiazepine, bupivacaine | All trimesters (TOM p990) |
+| **Fainting** | Left side, oxygen | Uterus on the vena cava (TOM p988-989) |
+| **Lactation** | 1 percent reaches infant; take after nursing | No tetracycline, metronidazole, ketoconazole (TOM p990-991) |
 
 
 ### High-Yield Viva Voce Pearls

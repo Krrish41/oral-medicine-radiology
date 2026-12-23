@@ -2090,3 +2090,23 @@ PAIRS.extend([
     {'id': 'comp_m43_am', 'title': 'Azathioprine versus Mycophenolate (TOM p985)', 'table': [['Azathioprine', 'Becomes 6-mercaptopurine'], ['Mycophenolate', 'Becomes mycophenolic acid']]},
 ])
 # ---- END TOM Chapter 43
+
+
+# ---- BEGIN TOM Chapter 44
+PRESETS.update({
+    'om_m44_teratogenicity': {'title': 'Three Trimesters (TOM p988-989)', 'types': [{'name': 'First', 'badge': 'Danger', 'hemodynamics': 'Week 3-8 organs form', 'summary': 'No X-rays, no elective work.'}, {'name': 'Second', 'badge': 'Best', 'hemodynamics': 'Dental work | Prophylaxis', 'summary': 'Comfortable for mother.'}, {'name': 'Third', 'badge': 'Care', 'hemodynamics': 'Supine hypotension | Labor', 'summary': 'Sit upright, short visits.'}]},
+    'om_m44_fda': {'title': 'FDA Categories (TOM p989)', 'types': [{'name': 'A', 'badge': 'Safest', 'hemodynamics': 'Vitamins | Folic acid', 'summary': 'Human studies show no risk.'}, {'name': 'B', 'badge': 'Usual', 'hemodynamics': 'Penicillin | Paracetamol', 'summary': 'No proven human risk.'}, {'name': 'C', 'badge': 'Caution', 'hemodynamics': 'Gentamicin | Antifungals', 'summary': 'Harm in animals.'}, {'name': 'D', 'badge': 'Risk', 'hemodynamics': 'Tetracycline | Streptomycin', 'summary': 'Only if benefit outweighs.'}, {'name': 'X', 'badge': 'Never', 'hemodynamics': 'Contraindicated', 'summary': 'Proven defects.'}]},
+    'om_m44_recommended': {'title': 'Choose in Pregnancy (TOM p990)', 'types': [{'name': 'Anesthetic', 'badge': 'Yes', 'hemodynamics': 'Lidocaine', 'summary': 'Not bupivacaine.'}, {'name': 'Analgesic', 'badge': 'Yes', 'hemodynamics': 'Paracetamol', 'summary': 'Not aspirin.'}, {'name': 'Antibiotic', 'badge': 'Yes', 'hemodynamics': 'Penicillin', 'summary': 'Not tetracycline.'}, {'name': 'Antifungal', 'badge': 'Yes', 'hemodynamics': 'Nystatin', 'summary': 'Not ketoconazole.'}, {'name': 'Sedative', 'badge': 'Later', 'hemodynamics': 'Nitrous oxide', 'summary': 'No benzodiazepine.'}]},
+})
+SPOTTERS.extend([
+    {'id': 'spot_m44_svc', 'title': 'Faint in the Dental Chair', 'clue': 'Eighth month of pregnancy, lying flat for 30 minutes, now pale, sweating, low blood pressure.', 'diagnosis': 'Supine hypotension.', 'viva_pearl': 'Turn to the left side and give oxygen (TOM p988-989).'},
+    {'id': 'spot_m44_tet', 'title': "Brown Bands on a Child's Teeth", 'clue': "The child's teeth are discolored; the mother took an antibiotic in pregnancy.", 'diagnosis': 'Tetracycline staining.', 'viva_pearl': 'Bone growth is retarded too (TOM p989).'},
+    {'id': 'spot_m44_pho', 'title': 'Hands Joined to the Shoulders', 'clue': 'Newborn with very short limbs after a drug taken by the mother.', 'diagnosis': 'Phocomelia from thalidomide.', 'viva_pearl': 'A classical teratogen (TOM p989).'},
+    {'id': 'spot_m44_flop', 'title': 'Limp Newborn', 'clue': 'Newborn with poor tone; mother was on a sedative.', 'diagnosis': 'Floppy infant syndrome from benzodiazepine.', 'viva_pearl': 'Avoid the group in pregnancy and lactation (TOM p989-990).'},
+])
+PAIRS.extend([
+    {'id': 'comp_m44_dx', 'title': 'Category D versus X (TOM p989)', 'table': [['D', 'Benefit may outweigh risk'], ['X', 'Contraindicated']]},
+    {'id': 'comp_m44_lb', 'title': 'Lidocaine versus Bupivacaine (TOM p990)', 'table': [['Lidocaine', 'First choice'], ['Bupivacaine', 'Not used']]},
+    {'id': 'comp_m44_pa', 'title': 'Paracetamol versus Aspirin (TOM p990)', 'table': [['Paracetamol', 'Any trimester'], ['Aspirin', 'Avoid in all']]},
+])
+# ---- END TOM Chapter 44

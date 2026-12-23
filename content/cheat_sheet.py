@@ -1468,6 +1468,19 @@ CHAPTERS = [
 | **Antilymphocytic serum** | Horse; 1000 units/kg IM | Anaphylaxis, lymphoma (TOM p985-986) |
 | **Thalidomide** | TNF-alpha down; 100-300 mg at night | Teratogenic, neuropathy, DVT (TOM p986) |
 | **Levamisole** | Anthelmintic; T cells up | Agranulocytosis, mouth sores (TOM p986) |"""
+            },
+            {
+                "title": "TOM Chapter 44: Drugs Used in Pregnancy",
+                "content": """| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Danger period** | Week 3 to 8 | First 12 days: death of embryo (TOM p988-989) |
+| **Kinetics** | Renal flow +100, filtration +70 percent | Absorption slower (TOM p988) |
+| **Defects** | Thalidomide phocomelia, phenytoin cleft, carbamazepine spina bifida | Tetracycline teeth and bone (TOM p989) |
+| **FDA 1979** | A, B, C, D, X | Tetracycline D; penicillin B; vitamins A (TOM p989) |
+| **Use** | Lidocaine, paracetamol, penicillin, nystatin | All trimesters (TOM p990) |
+| **Avoid** | Aspirin, tetracycline, metronidazole, benzodiazepine, bupivacaine | All trimesters (TOM p990) |
+| **Fainting** | Left side, oxygen | Uterus on the vena cava (TOM p988-989) |
+| **Lactation** | 1 percent reaches infant; take after nursing | No tetracycline, metronidazole, ketoconazole (TOM p990-991) |"""
             }
         ]
     }
