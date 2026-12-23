@@ -794,133 +794,139 @@
 789. [Nitrates, Salbutamol, Aspirin and Nitrous Oxide](#om_m45_chest_asthma) - *Oral Medicine: Drugs*
 790. [Additional Drugs: Anticonvulsant, Vasopressor, Glucose, Steroid, Atropine, Ammonia](#om_m45_additional) - *Oral Medicine: Drugs*
 791. [ACLS Drugs and Antidotes](#om_m45_acls_antidotes) - *Oral Medicine: Drugs*
-792. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-793. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-794. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-795. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-796. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-797. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-798. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-799. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-800. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-801. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-802. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-803. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-804. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-805. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-806. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-807. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-808. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-809. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-810. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-811. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-812. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-813. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-814. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-815. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-816. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-817. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-818. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-819. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-820. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-821. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-822. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-823. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-824. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-825. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-826. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-827. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-828. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-829. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-830. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-831. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-832. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-833. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-834. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-835. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-836. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-837. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-838. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-839. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-840. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
-841. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
-842. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
-843. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
-844. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
-845. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
-846. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
-847. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
-848. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
-849. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
-850. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
-851. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
-852. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
-853. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
-854. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
-855. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
-856. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
-857. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
-858. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
-859. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
-860. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
-861. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
-862. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
-863. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
-864. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
-865. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
-866. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
-867. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
-868. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
-869. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
-870. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
-871. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
-872. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
-873. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
-874. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
-875. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
-876. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
-877. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
-878. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
-879. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
-880. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
-881. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
-882. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
-883. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
-884. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
-885. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
-886. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
-887. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
-888. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
-889. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
-890. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
-891. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
-892. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
-893. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
-894. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
-895. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
-896. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
-897. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
-898. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
-899. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
-900. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
-901. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
-902. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
-903. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
-904. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
-905. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
-906. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
-907. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
-908. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
-909. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
-910. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
-911. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
-912. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
-913. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
-914. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
-915. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
-916. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
-917. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
-918. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+792. [Antifungal Drugs: Classification, Targets and Aims](#om_m46_overview) - *Oral Medicine: Drugs*
+793. [Nystatin and Amphotericin B](#om_m46_polyenes) - *Oral Medicine: Drugs*
+794. [Clotrimazole, Miconazole and Ketoconazole](#om_m46_imidazoles) - *Oral Medicine: Drugs*
+795. [Fluconazole, Itraconazole, Voriconazole and Posaconazole](#om_m46_triazoles) - *Oral Medicine: Drugs*
+796. [Flucytosine, Terbinafine and Echinocandins](#om_m46_other_classes) - *Oral Medicine: Drugs*
+797. [Antifungal Treatment in HIV and Refractory Candidiasis](#om_m46_hiv_refractory) - *Oral Medicine: Drugs*
+798. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+799. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+800. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+801. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+802. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+803. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+804. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+805. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+806. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+807. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+808. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+809. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+810. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+811. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+812. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+813. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+814. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+815. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+816. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+817. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+818. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+819. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+820. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+821. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+822. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+823. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+824. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+825. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+826. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+827. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+828. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+829. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+830. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+831. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+832. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+833. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+834. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+835. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+836. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+837. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+838. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+839. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+840. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+841. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+842. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+843. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+844. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+845. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+846. [Conventional Tomography (Body Section Radiography): Principle, Movements, Fulcrum Systems and Uses](#rad_r14_conventional_tomography) - *Radiology: Advanced Imaging*
+847. [Computed Tomography: Principle, Indications, Gantry, X-ray Tube, Detectors and Scanning Geometry](#rad_r14_ct_principle_equipment) - *Radiology: Advanced Imaging*
+848. [CT Scanning Parameters (Collimation, Increment, Pitch, Rotation Time, mAs), Patient Preparation, Positioning and Radiation Dose](#rad_r14_ct_scan_parameters_dose) - *Radiology: Advanced Imaging*
+849. [CT Image Display: Consoles, Pixel, Voxel, Hounsfield Units, Partial Volume Effect, Filters and Windowing](#rad_r14_ct_display_hounsfield) - *Radiology: Advanced Imaging*
+850. [CT Image Generation (Back Projection and Convolution), CT Artifacts, Advantages and Limitations](#rad_r14_ct_generation_artifacts) - *Radiology: Advanced Imaging*
+851. [Generations of CT Scanners; Electron Beam, Helical, Multislice, Dual Source, 256 Slice, Inverse Geometry CT and Volume Imaging](#rad_r14_ct_generations) - *Radiology: Advanced Imaging*
+852. [Three-dimensional CT: Multiplanar Reformatting, SSD, MIP, Volume Rendering, Virtual Endoscopy and CT Angiography](#rad_r14_three_dimensional_ct) - *Radiology: Advanced Imaging*
+853. [Dentascan Imaging: Procedure, Indications, Advantages and Limitations; Interactive CT](#rad_r14_dentascan) - *Radiology: Advanced Imaging*
+854. [Cone Beam Computed Tomography (CBCT): Principle, Exposure, Comparison with CT and Dental Applications](#rad_r14_cone_beam_ct) - *Radiology: Advanced Imaging*
+855. [Tuned Aperture Computed Tomography (TACT), SPECT/CT and PET/CT Hybrid Scanners, and the CT Glossary](#rad_r14_tact_hybrid_glossary) - *Radiology: Advanced Imaging*
+856. [Magnetic Resonance Imaging: History, Indications, Nuclear Spin, Precession, Larmor Frequency and Resonance](#rad_r15_mri_principles) - *Radiology: Advanced Imaging*
+857. [MRI Equipment: Types of Magnet, Gradient Coils, Shim Coils and Radiofrequency Coils](#rad_r15_mri_magnets_coils) - *Radiology: Advanced Imaging*
+858. [MRI Relaxation: T1, T2 and T2-star, Repetition Time, Echo Time, and T1-weighted versus T2-weighted Images](#rad_r15_mri_relaxation_weighting) - *Radiology: Advanced Imaging*
+859. [Other Factors Affecting the MR Signal (Flip Angle, FID, Proton Density, Susceptibility, Hemorrhage, Flow, Chemical Shift) and the MR Imaging Process](#rad_r15_mri_signal_factors_process) - *Radiology: Advanced Imaging*
+860. [Basic MR Pulse Sequences: Spin-echo, Outflow Effect, Multislice Imaging, Inversion-recovery, STIR, Gradient-echo and Multi-echo](#rad_r15_mri_basic_sequences) - *Radiology: Advanced Imaging*
+861. [Fast MR Pulse Sequences: Fast Spin-echo, SSFSE/HASTE, Turbo Inversion Recovery, Fast Gradient-echo, Echo-planar, GRASE and Spiral](#rad_r15_mri_fast_sequences) - *Radiology: Advanced Imaging*
+862. [MR Contrast Media: Mechanism of Action, Chemical Structure, Relaxivity, Dosage and Side Effects](#rad_r15_mr_contrast_mechanism) - *Radiology: Advanced Imaging*
+863. [Groups of MR Contrast Media: Extracellular, Blood-pool, Hepatocyte, RES, Lymph Node, Tumor and Antigen Specific, Hyperpolarized Gases and Compartment Fillers](#rad_r15_mr_contrast_groups) - *Radiology: Advanced Imaging*
+864. [MRI: Advantages, Limitations, Safety, Risks, Contraindications and Current Trends](#rad_r15_mri_safety_trends) - *Radiology: Advanced Imaging*
+865. [MRI Glossary: Complete List of Terms from Alternating Current to Voxel](#rad_r15_mri_glossary) - *Radiology: Advanced Imaging*
+866. [Scanography and Radiographic Image Storage via Laser Optical Technology](#rad_r16_scanography) - *Radiology: Advanced Imaging*
+867. [Nuclear Medicine: Radionuclide Imaging, Tracers, Gamma Camera, Bone Scan and Salivary Scan](#rad_r16_nuclear_medicine) - *Radiology: Advanced Imaging*
+868. [Diagnostic Ultrasound: Principle, Transducer, A-scan, B-scan, Continuous Ultrasound and Clinical Applications](#rad_r16_diagnostic_ultrasound) - *Radiology: Advanced Imaging*
+869. [TMJ Arthrography and Arthroscopy: Technique, Indications, Information Obtained, Limitations and Advantages](#rad_r16_tmj_arthrography_arthroscopy) - *Radiology: Advanced Imaging*
+870. [Xeroradiography: Principle, Plate, Latent Image, Development, Edge Enhancement, Uses, Advantages and Disadvantages](#rad_r16_xeroradiography) - *Radiology: Advanced Imaging*
+871. [Sialography: Definition, Indications, Contraindications, and Water Soluble versus Fat Soluble Contrast Media](#rad_r16_sialography_indications_media) - *Radiology: Advanced Imaging*
+872. [Sialography: Equipment, Cannulation, Filling Phase, Radiographic Projections and Evacuation or Parenchymal Phase](#rad_r16_sialography_procedure) - *Radiology: Advanced Imaging*
+873. [Digital Radiography: Definition, Purpose, Radiation Exposure, Intraoral and Extraoral Methods, and Equipment](#rad_r17_digital_methods_equipment) - *Radiology: Advanced Imaging*
+874. [Digital Image Formation: Analog versus Digital, Pixels, Analog-to-Digital Conversion, Terminology and Detector Characteristics](#rad_r17_digital_image_formation) - *Radiology: Advanced Imaging*
+875. [Digital Detectors: Charge Coupled Device, CMOS, Charge Injection Device, Photostimulable Phosphor Plates and Flat Panel Detectors](#rad_r17_detector_types) - *Radiology: Advanced Imaging*
+876. [Film versus CCD/CMOS versus PSP: Clinical Handling, Physical Properties and Radiation Dose Ranges](#rad_r17_receptor_comparison) - *Radiology: Advanced Imaging*
+877. [Digital Image Display and Processing: Restoration, Enhancement, Analysis, Compression and Synthesis](#rad_r17_display_processing) - *Radiology: Advanced Imaging*
+878. [Digital Subtraction Radiography: Principle, Technique, Interpretation and Applications](#rad_r17_subtraction_radiography) - *Radiology: Advanced Imaging*
+879. [Digital Radiography: Advantages, Disadvantages and Other Clinical Applications of Digital Imaging](#rad_r17_merits_other_applications) - *Radiology: Advanced Imaging*
+880. [Radiographic Prescription: Importance of Dental Radiographs, Common Examinations, Responsibilities and Professional Goals](#rad_r18_prescription) - *Radiology: Films and Processing*
+881. [Quality Assurance and Quality Control Tests: X-ray Machines, Fresh Film Test, Screens and Cassettes, and Darkroom Lighting (Coin Test)](#rad_r18_quality_control_tests) - *Radiology: Films and Processing*
+882. [Quality Control of Film Processing (Reference and Stepwedge Radiographs, Clearing Test), Quality Administration and the Radiation Dosimetry Report](#rad_r18_processing_quality_admin) - *Radiology: Films and Processing*
+883. [Infection Control in Dental Radiography: Routes of Transmission, Recommended Practices, and Checklist Before, During and After Exposure](#rad_r18_infection_control_exposure) - *Radiology: Films and Processing*
+884. [Film Handling during Processing: With and Without Barrier Envelopes](#rad_r18_film_handling_barrier) - *Radiology: Films and Processing*
+885. [Legal Issues in Dental Radiography: Responsibility, Informed Consent, Records, Ownership and Refusal](#rad_r18_legal_issues) - *Radiology: Films and Processing*
+886. [Normal Radiographic Landmarks: Classification, and Radiographic Anatomy of the Tooth (Enamel, Dentin, Cementum, Pulp)](#rad_r19_landmark_classification_tooth) - *Radiology: Normal Anatomy and Implants*
+887. [Radiographic Anatomy of the Supporting Structures: Lamina Dura, Alveolar Crest, Periodontal Ligament Space and Cancellous Bone](#rad_r19_supporting_structures) - *Radiology: Normal Anatomy and Implants*
+888. [Maxillary Landmarks I: Incisive Foramen, Median Palatine Suture, Lateral Fossa, Nasal Structures, Nasolacrimal Canal and Soft Tissue Shadows](#rad_r19_maxilla_anterior) - *Radiology: Normal Anatomy and Implants*
+889. [Maxillary Landmarks II: Maxillary Sinus, Septa, Nutrient Canals, Inverted Y, Tuberosity, Pterygoid Plates, Hamulus, Zygomatic Process and Zygoma](#rad_r19_maxilla_posterior) - *Radiology: Normal Anatomy and Implants*
+890. [Mandibular Landmarks: Genial Tubercles, Foramina, Ridges, Fossae, Mandibular Canal, Symphysis and Coronoid Process](#rad_r19_mandible_landmarks) - *Radiology: Normal Anatomy and Implants*
+891. [Radiographic Appearance of Restorative Materials](#rad_r19_restorative_materials) - *Radiology: Normal Anatomy and Implants*
+892. [Basics of Radiographic Interpretation: Interpretation versus Diagnosis, Viewing Conditions and Systematic Viewing of Intraoral, Extraoral and Panoramic Images](#rad_r19_interpretation_sequence) - *Radiology: Normal Anatomy and Implants*
+893. [Analysis of Intraosseous Lesions: Aunt Minnie Method and the Five Step Analysis (Localize, Periphery and Shape, Internal Structure, Effects, Interpretation)](#rad_r19_five_step_analysis) - *Radiology: Normal Anatomy and Implants*
+894. [Radiographic Differential Lists: Radiopaque Lesions, Radiolucent Lesions, 36 Named Appearances and Causes of External Resorption](#rad_r19_lesion_appearance_tables) - *Radiology: Normal Anatomy and Implants*
+895. [CT Imaging for Anatomy: Scout View (SPR), Hounsfield Scale and Windowing](#rad_r20_ct_hounsfield_windowing) - *Radiology: Normal Anatomy and Implants*
+896. [CT Image Evaluation and Processing: Region of Interest, Multiplanar Reformation, Sliding Thin Slab and Three-dimensional Displays](#rad_r20_ct_displays) - *Radiology: Normal Anatomy and Implants*
+897. [MR Imaging for Anatomy: Signal Formation, Image Contrast, T1, T2 and Proton Density Weighting, T2* and Spatial Encoding](#rad_r20_mri_contrast_weighting) - *Radiology: Normal Anatomy and Implants*
+898. [CT and MRI Anatomy of the Neck: Muscles, Vessels, Nerves, Cervical Lymph Node Levels and Thyroid](#rad_r20_neck_anatomy) - *Radiology: Normal Anatomy and Implants*
+899. [CT Anatomy of the Nasopharynx, Fossa of Rosenmuller, Parapharyngeal Space and Muscles of Mastication](#rad_r20_nasopharynx_parapharyngeal) - *Radiology: Normal Anatomy and Implants*
+900. [CT and MRI Anatomy of the Tongue and Floor of the Oral Cavity](#rad_r20_tongue_floor_mouth) - *Radiology: Normal Anatomy and Implants*
+901. [CT and MRI Anatomy of the Salivary Glands: Parotid, Facial Nerve Landmarks and Submandibular Gland](#rad_r20_salivary_gland_anatomy) - *Radiology: Normal Anatomy and Implants*
+902. [CT Anatomy of the Sinonasal Region: Maxillary Sinus Recesses, Septa, Ethmomaxillary Plate, Lamina Papyracea and Retroantral Fat](#rad_r20_sinonasal_anatomy) - *Radiology: Normal Anatomy and Implants*
+903. [Dentascan Images: Locating the Mandibular Canal by Cortical Niche Sign, Triangulation and Interpolation](#rad_r20_dentascan_canal) - *Radiology: Normal Anatomy and Implants*
+904. [Sectional Atlas of the Head and Neck: Labelled CT Landmarks by Level and the Book's Key to 157 Structures](#rad_r20_sectional_atlas) - *Radiology: Normal Anatomy and Implants*
+905. [Implant Radiology: Objectives, Three Phases of Imaging and Classification of Modalities](#rad_r36_objectives_phases) - *Radiology: Normal Anatomy and Implants*
+906. [Preprosthetic Implant Imaging and Selection of the Technique (Tables 36.1 and 36.2)](#rad_r36_preprosthetic_selection) - *Radiology: Normal Anatomy and Implants*
+907. [Periapical and Digital Intraoral Radiography in Implant Planning](#rad_r36_periapical_digital) - *Radiology: Normal Anatomy and Implants*
+908. [Occlusal and Cephalometric Radiography in Implant Planning](#rad_r36_occlusal_cephalometric) - *Radiology: Normal Anatomy and Implants*
+909. [Panoramic Radiography in Implant Planning](#rad_r36_panoramic) - *Radiology: Normal Anatomy and Implants*
+910. [Conventional Tomography and Tuned Aperture Computed Tomography (TACT) for Implant Sites](#rad_r36_conventional_tomography_tact) - *Radiology: Normal Anatomy and Implants*
+911. [Computed Tomography for Dental Implants: Merits, Limits and the Reformatted Examination](#rad_r36_ct_reformatted) - *Radiology: Normal Anatomy and Implants*
+912. [Dentascan Imaging, Interpretation, Dictated Report and Image Master 101](#rad_r36_dentascan) - *Radiology: Normal Anatomy and Implants*
+913. [CT Assessment of the Mandible for Implants: Five Parameters and the Inferior Alveolar Canal](#rad_r36_ct_mandible) - *Radiology: Normal Anatomy and Implants*
+914. [CT Assessment of the Maxilla for Implants: Five Parameters, Sinus Disease and the Enhanced Ridge](#rad_r36_ct_maxilla) - *Radiology: Normal Anatomy and Implants*
+915. [Cone Beam CT and Interactive CT (SIM/Plant) in Implantology](#rad_r36_cbct_interactive_ct) - *Radiology: Normal Anatomy and Implants*
+916. [Magnetic Resonance Imaging in Implantology: Planning and Safety with Existing Implants](#rad_r36_mri) - *Radiology: Normal Anatomy and Implants*
+917. [Imaging Stents, CAD/CAM Stereotactic Templates and Surgical Guides](#rad_r36_templates_guides) - *Radiology: Normal Anatomy and Implants*
+918. [Computer Assisted Implant Surgery (CAS) and Navigation](#rad_r36_computer_assisted_surgery) - *Radiology: Normal Anatomy and Implants*
+919. [Radiographic Analysis for Implant Placement: Computer Profile Image (CPI) Silhouette](#rad_r36_computer_profile_image) - *Radiology: Normal Anatomy and Implants*
+920. [Bone Density and Quality at Implant Sites: BQI, MCI, QCT and DXA](#rad_r36_bone_density) - *Radiology: Normal Anatomy and Implants*
+921. [Surgical, Interventional and Postprosthetic Implant Imaging](#rad_r36_surgical_postprosthetic) - *Radiology: Normal Anatomy and Implants*
+922. [Evaluation of Osseointegrated, Failed, Symptomatic, Blade and Subperiosteal Implants (Table 36.3)](#rad_r36_evaluation_failed_implants) - *Radiology: Normal Anatomy and Implants*
+923. [Dosimetry of Implant Imaging and the AAOMR Steps for Tomography](#rad_r36_dosimetry_aaomr) - *Radiology: Normal Anatomy and Implants*
+924. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -104719,6 +104725,725 @@ The patient seems to **lose contact with reality**, moves more and makes unintel
 
 ---
 
+<a id='om_m46_overview'></a>
+## Antifungal Drugs: Classification, Targets and Aims
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Five classes: polyenes, azoles, pyrimidine analogs, allylamines, echinocandins (TOM p1000).
+- Most drugs attack ergosterol of the fungal membrane (TOM p1000-1003).
+- Echinocandins attack the cell wall; flucytosine the nucleic acid (TOM p1003).
+- Candida causes 96 percent of opportunistic mycoses (TOM p1000).
+- Superficial: topical first; systemic for chronic, resistant or immunocompromised (TOM p1000).
+
+> [!TIP]
+> **Clinical Pearl:** Find why the fungus is there (denture, steroid, sugar, HIV) before you write the drug (first aim, TOM p1000; examples partly added).
+
+> [!NOTE]
+> **Layman's Intuition — Attacking a Castle:**
+> Break the wall, drill the gate, stop the brick supply or burn the orders: each class picks one.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Classify antifungal drugs. Describe their mechanism of action and the management of oral candidiasis.
+* **Short Notes (5 Marks each):** (a) Classification of antifungal agents; (b) Mechanism of action of antifungal drugs; (c) Predisposing factors of opportunistic fungal infection.
+* **Brief Answers (2 Marks each):** (1) Role of ergosterol; (2) Aims of antifungal management; (3) Two triazoles; (4) Indications for systemic therapy; (5) Organisms of candidiasis.
+
+### Say It Word for Word
+* **Polyenes:** "The polyenes are broad spectrum antifungal agents. These are natural compounds derived from fermentation of Streptomyces." *(TOM p1000)*
+
+
+#### 2. Classification
+
+### Five Classes *(TOM p1000)*
+
+| Class | Drugs | Target |
+| :--- | :--- | :--- |
+| **1. Polyenes** | Amphotericin B, nystatin | Bind **ergosterol**: pores in the membrane |
+| **2. Azoles, imidazole** | Clotrimazole, ketoconazole, miconazole, econazole | **Lanosterol 14 alpha-demethylase**: no ergosterol made *(p1001)* |
+| **Azoles, triazole** | Fluconazole, itraconazole, voriconazole, posaconazole | The same |
+| **3. Pyrimidine analog** | Flucytosine | **Thymidylate**: DNA and RNA *(p1003)* |
+| **4. Allylamine** | Terbinafine | **Squalene epoxidase**: ergosterol *(p1003)* |
+| **5. Echinocandins** | Caspofungin, micafungin, anidulafungin | **1,3-beta-D-glucan** of the cell wall *(p1003)* |
+
+
+#### 3. Who Gets Fungal Infection
+
+### Opportunistic Infection *(TOM p1000)*
+* **Drugs:** steroid, immunosuppressant, antimetabolite.
+* **Disease:** AIDS, diabetes mellitus, tuberculosis, leukemia, lymphoma, burns.
+* **Candida** is the leading cause, **96 percent** of opportunistic mycoses; mostly *C. albicans*, also *tropicalis, parapsilosis, glabrata*.
+* Superficial candidiasis rarely threatens life but lowers its quality.
+
+
+#### 4. Aims of Management
+
+### Five Aims *(TOM p1000)*
+1. **Identify contributory factors and eliminate them.**
+2. Prevent systemic spread.
+3. Reduce the fungal load.
+4. Reduce discomfort.
+5. Prevent infection in the immunocompromised.
+
+**Topical** therapy for most superficial infection. **Systemic** for chronic and resistant cases, deep mycoses, and prophylaxis in the immunocompromised.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Why ergosterol?** Human membranes have cholesterol instead; amphotericin is toxic because it binds that too *(TOM p1001)*.
+
+**Must-draw:** Fungal cell with wall, membrane and nucleus; five arrows with class names at the wall, membrane (three) and nucleus. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Polyene versus Azole (TOM p1000-1001)
+
+| Point | Polyene | Azole |
+| --- | --- | --- |
+| Action | Binds ergosterol already there | Stops ergosterol being made |
+| Result | Pores and leakage | Lanosterol collects |
+
+
+##### Topical versus Systemic Therapy (TOM p1000)
+
+| Point | Topical | Systemic |
+| --- | --- | --- |
+| For | Superficial infection | Chronic, resistant, deep, immunocompromised |
+| Example | Nystatin, clotrimazole | Fluconazole |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Fungal cell with wall, membrane and nucleus; five arrows with class names at the wall, membrane (three) and nucleus.
+
+
+### High-Yield Viva Voce Pearls
+- Five classes of antifungal drug? (Answer: Polyenes, azoles, pyrimidine analogs, allylamines and echinocandins [TOM p1000].)
+- Two polyenes? (Answer: Nystatin and amphotericin B [TOM p1000].)
+- Target of polyenes? (Answer: Ergosterol in the fungal membrane [TOM p1000].)
+- Enzyme blocked by azoles? (Answer: Lanosterol 14 alpha-demethylase [TOM p1001].)
+- Enzyme blocked by terbinafine? (Answer: Squalene epoxidase [TOM p1003].)
+- Target of echinocandins? (Answer: 1,3-beta-D-glucan synthesis in the cell wall [TOM p1003].)
+- Two imidazoles? (Answer: Clotrimazole and miconazole [TOM p1000].)
+- Two triazoles? (Answer: Fluconazole and itraconazole [TOM p1000].)
+- Share of Candida in opportunistic mycoses? (Answer: 96 percent [TOM p1000].)
+- Commonest species in mucosal infection? (Answer: Candida albicans [TOM p1000].)
+- First aim of management? (Answer: Identify and remove contributory factors [TOM p1000].)
+- Four predisposing diseases? (Answer: AIDS, diabetes mellitus, leukemia and tuberculosis [TOM p1000].)
+- Three predisposing drug groups? (Answer: Steroids, immunosuppressants and antimetabolites [TOM p1000].)
+
+
+---
+
+<a id='om_m46_polyenes'></a>
+## Nystatin and Amphotericin B
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Nystatin: 1950, Streptomyces noursei; not absorbed; topical only (TOM p1001).
+- Hold 2 minutes, swallow, four times daily; 48 hours past healing (TOM p1001).
+- Do not mix nystatin with chlorhexidine (TOM p1001).
+- Amphotericin B: broadest, most effective, most toxic (TOM p1001).
+- Infusion fever and chills; later nephrotoxicity (TOM p1001).
+
+> [!TIP]
+> **Clinical Pearl:** Take the denture out before nystatin, and treat the denture too (TOM p1001).
+
+> [!NOTE]
+> **Layman's Intuition — Holes in a Water Bag:**
+> The drug pushes a tube through the skin and the contents run out.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p1005, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) Nystatin (TB); (b) Amphotericin B; (c) Lipid formulations of amphotericin B.
+* **Long Essay (15 Marks):** Describe polyene antifungals with method of use and side effects.
+* **Brief Answers (2 Marks each):** (1) Source of nystatin; (2) Nystatin and chlorhexidine; (3) Sucrose in nystatin; (4) Infusion reaction of amphotericin B; (5) Dose of amphotericin B.
+
+### Say It Word for Word
+* **Mechanism of polyenes:** "It binds to ergosterol localized in the fungal cell membrane leading to pore formation, thus increasing the permeability of the cell membrane leading to oxidative damage and in the end leaking of the cellular contents." *(TOM p1000)*
+
+
+#### 2. Nystatin
+
+### Profile *(TOM p1001)*
+* Isolated in **1950** from *Streptomyces noursei* by Hazen (printed Hanzen) and Brown.
+* **Not absorbed** from gut or skin, so topical use is safe; toxic by injection. For **superficial candidiasis**.
+
+| Point | Details |
+| :--- | :--- |
+| **Method** | Apply for **2 minutes, then swallow, four times a day**; remove any prosthesis first |
+| **Denture** | Powder on the tissue surface; cream on the denture |
+| **Pastille** | 2 lakh units, 1 to 2 pastilles four times a day |
+| **Oral candidiasis** | **1,00,000 units four times a day**, until **48 hours after healing** |
+| **Never with** | **Chlorhexidine digluconate**: each inactivates the other |
+| **Side effects** | Bitter, so sweetened with **sucrose**: short use in caries-prone or xerostomic patients; nausea; limited effect in the immunocompromised |
+| **Trade names** | Mycostatin, Nilstat, Nystex, Biostatin |
+
+Summary table: tablets 5 to 10 lakh units 2 to 3 times daily; also intestinal moniliasis and kala azar (as printed) *(TOM p1004)*.
+
+
+#### 3. Amphotericin B
+
+### Profile *(TOM p1001)*
+From *S. nodosus* (printed nodosum). Only polyene with a broad spectrum and little resistance; once the **gold standard**. Long terminal elimination, **15 days**.
+
+| Point | Details |
+| :--- | :--- |
+| **Toxic because** | It also binds **cholesterol** |
+| **Uses** | Candidiasis, cryptococcosis, aspergillosis, histoplasmosis, zygomycosis, coccidioidomycosis; **leishmaniasis**; to stop fungal growth in culture plates |
+| **Topical** | Suspension 1 mL swish and swallow four times a day (100 mg/mL), or lozenge |
+| **Systemic** | **0.3 to 0.7 mg/kg slowly over 4 to 8 hours, once a day**, diluted with glucose |
+| **Infusion effects** | Fever, chills, rigors, aches, vomiting, headache |
+| **Long term** | **Nephrotoxicity** |
+| **Trade names** | Fungizone, Amphocin |
+
+**Contraindications in the table:** renal impairment, epilepsy *(TOM p1004)*.
+
+
+#### 4. Safer Forms
+
+### Without Sodium Deoxycholate *(TOM p1001)*
+1. **ABCD** (Amphocil): colloidal dispersion.
+2. **ABLC** (Abelcet): lipid complex.
+3. **L-AMB** (AmBisome): liposomal.
+
+Better tolerated, but costly and hard to get.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Time gap:** use chlorhexidine and nystatin at different times *(interaction TOM p1001; spacing advice added)*.
+
+**Must-draw:** Fungal membrane with ergosterol pegs, barrel-shaped pore made by the drug, contents leaking; below, denture with nystatin powder. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Nystatin versus Amphotericin B (TOM p1001)
+
+| Point | Nystatin | Amphotericin B |
+| --- | --- | --- |
+| Absorbed | No | Given IV |
+| Used for | Superficial candidiasis | Deep and superficial mycoses |
+| Main problem | Taste, sucrose | Kidney, infusion fever |
+
+
+##### Conventional versus Lipid Amphotericin (TOM p1001)
+
+| Point | Conventional | Lipid forms |
+| --- | --- | --- |
+| Carrier | Sodium deoxycholate | Colloid, lipid, liposome |
+| Drawback | Toxic | Cost |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Fungal membrane with ergosterol pegs, barrel-shaped pore made by the drug, contents leaking; below, denture with nystatin powder.
+
+
+### High-Yield Viva Voce Pearls
+- Source of nystatin? (Answer: Streptomyces noursei [TOM p1001].)
+- Why is nystatin only topical? (Answer: It is not absorbed and is toxic by injection [TOM p1001].)
+- How is nystatin suspension used? (Answer: Hold for two minutes, then swallow, four times daily [TOM p1001].)
+- How long is nystatin continued? (Answer: 48 hours after the lesions heal [TOM p1001].)
+- Which mouthwash inactivates nystatin? (Answer: Chlorhexidine [TOM p1001].)
+- Why caution in caries-prone patients? (Answer: High sucrose content [TOM p1001].)
+- Former gold standard antifungal? (Answer: Amphotericin B [TOM p1001].)
+- Why is amphotericin B toxic to humans? (Answer: It binds cholesterol [TOM p1001].)
+- IV dose of amphotericin B? (Answer: 0.3 to 0.7 mg/kg over 4 to 8 hours once daily [TOM p1001].)
+- Immediate effects of the infusion? (Answer: Fever, chills and rigors [TOM p1001].)
+- Long term toxicity? (Answer: Nephrotoxicity [TOM p1001].)
+- Three lipid forms? (Answer: Colloidal dispersion, lipid complex and liposomal [TOM p1001].)
+- Parasitic disease treated with amphotericin B? (Answer: Leishmaniasis [TOM p1001].)
+- How are dentures treated? (Answer: Nystatin powder or cream on the tissue surface [TOM p1001].)
+
+
+---
+
+<a id='om_m46_imidazoles'></a>
+## Clotrimazole, Miconazole and Ketoconazole
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Azoles block ergosterol synthesis through cytochrome P-450 (TOM p1001).
+- Clotrimazole troche 10 mg five times a day (TOM p1001).
+- Miconazole 50 mg buccal tablet once a day (TOM p1001-1002).
+- Ketoconazole 200 to 400 mg with food; hepatotoxic (TOM p1002).
+- Angular cheilitis: miconazole or 2 percent ketoconazole cream (TOM p1001-1002).
+
+> [!TIP]
+> **Clinical Pearl:** One sticky tablet over the canine fossa equals five troches a day (TOM p1001-1002).
+
+> [!NOTE]
+> **Layman's Intuition — Closed Brick Factory:**
+> No new ergosterol bricks; the old wall becomes weak.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Clotrimazole; (b) Miconazole mucoadhesive buccal tablet; (c) Ketoconazole; (d) Mechanism of azoles.
+* **Long Essay (15 Marks):** Describe the topical antifungal drugs used in oral candidiasis.
+* **Brief Answers (2 Marks each):** (1) First azole; (2) Dose of clotrimazole troche; (3) Site of the buccal tablet; (4) Hepatotoxic antifungal; (5) Drugs for angular cheilitis.
+
+### Say It Word for Word
+* **Mechanism of azoles:** "They inhibit fungal lanosterol 14a demethylase, a cytochrome P-450 enzyme mediating rate limiting step in ergosterol biosynthesis, thereby depleting ergosterol in the fungal membrane with accumulation of lanosterol precursors." *(TOM p1001)*
+
+
+#### 2. The Azole Group
+
+### Background *(TOM p1001)*
+Benzimidazole, the first azole, **1944**; clotrimazole, the first derivative made, late 1960s. The most used antifungals; broad spectrum.
+
+
+#### 3. Three Imidazoles
+
+### Compared *(TOM p1001-1002)*
+
+| Point | Clotrimazole | Miconazole | Ketoconazole |
+| :--- | :--- | :--- | :--- |
+| **Role** | Common **first line topical** in oral candidiasis; antistaphylococcal | Alternative to clotrimazole | First **oral systemic** imidazole, **1976** |
+| **Form** | **10 mg troche**, 1 percent cream, gel, lotion, mouth paint | Cream; **50 mg mucoadhesive buccal tablet** | 200 mg tablet; 2 percent cream |
+| **Dose** | **Five times a day**, dissolve over 15 to 20 minutes; three times for prophylaxis | **Once daily for 7 to 14 days** | **200 to 400 mg once daily**; child 3 mg/kg |
+| **Absorption** | None through skin | Local | Good in **acid**: take with food |
+| **Side effects** | Nausea, bad taste, itching; **sucrose** | | Nausea, **hepatotoxicity**, adrenal and testicular effects |
+| **Trade name** | Candid, Mycelex | Oravig | Nizoral |
+| **Special use** | Skin and mouth | **Angular cheilitis**, denture surface | Angular cheilitis (cream); **fluconazole-resistant Candida in AIDS** |
+
+Ketoconazole has a high affinity for **keratin**; a potent inhibitor of cytochrome P450. **Test liver function if used over 30 days.** Contraindicated below 2 years *(TOM p1004)*.
+
+
+#### 4. The Buccal Tablet
+
+### How to Place It *(TOM p1001-1002)*
+1. Put it on the **upper gum over the canine fossa**.
+2. Close the mouth; press the cheek gently for **30 seconds**.
+3. Leave until **next morning**.
+4. Do not crush, chew or break.
+
+It sticks because of its **milk protein concentrate**. One tablet is as effective as clotrimazole five times a day.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Milk allergy** is the thing to ask about before the buccal tablet *(composition TOM p1001; advice added)*.
+
+**Must-draw:** Upper canine fossa with a round tablet and a pressing finger; beside it the block lanosterol to ergosterol. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Clotrimazole Troche versus Miconazole Tablet (TOM p1001-1002)
+
+| Point | Clotrimazole | Miconazole |
+| --- | --- | --- |
+| Strength | 10 mg | 50 mg |
+| Times a day | Five | Once |
+| Sugar | High | Not stated |
+
+
+##### Imidazole versus Triazole (TOM p1000-1002)
+
+| Point | Imidazole | Triazole |
+| --- | --- | --- |
+| Example | Ketoconazole | Fluconazole |
+| Used mostly | On the surface | By mouth or vein |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Upper canine fossa with a round tablet and a pressing finger; beside it the block lanosterol to ergosterol.
+
+
+### High-Yield Viva Voce Pearls
+- Which enzyme do azoles block? (Answer: Lanosterol 14 alpha-demethylase [TOM p1001].)
+- What collects in the membrane? (Answer: Lanosterol precursors [TOM p1001].)
+- First line topical drug for superficial oral candidiasis? (Answer: Clotrimazole [TOM p1001].)
+- Dose of the clotrimazole troche? (Answer: 10 mg five times a day [TOM p1001].)
+- How long does a troche take to dissolve? (Answer: 15 to 20 minutes [TOM p1001].)
+- Strength of the miconazole buccal tablet? (Answer: 50 mg [TOM p1001].)
+- Where is it placed? (Answer: Upper gum over the canine fossa [TOM p1002].)
+- Why does it stick? (Answer: Milk protein concentrate [TOM p1001].)
+- Duration of miconazole tablets? (Answer: 7 to 14 days, once daily [TOM p1002].)
+- Dose of ketoconazole? (Answer: 200 to 400 mg once daily [TOM p1002].)
+- Main toxicity of ketoconazole? (Answer: Hepatotoxicity [TOM p1002].)
+- When is liver function tested? (Answer: If treatment exceeds 30 days [TOM p1002].)
+- Why take ketoconazole with food? (Answer: It is absorbed at low pH [TOM p1002].)
+- Strength of ketoconazole cream? (Answer: 2 percent [TOM p1002].)
+
+
+---
+
+<a id='om_m46_triazoles'></a>
+## Fluconazole, Itraconazole, Voriconazole and Posaconazole
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Fluconazole 200 mg first day, 100 mg daily for 2 to 3 weeks (TOM p1002).
+- Itraconazole solution 100 to 200 mg daily for 1 to 2 weeks (TOM p1002).
+- Voriconazole: first line in invasive aspergillosis (TOM p1002).
+- Posaconazole: with a fatty meal; for resistant Candida (TOM p1002).
+- All interact with other drugs through cytochrome enzymes (TOM p1002).
+
+> [!TIP]
+> **Clinical Pearl:** Before fluconazole, ask about warfarin and phenytoin (interactions TOM p1002; warfarin named as an example).
+
+> [!NOTE]
+> **Layman's Intuition — Four Guests at Dinner:**
+> One wants fat, one wants food, one comes hungry, one does not care.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Fluconazole; (b) Itraconazole; (c) Voriconazole; (d) Posaconazole.
+* **Long Essay (15 Marks):** Describe the systemic azoles used in oral medicine.
+* **Brief Answers (2 Marks each):** (1) Loading dose of fluconazole; (2) Interactions of fluconazole; (3) Drug of choice for invasive aspergillosis; (4) Posaconazole with food; (5) Visual side effect.
+
+### Say It Word for Word
+* **Fluconazole:** "It is a bis-triazole discovered in 1990." *(TOM p1002)*
+
+
+#### 2. Four Triazoles
+
+### Compared *(TOM p1002-1003)*
+
+| Point | Fluconazole | Itraconazole | Voriconazole | Posaconazole |
+| :--- | :--- | :--- | :--- | :--- |
+| **Spectrum** | Yeasts, dermatophytes, dimorphic fungi | Broad; skin, oral, esophageal, vaginal | Broad; **10 to 500 times** fluconazole; *Aspergillus, Fusarium* | Extended; **resistant Candida** |
+| **Main use** | **Mucosal candidiasis**, prophylaxis, long courses | Oral and esophageal candidiasis, nails | **First line in invasive aspergillosis**; not for prophylaxis | Prevention in neutropenia and graft versus host disease; second line in aspergillosis |
+| **Dose** | **200 mg stat, then 100 mg daily, 2 to 3 weeks**; or 50 mg/day | 100 to 200 mg once daily, 1 to 2 weeks | 200 to 300 mg twice a day | 100 mg twice on day 1, then 100 mg daily for 13 days |
+| **Food** | With or without | **With food**, acid | **Empty stomach**, 1 hour before or after | **Fatty meal**, within 20 minutes |
+| **Side effects** | Nausea, headache | Nausea, headache, abdominal pain, neuropathy, rash | **Blurred vision, light sensitivity**, vomiting, diarrhea, dry mouth | Gut upset, raised liver enzyme |
+| **Interactions** | Anticoagulants, phenytoin, rifampin, cyclosporine A | Strong, through **CYP3A4** (printed CPY3A4) | CYP450 | |
+| **Trade names** | Flunol, Fluvin, Diflucan | Sporanox, Onmel | Vfend | Noxafil |
+
+
+#### 3. Extra Points
+
+### Fluconazole *(TOM p1002)*
+Water soluble, well absorbed and tolerated, but may **induce resistance**. Response in **5 to 7 days**; with 50 mg/day within 10 days. The book says it is metabolized in the kidney.
+
+### Itraconazole *(TOM p1002)*
+Solution is absorbed better than the capsule. **Onychomycosis:** 200 mg/day for 3 to 5 months, or 400 mg/day for one week a month for 3 months.
+
+### Posaconazole *(TOM p1002-1003)*
+**Refractory** oropharyngeal candidiasis: **400 mg twice a day**; most need 21 to 28 days.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Food rule:** posaconazole fat, itraconazole food, voriconazole none, fluconazole either *(TOM p1002)*.
+
+**Must-draw:** Calendar strip: day 1 two capsules (200 mg), days 2 to 14 or 21 one capsule (100 mg); beside it four plates showing the food rule. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Fluconazole versus Itraconazole (TOM p1002)
+
+| Point | Fluconazole | Itraconazole |
+| --- | --- | --- |
+| Food | Any time | With food |
+| Loading | 200 mg | None stated |
+| Interactions | Several | Strong, CYP3A4 |
+
+
+##### Voriconazole versus Posaconazole (TOM p1002)
+
+| Point | Voriconazole | Posaconazole |
+| --- | --- | --- |
+| Aspergillosis | First line | Second line |
+| Prophylaxis | Not licensed | Yes |
+| Food | Empty stomach | Fatty meal |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Calendar strip: day 1 two capsules (200 mg), days 2 to 14 or 21 one capsule (100 mg); beside it four plates showing the food rule.
+
+
+### High-Yield Viva Voce Pearls
+- Dose of fluconazole in oral candidiasis? (Answer: 200 mg on day 1, then 100 mg daily for 2 to 3 weeks [TOM p1002].)
+- When is clinical response seen? (Answer: In 5 to 7 days [TOM p1002].)
+- Main weakness of fluconazole? (Answer: It may induce resistance [TOM p1002].)
+- Four drugs that interact with fluconazole? (Answer: Anticoagulants, phenytoin, rifampin and cyclosporine [TOM p1002].)
+- Better absorbed form of itraconazole? (Answer: Oral solution [TOM p1002].)
+- Enzyme behind itraconazole interactions? (Answer: CYP3A4 [TOM p1002].)
+- Itraconazole pulse for nails? (Answer: 400 mg a day for one week a month for 3 months [TOM p1002].)
+- Drug for invasive aspergillosis? (Answer: Voriconazole [TOM p1002].)
+- Eye effect of voriconazole? (Answer: Blurred vision and light sensitivity [TOM p1002].)
+- How is voriconazole taken? (Answer: On an empty stomach [TOM p1002].)
+- How is posaconazole taken? (Answer: Within 20 minutes of a full, fatty meal [TOM p1002].)
+- Posaconazole dose in refractory candidiasis? (Answer: 400 mg twice daily [TOM p1002].)
+- Posaconazole protects which patients? (Answer: Neutropenic leukemia and graft versus host disease [TOM p1002].)
+- Potency of voriconazole? (Answer: 10 to 500 times fluconazole [TOM p1002].)
+
+
+---
+
+<a id='om_m46_other_classes'></a>
+## Flucytosine, Terbinafine and Echinocandins
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Flucytosine becomes 5-fluorouracil inside the fungus (TOM p1003).
+- Flucytosine is combined, usually with amphotericin B (TOM p1003).
+- Terbinafine: fungicidal, for skin and nails (TOM p1003).
+- Echinocandins: IV only, fungicidal on Candida (TOM p1003).
+- Caspofungin: dilute in saline, never dextrose (TOM p1003).
+
+> [!TIP]
+> **Clinical Pearl:** Echinocandin hits the wall, which human cells do not have: that is why it is so well tolerated (target TOM p1003; reason added).
+
+> [!NOTE]
+> **Layman's Intuition — Poisoned Parcel:**
+> Flucytosine looks harmless until the fungus opens it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Echinocandins; (b) Caspofungin; (c) Terbinafine; (d) Flucytosine.
+* **Long Essay (15 Marks):** Describe the newer antifungal drugs.
+* **Brief Answers (2 Marks each):** (1) Mode of action of echinocandins; (2) Flucytosine toxicity; (3) Diluent for caspofungin; (4) Squalene epoxidase; (5) Dose of anidulafungin.
+
+### Say It Word for Word
+* **Echinocandins:** "They inhibit synthesis of 1,3-beta-D-glucan, an essential polysaccharide component in the cell wall of Candida and Aspergillus species." *(TOM p1003)*
+* **Allylamines:** "They inhibit ergosterol synthesis at the level of squalene epoxidase." *(TOM p1003)*
+
+
+#### 2. Flucytosine
+
+### 5-Fluorocytosine *(TOM p1003)*
+* Found in **1964**. In the fungus: **5-fluorouracil**, then 5-fluorodeoxyuridylic acid, which blocks **thymidylate**; DNA and RNA fail.
+* *Candida, Cryptococcus, Aspergillus*. Standard of care in **cryptococcal meningitis**; combined in invasive or refractory candidiasis.
+* **Resistance develops during therapy**, so **combine**, mostly with amphotericin B.
+* **100 to 150 mg/kg/day.** Ancobon 250, 500 mg.
+* **Marrow suppression**, raised transaminase.
+
+
+#### 3. Terbinafine
+
+### Allylamine *(TOM p1003)*
+* From naftifine; the only one of its class used in treatment. Little effect on human cholesterol synthesis.
+* **Fungicidal** for dermatophytes, molds, dimorphic fungi; concentrates in **skin and sebum**.
+* **1 percent cream; 250 mg/day** oral, 2 to 6 weeks *(TOM p1004)*. Lamisil.
+* Liver dysfunction is a contraindication *(TOM p1004)*.
+
+
+#### 4. Echinocandins
+
+### Group *(TOM p1003)*
+Cilofungin, the first (1980), was withdrawn for toxicity. They disrupt the wall and lyse the cell. **No oral absorption: IV over 1 to 2 hours.** Active on fluconazole- and itraconazole-resistant *Candida*. Preferred over fluconazole and amphotericin B in **renal and hepatic insufficiency**; used more and more in disseminated candidiasis.
+
+| Point | Caspofungin | Micafungin | Anidulafungin |
+| :--- | :--- | :--- | :--- |
+| **Source** | *Glarea lozoyensis* | Natural fungal product | Semisynthetic |
+| **Use** | *Candida, Aspergillus* (does not kill it, limits lung injury), *Histoplasma, Blastomyces, Coccidioides* | *Candida*, azole-resistant too | Invasive, esophageal candidiasis, candidemia |
+| **Dose** | 50 or 70 mg vial in 0.9 percent **saline**, 250 mL; **never dextrose** | 150 mg/day for 10 to 30 days; disseminated 100 mg/day for 10 to 47; HIV 50 to 150 mg | Esophageal: 100 mg, then 50 mg daily. Candidemia: 200 mg, then 100 mg |
+| **Diluent** | Saline only | Not stated | Sterile water, then **5 percent dextrose or saline** |
+| **Trade name** | Cancidas | Mycamine | Eraxis |
+
+Caspofungin: 96 to 99 percent protein bound; does not depend on or inhibit cytochrome P450; fever, phlebitis, headache, nausea.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Fungicidal:** terbinafine and echinocandins *(TOM p1003)*.
+
+**Must-draw:** Ergosterol pathway: squalene, lanosterol, ergosterol, with terbinafine at the first and azole at the second step; separate wall drawing with echinocandin. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Terbinafine versus Azole (TOM p1001, p1003)
+
+| Point | Terbinafine | Azole |
+| --- | --- | --- |
+| Enzyme | Squalene epoxidase | 14 alpha-demethylase |
+| Best for | Nail and skin | Candida |
+
+
+##### Echinocandin versus Amphotericin B (TOM p1001, p1003)
+
+| Point | Echinocandin | Amphotericin B |
+| --- | --- | --- |
+| Target | Cell wall | Membrane |
+| Kidney | Safe | Toxic |
+
+
+##### Caspofungin versus Anidulafungin (TOM p1003-1004)
+
+| Point | Caspofungin | Anidulafungin |
+| --- | --- | --- |
+| Dextrose | Never | Allowed |
+| Vial or dose | 50, 70 mg | 100 or 200 mg loading |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Ergosterol pathway: squalene, lanosterol, ergosterol, with terbinafine at the first and azole at the second step; separate wall drawing with echinocandin.
+
+
+### High-Yield Viva Voce Pearls
+- Active form of flucytosine? (Answer: 5-fluorouracil, then 5-fluorodeoxyuridylic acid [TOM p1003].)
+- Why is flucytosine not used alone? (Answer: Resistance develops during therapy [TOM p1003].)
+- Classical use of flucytosine? (Answer: Cryptococcal meningitis [TOM p1003].)
+- Dose of flucytosine? (Answer: 100 to 150 mg/kg/day [TOM p1003].)
+- Toxicity of flucytosine? (Answer: Bone marrow suppression [TOM p1003].)
+- Where does terbinafine concentrate? (Answer: Skin and sebum [TOM p1003].)
+- Oral dose of terbinafine? (Answer: 250 mg a day [TOM p1004].)
+- Route of echinocandins? (Answer: Intravenous only [TOM p1003].)
+- Three echinocandins? (Answer: Caspofungin, micafungin and anidulafungin [TOM p1003].)
+- Which fluid is never used for caspofungin? (Answer: Dextrose [TOM p1003].)
+- First echinocandin tried and withdrawn? (Answer: Cilofungin [TOM p1003].)
+- Echinocandins are preferred in which patients? (Answer: Those with renal or hepatic insufficiency [TOM p1003].)
+- Anidulafungin in candidemia? (Answer: 200 mg on day 1, then 100 mg daily [TOM p1004].)
+- Source of caspofungin? (Answer: Glarea lozoyensis [TOM p1003].)
+
+
+---
+
+<a id='om_m46_hiv_refractory'></a>
+## Antifungal Treatment in HIV and Refractory Candidiasis
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Over 90 percent of AIDS patients get oropharyngeal candidiasis (TOM p1004).
+- Fluconazole 200 mg then 100 mg daily for 2 weeks is most used (TOM p1004).
+- Response is slower and relapse commoner in HIV (TOM p1004).
+- Refractory: posaconazole 400 mg twice a day or IV echinocandin (TOM p1004).
+- Advanced HIV: continue suppressive therapy (TOM p1004).
+
+> [!TIP]
+> **Clinical Pearl:** White patches in a young adult with no denture, no steroid and no diabetes: think of HIV (candidiasis as a first sign, TOM p1004; wording added).
+
+> [!NOTE]
+> **Layman's Intuition — Mopping With the Tap Open:**
+> Drugs dry the floor; only restored immunity closes the tap.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p1005, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) Antifungal treatment in HIV infection (TB); (b) Refractory mucosal candidiasis; (c) Antifungal combinations.
+* **Long Essay (15 Marks):** Discuss the management of oropharyngeal candidiasis in a patient with HIV infection.
+* **Brief Answers (2 Marks each):** (1) Species in HIV candidiasis; (2) Reasons for relapse; (3) Dose of fluconazole in HIV; (4) Suppressive therapy; (5) Three antifungal combinations.
+
+### Say It Word for Word
+* **Candidiasis and HIV:** "Mucocutaneous candidiasis is one of the first signs of human immunodeficiency virus (HIV) infection." *(TOM p1004)*
+
+
+#### 2. Candidiasis in HIV
+
+### Facts *(TOM p1004)*
+* **Over 90 percent** of AIDS patients develop oropharyngeal and another **10 percent** esophageal candidiasis.
+* *C. albicans* **70 to 80 percent**; *glabrata* and *tropicalis* 5 to 8 percent each.
+* Drugs work **less well, more slowly, with more relapse** than in cancer patients. They lower the number of organisms but rarely eradicate them.
+* Without **immune reconstitution** nearly all relapse. Repeated courses bring **resistance and cross-resistance**.
+
+
+#### 3. Treatment
+
+### Drugs in HIV *(TOM p1004)*
+
+| Drug | Place | Dose |
+| :--- | :--- | :--- |
+| **Fluconazole** | **Most commonly used** | 200 mg stat, 100 mg daily, **2 weeks** |
+| **Posaconazole, echinocandins** | As effective as fluconazole | |
+| **Amphotericin B** | Reserved for refractory cases | 0.15 to 0.3 mg/kg/day, 10 to 14 days |
+| **Flucytosine** | Resistance during therapy | 100 to 150 mg/kg/day |
+
+Azoles have largely replaced topical polyenes in AIDS. **In advanced HIV continue suppressive therapy** to lengthen disease-free intervals.
+
+
+#### 4. Refractory Mucosal Candidiasis
+
+### Six Options *(TOM p1004)*
+
+| Drug | Dose |
+| :--- | :--- |
+| **Posaconazole suspension** | 400 mg twice a day |
+| **Fluconazole** | 800 to 1600 mg/day |
+| **Itraconazole solution** | 200 mg/day |
+| **Anidulafungin** | 100 mg IV daily |
+| **Caspofungin** | 50 mg IV daily |
+| **Micafungin** | 150 mg IV daily |
+
+### Combinations *(TOM p1004)*
+Fluconazole with **flucytosine**, with an **echinocandin**, or with **terbinafine**.
+
+
+#### 5. Summary Table
+
+### Table 46.1 *(TOM p1004)*
+
+| Drug | Trade name | Dose | Contraindication |
+| :--- | :--- | :--- | :--- |
+| **Amphotericin B** | Fungizone | 50 to 100 mg four times a day oral; 0.3 mg/kg infusion | Renal impairment, epilepsy |
+| **Nystatin** | Mycostatin | 5 to 10 lakh units 2 to 3 times | Hypersensitivity |
+| **Ketoconazole** | Nizral, Tocon | 200 mg once or twice a day | Below 2 years |
+| **Terbinafine** | Exifine, Sebifin | 250 mg/day, 2 to 6 weeks | Hypersensitivity, liver dysfunction |
+| **Fluconazole** | F-zole, Fluzone | 200 mg, then 100 mg daily | Hypersensitivity |
+| **Itraconazole** | Itrole, Canditral | 100 to 200 mg daily for 6 months | Hypersensitivity |
+| **Caspofungin** | Cancidas | 50 or 70 mg vials | Hypersensitivity |
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **The best antifungal in HIV is antiretroviral therapy**: it rebuilds immunity *(need for immune reconstitution TOM p1004; wording added)*.
+
+**Must-draw:** Stair of treatment: clean and remove cause, topical, fluconazole, posaconazole, IV echinocandin; arrow back labelled relapse without immune recovery. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Candidiasis in HIV versus Cancer Patients (TOM p1004)
+
+| Point | HIV | Cancer |
+| --- | --- | --- |
+| Drug effect | Less | More |
+| Time to respond | Longer | Shorter |
+| Relapse | Higher | Lower |
+
+
+##### First Episode versus Refractory (TOM p1004)
+
+| Point | First episode | Refractory |
+| --- | --- | --- |
+| Fluconazole | 100 mg daily after 200 mg | 800 to 1600 mg/day |
+| Other choice | Topical clotrimazole | Posaconazole, echinocandin |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Stair of treatment: clean and remove cause, topical, fluconazole, posaconazole, IV echinocandin; arrow back labelled relapse without immune recovery.
+
+
+### High-Yield Viva Voce Pearls
+- How many AIDS patients develop oropharyngeal candidiasis? (Answer: Over 90 percent [TOM p1004].)
+- How many more develop esophageal candidiasis? (Answer: 10 percent [TOM p1004].)
+- Share of Candida albicans in HIV lesions? (Answer: 70 to 80 percent [TOM p1004].)
+- Most commonly used antifungal in HIV? (Answer: Fluconazole [TOM p1004].)
+- Its dose? (Answer: 200 mg stat, then 100 mg daily for 2 weeks [TOM p1004].)
+- Why does candidiasis recur in AIDS? (Answer: Immunity is not restored and the yeast is not eradicated [TOM p1004].)
+- Amphotericin B dose in refractory HIV cases? (Answer: 0.15 to 0.3 mg/kg/day for 10 to 14 days [TOM p1004].)
+- Posaconazole dose in refractory disease? (Answer: 400 mg twice a day [TOM p1004].)
+- Fluconazole dose in refractory disease? (Answer: 800 to 1600 mg a day [TOM p1004].)
+- Caspofungin dose in refractory disease? (Answer: 50 mg IV daily [TOM p1004].)
+- Three partners of fluconazole in combination? (Answer: Flucytosine, echinocandins and terbinafine [TOM p1004].)
+- What is needed in advanced HIV after cure? (Answer: Continued suppressive therapy [TOM p1004].)
+- Two consequences of repeated courses? (Answer: Resistance and cross-resistance [TOM p1004].)
+
+
+---
+
 <a id='rad_r01_discovery_and_pioneers'></a>
 ## Discovery of X-rays and the Pioneers of Dental Radiology
 **Category:** Radiology: Physics and Biology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
@@ -127820,6 +128545,21 @@ The radiologist should be **closely involved** in office implant imaging, and th
 | **Adrenal crisis** | Hydrocortisone | Not dexamethasone (TOM p995) |
 | **Antidotes** | Naloxone, flumazenil, physostigmine, procaine | Opioid, benzodiazepine, delirium, spasm (TOM p996-997) |
 | **Kit** | Fixed place, sign, list, check, replace | TOM p999 |
+
+
+#### TOM Chapter 46: Antifungal Drugs
+
+| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Classes** | Polyene, azole, pyrimidine, allylamine, echinocandin | Ergosterol, DNA, wall (TOM p1000-1003) |
+| **Nystatin** | 1 lakh units, 4 times, 2 minutes, swallow | Not with chlorhexidine (TOM p1001) |
+| **Amphotericin B** | 0.3-0.7 mg/kg over 4-8 hours | Fever, kidney (TOM p1001) |
+| **Clotrimazole; miconazole** | 10 mg troche x 5; 50 mg tablet x 1 | Canine fossa (TOM p1001-1002) |
+| **Ketoconazole** | 200-400 mg with food | Liver; test after 30 days (TOM p1002) |
+| **Fluconazole** | 200 mg, then 100 mg, 2-3 weeks | Resistance, interactions (TOM p1002) |
+| **Aspergillosis** | Voriconazole first, posaconazole second | Empty stomach; fatty meal (TOM p1002) |
+| **Echinocandin** | IV, beta-D-glucan | Caspofungin: no dextrose (TOM p1003) |
+| **Refractory** | Posaconazole 400 mg x 2; fluconazole 800-1600 mg | IV echinocandin (TOM p1004) |
 
 
 ### High-Yield Viva Voce Pearls

@@ -15384,3 +15384,111 @@ LAYMAN_ANALOGIES.update({"om_m45_" + k: {"title": t, "analogy": a} for k, t, a i
 )})
 FLASHCARDS.update(_cards25(_chapters_of("om_emergency_drugs")))
 # ---- END TOM Chapter 45
+
+
+# ---- BEGIN TOM Chapter 46
+# ---------------------------------------------------------------- TOM Chapter 46 (antifungal drugs)
+
+def _mem46(x, y, n=9, pore=None, erg=True):
+    """Strip of bilayer membrane, n lipid pairs, centered; pore: index replaced by a channel."""
+    r = ""
+    for i in range(n):
+        cx = x + (i - (n - 1) / 2) * 24
+        if i == pore:
+            r += f'<rect x="{cx - 9}" y="{y - 32}" width="6" height="64" fill="#ef4444"/><rect x="{cx + 3}" y="{y - 32}" width="6" height="64" fill="#ef4444"/>' + _arr(cx, y - 2, cx, y + 58, "#38bdf8", 2.5)
+            continue
+        r += _oval(cx, y - 24, 8, 8, "#38bdf8", "none", 0) + _oval(cx, y + 24, 8, 8, "#38bdf8", "none", 0) + _path(f"M{cx - 3} {y - 16} v14 M{cx + 3} {y - 16} v14 M{cx - 3} {y + 16} v-14 M{cx + 3} {y + 16} v-14", "#93c5fd", 1.5)
+        if erg and i % 2:
+            r += f'<rect x="{cx + 9}" y="{y - 14}" width="6" height="28" rx="2" fill="#fbbf24"/>'
+    return r
+
+
+def _svg_m46_overview():
+    p = _open14(470, "WHERE ANTIFUNGAL DRUGS HIT (TOM p1000-1003)")
+    p.append(_oval(450, 210, 210, 140, "#3f2d16", "#a16207", 14) + _oval(450, 210, 190, 121, "#1e293b", "#38bdf8", 5) + _oval(450, 214, 62, 44, "#312e81", "#a78bfa", 2) + _t(450, 218, "DNA, RNA", _WHT, 12, weight="700") + _t(450, 128, "FUNGAL CELL", "#94a3b8", 11))
+    it = ((40, 90, "ECHINOCANDINS", "caspofungin", "wall: beta-D-glucan", "#fb923c", 176, 100, 268, 134), (40, 270, "POLYENES", "nystatin, amphotericin B", "membrane: pores", "#ef4444", 186, 280, 278, 260))
+    for x, y, a, b, c, col, x1, y1, x2, y2 in it:
+        p.append(_t(x, y, a, col, 14, "start", "700") + _t(x, y + 18, b, _WHT, 12, "start") + _t(x, y + 34, c, "#cbd5e1", 11, "start") + _arr(x1, y1, x2, y2, col))
+    for y, a, b, c, col, x2, y2 in ((90, "AZOLES", "clotrimazole, fluconazole", "no ergosterol: demethylase", "#34d399", 626, 150), (190, "ALLYLAMINE", "terbinafine", "no ergosterol: squalene", "#38bdf8", 648, 206), (290, "PYRIMIDINE", "flucytosine", "no thymidylate", "#a78bfa", 516, 226)):
+        p.append(_t(702, y, a, col, 14, "start", "700") + _t(702, y + 18, b, _WHT, 12, "start") + _t(702, y + 34, c, "#cbd5e1", 11, "start") + _arr(694, y + 4, x2, y2, col))
+    p.append(_t(450, 386, "Candida: 96 percent of opportunistic mycoses", _YEL, 13, weight="700") + _t(450, 412, "Risk: steroid, immunosuppressant, AIDS, diabetes, tuberculosis, leukemia, burns", _WHT, 12) + _t(450, 438, "First remove the cause; topical for superficial, systemic for deep, resistant or immunocompromised", _GRN, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m46_polyenes():
+    p = _open14(440, "POLYENES PUNCH HOLES (TOM p1000-1001)")
+    p.append(_panel(24, 50, 400, 230, "PORE IN THE MEMBRANE") + _mem46(224, 150, 13, 6) + _t(224, 104, "drug binds ergosterol (yellow)", _YEL, 12) + _t(224, 238, "cell contents leak out", "#7dd3fc", 12) + _t(224, 262, "Amphotericin also binds human cholesterol", _RED, 12))
+    p.append(_panel(436, 50, 440, 230, "TWO DRUGS") + _t(546, 96, "NYSTATIN", _GRN, 14, weight="700") + _t(766, 96, "AMPHOTERICIN B", _RED, 14, weight="700") + _line(656, 84, 656, 268, "#475569"))
+    for i, (a, b) in enumerate((("topical only", "IV for deep mycosis"), ("hold 2 min, swallow", "0.3-0.7 mg/kg"), ("1 lakh units x 4", "over 4-8 hours"), ("48 h after healing", "fever, chills, rigors"), ("denture out, treat it", "later: kidney"), ("sugar: caries", "lipid forms: safer, costly"))):
+        p.append(_t(546, 124 + 26 * i, a, _WHT, 12) + _t(766, 124 + 26 * i, b, _WHT, 12))
+    p.append(_box(100, 300, 220, 42, "NYSTATIN", "#34d399", 14) + _box(580, 300, 220, 42, "CHLORHEXIDINE", "#38bdf8", 14) + _arr(326, 321, 420, 321, "#ef4444") + _arr(574, 321, 480, 321, "#ef4444") + _tick44(450, 321, False, 1.4))
+    p.append(_t(450, 372, "They inactivate each other: never together on a denture", _RED, 13, weight="700") + _t(450, 400, "Nystatin: Streptomyces noursei, 1950.   Amphotericin B: once the gold standard; also for leishmaniasis", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m46_imidazoles():
+    tab = lambda x, y: _gum21(x, y, 0) + _oval(x + 24, y + 30, 13, 13, "#fef3c7", "#a16207") + _path(f"M{x + 98} {y + 62} Q{x + 60} {y + 60} {x + 42} {y + 38}", "#c9a58c", 15)
+    lad = lambda x, y: _box(x - 60, y - 74, 120, 30, "Lanosterol", "#93c5fd", 12) + _arr(x, y - 42, x, y + 20) + _stop41(x, y - 12, 12) + _t(x + 22, y - 8, "azole", _RED, 13, "start", "700") + _box(x - 60, y + 24, 120, 30, "Ergosterol", "#fbbf24", 12)
+    lst = lambda x, y: _kv37(x, y, [("Clotrimazole", "10 mg troche x 5", _GRN), ("Prophylaxis", "x 3", _WHT), ("Miconazole", "50 mg x 1", _GRN), ("Ketoconazole", "200-400 mg", _YEL), ("Cream", "2 percent", _WHT)], 236, 30, 12)
+    return _m12("IMIDAZOLES (TOM p1001-1002)", [("ERGOSTEROL IS NOT MADE", lad, [("Lanosterol 14 alpha-demethylase blocked", _WHT)]), ("MICONAZOLE BUCCAL TABLET", tab, [("Gum over canine fossa; press 30 seconds", _YEL)]), ("DOSES", lst, [("Ketoconazole with food: needs acid", _WHT)])],
+        [("Angular cheilitis: creams", _WHT), ("Clotrimazole: sugar", _YEL), ("Ketoconazole: liver", _RED), ("Test liver after 30 days", _RED)], [("Leave the tablet until next morning; do not chew. 7 to 14 days", _GRN)], cap=30, art=170)
+
+
+def _svg_m46_triazoles():
+    p = _open14(450, "FOUR TRIAZOLES (TOM p1002-1003)")
+    p.append(_panel(24, 50, 852, 110, "FLUCONAZOLE: 200 mg, THEN 100 mg DAILY FOR 2 TO 3 WEEKS"))
+    for i in range(14):
+        x = 48 + 58 * i
+        p.append(f'<rect x="{x}" y="86" width="50" height="60" rx="5" fill="#0b1329" stroke="#475569"/>' + _t(x + 25, 100, f"day {i + 1}", "#94a3b8", 9) + (_pill41(x + 25, 114, "#fbbf24") + _pill41(x + 25, 134, "#fbbf24") if i == 0 else _pill41(x + 25, 124, "#38bdf8")))
+    for i, (a, b, c, d, col) in enumerate((("FLUCONAZOLE", "with or without food", "mucosal candidiasis", "resistance, interactions", "#38bdf8"), ("ITRACONAZOLE", "with food, acid", "oral, esophageal, nails", "CYP3A4 interactions", "#34d399"), ("VORICONAZOLE", "empty stomach", "invasive aspergillosis", "blurred vision", "#fbbf24"), ("POSACONAZOLE", "fatty meal", "resistant Candida", "liver enzymes", "#f472b6"))):
+        x = 24 + 215 * i
+        p.append(f'<rect x="{x}" y="176" width="206" height="164" rx="8" fill="{_PANEL}" stroke="{col}" stroke-width="1.5"/>' + _t(x + 103, 200, a, col, 13, weight="700") + _oval(x + 103, 240, 46, 24, "#e2e8f0", "#94a3b8", 2) + _oval(x + 103, 240, 32, 15, "#cbd5e1", "none", 0))
+        if i in (1, 3):
+            p.append(_oval(x + 96, 238, 15, 8, "#a16207", "none", 0) + _oval(x + 114, 242, 11, 6, "#16a34a", "none", 0) + (_oval(x + 100, 236, 6, 4, "#fde047", "none", 0) if i == 3 else ""))
+        p.append(_t(x + 103, 284, b, _WHT, 12, weight="700") + _t(x + 103, 305, c, _GRN, 12) + _t(x + 103, 326, d, _RED, 12))
+    p.append(_t(450, 370, "Fluconazole interacts with anticoagulants, phenytoin, rifampin, cyclosporine", _YEL, 12) + _t(450, 396, "Refractory candidiasis: posaconazole 400 mg twice a day", _GRN, 12) + _t(450, 422, "Posaconazole also protects neutropenic and graft versus host patients", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m46_other_classes():
+    p = _open14(440, "PATHWAY, WALL AND NUCLEUS (TOM p1003-1004)")
+    p.append(_panel(24, 50, 852, 100, "ERGOSTEROL PATHWAY"))
+    for x, n in ((60, "Squalene"), (380, "Lanosterol"), (700, "Ergosterol")):
+        p.append(_box(x, 90, 140, 38, n, "#93c5fd", 13))
+    p.append(_arr(204, 109, 374, 109) + _arr(524, 109, 694, 109) + _stop41(286, 109, 12) + _stop41(608, 109, 12) + _t(286, 88, "TERBINAFINE", _RED, 12, weight="700") + _t(608, 88, "AZOLES", _RED, 12, weight="700"))
+    p.append(_panel(24, 162, 420, 160, "ECHINOCANDINS BREAK THE WALL"))
+    for r in range(3):
+        for c in range(9):
+            if (r, c) in ((0, 4), (0, 5), (1, 4), (2, 5), (1, 5)):
+                continue
+            p.append(f'<rect x="{44 + 28 * c + (14 if r % 2 else 0)}" y="{200 + 22 * r}" width="26" height="19" rx="2" fill="#a16207"/>')
+    p.append(_t(172, 292, "glucan missing: the cell bursts", _WHT, 12) + _t(382, 208, "IV only", _YEL, 13, weight="700") + _t(382, 230, "fungicidal", _WHT, 12) + _t(382, 250, "safe in kidney", _GRN, 12) + _t(382, 266, "and liver disease", _GRN, 12) + _t(234, 312, "Caspofungin: saline only, never dextrose", _RED, 12))
+    p.append(_panel(456, 162, 420, 160, "FLUCYTOSINE: TROJAN HORSE") + _oval(730, 246, 110, 46, "#1e293b", "#a16207", 5) + _box(478, 226, 90, 36, "5-FC", "#a78bfa", 13) + _arr(572, 244, 636, 244) + _t(730, 238, "5-fluorouracil", _RED, 13, weight="700") + _t(730, 258, "no thymidylate", _WHT, 12) + _t(666, 312, "Resistance is quick: combine with amphotericin B", _YEL, 12))
+    p.append(_t(450, 350, "Terbinafine 250 mg a day or 1 percent cream: skin, nail; not in liver disease", _WHT, 12) + _t(450, 376, "Flucytosine 100-150 mg/kg/day: cryptococcal meningitis; marrow suppression", _WHT, 12) + _t(450, 402, "Anidulafungin: 100 or 200 mg first day, then half.   Micafungin: 50-150 mg a day", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+def _svg_m46_hiv_refractory():
+    p = _open14(460, "ORAL CANDIDIASIS IN HIV: STEP BY STEP (TOM p1004)")
+    for i, (a, b, c) in enumerate((("REMOVE THE CAUSE", "restore immunity", "#64748b"), ("TOPICAL", "clotrimazole, nystatin", "#38bdf8"), ("FLUCONAZOLE", "200, then 100 mg, 2 weeks", "#34d399"), ("REFRACTORY, ORAL", "posaconazole 400 mg x 2", "#fbbf24"), ("REFRACTORY, IV", "echinocandin", "#ef4444"))):
+        h = 60 + 42 * i
+        x, y = 40 + 164 * i, 320 - h
+        p.append(f'<rect x="{x}" y="{y}" width="156" height="{h}" fill="{c}" opacity="0.25" stroke="{c}" stroke-width="2"/>' + _t(x + 78, y + 24, a, _WHT, 12, weight="700") + _t(x + 78, y + 44, b, _WHT, 11))
+    p.append(_t(610, 238, "or fluconazole", _WHT, 11) + _t(610, 254, "800-1600 mg", _WHT, 11) + _t(610, 276, "itraconazole 200 mg", _WHT, 11) + _t(774, 200, "caspofungin 50 mg", _WHT, 11) + _t(774, 220, "anidulafungin 100 mg", _WHT, 11) + _t(774, 240, "micafungin 150 mg", _WHT, 11))
+    p.append(_tng(110, 128, 0.95, over=_dots([(88, 112), (118, 104), (102, 136), (128, 140), (112, 160), (92, 148)], 7, "#f8fafc")))
+    p.append(_t(300, 84, "Over 90 percent of AIDS patients", _YEL, 13, weight="700") + _t(300, 104, "C. albicans 70-80 percent", _WHT, 12) + _t(300, 122, "often the first sign of HIV", _WHT, 12))
+    p.append(_t(450, 350, "Slower response, more relapse than in cancer patients; repeated courses breed resistance", _RED, 12) + _t(450, 376, "Combine fluconazole with flucytosine, an echinocandin or terbinafine", _WHT, 12) + _t(450, 402, "Advanced HIV: go on with suppressive therapy", _GRN, 12) + _t(450, 428, "Amphotericin B only for refractory cases: 0.15-0.3 mg/kg, 10-14 days", _WHT, 12) + '</svg>')
+    return "".join(p)
+
+
+REGISTRY.update({"om_m46_" + k: v for k, v in {"overview": _svg_m46_overview, "polyenes": _svg_m46_polyenes, "imidazoles": _svg_m46_imidazoles, "triazoles": _svg_m46_triazoles, "other_classes": _svg_m46_other_classes, "hiv_refractory": _svg_m46_hiv_refractory}.items()})
+LAYMAN_ANALOGIES.update({"om_m46_" + k: {"title": t, "analogy": a} for k, t, a in (
+    ('overview', 'Attacking a Castle', 'Break the wall, drill the gate, stop the brick supply or burn the orders: each class picks one.'),
+    ('polyenes', 'Holes in a Water Bag', 'The drug pushes a tube through the skin and the contents run out.'),
+    ('imidazoles', 'Closed Brick Factory', 'No new ergosterol bricks; the old wall becomes weak.'),
+    ('triazoles', 'Four Guests at Dinner', 'One wants fat, one wants food, one comes hungry, one does not care.'),
+    ('other_classes', 'Poisoned Parcel', 'Flucytosine looks harmless until the fungus opens it.'),
+    ('hiv_refractory', 'Mopping With the Tap Open', 'Drugs dry the floor; only restored immunity closes the tap.'),
+)})
+FLASHCARDS.update(_cards25(_chapters_of("om_antifungal_drugs")))
+# ---- END TOM Chapter 46

@@ -1496,6 +1496,20 @@ CHAPTERS = [
 | **Adrenal crisis** | Hydrocortisone | Not dexamethasone (TOM p995) |
 | **Antidotes** | Naloxone, flumazenil, physostigmine, procaine | Opioid, benzodiazepine, delirium, spasm (TOM p996-997) |
 | **Kit** | Fixed place, sign, list, check, replace | TOM p999 |"""
+            },
+            {
+                "title": "TOM Chapter 46: Antifungal Drugs",
+                "content": """| Item | Must know | Detail |
+| :--- | :--- | :--- |
+| **Classes** | Polyene, azole, pyrimidine, allylamine, echinocandin | Ergosterol, DNA, wall (TOM p1000-1003) |
+| **Nystatin** | 1 lakh units, 4 times, 2 minutes, swallow | Not with chlorhexidine (TOM p1001) |
+| **Amphotericin B** | 0.3-0.7 mg/kg over 4-8 hours | Fever, kidney (TOM p1001) |
+| **Clotrimazole; miconazole** | 10 mg troche x 5; 50 mg tablet x 1 | Canine fossa (TOM p1001-1002) |
+| **Ketoconazole** | 200-400 mg with food | Liver; test after 30 days (TOM p1002) |
+| **Fluconazole** | 200 mg, then 100 mg, 2-3 weeks | Resistance, interactions (TOM p1002) |
+| **Aspergillosis** | Voriconazole first, posaconazole second | Empty stomach; fatty meal (TOM p1002) |
+| **Echinocandin** | IV, beta-D-glucan | Caspofungin: no dextrose (TOM p1003) |
+| **Refractory** | Posaconazole 400 mg x 2; fluconazole 800-1600 mg | IV echinocandin (TOM p1004) |"""
             }
         ]
     }

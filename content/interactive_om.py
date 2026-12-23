@@ -2130,3 +2130,23 @@ PAIRS.extend([
     {'id': 'comp_m45_ad', 'title': 'Adrenaline Strengths (TOM p993)', 'table': [['1:1000', 'IM and SC'], ['1:10 000', 'IV only']]},
 ])
 # ---- END TOM Chapter 45
+
+
+# ---- BEGIN TOM Chapter 46
+PRESETS.update({
+    'om_m46_overview': {'title': 'Antifungal Classes and Targets (TOM p1000-1003)', 'types': [{'name': 'Polyene', 'badge': 'Pores', 'hemodynamics': 'Nystatin | Amphotericin B', 'summary': 'Binds ergosterol.'}, {'name': 'Azole', 'badge': '14-demethylase', 'hemodynamics': 'Clotrimazole | Fluconazole', 'summary': 'Ergosterol is not made.'}, {'name': 'Allylamine', 'badge': 'Squalene epoxidase', 'hemodynamics': 'Terbinafine', 'summary': 'Skin and nails.'}, {'name': 'Echinocandin', 'badge': 'Cell wall', 'hemodynamics': 'Caspofungin | Micafungin', 'summary': 'Glucan is not made.'}, {'name': 'Pyrimidine', 'badge': 'DNA, RNA', 'hemodynamics': 'Flucytosine', 'summary': 'Combine to avoid resistance.'}]},
+    'om_m46_imidazoles': {'title': 'Topical Drugs for Oral Candidiasis (TOM p1001-1002)', 'types': [{'name': 'Nystatin', 'badge': '4 times a day', 'hemodynamics': '1 lakh units', 'summary': 'Hold 2 minutes and swallow.'}, {'name': 'Clotrimazole', 'badge': '5 times a day', 'hemodynamics': '10 mg troche', 'summary': '15 to 20 minutes.'}, {'name': 'Miconazole', 'badge': 'Once a day', 'hemodynamics': '50 mg buccal tablet', 'summary': 'Canine fossa, 7 to 14 days.'}, {'name': 'Ketoconazole', 'badge': 'Cream', 'hemodynamics': '2 percent', 'summary': 'Angular cheilitis.'}]},
+    'om_m46_hiv_refractory': {'title': 'Refractory Candidiasis (TOM p1004)', 'types': [{'name': 'Posaconazole', 'badge': 'Oral', 'hemodynamics': '400 mg x 2', 'summary': 'Suspension with food.'}, {'name': 'Fluconazole', 'badge': 'High dose', 'hemodynamics': '800-1600 mg/day', 'summary': 'Oral.'}, {'name': 'Itraconazole', 'badge': 'Solution', 'hemodynamics': '200 mg/day', 'summary': 'Oral.'}, {'name': 'Echinocandin', 'badge': 'IV', 'hemodynamics': 'Caspofungin 50 mg | Micafungin 150 mg', 'summary': 'Anidulafungin 100 mg.'}]},
+})
+SPOTTERS.extend([
+    {'id': 'spot_m46_den', 'title': 'Red Palate Under a Denture', 'clue': 'Red mucosa exactly under an upper denture worn day and night.', 'diagnosis': 'Denture-related candidiasis.', 'viva_pearl': 'Remove the denture; nystatin on tissue and denture (use TOM p1001).'},
+    {'id': 'spot_m46_liver', 'title': 'Yellow Eyes on Antifungal', 'clue': 'Jaundice after five weeks of an oral imidazole.', 'diagnosis': 'Ketoconazole hepatotoxicity.', 'viva_pearl': 'Liver tests are needed beyond 30 days (TOM p1002).'},
+    {'id': 'spot_m46_chill', 'title': 'Shaking During the Drip', 'clue': 'Fever, chills and rigors while an antifungal is infused for deep mycosis.', 'diagnosis': 'Amphotericin B infusion reaction.', 'viva_pearl': 'Later watch the kidney (TOM p1001).'},
+    {'id': 'spot_m46_vis', 'title': 'Blurred Vision', 'clue': 'Patient treated for invasive aspergillosis is troubled by bright light.', 'diagnosis': 'Voriconazole visual effect.', 'viva_pearl': 'First line for invasive aspergillosis (TOM p1002).'},
+])
+PAIRS.extend([
+    {'id': 'comp_m46_na', 'title': 'Nystatin versus Amphotericin B (TOM p1001)', 'table': [['Nystatin', 'Topical only'], ['Amphotericin B', 'Deep infection, kidney risk']]},
+    {'id': 'comp_m46_pa', 'title': 'Polyene versus Azole (TOM p1000-1001)', 'table': [['Polyene', 'Punches holes'], ['Azole', 'Stops ergosterol synthesis']]},
+    {'id': 'comp_m46_te', 'title': 'Terbinafine versus Echinocandin (TOM p1003)', 'table': [['Terbinafine', 'Skin and nail'], ['Echinocandin', 'IV, cell wall']]},
+])
+# ---- END TOM Chapter 46
