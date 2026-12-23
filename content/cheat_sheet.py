@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2.
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1, 2, 3.
 """
 
 CHAPTERS = [
@@ -1089,6 +1089,24 @@ CHAPTERS = [
 | **TNM** | T 2 and 4 cm; N 3 and 6 cm | Denoix 1940s, UICC (TOM p38) |
 | **AJC stages** | 3: T3 or N1; 4A: T4 or N2; 4B: N3; 4C: M1 | Stage 1 T1, stage 2 T2 (TOM p38) |
 | **Dukes** | A 100, B 70, C 30 percent cure | Bowel cancer (TOM p38) |"""
+            },
+            {
+                "title": "45. Oral Medicine Chapter 3: Infection Control",
+                "content": """| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Chain** | Source, mode, entry | Prodromal patients and healthy carriers count (TOM p40) |
+| **Hepatitis B** | 2 percent carriers | Blood, saliva, semen, vaginal fluid (TOM p40) |
+| **HIV** | Blood, semen, vaginal secretion, breast milk | Saliva: not demonstrated (TOM p41) |
+| **Standard precautions** | All patients are carriers | Replaced universal precautions (TOM p41) |
+| **Surfaces** | Critical, semicritical, noncritical, environmental | Tissue, mucosa, skin, none (TOM p41) |
+| **Handwash** | 30 seconds | Povidone-iodine 7.5, chlorhexidine 4 percent (TOM p43) |
+| **Autoclave** | 121 C, 20 minutes; 139 C, 5 minutes | Latent heat (TOM p44) |
+| **Hot air oven** | 160 C, 1 hour; heading 320 F, 2 hours | Glass, oils, greases, powders (TOM p44) |
+| **Glass bead** | 210 to 230 C | Handle not sterile (TOM p44) |
+| **Glutaraldehyde; ethylene oxide** | 2 percent, 6 hours; aerate 24 hours | Alkaline; pack dry (TOM p44) |
+| **Waste bags** | Red, yellow, blue, black | Recycle, incinerate, sharps, domestic (TOM p44-45) |
+| **Waterlines** | 2 minutes; 30 seconds | Start of day; between patients (TOM p45) |
+| **Radiography** | Cover surfaces | Diluted sodium hypochlorite (TOM p45) |"""
             }
         ]
     }

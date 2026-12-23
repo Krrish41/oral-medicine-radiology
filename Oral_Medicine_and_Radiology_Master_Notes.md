@@ -15,661 +15,669 @@
 10. [Metastasis: Routes, Steps and Pattern](#om_m02_metastasis) - *Oral Medicine: Basics*
 11. [Grading of Tumors: Broder, CIN and Warren](#om_m02_grading_of_tumors) - *Oral Medicine: Basics*
 12. [Staging of Tumors: TNM, AJC, Dukes and STNMP](#om_m02_staging_of_tumors) - *Oral Medicine: Basics*
-13. [White Lesions of the Oral Mucosa: Classification and Normal Variations (Leukoedema, Fordyce's Granules, Linea Alba)](#om_m08_normal_variations_white_lesions) - *Oral Medicine: Mucosal Lesions*
-14. [Chronic Cheek and Lip Biting and Oral Burns: Thermal, Electrical and Chemical Burns](#om_m08_cheek_biting_burns) - *Oral Medicine: Mucosal Lesions*
-15. [Radiation Mucositis and Uremic Stomatitis](#om_m08_radiation_mucositis_uremic_stomatitis) - *Oral Medicine: Mucosal Lesions*
-16. [Oral Candidiasis: Definition, Classifications, Causative Organisms and Predisposing Factors](#om_m08_candidiasis_classification_etiology) - *Oral Medicine: Mucosal Lesions*
-17. [Clinical Forms of Oral Candidiasis: Thrush, Acute Atrophic, Chronic Hyperplastic, Id Reaction and Denture Stomatitis](#om_m08_candidiasis_clinical_forms) - *Oral Medicine: Mucosal Lesions*
-18. [Management of Oral Candidiasis; Chronic Mucocutaneous, Systemic and Extraoral Candidiasis](#om_m08_candidiasis_management_extraoral) - *Oral Medicine: Mucosal Lesions*
-19. [Keratotic White Lesions with No Definite Precancerous Potential: Traumatic Keratosis, Psoriasis and Focal Epithelial Hyperplasia](#om_m08_keratotic_lesions_no_precancer) - *Oral Medicine: Mucosal Lesions*
-20. [Oral Genodermatoses: White Sponge Nevus, Hereditary Benign Intraepithelial Dyskeratosis, Pachyonychia Congenita, Porokeratosis, Keratosis Follicularis, Warty Dyskeratoma, Pseudoxanthoma Elasticum and Hyalinosis Cutis et Mucosa Oris](#om_m08_oral_genodermatoses) - *Oral Medicine: Mucosal Lesions*
-21. [Concept of Precancer; Leukoplakia: Definition, Classification and Etiopathogenesis](#om_m09_precancer_leukoplakia_etiology) - *Oral Medicine: Mucosal Lesions*
-22. [Leukoplakia: Clinical Features, Clinical Types, Staging, Diagnosis and Malignant Potential](#om_m09_leukoplakia_clinical_staging) - *Oral Medicine: Mucosal Lesions*
-23. [Leukoplakia: Differential Diagnosis and Management (Medical, Surgical, Cryosurgery, Laser)](#om_m09_leukoplakia_dd_management) - *Oral Medicine: Mucosal Lesions*
-24. [Erythroplakia, Carcinoma In Situ and Actinic Keratosis](#om_m09_erythroplakia_cis_actinic) - *Oral Medicine: Mucosal Lesions*
-25. [Oral Lesions Associated with Tobacco: Stomatitis Nicotina, Snuff Dipper Lesion and Cigarette Smoker's Lip Lesion](#om_m09_tobacco_associated_lesions) - *Oral Medicine: Mucosal Lesions*
-26. [Lichen Planus: Etiology, Types and Clinical Features (Skin and Oral)](#om_m09_lichen_planus_etiology_clinical) - *Oral Medicine: Mucosal Lesions*
-27. [Lichen Planus: Diagnosis, Differential Diagnosis and Management; Erosive Lichen Planus](#om_m09_lichen_planus_diagnosis_management) - *Oral Medicine: Mucosal Lesions*
-28. [Graft-versus-Host Disease and Lichenoid Reaction](#om_m09_gvhd_lichenoid_reaction) - *Oral Medicine: Mucosal Lesions*
-29. [Oral Submucous Fibrosis: Definition, Etiopathogenesis, Clinical Features, Staging, Grading and Malignant Potential](#om_m09_oral_submucous_fibrosis_clinical) - *Oral Medicine: Mucosal Lesions*
-30. [Oral Submucous Fibrosis: Management (Habit, Medical, Surgical, Laser, Physiotherapy)](#om_m09_oral_submucous_fibrosis_management) - *Oral Medicine: Mucosal Lesions*
-31. [Dyskeratosis Congenita and Lupus Erythematosus (Discoid and Systemic)](#om_m09_dyskeratosis_congenita_lupus) - *Oral Medicine: Mucosal Lesions*
-32. [Cysts of the Orofacial Region: Definitions and General Diagnostic Features](#om_m10_definitions_general_features) - *Oral Medicine: Cysts and Tumors*
-33. [Theories of Cyst Enlargement and Classification of Cysts](#om_m10_enlargement_classification) - *Oral Medicine: Cysts and Tumors*
-34. [Primordial Cyst and Odontogenic Keratocyst](#om_m10_primordial_keratocyst) - *Oral Medicine: Cysts and Tumors*
-35. [Jaw Cyst-Basal Cell Nevus-Bifid Rib Syndrome (Gorlin-Goltz Syndrome)](#om_m10_gorlin_goltz_syndrome) - *Oral Medicine: Cysts and Tumors*
-36. [Dentigerous Cyst (Follicular or Pericoronal Cyst)](#om_m10_dentigerous_cyst) - *Oral Medicine: Cysts and Tumors*
-37. [Eruption Cyst, Palatal Cyst of Newborn and Dental Lamina Cyst](#om_m10_eruption_newborn_cysts) - *Oral Medicine: Cysts and Tumors*
-38. [Lateral Periodontal Cyst, Botryoid Odontogenic Cyst and Gingival Cyst of Adult](#om_m10_lateral_periodontal_gingival) - *Oral Medicine: Cysts and Tumors*
-39. [Calcifying Epithelial Odontogenic Cyst, Glandular Odontogenic Cyst and Adenomatoid Odontogenic Cyst](#om_m10_ceoc_glandular_adenomatoid) - *Oral Medicine: Cysts and Tumors*
-40. [Radicular Cyst (Apical Periodontal Cyst)](#om_m10_radicular_cyst) - *Oral Medicine: Cysts and Tumors*
-41. [Residual, Paradental and Buccal Bifurcation Cysts; Suppurating and Healing Cysts](#om_m10_residual_paradental_buccal) - *Oral Medicine: Cysts and Tumors*
-42. [Nasopalatine Duct Cyst, Median Palatine, Anterior Alveolar and Median Mandibular Cysts](#om_m10_nasopalatine_median_cysts) - *Oral Medicine: Cysts and Tumors*
-43. [Globulomaxillary Cyst and Nasolabial (Klestadt's) Cyst](#om_m10_globulomaxillary_nasolabial) - *Oral Medicine: Cysts and Tumors*
-44. [Simple (Traumatic) Bone Cyst and Aneurysmal Bone Cyst](#om_m10_simple_aneurysmal_bone_cyst) - *Oral Medicine: Cysts and Tumors*
-45. [Epidermoid Cyst and Dermoid Cyst](#om_m10_epidermoid_dermoid_cysts) - *Oral Medicine: Cysts and Tumors*
-46. [Lymphoepithelial, Thyroglossal and Other Soft Tissue Cysts of the Mouth and Neck](#om_m10_neck_soft_tissue_cysts) - *Oral Medicine: Cysts and Tumors*
-47. [Parasitic Cysts: Hydatid Cyst and Cysticercosis Cellulosae](#om_m10_parasitic_cysts) - *Oral Medicine: Cysts and Tumors*
-48. [Treatment of Cysts: Conservative Regression, Marsupialization and Enucleation](#om_m10_treatment_of_cysts) - *Oral Medicine: Cysts and Tumors*
-49. [Benign Tumors of the Jaws: Definitions, General Features and Classification of Odontogenic Tumors](#om_m11_general_classification) - *Oral Medicine: Cysts and Tumors*
-50. [Ameloblastoma](#om_m11_ameloblastoma) - *Oral Medicine: Cysts and Tumors*
-51. [Types of Ameloblastoma: Peripheral, Mural, Unicystic, Desmoplastic, Pituitary and Long Bone](#om_m11_types_of_ameloblastoma) - *Oral Medicine: Cysts and Tumors*
-52. [Calcifying Epithelial Odontogenic Tumor (Pindborg's Tumor)](#om_m11_ceot_pindborg) - *Oral Medicine: Cysts and Tumors*
-53. [Adenomatoid Odontogenic Tumor and Squamous Odontogenic Tumor](#om_m11_aot_squamous) - *Oral Medicine: Cysts and Tumors*
-54. [Ameloblastic Fibroma, Ameloblastic Fibro-odontoma and Ameloblastic Odontoma](#om_m11_ameloblastic_mixed_tumors) - *Oral Medicine: Cysts and Tumors*
-55. [Odontoma: Complex, Compound and Cystic Odontome](#om_m11_odontoma) - *Oral Medicine: Cysts and Tumors*
-56. [Enameloma (Enamel Pearl) and Dentinoma](#om_m11_enameloma_dentinoma) - *Oral Medicine: Cysts and Tumors*
-57. [Odontogenic Myxoma](#om_m11_odontogenic_myxoma) - *Oral Medicine: Cysts and Tumors*
-58. [Central and Peripheral Odontogenic Fibroma, Granular Cell Odontogenic Tumor](#om_m11_odontogenic_fibromas) - *Oral Medicine: Cysts and Tumors*
-59. [Keratocystic Odontogenic Tumor (Odontogenic Keratocyst)](#om_m11_keratocystic_odontogenic_tumor) - *Oral Medicine: Cysts and Tumors*
-60. [Periapical Cemental Dysplasia (Cementoma) and Florid Osseous Dysplasia](#om_m11_cemental_dysplasia) - *Oral Medicine: Cysts and Tumors*
-61. [Benign Cementoblastoma and Cemento-ossifying Fibroma](#om_m11_cementoblastoma_ossifying_fibroma) - *Oral Medicine: Cysts and Tumors*
-62. [Malignant Ameloblastoma, Odontogenic Sarcomas and Clear Cell Odontogenic Carcinoma](#om_m11_malignant_ameloblastoma_sarcomas) - *Oral Medicine: Cysts and Tumors*
-63. [Primary Intraosseous Carcinoma and Malignant Change in Odontogenic Cyst](#om_m11_primary_intraosseous_carcinoma) - *Oral Medicine: Cysts and Tumors*
-64. [Benign Tumors of the Orofacial Region: Characteristics and Classification](#om_m12_characteristics_classification) - *Oral Medicine: Cysts and Tumors*
-65. [Papilloma, Verruciform Xanthoma and Keratoacanthoma](#om_m12_papilloma_keratoacanthoma) - *Oral Medicine: Cysts and Tumors*
-66. [Benign Melanocytic Nevus (Pigmented Mole)](#om_m12_melanocytic_nevus) - *Oral Medicine: Cysts and Tumors*
-67. [Fibroma, Fibrous Hyperplasia (Epulis Fissuratum), Fibrous Epulis and Giant Cell Fibroma](#om_m12_fibroma_epulis) - *Oral Medicine: Cysts and Tumors*
-68. [Desmoplastic Fibroma, Fibrous Histiocytoma, Myofibroma, Focal Mucinosis, Myxofibroma and Myxoma](#om_m12_desmoplastic_other_fibrous) - *Oral Medicine: Cysts and Tumors*
-69. [Chondroma, Chondroblastoma, Chondromyxoid Fibroma and Osteochondroma](#om_m12_cartilage_tumors) - *Oral Medicine: Cysts and Tumors*
-70. [Lipoma](#om_m12_lipoma) - *Oral Medicine: Cysts and Tumors*
-71. [Osteoma and Gardner's Syndrome](#om_m12_osteoma_gardner) - *Oral Medicine: Cysts and Tumors*
-72. [Osteoid Osteoma and Osteoblastoma](#om_m12_osteoid_osteoma_osteoblastoma) - *Oral Medicine: Cysts and Tumors*
-73. [Torus Palatinus, Torus Mandibularis, Exostosis and Enostosis](#om_m12_tori_exostosis_enostosis) - *Oral Medicine: Cysts and Tumors*
-74. [Hemangioma: Types, Radiology and Management](#om_m12_hemangioma) - *Oral Medicine: Cysts and Tumors*
-75. [Sturge-Weber Syndrome and Hereditary Hemorrhagic Telangiectasia](#om_m12_sturge_weber_telangiectasia) - *Oral Medicine: Cysts and Tumors*
-76. [Lymphangioma and Arteriovenous Fistula](#om_m12_lymphangioma_av_fistula) - *Oral Medicine: Cysts and Tumors*
-77. [Glomus Tumor, Hemangiopericytoma, Nasopharyngeal Angiofibroma and Olfactory Neuroblastoma](#om_m12_glomus_angiofibroma_neuroblastoma) - *Oral Medicine: Cysts and Tumors*
-78. [Neurofibroma and Neurofibromatosis](#om_m12_neurofibroma_neurofibromatosis) - *Oral Medicine: Cysts and Tumors*
-79. [Schwannoma, Traumatic Neuroma, Palisaded Neuroma, Ganglioneuroma and Melanotic Neuroectodermal Tumor](#om_m12_schwannoma_neuroma_mnti) - *Oral Medicine: Cysts and Tumors*
-80. [Leiomyoma, Rhabdomyoma, Granular Cell Tumor and Teratoma](#om_m12_muscle_granular_teratoma) - *Oral Medicine: Cysts and Tumors*
-81. [Giant Cell Tumor, Central and Peripheral Giant Cell Granuloma](#om_m12_giant_cell_lesions) - *Oral Medicine: Cysts and Tumors*
-82. [Pyogenic Granuloma, Pregnancy Tumor, Parulis, Papillary Hyperplasia, Epulis Granulomatosa and Nodular Fasciitis](#om_m12_inflammatory_hyperplasias) - *Oral Medicine: Cysts and Tumors*
-83. [Malignant Tumors of the Orofacial Region: Characteristics, Classification and General Imaging](#om_m13_characteristics_classification) - *Oral Medicine: Cysts and Tumors*
-84. [Etiology and Risk Factors for Oral Cancer](#om_m13_etiology_risk_factors) - *Oral Medicine: Cysts and Tumors*
-85. [Oral Squamous Cell Carcinoma: Clinical Features by Site](#om_m13_oscc_clinical) - *Oral Medicine: Cysts and Tumors*
-86. [Oral Squamous Cell Carcinoma: Radiology, Differential Diagnosis and Management](#om_m13_oscc_radiology_management) - *Oral Medicine: Cysts and Tumors*
-87. [Diagnostic Aids in Early Detection of Oral Cancer](#om_m13_early_detection_aids) - *Oral Medicine: Cysts and Tumors*
-88. [Malignant Odontogenic and Central Carcinomas of the Jaws](#om_m13_odontogenic_central_carcinomas) - *Oral Medicine: Cysts and Tumors*
-89. [Metastatic Carcinoma of the Jaws](#om_m13_metastatic_carcinoma) - *Oral Medicine: Cysts and Tumors*
-90. [Basal Cell Carcinoma (Rodent Ulcer)](#om_m13_basal_cell_carcinoma) - *Oral Medicine: Cysts and Tumors*
-91. [Malignant Melanoma](#om_m13_malignant_melanoma) - *Oral Medicine: Cysts and Tumors*
-92. [Verrucous Carcinoma and Spindle Cell Carcinoma](#om_m13_verrucous_spindle_carcinoma) - *Oral Medicine: Cysts and Tumors*
-93. [Adenoid Squamous, Transitional Cell, Nasopharyngeal and Multicentric Carcinoma](#om_m13_adenoid_transitional_nasopharyngeal) - *Oral Medicine: Cysts and Tumors*
-94. [Fibrosarcoma, Malignant Fibrous Histiocytoma, Synovial Sarcoma and Liposarcoma](#om_m13_fibrosarcoma_soft_tissue) - *Oral Medicine: Cysts and Tumors*
-95. [Chondrosarcoma and Mesenchymal Chondrosarcoma](#om_m13_chondrosarcoma) - *Oral Medicine: Cysts and Tumors*
-96. [Osteosarcoma (Osteogenic Sarcoma)](#om_m13_osteosarcoma) - *Oral Medicine: Cysts and Tumors*
-97. [Ewing's Sarcoma](#om_m13_ewings_sarcoma) - *Oral Medicine: Cysts and Tumors*
-98. [Vascular and Neural Malignancies](#om_m13_vascular_neural_malignancies) - *Oral Medicine: Cysts and Tumors*
-99. [Leiomyosarcoma, Rhabdomyosarcoma and Alveolar Soft Part Sarcoma](#om_m13_muscle_alveolar_sarcomas) - *Oral Medicine: Cysts and Tumors*
-100. [Hodgkin's Lymphoma](#om_m13_hodgkins_lymphoma) - *Oral Medicine: Cysts and Tumors*
-101. [Non-Hodgkin's Lymphoma, Primary Lymphoma of Bone and Mycosis Fungoides](#om_m13_non_hodgkins_mycosis) - *Oral Medicine: Cysts and Tumors*
-102. [Burkitt's Lymphoma (African Jaw Lymphoma)](#om_m13_burkitts_lymphoma) - *Oral Medicine: Cysts and Tumors*
-103. [Leukemia: Classification, Etiology and Acute Leukemia](#om_m13_leukemia_acute) - *Oral Medicine: Cysts and Tumors*
-104. [Chronic Leukemia, Radiographic Features and Dental Care in Leukemia](#om_m13_chronic_leukemia_dental) - *Oral Medicine: Cysts and Tumors*
-105. [Multiple Myeloma, Solitary Myeloma and Plasmacytoma](#om_m13_multiple_myeloma_plasmacytoma) - *Oral Medicine: Cysts and Tumors*
-106. [Radiotherapy of Oral Cancer I: Beams, Teletherapy, Brachytherapy and Isotopes](#om_m13_radiotherapy_equipment) - *Oral Medicine: Cysts and Tumors*
-107. [Radiotherapy of Oral Cancer II: Planning, Dose Strategy and Complications](#om_m13_radiotherapy_planning) - *Oral Medicine: Cysts and Tumors*
-108. [Surgery, Reconstruction and Newer Therapies for Oral Cancer](#om_m13_surgery_new_therapies) - *Oral Medicine: Cysts and Tumors*
-109. [Oral Ulcers: Definitions and Classification of Vesicular, Bullous and Erosive Lesions](#om_m14_ulcer_definitions_classification) - *Oral Medicine: Mucosal Lesions*
-110. [Ulcers Associated with Trauma: Traumatic Ulcer, Anesthetic Necrosis and Oral Trauma from Sexual Practice](#om_m14_traumatic_ulcers) - *Oral Medicine: Mucosal Lesions*
-111. [Aphthous Stomatitis: Definition, Etiology, Classification and Clinical Features](#om_m14_aphthous_stomatitis_clinical) - *Oral Medicine: Mucosal Lesions*
-112. [Aphthous Stomatitis: Diagnosis, Differential Diagnosis and Management; Behcet's Disease](#om_m14_aphthous_management_behcet) - *Oral Medicine: Mucosal Lesions*
-113. [Ulcers Associated with Allergic Reactions: Drug Allergy, Contact Allergy and Angioedema](#om_m14_allergic_ulcers_angioedema) - *Oral Medicine: Mucosal Lesions*
-114. [Erythema Multiforme: Etiology, Types, Clinical Features, Differential Diagnosis and Management](#om_m14_erythema_multiforme) - *Oral Medicine: Mucosal Lesions*
-115. [Stevens-Johnson Syndrome (SJS) and Toxic Epidermal Necrolysis (TEN, Lyell's Disease)](#om_m14_sjs_ten) - *Oral Medicine: Mucosal Lesions*
-116. [Pemphigus Vulgaris: Epidemiology, Pathogenesis, Clinical Features, Histopathology and Diagnosis](#om_m14_pemphigus_vulgaris) - *Oral Medicine: Mucosal Lesions*
-117. [Variants of Pemphigus (Vegetans, Erythematosus, Foliaceous, Paraneoplastic, IgA, Drug-induced) and Familial Benign Chronic Pemphigus](#om_m14_pemphigus_variants) - *Oral Medicine: Mucosal Lesions*
-118. [Pemphigus: Differential Diagnosis and Management](#om_m14_pemphigus_dd_management) - *Oral Medicine: Mucosal Lesions*
-119. [Bullous Pemphigoid and Benign Mucous Membrane (Cicatricial) Pemphigoid](#om_m14_pemphigoid) - *Oral Medicine: Mucosal Lesions*
-120. [Dermatitis Herpetiformis (Duhring-Brocq Disease) and Linear IgA Disease](#om_m14_dermatitis_herpetiformis_liga) - *Oral Medicine: Mucosal Lesions*
-121. [Epidermolysis Bullosa and Angina Bullosa Hemorrhagica](#om_m14_epidermolysis_bullosa_abh) - *Oral Medicine: Mucosal Lesions*
-122. [Orofacial Pain: Definitions, Types and Nature of Pain](#om_m15_definitions_types) - *Oral Medicine: Pain and Infections*
-123. [Neurophysiology of Pain: Nerve Structure, Sensory Receptors and Pain Conduction](#om_m15_neurophysiology) - *Oral Medicine: Pain and Infections*
-124. [Theories of Pain and Measurement of Pain Intensity](#om_m15_theories_measurement) - *Oral Medicine: Pain and Infections*
-125. [Classification of Orofacial Pain; Acute and Chronic Pain](#om_m15_classification_acute_chronic) - *Oral Medicine: Pain and Infections*
-126. [Superficial Pain, Deep Pain and Pains of Dental Origin](#om_m15_superficial_deep_dental) - *Oral Medicine: Pain and Infections*
-127. [Musculoskeletal Pain and Temporomandibular Joint Pain](#om_m15_musculoskeletal_tmj) - *Oral Medicine: Pain and Infections*
-128. [Vascular Pain: Migraine and Cluster Headache](#om_m15_vascular_migraine_cluster) - *Oral Medicine: Pain and Infections*
-129. [Temporal Arteritis, Tension Headache, Chronic Paroxysmal Hemicrania and Carotidynia](#om_m15_arteritis_tension_cph) - *Oral Medicine: Pain and Infections*
-130. [Atypical Facial Pain and Psychogenic Pain](#om_m15_atypical_psychogenic) - *Oral Medicine: Pain and Infections*
-131. [Trigeminal Neuralgia (Tic Douloureux)](#om_m15_trigeminal_neuralgia) - *Oral Medicine: Pain and Infections*
-132. [Glossopharyngeal, Geniculate and Occipital Neuralgia](#om_m15_glossopharyngeal_geniculate) - *Oral Medicine: Pain and Infections*
-133. [Eagle's Syndrome and Other Causes of Symptomatic Neuralgia](#om_m15_eagle_symptomatic) - *Oral Medicine: Pain and Infections*
-134. [Burning Mouth Syndrome](#om_m15_burning_mouth) - *Oral Medicine: Pain and Infections*
-135. [Therapeutic Modalities of Orofacial Pain Control](#om_m15_therapeutic_modalities) - *Oral Medicine: Pain and Infections*
-136. [Infection: Host Defense Mechanism, Microbial Factors and Oral Microflora](#om_m16_host_defense) - *Oral Medicine: Pain and Infections*
-137. [Anatomic Considerations and Spread of Odontogenic Infection](#om_m16_spread_anatomy) - *Oral Medicine: Pain and Infections*
-138. [Diagnosis, Pathophysiology and Principles of Management of Odontogenic Infection](#om_m16_diagnosis_principles) - *Oral Medicine: Pain and Infections*
-139. [Sequelae of Pulpitis and Imaging of Jaw Infection](#om_m16_sequelae_imaging) - *Oral Medicine: Pain and Infections*
-140. [Acute and Chronic Apical Periodontitis; Phoenix Abscess](#om_m16_apical_periodontitis) - *Oral Medicine: Pain and Infections*
-141. [Periapical (Dentoalveolar) Abscess: Acute and Chronic](#om_m16_periapical_abscess) - *Oral Medicine: Pain and Infections*
-142. [Periapical Granuloma](#om_m16_granuloma) - *Oral Medicine: Pain and Infections*
-143. [Periapical Scar and Periapical (Radicular) Cyst as Sequelae of Pulp Death](#om_m16_scar_periapical_cyst) - *Oral Medicine: Pain and Infections*
-144. [Pericoronal Abscess (Pericoronitis) and Folliculitis](#om_m16_pericoronitis) - *Oral Medicine: Pain and Infections*
-145. [Superficial Abscess and Cellulitis (Phlegmon)](#om_m16_cellulitis) - *Oral Medicine: Pain and Infections*
-146. [Ludwig's Angina](#om_m16_ludwigs_angina) - *Oral Medicine: Pain and Infections*
-147. [Impetigo and Erysipelas](#om_m16_impetigo_erysipelas) - *Oral Medicine: Pain and Infections*
-148. [Pyostomatitis Vegetans](#om_m16_pyostomatitis) - *Oral Medicine: Pain and Infections*
-149. [Chronic Hyperplastic Pulpitis (Pulp Polyp) and Necrosis of Pulp](#om_m16_pulp_polyp_necrosis) - *Oral Medicine: Pain and Infections*
-150. [Pulp Calcifications (Denticles and Diffuse Calcification)](#om_m16_pulp_calcifications) - *Oral Medicine: Pain and Infections*
-151. [Osteomyelitis: Definition, Etiology, Pathogenesis, Microbiology and Classification](#om_m16_osteomyelitis_pathogenesis) - *Oral Medicine: Pain and Infections*
-152. [Osteomyelitis: Clinical Features, Radiographic Features and Differential Diagnosis](#om_m16_osteomyelitis_clinical) - *Oral Medicine: Pain and Infections*
-153. [Management of Osteomyelitis and Hyperbaric Oxygen Therapy](#om_m16_osteomyelitis_management) - *Oral Medicine: Pain and Infections*
-154. [Condensing Osteitis, Diffuse Sclerosing Osteomyelitis and Osteosclerosis](#om_m16_sclerosing_osteomyelitis) - *Oral Medicine: Pain and Infections*
-155. [Garre's Osteomyelitis (Proliferative Periostitis) and Infantile Osteomyelitis](#om_m16_garre_infantile) - *Oral Medicine: Pain and Infections*
-156. [Specific and Radiation Osteomyelitis, Chronic Tendoperiostitis and SAPHO Syndrome](#om_m16_specific_osteomyelitis) - *Oral Medicine: Pain and Infections*
-157. [Fascial Space Infections I: Classification; Canine, Buccal, Parotid and Infratemporal Spaces](#om_m16_spaces_maxillary) - *Oral Medicine: Pain and Infections*
-158. [Fascial Space Infections II: Body of Mandible, Submental, Submandibular and Sublingual Spaces](#om_m16_spaces_mandibular) - *Oral Medicine: Pain and Infections*
-159. [Fascial Space Infections III: Submasseteric, Temporal, Pterygomandibular and Pharyngeal Spaces](#om_m16_spaces_masticator_pharyngeal) - *Oral Medicine: Pain and Infections*
-160. [Management of Fascial Space Infection: Incision and Drainage](#om_m16_space_management) - *Oral Medicine: Pain and Infections*
-161. [Bacterial Meningitis, Brain Abscess, Cavernous Sinus Thrombosis and Infection of Orbit](#om_m16_intracranial_orbit) - *Oral Medicine: Pain and Infections*
-162. [Mediastinitis, Septicemia, Septic Shock and Necrotizing Fasciitis](#om_m16_mediastinitis_septicemia_nf) - *Oral Medicine: Pain and Infections*
-163. [Focal Infection and Oral Foci of Infection](#om_m16_focal_infection) - *Oral Medicine: Pain and Infections*
-164. [Pits, Fistulae and Draining Sinuses of the Oral Cavity](#om_m16_pits_fistulae) - *Oral Medicine: Pain and Infections*
-165. [Oral Pigmentation: Pigments, Melanin, Terminology and Classification](#om_m17_definitions_classification) - *Oral Medicine: Mucosal Lesions*
-166. [Blue and Purple Vascular Lesions: Hemangioma, Varix, Thrombus and Telangiectasia](#om_m17_vascular_lesions) - *Oral Medicine: Mucosal Lesions*
-167. [Kaposi's Sarcoma: Types, Oral Manifestations and Management](#om_m17_kaposi_sarcoma) - *Oral Medicine: Mucosal Lesions*
-168. [Blue Nevus and Pigmented Nevus](#om_m17_nevi) - *Oral Medicine: Mucosal Lesions*
-169. [Melanotic Macule, Melanoacanthoma and Melanoplakia](#om_m17_macule_melanoacanthoma) - *Oral Medicine: Mucosal Lesions*
-170. [Smoker's Melanosis](#om_m17_smokers_melanosis) - *Oral Medicine: Mucosal Lesions*
-171. [Melanoma of the Oral Mucosa](#om_m17_melanoma) - *Oral Medicine: Mucosal Lesions*
-172. [Drug-induced, Physiologic, Postinflammatory and HIV Pigmentation](#om_m17_drug_physiologic) - *Oral Medicine: Mucosal Lesions*
-173. [Addison's Disease: Oral Pigmentation of Adrenal Insufficiency](#om_m17_addisons_disease) - *Oral Medicine: Mucosal Lesions*
-174. [Peutz-Jegher's Syndrome](#om_m17_peutz_jegher) - *Oral Medicine: Mucosal Lesions*
-175. [Neurofibromatosis, Albright's Syndrome and Hormonal Pigmentation](#om_m17_neurofibromatosis_albright) - *Oral Medicine: Mucosal Lesions*
-176. [Brown Heme Associated Lesions: Petechiae, Ecchymosis and Hematoma](#om_m17_ecchymosis_hematoma) - *Oral Medicine: Mucosal Lesions*
-177. [Hemochromatosis, Carotenemia, Jaundice and Cyanosis](#om_m17_hemochromatosis) - *Oral Medicine: Mucosal Lesions*
-178. [Exogenous Pigmentation: Graphite and Amalgam Tattoo](#om_m17_amalgam_tattoo) - *Oral Medicine: Mucosal Lesions*
-179. [Bismuthism and Plumbism](#om_m17_bismuth_lead) - *Oral Medicine: Mucosal Lesions*
-180. [Mercurialism: Pink Disease or Acrodynia](#om_m17_mercurialism) - *Oral Medicine: Mucosal Lesions*
-181. [Argyria, Arsenism, Gold, Copper, Chromium and Zinc Pigmentation](#om_m17_silver_arsenic_gold) - *Oral Medicine: Mucosal Lesions*
-182. [Hypopigmentation and Clinical Evaluation of a Pigmented Lesion](#om_m17_hypopigmentation_evaluation) - *Oral Medicine: Mucosal Lesions*
-183. [Dental Caries: Definition, Etiology and Pathogenesis](#om_m18_definition_pathogenesis) - *Oral Medicine: Teeth and Periodontium*
-184. [Theories of Cariogenesis](#om_m18_theories) - *Oral Medicine: Teeth and Periodontium*
-185. [Secondary Factors in Dental Caries and Classification](#om_m18_classification) - *Oral Medicine: Teeth and Periodontium*
-186. [Clinical Diagnosis of Caries: Visual, Tactile, Tooth Separation, FOTI and DIFOTI](#om_m18_clinical_diagnosis) - *Oral Medicine: Teeth and Periodontium*
-187. [Other Diagnostic Aids for Caries: Electrical, Fluorescence, Dyes, Ultrasound and Newer Methods](#om_m18_other_aids) - *Oral Medicine: Teeth and Periodontium*
-188. [Radiographic Diagnosis of Caries: Projections, Xeroradiography and Limitations](#om_m18_radiographic_methods) - *Oral Medicine: Teeth and Periodontium*
-189. [Interproximal Caries: Clinical and Radiographic Stages](#om_m18_interproximal) - *Oral Medicine: Teeth and Periodontium*
-190. [Pit and Fissure Caries and Buccal, Lingual and Cervical Caries](#om_m18_occlusal_cervical) - *Oral Medicine: Teeth and Periodontium*
-191. [Root Caries, Recurrent Caries and the Radiopaque Zone Beneath Amalgam](#om_m18_root_recurrent) - *Oral Medicine: Teeth and Periodontium*
-192. [Nursing Bottle Caries, Radiation Caries and Rampant Caries](#om_m18_nursing_radiation_rampant) - *Oral Medicine: Teeth and Periodontium*
-193. [Arrested, Pre-eruptive, Linear Enamel, Acute and Chronic Caries](#om_m18_arrested_other) - *Oral Medicine: Teeth and Periodontium*
-194. [Radiographic Differential Diagnosis of Caries and Cervical Burnout](#om_m18_radiographic_dd_burnout) - *Oral Medicine: Teeth and Periodontium*
-195. [Control of Dental Caries: Nutritional, Mechanical and Chemical Measures](#om_m18_control) - *Oral Medicine: Teeth and Periodontium*
-196. [Development, Surface Anatomy and Papillae of the Tongue](#om_m19_development_anatomy) - *Oral Medicine: Tongue, Lip and TMJ*
-197. [Muscles, Blood Supply, Nerves and Lymphatics of the Tongue](#om_m19_muscles_supply) - *Oral Medicine: Tongue, Lip and TMJ*
-198. [Functions and Specialized Examination of the Tongue](#om_m19_functions_examination) - *Oral Medicine: Tongue, Lip and TMJ*
-199. [Classification of Tongue Disorders](#om_m19_classification) - *Oral Medicine: Tongue, Lip and TMJ*
-200. [Aglossia, Microglossia and Macroglossia](#om_m19_macroglossia) - *Oral Medicine: Tongue, Lip and TMJ*
-201. [Ankyloglossia, Cleft Tongue and Ankyloglossum Superius Syndrome](#om_m19_ankyloglossia_cleft) - *Oral Medicine: Tongue, Lip and TMJ*
-202. [Lingual Thyroid Nodule and Thyroglossal Duct Cyst](#om_m19_lingual_thyroid) - *Oral Medicine: Tongue, Lip and TMJ*
-203. [Lingual Varices, Tongue Movement Variations, Thrusting, Lymphoid Aggregate and Lingual Cyst](#om_m19_minor_developmental) - *Oral Medicine: Tongue, Lip and TMJ*
-204. [Fissured Tongue](#om_m19_fissured_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
-205. [Median Rhomboid Glossitis](#om_m19_median_rhomboid) - *Oral Medicine: Tongue, Lip and TMJ*
-206. [Benign Migratory Glossitis (Geographic Tongue)](#om_m19_geographic_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
-207. [Hairy Tongue](#om_m19_hairy_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
-208. [Crenated Tongue, Foliate Papillitis and Leukokeratosis Nicotina Glossi](#om_m19_crenated_foliate) - *Oral Medicine: Tongue, Lip and TMJ*
-209. [Depapillation of the Tongue: Local Causes](#om_m19_depapillation_local) - *Oral Medicine: Tongue, Lip and TMJ*
-210. [Depapillation of the Tongue: Systemic Causes](#om_m19_depapillation_systemic) - *Oral Medicine: Tongue, Lip and TMJ*
-211. [Glossodynia](#om_m19_glossodynia) - *Oral Medicine: Tongue, Lip and TMJ*
-212. [Dyskinesia of the Tongue](#om_m19_dyskinesia) - *Oral Medicine: Tongue, Lip and TMJ*
-213. [Paralysis of the Tongue, Oropharyngeal Dysphagia and Taste Disorders](#om_m19_paralysis_taste) - *Oral Medicine: Tongue, Lip and TMJ*
-214. [Leukoplakia of the Tongue (Chronic Superficial Glossitis)](#om_m19_leukoplakia_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
-215. [Squamous Cell Carcinoma and Pigmentation of the Tongue](#om_m19_carcinoma_pigmentation) - *Oral Medicine: Tongue, Lip and TMJ*
-216. [Development and Anatomy of the Lip; Classification of Lip Disorders](#om_m20_lip_anatomy) - *Oral Medicine: Tongue, Lip and TMJ*
-217. [Congenital Lip Pits, Commissural Pits and Double Lip](#om_m20_lip_pits_double_lip) - *Oral Medicine: Tongue, Lip and TMJ*
-218. [Cleft Lip and Cleft Palate: Development and Etiology](#om_m20_cleft_development) - *Oral Medicine: Tongue, Lip and TMJ*
-219. [Cleft Lip and Cleft Palate: Classification and Clinical Features](#om_m20_cleft_classification) - *Oral Medicine: Tongue, Lip and TMJ*
-220. [Cleft Lip and Cleft Palate: Radiographic Features and Management](#om_m20_cleft_management) - *Oral Medicine: Tongue, Lip and TMJ*
-221. [Glandular Cheilitis (Cheilitis Glandularis)](#om_m20_glandular_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
-222. [Granulomatous Cheilitis (Orofacial Granulomatosis)](#om_m20_granulomatous_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
-223. [Angular Cheilitis (Perleche)](#om_m20_angular_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
-224. [Contact, Eczematous and Drug-induced Cheilitis](#om_m20_contact_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
-225. [Actinic Cheilitis (Farmer's Lip, Sailor's Lip)](#om_m20_actinic_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
-226. [Exfoliative Cheilitis and Plasma Cell Cheilitis](#om_m20_exfoliative_plasma) - *Oral Medicine: Tongue, Lip and TMJ*
-227. [Carcinoma of the Lip](#om_m20_carcinoma_lip) - *Oral Medicine: Tongue, Lip and TMJ*
-228. [Chapping of the Lips, Actinic Elastosis and Caliber Persistent Artery](#om_m20_chapping_artery) - *Oral Medicine: Tongue, Lip and TMJ*
-229. [Normal Periodontium: Gingiva, Periodontal Ligament and Alveolar Process](#om_m21_normal_periodontium) - *Oral Medicine: Teeth and Periodontium*
-230. [Epidemiology and Classification of Periodontal Diseases](#om_m21_classification) - *Oral Medicine: Teeth and Periodontium*
-231. [Hereditary Gingival Fibromatosis (Elephantiasis Gingivae)](#om_m21_fibromatosis) - *Oral Medicine: Teeth and Periodontium*
-232. [Gingivitis: Pathogenesis, Stages, Clinical Features and Management](#om_m21_gingivitis) - *Oral Medicine: Teeth and Periodontium*
-233. [Gingivitis with Local and Systemic Factors; Plasma Cell Gingivitis](#om_m21_systemic_gingivitis) - *Oral Medicine: Teeth and Periodontium*
-234. [Gingival Enlargement: Classification, Gingival Abscess and Chronic Inflammatory Enlargement](#om_m21_inflammatory_enlargement) - *Oral Medicine: Teeth and Periodontium*
-235. [Drug-influenced Gingival Enlargement: Dilantin, Cyclosporine and Nifedipine](#om_m21_drug_enlargement) - *Oral Medicine: Teeth and Periodontium*
-236. [Pregnancy-induced and Puberty-induced Gingival Enlargement](#om_m21_pregnancy_puberty) - *Oral Medicine: Teeth and Periodontium*
-237. [Necrotizing Ulcerative Gingivitis (Trench Mouth, Vincent's Infection)](#om_m21_nug) - *Oral Medicine: Teeth and Periodontium*
-238. [Non-plaque-induced Gingival Diseases: Bacterial, Viral, Fungal and Systemic](#om_m21_nonplaque) - *Oral Medicine: Teeth and Periodontium*
-239. [Gingival Recession, Traumatic Lesions and Foreign Body Reaction](#om_m21_recession_trauma) - *Oral Medicine: Teeth and Periodontium*
-240. [Carcinoma of the Gingiva](#om_m21_carcinoma_gingiva) - *Oral Medicine: Teeth and Periodontium*
-241. [Periodontitis: Etiology, Pathogenesis and Periodontal Pockets](#om_m21_pocket) - *Oral Medicine: Teeth and Periodontium*
-242. [Periodontal Abscess](#om_m21_periodontal_abscess) - *Oral Medicine: Teeth and Periodontium*
-243. [Chronic Periodontitis](#om_m21_chronic_periodontitis) - *Oral Medicine: Teeth and Periodontium*
-244. [Aggressive Periodontitis](#om_m21_aggressive_periodontitis) - *Oral Medicine: Teeth and Periodontium*
-245. [Prepubertal Periodontitis, Necrotizing Ulcerative Periodontitis and Papillon-Lefevre Syndrome](#om_m21_papillon_prepubertal) - *Oral Medicine: Teeth and Periodontium*
-246. [Tooth Mobility, Occlusal Trauma, Open Contacts and Local Irritants](#om_m21_mobility_occlusal) - *Oral Medicine: Teeth and Periodontium*
-247. [Radiographic Assessment of the Periodontium: Uses, Limitations and Healthy Features](#om_m21_radiographic_assessment) - *Oral Medicine: Teeth and Periodontium*
-248. [Radiographic Types of Periodontitis: Bone Loss, Osseous Defects, Furcation and Follow-up](#om_m21_bone_loss_patterns) - *Oral Medicine: Teeth and Periodontium*
-249. [Anatomy of the TMJ: Glenoid Fossa, Condyle and Articular Disc](#om_m22_joint_anatomy) - *Oral Medicine: Tongue, Lip and TMJ*
-250. [TMJ Ligaments, Synovial Fluid, Supply and Functional Movements](#om_m22_ligaments_movements) - *Oral Medicine: Tongue, Lip and TMJ*
-251. [Classification of TMJ Disorders and Diagnostic Studies](#om_m22_classification) - *Oral Medicine: Tongue, Lip and TMJ*
-252. [Diagnostic Criteria for Temporomandibular Disorders (DMR Table 30.5)](#om_m22_diagnostic_criteria) - *Oral Medicine: Tongue, Lip and TMJ*
-253. [Imaging of the TMJ and Its Normal Radiographic Appearance](#om_m22_imaging) - *Oral Medicine: Tongue, Lip and TMJ*
-254. [Hypoplasia and Agenesis of the Condyle](#om_m22_condylar_hypoplasia) - *Oral Medicine: Tongue, Lip and TMJ*
-255. [Hyperplasia of the Condyle](#om_m22_condylar_hyperplasia) - *Oral Medicine: Tongue, Lip and TMJ*
-256. [Bifid Condyle and Coronoid Hyperplasia](#om_m22_bifid_coronoid) - *Oral Medicine: Tongue, Lip and TMJ*
-257. [Juvenile Arthrosis (Boering's Arthrosis) and Remodeling of the TMJ](#om_m22_juvenile_arthrosis_remodeling) - *Oral Medicine: Tongue, Lip and TMJ*
-258. [Osteoarthritis of the TMJ](#om_m22_osteoarthritis) - *Oral Medicine: Tongue, Lip and TMJ*
-259. [Rheumatoid and Juvenile Rheumatoid Arthritis of the TMJ](#om_m22_rheumatoid_arthritis) - *Oral Medicine: Tongue, Lip and TMJ*
-260. [Psoriatic Arthritis and Ankylosing Spondylitis](#om_m22_psoriatic_ankylosing) - *Oral Medicine: Tongue, Lip and TMJ*
-261. [Infective (Septic) Arthritis of the TMJ](#om_m22_infective_arthritis) - *Oral Medicine: Tongue, Lip and TMJ*
-262. [Condylar Fracture](#om_m22_condylar_fracture) - *Oral Medicine: Tongue, Lip and TMJ*
-263. [Ankylosis of the TMJ](#om_m22_ankylosis) - *Oral Medicine: Tongue, Lip and TMJ*
-264. [Dislocation of the TMJ](#om_m22_dislocation) - *Oral Medicine: Tongue, Lip and TMJ*
-265. [Subluxation (Hypermobility) of the TMJ](#om_m22_subluxation) - *Oral Medicine: Tongue, Lip and TMJ*
-266. [Internal Derangement (Disc Displacement) and Adhesions](#om_m22_internal_derangement) - *Oral Medicine: Tongue, Lip and TMJ*
-267. [Gout and Steroid-induced Disorder of the TMJ](#om_m22_gout_steroid) - *Oral Medicine: Tongue, Lip and TMJ*
-268. [Benign and Malignant Tumors of the TMJ](#om_m22_tumors) - *Oral Medicine: Tongue, Lip and TMJ*
-269. [Synovial Chondromatosis](#om_m22_synovial_chondromatosis) - *Oral Medicine: Tongue, Lip and TMJ*
-270. [Articular Loose Bodies, Chondrocalcinosis (Pseudogout) and Joint Effusion](#om_m22_loose_bodies_effusion) - *Oral Medicine: Tongue, Lip and TMJ*
-271. [Myofascial Pain Dysfunction Syndrome: Etiology, Pathogenesis, Features and Laskin's Criteria](#om_m22_mpds_features) - *Oral Medicine: Tongue, Lip and TMJ*
-272. [Management of Myofascial Pain Dysfunction Syndrome](#om_m22_mpds_management) - *Oral Medicine: Tongue, Lip and TMJ*
-273. [TMJ Disorders: Drug Doses, Physiotherapy, Splints and Arthrocentesis (DMR)](#om_m22_drugs_splints_arthrocentesis) - *Oral Medicine: Tongue, Lip and TMJ*
-274. [TMJ Pain and Trismus](#om_m22_pain_trismus) - *Oral Medicine: Tongue, Lip and TMJ*
-275. [Development and Anatomy of the Major Salivary Glands](#om_m23_gland_anatomy) - *Oral Medicine: Salivary Glands and Sinus*
-276. [Minor Salivary Glands](#om_m23_minor_glands) - *Oral Medicine: Salivary Glands and Sinus*
-277. [Saliva: Composition, Collection and Functions](#om_m23_saliva) - *Oral Medicine: Salivary Glands and Sinus*
-278. [Examination of the Salivary Glands and Differential Diagnosis of Enlargement](#om_m23_examination_enlargement) - *Oral Medicine: Salivary Glands and Sinus*
-279. [Classification of Salivary Gland Disorders and Choice of Diagnostic Test](#om_m23_classification_tests) - *Oral Medicine: Salivary Glands and Sinus*
-280. [Plain Films and Sialography](#om_m23_plain_film_sialography) - *Oral Medicine: Salivary Glands and Sinus*
-281. [Pathological Sialographic Appearances and Interventional Sialography](#om_m23_sialographic_signs) - *Oral Medicine: Salivary Glands and Sinus*
-282. [Ultrasonography, Scintigraphy and Flow-rate Studies](#om_m23_ultrasound_scintigraphy) - *Oral Medicine: Salivary Glands and Sinus*
-283. [CT and MRI of the Salivary Glands](#om_m23_ct_mri) - *Oral Medicine: Salivary Glands and Sinus*
-284. [Developmental Disorders of the Salivary Glands](#om_m23_developmental) - *Oral Medicine: Salivary Glands and Sinus*
-285. [Developmental Salivary Gland Defect (Stafne's Cyst, Static Bone Cavity)](#om_m23_stafne) - *Oral Medicine: Salivary Glands and Sinus*
-286. [Sialorrhea (Ptyalism)](#om_m23_sialorrhea) - *Oral Medicine: Salivary Glands and Sinus*
-287. [Xerostomia: Etiology and Clinical Features](#om_m23_xerostomia_features) - *Oral Medicine: Salivary Glands and Sinus*
-288. [Xerostomia: Management](#om_m23_xerostomia_management) - *Oral Medicine: Salivary Glands and Sinus*
-289. [Sialolithiasis: Composition, Causes and Clinical Features](#om_m23_sialolithiasis_features) - *Oral Medicine: Salivary Glands and Sinus*
-290. [Sialolithiasis: Radiology, Differential Diagnosis and Management](#om_m23_sialolithiasis_radiology) - *Oral Medicine: Salivary Glands and Sinus*
-291. [Mucus Plug, Stricture, Sialodochitis and Parotid Fistula](#om_m23_other_obstruction) - *Oral Medicine: Salivary Glands and Sinus*
-292. [Mucocele, Salivary Duct Cyst and Imaging of Salivary Cysts](#om_m23_mucocele_duct_cyst) - *Oral Medicine: Salivary Glands and Sinus*
-293. [Ranula](#om_m23_ranula) - *Oral Medicine: Salivary Glands and Sinus*
-294. [Sialosis, Allergic Sialadenitis and Nutritional Enlargement](#om_m23_sialosis_allergic) - *Oral Medicine: Salivary Glands and Sinus*
-295. [Viral Infection: Mumps and Cytomegalovirus Inclusion Disease](#om_m23_mumps_cmv) - *Oral Medicine: Salivary Glands and Sinus*
-296. [Acute Bacterial Sialadenitis](#om_m23_acute_bacterial) - *Oral Medicine: Salivary Glands and Sinus*
-297. [Chronic Bacterial and Chronic Sclerosing Sialadenitis](#om_m23_chronic_sialadenitis) - *Oral Medicine: Salivary Glands and Sinus*
-298. [Sjogren's Syndrome: Types, Pathogenesis and Clinical Features](#om_m23_sjogren_features) - *Oral Medicine: Salivary Glands and Sinus*
-299. [Sjogren's Syndrome: Radiology, Investigations and Management](#om_m23_sjogren_diagnosis) - *Oral Medicine: Salivary Glands and Sinus*
-300. [Mikulicz's Disease, Uveoparotid Fever and Recurrent Nonspecific Parotitis](#om_m23_mikulicz_uveoparotid) - *Oral Medicine: Salivary Glands and Sinus*
-301. [Classification, Firmness and Staging of Salivary Gland Tumors](#om_m23_tumor_classification) - *Oral Medicine: Salivary Glands and Sinus*
-302. [Pleomorphic Adenoma (Benign Mixed Tumor)](#om_m23_pleomorphic_adenoma) - *Oral Medicine: Salivary Glands and Sinus*
-303. [Warthin's Tumor and Oncocytoma](#om_m23_warthin_oncocytoma) - *Oral Medicine: Salivary Glands and Sinus*
-304. [Basal Cell and Canalicular Adenoma, Myoepithelioma and Ductal Papilloma](#om_m23_other_benign) - *Oral Medicine: Salivary Glands and Sinus*
-305. [Hemangioma and Other Connective Tissue Tumors of the Salivary Glands](#om_m23_hemangioma) - *Oral Medicine: Salivary Glands and Sinus*
-306. [Mucoepidermoid Carcinoma: Peripheral and Central](#om_m23_mucoepidermoid) - *Oral Medicine: Salivary Glands and Sinus*
-307. [Acinic Cell Tumor, Adenoid Cystic Carcinoma and Adenocarcinoma](#om_m23_acinic_adenoid_adenocarcinoma) - *Oral Medicine: Salivary Glands and Sinus*
-308. [Malignant Pleomorphic Adenoma, Other Carcinomas and Metastatic Tumors](#om_m23_malignant_mixed_metastatic) - *Oral Medicine: Salivary Glands and Sinus*
-309. [Necrotizing Sialometaplasia and Minor Salivary Gland Tumors](#om_m23_necrotizing_sialometaplasia) - *Oral Medicine: Salivary Glands and Sinus*
-310. [Development of the Maxillary Sinus and Other Paranasal Sinuses](#om_m24_development) - *Oral Medicine: Salivary Glands and Sinus*
-311. [Anatomy and Functions of the Maxillary Sinus](#om_m24_anatomy_functions) - *Oral Medicine: Salivary Glands and Sinus*
-312. [Clinical Examination, Transillumination, Antral Puncture and Antroscopy](#om_m24_examination) - *Oral Medicine: Salivary Glands and Sinus*
-313. [Imaging of the Maxillary Sinus](#om_m24_imaging) - *Oral Medicine: Salivary Glands and Sinus*
-314. [Classification, General Clinical Features and Developmental Disorders of the Sinus](#om_m24_classification) - *Oral Medicine: Salivary Glands and Sinus*
-315. [Mucositis, Dental Inflammation of the Sinus Lining and Periostitis](#om_m24_mucositis) - *Oral Medicine: Salivary Glands and Sinus*
-316. [Maxillary Sinusitis: Types, Etiology and Clinical Features](#om_m24_sinusitis_features) - *Oral Medicine: Salivary Glands and Sinus*
-317. [Maxillary Sinusitis: Radiology and Diagnosis, with Empyema](#om_m24_sinusitis_radiology) - *Oral Medicine: Salivary Glands and Sinus*
-318. [Maxillary Sinusitis: Management](#om_m24_sinusitis_management) - *Oral Medicine: Salivary Glands and Sinus*
-319. [Antral Pseudocyst (Benign Mucosal Cyst, Retention Pseudocyst)](#om_m24_pseudocyst) - *Oral Medicine: Salivary Glands and Sinus*
-320. [Sinus Mucocele (Pyocele, Mucopyocele)](#om_m24_mucocele) - *Oral Medicine: Salivary Glands and Sinus*
-321. [Postoperative Maxillary Cyst (Surgical Ciliated Cyst of the Maxilla)](#om_m24_postoperative_cyst) - *Oral Medicine: Salivary Glands and Sinus*
-322. [Odontogenic Cysts and Tumors that Encroach on the Sinus](#om_m24_odontogenic_invasion) - *Oral Medicine: Salivary Glands and Sinus*
-323. [Antral Polyp](#om_m24_polyp) - *Oral Medicine: Salivary Glands and Sinus*
-324. [Antral Papilloma and Osteoma](#om_m24_papilloma_osteoma) - *Oral Medicine: Salivary Glands and Sinus*
-325. [Squamous Cell Carcinoma of the Maxillary Sinus: Etiology and Clinical Features](#om_m24_carcinoma_features) - *Oral Medicine: Salivary Glands and Sinus*
-326. [Carcinoma of the Maxillary Sinus: Radiology, Management, Local Invasion and Metastasis](#om_m24_carcinoma_radiology) - *Oral Medicine: Salivary Glands and Sinus*
-327. [Fungal Pseudotumor and Craniofacial Fibrous Dysplasia](#om_m24_pseudotumor_fibrous) - *Oral Medicine: Salivary Glands and Sinus*
-328. [Root in the Antrum and Foreign Bodies](#om_m24_root_foreign_body) - *Oral Medicine: Salivary Glands and Sinus*
-329. [Sinus Contusion and Blow-out Fracture](#om_m24_contusion_blowout) - *Oral Medicine: Salivary Glands and Sinus*
-330. [Isolated, Zygomatic Complex and Tuberosity Fractures of the Sinus](#om_m24_other_fractures) - *Oral Medicine: Salivary Glands and Sinus*
-331. [Oroantral Fistula: Definition, Causes and Clinical Features](#om_m24_oaf_features) - *Oral Medicine: Salivary Glands and Sinus*
-332. [Oroantral Fistula: Diagnosis and Management](#om_m24_oaf_management) - *Oral Medicine: Salivary Glands and Sinus*
-333. [Antroliths](#om_m24_antrolith) - *Oral Medicine: Salivary Glands and Sinus*
-334. [Traumatic Injuries of the Oral Soft Tissues](#om_m25_soft_tissue) - *Oral Medicine: Trauma and Calcifications*
-335. [Cervicofacial Emphysema and Pneumoparotid](#om_m25_emphysema) - *Oral Medicine: Trauma and Calcifications*
-336. [Injuries to Teeth: Causes, Factors and Classification](#om_m25_tooth_classification) - *Oral Medicine: Trauma and Calcifications*
-337. [Radiographic Investigation of Injured Teeth](#om_m25_tooth_radiography) - *Oral Medicine: Trauma and Calcifications*
-338. [Concussion of a Tooth](#om_m25_concussion) - *Oral Medicine: Trauma and Calcifications*
-339. [Luxation of Teeth](#om_m25_luxation) - *Oral Medicine: Trauma and Calcifications*
-340. [Avulsion, Replantation and Transplantation of Teeth](#om_m25_avulsion) - *Oral Medicine: Trauma and Calcifications*
-341. [Bruxism](#om_m25_bruxism) - *Oral Medicine: Trauma and Calcifications*
-342. [Dental Crown Fracture](#om_m25_crown_fracture) - *Oral Medicine: Trauma and Calcifications*
-343. [Dental Root Fracture](#om_m25_root_fracture) - *Oral Medicine: Trauma and Calcifications*
-344. [Crown-Root Fracture and Vertical Root Fracture](#om_m25_crown_root_vertical) - *Oral Medicine: Trauma and Calcifications*
-345. [Perforation of the Root and Tooth Ankylosis](#om_m25_perforation_ankylosis) - *Oral Medicine: Trauma and Calcifications*
-346. [Radiographic Signs of Jaw Fracture and Teeth in the Fracture Line](#om_m25_fracture_signs) - *Oral Medicine: Trauma and Calcifications*
-347. [Dentoalveolar Fractures](#om_m25_dentoalveolar) - *Oral Medicine: Trauma and Calcifications*
-348. [Mandibular Fractures: Classification](#om_m25_mandible_classification) - *Oral Medicine: Trauma and Calcifications*
-349. [Mandibular Fractures: Clinical Features](#om_m25_mandible_clinical) - *Oral Medicine: Trauma and Calcifications*
-350. [Mandibular Fractures: Radiology and Differential Diagnosis](#om_m25_mandible_radiology) - *Oral Medicine: Trauma and Calcifications*
-351. [Mandibular Fractures: Management](#om_m25_mandible_management) - *Oral Medicine: Trauma and Calcifications*
-352. [Fractures of the Mandibular Condyle](#om_m25_condyle) - *Oral Medicine: Trauma and Calcifications*
-353. [Fractures of the Coronoid, Ramus, Angle and Symphysis](#om_m25_other_mandible) - *Oral Medicine: Trauma and Calcifications*
-354. [Middle Third Fractures: Classification](#om_m25_midface_classification) - *Oral Medicine: Trauma and Calcifications*
-355. [Middle Third Fractures: Reading the Radiographs](#om_m25_midface_radiology) - *Oral Medicine: Trauma and Calcifications*
-356. [Le Fort I Fracture](#om_m25_lefort1) - *Oral Medicine: Trauma and Calcifications*
-357. [Le Fort II Fracture](#om_m25_lefort2) - *Oral Medicine: Trauma and Calcifications*
-358. [Le Fort III Fracture (Craniofacial Disjunction)](#om_m25_lefort3) - *Oral Medicine: Trauma and Calcifications*
-359. [Zygomaticomaxillary Complex Fracture](#om_m25_zmc) - *Oral Medicine: Trauma and Calcifications*
-360. [Nasoethmoidal Injuries, Orbital Blow-out and Associated Skull Injuries](#om_m25_nasoethmoidal) - *Oral Medicine: Trauma and Calcifications*
-361. [Healing of Fractures: Monitoring and Complications](#om_m25_fracture_healing) - *Oral Medicine: Trauma and Calcifications*
-362. [Dry Socket and Fibrous Healing of an Extraction Wound](#om_m25_dry_socket) - *Oral Medicine: Trauma and Calcifications*
-363. [Soft Tissue Calcification: Definition, Classification and General Features](#om_m26_classification) - *Oral Medicine: Trauma and Calcifications*
-364. [General Dystrophic Calcification of the Oral Region](#om_m26_general_dystrophic) - *Oral Medicine: Trauma and Calcifications*
-365. [Calcified Lymph Nodes](#om_m26_lymph_nodes) - *Oral Medicine: Trauma and Calcifications*
-366. [Tonsillolithiasis (Tonsillar Calculi)](#om_m26_tonsilloliths) - *Oral Medicine: Trauma and Calcifications*
-367. [Cysticercosis](#om_m26_cysticercosis) - *Oral Medicine: Trauma and Calcifications*
-368. [Arterial Calcification: Carotid Artery, Monckeberg's Calcinosis and Plaque](#om_m26_arterial) - *Oral Medicine: Trauma and Calcifications*
-369. [Sialoliths as Soft Tissue Calcifications](#om_m26_sialoliths) - *Oral Medicine: Trauma and Calcifications*
-370. [Phleboliths](#om_m26_phleboliths) - *Oral Medicine: Trauma and Calcifications*
-371. [Laryngeal Cartilage Calcification](#om_m26_laryngeal) - *Oral Medicine: Trauma and Calcifications*
-372. [Rhinoliths and Antroliths](#om_m26_rhinolith) - *Oral Medicine: Trauma and Calcifications*
-373. [Ossification of the Stylohyoid Ligament, Eagle's and Stylohyoid Syndromes](#om_m26_stylohyoid) - *Oral Medicine: Trauma and Calcifications*
-374. [Osteoma Cutis](#om_m26_osteoma_cutis) - *Oral Medicine: Trauma and Calcifications*
-375. [Localized (Traumatic) Myositis Ossificans](#om_m26_myositis_localized) - *Oral Medicine: Trauma and Calcifications*
-376. [Progressive (Generalized) Myositis Ossificans](#om_m26_myositis_progressive) - *Oral Medicine: Trauma and Calcifications*
-377. [Syphilis: Etiology, Classification, Diagnosis and Management](#om_m27_syphilis_overview) - *Oral Medicine: Systemic Diseases*
-378. [Primary and Secondary Syphilis](#om_m27_syphilis_primary_secondary) - *Oral Medicine: Systemic Diseases*
-379. [Tertiary Syphilis: Gumma, Neurosyphilis and Cardiovascular Syphilis](#om_m27_syphilis_tertiary) - *Oral Medicine: Systemic Diseases*
-380. [Radiographic Features of Syphilis](#om_m27_syphilis_radiographic) - *Oral Medicine: Systemic Diseases*
-381. [Congenital Syphilis](#om_m27_syphilis_congenital) - *Oral Medicine: Systemic Diseases*
-382. [Non-venereal Treponematoses: Endemic Syphilis, Pinta and Yaws](#om_m27_nonvenereal_treponematoses) - *Oral Medicine: Systemic Diseases*
-383. [Gonorrhea](#om_m27_gonorrhea) - *Oral Medicine: Systemic Diseases*
-384. [Streptococcal Tonsillitis and Pharyngitis](#om_m27_strep_tonsillitis) - *Oral Medicine: Systemic Diseases*
-385. [Leprosy (Hansen Disease): Pathogenesis, Types and Clinical Features](#om_m27_leprosy_types) - *Oral Medicine: Systemic Diseases*
-386. [Leprosy: Facial and Oral Manifestations, Lepromin Test and Management](#om_m27_leprosy_oral) - *Oral Medicine: Systemic Diseases*
-387. [Tuberculosis: Etiology, Types, Classification and Clinical Features](#om_m27_tb_general) - *Oral Medicine: Systemic Diseases*
-388. [Oral Tuberculosis: Lesions, Radiographs, Diagnosis and Management](#om_m27_tb_oral) - *Oral Medicine: Systemic Diseases*
-389. [Actinomycosis](#om_m27_actinomycosis) - *Oral Medicine: Systemic Diseases*
-390. [Noma (Cancrum Oris)](#om_m27_noma) - *Oral Medicine: Systemic Diseases*
-391. [Scarlet Fever](#om_m27_scarlet_fever) - *Oral Medicine: Systemic Diseases*
-392. [Diphtheria](#om_m27_diphtheria) - *Oral Medicine: Systemic Diseases*
-393. [Cat Scratch Disease](#om_m27_cat_scratch) - *Oral Medicine: Systemic Diseases*
-394. [Tularemia](#om_m27_tularemia) - *Oral Medicine: Systemic Diseases*
-395. [Tetanus (Lock Jaw)](#om_m27_tetanus) - *Oral Medicine: Systemic Diseases*
-396. [Rhinoscleroma](#om_m27_rhinoscleroma) - *Oral Medicine: Systemic Diseases*
-397. [Granuloma Inguinale (Donovanosis)](#om_m27_granuloma_inguinale) - *Oral Medicine: Systemic Diseases*
-398. [Lymphogranuloma Venereum](#om_m27_lymphogranuloma_venereum) - *Oral Medicine: Systemic Diseases*
-399. [Myiasis](#om_m27_myiasis) - *Oral Medicine: Systemic Diseases*
-400. [Viruses: Definition, Classification and the Herpes Group](#om_m28_classification) - *Oral Medicine: Systemic Diseases*
-401. [Herpes Simplex: Etiopathogenesis and Extraoral Forms](#om_m28_hsv_general) - *Oral Medicine: Systemic Diseases*
-402. [Primary Herpetic Gingivostomatitis](#om_m28_primary_herpetic) - *Oral Medicine: Systemic Diseases*
-403. [Recurrent Herpes: Labialis, Intraoral and in the Immunocompromised](#om_m28_recurrent_herpes) - *Oral Medicine: Systemic Diseases*
-404. [Herpes Simplex: Differential Diagnosis, Laboratory Diagnosis and Management](#om_m28_hsv_diagnosis) - *Oral Medicine: Systemic Diseases*
-405. [Chickenpox (Primary Varicella Zoster Infection)](#om_m28_chickenpox) - *Oral Medicine: Systemic Diseases*
-406. [Herpes Zoster (Shingles)](#om_m28_herpes_zoster) - *Oral Medicine: Systemic Diseases*
-407. [Postherpetic Neuralgia and James Ramsay Hunt Syndrome](#om_m28_postherpetic_neuralgia) - *Oral Medicine: Systemic Diseases*
-408. [Measles (Rubeola)](#om_m28_measles) - *Oral Medicine: Systemic Diseases*
-409. [Rubella (German Measles)](#om_m28_rubella) - *Oral Medicine: Systemic Diseases*
-410. [Coxsackievirus Infection and Herpangina](#om_m28_herpangina) - *Oral Medicine: Systemic Diseases*
-411. [Hand, Foot and Mouth Disease](#om_m28_hand_foot_mouth) - *Oral Medicine: Systemic Diseases*
-412. [Acute Lymphonodular Pharyngitis](#om_m28_lymphonodular_pharyngitis) - *Oral Medicine: Systemic Diseases*
-413. [Cytomegalovirus Infection](#om_m28_cytomegalovirus) - *Oral Medicine: Systemic Diseases*
-414. [Foot and Mouth Disease](#om_m28_foot_and_mouth) - *Oral Medicine: Systemic Diseases*
-415. [Condyloma Acuminatum (Venereal Wart)](#om_m28_condyloma_acuminatum) - *Oral Medicine: Systemic Diseases*
-416. [Verruca Vulgaris (Common Wart)](#om_m28_verruca_vulgaris) - *Oral Medicine: Systemic Diseases*
-417. [Molluscum Contagiosum](#om_m28_molluscum_contagiosum) - *Oral Medicine: Systemic Diseases*
-418. [Epstein-Barr Virus and Infectious Mononucleosis](#om_m28_infectious_mononucleosis) - *Oral Medicine: Systemic Diseases*
-419. [Smallpox (Variola)](#om_m28_smallpox) - *Oral Medicine: Systemic Diseases*
-420. [Chikungunya](#om_m28_chikungunya) - *Oral Medicine: Systemic Diseases*
-421. [Fungal Infections: Introduction, Diagnosis and Antifungal Drugs](#om_m29_fungal_overview) - *Oral Medicine: Systemic Diseases*
-422. [Histoplasmosis](#om_m29_histoplasmosis) - *Oral Medicine: Systemic Diseases*
-423. [African Histoplasmosis](#om_m29_african_histoplasmosis) - *Oral Medicine: Systemic Diseases*
-424. [Blastomycosis](#om_m29_blastomycosis) - *Oral Medicine: Systemic Diseases*
-425. [Mucormycosis](#om_m29_mucormycosis) - *Oral Medicine: Systemic Diseases*
-426. [Cryptococcosis](#om_m29_cryptococcosis) - *Oral Medicine: Systemic Diseases*
-427. [Coccidioidomycosis](#om_m29_coccidioidomycosis) - *Oral Medicine: Systemic Diseases*
-428. [Paracoccidioidomycosis (South American Blastomycosis)](#om_m29_paracoccidioidomycosis) - *Oral Medicine: Systemic Diseases*
-429. [Geotrichosis](#om_m29_geotrichosis) - *Oral Medicine: Systemic Diseases*
-430. [Sporotrichosis](#om_m29_sporotrichosis) - *Oral Medicine: Systemic Diseases*
-431. [Rhinosporidiosis](#om_m29_rhinosporidiosis) - *Oral Medicine: Systemic Diseases*
-432. [Aspergillosis](#om_m29_aspergillosis) - *Oral Medicine: Systemic Diseases*
-433. [Leishmaniasis](#om_m29_leishmaniasis) - *Oral Medicine: Systemic Diseases*
-434. [Trichinosis](#om_m29_trichinosis) - *Oral Medicine: Systemic Diseases*
-435. [Basic Life Support in the Dental Office](#om_m30_basic_life_support) - *Oral Medicine: Systemic Diseases*
-436. [Cardiovascular Disease: Symptoms, Signs and Examination of the Heart](#om_m30_cardiac_examination) - *Oral Medicine: Systemic Diseases*
-437. [Antibiotic Prophylaxis in Cardiac Patients and Cardiac Transplantation](#om_m30_cardiac_prophylaxis) - *Oral Medicine: Systemic Diseases*
-438. [Angina Pectoris](#om_m30_angina_pectoris) - *Oral Medicine: Systemic Diseases*
-439. [Myocardial Infarction](#om_m30_myocardial_infarction) - *Oral Medicine: Systemic Diseases*
-440. [Rheumatic Fever and Rheumatic Heart Disease](#om_m30_rheumatic_fever) - *Oral Medicine: Systemic Diseases*
-441. [Hypertension](#om_m30_hypertension) - *Oral Medicine: Systemic Diseases*
-442. [Infective Bacterial Endocarditis](#om_m30_infective_endocarditis) - *Oral Medicine: Systemic Diseases*
-443. [Congestive Cardiac Failure](#om_m30_cardiac_failure) - *Oral Medicine: Systemic Diseases*
-444. [Congenital Heart Disease and Coarctation of the Aorta](#om_m30_congenital_heart) - *Oral Medicine: Systemic Diseases*
-445. [Bronchial Asthma](#om_m30_bronchial_asthma) - *Oral Medicine: Systemic Diseases*
-446. [Chronic Obstructive Pulmonary Disease and Pulmonary Foreign Bodies](#om_m30_copd_foreign_bodies) - *Oral Medicine: Systemic Diseases*
-447. [Renal Failure and Uremia](#om_m30_renal_failure) - *Oral Medicine: Systemic Diseases*
-448. [Renal Osteodystrophy (Renal Rickets)](#om_m30_renal_osteodystrophy) - *Oral Medicine: Systemic Diseases*
-449. [Kidney Transplantation: Oral Manifestations and Dental Care](#om_m30_kidney_transplantation) - *Oral Medicine: Systemic Diseases*
-450. [Viral Hepatitis](#om_m30_hepatitis) - *Oral Medicine: Systemic Diseases*
-451. [Inflammatory Bowel Disease](#om_m30_inflammatory_bowel_disease) - *Oral Medicine: Systemic Diseases*
-452. [Gastroesophageal Reflux Disease and Diseases of the Esophagus](#om_m30_gerd_esophagus) - *Oral Medicine: Systemic Diseases*
-453. [Jaundice](#om_m30_jaundice) - *Oral Medicine: Systemic Diseases*
-454. [Peptic Ulceration](#om_m30_peptic_ulcer) - *Oral Medicine: Systemic Diseases*
-455. [Auriculotemporal (Frey's) Syndrome](#om_m30_freys_syndrome) - *Oral Medicine: Systemic Diseases*
-456. [Bell's Palsy](#om_m30_bells_palsy) - *Oral Medicine: Systemic Diseases*
-457. [Motor System Disease](#om_m30_motor_system_disease) - *Oral Medicine: Systemic Diseases*
-458. [Multiple Sclerosis](#om_m30_multiple_sclerosis) - *Oral Medicine: Systemic Diseases*
-459. [Cerebral Palsy](#om_m30_cerebral_palsy) - *Oral Medicine: Systemic Diseases*
-460. [Epilepsy](#om_m30_epilepsy) - *Oral Medicine: Systemic Diseases*
-461. [Parkinson's Disease and Orofacial Dyskinesia](#om_m30_parkinsons_dyskinesia) - *Oral Medicine: Systemic Diseases*
-462. [Wegener's Granulomatosis](#om_m30_wegeners_granulomatosis) - *Oral Medicine: Systemic Diseases*
-463. [Sarcoidosis](#om_m30_sarcoidosis) - *Oral Medicine: Systemic Diseases*
-464. [Midline Lethal Granuloma and Chronic Granulomatous Disease](#om_m30_midline_granuloma_cgd) - *Oral Medicine: Systemic Diseases*
-465. [Scleroderma (Systemic Sclerosis)](#om_m30_scleroderma) - *Oral Medicine: Systemic Diseases*
-466. [Kawasaki Disease](#om_m30_kawasaki) - *Oral Medicine: Systemic Diseases*
-467. [Pityriasis Rosea and Incontinentia Pigmenti](#om_m30_pityriasis_incontinentia) - *Oral Medicine: Systemic Diseases*
-468. [Acanthosis Nigricans](#om_m30_acanthosis_nigricans) - *Oral Medicine: Systemic Diseases*
-469. [Ehlers-Danlos Syndrome](#om_m30_ehlers_danlos) - *Oral Medicine: Systemic Diseases*
-470. [Tuberous Sclerosis](#om_m30_tuberous_sclerosis) - *Oral Medicine: Systemic Diseases*
-471. [Seborrheic Keratosis, Sebaceous Hyperplasia, Actinic Lentigo and Melasma](#om_m30_skin_spots_growths) - *Oral Medicine: Systemic Diseases*
-472. [Xeroderma Pigmentosum and Clouston Syndrome](#om_m30_xeroderma_clouston) - *Oral Medicine: Systemic Diseases*
-473. [Muscular Dystrophy](#om_m30_muscular_dystrophy) - *Oral Medicine: Systemic Diseases*
-474. [Myotonias and Paramyotonia](#om_m30_myotonias) - *Oral Medicine: Systemic Diseases*
-475. [Hemifacial Spasm and Meige's Syndrome (Oromandibular Dystonia)](#om_m30_hemifacial_spasm_meige) - *Oral Medicine: Systemic Diseases*
-476. [Myasthenia Gravis](#om_m30_myasthenia_gravis) - *Oral Medicine: Systemic Diseases*
-477. [Dermatomyositis](#om_m30_dermatomyositis) - *Oral Medicine: Systemic Diseases*
-478. [Moebius Syndrome](#om_m30_moebius_syndrome) - *Oral Medicine: Systemic Diseases*
-479. [Primary Immune Deficiency](#om_m30_primary_immunodeficiency) - *Oral Medicine: Systemic Diseases*
-480. [Drug Allergy and Anaphylaxis](#om_m30_drug_allergy) - *Oral Medicine: Systemic Diseases*
-481. [Syncope and Shock](#om_m30_syncope_shock) - *Oral Medicine: Systemic Diseases*
-482. [Fibro-osseous Lesions: Definition and Classification](#om_m31_fol_classification) - *Oral Medicine: Systemic Diseases*
-483. [Fibrous Dysplasia: Etiology and Types](#om_m31_fd_overview) - *Oral Medicine: Systemic Diseases*
-484. [Fibrous Dysplasia: Clinical Features and McCune-Albright's Syndrome](#om_m31_fd_clinical) - *Oral Medicine: Systemic Diseases*
-485. [Fibrous Dysplasia: Radiographic Features](#om_m31_fd_radiographic) - *Oral Medicine: Systemic Diseases*
-486. [Fibrous Dysplasia: Diagnosis, Differential Diagnosis and Management](#om_m31_fd_differential) - *Oral Medicine: Systemic Diseases*
-487. [Juvenile Ossifying Fibroma](#om_m31_juvenile_ossifying_fibroma) - *Oral Medicine: Systemic Diseases*
-488. [Cherubism](#om_m31_cherubism) - *Oral Medicine: Systemic Diseases*
-489. [Central Giant Cell Granuloma](#om_m31_cgcg) - *Oral Medicine: Systemic Diseases*
-490. [Paget's Disease: Etiology and Clinical Features](#om_m31_paget_clinical) - *Oral Medicine: Systemic Diseases*
-491. [Paget's Disease: Radiographic Features, Diagnosis and Management](#om_m31_paget_radiographic) - *Oral Medicine: Systemic Diseases*
-492. [Florid Osseous Dysplasia](#om_m31_florid_osseous_dysplasia) - *Oral Medicine: Systemic Diseases*
-493. [Cemento-ossifying Fibroma](#om_m31_cemento_ossifying_fibroma) - *Oral Medicine: Systemic Diseases*
-494. [Peripheral Ossifying Fibroma](#om_m31_peripheral_ossifying_fibroma) - *Oral Medicine: Systemic Diseases*
-495. [Osteoporosis](#om_m31_osteoporosis) - *Oral Medicine: Systemic Diseases*
-496. [Infantile Cortical Hyperostosis (Caffey's Disease)](#om_m31_infantile_cortical_hyperostosis) - *Oral Medicine: Systemic Diseases*
-497. [Osteopetrosis](#om_m31_osteopetrosis) - *Oral Medicine: Systemic Diseases*
-498. [Osteogenesis Imperfecta](#om_m31_osteogenesis_imperfecta) - *Oral Medicine: Systemic Diseases*
-499. [Leontiasis Ossea](#om_m31_leontiasis_ossea) - *Oral Medicine: Systemic Diseases*
-500. [Progressive Systemic Sclerosis (Scleroderma): Jaw Changes](#om_m31_scleroderma) - *Oral Medicine: Systemic Diseases*
-501. [Pierre Robin Syndrome](#om_m31_pierre_robin) - *Oral Medicine: Systemic Diseases*
-502. [Marfan's Syndrome](#om_m31_marfan) - *Oral Medicine: Systemic Diseases*
-503. [Down's Syndrome](#om_m31_down_syndrome) - *Oral Medicine: Systemic Diseases*
-504. [Achondroplasia](#om_m31_achondroplasia) - *Oral Medicine: Systemic Diseases*
-505. [Skeletal Fluorosis (Fluoride Toxicity)](#om_m31_skeletal_fluorosis) - *Oral Medicine: Systemic Diseases*
-506. [Generalized Cortical Hyperostosis (Van Buchem Disease)](#om_m31_generalized_cortical_hyperostosis) - *Oral Medicine: Systemic Diseases*
-507. [Massive Osteolysis (Gorham Syndrome)](#om_m31_massive_osteolysis) - *Oral Medicine: Systemic Diseases*
-508. [AIDS: Definition, Epidemiology and Transmission](#om_m32_aids_introduction) - *Oral Medicine: Systemic Diseases*
-509. [The Human Immunodeficiency Virus](#om_m32_hiv_virus) - *Oral Medicine: Systemic Diseases*
-510. [Mechanism of Action of HIV and the Window Period](#om_m32_hiv_pathogenesis) - *Oral Medicine: Systemic Diseases*
-511. [1993 Revised CDC Classification of HIV Infection](#om_m32_hiv_cdc_classification) - *Oral Medicine: Systemic Diseases*
-512. [WHO Clinical Staging and Other Classifications of HIV](#om_m32_hiv_who_staging) - *Oral Medicine: Systemic Diseases*
-513. [AIDS-Related Complex and Clinical Features of AIDS](#om_m32_arc_clinical_features) - *Oral Medicine: Systemic Diseases*
-514. [Oral Manifestations of HIV: Overview and EC-Clearinghouse Classification](#om_m32_hiv_oral_overview) - *Oral Medicine: Systemic Diseases*
-515. [Candidiasis in HIV Infection](#om_m32_hiv_candidiasis) - *Oral Medicine: Systemic Diseases*
-516. [Atypical Periodontal Disease in HIV](#om_m32_hiv_periodontal) - *Oral Medicine: Systemic Diseases*
-517. [Herpes Simplex and Herpes Zoster in HIV](#om_m32_hiv_herpes) - *Oral Medicine: Systemic Diseases*
-518. [Hairy Leukoplakia](#om_m32_hairy_leukoplakia) - *Oral Medicine: Systemic Diseases*
-519. [Kaposi's Sarcoma](#om_m32_kaposi_sarcoma) - *Oral Medicine: Systemic Diseases*
-520. [Uncommon Oral Manifestations of AIDS](#om_m32_hiv_uncommon_oral) - *Oral Medicine: Systemic Diseases*
-521. [Diagnostic Tests for AIDS](#om_m32_hiv_diagnostic_tests) - *Oral Medicine: Systemic Diseases*
-522. [Management of AIDS and HAART](#om_m32_hiv_management) - *Oral Medicine: Systemic Diseases*
-523. [Preventing HIV in the Dental Clinic and Post-Exposure Prophylaxis](#om_m32_hiv_dental_safety) - *Oral Medicine: Systemic Diseases*
-524. [Endocrine System: Glands, Hormones and Classification of Disorders](#om_m33_endocrine_overview) - *Oral Medicine: Systemic Diseases*
-525. [Systemic Disease in the Jaws: General Radiographic Features](#om_m33_systemic_radiographic_principles) - *Oral Medicine: Systemic Diseases*
-526. [Anatomy and Physiology of the Pituitary, Thyroid, Parathyroid and Adrenal Glands](#om_m33_endocrine_physiology) - *Oral Medicine: Systemic Diseases*
-527. [Hyperpituitarism: Gigantism and Acromegaly](#om_m33_hyperpituitarism) - *Oral Medicine: Systemic Diseases*
-528. [Hypopituitarism: Pituitary Dwarfism, Simmond's Disease and Sheehan's Syndrome](#om_m33_hypopituitarism) - *Oral Medicine: Systemic Diseases*
-529. [Progeria](#om_m33_progeria) - *Oral Medicine: Systemic Diseases*
-530. [Hyperthyroidism (Thyrotoxicosis)](#om_m33_hyperthyroidism) - *Oral Medicine: Systemic Diseases*
-531. [Hypothyroidism: Cretinism, Juvenile Myxedema and Myxedema](#om_m33_hypothyroidism) - *Oral Medicine: Systemic Diseases*
-532. [Hyperparathyroidism: Types, Clinical and Oral Features](#om_m33_hyperparathyroidism) - *Oral Medicine: Systemic Diseases*
-533. [Hyperparathyroidism: Radiographic Features and Differential Diagnosis](#om_m33_hyperparathyroidism_radiology) - *Oral Medicine: Systemic Diseases*
-534. [Hypoparathyroidism](#om_m33_hypoparathyroidism) - *Oral Medicine: Systemic Diseases*
-535. [Pseudohypoparathyroidism (Albright Hereditary Osteodystrophy)](#om_m33_pseudohypoparathyroidism) - *Oral Medicine: Systemic Diseases*
-536. [Diabetes Mellitus: Definition, Types, Etiology and Pathogenesis](#om_m33_diabetes_types_pathogenesis) - *Oral Medicine: Systemic Diseases*
-537. [Diabetes Mellitus: Clinical, Oral and Radiographic Features and Complications](#om_m33_diabetes_oral_features) - *Oral Medicine: Systemic Diseases*
-538. [Diabetes Mellitus: Diagnosis and Medical Management](#om_m33_diabetes_diagnosis_management) - *Oral Medicine: Systemic Diseases*
-539. [Diabetes Mellitus: Dental Considerations](#om_m33_diabetes_dental_considerations) - *Oral Medicine: Systemic Diseases*
-540. [Diabetes Insipidus](#om_m33_diabetes_insipidus) - *Oral Medicine: Systemic Diseases*
-541. [Addison's Disease (Chronic Adrenal Insufficiency)](#om_m33_addisons_disease) - *Oral Medicine: Systemic Diseases*
-542. [Adrenogenital Syndrome](#om_m33_adrenogenital_syndrome) - *Oral Medicine: Systemic Diseases*
-543. [Cushing's Syndrome](#om_m33_cushings_syndrome) - *Oral Medicine: Systemic Diseases*
-544. [Acute Adrenal Insufficiency and Steroid Cover](#om_m33_adrenal_insufficiency) - *Oral Medicine: Systemic Diseases*
-545. [Hypergonadism and Hypogonadism](#om_m33_gonadal_disorders) - *Oral Medicine: Systemic Diseases*
-546. [Pregnancy: Oral Changes and Dental Management](#om_m33_pregnancy) - *Oral Medicine: Systemic Diseases*
-547. [Menopause](#om_m33_menopause) - *Oral Medicine: Systemic Diseases*
-548. [Blood: Composition, Plasma Proteins and Basic Facts](#om_m34_blood_composition) - *Oral Medicine: Systemic Diseases*
-549. [Red Blood Cells and Hemoglobin](#om_m34_rbc_hemoglobin) - *Oral Medicine: Systemic Diseases*
-550. [White Blood Cells and Platelets](#om_m34_wbc_platelets) - *Oral Medicine: Systemic Diseases*
-551. [Blood Coagulation, Clotting Factors and Blood Groups](#om_m34_coagulation_blood_groups) - *Oral Medicine: Systemic Diseases*
-552. [Anemia: Definition, Symptoms and Classifications](#om_m34_anemia_classification) - *Oral Medicine: Systemic Diseases*
-553. [Posthemorrhagic Anemia](#om_m34_posthemorrhagic_anemia) - *Oral Medicine: Systemic Diseases*
-554. [Iron Deficiency Anemia](#om_m34_iron_deficiency_anemia) - *Oral Medicine: Systemic Diseases*
-555. [Plummer-Vinson Syndrome](#om_m34_plummer_vinson) - *Oral Medicine: Systemic Diseases*
-556. [Erythroblastosis Fetalis (Hemolytic Disease of the Newborn)](#om_m34_erythroblastosis_fetalis) - *Oral Medicine: Systemic Diseases*
-557. [Sickle Cell Anemia: Pathogenesis, Clinical and Oral Features](#om_m34_sickle_cell_features) - *Oral Medicine: Systemic Diseases*
-558. [Sickle Cell Anemia: Radiographic Features, Management and Dental Considerations](#om_m34_sickle_cell_radiology) - *Oral Medicine: Systemic Diseases*
-559. [Thalassemia: Types, Clinical and Oral Features](#om_m34_thalassemia_features) - *Oral Medicine: Systemic Diseases*
-560. [Thalassemia: Radiographic Features, Diagnosis and Management](#om_m34_thalassemia_radiology) - *Oral Medicine: Systemic Diseases*
-561. [Erythropoietic Porphyria](#om_m34_erythropoietic_porphyria) - *Oral Medicine: Systemic Diseases*
-562. [Megaloblastic Anemia](#om_m34_megaloblastic_anemia) - *Oral Medicine: Systemic Diseases*
-563. [Pernicious Anemia](#om_m34_pernicious_anemia) - *Oral Medicine: Systemic Diseases*
-564. [Aplastic Anemia](#om_m34_aplastic_anemia) - *Oral Medicine: Systemic Diseases*
-565. [Fanconi's Anemia](#om_m34_fanconi_anemia) - *Oral Medicine: Systemic Diseases*
-566. [Uncommon Anemias, Hereditary Spherocytosis and Enzyme Deficiencies](#om_m34_uncommon_anemias) - *Oral Medicine: Systemic Diseases*
-567. [Dental Considerations in Anemia](#om_m34_anemia_dental_considerations) - *Oral Medicine: Systemic Diseases*
-568. [Polycythemia](#om_m34_polycythemia) - *Oral Medicine: Systemic Diseases*
-569. [White Cell Disorders: Classification and Raised Counts](#om_m34_wbc_disorders_classification) - *Oral Medicine: Systemic Diseases*
-570. [Agranulocytosis and Neutropenia](#om_m34_agranulocytosis) - *Oral Medicine: Systemic Diseases*
-571. [Cyclic Neutropenia](#om_m34_cyclic_neutropenia) - *Oral Medicine: Systemic Diseases*
-572. [Chronic Idiopathic Neutropenia and Other Variants](#om_m34_neutropenia_variants) - *Oral Medicine: Systemic Diseases*
-573. [Lazy Leukocyte Syndrome and Chediak-Higashi Syndrome](#om_m34_lazy_leukocyte_chediak) - *Oral Medicine: Systemic Diseases*
-574. [Platelet Disorders and Thrombocytopenic Purpura](#om_m34_thrombocytopenic_purpura) - *Oral Medicine: Systemic Diseases*
-575. [Von Willebrand Disease](#om_m34_von_willebrand_disease) - *Oral Medicine: Systemic Diseases*
-576. [Wiskott-Aldrich Syndrome and Familial Thrombasthenia (Glanzmann's Disease)](#om_m34_platelet_function_disorders) - *Oral Medicine: Systemic Diseases*
-577. [Onyalai and Thrombocytosis](#om_m34_onyalai_thrombocytosis) - *Oral Medicine: Systemic Diseases*
-578. [Hemophilia A and B](#om_m34_hemophilia) - *Oral Medicine: Systemic Diseases*
-579. [Dental Management of Hemophilia](#om_m34_hemophilia_dental) - *Oral Medicine: Systemic Diseases*
-580. [Parahemophilia (Factor V Deficiency) and Hypofibrinogenemia](#om_m34_factor_v_fibrinogen) - *Oral Medicine: Systemic Diseases*
-581. [Macroglobulinemia of Waldenstrom](#om_m34_macroglobulinemia) - *Oral Medicine: Systemic Diseases*
-582. [Hereditary Hemorrhagic Telangiectasia (Osler-Rendu-Weber Syndrome)](#om_m34_hereditary_hemorrhagic_telangiectasia) - *Oral Medicine: Systemic Diseases*
-583. [Rare Hemorrhagic Disorders, DIC and Anticoagulant Bleeding](#om_m34_rare_hemorrhagic_disorders) - *Oral Medicine: Systemic Diseases*
-584. [Vitamins: Definition, Classification and Causes of Deficiency](#om_m35_vitamins_overview) - *Oral Medicine: Systemic Diseases*
-585. [Thiamine (Vitamin B1)](#om_m35_thiamine_b1) - *Oral Medicine: Systemic Diseases*
-586. [Beriberi, Wernicke's Encephalopathy and Korsakoff's Psychosis](#om_m35_beriberi) - *Oral Medicine: Systemic Diseases*
-587. [Riboflavin (Vitamin B2)](#om_m35_riboflavin_b2) - *Oral Medicine: Systemic Diseases*
-588. [Niacin (Vitamin B3) and Pellagra](#om_m35_niacin_pellagra) - *Oral Medicine: Systemic Diseases*
-589. [Pantothenic Acid (Vitamin B5)](#om_m35_pantothenic_acid_b5) - *Oral Medicine: Systemic Diseases*
-590. [Pyridoxine (Vitamin B6) and Biotin (Vitamin B8)](#om_m35_pyridoxine_biotin) - *Oral Medicine: Systemic Diseases*
-591. [Folic Acid (Vitamin B9)](#om_m35_folic_acid_b9) - *Oral Medicine: Systemic Diseases*
-592. [Cyanocobalamin (Vitamin B12)](#om_m35_cyanocobalamin_b12) - *Oral Medicine: Systemic Diseases*
-593. [Choline and Inositol](#om_m35_choline_inositol) - *Oral Medicine: Systemic Diseases*
-594. [Vitamin C (Ascorbic Acid)](#om_m35_vitamin_c) - *Oral Medicine: Systemic Diseases*
-595. [Scurvy](#om_m35_scurvy) - *Oral Medicine: Systemic Diseases*
-596. [Vitamin A (Retinol) and Its Deficiency](#om_m35_vitamin_a) - *Oral Medicine: Systemic Diseases*
-597. [Hypervitaminosis A and Carotenemia](#om_m35_hypervitaminosis_a) - *Oral Medicine: Systemic Diseases*
-598. [Vitamin D: Forms, Metabolism and Functions](#om_m35_vitamin_d) - *Oral Medicine: Systemic Diseases*
-599. [Rickets (Vitamin D Deficient)](#om_m35_rickets) - *Oral Medicine: Systemic Diseases*
-600. [Vitamin D Resistant Rickets (Familial Hypophosphatemia)](#om_m35_vitamin_d_resistant_rickets) - *Oral Medicine: Systemic Diseases*
-601. [Osteomalacia (Adult Rickets)](#om_m35_osteomalacia) - *Oral Medicine: Systemic Diseases*
-602. [Vitamin E (Tocopherol)](#om_m35_vitamin_e) - *Oral Medicine: Systemic Diseases*
-603. [Vitamin K (Phylloquinone)](#om_m35_vitamin_k) - *Oral Medicine: Systemic Diseases*
-604. [Metabolism and Nutritional Disturbances: Definitions and Classification](#om_m36_metabolism_overview) - *Oral Medicine: Systemic Diseases*
-605. [Protein Energy Malnutrition: Marasmus and Kwashiorkor](#om_m36_protein_energy_malnutrition) - *Oral Medicine: Systemic Diseases*
-606. [Amyloidosis](#om_m36_amyloidosis) - *Oral Medicine: Systemic Diseases*
-607. [Porphyria](#om_m36_porphyria) - *Oral Medicine: Systemic Diseases*
-608. [Langerhans Cell Histiocytosis: Names, Variants and Clinical Features](#om_m36_lch_clinical) - *Oral Medicine: Systemic Diseases*
-609. [Langerhans Cell Histiocytosis: Radiographic Features, Diagnosis and Management](#om_m36_lch_radiology) - *Oral Medicine: Systemic Diseases*
-610. [Gaucher's Disease](#om_m36_gaucher_disease) - *Oral Medicine: Systemic Diseases*
-611. [Niemann-Pick Disease and Tay-Sachs Disease](#om_m36_niemann_pick_tay_sachs) - *Oral Medicine: Systemic Diseases*
-612. [Hurler's Syndrome](#om_m36_hurler_syndrome) - *Oral Medicine: Systemic Diseases*
-613. [Hereditary Fructose Intolerance, Lipoid Proteinosis and Hypoglycemia](#om_m36_fructose_intolerance_hypoglycemia) - *Oral Medicine: Systemic Diseases*
-614. [Acrodermatitis Enteropathica (Zinc Deficiency)](#om_m36_acrodermatitis_enteropathica) - *Oral Medicine: Systemic Diseases*
-615. [Phosphorus and Hypophosphatasia](#om_m36_hypophosphatasia) - *Oral Medicine: Systemic Diseases*
-616. [Calcium and Magnesium](#om_m36_calcium_magnesium) - *Oral Medicine: Systemic Diseases*
-617. [Sodium and Potassium](#om_m36_sodium_potassium) - *Oral Medicine: Systemic Diseases*
-618. [Malabsorption Syndrome (Sprue, Celiac Disease)](#om_m36_malabsorption_syndrome) - *Oral Medicine: Systemic Diseases*
-619. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-620. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-621. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-622. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-623. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-624. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-625. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-626. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-627. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-628. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-629. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-630. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-631. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-632. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-633. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-634. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-635. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-636. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-637. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-638. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-639. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-640. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-641. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-642. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-643. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-644. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-645. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-646. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-647. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-648. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-649. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-650. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-651. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-652. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-653. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-654. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-655. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-656. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-657. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-658. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-659. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-660. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-661. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-662. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-663. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-664. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-665. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-666. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-667. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+13. [Transmission of Infection in the Dental Office](#om_m03_transmission_infections) - *Oral Medicine: Basics*
+14. [Standard Precautions and Classification of Surfaces](#om_m03_standard_precautions_surfaces) - *Oral Medicine: Basics*
+15. [Dental Unit Design, Patient Evaluation and Barrier Protection](#om_m03_unit_design_barrier_protection) - *Oral Medicine: Basics*
+16. [Hand Hygiene](#om_m03_hand_hygiene) - *Oral Medicine: Basics*
+17. [Sanitization and Disinfection](#om_m03_sanitization_disinfection) - *Oral Medicine: Basics*
+18. [Sterilization](#om_m03_sterilization_methods) - *Oral Medicine: Basics*
+19. [Dental Waste and Sharps](#om_m03_waste_sharps) - *Oral Medicine: Basics*
+20. [Training, Immunization, Waterlines, Mouth Rinses and Infection Control in Radiography](#om_m03_training_water_radiography) - *Oral Medicine: Basics*
+21. [White Lesions of the Oral Mucosa: Classification and Normal Variations (Leukoedema, Fordyce's Granules, Linea Alba)](#om_m08_normal_variations_white_lesions) - *Oral Medicine: Mucosal Lesions*
+22. [Chronic Cheek and Lip Biting and Oral Burns: Thermal, Electrical and Chemical Burns](#om_m08_cheek_biting_burns) - *Oral Medicine: Mucosal Lesions*
+23. [Radiation Mucositis and Uremic Stomatitis](#om_m08_radiation_mucositis_uremic_stomatitis) - *Oral Medicine: Mucosal Lesions*
+24. [Oral Candidiasis: Definition, Classifications, Causative Organisms and Predisposing Factors](#om_m08_candidiasis_classification_etiology) - *Oral Medicine: Mucosal Lesions*
+25. [Clinical Forms of Oral Candidiasis: Thrush, Acute Atrophic, Chronic Hyperplastic, Id Reaction and Denture Stomatitis](#om_m08_candidiasis_clinical_forms) - *Oral Medicine: Mucosal Lesions*
+26. [Management of Oral Candidiasis; Chronic Mucocutaneous, Systemic and Extraoral Candidiasis](#om_m08_candidiasis_management_extraoral) - *Oral Medicine: Mucosal Lesions*
+27. [Keratotic White Lesions with No Definite Precancerous Potential: Traumatic Keratosis, Psoriasis and Focal Epithelial Hyperplasia](#om_m08_keratotic_lesions_no_precancer) - *Oral Medicine: Mucosal Lesions*
+28. [Oral Genodermatoses: White Sponge Nevus, Hereditary Benign Intraepithelial Dyskeratosis, Pachyonychia Congenita, Porokeratosis, Keratosis Follicularis, Warty Dyskeratoma, Pseudoxanthoma Elasticum and Hyalinosis Cutis et Mucosa Oris](#om_m08_oral_genodermatoses) - *Oral Medicine: Mucosal Lesions*
+29. [Concept of Precancer; Leukoplakia: Definition, Classification and Etiopathogenesis](#om_m09_precancer_leukoplakia_etiology) - *Oral Medicine: Mucosal Lesions*
+30. [Leukoplakia: Clinical Features, Clinical Types, Staging, Diagnosis and Malignant Potential](#om_m09_leukoplakia_clinical_staging) - *Oral Medicine: Mucosal Lesions*
+31. [Leukoplakia: Differential Diagnosis and Management (Medical, Surgical, Cryosurgery, Laser)](#om_m09_leukoplakia_dd_management) - *Oral Medicine: Mucosal Lesions*
+32. [Erythroplakia, Carcinoma In Situ and Actinic Keratosis](#om_m09_erythroplakia_cis_actinic) - *Oral Medicine: Mucosal Lesions*
+33. [Oral Lesions Associated with Tobacco: Stomatitis Nicotina, Snuff Dipper Lesion and Cigarette Smoker's Lip Lesion](#om_m09_tobacco_associated_lesions) - *Oral Medicine: Mucosal Lesions*
+34. [Lichen Planus: Etiology, Types and Clinical Features (Skin and Oral)](#om_m09_lichen_planus_etiology_clinical) - *Oral Medicine: Mucosal Lesions*
+35. [Lichen Planus: Diagnosis, Differential Diagnosis and Management; Erosive Lichen Planus](#om_m09_lichen_planus_diagnosis_management) - *Oral Medicine: Mucosal Lesions*
+36. [Graft-versus-Host Disease and Lichenoid Reaction](#om_m09_gvhd_lichenoid_reaction) - *Oral Medicine: Mucosal Lesions*
+37. [Oral Submucous Fibrosis: Definition, Etiopathogenesis, Clinical Features, Staging, Grading and Malignant Potential](#om_m09_oral_submucous_fibrosis_clinical) - *Oral Medicine: Mucosal Lesions*
+38. [Oral Submucous Fibrosis: Management (Habit, Medical, Surgical, Laser, Physiotherapy)](#om_m09_oral_submucous_fibrosis_management) - *Oral Medicine: Mucosal Lesions*
+39. [Dyskeratosis Congenita and Lupus Erythematosus (Discoid and Systemic)](#om_m09_dyskeratosis_congenita_lupus) - *Oral Medicine: Mucosal Lesions*
+40. [Cysts of the Orofacial Region: Definitions and General Diagnostic Features](#om_m10_definitions_general_features) - *Oral Medicine: Cysts and Tumors*
+41. [Theories of Cyst Enlargement and Classification of Cysts](#om_m10_enlargement_classification) - *Oral Medicine: Cysts and Tumors*
+42. [Primordial Cyst and Odontogenic Keratocyst](#om_m10_primordial_keratocyst) - *Oral Medicine: Cysts and Tumors*
+43. [Jaw Cyst-Basal Cell Nevus-Bifid Rib Syndrome (Gorlin-Goltz Syndrome)](#om_m10_gorlin_goltz_syndrome) - *Oral Medicine: Cysts and Tumors*
+44. [Dentigerous Cyst (Follicular or Pericoronal Cyst)](#om_m10_dentigerous_cyst) - *Oral Medicine: Cysts and Tumors*
+45. [Eruption Cyst, Palatal Cyst of Newborn and Dental Lamina Cyst](#om_m10_eruption_newborn_cysts) - *Oral Medicine: Cysts and Tumors*
+46. [Lateral Periodontal Cyst, Botryoid Odontogenic Cyst and Gingival Cyst of Adult](#om_m10_lateral_periodontal_gingival) - *Oral Medicine: Cysts and Tumors*
+47. [Calcifying Epithelial Odontogenic Cyst, Glandular Odontogenic Cyst and Adenomatoid Odontogenic Cyst](#om_m10_ceoc_glandular_adenomatoid) - *Oral Medicine: Cysts and Tumors*
+48. [Radicular Cyst (Apical Periodontal Cyst)](#om_m10_radicular_cyst) - *Oral Medicine: Cysts and Tumors*
+49. [Residual, Paradental and Buccal Bifurcation Cysts; Suppurating and Healing Cysts](#om_m10_residual_paradental_buccal) - *Oral Medicine: Cysts and Tumors*
+50. [Nasopalatine Duct Cyst, Median Palatine, Anterior Alveolar and Median Mandibular Cysts](#om_m10_nasopalatine_median_cysts) - *Oral Medicine: Cysts and Tumors*
+51. [Globulomaxillary Cyst and Nasolabial (Klestadt's) Cyst](#om_m10_globulomaxillary_nasolabial) - *Oral Medicine: Cysts and Tumors*
+52. [Simple (Traumatic) Bone Cyst and Aneurysmal Bone Cyst](#om_m10_simple_aneurysmal_bone_cyst) - *Oral Medicine: Cysts and Tumors*
+53. [Epidermoid Cyst and Dermoid Cyst](#om_m10_epidermoid_dermoid_cysts) - *Oral Medicine: Cysts and Tumors*
+54. [Lymphoepithelial, Thyroglossal and Other Soft Tissue Cysts of the Mouth and Neck](#om_m10_neck_soft_tissue_cysts) - *Oral Medicine: Cysts and Tumors*
+55. [Parasitic Cysts: Hydatid Cyst and Cysticercosis Cellulosae](#om_m10_parasitic_cysts) - *Oral Medicine: Cysts and Tumors*
+56. [Treatment of Cysts: Conservative Regression, Marsupialization and Enucleation](#om_m10_treatment_of_cysts) - *Oral Medicine: Cysts and Tumors*
+57. [Benign Tumors of the Jaws: Definitions, General Features and Classification of Odontogenic Tumors](#om_m11_general_classification) - *Oral Medicine: Cysts and Tumors*
+58. [Ameloblastoma](#om_m11_ameloblastoma) - *Oral Medicine: Cysts and Tumors*
+59. [Types of Ameloblastoma: Peripheral, Mural, Unicystic, Desmoplastic, Pituitary and Long Bone](#om_m11_types_of_ameloblastoma) - *Oral Medicine: Cysts and Tumors*
+60. [Calcifying Epithelial Odontogenic Tumor (Pindborg's Tumor)](#om_m11_ceot_pindborg) - *Oral Medicine: Cysts and Tumors*
+61. [Adenomatoid Odontogenic Tumor and Squamous Odontogenic Tumor](#om_m11_aot_squamous) - *Oral Medicine: Cysts and Tumors*
+62. [Ameloblastic Fibroma, Ameloblastic Fibro-odontoma and Ameloblastic Odontoma](#om_m11_ameloblastic_mixed_tumors) - *Oral Medicine: Cysts and Tumors*
+63. [Odontoma: Complex, Compound and Cystic Odontome](#om_m11_odontoma) - *Oral Medicine: Cysts and Tumors*
+64. [Enameloma (Enamel Pearl) and Dentinoma](#om_m11_enameloma_dentinoma) - *Oral Medicine: Cysts and Tumors*
+65. [Odontogenic Myxoma](#om_m11_odontogenic_myxoma) - *Oral Medicine: Cysts and Tumors*
+66. [Central and Peripheral Odontogenic Fibroma, Granular Cell Odontogenic Tumor](#om_m11_odontogenic_fibromas) - *Oral Medicine: Cysts and Tumors*
+67. [Keratocystic Odontogenic Tumor (Odontogenic Keratocyst)](#om_m11_keratocystic_odontogenic_tumor) - *Oral Medicine: Cysts and Tumors*
+68. [Periapical Cemental Dysplasia (Cementoma) and Florid Osseous Dysplasia](#om_m11_cemental_dysplasia) - *Oral Medicine: Cysts and Tumors*
+69. [Benign Cementoblastoma and Cemento-ossifying Fibroma](#om_m11_cementoblastoma_ossifying_fibroma) - *Oral Medicine: Cysts and Tumors*
+70. [Malignant Ameloblastoma, Odontogenic Sarcomas and Clear Cell Odontogenic Carcinoma](#om_m11_malignant_ameloblastoma_sarcomas) - *Oral Medicine: Cysts and Tumors*
+71. [Primary Intraosseous Carcinoma and Malignant Change in Odontogenic Cyst](#om_m11_primary_intraosseous_carcinoma) - *Oral Medicine: Cysts and Tumors*
+72. [Benign Tumors of the Orofacial Region: Characteristics and Classification](#om_m12_characteristics_classification) - *Oral Medicine: Cysts and Tumors*
+73. [Papilloma, Verruciform Xanthoma and Keratoacanthoma](#om_m12_papilloma_keratoacanthoma) - *Oral Medicine: Cysts and Tumors*
+74. [Benign Melanocytic Nevus (Pigmented Mole)](#om_m12_melanocytic_nevus) - *Oral Medicine: Cysts and Tumors*
+75. [Fibroma, Fibrous Hyperplasia (Epulis Fissuratum), Fibrous Epulis and Giant Cell Fibroma](#om_m12_fibroma_epulis) - *Oral Medicine: Cysts and Tumors*
+76. [Desmoplastic Fibroma, Fibrous Histiocytoma, Myofibroma, Focal Mucinosis, Myxofibroma and Myxoma](#om_m12_desmoplastic_other_fibrous) - *Oral Medicine: Cysts and Tumors*
+77. [Chondroma, Chondroblastoma, Chondromyxoid Fibroma and Osteochondroma](#om_m12_cartilage_tumors) - *Oral Medicine: Cysts and Tumors*
+78. [Lipoma](#om_m12_lipoma) - *Oral Medicine: Cysts and Tumors*
+79. [Osteoma and Gardner's Syndrome](#om_m12_osteoma_gardner) - *Oral Medicine: Cysts and Tumors*
+80. [Osteoid Osteoma and Osteoblastoma](#om_m12_osteoid_osteoma_osteoblastoma) - *Oral Medicine: Cysts and Tumors*
+81. [Torus Palatinus, Torus Mandibularis, Exostosis and Enostosis](#om_m12_tori_exostosis_enostosis) - *Oral Medicine: Cysts and Tumors*
+82. [Hemangioma: Types, Radiology and Management](#om_m12_hemangioma) - *Oral Medicine: Cysts and Tumors*
+83. [Sturge-Weber Syndrome and Hereditary Hemorrhagic Telangiectasia](#om_m12_sturge_weber_telangiectasia) - *Oral Medicine: Cysts and Tumors*
+84. [Lymphangioma and Arteriovenous Fistula](#om_m12_lymphangioma_av_fistula) - *Oral Medicine: Cysts and Tumors*
+85. [Glomus Tumor, Hemangiopericytoma, Nasopharyngeal Angiofibroma and Olfactory Neuroblastoma](#om_m12_glomus_angiofibroma_neuroblastoma) - *Oral Medicine: Cysts and Tumors*
+86. [Neurofibroma and Neurofibromatosis](#om_m12_neurofibroma_neurofibromatosis) - *Oral Medicine: Cysts and Tumors*
+87. [Schwannoma, Traumatic Neuroma, Palisaded Neuroma, Ganglioneuroma and Melanotic Neuroectodermal Tumor](#om_m12_schwannoma_neuroma_mnti) - *Oral Medicine: Cysts and Tumors*
+88. [Leiomyoma, Rhabdomyoma, Granular Cell Tumor and Teratoma](#om_m12_muscle_granular_teratoma) - *Oral Medicine: Cysts and Tumors*
+89. [Giant Cell Tumor, Central and Peripheral Giant Cell Granuloma](#om_m12_giant_cell_lesions) - *Oral Medicine: Cysts and Tumors*
+90. [Pyogenic Granuloma, Pregnancy Tumor, Parulis, Papillary Hyperplasia, Epulis Granulomatosa and Nodular Fasciitis](#om_m12_inflammatory_hyperplasias) - *Oral Medicine: Cysts and Tumors*
+91. [Malignant Tumors of the Orofacial Region: Characteristics, Classification and General Imaging](#om_m13_characteristics_classification) - *Oral Medicine: Cysts and Tumors*
+92. [Etiology and Risk Factors for Oral Cancer](#om_m13_etiology_risk_factors) - *Oral Medicine: Cysts and Tumors*
+93. [Oral Squamous Cell Carcinoma: Clinical Features by Site](#om_m13_oscc_clinical) - *Oral Medicine: Cysts and Tumors*
+94. [Oral Squamous Cell Carcinoma: Radiology, Differential Diagnosis and Management](#om_m13_oscc_radiology_management) - *Oral Medicine: Cysts and Tumors*
+95. [Diagnostic Aids in Early Detection of Oral Cancer](#om_m13_early_detection_aids) - *Oral Medicine: Cysts and Tumors*
+96. [Malignant Odontogenic and Central Carcinomas of the Jaws](#om_m13_odontogenic_central_carcinomas) - *Oral Medicine: Cysts and Tumors*
+97. [Metastatic Carcinoma of the Jaws](#om_m13_metastatic_carcinoma) - *Oral Medicine: Cysts and Tumors*
+98. [Basal Cell Carcinoma (Rodent Ulcer)](#om_m13_basal_cell_carcinoma) - *Oral Medicine: Cysts and Tumors*
+99. [Malignant Melanoma](#om_m13_malignant_melanoma) - *Oral Medicine: Cysts and Tumors*
+100. [Verrucous Carcinoma and Spindle Cell Carcinoma](#om_m13_verrucous_spindle_carcinoma) - *Oral Medicine: Cysts and Tumors*
+101. [Adenoid Squamous, Transitional Cell, Nasopharyngeal and Multicentric Carcinoma](#om_m13_adenoid_transitional_nasopharyngeal) - *Oral Medicine: Cysts and Tumors*
+102. [Fibrosarcoma, Malignant Fibrous Histiocytoma, Synovial Sarcoma and Liposarcoma](#om_m13_fibrosarcoma_soft_tissue) - *Oral Medicine: Cysts and Tumors*
+103. [Chondrosarcoma and Mesenchymal Chondrosarcoma](#om_m13_chondrosarcoma) - *Oral Medicine: Cysts and Tumors*
+104. [Osteosarcoma (Osteogenic Sarcoma)](#om_m13_osteosarcoma) - *Oral Medicine: Cysts and Tumors*
+105. [Ewing's Sarcoma](#om_m13_ewings_sarcoma) - *Oral Medicine: Cysts and Tumors*
+106. [Vascular and Neural Malignancies](#om_m13_vascular_neural_malignancies) - *Oral Medicine: Cysts and Tumors*
+107. [Leiomyosarcoma, Rhabdomyosarcoma and Alveolar Soft Part Sarcoma](#om_m13_muscle_alveolar_sarcomas) - *Oral Medicine: Cysts and Tumors*
+108. [Hodgkin's Lymphoma](#om_m13_hodgkins_lymphoma) - *Oral Medicine: Cysts and Tumors*
+109. [Non-Hodgkin's Lymphoma, Primary Lymphoma of Bone and Mycosis Fungoides](#om_m13_non_hodgkins_mycosis) - *Oral Medicine: Cysts and Tumors*
+110. [Burkitt's Lymphoma (African Jaw Lymphoma)](#om_m13_burkitts_lymphoma) - *Oral Medicine: Cysts and Tumors*
+111. [Leukemia: Classification, Etiology and Acute Leukemia](#om_m13_leukemia_acute) - *Oral Medicine: Cysts and Tumors*
+112. [Chronic Leukemia, Radiographic Features and Dental Care in Leukemia](#om_m13_chronic_leukemia_dental) - *Oral Medicine: Cysts and Tumors*
+113. [Multiple Myeloma, Solitary Myeloma and Plasmacytoma](#om_m13_multiple_myeloma_plasmacytoma) - *Oral Medicine: Cysts and Tumors*
+114. [Radiotherapy of Oral Cancer I: Beams, Teletherapy, Brachytherapy and Isotopes](#om_m13_radiotherapy_equipment) - *Oral Medicine: Cysts and Tumors*
+115. [Radiotherapy of Oral Cancer II: Planning, Dose Strategy and Complications](#om_m13_radiotherapy_planning) - *Oral Medicine: Cysts and Tumors*
+116. [Surgery, Reconstruction and Newer Therapies for Oral Cancer](#om_m13_surgery_new_therapies) - *Oral Medicine: Cysts and Tumors*
+117. [Oral Ulcers: Definitions and Classification of Vesicular, Bullous and Erosive Lesions](#om_m14_ulcer_definitions_classification) - *Oral Medicine: Mucosal Lesions*
+118. [Ulcers Associated with Trauma: Traumatic Ulcer, Anesthetic Necrosis and Oral Trauma from Sexual Practice](#om_m14_traumatic_ulcers) - *Oral Medicine: Mucosal Lesions*
+119. [Aphthous Stomatitis: Definition, Etiology, Classification and Clinical Features](#om_m14_aphthous_stomatitis_clinical) - *Oral Medicine: Mucosal Lesions*
+120. [Aphthous Stomatitis: Diagnosis, Differential Diagnosis and Management; Behcet's Disease](#om_m14_aphthous_management_behcet) - *Oral Medicine: Mucosal Lesions*
+121. [Ulcers Associated with Allergic Reactions: Drug Allergy, Contact Allergy and Angioedema](#om_m14_allergic_ulcers_angioedema) - *Oral Medicine: Mucosal Lesions*
+122. [Erythema Multiforme: Etiology, Types, Clinical Features, Differential Diagnosis and Management](#om_m14_erythema_multiforme) - *Oral Medicine: Mucosal Lesions*
+123. [Stevens-Johnson Syndrome (SJS) and Toxic Epidermal Necrolysis (TEN, Lyell's Disease)](#om_m14_sjs_ten) - *Oral Medicine: Mucosal Lesions*
+124. [Pemphigus Vulgaris: Epidemiology, Pathogenesis, Clinical Features, Histopathology and Diagnosis](#om_m14_pemphigus_vulgaris) - *Oral Medicine: Mucosal Lesions*
+125. [Variants of Pemphigus (Vegetans, Erythematosus, Foliaceous, Paraneoplastic, IgA, Drug-induced) and Familial Benign Chronic Pemphigus](#om_m14_pemphigus_variants) - *Oral Medicine: Mucosal Lesions*
+126. [Pemphigus: Differential Diagnosis and Management](#om_m14_pemphigus_dd_management) - *Oral Medicine: Mucosal Lesions*
+127. [Bullous Pemphigoid and Benign Mucous Membrane (Cicatricial) Pemphigoid](#om_m14_pemphigoid) - *Oral Medicine: Mucosal Lesions*
+128. [Dermatitis Herpetiformis (Duhring-Brocq Disease) and Linear IgA Disease](#om_m14_dermatitis_herpetiformis_liga) - *Oral Medicine: Mucosal Lesions*
+129. [Epidermolysis Bullosa and Angina Bullosa Hemorrhagica](#om_m14_epidermolysis_bullosa_abh) - *Oral Medicine: Mucosal Lesions*
+130. [Orofacial Pain: Definitions, Types and Nature of Pain](#om_m15_definitions_types) - *Oral Medicine: Pain and Infections*
+131. [Neurophysiology of Pain: Nerve Structure, Sensory Receptors and Pain Conduction](#om_m15_neurophysiology) - *Oral Medicine: Pain and Infections*
+132. [Theories of Pain and Measurement of Pain Intensity](#om_m15_theories_measurement) - *Oral Medicine: Pain and Infections*
+133. [Classification of Orofacial Pain; Acute and Chronic Pain](#om_m15_classification_acute_chronic) - *Oral Medicine: Pain and Infections*
+134. [Superficial Pain, Deep Pain and Pains of Dental Origin](#om_m15_superficial_deep_dental) - *Oral Medicine: Pain and Infections*
+135. [Musculoskeletal Pain and Temporomandibular Joint Pain](#om_m15_musculoskeletal_tmj) - *Oral Medicine: Pain and Infections*
+136. [Vascular Pain: Migraine and Cluster Headache](#om_m15_vascular_migraine_cluster) - *Oral Medicine: Pain and Infections*
+137. [Temporal Arteritis, Tension Headache, Chronic Paroxysmal Hemicrania and Carotidynia](#om_m15_arteritis_tension_cph) - *Oral Medicine: Pain and Infections*
+138. [Atypical Facial Pain and Psychogenic Pain](#om_m15_atypical_psychogenic) - *Oral Medicine: Pain and Infections*
+139. [Trigeminal Neuralgia (Tic Douloureux)](#om_m15_trigeminal_neuralgia) - *Oral Medicine: Pain and Infections*
+140. [Glossopharyngeal, Geniculate and Occipital Neuralgia](#om_m15_glossopharyngeal_geniculate) - *Oral Medicine: Pain and Infections*
+141. [Eagle's Syndrome and Other Causes of Symptomatic Neuralgia](#om_m15_eagle_symptomatic) - *Oral Medicine: Pain and Infections*
+142. [Burning Mouth Syndrome](#om_m15_burning_mouth) - *Oral Medicine: Pain and Infections*
+143. [Therapeutic Modalities of Orofacial Pain Control](#om_m15_therapeutic_modalities) - *Oral Medicine: Pain and Infections*
+144. [Infection: Host Defense Mechanism, Microbial Factors and Oral Microflora](#om_m16_host_defense) - *Oral Medicine: Pain and Infections*
+145. [Anatomic Considerations and Spread of Odontogenic Infection](#om_m16_spread_anatomy) - *Oral Medicine: Pain and Infections*
+146. [Diagnosis, Pathophysiology and Principles of Management of Odontogenic Infection](#om_m16_diagnosis_principles) - *Oral Medicine: Pain and Infections*
+147. [Sequelae of Pulpitis and Imaging of Jaw Infection](#om_m16_sequelae_imaging) - *Oral Medicine: Pain and Infections*
+148. [Acute and Chronic Apical Periodontitis; Phoenix Abscess](#om_m16_apical_periodontitis) - *Oral Medicine: Pain and Infections*
+149. [Periapical (Dentoalveolar) Abscess: Acute and Chronic](#om_m16_periapical_abscess) - *Oral Medicine: Pain and Infections*
+150. [Periapical Granuloma](#om_m16_granuloma) - *Oral Medicine: Pain and Infections*
+151. [Periapical Scar and Periapical (Radicular) Cyst as Sequelae of Pulp Death](#om_m16_scar_periapical_cyst) - *Oral Medicine: Pain and Infections*
+152. [Pericoronal Abscess (Pericoronitis) and Folliculitis](#om_m16_pericoronitis) - *Oral Medicine: Pain and Infections*
+153. [Superficial Abscess and Cellulitis (Phlegmon)](#om_m16_cellulitis) - *Oral Medicine: Pain and Infections*
+154. [Ludwig's Angina](#om_m16_ludwigs_angina) - *Oral Medicine: Pain and Infections*
+155. [Impetigo and Erysipelas](#om_m16_impetigo_erysipelas) - *Oral Medicine: Pain and Infections*
+156. [Pyostomatitis Vegetans](#om_m16_pyostomatitis) - *Oral Medicine: Pain and Infections*
+157. [Chronic Hyperplastic Pulpitis (Pulp Polyp) and Necrosis of Pulp](#om_m16_pulp_polyp_necrosis) - *Oral Medicine: Pain and Infections*
+158. [Pulp Calcifications (Denticles and Diffuse Calcification)](#om_m16_pulp_calcifications) - *Oral Medicine: Pain and Infections*
+159. [Osteomyelitis: Definition, Etiology, Pathogenesis, Microbiology and Classification](#om_m16_osteomyelitis_pathogenesis) - *Oral Medicine: Pain and Infections*
+160. [Osteomyelitis: Clinical Features, Radiographic Features and Differential Diagnosis](#om_m16_osteomyelitis_clinical) - *Oral Medicine: Pain and Infections*
+161. [Management of Osteomyelitis and Hyperbaric Oxygen Therapy](#om_m16_osteomyelitis_management) - *Oral Medicine: Pain and Infections*
+162. [Condensing Osteitis, Diffuse Sclerosing Osteomyelitis and Osteosclerosis](#om_m16_sclerosing_osteomyelitis) - *Oral Medicine: Pain and Infections*
+163. [Garre's Osteomyelitis (Proliferative Periostitis) and Infantile Osteomyelitis](#om_m16_garre_infantile) - *Oral Medicine: Pain and Infections*
+164. [Specific and Radiation Osteomyelitis, Chronic Tendoperiostitis and SAPHO Syndrome](#om_m16_specific_osteomyelitis) - *Oral Medicine: Pain and Infections*
+165. [Fascial Space Infections I: Classification; Canine, Buccal, Parotid and Infratemporal Spaces](#om_m16_spaces_maxillary) - *Oral Medicine: Pain and Infections*
+166. [Fascial Space Infections II: Body of Mandible, Submental, Submandibular and Sublingual Spaces](#om_m16_spaces_mandibular) - *Oral Medicine: Pain and Infections*
+167. [Fascial Space Infections III: Submasseteric, Temporal, Pterygomandibular and Pharyngeal Spaces](#om_m16_spaces_masticator_pharyngeal) - *Oral Medicine: Pain and Infections*
+168. [Management of Fascial Space Infection: Incision and Drainage](#om_m16_space_management) - *Oral Medicine: Pain and Infections*
+169. [Bacterial Meningitis, Brain Abscess, Cavernous Sinus Thrombosis and Infection of Orbit](#om_m16_intracranial_orbit) - *Oral Medicine: Pain and Infections*
+170. [Mediastinitis, Septicemia, Septic Shock and Necrotizing Fasciitis](#om_m16_mediastinitis_septicemia_nf) - *Oral Medicine: Pain and Infections*
+171. [Focal Infection and Oral Foci of Infection](#om_m16_focal_infection) - *Oral Medicine: Pain and Infections*
+172. [Pits, Fistulae and Draining Sinuses of the Oral Cavity](#om_m16_pits_fistulae) - *Oral Medicine: Pain and Infections*
+173. [Oral Pigmentation: Pigments, Melanin, Terminology and Classification](#om_m17_definitions_classification) - *Oral Medicine: Mucosal Lesions*
+174. [Blue and Purple Vascular Lesions: Hemangioma, Varix, Thrombus and Telangiectasia](#om_m17_vascular_lesions) - *Oral Medicine: Mucosal Lesions*
+175. [Kaposi's Sarcoma: Types, Oral Manifestations and Management](#om_m17_kaposi_sarcoma) - *Oral Medicine: Mucosal Lesions*
+176. [Blue Nevus and Pigmented Nevus](#om_m17_nevi) - *Oral Medicine: Mucosal Lesions*
+177. [Melanotic Macule, Melanoacanthoma and Melanoplakia](#om_m17_macule_melanoacanthoma) - *Oral Medicine: Mucosal Lesions*
+178. [Smoker's Melanosis](#om_m17_smokers_melanosis) - *Oral Medicine: Mucosal Lesions*
+179. [Melanoma of the Oral Mucosa](#om_m17_melanoma) - *Oral Medicine: Mucosal Lesions*
+180. [Drug-induced, Physiologic, Postinflammatory and HIV Pigmentation](#om_m17_drug_physiologic) - *Oral Medicine: Mucosal Lesions*
+181. [Addison's Disease: Oral Pigmentation of Adrenal Insufficiency](#om_m17_addisons_disease) - *Oral Medicine: Mucosal Lesions*
+182. [Peutz-Jegher's Syndrome](#om_m17_peutz_jegher) - *Oral Medicine: Mucosal Lesions*
+183. [Neurofibromatosis, Albright's Syndrome and Hormonal Pigmentation](#om_m17_neurofibromatosis_albright) - *Oral Medicine: Mucosal Lesions*
+184. [Brown Heme Associated Lesions: Petechiae, Ecchymosis and Hematoma](#om_m17_ecchymosis_hematoma) - *Oral Medicine: Mucosal Lesions*
+185. [Hemochromatosis, Carotenemia, Jaundice and Cyanosis](#om_m17_hemochromatosis) - *Oral Medicine: Mucosal Lesions*
+186. [Exogenous Pigmentation: Graphite and Amalgam Tattoo](#om_m17_amalgam_tattoo) - *Oral Medicine: Mucosal Lesions*
+187. [Bismuthism and Plumbism](#om_m17_bismuth_lead) - *Oral Medicine: Mucosal Lesions*
+188. [Mercurialism: Pink Disease or Acrodynia](#om_m17_mercurialism) - *Oral Medicine: Mucosal Lesions*
+189. [Argyria, Arsenism, Gold, Copper, Chromium and Zinc Pigmentation](#om_m17_silver_arsenic_gold) - *Oral Medicine: Mucosal Lesions*
+190. [Hypopigmentation and Clinical Evaluation of a Pigmented Lesion](#om_m17_hypopigmentation_evaluation) - *Oral Medicine: Mucosal Lesions*
+191. [Dental Caries: Definition, Etiology and Pathogenesis](#om_m18_definition_pathogenesis) - *Oral Medicine: Teeth and Periodontium*
+192. [Theories of Cariogenesis](#om_m18_theories) - *Oral Medicine: Teeth and Periodontium*
+193. [Secondary Factors in Dental Caries and Classification](#om_m18_classification) - *Oral Medicine: Teeth and Periodontium*
+194. [Clinical Diagnosis of Caries: Visual, Tactile, Tooth Separation, FOTI and DIFOTI](#om_m18_clinical_diagnosis) - *Oral Medicine: Teeth and Periodontium*
+195. [Other Diagnostic Aids for Caries: Electrical, Fluorescence, Dyes, Ultrasound and Newer Methods](#om_m18_other_aids) - *Oral Medicine: Teeth and Periodontium*
+196. [Radiographic Diagnosis of Caries: Projections, Xeroradiography and Limitations](#om_m18_radiographic_methods) - *Oral Medicine: Teeth and Periodontium*
+197. [Interproximal Caries: Clinical and Radiographic Stages](#om_m18_interproximal) - *Oral Medicine: Teeth and Periodontium*
+198. [Pit and Fissure Caries and Buccal, Lingual and Cervical Caries](#om_m18_occlusal_cervical) - *Oral Medicine: Teeth and Periodontium*
+199. [Root Caries, Recurrent Caries and the Radiopaque Zone Beneath Amalgam](#om_m18_root_recurrent) - *Oral Medicine: Teeth and Periodontium*
+200. [Nursing Bottle Caries, Radiation Caries and Rampant Caries](#om_m18_nursing_radiation_rampant) - *Oral Medicine: Teeth and Periodontium*
+201. [Arrested, Pre-eruptive, Linear Enamel, Acute and Chronic Caries](#om_m18_arrested_other) - *Oral Medicine: Teeth and Periodontium*
+202. [Radiographic Differential Diagnosis of Caries and Cervical Burnout](#om_m18_radiographic_dd_burnout) - *Oral Medicine: Teeth and Periodontium*
+203. [Control of Dental Caries: Nutritional, Mechanical and Chemical Measures](#om_m18_control) - *Oral Medicine: Teeth and Periodontium*
+204. [Development, Surface Anatomy and Papillae of the Tongue](#om_m19_development_anatomy) - *Oral Medicine: Tongue, Lip and TMJ*
+205. [Muscles, Blood Supply, Nerves and Lymphatics of the Tongue](#om_m19_muscles_supply) - *Oral Medicine: Tongue, Lip and TMJ*
+206. [Functions and Specialized Examination of the Tongue](#om_m19_functions_examination) - *Oral Medicine: Tongue, Lip and TMJ*
+207. [Classification of Tongue Disorders](#om_m19_classification) - *Oral Medicine: Tongue, Lip and TMJ*
+208. [Aglossia, Microglossia and Macroglossia](#om_m19_macroglossia) - *Oral Medicine: Tongue, Lip and TMJ*
+209. [Ankyloglossia, Cleft Tongue and Ankyloglossum Superius Syndrome](#om_m19_ankyloglossia_cleft) - *Oral Medicine: Tongue, Lip and TMJ*
+210. [Lingual Thyroid Nodule and Thyroglossal Duct Cyst](#om_m19_lingual_thyroid) - *Oral Medicine: Tongue, Lip and TMJ*
+211. [Lingual Varices, Tongue Movement Variations, Thrusting, Lymphoid Aggregate and Lingual Cyst](#om_m19_minor_developmental) - *Oral Medicine: Tongue, Lip and TMJ*
+212. [Fissured Tongue](#om_m19_fissured_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
+213. [Median Rhomboid Glossitis](#om_m19_median_rhomboid) - *Oral Medicine: Tongue, Lip and TMJ*
+214. [Benign Migratory Glossitis (Geographic Tongue)](#om_m19_geographic_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
+215. [Hairy Tongue](#om_m19_hairy_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
+216. [Crenated Tongue, Foliate Papillitis and Leukokeratosis Nicotina Glossi](#om_m19_crenated_foliate) - *Oral Medicine: Tongue, Lip and TMJ*
+217. [Depapillation of the Tongue: Local Causes](#om_m19_depapillation_local) - *Oral Medicine: Tongue, Lip and TMJ*
+218. [Depapillation of the Tongue: Systemic Causes](#om_m19_depapillation_systemic) - *Oral Medicine: Tongue, Lip and TMJ*
+219. [Glossodynia](#om_m19_glossodynia) - *Oral Medicine: Tongue, Lip and TMJ*
+220. [Dyskinesia of the Tongue](#om_m19_dyskinesia) - *Oral Medicine: Tongue, Lip and TMJ*
+221. [Paralysis of the Tongue, Oropharyngeal Dysphagia and Taste Disorders](#om_m19_paralysis_taste) - *Oral Medicine: Tongue, Lip and TMJ*
+222. [Leukoplakia of the Tongue (Chronic Superficial Glossitis)](#om_m19_leukoplakia_tongue) - *Oral Medicine: Tongue, Lip and TMJ*
+223. [Squamous Cell Carcinoma and Pigmentation of the Tongue](#om_m19_carcinoma_pigmentation) - *Oral Medicine: Tongue, Lip and TMJ*
+224. [Development and Anatomy of the Lip; Classification of Lip Disorders](#om_m20_lip_anatomy) - *Oral Medicine: Tongue, Lip and TMJ*
+225. [Congenital Lip Pits, Commissural Pits and Double Lip](#om_m20_lip_pits_double_lip) - *Oral Medicine: Tongue, Lip and TMJ*
+226. [Cleft Lip and Cleft Palate: Development and Etiology](#om_m20_cleft_development) - *Oral Medicine: Tongue, Lip and TMJ*
+227. [Cleft Lip and Cleft Palate: Classification and Clinical Features](#om_m20_cleft_classification) - *Oral Medicine: Tongue, Lip and TMJ*
+228. [Cleft Lip and Cleft Palate: Radiographic Features and Management](#om_m20_cleft_management) - *Oral Medicine: Tongue, Lip and TMJ*
+229. [Glandular Cheilitis (Cheilitis Glandularis)](#om_m20_glandular_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
+230. [Granulomatous Cheilitis (Orofacial Granulomatosis)](#om_m20_granulomatous_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
+231. [Angular Cheilitis (Perleche)](#om_m20_angular_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
+232. [Contact, Eczematous and Drug-induced Cheilitis](#om_m20_contact_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
+233. [Actinic Cheilitis (Farmer's Lip, Sailor's Lip)](#om_m20_actinic_cheilitis) - *Oral Medicine: Tongue, Lip and TMJ*
+234. [Exfoliative Cheilitis and Plasma Cell Cheilitis](#om_m20_exfoliative_plasma) - *Oral Medicine: Tongue, Lip and TMJ*
+235. [Carcinoma of the Lip](#om_m20_carcinoma_lip) - *Oral Medicine: Tongue, Lip and TMJ*
+236. [Chapping of the Lips, Actinic Elastosis and Caliber Persistent Artery](#om_m20_chapping_artery) - *Oral Medicine: Tongue, Lip and TMJ*
+237. [Normal Periodontium: Gingiva, Periodontal Ligament and Alveolar Process](#om_m21_normal_periodontium) - *Oral Medicine: Teeth and Periodontium*
+238. [Epidemiology and Classification of Periodontal Diseases](#om_m21_classification) - *Oral Medicine: Teeth and Periodontium*
+239. [Hereditary Gingival Fibromatosis (Elephantiasis Gingivae)](#om_m21_fibromatosis) - *Oral Medicine: Teeth and Periodontium*
+240. [Gingivitis: Pathogenesis, Stages, Clinical Features and Management](#om_m21_gingivitis) - *Oral Medicine: Teeth and Periodontium*
+241. [Gingivitis with Local and Systemic Factors; Plasma Cell Gingivitis](#om_m21_systemic_gingivitis) - *Oral Medicine: Teeth and Periodontium*
+242. [Gingival Enlargement: Classification, Gingival Abscess and Chronic Inflammatory Enlargement](#om_m21_inflammatory_enlargement) - *Oral Medicine: Teeth and Periodontium*
+243. [Drug-influenced Gingival Enlargement: Dilantin, Cyclosporine and Nifedipine](#om_m21_drug_enlargement) - *Oral Medicine: Teeth and Periodontium*
+244. [Pregnancy-induced and Puberty-induced Gingival Enlargement](#om_m21_pregnancy_puberty) - *Oral Medicine: Teeth and Periodontium*
+245. [Necrotizing Ulcerative Gingivitis (Trench Mouth, Vincent's Infection)](#om_m21_nug) - *Oral Medicine: Teeth and Periodontium*
+246. [Non-plaque-induced Gingival Diseases: Bacterial, Viral, Fungal and Systemic](#om_m21_nonplaque) - *Oral Medicine: Teeth and Periodontium*
+247. [Gingival Recession, Traumatic Lesions and Foreign Body Reaction](#om_m21_recession_trauma) - *Oral Medicine: Teeth and Periodontium*
+248. [Carcinoma of the Gingiva](#om_m21_carcinoma_gingiva) - *Oral Medicine: Teeth and Periodontium*
+249. [Periodontitis: Etiology, Pathogenesis and Periodontal Pockets](#om_m21_pocket) - *Oral Medicine: Teeth and Periodontium*
+250. [Periodontal Abscess](#om_m21_periodontal_abscess) - *Oral Medicine: Teeth and Periodontium*
+251. [Chronic Periodontitis](#om_m21_chronic_periodontitis) - *Oral Medicine: Teeth and Periodontium*
+252. [Aggressive Periodontitis](#om_m21_aggressive_periodontitis) - *Oral Medicine: Teeth and Periodontium*
+253. [Prepubertal Periodontitis, Necrotizing Ulcerative Periodontitis and Papillon-Lefevre Syndrome](#om_m21_papillon_prepubertal) - *Oral Medicine: Teeth and Periodontium*
+254. [Tooth Mobility, Occlusal Trauma, Open Contacts and Local Irritants](#om_m21_mobility_occlusal) - *Oral Medicine: Teeth and Periodontium*
+255. [Radiographic Assessment of the Periodontium: Uses, Limitations and Healthy Features](#om_m21_radiographic_assessment) - *Oral Medicine: Teeth and Periodontium*
+256. [Radiographic Types of Periodontitis: Bone Loss, Osseous Defects, Furcation and Follow-up](#om_m21_bone_loss_patterns) - *Oral Medicine: Teeth and Periodontium*
+257. [Anatomy of the TMJ: Glenoid Fossa, Condyle and Articular Disc](#om_m22_joint_anatomy) - *Oral Medicine: Tongue, Lip and TMJ*
+258. [TMJ Ligaments, Synovial Fluid, Supply and Functional Movements](#om_m22_ligaments_movements) - *Oral Medicine: Tongue, Lip and TMJ*
+259. [Classification of TMJ Disorders and Diagnostic Studies](#om_m22_classification) - *Oral Medicine: Tongue, Lip and TMJ*
+260. [Diagnostic Criteria for Temporomandibular Disorders (DMR Table 30.5)](#om_m22_diagnostic_criteria) - *Oral Medicine: Tongue, Lip and TMJ*
+261. [Imaging of the TMJ and Its Normal Radiographic Appearance](#om_m22_imaging) - *Oral Medicine: Tongue, Lip and TMJ*
+262. [Hypoplasia and Agenesis of the Condyle](#om_m22_condylar_hypoplasia) - *Oral Medicine: Tongue, Lip and TMJ*
+263. [Hyperplasia of the Condyle](#om_m22_condylar_hyperplasia) - *Oral Medicine: Tongue, Lip and TMJ*
+264. [Bifid Condyle and Coronoid Hyperplasia](#om_m22_bifid_coronoid) - *Oral Medicine: Tongue, Lip and TMJ*
+265. [Juvenile Arthrosis (Boering's Arthrosis) and Remodeling of the TMJ](#om_m22_juvenile_arthrosis_remodeling) - *Oral Medicine: Tongue, Lip and TMJ*
+266. [Osteoarthritis of the TMJ](#om_m22_osteoarthritis) - *Oral Medicine: Tongue, Lip and TMJ*
+267. [Rheumatoid and Juvenile Rheumatoid Arthritis of the TMJ](#om_m22_rheumatoid_arthritis) - *Oral Medicine: Tongue, Lip and TMJ*
+268. [Psoriatic Arthritis and Ankylosing Spondylitis](#om_m22_psoriatic_ankylosing) - *Oral Medicine: Tongue, Lip and TMJ*
+269. [Infective (Septic) Arthritis of the TMJ](#om_m22_infective_arthritis) - *Oral Medicine: Tongue, Lip and TMJ*
+270. [Condylar Fracture](#om_m22_condylar_fracture) - *Oral Medicine: Tongue, Lip and TMJ*
+271. [Ankylosis of the TMJ](#om_m22_ankylosis) - *Oral Medicine: Tongue, Lip and TMJ*
+272. [Dislocation of the TMJ](#om_m22_dislocation) - *Oral Medicine: Tongue, Lip and TMJ*
+273. [Subluxation (Hypermobility) of the TMJ](#om_m22_subluxation) - *Oral Medicine: Tongue, Lip and TMJ*
+274. [Internal Derangement (Disc Displacement) and Adhesions](#om_m22_internal_derangement) - *Oral Medicine: Tongue, Lip and TMJ*
+275. [Gout and Steroid-induced Disorder of the TMJ](#om_m22_gout_steroid) - *Oral Medicine: Tongue, Lip and TMJ*
+276. [Benign and Malignant Tumors of the TMJ](#om_m22_tumors) - *Oral Medicine: Tongue, Lip and TMJ*
+277. [Synovial Chondromatosis](#om_m22_synovial_chondromatosis) - *Oral Medicine: Tongue, Lip and TMJ*
+278. [Articular Loose Bodies, Chondrocalcinosis (Pseudogout) and Joint Effusion](#om_m22_loose_bodies_effusion) - *Oral Medicine: Tongue, Lip and TMJ*
+279. [Myofascial Pain Dysfunction Syndrome: Etiology, Pathogenesis, Features and Laskin's Criteria](#om_m22_mpds_features) - *Oral Medicine: Tongue, Lip and TMJ*
+280. [Management of Myofascial Pain Dysfunction Syndrome](#om_m22_mpds_management) - *Oral Medicine: Tongue, Lip and TMJ*
+281. [TMJ Disorders: Drug Doses, Physiotherapy, Splints and Arthrocentesis (DMR)](#om_m22_drugs_splints_arthrocentesis) - *Oral Medicine: Tongue, Lip and TMJ*
+282. [TMJ Pain and Trismus](#om_m22_pain_trismus) - *Oral Medicine: Tongue, Lip and TMJ*
+283. [Development and Anatomy of the Major Salivary Glands](#om_m23_gland_anatomy) - *Oral Medicine: Salivary Glands and Sinus*
+284. [Minor Salivary Glands](#om_m23_minor_glands) - *Oral Medicine: Salivary Glands and Sinus*
+285. [Saliva: Composition, Collection and Functions](#om_m23_saliva) - *Oral Medicine: Salivary Glands and Sinus*
+286. [Examination of the Salivary Glands and Differential Diagnosis of Enlargement](#om_m23_examination_enlargement) - *Oral Medicine: Salivary Glands and Sinus*
+287. [Classification of Salivary Gland Disorders and Choice of Diagnostic Test](#om_m23_classification_tests) - *Oral Medicine: Salivary Glands and Sinus*
+288. [Plain Films and Sialography](#om_m23_plain_film_sialography) - *Oral Medicine: Salivary Glands and Sinus*
+289. [Pathological Sialographic Appearances and Interventional Sialography](#om_m23_sialographic_signs) - *Oral Medicine: Salivary Glands and Sinus*
+290. [Ultrasonography, Scintigraphy and Flow-rate Studies](#om_m23_ultrasound_scintigraphy) - *Oral Medicine: Salivary Glands and Sinus*
+291. [CT and MRI of the Salivary Glands](#om_m23_ct_mri) - *Oral Medicine: Salivary Glands and Sinus*
+292. [Developmental Disorders of the Salivary Glands](#om_m23_developmental) - *Oral Medicine: Salivary Glands and Sinus*
+293. [Developmental Salivary Gland Defect (Stafne's Cyst, Static Bone Cavity)](#om_m23_stafne) - *Oral Medicine: Salivary Glands and Sinus*
+294. [Sialorrhea (Ptyalism)](#om_m23_sialorrhea) - *Oral Medicine: Salivary Glands and Sinus*
+295. [Xerostomia: Etiology and Clinical Features](#om_m23_xerostomia_features) - *Oral Medicine: Salivary Glands and Sinus*
+296. [Xerostomia: Management](#om_m23_xerostomia_management) - *Oral Medicine: Salivary Glands and Sinus*
+297. [Sialolithiasis: Composition, Causes and Clinical Features](#om_m23_sialolithiasis_features) - *Oral Medicine: Salivary Glands and Sinus*
+298. [Sialolithiasis: Radiology, Differential Diagnosis and Management](#om_m23_sialolithiasis_radiology) - *Oral Medicine: Salivary Glands and Sinus*
+299. [Mucus Plug, Stricture, Sialodochitis and Parotid Fistula](#om_m23_other_obstruction) - *Oral Medicine: Salivary Glands and Sinus*
+300. [Mucocele, Salivary Duct Cyst and Imaging of Salivary Cysts](#om_m23_mucocele_duct_cyst) - *Oral Medicine: Salivary Glands and Sinus*
+301. [Ranula](#om_m23_ranula) - *Oral Medicine: Salivary Glands and Sinus*
+302. [Sialosis, Allergic Sialadenitis and Nutritional Enlargement](#om_m23_sialosis_allergic) - *Oral Medicine: Salivary Glands and Sinus*
+303. [Viral Infection: Mumps and Cytomegalovirus Inclusion Disease](#om_m23_mumps_cmv) - *Oral Medicine: Salivary Glands and Sinus*
+304. [Acute Bacterial Sialadenitis](#om_m23_acute_bacterial) - *Oral Medicine: Salivary Glands and Sinus*
+305. [Chronic Bacterial and Chronic Sclerosing Sialadenitis](#om_m23_chronic_sialadenitis) - *Oral Medicine: Salivary Glands and Sinus*
+306. [Sjogren's Syndrome: Types, Pathogenesis and Clinical Features](#om_m23_sjogren_features) - *Oral Medicine: Salivary Glands and Sinus*
+307. [Sjogren's Syndrome: Radiology, Investigations and Management](#om_m23_sjogren_diagnosis) - *Oral Medicine: Salivary Glands and Sinus*
+308. [Mikulicz's Disease, Uveoparotid Fever and Recurrent Nonspecific Parotitis](#om_m23_mikulicz_uveoparotid) - *Oral Medicine: Salivary Glands and Sinus*
+309. [Classification, Firmness and Staging of Salivary Gland Tumors](#om_m23_tumor_classification) - *Oral Medicine: Salivary Glands and Sinus*
+310. [Pleomorphic Adenoma (Benign Mixed Tumor)](#om_m23_pleomorphic_adenoma) - *Oral Medicine: Salivary Glands and Sinus*
+311. [Warthin's Tumor and Oncocytoma](#om_m23_warthin_oncocytoma) - *Oral Medicine: Salivary Glands and Sinus*
+312. [Basal Cell and Canalicular Adenoma, Myoepithelioma and Ductal Papilloma](#om_m23_other_benign) - *Oral Medicine: Salivary Glands and Sinus*
+313. [Hemangioma and Other Connective Tissue Tumors of the Salivary Glands](#om_m23_hemangioma) - *Oral Medicine: Salivary Glands and Sinus*
+314. [Mucoepidermoid Carcinoma: Peripheral and Central](#om_m23_mucoepidermoid) - *Oral Medicine: Salivary Glands and Sinus*
+315. [Acinic Cell Tumor, Adenoid Cystic Carcinoma and Adenocarcinoma](#om_m23_acinic_adenoid_adenocarcinoma) - *Oral Medicine: Salivary Glands and Sinus*
+316. [Malignant Pleomorphic Adenoma, Other Carcinomas and Metastatic Tumors](#om_m23_malignant_mixed_metastatic) - *Oral Medicine: Salivary Glands and Sinus*
+317. [Necrotizing Sialometaplasia and Minor Salivary Gland Tumors](#om_m23_necrotizing_sialometaplasia) - *Oral Medicine: Salivary Glands and Sinus*
+318. [Development of the Maxillary Sinus and Other Paranasal Sinuses](#om_m24_development) - *Oral Medicine: Salivary Glands and Sinus*
+319. [Anatomy and Functions of the Maxillary Sinus](#om_m24_anatomy_functions) - *Oral Medicine: Salivary Glands and Sinus*
+320. [Clinical Examination, Transillumination, Antral Puncture and Antroscopy](#om_m24_examination) - *Oral Medicine: Salivary Glands and Sinus*
+321. [Imaging of the Maxillary Sinus](#om_m24_imaging) - *Oral Medicine: Salivary Glands and Sinus*
+322. [Classification, General Clinical Features and Developmental Disorders of the Sinus](#om_m24_classification) - *Oral Medicine: Salivary Glands and Sinus*
+323. [Mucositis, Dental Inflammation of the Sinus Lining and Periostitis](#om_m24_mucositis) - *Oral Medicine: Salivary Glands and Sinus*
+324. [Maxillary Sinusitis: Types, Etiology and Clinical Features](#om_m24_sinusitis_features) - *Oral Medicine: Salivary Glands and Sinus*
+325. [Maxillary Sinusitis: Radiology and Diagnosis, with Empyema](#om_m24_sinusitis_radiology) - *Oral Medicine: Salivary Glands and Sinus*
+326. [Maxillary Sinusitis: Management](#om_m24_sinusitis_management) - *Oral Medicine: Salivary Glands and Sinus*
+327. [Antral Pseudocyst (Benign Mucosal Cyst, Retention Pseudocyst)](#om_m24_pseudocyst) - *Oral Medicine: Salivary Glands and Sinus*
+328. [Sinus Mucocele (Pyocele, Mucopyocele)](#om_m24_mucocele) - *Oral Medicine: Salivary Glands and Sinus*
+329. [Postoperative Maxillary Cyst (Surgical Ciliated Cyst of the Maxilla)](#om_m24_postoperative_cyst) - *Oral Medicine: Salivary Glands and Sinus*
+330. [Odontogenic Cysts and Tumors that Encroach on the Sinus](#om_m24_odontogenic_invasion) - *Oral Medicine: Salivary Glands and Sinus*
+331. [Antral Polyp](#om_m24_polyp) - *Oral Medicine: Salivary Glands and Sinus*
+332. [Antral Papilloma and Osteoma](#om_m24_papilloma_osteoma) - *Oral Medicine: Salivary Glands and Sinus*
+333. [Squamous Cell Carcinoma of the Maxillary Sinus: Etiology and Clinical Features](#om_m24_carcinoma_features) - *Oral Medicine: Salivary Glands and Sinus*
+334. [Carcinoma of the Maxillary Sinus: Radiology, Management, Local Invasion and Metastasis](#om_m24_carcinoma_radiology) - *Oral Medicine: Salivary Glands and Sinus*
+335. [Fungal Pseudotumor and Craniofacial Fibrous Dysplasia](#om_m24_pseudotumor_fibrous) - *Oral Medicine: Salivary Glands and Sinus*
+336. [Root in the Antrum and Foreign Bodies](#om_m24_root_foreign_body) - *Oral Medicine: Salivary Glands and Sinus*
+337. [Sinus Contusion and Blow-out Fracture](#om_m24_contusion_blowout) - *Oral Medicine: Salivary Glands and Sinus*
+338. [Isolated, Zygomatic Complex and Tuberosity Fractures of the Sinus](#om_m24_other_fractures) - *Oral Medicine: Salivary Glands and Sinus*
+339. [Oroantral Fistula: Definition, Causes and Clinical Features](#om_m24_oaf_features) - *Oral Medicine: Salivary Glands and Sinus*
+340. [Oroantral Fistula: Diagnosis and Management](#om_m24_oaf_management) - *Oral Medicine: Salivary Glands and Sinus*
+341. [Antroliths](#om_m24_antrolith) - *Oral Medicine: Salivary Glands and Sinus*
+342. [Traumatic Injuries of the Oral Soft Tissues](#om_m25_soft_tissue) - *Oral Medicine: Trauma and Calcifications*
+343. [Cervicofacial Emphysema and Pneumoparotid](#om_m25_emphysema) - *Oral Medicine: Trauma and Calcifications*
+344. [Injuries to Teeth: Causes, Factors and Classification](#om_m25_tooth_classification) - *Oral Medicine: Trauma and Calcifications*
+345. [Radiographic Investigation of Injured Teeth](#om_m25_tooth_radiography) - *Oral Medicine: Trauma and Calcifications*
+346. [Concussion of a Tooth](#om_m25_concussion) - *Oral Medicine: Trauma and Calcifications*
+347. [Luxation of Teeth](#om_m25_luxation) - *Oral Medicine: Trauma and Calcifications*
+348. [Avulsion, Replantation and Transplantation of Teeth](#om_m25_avulsion) - *Oral Medicine: Trauma and Calcifications*
+349. [Bruxism](#om_m25_bruxism) - *Oral Medicine: Trauma and Calcifications*
+350. [Dental Crown Fracture](#om_m25_crown_fracture) - *Oral Medicine: Trauma and Calcifications*
+351. [Dental Root Fracture](#om_m25_root_fracture) - *Oral Medicine: Trauma and Calcifications*
+352. [Crown-Root Fracture and Vertical Root Fracture](#om_m25_crown_root_vertical) - *Oral Medicine: Trauma and Calcifications*
+353. [Perforation of the Root and Tooth Ankylosis](#om_m25_perforation_ankylosis) - *Oral Medicine: Trauma and Calcifications*
+354. [Radiographic Signs of Jaw Fracture and Teeth in the Fracture Line](#om_m25_fracture_signs) - *Oral Medicine: Trauma and Calcifications*
+355. [Dentoalveolar Fractures](#om_m25_dentoalveolar) - *Oral Medicine: Trauma and Calcifications*
+356. [Mandibular Fractures: Classification](#om_m25_mandible_classification) - *Oral Medicine: Trauma and Calcifications*
+357. [Mandibular Fractures: Clinical Features](#om_m25_mandible_clinical) - *Oral Medicine: Trauma and Calcifications*
+358. [Mandibular Fractures: Radiology and Differential Diagnosis](#om_m25_mandible_radiology) - *Oral Medicine: Trauma and Calcifications*
+359. [Mandibular Fractures: Management](#om_m25_mandible_management) - *Oral Medicine: Trauma and Calcifications*
+360. [Fractures of the Mandibular Condyle](#om_m25_condyle) - *Oral Medicine: Trauma and Calcifications*
+361. [Fractures of the Coronoid, Ramus, Angle and Symphysis](#om_m25_other_mandible) - *Oral Medicine: Trauma and Calcifications*
+362. [Middle Third Fractures: Classification](#om_m25_midface_classification) - *Oral Medicine: Trauma and Calcifications*
+363. [Middle Third Fractures: Reading the Radiographs](#om_m25_midface_radiology) - *Oral Medicine: Trauma and Calcifications*
+364. [Le Fort I Fracture](#om_m25_lefort1) - *Oral Medicine: Trauma and Calcifications*
+365. [Le Fort II Fracture](#om_m25_lefort2) - *Oral Medicine: Trauma and Calcifications*
+366. [Le Fort III Fracture (Craniofacial Disjunction)](#om_m25_lefort3) - *Oral Medicine: Trauma and Calcifications*
+367. [Zygomaticomaxillary Complex Fracture](#om_m25_zmc) - *Oral Medicine: Trauma and Calcifications*
+368. [Nasoethmoidal Injuries, Orbital Blow-out and Associated Skull Injuries](#om_m25_nasoethmoidal) - *Oral Medicine: Trauma and Calcifications*
+369. [Healing of Fractures: Monitoring and Complications](#om_m25_fracture_healing) - *Oral Medicine: Trauma and Calcifications*
+370. [Dry Socket and Fibrous Healing of an Extraction Wound](#om_m25_dry_socket) - *Oral Medicine: Trauma and Calcifications*
+371. [Soft Tissue Calcification: Definition, Classification and General Features](#om_m26_classification) - *Oral Medicine: Trauma and Calcifications*
+372. [General Dystrophic Calcification of the Oral Region](#om_m26_general_dystrophic) - *Oral Medicine: Trauma and Calcifications*
+373. [Calcified Lymph Nodes](#om_m26_lymph_nodes) - *Oral Medicine: Trauma and Calcifications*
+374. [Tonsillolithiasis (Tonsillar Calculi)](#om_m26_tonsilloliths) - *Oral Medicine: Trauma and Calcifications*
+375. [Cysticercosis](#om_m26_cysticercosis) - *Oral Medicine: Trauma and Calcifications*
+376. [Arterial Calcification: Carotid Artery, Monckeberg's Calcinosis and Plaque](#om_m26_arterial) - *Oral Medicine: Trauma and Calcifications*
+377. [Sialoliths as Soft Tissue Calcifications](#om_m26_sialoliths) - *Oral Medicine: Trauma and Calcifications*
+378. [Phleboliths](#om_m26_phleboliths) - *Oral Medicine: Trauma and Calcifications*
+379. [Laryngeal Cartilage Calcification](#om_m26_laryngeal) - *Oral Medicine: Trauma and Calcifications*
+380. [Rhinoliths and Antroliths](#om_m26_rhinolith) - *Oral Medicine: Trauma and Calcifications*
+381. [Ossification of the Stylohyoid Ligament, Eagle's and Stylohyoid Syndromes](#om_m26_stylohyoid) - *Oral Medicine: Trauma and Calcifications*
+382. [Osteoma Cutis](#om_m26_osteoma_cutis) - *Oral Medicine: Trauma and Calcifications*
+383. [Localized (Traumatic) Myositis Ossificans](#om_m26_myositis_localized) - *Oral Medicine: Trauma and Calcifications*
+384. [Progressive (Generalized) Myositis Ossificans](#om_m26_myositis_progressive) - *Oral Medicine: Trauma and Calcifications*
+385. [Syphilis: Etiology, Classification, Diagnosis and Management](#om_m27_syphilis_overview) - *Oral Medicine: Systemic Diseases*
+386. [Primary and Secondary Syphilis](#om_m27_syphilis_primary_secondary) - *Oral Medicine: Systemic Diseases*
+387. [Tertiary Syphilis: Gumma, Neurosyphilis and Cardiovascular Syphilis](#om_m27_syphilis_tertiary) - *Oral Medicine: Systemic Diseases*
+388. [Radiographic Features of Syphilis](#om_m27_syphilis_radiographic) - *Oral Medicine: Systemic Diseases*
+389. [Congenital Syphilis](#om_m27_syphilis_congenital) - *Oral Medicine: Systemic Diseases*
+390. [Non-venereal Treponematoses: Endemic Syphilis, Pinta and Yaws](#om_m27_nonvenereal_treponematoses) - *Oral Medicine: Systemic Diseases*
+391. [Gonorrhea](#om_m27_gonorrhea) - *Oral Medicine: Systemic Diseases*
+392. [Streptococcal Tonsillitis and Pharyngitis](#om_m27_strep_tonsillitis) - *Oral Medicine: Systemic Diseases*
+393. [Leprosy (Hansen Disease): Pathogenesis, Types and Clinical Features](#om_m27_leprosy_types) - *Oral Medicine: Systemic Diseases*
+394. [Leprosy: Facial and Oral Manifestations, Lepromin Test and Management](#om_m27_leprosy_oral) - *Oral Medicine: Systemic Diseases*
+395. [Tuberculosis: Etiology, Types, Classification and Clinical Features](#om_m27_tb_general) - *Oral Medicine: Systemic Diseases*
+396. [Oral Tuberculosis: Lesions, Radiographs, Diagnosis and Management](#om_m27_tb_oral) - *Oral Medicine: Systemic Diseases*
+397. [Actinomycosis](#om_m27_actinomycosis) - *Oral Medicine: Systemic Diseases*
+398. [Noma (Cancrum Oris)](#om_m27_noma) - *Oral Medicine: Systemic Diseases*
+399. [Scarlet Fever](#om_m27_scarlet_fever) - *Oral Medicine: Systemic Diseases*
+400. [Diphtheria](#om_m27_diphtheria) - *Oral Medicine: Systemic Diseases*
+401. [Cat Scratch Disease](#om_m27_cat_scratch) - *Oral Medicine: Systemic Diseases*
+402. [Tularemia](#om_m27_tularemia) - *Oral Medicine: Systemic Diseases*
+403. [Tetanus (Lock Jaw)](#om_m27_tetanus) - *Oral Medicine: Systemic Diseases*
+404. [Rhinoscleroma](#om_m27_rhinoscleroma) - *Oral Medicine: Systemic Diseases*
+405. [Granuloma Inguinale (Donovanosis)](#om_m27_granuloma_inguinale) - *Oral Medicine: Systemic Diseases*
+406. [Lymphogranuloma Venereum](#om_m27_lymphogranuloma_venereum) - *Oral Medicine: Systemic Diseases*
+407. [Myiasis](#om_m27_myiasis) - *Oral Medicine: Systemic Diseases*
+408. [Viruses: Definition, Classification and the Herpes Group](#om_m28_classification) - *Oral Medicine: Systemic Diseases*
+409. [Herpes Simplex: Etiopathogenesis and Extraoral Forms](#om_m28_hsv_general) - *Oral Medicine: Systemic Diseases*
+410. [Primary Herpetic Gingivostomatitis](#om_m28_primary_herpetic) - *Oral Medicine: Systemic Diseases*
+411. [Recurrent Herpes: Labialis, Intraoral and in the Immunocompromised](#om_m28_recurrent_herpes) - *Oral Medicine: Systemic Diseases*
+412. [Herpes Simplex: Differential Diagnosis, Laboratory Diagnosis and Management](#om_m28_hsv_diagnosis) - *Oral Medicine: Systemic Diseases*
+413. [Chickenpox (Primary Varicella Zoster Infection)](#om_m28_chickenpox) - *Oral Medicine: Systemic Diseases*
+414. [Herpes Zoster (Shingles)](#om_m28_herpes_zoster) - *Oral Medicine: Systemic Diseases*
+415. [Postherpetic Neuralgia and James Ramsay Hunt Syndrome](#om_m28_postherpetic_neuralgia) - *Oral Medicine: Systemic Diseases*
+416. [Measles (Rubeola)](#om_m28_measles) - *Oral Medicine: Systemic Diseases*
+417. [Rubella (German Measles)](#om_m28_rubella) - *Oral Medicine: Systemic Diseases*
+418. [Coxsackievirus Infection and Herpangina](#om_m28_herpangina) - *Oral Medicine: Systemic Diseases*
+419. [Hand, Foot and Mouth Disease](#om_m28_hand_foot_mouth) - *Oral Medicine: Systemic Diseases*
+420. [Acute Lymphonodular Pharyngitis](#om_m28_lymphonodular_pharyngitis) - *Oral Medicine: Systemic Diseases*
+421. [Cytomegalovirus Infection](#om_m28_cytomegalovirus) - *Oral Medicine: Systemic Diseases*
+422. [Foot and Mouth Disease](#om_m28_foot_and_mouth) - *Oral Medicine: Systemic Diseases*
+423. [Condyloma Acuminatum (Venereal Wart)](#om_m28_condyloma_acuminatum) - *Oral Medicine: Systemic Diseases*
+424. [Verruca Vulgaris (Common Wart)](#om_m28_verruca_vulgaris) - *Oral Medicine: Systemic Diseases*
+425. [Molluscum Contagiosum](#om_m28_molluscum_contagiosum) - *Oral Medicine: Systemic Diseases*
+426. [Epstein-Barr Virus and Infectious Mononucleosis](#om_m28_infectious_mononucleosis) - *Oral Medicine: Systemic Diseases*
+427. [Smallpox (Variola)](#om_m28_smallpox) - *Oral Medicine: Systemic Diseases*
+428. [Chikungunya](#om_m28_chikungunya) - *Oral Medicine: Systemic Diseases*
+429. [Fungal Infections: Introduction, Diagnosis and Antifungal Drugs](#om_m29_fungal_overview) - *Oral Medicine: Systemic Diseases*
+430. [Histoplasmosis](#om_m29_histoplasmosis) - *Oral Medicine: Systemic Diseases*
+431. [African Histoplasmosis](#om_m29_african_histoplasmosis) - *Oral Medicine: Systemic Diseases*
+432. [Blastomycosis](#om_m29_blastomycosis) - *Oral Medicine: Systemic Diseases*
+433. [Mucormycosis](#om_m29_mucormycosis) - *Oral Medicine: Systemic Diseases*
+434. [Cryptococcosis](#om_m29_cryptococcosis) - *Oral Medicine: Systemic Diseases*
+435. [Coccidioidomycosis](#om_m29_coccidioidomycosis) - *Oral Medicine: Systemic Diseases*
+436. [Paracoccidioidomycosis (South American Blastomycosis)](#om_m29_paracoccidioidomycosis) - *Oral Medicine: Systemic Diseases*
+437. [Geotrichosis](#om_m29_geotrichosis) - *Oral Medicine: Systemic Diseases*
+438. [Sporotrichosis](#om_m29_sporotrichosis) - *Oral Medicine: Systemic Diseases*
+439. [Rhinosporidiosis](#om_m29_rhinosporidiosis) - *Oral Medicine: Systemic Diseases*
+440. [Aspergillosis](#om_m29_aspergillosis) - *Oral Medicine: Systemic Diseases*
+441. [Leishmaniasis](#om_m29_leishmaniasis) - *Oral Medicine: Systemic Diseases*
+442. [Trichinosis](#om_m29_trichinosis) - *Oral Medicine: Systemic Diseases*
+443. [Basic Life Support in the Dental Office](#om_m30_basic_life_support) - *Oral Medicine: Systemic Diseases*
+444. [Cardiovascular Disease: Symptoms, Signs and Examination of the Heart](#om_m30_cardiac_examination) - *Oral Medicine: Systemic Diseases*
+445. [Antibiotic Prophylaxis in Cardiac Patients and Cardiac Transplantation](#om_m30_cardiac_prophylaxis) - *Oral Medicine: Systemic Diseases*
+446. [Angina Pectoris](#om_m30_angina_pectoris) - *Oral Medicine: Systemic Diseases*
+447. [Myocardial Infarction](#om_m30_myocardial_infarction) - *Oral Medicine: Systemic Diseases*
+448. [Rheumatic Fever and Rheumatic Heart Disease](#om_m30_rheumatic_fever) - *Oral Medicine: Systemic Diseases*
+449. [Hypertension](#om_m30_hypertension) - *Oral Medicine: Systemic Diseases*
+450. [Infective Bacterial Endocarditis](#om_m30_infective_endocarditis) - *Oral Medicine: Systemic Diseases*
+451. [Congestive Cardiac Failure](#om_m30_cardiac_failure) - *Oral Medicine: Systemic Diseases*
+452. [Congenital Heart Disease and Coarctation of the Aorta](#om_m30_congenital_heart) - *Oral Medicine: Systemic Diseases*
+453. [Bronchial Asthma](#om_m30_bronchial_asthma) - *Oral Medicine: Systemic Diseases*
+454. [Chronic Obstructive Pulmonary Disease and Pulmonary Foreign Bodies](#om_m30_copd_foreign_bodies) - *Oral Medicine: Systemic Diseases*
+455. [Renal Failure and Uremia](#om_m30_renal_failure) - *Oral Medicine: Systemic Diseases*
+456. [Renal Osteodystrophy (Renal Rickets)](#om_m30_renal_osteodystrophy) - *Oral Medicine: Systemic Diseases*
+457. [Kidney Transplantation: Oral Manifestations and Dental Care](#om_m30_kidney_transplantation) - *Oral Medicine: Systemic Diseases*
+458. [Viral Hepatitis](#om_m30_hepatitis) - *Oral Medicine: Systemic Diseases*
+459. [Inflammatory Bowel Disease](#om_m30_inflammatory_bowel_disease) - *Oral Medicine: Systemic Diseases*
+460. [Gastroesophageal Reflux Disease and Diseases of the Esophagus](#om_m30_gerd_esophagus) - *Oral Medicine: Systemic Diseases*
+461. [Jaundice](#om_m30_jaundice) - *Oral Medicine: Systemic Diseases*
+462. [Peptic Ulceration](#om_m30_peptic_ulcer) - *Oral Medicine: Systemic Diseases*
+463. [Auriculotemporal (Frey's) Syndrome](#om_m30_freys_syndrome) - *Oral Medicine: Systemic Diseases*
+464. [Bell's Palsy](#om_m30_bells_palsy) - *Oral Medicine: Systemic Diseases*
+465. [Motor System Disease](#om_m30_motor_system_disease) - *Oral Medicine: Systemic Diseases*
+466. [Multiple Sclerosis](#om_m30_multiple_sclerosis) - *Oral Medicine: Systemic Diseases*
+467. [Cerebral Palsy](#om_m30_cerebral_palsy) - *Oral Medicine: Systemic Diseases*
+468. [Epilepsy](#om_m30_epilepsy) - *Oral Medicine: Systemic Diseases*
+469. [Parkinson's Disease and Orofacial Dyskinesia](#om_m30_parkinsons_dyskinesia) - *Oral Medicine: Systemic Diseases*
+470. [Wegener's Granulomatosis](#om_m30_wegeners_granulomatosis) - *Oral Medicine: Systemic Diseases*
+471. [Sarcoidosis](#om_m30_sarcoidosis) - *Oral Medicine: Systemic Diseases*
+472. [Midline Lethal Granuloma and Chronic Granulomatous Disease](#om_m30_midline_granuloma_cgd) - *Oral Medicine: Systemic Diseases*
+473. [Scleroderma (Systemic Sclerosis)](#om_m30_scleroderma) - *Oral Medicine: Systemic Diseases*
+474. [Kawasaki Disease](#om_m30_kawasaki) - *Oral Medicine: Systemic Diseases*
+475. [Pityriasis Rosea and Incontinentia Pigmenti](#om_m30_pityriasis_incontinentia) - *Oral Medicine: Systemic Diseases*
+476. [Acanthosis Nigricans](#om_m30_acanthosis_nigricans) - *Oral Medicine: Systemic Diseases*
+477. [Ehlers-Danlos Syndrome](#om_m30_ehlers_danlos) - *Oral Medicine: Systemic Diseases*
+478. [Tuberous Sclerosis](#om_m30_tuberous_sclerosis) - *Oral Medicine: Systemic Diseases*
+479. [Seborrheic Keratosis, Sebaceous Hyperplasia, Actinic Lentigo and Melasma](#om_m30_skin_spots_growths) - *Oral Medicine: Systemic Diseases*
+480. [Xeroderma Pigmentosum and Clouston Syndrome](#om_m30_xeroderma_clouston) - *Oral Medicine: Systemic Diseases*
+481. [Muscular Dystrophy](#om_m30_muscular_dystrophy) - *Oral Medicine: Systemic Diseases*
+482. [Myotonias and Paramyotonia](#om_m30_myotonias) - *Oral Medicine: Systemic Diseases*
+483. [Hemifacial Spasm and Meige's Syndrome (Oromandibular Dystonia)](#om_m30_hemifacial_spasm_meige) - *Oral Medicine: Systemic Diseases*
+484. [Myasthenia Gravis](#om_m30_myasthenia_gravis) - *Oral Medicine: Systemic Diseases*
+485. [Dermatomyositis](#om_m30_dermatomyositis) - *Oral Medicine: Systemic Diseases*
+486. [Moebius Syndrome](#om_m30_moebius_syndrome) - *Oral Medicine: Systemic Diseases*
+487. [Primary Immune Deficiency](#om_m30_primary_immunodeficiency) - *Oral Medicine: Systemic Diseases*
+488. [Drug Allergy and Anaphylaxis](#om_m30_drug_allergy) - *Oral Medicine: Systemic Diseases*
+489. [Syncope and Shock](#om_m30_syncope_shock) - *Oral Medicine: Systemic Diseases*
+490. [Fibro-osseous Lesions: Definition and Classification](#om_m31_fol_classification) - *Oral Medicine: Systemic Diseases*
+491. [Fibrous Dysplasia: Etiology and Types](#om_m31_fd_overview) - *Oral Medicine: Systemic Diseases*
+492. [Fibrous Dysplasia: Clinical Features and McCune-Albright's Syndrome](#om_m31_fd_clinical) - *Oral Medicine: Systemic Diseases*
+493. [Fibrous Dysplasia: Radiographic Features](#om_m31_fd_radiographic) - *Oral Medicine: Systemic Diseases*
+494. [Fibrous Dysplasia: Diagnosis, Differential Diagnosis and Management](#om_m31_fd_differential) - *Oral Medicine: Systemic Diseases*
+495. [Juvenile Ossifying Fibroma](#om_m31_juvenile_ossifying_fibroma) - *Oral Medicine: Systemic Diseases*
+496. [Cherubism](#om_m31_cherubism) - *Oral Medicine: Systemic Diseases*
+497. [Central Giant Cell Granuloma](#om_m31_cgcg) - *Oral Medicine: Systemic Diseases*
+498. [Paget's Disease: Etiology and Clinical Features](#om_m31_paget_clinical) - *Oral Medicine: Systemic Diseases*
+499. [Paget's Disease: Radiographic Features, Diagnosis and Management](#om_m31_paget_radiographic) - *Oral Medicine: Systemic Diseases*
+500. [Florid Osseous Dysplasia](#om_m31_florid_osseous_dysplasia) - *Oral Medicine: Systemic Diseases*
+501. [Cemento-ossifying Fibroma](#om_m31_cemento_ossifying_fibroma) - *Oral Medicine: Systemic Diseases*
+502. [Peripheral Ossifying Fibroma](#om_m31_peripheral_ossifying_fibroma) - *Oral Medicine: Systemic Diseases*
+503. [Osteoporosis](#om_m31_osteoporosis) - *Oral Medicine: Systemic Diseases*
+504. [Infantile Cortical Hyperostosis (Caffey's Disease)](#om_m31_infantile_cortical_hyperostosis) - *Oral Medicine: Systemic Diseases*
+505. [Osteopetrosis](#om_m31_osteopetrosis) - *Oral Medicine: Systemic Diseases*
+506. [Osteogenesis Imperfecta](#om_m31_osteogenesis_imperfecta) - *Oral Medicine: Systemic Diseases*
+507. [Leontiasis Ossea](#om_m31_leontiasis_ossea) - *Oral Medicine: Systemic Diseases*
+508. [Progressive Systemic Sclerosis (Scleroderma): Jaw Changes](#om_m31_scleroderma) - *Oral Medicine: Systemic Diseases*
+509. [Pierre Robin Syndrome](#om_m31_pierre_robin) - *Oral Medicine: Systemic Diseases*
+510. [Marfan's Syndrome](#om_m31_marfan) - *Oral Medicine: Systemic Diseases*
+511. [Down's Syndrome](#om_m31_down_syndrome) - *Oral Medicine: Systemic Diseases*
+512. [Achondroplasia](#om_m31_achondroplasia) - *Oral Medicine: Systemic Diseases*
+513. [Skeletal Fluorosis (Fluoride Toxicity)](#om_m31_skeletal_fluorosis) - *Oral Medicine: Systemic Diseases*
+514. [Generalized Cortical Hyperostosis (Van Buchem Disease)](#om_m31_generalized_cortical_hyperostosis) - *Oral Medicine: Systemic Diseases*
+515. [Massive Osteolysis (Gorham Syndrome)](#om_m31_massive_osteolysis) - *Oral Medicine: Systemic Diseases*
+516. [AIDS: Definition, Epidemiology and Transmission](#om_m32_aids_introduction) - *Oral Medicine: Systemic Diseases*
+517. [The Human Immunodeficiency Virus](#om_m32_hiv_virus) - *Oral Medicine: Systemic Diseases*
+518. [Mechanism of Action of HIV and the Window Period](#om_m32_hiv_pathogenesis) - *Oral Medicine: Systemic Diseases*
+519. [1993 Revised CDC Classification of HIV Infection](#om_m32_hiv_cdc_classification) - *Oral Medicine: Systemic Diseases*
+520. [WHO Clinical Staging and Other Classifications of HIV](#om_m32_hiv_who_staging) - *Oral Medicine: Systemic Diseases*
+521. [AIDS-Related Complex and Clinical Features of AIDS](#om_m32_arc_clinical_features) - *Oral Medicine: Systemic Diseases*
+522. [Oral Manifestations of HIV: Overview and EC-Clearinghouse Classification](#om_m32_hiv_oral_overview) - *Oral Medicine: Systemic Diseases*
+523. [Candidiasis in HIV Infection](#om_m32_hiv_candidiasis) - *Oral Medicine: Systemic Diseases*
+524. [Atypical Periodontal Disease in HIV](#om_m32_hiv_periodontal) - *Oral Medicine: Systemic Diseases*
+525. [Herpes Simplex and Herpes Zoster in HIV](#om_m32_hiv_herpes) - *Oral Medicine: Systemic Diseases*
+526. [Hairy Leukoplakia](#om_m32_hairy_leukoplakia) - *Oral Medicine: Systemic Diseases*
+527. [Kaposi's Sarcoma](#om_m32_kaposi_sarcoma) - *Oral Medicine: Systemic Diseases*
+528. [Uncommon Oral Manifestations of AIDS](#om_m32_hiv_uncommon_oral) - *Oral Medicine: Systemic Diseases*
+529. [Diagnostic Tests for AIDS](#om_m32_hiv_diagnostic_tests) - *Oral Medicine: Systemic Diseases*
+530. [Management of AIDS and HAART](#om_m32_hiv_management) - *Oral Medicine: Systemic Diseases*
+531. [Preventing HIV in the Dental Clinic and Post-Exposure Prophylaxis](#om_m32_hiv_dental_safety) - *Oral Medicine: Systemic Diseases*
+532. [Endocrine System: Glands, Hormones and Classification of Disorders](#om_m33_endocrine_overview) - *Oral Medicine: Systemic Diseases*
+533. [Systemic Disease in the Jaws: General Radiographic Features](#om_m33_systemic_radiographic_principles) - *Oral Medicine: Systemic Diseases*
+534. [Anatomy and Physiology of the Pituitary, Thyroid, Parathyroid and Adrenal Glands](#om_m33_endocrine_physiology) - *Oral Medicine: Systemic Diseases*
+535. [Hyperpituitarism: Gigantism and Acromegaly](#om_m33_hyperpituitarism) - *Oral Medicine: Systemic Diseases*
+536. [Hypopituitarism: Pituitary Dwarfism, Simmond's Disease and Sheehan's Syndrome](#om_m33_hypopituitarism) - *Oral Medicine: Systemic Diseases*
+537. [Progeria](#om_m33_progeria) - *Oral Medicine: Systemic Diseases*
+538. [Hyperthyroidism (Thyrotoxicosis)](#om_m33_hyperthyroidism) - *Oral Medicine: Systemic Diseases*
+539. [Hypothyroidism: Cretinism, Juvenile Myxedema and Myxedema](#om_m33_hypothyroidism) - *Oral Medicine: Systemic Diseases*
+540. [Hyperparathyroidism: Types, Clinical and Oral Features](#om_m33_hyperparathyroidism) - *Oral Medicine: Systemic Diseases*
+541. [Hyperparathyroidism: Radiographic Features and Differential Diagnosis](#om_m33_hyperparathyroidism_radiology) - *Oral Medicine: Systemic Diseases*
+542. [Hypoparathyroidism](#om_m33_hypoparathyroidism) - *Oral Medicine: Systemic Diseases*
+543. [Pseudohypoparathyroidism (Albright Hereditary Osteodystrophy)](#om_m33_pseudohypoparathyroidism) - *Oral Medicine: Systemic Diseases*
+544. [Diabetes Mellitus: Definition, Types, Etiology and Pathogenesis](#om_m33_diabetes_types_pathogenesis) - *Oral Medicine: Systemic Diseases*
+545. [Diabetes Mellitus: Clinical, Oral and Radiographic Features and Complications](#om_m33_diabetes_oral_features) - *Oral Medicine: Systemic Diseases*
+546. [Diabetes Mellitus: Diagnosis and Medical Management](#om_m33_diabetes_diagnosis_management) - *Oral Medicine: Systemic Diseases*
+547. [Diabetes Mellitus: Dental Considerations](#om_m33_diabetes_dental_considerations) - *Oral Medicine: Systemic Diseases*
+548. [Diabetes Insipidus](#om_m33_diabetes_insipidus) - *Oral Medicine: Systemic Diseases*
+549. [Addison's Disease (Chronic Adrenal Insufficiency)](#om_m33_addisons_disease) - *Oral Medicine: Systemic Diseases*
+550. [Adrenogenital Syndrome](#om_m33_adrenogenital_syndrome) - *Oral Medicine: Systemic Diseases*
+551. [Cushing's Syndrome](#om_m33_cushings_syndrome) - *Oral Medicine: Systemic Diseases*
+552. [Acute Adrenal Insufficiency and Steroid Cover](#om_m33_adrenal_insufficiency) - *Oral Medicine: Systemic Diseases*
+553. [Hypergonadism and Hypogonadism](#om_m33_gonadal_disorders) - *Oral Medicine: Systemic Diseases*
+554. [Pregnancy: Oral Changes and Dental Management](#om_m33_pregnancy) - *Oral Medicine: Systemic Diseases*
+555. [Menopause](#om_m33_menopause) - *Oral Medicine: Systemic Diseases*
+556. [Blood: Composition, Plasma Proteins and Basic Facts](#om_m34_blood_composition) - *Oral Medicine: Systemic Diseases*
+557. [Red Blood Cells and Hemoglobin](#om_m34_rbc_hemoglobin) - *Oral Medicine: Systemic Diseases*
+558. [White Blood Cells and Platelets](#om_m34_wbc_platelets) - *Oral Medicine: Systemic Diseases*
+559. [Blood Coagulation, Clotting Factors and Blood Groups](#om_m34_coagulation_blood_groups) - *Oral Medicine: Systemic Diseases*
+560. [Anemia: Definition, Symptoms and Classifications](#om_m34_anemia_classification) - *Oral Medicine: Systemic Diseases*
+561. [Posthemorrhagic Anemia](#om_m34_posthemorrhagic_anemia) - *Oral Medicine: Systemic Diseases*
+562. [Iron Deficiency Anemia](#om_m34_iron_deficiency_anemia) - *Oral Medicine: Systemic Diseases*
+563. [Plummer-Vinson Syndrome](#om_m34_plummer_vinson) - *Oral Medicine: Systemic Diseases*
+564. [Erythroblastosis Fetalis (Hemolytic Disease of the Newborn)](#om_m34_erythroblastosis_fetalis) - *Oral Medicine: Systemic Diseases*
+565. [Sickle Cell Anemia: Pathogenesis, Clinical and Oral Features](#om_m34_sickle_cell_features) - *Oral Medicine: Systemic Diseases*
+566. [Sickle Cell Anemia: Radiographic Features, Management and Dental Considerations](#om_m34_sickle_cell_radiology) - *Oral Medicine: Systemic Diseases*
+567. [Thalassemia: Types, Clinical and Oral Features](#om_m34_thalassemia_features) - *Oral Medicine: Systemic Diseases*
+568. [Thalassemia: Radiographic Features, Diagnosis and Management](#om_m34_thalassemia_radiology) - *Oral Medicine: Systemic Diseases*
+569. [Erythropoietic Porphyria](#om_m34_erythropoietic_porphyria) - *Oral Medicine: Systemic Diseases*
+570. [Megaloblastic Anemia](#om_m34_megaloblastic_anemia) - *Oral Medicine: Systemic Diseases*
+571. [Pernicious Anemia](#om_m34_pernicious_anemia) - *Oral Medicine: Systemic Diseases*
+572. [Aplastic Anemia](#om_m34_aplastic_anemia) - *Oral Medicine: Systemic Diseases*
+573. [Fanconi's Anemia](#om_m34_fanconi_anemia) - *Oral Medicine: Systemic Diseases*
+574. [Uncommon Anemias, Hereditary Spherocytosis and Enzyme Deficiencies](#om_m34_uncommon_anemias) - *Oral Medicine: Systemic Diseases*
+575. [Dental Considerations in Anemia](#om_m34_anemia_dental_considerations) - *Oral Medicine: Systemic Diseases*
+576. [Polycythemia](#om_m34_polycythemia) - *Oral Medicine: Systemic Diseases*
+577. [White Cell Disorders: Classification and Raised Counts](#om_m34_wbc_disorders_classification) - *Oral Medicine: Systemic Diseases*
+578. [Agranulocytosis and Neutropenia](#om_m34_agranulocytosis) - *Oral Medicine: Systemic Diseases*
+579. [Cyclic Neutropenia](#om_m34_cyclic_neutropenia) - *Oral Medicine: Systemic Diseases*
+580. [Chronic Idiopathic Neutropenia and Other Variants](#om_m34_neutropenia_variants) - *Oral Medicine: Systemic Diseases*
+581. [Lazy Leukocyte Syndrome and Chediak-Higashi Syndrome](#om_m34_lazy_leukocyte_chediak) - *Oral Medicine: Systemic Diseases*
+582. [Platelet Disorders and Thrombocytopenic Purpura](#om_m34_thrombocytopenic_purpura) - *Oral Medicine: Systemic Diseases*
+583. [Von Willebrand Disease](#om_m34_von_willebrand_disease) - *Oral Medicine: Systemic Diseases*
+584. [Wiskott-Aldrich Syndrome and Familial Thrombasthenia (Glanzmann's Disease)](#om_m34_platelet_function_disorders) - *Oral Medicine: Systemic Diseases*
+585. [Onyalai and Thrombocytosis](#om_m34_onyalai_thrombocytosis) - *Oral Medicine: Systemic Diseases*
+586. [Hemophilia A and B](#om_m34_hemophilia) - *Oral Medicine: Systemic Diseases*
+587. [Dental Management of Hemophilia](#om_m34_hemophilia_dental) - *Oral Medicine: Systemic Diseases*
+588. [Parahemophilia (Factor V Deficiency) and Hypofibrinogenemia](#om_m34_factor_v_fibrinogen) - *Oral Medicine: Systemic Diseases*
+589. [Macroglobulinemia of Waldenstrom](#om_m34_macroglobulinemia) - *Oral Medicine: Systemic Diseases*
+590. [Hereditary Hemorrhagic Telangiectasia (Osler-Rendu-Weber Syndrome)](#om_m34_hereditary_hemorrhagic_telangiectasia) - *Oral Medicine: Systemic Diseases*
+591. [Rare Hemorrhagic Disorders, DIC and Anticoagulant Bleeding](#om_m34_rare_hemorrhagic_disorders) - *Oral Medicine: Systemic Diseases*
+592. [Vitamins: Definition, Classification and Causes of Deficiency](#om_m35_vitamins_overview) - *Oral Medicine: Systemic Diseases*
+593. [Thiamine (Vitamin B1)](#om_m35_thiamine_b1) - *Oral Medicine: Systemic Diseases*
+594. [Beriberi, Wernicke's Encephalopathy and Korsakoff's Psychosis](#om_m35_beriberi) - *Oral Medicine: Systemic Diseases*
+595. [Riboflavin (Vitamin B2)](#om_m35_riboflavin_b2) - *Oral Medicine: Systemic Diseases*
+596. [Niacin (Vitamin B3) and Pellagra](#om_m35_niacin_pellagra) - *Oral Medicine: Systemic Diseases*
+597. [Pantothenic Acid (Vitamin B5)](#om_m35_pantothenic_acid_b5) - *Oral Medicine: Systemic Diseases*
+598. [Pyridoxine (Vitamin B6) and Biotin (Vitamin B8)](#om_m35_pyridoxine_biotin) - *Oral Medicine: Systemic Diseases*
+599. [Folic Acid (Vitamin B9)](#om_m35_folic_acid_b9) - *Oral Medicine: Systemic Diseases*
+600. [Cyanocobalamin (Vitamin B12)](#om_m35_cyanocobalamin_b12) - *Oral Medicine: Systemic Diseases*
+601. [Choline and Inositol](#om_m35_choline_inositol) - *Oral Medicine: Systemic Diseases*
+602. [Vitamin C (Ascorbic Acid)](#om_m35_vitamin_c) - *Oral Medicine: Systemic Diseases*
+603. [Scurvy](#om_m35_scurvy) - *Oral Medicine: Systemic Diseases*
+604. [Vitamin A (Retinol) and Its Deficiency](#om_m35_vitamin_a) - *Oral Medicine: Systemic Diseases*
+605. [Hypervitaminosis A and Carotenemia](#om_m35_hypervitaminosis_a) - *Oral Medicine: Systemic Diseases*
+606. [Vitamin D: Forms, Metabolism and Functions](#om_m35_vitamin_d) - *Oral Medicine: Systemic Diseases*
+607. [Rickets (Vitamin D Deficient)](#om_m35_rickets) - *Oral Medicine: Systemic Diseases*
+608. [Vitamin D Resistant Rickets (Familial Hypophosphatemia)](#om_m35_vitamin_d_resistant_rickets) - *Oral Medicine: Systemic Diseases*
+609. [Osteomalacia (Adult Rickets)](#om_m35_osteomalacia) - *Oral Medicine: Systemic Diseases*
+610. [Vitamin E (Tocopherol)](#om_m35_vitamin_e) - *Oral Medicine: Systemic Diseases*
+611. [Vitamin K (Phylloquinone)](#om_m35_vitamin_k) - *Oral Medicine: Systemic Diseases*
+612. [Metabolism and Nutritional Disturbances: Definitions and Classification](#om_m36_metabolism_overview) - *Oral Medicine: Systemic Diseases*
+613. [Protein Energy Malnutrition: Marasmus and Kwashiorkor](#om_m36_protein_energy_malnutrition) - *Oral Medicine: Systemic Diseases*
+614. [Amyloidosis](#om_m36_amyloidosis) - *Oral Medicine: Systemic Diseases*
+615. [Porphyria](#om_m36_porphyria) - *Oral Medicine: Systemic Diseases*
+616. [Langerhans Cell Histiocytosis: Names, Variants and Clinical Features](#om_m36_lch_clinical) - *Oral Medicine: Systemic Diseases*
+617. [Langerhans Cell Histiocytosis: Radiographic Features, Diagnosis and Management](#om_m36_lch_radiology) - *Oral Medicine: Systemic Diseases*
+618. [Gaucher's Disease](#om_m36_gaucher_disease) - *Oral Medicine: Systemic Diseases*
+619. [Niemann-Pick Disease and Tay-Sachs Disease](#om_m36_niemann_pick_tay_sachs) - *Oral Medicine: Systemic Diseases*
+620. [Hurler's Syndrome](#om_m36_hurler_syndrome) - *Oral Medicine: Systemic Diseases*
+621. [Hereditary Fructose Intolerance, Lipoid Proteinosis and Hypoglycemia](#om_m36_fructose_intolerance_hypoglycemia) - *Oral Medicine: Systemic Diseases*
+622. [Acrodermatitis Enteropathica (Zinc Deficiency)](#om_m36_acrodermatitis_enteropathica) - *Oral Medicine: Systemic Diseases*
+623. [Phosphorus and Hypophosphatasia](#om_m36_hypophosphatasia) - *Oral Medicine: Systemic Diseases*
+624. [Calcium and Magnesium](#om_m36_calcium_magnesium) - *Oral Medicine: Systemic Diseases*
+625. [Sodium and Potassium](#om_m36_sodium_potassium) - *Oral Medicine: Systemic Diseases*
+626. [Malabsorption Syndrome (Sprue, Celiac Disease)](#om_m36_malabsorption_syndrome) - *Oral Medicine: Systemic Diseases*
+627. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+628. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+629. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+630. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+631. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+632. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+633. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+634. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+635. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+636. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+637. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+638. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+639. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+640. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+641. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+642. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+643. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+644. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+645. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+646. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+647. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+648. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+649. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+650. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+651. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+652. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+653. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+654. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+655. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+656. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+657. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+658. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+659. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+660. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+661. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+662. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+663. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+664. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+665. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+666. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+667. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+668. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+669. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+670. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+671. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+672. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+673. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+674. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+675. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -1359,7 +1367,7 @@ Inflammatory or hyperplastic conditions, or certain benign tumors:
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (The Textbook's Own Questions, TOM p39, Marked TB; Others Predicted)
 * **Long Essay (15 Marks):** What is carcinogenesis? Write types of carcinogenesis and write in detail about chemical carcinogenesis. (TB)
 * **Short Notes (5 Marks each):** (a) Initiators of carcinogenesis; (b) Initiation and promotion; (c) Procarcinogens.
 * **Brief Answers (2 Marks each):** (1) Define carcinogen; (2) Promoter; (3) Pyrrhic victory; (4) Cocarcinogen; (5) Aflatoxin.
@@ -1615,7 +1623,7 @@ Carcinoma tends to develop in organs that proliferate under **excessive hormonal
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (The Textbook's Own Questions, TOM p39, Marked TB; Others Predicted)
 * **Long Essay (15 Marks):** Describe oncogenic viruses and the mechanism of viral carcinogenesis.
 * **Short Notes (5 Marks each):** (a) Mechanism of biologic carcinogenesis (TB); (b) DNA oncogenic viruses; (c) Oxidative mechanism of carcinogenesis.
 * **Brief Answers (2 Marks each):** (1) Provirus; (2) Reverse transcriptase; (3) HTLV; (4) Role of gag, env and pol genes; (5) Free radical scavengers.
@@ -1755,7 +1763,7 @@ Retroviruses: they hold **reverse transcriptase**, which makes viral DNA from vi
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (The Textbook's Own Questions, TOM p39, Marked TB; Others Predicted)
 * **Long Essay (15 Marks):** Describe the theories of carcinogenesis.
 * **Short Notes (5 Marks each):** (a) Theories of carcinogenesis (TB); (b) Genetic theory; (c) Immune surveillance theory; (d) Monoclonal hypothesis.
 * **Brief Answers (2 Marks each):** (1) Cohnheim's theory; (2) Proto-oncogene; (3) v-onc; (4) Feedback deletion; (5) Multistep theory.
@@ -1895,7 +1903,7 @@ Shown in vitro and in vivo. Chemical: **initiation, then promotion**. Many tumor
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (The Textbook's Own Questions, TOM p39, Marked TB; Others Predicted)
 * **Long Essay (15 Marks):** Define metastasis? describe in detail about routes, steps & pattern of metastasis. (TB)
 * **Short Notes (5 Marks each):** (a) Routes of metastasis; (b) Steps of metastasis; (c) Seed and soil hypothesis.
 * **Brief Answers (2 Marks each):** (1) Define metastasis; (2) Factors controlling metastasis; (3) Transcelomic spread; (4) Mechanistic theory; (5) Lymphatic permeation.
@@ -2151,7 +2159,7 @@ Grades dysplasia and carcinoma in situ together.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (The Textbook's Own Questions, TOM p39, Marked TB; Others Predicted)
 * **Long Essay (15 Marks):** Discuss staging of tumors. Describe the TNM system and stage grouping.
 * **Short Notes (5 Marks each):** (a) TNM staging of tumor grading (TB, wording as printed); (b) STNMP system; (c) Objectives of staging.
 * **Brief Answers (2 Marks each):** (1) Define staging; (2) T4; (3) N2c; (4) Dukes staging; (5) S6 site.
@@ -2289,6 +2297,948 @@ First reported by **Pierre Denoix in the 1940s**; universally accepted; develope
 - What do S and P stand for in STNMP? (Answer: Site and pathology [TOM p38-39].)
 - S3? (Answer: Tongue [TOM p38].)
 - Three objectives of staging? (Answer: Treatment planning, prognosis and exchange of information [TOM p38].)
+
+
+---
+
+<a id='om_m03_transmission_infections'></a>
+## Transmission of Infection in the Dental Office
+**Category:** Oral Medicine: Basics | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Needs a source, a mode of transmission and a route of entry (TOM p40).
+- HBV: carriers 2 percent; saliva can transmit it (TOM p40).
+- HIV: blood, semen, vaginal secretion, breast milk (TOM p41).
+- Herpes: vesicle on the lip or infected saliva (TOM p41).
+- Tuberculosis: cough and sneeze (TOM p41).
+
+> [!TIP]
+> **Clinical Pearl:** Break any one link, source, mode or entry, and the infection stops (TOM p40).
+
+> [!NOTE]
+> **Layman's Intuition — Relay Race:**
+> The germ is a baton. No runner, no hand, or no next runner, and the race ends.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss transmission of infection in the dental environment and the infections that can be transmitted.
+* **Short Notes (5 Marks each):** (a) Modes of transmission of infection; (b) Hepatitis B in the dental office; (c) Transmission of HIV.
+* **Brief Answers (2 Marks each):** (1) Cross infection; (2) Index case; (3) Fomite; (4) Reservoir of herpes virus; (5) Four routes of entry.
+
+
+#### 2. Chain of Infection
+
+### Three Requirements *(TOM p40)*
+Cross infection between patient and staff within a clinical environment needs:
+
+| Link | Details |
+| :--- | :--- |
+| **Source of the agent** (bacteria, virus, fungi) | The person with the infection (**index case**). In dentistry: people with overt infection, people in the **prodromal** stage, and **healthy carriers** |
+| **Mode of transmission** | The vehicle: **direct contact; indirect contact** (fomite, vector); **airborne** |
+| **Route of entry** in the new host | Inhalation, ingestion, skin abrasion, mucous membrane |
+
+The risk begins before the patient sits on the chair. Pathogens are no longer local, especially viruses: **herpes, hepatitis, HIV**.
+
+
+#### 3. Viral Infections
+
+### Viral Hepatitis *(TOM p40-41)*
+* Mainly **hepatitis B and C**. Hepatitis B has increased significantly in the past 20 years.
+* Nearly all body fluids carry the virus; only **blood, saliva, semen and vaginal fluids** have been shown to be infectious.
+* **2 percent** of the population are known carriers of HBV, which can be transmitted by saliva.
+* **Risk factors:** occupation, place of residence, lifestyle, parenteral drug abuse. Healthcare personnel are on the list, but are at **low risk** if they follow standard precautions and have immunity by vaccination or acquired antibody.
+
+### HIV and AIDS *(TOM p41)*
+* Ranges from mild immune abnormality without signs to profound suppression with life-threatening infections and rare malignancies.
+* **Transmission shown by:** blood, semen, vaginal secretions, breast milk.
+* **Virus present but transmission not demonstrated:** saliva, tears, urine, bronchial secretions.
+
+### Herpes Virus *(TOM p41)*
+Herpes labialis, **herpetic whitlow**. Highly infectious; each virus is antigenically distinct. **Sulcular epithelium is the reservoir**. Spread by direct contact with a vesicular lesion of the lip or with saliva containing virus.
+
+
+#### 4. Tuberculosis
+
+### Tuberculosis *(TOM p41)*
+Common communicable disease, a major public health problem. **Mycobacterium tuberculosis** is a **resistant** organism and needs special consideration when choosing sterilization and disinfection. It spreads from **sputum and saliva** by coughing or sneezing.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Saliva: proven for hepatitis B, not demonstrated for HIV** *(TOM p40-41)*.
+
+**Must-draw:** Chain of three links: source, mode, entry; under each its examples; scissors cutting one link. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Hepatitis B versus HIV Transmission (TOM p40-41)
+
+| Fluid | Hepatitis B | HIV |
+| --- | --- | --- |
+| Blood, semen, vaginal fluid | Infectious | Infectious |
+| Saliva | Infectious | Not demonstrated |
+| Breast milk | Not named | Infectious |
+
+
+##### Direct versus Indirect versus Airborne (TOM p40)
+
+| Mode | Vehicle |
+| --- | --- |
+| Direct | Contact with lesion, blood or saliva |
+| Indirect | Fomite or vector |
+| Airborne | Aerosol, cough, sneeze |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Chain of three links: source, mode, entry; under each its examples; scissors cutting one link.
+
+
+### High-Yield Viva Voce Pearls
+- Three requirements for transmission? (Answer: Source, mode of transmission and route of entry [TOM p40].)
+- What is the index case? (Answer: The person with the infection [TOM p40].)
+- Three human sources in dentistry? (Answer: Overt infection, prodromal stage and healthy carriers [TOM p40].)
+- Three modes of transmission? (Answer: Direct contact, indirect contact and airborne [TOM p40].)
+- Four routes of entry? (Answer: Inhalation, ingestion, skin abrasion and mucous membrane [TOM p40].)
+- Which hepatitis viruses matter most? (Answer: B and C [TOM p40].)
+- Carrier rate of HBV? (Answer: 2 percent [TOM p40].)
+- Body fluids proven infectious for HBV? (Answer: Blood, saliva, semen and vaginal fluids [TOM p40].)
+- When is a health worker at low risk of HBV? (Answer: With standard precautions and immunity [TOM p41].)
+- Fluids that transmit HIV? (Answer: Blood, semen, vaginal secretions and breast milk [TOM p41].)
+- Has HIV spread by saliva been shown? (Answer: No [TOM p41].)
+- Reservoir of herpes virus? (Answer: Sulcular epithelium [TOM p41].)
+- Herpes of the finger? (Answer: Herpetic whitlow [TOM p41].)
+- How does tuberculosis spread? (Answer: Coughing or sneezing of sputum and saliva [TOM p41].)
+- Why does tuberculosis affect the choice of disinfectant? (Answer: The organism is resistant [TOM p41].)
+
+
+---
+
+<a id='om_m03_standard_precautions_surfaces'></a>
+## Standard Precautions and Classification of Surfaces
+**Category:** Oral Medicine: Basics | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Universal: blood only; standard: all body fluids (TOM p41).
+- Assume every patient is a carrier (TOM p41).
+- Critical: penetrates tissue, sterilize (TOM p41).
+- Semicritical: touches mucosa (TOM p41).
+- Noncritical: intact skin; environmental: no patient contact (TOM p41).
+
+> [!TIP]
+> **Clinical Pearl:** Ask what the instrument touches: blood, mucosa, skin or nothing. The answer gives the method (TOM p41).
+
+> [!NOTE]
+> **Layman's Intuition — Every Wire Is Live:**
+> An electrician treats each wire as live. You treat each patient as a carrier, without asking.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p46, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Enumerate the infection control procedures. (TB, first part) Add the classification of surfaces.
+* **Short Notes (5 Marks each):** (a) Standard precautions; (b) Classification of surfaces for infection control; (c) Rationale of infection control.
+* **Brief Answers (2 Marks each):** (1) Universal precautions; (2) Critical items; (3) Semicritical items; (4) Three objectives of infection control; (5) Environmental surface.
+
+### Say It Word for Word
+* **Critical surface:** "It is a surface that penetrates the tissue and contact blood." *(TOM p41)*
+* **Semicritical surface:** "This is the surface which does not penetrate tissue but comes in contact with mucous membrane only." *(TOM p41)*
+* **Noncritical surface:** "They include the surface which neither penetrates tissue nor contact with mucous membrane. There is only contact with intact skin." *(TOM p41)*
+
+
+#### 2. Standard Precautions
+
+### From Universal to Standard *(TOM p41)*
+Earlier advice looked only at **blood-borne pathogens: universal precautions**. Since other body fluids also carry infection, the all-inclusive term is now **standard precautions**.
+
+* Prevents transmission within the clinic and **assumes that all patients are carriers** of infectious disease.
+* Every person working in a hospital or practice has a **legal duty** to take all necessary steps to protect themselves, colleagues and patients.
+
+
+#### 3. Rationale
+
+### Objectives *(TOM p41)*
+Awareness of blood-borne viruses (**hepatitis B, C, D and HIV**) made this important.
+1. Reduce available pathogenic microorganisms and prevent infection.
+2. Eliminate cross contamination.
+3. Apply standard precautions: treat **each patient as a source** of infection.
+
+### Success Needs *(TOM p41)*
+* Understanding of basic principles.
+* Systems that are effective and **compliance friendly**.
+* Updated knowledge of new infections: **bird flu, H1N1, influenza**, multiple resistant strains of bacteria.
+
+### Protocol Heads *(TOM p41)*
+Dental unit design, patient evaluation, personal and barrier protection, hand hygiene, disinfection and sterilization, waste disposal, formal education and training, immunization, water quality.
+
+
+#### 4. Classification of Surfaces
+
+### Four Classes *(TOM p41)*
+
+| Class | Contact | Examples | Treatment |
+| :--- | :--- | :--- | :--- |
+| **Critical** | Penetrates tissue, contacts blood | Scalpel blades, burs, extraction forceps, files, periodontal instruments, surgical drains, dental explorer, periodontal probes, biopsy punch, endodontic file and reamer, implants | **Sterilization**: autoclave, chemicals, dry heat |
+| **Semicritical** | Mucous membrane only | Mouth mirrors, handpiece, anesthetic syringe, chip syringes, amalgam condenser, impression trays, air/water syringe tips, high volume evacuator tips | **High level disinfection and sterilization** |
+| **Noncritical** | Intact skin only | Chair light handles, instrument trays, high touch work surface, bracket tables (printed tales), chair control, dental chairs | **Intermediate level disinfection**: hydrogen peroxide bases, phenols, iodophores |
+| **Environmental** | None directly; soiled by the care provider | Floor, door handles | **Sanitization** |
+
+**American Dental Association** *(TOM p44)*: critical devices are sterilized after each use or discarded. Semicritical items are sterilized if heat tolerant; if heat sensitive, at least high-level disinfection. **Handpieces** can be contaminated internally: heat sterilize after each patient; one that cannot be heat sterilized should not be used.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Handpiece is semicritical by contact, yet must be heat sterilized** *(TOM p41, p44)*.
+
+**Must-draw:** Ladder of four steps: critical, semicritical, noncritical, environmental, with an instrument and its method on each step. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Universal versus Standard Precautions (TOM p41)
+
+| Point | Universal | Standard |
+| --- | --- | --- |
+| Fluids | Blood | All body fluids |
+| Patient | Risk of blood-borne disease | Everyone treated as a carrier |
+
+
+##### Critical versus Semicritical versus Noncritical (TOM p41)
+
+| Class | Touches | Example |
+| --- | --- | --- |
+| Critical | Tissue and blood | Scalpel blade |
+| Semicritical | Mucosa | Mouth mirror |
+| Noncritical | Intact skin | Chair light handle |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Ladder of four steps: critical, semicritical, noncritical, environmental, with an instrument and its method on each step.
+
+
+### High-Yield Viva Voce Pearls
+- Older term based on blood only? (Answer: Universal precautions [TOM p41].)
+- Why was it replaced? (Answer: Other body fluids also carry infection [TOM p41].)
+- Basic assumption of standard precautions? (Answer: All patients are carriers [TOM p41].)
+- Three objectives of infection control? (Answer: Reduce pathogens, eliminate cross contamination and treat each patient as a source [TOM p41].)
+- Define a critical surface? (Answer: It penetrates tissue and contacts blood [TOM p41].)
+- Three critical items? (Answer: Scalpel blade, bur and extraction forceps [TOM p41].)
+- Is a periodontal probe critical? (Answer: Yes [TOM p41].)
+- Three semicritical items? (Answer: Mouth mirror, impression tray and amalgam condenser [TOM p41].)
+- Three noncritical items? (Answer: Chair light handle, chair control and instrument tray [TOM p41].)
+- Agents for noncritical surfaces? (Answer: Hydrogen peroxide bases, phenols and iodophores [TOM p41].)
+- Treatment of floors and door handles? (Answer: Sanitization [TOM p41].)
+- Heat-sensitive semicritical item? (Answer: At least high-level disinfection [TOM p44].)
+- How is a handpiece treated? (Answer: Heat sterilized after each patient [TOM p44].)
+- Who advises that critical devices be sterilized after each use or discarded? (Answer: The American Dental Association [TOM p44].)
+- Name two new infection challenges? (Answer: Bird flu and H1N1 [TOM p41].)
+
+
+---
+
+<a id='om_m03_unit_design_barrier_protection'></a>
+## Dental Unit Design, Patient Evaluation and Barrier Protection
+**Category:** Oral Medicine: Basics | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Work flows from clean to contaminated zone (TOM p41).
+- No carpet in clinical or reprocessing areas (TOM p41).
+- Gloves: single use, never washed (TOM p42).
+- Mask: cover nose and mouth; touch strings only (TOM p42).
+- Rubber dam limits splash and spatter (TOM p42).
+
+> [!TIP]
+> **Clinical Pearl:** Remove the gown before you eat, drink, rest or leave (TOM p42).
+
+> [!NOTE]
+> **Layman's Intuition — Raincoat Before the Rain:**
+> The handpiece makes the rain. Coat, glasses and mask go on before, and come off before lunch.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p46, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Write in detail about protection against aerosol and spatter. (TB)
+* **Short Notes (5 Marks each):** (a) Barrier protection; (b) Rules for face masks; (c) Clean and contaminated zones; (d) Gloves.
+* **Brief Answers (2 Marks each):** (1) Two commonest sources of aerosol; (2) Role of rubber dam; (3) Why are gloves not washed; (4) Protective eyewear; (5) Footwear.
+
+
+#### 2. Unit Design and Patient Evaluation
+
+### Dental Unit Design *(TOM p41)*
+Well lit, well ventilated, uncluttered and easily cleaned. The operatory and instrument reprocessing room have clearly defined zones.
+
+| Zone | Areas |
+| :--- | :--- |
+| **Clean** | Office, staff room, waiting and reception areas; storage of supplies and sterilized instruments |
+| **Contaminated** | Areas soiled with material from patient care; instrument cleaning area |
+
+* Work flows **from clean to contaminated**; contaminated instruments never re-enter clean areas.
+* Sterilization section: sterilizers and supplies, with space for **loading, unloading and cool down**.
+* **Floor:** non-slip, sealed joins. **No carpet** in clinical, laboratory or reprocessing areas; it is not impervious.
+
+### Patient Evaluation *(TOM p41)*
+Thorough medical and dental history, **updated at each recall visit**.
+
+
+#### 3. Gloves and Masks
+
+### Barrier Protection *(TOM p41-42)*
+Gloves, mask, eyewear, gown. Staff must be given the equipment and **taught to use it**.
+
+### Gloves *(TOM p42)*
+* For invasive procedures and any risk of exposure to blood, body fluids, secretions, excretions, sharp or contaminated instruments.
+* **Single use**; disposed of as clinical waste.
+* **Not washed** between patients: soap may damage them, and an unnoticed puncture keeps body fluid on the skin for long.
+* Inspect periodically; if torn, change at once and wash hands. The figure advises **double gloves** while examining.
+
+### Face Masks *(TOM p42)*
+Commonest sources of aerosol: **high speed air rotor handpiece and ultrasonic scaler**. Aerosols carry bacteria and fungi of saliva and biofilm, and viruses of blood. Wear a **fluid-resistant surgical mask**.
+
+| Must | Must not |
+| :--- | :--- |
+| Be fitted as the maker instructs: both tie strings, adapted to the bridge of the nose | Be touched by hand while worn |
+| Cover nose and mouth, unfolded over chin and upper neck | Hang loosely round the neck while walking about |
+| Be removed by strings and loops only | Be kept on: discard as soon as practicable after use |
+
+
+#### 4. Clothing, Eyewear, Dam and Footwear
+
+### Other Barriers *(TOM p42)*
+
+| Barrier | Rule |
+| :--- | :--- |
+| **Protective clothing** (gown, coat, uniform; reusable or disposable) | When aerosol, splatter or contamination is likely. Change when visibly soiled or after repeated exposure. Remove before eating, drinking, a break or leaving, and at the end of the day |
+| **Eyewear, face shield** | With **side protection**; stops spatter, solutions and chemicals reaching the eyes; for risk of penetrating injury or aerosol |
+| **Rubber dam** | Excellent barrier; limits bacterial splash and splatter of saliva and blood. Use whenever possible *(TOM p42-43)* |
+| **Footwear** | **Enclosed**: protects from dropped sharps and spilt chemicals |
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Aerosol and spatter answer:** mask, eyewear, face shield, gown, rubber dam, and a pre-procedural rinse *(TOM p42, p45)*.
+
+**Must-draw:** Dentist with cap level labels: eyewear, mask, gown, gloves, closed shoes; beside it an arrow from clean to contaminated zone. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Clean versus Contaminated Zone (TOM p41)
+
+| Zone | Example | Flow |
+| --- | --- | --- |
+| Clean | Sterile storage, office | Start here |
+| Contaminated | Instrument cleaning area | End here |
+
+
+##### Which Barrier Protects What (TOM p42)
+
+| Barrier | Protects |
+| --- | --- |
+| Gloves | Hands |
+| Mask | Nose and mouth |
+| Eyewear | Eyes |
+| Rubber dam | Air and operator, at the source |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Dentist with cap level labels: eyewear, mask, gown, gloves, closed shoes; beside it an arrow from clean to contaminated zone.
+
+
+### High-Yield Viva Voce Pearls
+- Direction of work flow? (Answer: From clean to contaminated zone [TOM p41].)
+- Name two clean areas? (Answer: Reception and sterile storage [TOM p41].)
+- Why no carpet? (Answer: It is not impervious [TOM p41].)
+- Floor of the operatory? (Answer: Non-slip with sealed joins [TOM p41].)
+- When is history updated? (Answer: At each recall visit [TOM p41].)
+- Four barriers? (Answer: Gloves, mask, eyewear and gown [TOM p41].)
+- Why are gloves not washed? (Answer: Soap may damage them and fluid may reach the skin [TOM p42].)
+- What if a glove tears? (Answer: Change it at once and wash the hands [TOM p42].)
+- Two commonest sources of aerosol? (Answer: Air rotor handpiece and ultrasonic scaler [TOM p42].)
+- Type of mask needed? (Answer: Fluid-resistant surgical mask [TOM p42].)
+- How is a mask removed? (Answer: By the strings and loops only [TOM p42].)
+- When is the gown removed? (Answer: Before eating, drinking, breaks or leaving [TOM p42].)
+- Extra feature needed on eyewear? (Answer: Adequate side protection [TOM p42].)
+- What does a rubber dam limit? (Answer: Bacterial splash and splatter of saliva and blood [TOM p42].)
+- Type of footwear? (Answer: Enclosed [TOM p42].)
+
+
+---
+
+<a id='om_m03_hand_hygiene'></a>
+## Hand Hygiene
+**Category:** Oral Medicine: Basics | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Single most critical measure for reducing risk (TOM p43).
+- Soap and water when visibly dirty; alcohol rub otherwise (TOM p43).
+- Rub for 30 seconds, thumbs included (TOM p43).
+- Before each patient, after gloves, after body fluids (TOM p43).
+- Povidone-iodine 7.5 percent or chlorhexidine 4 percent (TOM p43).
+
+> [!TIP]
+> **Clinical Pearl:** Gloves do not replace washing: wash when they come off (TOM p43).
+
+> [!NOTE]
+> **Layman's Intuition — Muddy Shoes:**
+> However clean the house, one pair of muddy shoes going from room to room spoils it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss hand hygiene in the dental office.
+* **Short Notes (5 Marks each):** (a) Steps of handwashing; (b) Indications for hand hygiene; (c) Surgical scrub solutions.
+* **Brief Answers (2 Marks each):** (1) Alcohol hand rub; (2) Time of rubbing; (3) Non-touch taps; (4) Wounds on the hand; (5) Strength of chlorhexidine scrub.
+
+
+#### 2. Why and When
+
+### Importance *(TOM p42-43)*
+Microorganisms reach the hands by direct contact with patients or contaminated surfaces and colonize the **top layers of the skin**. Hand hygiene is considered the **single most critical measure** for reducing the risk of transmitting organisms to patients and doctor. (A line is missing on the page just before this sentence.)
+
+### When *(TOM p43)*
+* Before treating **each patient**.
+* When **removing gloves** after care.
+* Whenever hands have touched **body fluids**, contaminated surfaces or equipment.
+* Gloved hands: washed under running water **before and after taking a radiograph**.
+
+
+#### 3. With What
+
+### Agents *(TOM p43)*
+
+| Hands | Agent |
+| :--- | :--- |
+| **Visibly dirty**, or soiled with blood | Nonantimicrobial or antimicrobial **soap and water** |
+| **Not visibly soiled** | **Alcohol-based hand rub** can also be used |
+| **Disinfectant scrub** | Povidone-iodine **7.5 percent** surgical scrub (printed "povidone-iodine and 7.5% surgical scrubs") or **chlorhexidine gluconate 4 percent** |
+
+**Sink:** clean, preferably **non-touch taps**; never the sink used for instrument cleaning. Turn a touch tap with a **paper towel**.
+
+
+#### 4. Steps
+
+### Five Steps *(TOM p43)*
+1. Wet hands with **warm water**.
+2. Dispense an adequate amount of soap.
+3. Rub thoroughly, including the area around **thumb and finger, for 30 seconds**.
+4. Rinse with warm water to remove the soap.
+5. Dry with a proper towel.
+
+### Wounds *(TOM p43)*
+Cover open wounds with a **waterproof dressing**; avoid hand injury during procedures.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Wet, soap, rub 30 seconds, rinse, dry** *(TOM p43)*.
+
+**Must-draw:** Five step strip of hands: wet, soap, rub with a 30 second clock, rinse, towel. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Soap versus Alcohol Rub (TOM p43)
+
+| Point | Soap and water | Alcohol rub |
+| --- | --- | --- |
+| Hands | Visibly dirty | Not visibly soiled |
+
+
+##### Two Scrub Solutions (TOM p43)
+
+| Agent | Strength |
+| --- | --- |
+| Povidone-iodine | 7.5 percent |
+| Chlorhexidine gluconate | 4 percent |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Five step strip of hands: wet, soap, rub with a 30 second clock, rinse, towel.
+
+
+### High-Yield Viva Voce Pearls
+- Most critical single measure against spread? (Answer: Hand hygiene [TOM p43].)
+- Where do organisms settle on the hand? (Answer: Top layers of the skin [TOM p43].)
+- Agent for visibly dirty hands? (Answer: Soap and water [TOM p43].)
+- When may an alcohol rub be used? (Answer: When hands are not visibly soiled [TOM p43].)
+- How long is the rub? (Answer: 30 seconds [TOM p43].)
+- Part often missed in the rub? (Answer: Around the thumb and finger [TOM p43].)
+- Temperature of the water? (Answer: Warm [TOM p43].)
+- Best kind of tap? (Answer: Non-touch [TOM p43].)
+- How to close a touch tap? (Answer: With a paper towel [TOM p43].)
+- Which sink must not be used? (Answer: The one for cleaning instruments [TOM p43].)
+- Povidone-iodine strength? (Answer: 7.5 percent [TOM p43].)
+- Chlorhexidine scrub strength? (Answer: 4 percent [TOM p43].)
+- Three moments for hand hygiene? (Answer: Before each patient, after gloves and after body fluid contact [TOM p43].)
+- Open wound on the hand? (Answer: Waterproof dressing [TOM p43].)
+
+
+---
+
+<a id='om_m03_sanitization_disinfection'></a>
+## Sanitization and Disinfection
+**Category:** Oral Medicine: Basics | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Three levels: sanitization, disinfection, sterilization (TOM p43).
+- Cleaning first: debris blocks later steps (TOM p43).
+- Ultrasonic cleaner: cavitation and implosion (TOM p44).
+- Disinfection leaves spores (TOM p44).
+- Disinfectants may be combined: peroxide with peracetic acid (TOM p44).
+
+> [!TIP]
+> **Clinical Pearl:** You can clean without sterilizing, but you cannot sterilize without cleaning (TOM p43).
+
+> [!NOTE]
+> **Layman's Intuition — Greasy Plate:**
+> Rinse aid does nothing on a plate with dried food. Scrape first, then treat.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p46, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Describe the levels of decontamination of instruments.
+* **Short Notes (5 Marks each):** (a) Methods of decontamination (TB); (b) Ultrasonic cleaning; (c) Chemical disinfectants.
+* **Brief Answers (2 Marks each):** (1) Sanitization; (2) Disinfection; (3) Why presoak instruments; (4) Five chemical disinfectants; (5) Mechanical cleaners.
+
+### Say It Word for Word
+* **Disinfection:** "This is the process by which pathogenic microorganisms are removed from the surface without removing bacterial spores." *(TOM p44)*
+
+
+#### 2. Sanitization
+
+### Cleaning *(TOM p43)*
+Done by washing the surface with **soap and water or detergent**. (The first line of this section is missing on the page, so no exact definition can be quoted.)
+
+* Thorough cleaning is needed **before** disinfection and sterilization: organic and inorganic matter left behind interferes with both.
+* Soil **dries or bakes** onto instruments, is hard to remove and makes later steps ineffective.
+* **Presoak or rinse** surgical instruments to prevent drying of blood and to soften or remove it.
+
+### Mechanical Cleaners *(TOM p43-44)*
+Ultrasonic cleaner, washer decontaminator, washer disinfector, washer-sterilizer.
+
+**Ultrasonic cleaning:** waves of acoustic energy in aqueous solution remove soil by **cavitation and implosion**, disrupting the bonds that hold particles to the surface.
+
+
+#### 3. Disinfection
+
+### Use and Agents *(TOM p44)*
+For articles that **do not penetrate** mucous membrane or skin. By chemical germicides, radiation, ultraviolet rays or heat.
+
+| Group | Agents |
+| :--- | :--- |
+| **Alcohols and aldehydes** | Alcohols, formaldehyde, glutaraldehyde, ortho-phthalaldehyde |
+| **Halogens** | Chlorine and chlorine compounds, iodophors |
+| **Oxidizers** | Hydrogen peroxide, peracetic acid |
+| **Others** | Phenolics, quaternary ammonium compounds |
+
+(The grouping is added here; the agents are the book's.) Used alone or combined, such as **hydrogen peroxide with peracetic acid**.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Spores survive disinfection, not sterilization** *(TOM p44)*.
+
+**Must-draw:** Three beakers: washed, disinfected with spores left, sterile; and an ultrasonic bath with bubbles on an instrument. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Sanitization versus Disinfection versus Sterilization (TOM p43-44)
+
+| Level | What goes | Spores |
+| --- | --- | --- |
+| Sanitization | Soil and debris by washing | Remain |
+| Disinfection | Pathogens | Remain |
+| Sterilization | All bacteria, fungi, viruses | Killed |
+
+
+##### Hand Cleaning versus Ultrasonic Cleaning (TOM p43-44)
+
+| Method | Acts by |
+| --- | --- |
+| Soap and water | Washing |
+| Ultrasonic | Cavitation and implosion |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three beakers: washed, disinfected with spores left, sterile; and an ultrasonic bath with bubbles on an instrument.
+
+
+### High-Yield Viva Voce Pearls
+- Three levels of decontamination? (Answer: Sanitization, disinfection and sterilization [TOM p43].)
+- How is sanitization done? (Answer: Washing with soap and water or detergent [TOM p43].)
+- Why clean first? (Answer: Remaining matter interferes with disinfection and sterilization [TOM p43].)
+- Why presoak instruments? (Answer: To stop blood drying and to soften it [TOM p43].)
+- How does an ultrasonic cleaner work? (Answer: By cavitation and implosion [TOM p44].)
+- Which energy does it use? (Answer: Acoustic energy in water [TOM p44].)
+- Name three other mechanical cleaners? (Answer: Washer decontaminator, washer disinfector and washer-sterilizer [TOM p44].)
+- Define disinfection? (Answer: Removal of pathogens without removing bacterial spores [TOM p44].)
+- Which articles are disinfected? (Answer: Those that do not penetrate mucosa or skin [TOM p44].)
+- Four means of disinfection? (Answer: Chemical germicides, radiation, ultraviolet rays and heat [TOM p44].)
+- Two aldehydes? (Answer: Formaldehyde and glutaraldehyde [TOM p44].)
+- A useful combination? (Answer: Hydrogen peroxide and peracetic acid [TOM p44].)
+- An ammonium disinfectant? (Answer: Quaternary ammonium compounds [TOM p44].)
+
+
+---
+
+<a id='om_m03_sterilization_methods'></a>
+## Sterilization
+**Category:** Oral Medicine: Basics | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Kills all bacteria, fungi, viruses and endospores (TOM p44).
+- Autoclave: 121 C for 20 minutes (TOM p44).
+- Hot air oven: 160 C, 1 hour; heading says 320 F, 2 hours (TOM p44).
+- Glass bead: 210 to 230 C; handle not sterile (TOM p44).
+- Glutaraldehyde 2 percent, activated, at least 6 hours (TOM p44).
+
+> [!TIP]
+> **Clinical Pearl:** Steam beats dry heat because of its latent heat and better penetration (TOM p44).
+
+> [!NOTE]
+> **Layman's Intuition — Steam Burns Worse Than Oven Air:**
+> You can put a hand in a hot oven for a moment, not in steam. Steam gives up its hidden heat.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p46, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** Define sterilization. Describe the methods of sterilization used in dentistry.
+* **Short Notes (5 Marks each):** (a) Moist heat sterilization (TB); (b) Instrument asepsis (TB); (c) Chemical sterilization; (d) Glass bead sterilizer.
+* **Brief Answers (2 Marks each):** (1) Chemisterilant; (2) Principle of the autoclave; (3) Uses of the hot air oven; (4) Ethylene oxide aeration time; (5) Fault of the glass bead sterilizer.
+
+### Say It Word for Word
+* **Sterilization:** "Sterilization kills all bacteria, fungi, virus and bacterial endospores." *(TOM p44)*
+* **Chemisterilants:** "Chemicals used as sterilizing agents are called chemisterilants." *(TOM p44)*
+
+
+#### 2. Methods
+
+### Classification *(TOM p44)*
+Physical, chemical and physiochemical means. Main methods: **steam under pressure, dry heat, chemical**.
+
+| Method | Setting | Use | Note |
+| :--- | :--- | :--- | :--- |
+| **Autoclave** | **121 C, at least 20 minutes** | General | Denatures and coagulates protein |
+| **High pressure vacuum model** | **139 C, 5 minutes**, pressure printed as 332 lb (doubtful) | Practical, fast | |
+| **Hot air oven** | **160 C, holding 1 hour**; the heading gives 320 F for **2 hours** | Glass articles, oils, greases, powders only | Pack loosely |
+| **Glass bead sterilizer** | **210 to 230 C** | Washed root canal instruments and burs | **Handle is not sterilized** |
+| **Ethylene oxide** | | Heat-sensitive equipment | Pack **dry**; aerate **24 hours** |
+| **Glutaraldehyde** | **2 percent**, alkaline, at least **6 hours** | | Shorter time does not kill spores |
+| **Microwave, ultraviolet** | | Other physical methods | |
+
+
+#### 3. Moist Heat
+
+### Autoclave: Why Steam Is Better *(TOM p44)*
+* **Denatures and coagulates** microbial protein.
+* Penetrates better and kills faster than dry heat, owing to the **latent heat of vaporization** in moist heat.
+
+
+#### 4. Dry Heat and Chemicals
+
+### Hot Air Oven *(TOM p44)*
+Denatures the proteins and makes the organism non-viable. 320 F equals 160 C, so the two entries agree in temperature and differ in **time** (conversion added here).
+
+### Ethylene Oxide *(TOM p44)*
+* A wet article forms a thin film of toxic **ethylene glycol**: pack dry.
+* Aerate at least **24 hours**: gas residue can cause **hematological complications**.
+
+### Glutaraldehyde *(TOM p44)*
+Sold as 2 percent solution with an alkali activator; **only the alkaline solution is effective**.
+
+### Pictured Equipment *(TOM p45)*
+Ultraviolet sterilizer and **formalin chamber** (figures only).
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Numbers:** 121 and 20; 139 and 5; 160 and 60; 210 to 230; 2 percent and 6 hours; 24 hours aeration *(TOM p44)*.
+
+**Must-draw:** Autoclave and hot air oven drawn as two boxes with temperature and time; glass bead pot with the handle outside. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Moist Heat versus Dry Heat (TOM p44)
+
+| Point | Autoclave | Hot air oven |
+| --- | --- | --- |
+| Temperature | 121 C | 160 C |
+| Time | 20 minutes | 1 hour (2 hours in the heading) |
+| Penetration | Better | Poorer |
+| Best for | General instruments | Glass, oils, greases, powders |
+
+
+##### Ethylene Oxide versus Glutaraldehyde (TOM p44)
+
+| Point | Ethylene oxide | Glutaraldehyde |
+| --- | --- | --- |
+| Form | Gas | 2 percent solution |
+| Key step | Dry pack, 24 hours aeration | Alkaline activator, 6 hours |
+| Danger | Glycol film, blood effects | Short contact leaves spores |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Autoclave and hot air oven drawn as two boxes with temperature and time; glass bead pot with the handle outside.
+
+
+### High-Yield Viva Voce Pearls
+- Define sterilization? (Answer: Killing of all bacteria, fungi, viruses and bacterial endospores [TOM p44].)
+- What is a chemisterilant? (Answer: A chemical used as a sterilizing agent [TOM p44].)
+- Autoclave temperature and time? (Answer: 121 C for at least 20 minutes [TOM p44].)
+- High pressure vacuum autoclave? (Answer: 139 C for 5 minutes [TOM p44].)
+- Why is moist heat better? (Answer: Better penetration and faster killing from latent heat [TOM p44].)
+- Effect of moist heat on protein? (Answer: Denatures and coagulates [TOM p44].)
+- Hot air oven setting? (Answer: 160 C for 1 hour [TOM p44].)
+- What time does the heading give for 320 F? (Answer: 2 hours [TOM p44].)
+- What is the hot air oven used for? (Answer: Glass, oils, greases and powders [TOM p44].)
+- Glass bead temperature? (Answer: 210 to 230 C [TOM p44].)
+- Fault of the glass bead sterilizer? (Answer: The handle is not sterilized [TOM p44].)
+- Ethylene oxide suits what? (Answer: Heat-sensitive equipment [TOM p44].)
+- Why pack dry for ethylene oxide? (Answer: A film of toxic ethylene glycol forms [TOM p44].)
+- Aeration time? (Answer: At least 24 hours [TOM p44].)
+- Strength of glutaraldehyde? (Answer: 2 percent [TOM p44].)
+- Contact time to sterilize? (Answer: At least 6 hours [TOM p44].)
+- What activates it? (Answer: An alkali [TOM p44].)
+
+
+---
+
+<a id='om_m03_waste_sharps'></a>
+## Dental Waste and Sharps
+**Category:** Oral Medicine: Basics | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Red: disinfect and recycle; yellow: incinerate (TOM p44).
+- Blue puncture proof: sharps; black: domestic waste (TOM p44-45).
+- Seven steps from recovery to minimization (TOM p44-45).
+- The user of a sharp disposes of it (TOM p45).
+- Disinfect every impression before pouring or disposal (TOM p45).
+
+> [!TIP]
+> **Clinical Pearl:** Whoever uses the needle puts it in the box, at once (TOM p45).
+
+> [!NOTE]
+> **Layman's Intuition — Sorting the Laundry:**
+> Sort at the basket, not after the wash. Waste put in the wrong bag cannot be sorted later.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss disposal of dental waste.
+* **Short Notes (5 Marks each):** (a) Color coding of waste bags; (b) Management of sharps; (c) Waste treatment and inertization.
+* **Brief Answers (2 Marks each):** (1) Yellow bag; (2) Inertization; (3) Disposal of extracted teeth; (4) Sharps container; (5) Waste minimization.
+
+
+#### 2. Color Coding
+
+### Waste Segregation *(TOM p44-45)*
+
+| Bag | Contents |
+| :--- | :--- |
+| **Red** | Waste that can be **disinfected and recycled** |
+| **Yellow** | All infectious waste that requires **incineration** |
+| **Blue** (puncture proof) | Sharps: needles, scalpels, glass, burs, acid etch tips, files, blades |
+| **Black** | Domestic waste, drugs, medicines, non-hazardous waste |
+
+These colors are the book's; current official rules may differ (extra note: check the latest national guideline).
+
+
+#### 3. Steps
+
+### Methods to Reduce Release *(TOM p44-45)*
+1. **Recovery:** quantify and differentiate waste.
+2. **Segregation:** different bags.
+3. **Accumulation and storage.**
+4. **Transportation:** special containers and vehicles.
+5. **Treatment:** disinfection and decontamination, so waste is no longer a source of pathogens and is safe to handle.
+6. **Disposal:** incineration, chemical disinfection, wet and dry thermal treatment.
+7. **Inertization:** mixing with **cement and water**.
+8. **Minimization:** reuse and recycle.
+
+
+#### 4. Teeth, Chemicals and Sharps
+
+### Special Items *(TOM p45)*
+* **Extracted teeth:** cleaned of blood and saliva, given to the patient; or wrapped in paper towel or a disposable cup in general waste.
+* **Chemicals:** never into the drain before dilution or making safe.
+* **Impressions:** disinfect before disposal or pouring the cast.
+
+### Sharps *(TOM p45)*
+Used syringes, needles, scalpels, blades. The **healthcare worker who uses them is responsible**.
+* Dispose immediately, carefully, appropriately.
+* Non-reusable needles go into a **puncture-resistant container** right after use.
+* Keep the container away from **visitors and children**.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Yellow burns, red returns, blue pricks, black is the home bin** *(TOM p44-45)*.
+
+**Must-draw:** Four bins in red, yellow, blue and black, each with its contents and fate. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Red versus Yellow Bag (TOM p44)
+
+| Bag | Fate |
+| --- | --- |
+| Red | Disinfected and recycled |
+| Yellow | Incinerated |
+
+
+##### Treatment versus Inertization (TOM p45)
+
+| Step | Meaning |
+| --- | --- |
+| Treatment | Disinfection and decontamination |
+| Inertization | Mixing with cement and water |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four bins in red, yellow, blue and black, each with its contents and fate.
+
+
+### High-Yield Viva Voce Pearls
+- Red bag? (Answer: Waste that can be disinfected and recycled [TOM p44].)
+- Yellow bag? (Answer: Infectious waste for incineration [TOM p44].)
+- Blue bag? (Answer: Sharps; it is puncture proof [TOM p44].)
+- Black bag? (Answer: Domestic waste, drugs and non-hazardous waste [TOM p45].)
+- Where do burs go? (Answer: Blue puncture proof bag [TOM p44].)
+- What is inertization? (Answer: Mixing waste with cement and water [TOM p45].)
+- Three ways of final disposal? (Answer: Incineration, chemical disinfection and thermal treatment [TOM p45].)
+- Purpose of waste treatment? (Answer: Waste is no longer a source of pathogens [TOM p45].)
+- What is done with an extracted tooth? (Answer: Given to the patient or wrapped and put in general waste [TOM p45].)
+- Rule for chemicals? (Answer: Never into the drain before dilution or making safe [TOM p45].)
+- Rule for impressions? (Answer: Disinfect before disposal or pouring [TOM p45].)
+- Who is responsible for a used needle? (Answer: The worker who used it [TOM p45].)
+- Container for needles? (Answer: Puncture-resistant sharps container [TOM p45].)
+- Where is it kept? (Answer: Out of reach of visitors and children [TOM p45].)
+
+
+---
+
+<a id='om_m03_training_water_radiography'></a>
+## Training, Immunization, Waterlines, Mouth Rinses and Infection Control in Radiography
+**Category:** Oral Medicine: Basics | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Continued education on infection control, regularly (TOM p45).
+- Vaccinate staff against preventable diseases (TOM p45).
+- Flush lines 2 minutes at the start, 30 seconds between patients (TOM p45).
+- Sterile irrigant for all surgery (TOM p45).
+- Radiography: touch little, cover what you touch (TOM p45).
+
+> [!TIP]
+> **Clinical Pearl:** In radiography a sheet of plastic wrap saves a round of disinfection (TOM p45).
+
+> [!NOTE]
+> **Layman's Intuition — Cover on the Remote:**
+> A plastic cover on the remote is peeled off in a second. Cleaning between the buttons takes minutes.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss infection control in dental radiography.
+* **Short Notes (5 Marks each):** (a) Infection control in radiography; (b) Waterlines and water quality; (c) Immunization of dental staff; (d) Pre-procedural mouth rinse.
+* **Brief Answers (2 Marks each):** (1) Flushing time of waterlines; (2) Barriers used on X-ray equipment; (3) Disinfectant for X-ray equipment; (4) Sterile irrigants; (5) Gloves of the radiographer.
+
+
+#### 2. Staff
+
+### Training *(TOM p45)*
+All staff are trained in infection control, told of the hazards to themselves and those they can pass to patients. **Continued education** is held regularly.
+
+### Immunization *(TOM p45)*
+Staff are exposed to many common **vaccine preventable** diseases from patients and the community. Immunization substantially lowers the chance of catching them and of passing them to staff and patients.
+
+
+#### 3. Water and Mouth Rinse
+
+### Waterlines *(TOM p45)*
+Air and water lines entering the mouth (handpieces, ultrasonic scalers, air/water syringes) are flushed:
+* at least **2 minutes** at the start of the day;
+* **30 seconds** between patients.
+
+**Sterile water or sterile saline** for all surgical procedures.
+
+### Mouth Rinse *(TOM p45)*
+Pre-procedural rinsing with an **antimicrobial solution** reduces the number of bacteria in the mouth.
+
+
+#### 4. Radiography
+
+### Before *(TOM p45)*
+Best method: **touch as few areas as possible**. Cover every surface that will be touched with **plastic wrap, plastic backed paper or aluminum foil**; then surface disinfectant is not needed afterwards.
+
+### After *(TOM p45)*
+* If not covered, the unit surface becomes contaminated with **blood and saliva**: clean with a disposable towel.
+* Do not touch walls or other surfaces with contaminated gloves.
+* **Diluted sodium hypochlorite** routinely for X-ray equipment and accessories, especially those **without stainless steel** parts; immediately after use and before the next patient.
+* Radiographers wash hands **before and after** each patient and use a pair of **sterile latex or polythene gloves** for each.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **2 minutes in the morning, 30 seconds between patients** *(TOM p45)*.
+
+**Must-draw:** X-ray head, cone and switch wrapped in plastic; beside it a tap with 2 min and 30 s clocks. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Covered versus Uncovered X-ray Unit (TOM p45)
+
+| Unit | After the patient |
+| --- | --- |
+| Covered | No surface disinfectant needed |
+| Uncovered | Clean, then diluted hypochlorite |
+
+
+##### Flushing Times (TOM p45)
+
+| When | Time |
+| --- | --- |
+| Start of the day | 2 minutes |
+| Between patients | 30 seconds |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** X-ray head, cone and switch wrapped in plastic; beside it a tap with 2 min and 30 s clocks.
+
+
+### High-Yield Viva Voce Pearls
+- How often is infection control education given? (Answer: Regularly, as a continued program [TOM p45].)
+- Why immunize dental staff? (Answer: They meet vaccine preventable diseases [TOM p45].)
+- Flushing at the start of the day? (Answer: At least 2 minutes [TOM p45].)
+- Flushing between patients? (Answer: 30 seconds [TOM p45].)
+- Three devices with waterlines? (Answer: Handpiece, ultrasonic scaler and air/water syringe [TOM p45].)
+- Irrigant for surgery? (Answer: Sterile water or sterile saline [TOM p45].)
+- Purpose of a pre-procedural rinse? (Answer: To reduce the bacteria in the mouth [TOM p45].)
+- Best way to limit spread in radiography? (Answer: Touch as few areas as possible [TOM p45].)
+- Three covering materials? (Answer: Plastic wrap, plastic backed paper and aluminum foil [TOM p45].)
+- Benefit of covering? (Answer: No surface disinfectant is needed afterwards [TOM p45].)
+- Disinfectant for X-ray equipment? (Answer: Diluted sodium hypochlorite [TOM p45].)
+- For which parts especially? (Answer: Those without stainless steel [TOM p45].)
+- Gloves of the radiographer? (Answer: A sterile latex or polythene pair for each patient [TOM p45].)
 
 
 ---
@@ -93796,6 +94746,25 @@ Head not centred - ramus and posterior teeth **unequally magnified**: the side *
 | **TNM** | T 2 and 4 cm; N 3 and 6 cm | Denoix 1940s, UICC (TOM p38) |
 | **AJC stages** | 3: T3 or N1; 4A: T4 or N2; 4B: N3; 4C: M1 | Stage 1 T1, stage 2 T2 (TOM p38) |
 | **Dukes** | A 100, B 70, C 30 percent cure | Bowel cancer (TOM p38) |
+
+
+#### 45. Oral Medicine Chapter 3: Infection Control
+
+| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Chain** | Source, mode, entry | Prodromal patients and healthy carriers count (TOM p40) |
+| **Hepatitis B** | 2 percent carriers | Blood, saliva, semen, vaginal fluid (TOM p40) |
+| **HIV** | Blood, semen, vaginal secretion, breast milk | Saliva: not demonstrated (TOM p41) |
+| **Standard precautions** | All patients are carriers | Replaced universal precautions (TOM p41) |
+| **Surfaces** | Critical, semicritical, noncritical, environmental | Tissue, mucosa, skin, none (TOM p41) |
+| **Handwash** | 30 seconds | Povidone-iodine 7.5, chlorhexidine 4 percent (TOM p43) |
+| **Autoclave** | 121 C, 20 minutes; 139 C, 5 minutes | Latent heat (TOM p44) |
+| **Hot air oven** | 160 C, 1 hour; heading 320 F, 2 hours | Glass, oils, greases, powders (TOM p44) |
+| **Glass bead** | 210 to 230 C | Handle not sterile (TOM p44) |
+| **Glutaraldehyde; ethylene oxide** | 2 percent, 6 hours; aerate 24 hours | Alkaline; pack dry (TOM p44) |
+| **Waste bags** | Red, yellow, blue, black | Recycle, incinerate, sharps, domestic (TOM p44-45) |
+| **Waterlines** | 2 minutes; 30 seconds | Start of day; between patients (TOM p45) |
+| **Radiography** | Cover surfaces | Diluted sodium hypochlorite (TOM p45) |
 
 
 ### High-Yield Viva Voce Pearls

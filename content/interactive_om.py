@@ -1813,3 +1813,23 @@ PAIRS.extend([
     {"id": "comp_m02_gs", "title": "Grading versus Staging (TOM p37)", "table": [["Grading", "Differentiation under the microscope"], ["Staging", "Extent of spread in the patient"]]},
     {"id": "comp_m02_ge", "title": "Genetic versus Epigenetic (TOM p35)", "table": [["Genetic", "Change in DNA"], ["Epigenetic", "Change in activators or suppressors"]]},
 ])
+
+
+# ---- TOM Chapter 3 (infection control)
+PRESETS.update({
+    "om_m03_standard_precautions_surfaces": {"title": "Classification of Surfaces (TOM p41)", "types": [{"name": "Critical", "badge": "Sterilize", "hemodynamics": "Tissue | Blood", "summary": "Scalpel blades, burs, forceps, probes, files, implants."}, {"name": "Semicritical", "badge": "High level", "hemodynamics": "Mucosa", "summary": "Mirror, handpiece, impression tray, condenser."}, {"name": "Noncritical", "badge": "Intermediate", "hemodynamics": "Intact skin", "summary": "Light handle, tray, chair control."}, {"name": "Environmental", "badge": "Sanitize", "hemodynamics": "No contact", "summary": "Floor and door handles."}]},
+    "om_m03_sterilization_methods": {"title": "Methods of Sterilization (TOM p44)", "types": [{"name": "Autoclave", "badge": "Moist heat", "hemodynamics": "121 C | 20 minutes", "summary": "Latent heat, best penetration."}, {"name": "Hot air oven", "badge": "Dry heat", "hemodynamics": "160 C | 1 hour", "summary": "Glass, oils, greases, powders."}, {"name": "Glass bead", "badge": "Chairside", "hemodynamics": "210 to 230 C", "summary": "Handle is not sterilized."}, {"name": "Ethylene oxide", "badge": "Gas", "hemodynamics": "Dry pack | 24 hours aeration", "summary": "Heat-sensitive equipment."}, {"name": "Glutaraldehyde", "badge": "2 percent", "hemodynamics": "Alkaline | 6 hours", "summary": "Shorter contact leaves spores."}]},
+    "om_m03_waste_sharps": {"title": "Color Coding of Waste (TOM p44-45)", "types": [{"name": "Red", "badge": "Recycle", "hemodynamics": "Disinfect first", "summary": "Waste that can be disinfected and recycled."}, {"name": "Yellow", "badge": "Incinerate", "hemodynamics": "Infectious", "summary": "All infectious waste for incineration."}, {"name": "Blue", "badge": "Puncture proof", "hemodynamics": "Sharps", "summary": "Needles, blades, burs, files."}, {"name": "Black", "badge": "Domestic", "hemodynamics": "Non-hazardous", "summary": "Domestic waste, drugs and medicines."}]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m03_bead", "title": "Pot of Hot Beads", "clue": "Small chairside pot holding glass beads at 210 to 230 C with a file standing in it.", "diagnosis": "Glass bead sterilizer.", "viva_pearl": "The handle stays unsterile (TOM p44)."},
+    {"id": "spot_m03_blue", "title": "Which Bag", "clue": "Used needle, bur and acid etch tip lie on the tray after treatment.", "diagnosis": "Blue puncture proof bag.", "viva_pearl": "The person who used the sharp disposes of it (TOM p44-45)."},
+    {"id": "spot_m03_mask", "title": "Mask Round the Neck", "clue": "Between patients the dentist walks to reception with the mask hanging loosely below the chin.", "diagnosis": "Breach of mask rules.", "viva_pearl": "Remove by the strings and discard as soon as practicable (TOM p42)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m03_us", "title": "Universal versus Standard Precautions (TOM p41)", "table": [["Universal", "Blood-borne only"], ["Standard", "All body fluids"]]},
+    {"id": "comp_m03_ds", "title": "Disinfection versus Sterilization (TOM p44)", "table": [["Disinfection", "Spores survive"], ["Sterilization", "Spores killed"]]},
+    {"id": "comp_m03_md", "title": "Moist versus Dry Heat (TOM p44)", "table": [["Moist", "121 C, 20 minutes"], ["Dry", "160 C, 1 hour"]]},
+])

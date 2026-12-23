@@ -12775,3 +12775,147 @@ LAYMAN_ANALOGIES.update({
 })
 
 FLASHCARDS.update(_cards25(_chapters_of("om_neoplasm")))
+
+
+# ---------------------------------------------------------------- TOM Chapter 3 (infection control)
+
+def _scalpel03(x, y, col="#e2e8f0"):
+    return _path(f"M{x - 34} {y + 4} h36 l28 -12 q4 10 -10 16 h-54 Z", "#94a3b8", 1.2, col)
+
+
+def _mirror03(x, y):
+    return _path(f"M{x - 34} {y + 8} L{x + 12} {y - 4}", "#cbd5e1", 4) + _oval(x + 22, y - 7, 12, 10, "#bae6fd", "#cbd5e1", 2.5)
+
+
+def _drop03(x, y, s=1.0, col="#38bdf8"):
+    return _path(f"M{x} {y - 10 * s} q{9 * s} {11 * s} 0 {18 * s} q{-9 * s} {-7 * s} 0 {-18 * s} Z", col, 1, col)
+
+
+def _svg_m03_chain():
+    def c(x, y):
+        r = ""
+        for i, (n, ls, col) in enumerate((("SOURCE", ("overt infection", "prodromal stage", "healthy carrier"), _RED), ("MODE", ("direct contact", "indirect: fomite, vector", "airborne"), _YEL), ("ENTRY", ("inhalation, ingestion", "skin abrasion", "mucous membrane"), "#93c5fd"))):
+            xx = x - 250 + 250 * i
+            r += f'<rect x="{xx - 100}" y="{y - 74}" width="200" height="56" rx="28" fill="#13223e" stroke="{col}" stroke-width="8"/>' + _t(xx, y - 41, n, col, 15, weight="700") + "".join(_t(xx, y + 12 + 20 * j, s, _WHT, 12) for j, s in enumerate(ls))
+        return r + "".join(_path(f"M{x + k - 38} {y - 46} h76", "#94a3b8", 8) for k in (-125, 125))
+    return _m12("CHAIN OF INFECTION (TOM p40-41)", [("BREAK ONE LINK AND IT STOPS", c, [])],
+        [("HBV: 2 percent carriers", _YEL), ("HIV: blood, semen, milk", _RED), ("Herpes: vesicle, saliva", _WHT), ("TB: cough, sneeze", _WHT)],
+        [("Saliva transmits hepatitis B; transmission of HIV by saliva has not been demonstrated", _GRN)], cap=12, art=180)
+
+
+def _svg_m03_surf():
+    imp = lambda x, y: _path(f"M{x - 30} {y - 8} h60 v14 h-60 Z", "#94a3b8", 1.5, "#475569") + _oval(x, y + 14, 20, 6, "#334155", "#94a3b8")
+    p = lambda f, col: (lambda x, y: _oval(x, y, 62, 46, "#13223e", col, 2.5) + f(x, y))
+    door = lambda x, y: f'<rect x="{x - 20}" y="{y - 32}" width="40" height="64" fill="#7c2d12" stroke="#fdba74"/>' + _oval(x + 11, y + 2, 4, 4, _YEL)
+    lamp = lambda x, y: _path(f"M{x - 32} {y - 12} Q{x} {y - 36} {x + 32} {y - 12} Z", "#e2e8f0", 2, "#fde68a") + _path(f"M{x - 30} {y - 8} v22 M{x + 30} {y - 8} v22", "#94a3b8", 6)
+    return _m12("CLASSIFICATION OF SURFACES (TOM p41)", [
+        ("CRITICAL", p(_scalpel03, _RED), [("Penetrates tissue, meets blood", _WHT), ("STERILIZE", _RED)]), ("SEMICRITICAL", p(_mirror03, "#fb923c"), [("Touches mucosa", _WHT), ("HIGH LEVEL DISINFECTION AND STERILIZATION", "#fb923c")]),
+        ("NONCRITICAL", p(lamp, _YEL), [("Intact skin only", _WHT), ("INTERMEDIATE DISINFECTION", _YEL)]), ("ENVIRONMENTAL", p(door, _GRN), [("No patient contact", _WHT), ("SANITIZE", _GRN)])],
+        [("Universal: blood", _WHT), ("Standard: all body fluids", _YEL), ("All patients taken as carriers", _RED)],
+        [("Handpiece: heat sterilize after each patient", _GRN)], cap=64, art=120)
+
+
+def _svg_m03_ppe():
+    def d(x, y):
+        r = _path(f"M{x - 44} {y - 28} Q{x} {y - 42} {x + 44} {y - 28} L{x + 40} {y + 72} H{x - 40} Z", "#93c5fd", 1.5, "#e0f2fe") + _path(f"M{x - 42} {y - 24} L{x - 66} {y + 28} M{x + 42} {y - 24} L{x + 66} {y + 28}", "#e0f2fe", 16) + _oval(x - 68, y + 38, 11, 13, "#38bdf8") + _oval(x + 68, y + 38, 11, 13, "#38bdf8")
+        r += _oval(x, y - 66, 27, 32, _SKN, "#7c2d12") + _path(f"M{x - 27} {y - 72} Q{x} {y - 122} {x + 27} {y - 72} Z", "#334155", 1, "#334155") + f'<rect x="{x - 27}" y="{y - 76}" width="54" height="15" rx="6" fill="#a5f3fc" stroke="#0891b2" stroke-width="2"/>' + _path(f"M{x - 22} {y - 56} h44 q-2 24 -22 24 q-20 0 -22 -24 Z", "#0d9488", 1.5, "#5eead4")
+        r += _path(f"M{x - 30} {y + 78} h24 v14 h-24 Z M{x + 6} {y + 78} h24 v14 h-24 Z", "#e2e8f0", 1.5, "#475569")
+        return r + _lb30(x, y, [(27, -68, "eyewear, side shield", "#a5f3fc", 1), (20, -46, "fluid-resistant mask", "#5eead4", 1), (78, 38, "single-use gloves", "#38bdf8", 1), (-40, 10, "gown", "#e0f2fe", -1), (-30, 86, "enclosed shoes", "#cbd5e1", -1)], 92)
+    def z(x, y):
+        r = f'<rect x="{x - 170}" y="{y - 74}" width="140" height="130" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="2"/><rect x="{x + 30}" y="{y - 74}" width="140" height="130" rx="8" fill="#450a0a" stroke="#ef4444" stroke-width="2"/>'
+        r += _t(x - 100, y - 50, "CLEAN", _GRN, 14, weight="700") + _t(x + 100, y - 50, "CONTAMINATED", _RED, 13, weight="700")
+        for k, ls in ((-100, ("office, staff room", "waiting, reception", "sterile storage")), (100, ("patient care area", "instrument cleaning"))):
+            r += "".join(_t(x + k, y - 20 + 22 * i, s, _WHT, 11.5) for i, s in enumerate(ls))
+        return r + _arr(x - 26, y, x + 26, y, _YEL, 4) + _t(x, y + 80, "Work flows one way. Floor non-slip, no carpet", _YEL, 12)
+    return _m12("BARRIERS AND ZONES (TOM p41-42)", [("BARRIER PROTECTION", d, []), ("ZONES", z, [])],
+        [("Aerosol: air rotor, scaler", _RED), ("Mask: touch strings only", _WHT), ("Never wash gloves", _WHT), ("Rubber dam", _GRN)],
+        [("Remove the gown before eating, drinking, a break or leaving", _YEL)], cap=12, art=215)
+
+
+def _svg_m03_hand():
+    wet = lambda x, y: _hand28(x, y + 14) + _path(f"M{x - 34} {y - 78} h40 q16 0 16 16", "#cbd5e1", 9) + "".join(_drop03(x + 22, y - 46 + 18 * i, 0.8) for i in range(3))
+    soap = lambda x, y: _hand28(x, y + 14) + _oval(x - 4, y + 16, 24, 14, "#fef9c3", "#fde047", 1.5)
+    def rub(x, y):
+        b = "".join(_oval(x + a, y + c, k, k, "#e0f2fe", "#7dd3fc", 1) for a, c, k in ((-22, 0, 8), (-6, 12, 10), (14, 2, 9), (30, 16, 7), (-14, 30, 7), (10, 28, 9), (48, -4, 7)))
+        return _hand28(x, y + 14) + b + _oval(x + 50, y - 62, 20, 20, "#0b1329", _YEL, 2.5) + _line(x + 50, y - 62, x + 50, y - 76, _YEL) + _line(x + 50, y - 62, x + 60, y - 56, _YEL)
+    rinse = lambda x, y: _hand28(x, y + 14) + "".join(_drop03(x + a, y + c, 0.9) for a, c in ((-24, -10), (0, 4), (20, -8), (34, 16), (-10, 30)))
+    dry = lambda x, y: _hand28(x, y + 6) + f'<rect x="{x - 46}" y="{y + 4}" width="88" height="54" rx="5" fill="#f8fafc" stroke="#94a3b8"/>' + "".join(_line(x - 46, y + 16 + 12 * i, x + 42, y + 16 + 12 * i, "#cbd5e1") for i in range(4))
+    return _m12("HANDWASHING (TOM p43)", [("1 WET", wet, [("Warm water", _WHT)]), ("2 SOAP", soap, [("Adequate amount", _WHT)]), ("3 RUB", rub, [("30 seconds, thumb too", _YEL)]), ("4 RINSE", rinse, [("Warm water", _WHT)]), ("5 DRY", dry, [("Proper towel", _WHT)])],
+        [("Before each patient", _WHT), ("After removing gloves", _WHT), ("After body fluid contact", _RED), ("Dirty hands: soap", _YEL)],
+        [("Scrub: povidone-iodine 7.5 percent or chlorhexidine 4 percent.   Alcohol rub if hands are not visibly soiled", _GRN)], cap=36, art=170)
+
+
+def _svg_m03_disf():
+    def dish(n):
+        def d(x, y):
+            r = _oval(x, y, 58, 50, "#fef3c7", "#94a3b8", 4)
+            if n == 0: r += "".join(_rod27(x + a, y + b, k, "#7e22ce", 7) for a, b, k in ((-28, -14, 20), (6, -26, 70), (28, 0, 130), (-8, 6, 10), (12, 26, 50))) + _dots([(x - 34, y + 16), (x + 34, y - 20), (x - 14, y + 30)], 5, "#dc2626")
+            if n <= 1: r += "".join(_oval(x + a, y + b, 6, 5, "#0f766e", "#042f2e", 2) for a, b in ((-20, 10), (22, -12), (4, 14), (-6, -14)))
+            return r
+        return d
+    def u(x, y):
+        r = _path(f"M{x - 70} {y - 34} V{y + 44} H{x + 70} V{y - 34}", "#cbd5e1", 4, "#0c4a6e") + "".join(_oval(x + a, y + b, k, k, "#e0f2fe", "#7dd3fc", 1) for a, b, k in ((-48, 26, 5), (-30, 8, 4), (-12, 30, 6), (10, -8, 4), (28, 26, 5), (48, 8, 6), (46, 34, 4), (-52, -8, 4)))
+        return r + _mirror03(x, y + 8) + "".join(_path(f"M{x + a} {y + 62} q8 -9 16 0 t16 0", _YEL, 2) for a in (-54, -16, 22))
+    return _m12("LEVELS OF DECONTAMINATION (TOM p43-44)", [("ULTRASONIC CLEANER", u, [("Cavitation and implosion", _YEL)]), ("SANITIZED", dish(0), [("Soil washed off", _WHT)]), ("DISINFECTED", dish(1), [("Pathogens gone, spores stay", _YEL)]), ("STERILE", dish(2), [("Nothing alive", _GRN)])],
+        [("Presoak: blood must not dry", _RED), ("Debris blocks the next step", _WHT), ("Peroxide with peracetic acid", _WHT)],
+        [("Alcohol, chlorine, aldehydes, iodophor, peroxide, phenolic, quaternary ammonium", _GRN)], cap=36, art=145)
+
+
+def _svg_m03_ster():
+    def a(x, y):
+        return f'<rect x="{x - 48}" y="{y - 40}" width="96" height="98" rx="10" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>' + f'<rect x="{x - 54}" y="{y - 50}" width="108" height="13" rx="5" fill="#94a3b8"/>' + _oval(x, y - 66, 15, 15, "#f8fafc", "#475569", 2) + _line(x, y - 66, x + 8, y - 74, "#dc2626") + "".join(_path(f"M{x + k} {y + 34} q-8 -12 0 -22 q8 -10 0 -22", "#38bdf8", 3) for k in (-24, 0, 24)) + _path(f"M{x - 40} {y + 58} v14 M{x + 40} {y + 58} v14", "#64748b", 7)
+    def h(x, y):
+        return f'<rect x="{x - 60}" y="{y - 58}" width="120" height="120" rx="6" fill="#94a3b8" stroke="#e2e8f0" stroke-width="2"/><rect x="{x - 48}" y="{y - 46}" width="96" height="78" fill="#450a0a" stroke="#1e293b"/>' + "".join(_path(f"M{x + k} {y + 44} q6 -5 12 0 t12 0", "#ef4444", 3) for k in (-42, -6, 24)) + _line(x - 48, y - 4, x + 48, y - 4, "#fca5a5") + "".join(f'<rect x="{x + k}" y="{y - 30}" width="14" height="25" rx="3" fill="#bae6fd" stroke="#e0f2fe"/>' for k in (-34, -8, 18)) + _oval(x, y + 14, 16, 12, "#fde68a", "#b45309")
+    def g(x, y):
+        return _path(f"M{x - 38} {y - 8} V{y + 56} H{x + 38} V{y - 8}", "#cbd5e1", 3, "#7c2d12") + "".join(_oval(x + p, y + q, 4.5, 4.5, "#e0f2fe", "#7dd3fc", 1) for q in range(4, 54, 10) for p in range(-30, 34, 10)) + _path(f"M{x} {y + 40} V{y - 26}", "#e2e8f0", 3) + f'<rect x="{x - 7}" y="{y - 62}" width="14" height="36" rx="4" fill="#ef4444"/>' + _t(x + 14, y - 42, "not sterile", _RED, 11, "start")
+    def c(x, y):
+        return f'<rect x="{x - 58}" y="{y - 34}" width="52" height="86" rx="8" fill="#a3e635" stroke="#e2e8f0"/><rect x="{x - 42}" y="{y - 50}" width="20" height="18" fill="#64748b"/>' + _t(x - 32, y + 6, "2%", "#1a2e05", 15, weight="700") + _path(f"M{x + 14} {y - 40} h40 q8 0 8 10 v68 q0 12 -10 12 h-36 q-10 0 -10 -12 v-68 q0 -10 8 -10 Z", "#e2e8f0", 1.5, "#475569") + _t(x + 34, y + 2, "EtO", _WHT, 13, weight="700")
+    return _m12("STERILIZATION (TOM p44)", [("AUTOCLAVE", a, [("121 C, 20 minutes", _YEL), ("Vacuum: 139 C, 5 minutes", _WHT)]), ("HOT AIR OVEN", h, [("160 C, 1 hour (heading: 2 hours)", _YEL), ("Glass, oil, grease, powder", _WHT)]), ("GLASS BEAD", g, [("210 to 230 C", _YEL), ("Files, burs", _WHT)]), ("CHEMICAL", c, [("Glutaraldehyde: 6 hours", _YEL), ("Ethylene oxide: air 24 hours", _WHT)])],
+        [("Latent heat: steam wins", _GRN), ("Pack dry for ethylene oxide", _WHT), ("Alkali activates aldehyde", _WHT)],
+        [("Kills bacteria, fungi, viruses and endospores", _WHT)], cap=60, art=165)
+
+
+def _svg_m03_waste():
+    def b(col, edge, art):
+        return lambda x, y: _path(f"M{x - 42} {y - 38} H{x + 42} L{x + 34} {y + 58} H{x - 34} Z", edge, 2.5, col) + f'<rect x="{x - 48}" y="{y - 52}" width="96" height="14" rx="5" fill="{edge}"/>' + art(x, y)
+    fire = lambda x, y: _path(f"M{x} {y - 22} q26 26 10 46 q-10 12 -22 0 q-14 -18 2 -28 q0 10 6 10 q8 -8 4 -28 Z", "#b91c1c", 1.5, "#ef4444")
+    rec = lambda x, y: _path(f"M{x - 18} {y + 16} A22 22 0 1 1 {x + 18} {y + 16}", "#ffffff", 4) + _path(f"M{x + 26} {y + 4} L{x + 18} {y + 18} L{x + 6} {y + 9}", "#ffffff", 3)
+    ndl = lambda x, y: _path(f"M{x - 20} {y - 14} l28 28 M{x + 8} {y + 14} l14 14", "#ffffff", 4) + _path(f"M{x - 26} {y - 8} l12 -12", "#ffffff", 4)
+    home = lambda x, y: _path(f"M{x - 22} {y + 4} L{x} {y - 16} L{x + 22} {y + 4} M{x - 15} {y} V{y + 26} H{x + 15} V{y}", "#ffffff", 3)
+    return _m12("WASTE BAGS (TOM p44-45)", [("RED", b("#b91c1c", "#fca5a5", rec), [("Disinfect and recycle", _WHT)]), ("YELLOW", b("#eab308", "#fef08a", fire), [("Infectious: incinerate", _WHT)]), ("BLUE", b("#1d4ed8", "#93c5fd", ndl), [("Puncture proof: sharps", _WHT)]), ("BLACK", b("#111827", "#9ca3af", home), [("Domestic waste, drugs", _WHT)])],
+        [("Recover, segregate, store", _WHT), ("Transport, treat, dispose", _WHT), ("Inertize: cement and water", _YEL), ("Minimize: reuse, recycle", _GRN)],
+        [("The user of the sharp disposes of it at once", _RED)], cap=36, art=145)
+
+
+def _svg_m03_xray():
+    def x1(x, y):
+        r = _path(f"M{x - 160} {y - 50} L{x - 70} {y - 50}", "#94a3b8", 12) + f'<rect x="{x - 76}" y="{y - 78}" width="92" height="62" rx="16" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/><rect x="{x + 16}" y="{y - 62}" width="50" height="30" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>'
+        r += _path(f"M{x - 84} {y - 86} H{x + 74} V{y - 8} H{x - 84} Z", "#38bdf8", 2.5, "none", "6,4") + _t(x, y + 10, "plastic wrap, foil or plastic backed paper", "#7dd3fc", 11.5)
+        return r + f'<rect x="{x - 36}" y="{y + 30}" width="72" height="42" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="6,4"/>' + _oval(x, y + 51, 9, 9, "#ef4444") + _t(x + 46, y + 56, "switch", _WHT, 11.5, "start")
+    def w(x, y):
+        r = ""
+        for k, big, s, c in ((-80, "2 min", "start of the day", _YEL), (80, "30 s", "between patients", _GRN)):
+            r += _oval(x + k, y - 30, 46, 46, "#0b1329", c, 4) + _t(x + k, y - 24, big, c, 19, weight="700") + _t(x + k, y + 40, s, _WHT, 12)
+        return r + "".join(_drop03(x, y - 60 + 22 * i, 0.9) for i in range(4)) + _t(x, y + 70, "Surgery: sterile water or saline", _RED, 12)
+    return _m12("RADIOGRAPHY AND WATERLINES (TOM p45)", [("COVER WHAT YOU TOUCH", x1, []), ("FLUSH THE LINES", w, [])],
+        [("Touch few areas", _YEL), ("Diluted hypochlorite", _WHT), ("New gloves each patient", _WHT), ("Vaccinate the staff", _GRN)],
+        [("Wash hands before and after each patient; rinse the mouth with an antimicrobial before the procedure", _WHT)], cap=12, art=190)
+
+
+REGISTRY.update({
+    "om_m03_transmission_infections": _svg_m03_chain, "om_m03_standard_precautions_surfaces": _svg_m03_surf, "om_m03_unit_design_barrier_protection": _svg_m03_ppe, "om_m03_hand_hygiene": _svg_m03_hand,
+    "om_m03_sanitization_disinfection": _svg_m03_disf, "om_m03_sterilization_methods": _svg_m03_ster, "om_m03_waste_sharps": _svg_m03_waste, "om_m03_training_water_radiography": _svg_m03_xray,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m03_transmission_infections": {"title": "Relay Race", "analogy": "The germ is a baton. No runner, no hand, or no next runner, and the race ends."},
+    "om_m03_standard_precautions_surfaces": {"title": "Every Wire Is Live", "analogy": "An electrician treats each wire as live. You treat each patient as a carrier, without asking."},
+    "om_m03_unit_design_barrier_protection": {"title": "Raincoat Before the Rain", "analogy": "The handpiece makes the rain. Coat, glasses and mask go on before, and come off before lunch."},
+    "om_m03_hand_hygiene": {"title": "Muddy Shoes", "analogy": "However clean the house, one pair of muddy shoes going from room to room spoils it."},
+    "om_m03_sanitization_disinfection": {"title": "Greasy Plate", "analogy": "Rinse aid does nothing on a plate with dried food. Scrape first, then treat."},
+    "om_m03_sterilization_methods": {"title": "Steam Burns Worse Than Oven Air", "analogy": "You can put a hand in a hot oven for a moment, not in steam. Steam gives up its hidden heat."},
+    "om_m03_waste_sharps": {"title": "Sorting the Laundry", "analogy": "Sort at the basket, not after the wash. Waste put in the wrong bag cannot be sorted later."},
+    "om_m03_training_water_radiography": {"title": "Cover on the Remote", "analogy": "A plastic cover on the remote is peeled off in a second. Cleaning between the buttons takes minutes."},
+})
+
+FLASHCARDS.update(_cards25(_chapters_of("om_infection_control")))
