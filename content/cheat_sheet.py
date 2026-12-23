@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704), 1.
 """
 
 CHAPTERS = [
@@ -1060,6 +1060,16 @@ CHAPTERS = [
 | **Calcium and magnesium** | 800 mg; 50 to 400 mg | Tetany below 1.30 mEq/L magnesium (TOM p933-934) |
 | **Sodium and potassium** | 0.5 g salt; 2 to 4 g | Low potassium: absent reflexes (TOM p934) |
 | **Malabsorption syndrome** | Sprue, celiac disease | Fungiform papillae persist for a time (TOM p934) |"""
+            },
+            {
+                "title": "43. Oral Medicine Chapter 1: Introduction",
+                "content": """| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Stomatology** | Science of the oral cavity | Structure, function, disease (TOM p28) |
+| **1926, 1933, 1945** | Gies; definition; American Academy | WHO trends study 1989 (TOM p28) |
+| **Goal** | Education, research, service | For professionals and the public (TOM p28) |
+| **Compromised patients** | Four reasons for the rise | Age, ambulatory care, longer life, access (TOM p29) |
+| **Imaging** | Useful in orofacial pain | Not in mucosal soft-tissue lesions (TOM p29) |"""
             }
         ]
     }

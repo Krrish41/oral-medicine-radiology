@@ -1776,3 +1776,18 @@ PAIRS.extend([
     {"id": "comp_m36_pot", "title": "Low versus High Potassium (TOM p934)", "table": [["Low", "Reflexes absent"], ["High", "Tingling of extremities"]]},
     {"id": "comp_m36_lcp", "title": "Histiocytosis versus Periodontitis (DMR p701)", "table": [["Histiocytosis", "Starts at mid root"], ["Periodontitis", "Starts at the crest"]]},
 ])
+
+
+# ---- TOM Chapter 1 (introduction)
+PRESETS.update({
+    "om_m01_definition_history_goals": {"title": "Goal of Oral Medicine (TOM p28)", "types": [{"name": "Education", "badge": "Three levels", "hemodynamics": "Predoctoral | Postdoctoral | Continuing", "summary": "Training of the healthcare professional."}, {"name": "Research", "badge": "Biology", "hemodynamics": "Oral disease", "summary": "Activities in biology as related to oral disease."}, {"name": "Service", "badge": "Society", "hemodynamics": "Current | Future care", "summary": "To society and healthcare professionals."}]},
+    "om_m01_scope_hospital_dentistry": {"title": "Reasons for More Compromised Patients (TOM p29)", "types": [{"name": "Ageing", "badge": "First", "hemodynamics": "Multiple conditions", "summary": "The population continues to age."}, {"name": "Ambulatory care", "badge": "Second", "hemodynamics": "Cost | Community", "summary": "Treated outside hospital, they seek dental care."}, {"name": "Longer life", "badge": "Third", "hemodynamics": "Sophisticated treatment", "summary": "Medical treatment prolongs life."}, {"name": "Better access", "badge": "Fourth", "hemodynamics": "Dental care", "summary": "More patients want treatment regardless of medical status."}]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m01_gies", "title": "A Name and a Year", "clue": "In 1926 this man of Columbia University asked that oral medicine be taught in the dental curriculum.", "diagnosis": "William Gies.", "viva_pearl": "Definition accepted 1933; American Academy of Oral Medicine 1945 (TOM p28)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m01_dx", "title": "Diagnosis versus Oral Diagnosis (TOM p28)", "table": [["Diagnosis", "Process and opinion"], ["Oral diagnosis", "Art of identifying oral disease"]]},
+])

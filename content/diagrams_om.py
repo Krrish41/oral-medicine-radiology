@@ -12562,3 +12562,43 @@ LAYMAN_ANALOGIES.update({
 })
 
 FLASHCARDS.update(_cards25(_chapters_of("om_metabolic")))
+
+
+# ---------------------------------------------------------------- TOM Chapter 1 (introduction)
+
+def _svg_m01_hist():
+    def tl(x, y):
+        r = _line(x - 190, y, x + 190, y, "#60a5fa")
+        for i, (a, b, c) in enumerate((("1926", "Gies: teach it", _YEL), ("1933", "definition accepted", _GRN), ("1945", "American Academy", "#93c5fd"), ("1989", "WHO: greater role", "#f472b6"))):
+            xx = x - 150 + 100 * i
+            r += _oval(xx, y, 9, 9, c, "#e2e8f0") + _t(xx, y - 22, a, c, 15, weight="700") + _t(xx, y + (30 if i % 2 == 0 else 48), b, _WHT, 11)
+        return r
+    def tri(x, y):
+        r = _path(f"M{x} {y - 52} L{x + 92} {y + 46} H{x - 92} Z", "#60a5fa", 3, "#13223e") + _t(x, y + 16, "PATIENT", _WHT, 13, weight="700")
+        return r + _t(x, y - 62, "EDUCATION", _YEL, 12, weight="700") + _t(x - 100, y + 66, "RESEARCH", _GRN, 12, weight="700") + _t(x + 100, y + 66, "SERVICE", "#f472b6", 12, weight="700")
+    return _m12("ORAL MEDICINE: HISTORY AND GOALS (TOM p28)", [("TIME LINE", tl, []), ("GOAL", tri, [])],
+        [("Stomatology: the science", _WHT), ("Diagnosis: the process", _WHT), ("Oral diagnosis: the art", _YEL)],
+        [("Diagnosis and medical management of oral and paraoral disease; dental care of the medically compromised", _GRN)], cap=16, art=170)
+
+
+def _svg_m01_scope():
+    def sp(x, y):
+        r = ""
+        for a, b, n, c in ((-140, -66, "oral mucosa", "#fb7185"), (0, -84, "salivary glands", _YEL), (140, -66, "orofacial pain", "#f87171"), (-140, 72, "TMJ disorders", "#93c5fd"), (0, 90, "systemic disease", _GRN), (140, 72, "compromised patient", "#c084fc")):
+            r += _line(x, y, x + a, y + b, c) + _box(x + a - 62, y + b - 14, 124, 28, n, c, 11)
+        return r + _lip20(x, y, 0.5)
+    def why(x, y):
+        return "".join(_box(x - 150, y - 88 + 46 * i, 300, 36, n, c, 12) for i, (n, c) in enumerate((("1. Population ages", _YEL), ("2. Treated outside hospital", "#93c5fd"), ("3. Treatment prolongs life", _GRN), ("4. Better access to dental care", "#f472b6"))))
+    return _m12("SCOPE OF ORAL MEDICINE (TOM p28-29)", [("FIELD", sp, []), ("WHY MORE COMPROMISED PATIENTS", why, [])],
+        [("Marrow transplant", _WHT), ("Blood malignancy", _WHT), ("Bleeding, diabetes", _RED), ("Advanced heart disease", _WHT)],
+        [("Imaging: useful in orofacial pain, nothing new in soft-tissue lesions of the mucosa", _GRN)], cap=16, art=215)
+
+
+REGISTRY.update({"om_m01_definition_history_goals": _svg_m01_hist, "om_m01_scope_hospital_dentistry": _svg_m01_scope})
+
+LAYMAN_ANALOGIES.update({
+    "om_m01_definition_history_goals": {"title": "Physician of the Mouth", "analogy": "A surgeon repairs the house. The oral physician finds out why the wall is damp and treats the cause."},
+    "om_m01_scope_hospital_dentistry": {"title": "Window of the House", "analogy": "Looking through one window, the mouth, you can see trouble in many rooms of the body."},
+})
+
+FLASHCARDS.update(_cards25(_chapters_of("om_introduction")))
