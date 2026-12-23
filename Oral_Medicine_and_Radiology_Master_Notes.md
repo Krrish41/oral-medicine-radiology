@@ -574,55 +574,75 @@
 569. [Macroglobulinemia of Waldenstrom](#om_m34_macroglobulinemia) - *Oral Medicine: Systemic Diseases*
 570. [Hereditary Hemorrhagic Telangiectasia (Osler-Rendu-Weber Syndrome)](#om_m34_hereditary_hemorrhagic_telangiectasia) - *Oral Medicine: Systemic Diseases*
 571. [Rare Hemorrhagic Disorders, DIC and Anticoagulant Bleeding](#om_m34_rare_hemorrhagic_disorders) - *Oral Medicine: Systemic Diseases*
-572. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-573. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-574. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-575. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-576. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-577. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-578. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-579. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-580. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-581. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-582. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-583. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-584. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-585. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-586. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-587. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-588. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-589. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-590. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-591. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-592. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-593. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-594. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-595. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-596. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-597. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-598. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-599. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-600. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-601. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-602. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-603. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-604. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-605. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-606. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-607. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-608. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-609. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-610. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-611. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-612. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-613. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-614. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-615. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-616. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-617. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-618. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-619. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-620. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+572. [Vitamins: Definition, Classification and Causes of Deficiency](#om_m35_vitamins_overview) - *Oral Medicine: Systemic Diseases*
+573. [Thiamine (Vitamin B1)](#om_m35_thiamine_b1) - *Oral Medicine: Systemic Diseases*
+574. [Beriberi, Wernicke's Encephalopathy and Korsakoff's Psychosis](#om_m35_beriberi) - *Oral Medicine: Systemic Diseases*
+575. [Riboflavin (Vitamin B2)](#om_m35_riboflavin_b2) - *Oral Medicine: Systemic Diseases*
+576. [Niacin (Vitamin B3) and Pellagra](#om_m35_niacin_pellagra) - *Oral Medicine: Systemic Diseases*
+577. [Pantothenic Acid (Vitamin B5)](#om_m35_pantothenic_acid_b5) - *Oral Medicine: Systemic Diseases*
+578. [Pyridoxine (Vitamin B6) and Biotin (Vitamin B8)](#om_m35_pyridoxine_biotin) - *Oral Medicine: Systemic Diseases*
+579. [Folic Acid (Vitamin B9)](#om_m35_folic_acid_b9) - *Oral Medicine: Systemic Diseases*
+580. [Cyanocobalamin (Vitamin B12)](#om_m35_cyanocobalamin_b12) - *Oral Medicine: Systemic Diseases*
+581. [Choline and Inositol](#om_m35_choline_inositol) - *Oral Medicine: Systemic Diseases*
+582. [Vitamin C (Ascorbic Acid)](#om_m35_vitamin_c) - *Oral Medicine: Systemic Diseases*
+583. [Scurvy](#om_m35_scurvy) - *Oral Medicine: Systemic Diseases*
+584. [Vitamin A (Retinol) and Its Deficiency](#om_m35_vitamin_a) - *Oral Medicine: Systemic Diseases*
+585. [Hypervitaminosis A and Carotenemia](#om_m35_hypervitaminosis_a) - *Oral Medicine: Systemic Diseases*
+586. [Vitamin D: Forms, Metabolism and Functions](#om_m35_vitamin_d) - *Oral Medicine: Systemic Diseases*
+587. [Rickets (Vitamin D Deficient)](#om_m35_rickets) - *Oral Medicine: Systemic Diseases*
+588. [Vitamin D Resistant Rickets (Familial Hypophosphatemia)](#om_m35_vitamin_d_resistant_rickets) - *Oral Medicine: Systemic Diseases*
+589. [Osteomalacia (Adult Rickets)](#om_m35_osteomalacia) - *Oral Medicine: Systemic Diseases*
+590. [Vitamin E (Tocopherol)](#om_m35_vitamin_e) - *Oral Medicine: Systemic Diseases*
+591. [Vitamin K (Phylloquinone)](#om_m35_vitamin_k) - *Oral Medicine: Systemic Diseases*
+592. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+593. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+594. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+595. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+596. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+597. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+598. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+599. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+600. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+601. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+602. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+603. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+604. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+605. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+606. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+607. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+608. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+609. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+610. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+611. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+612. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+613. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+614. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+615. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+616. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+617. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+618. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+619. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+620. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+621. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+622. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+623. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+624. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+625. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+626. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+627. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+628. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+629. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+630. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+631. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+632. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+633. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+634. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+635. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+636. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+637. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+638. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+639. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+640. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -77692,6 +77712,2210 @@ Dose changes only with the **physician**.
 
 ---
 
+<a id='om_m35_vitamins_overview'></a>
+## Vitamins: Definition, Classification and Causes of Deficiency
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- No energy, but needed for normal metabolism (TOM p908).
+- Water soluble: B complex, C, choline, inositol (TOM p908).
+- Fat soluble: A, D, E, K (TOM p908).
+- Provitamin: inactive natural form, such as carotene (TOM p908).
+- Vitamin B lack shows in tongue, mucosa and gingiva (TOM p909).
+
+> [!TIP]
+> **Clinical Pearl:** Sore tongue, cracked lip corners and bleeding gums: ask what the patient eats and drinks (TOM p909).
+
+> [!NOTE]
+> **Layman's Intuition — Oil in the Machine:**
+> Vitamins are not the fuel; they are the drops of oil without which the wheels stop.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p923, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** **[TB]** Discuss in detail about oral manifestation of vitamin deficiency (table here; each vitamin has its own topic).
+* **Short Notes (5 Marks each):** (a) Classification of vitamins; (b) Causes of vitamin deficiency; (c) Water soluble and fat soluble vitamins.
+* **Brief Answers (2 Marks each):** (1) Provitamin; (2) Vitamins formed in the body.
+
+### Say It Word for Word
+* **Vitamins:** "Vitamins are organic substances in food which are required in small amounts but which cannot be synthesized in adequate quantities in the body and which are soluble in either fat or water." *(TOM p908)*
+
+
+#### 2. Classification
+
+### Two Groups *(TOM p908)*
+
+| Water soluble | Fat soluble |
+| :--- | :--- |
+| **B1** thiamine, **B2** riboflavin, **B3** niacin, **B5** pantothenic acid, **B6** pyridoxine, **B8** biotin, **B9** folic acid, **B12** cyanocobalamin | **A** retinol |
+| **C** ascorbic acid | **D** |
+| **Choline** | **E** tocopherol |
+| **Inositol** | **K** phylloquinone |
+
+### Two Groups Compared *(TOM p908-909, p917)*
+
+| Point | Water soluble | Fat soluble |
+| :--- | :--- | :--- |
+| **Found in** | Yeast, grain, rice, vegetables, fish, meat | Fats and oils; bile salts needed for absorption |
+| **Stored** | Hardly, except **B12** | Mostly in the **liver** |
+| **Excreted** | Kidney | Not in urine |
+| **Role** | Coenzymes: energy release, hemopoiesis, metabolism | Each its own |
+
+
+#### 3. Nature
+
+### Key Points *(TOM p908)*
+* **Cofactors** in metabolism; needed in small amounts, from diet and supplements.
+* **Provitamin:** natural inactive form, activated in the animal. **Carotene** of plants is activated in the liver.
+* **Made in the body:** vitamin **D** from a steroid precursor, **niacin** from tryptophan, **K and biotin** by intestinal microflora.
+
+
+#### 4. Causes of Deficiency
+
+### Four *(TOM p908)*
+1. **Decreased intake.** 2. **Impaired absorption** from the gut. 3. **Increased metabolism:** rapid growth. 4. **Inadequate storage**, fever and pregnancy.
+
+**Primary:** poor diet. **Secondary:** fault in absorption, transport, storage or conversion.
+
+### Effects of B-Complex Lack *(TOM p909)*
+Dermatitis, stomatitis, gastritis; blood and marrow disorder, since **B12 and folate** mature red cells; degeneration of brain and nerves, since nerve tissue depends on glucose.
+
+
+#### 5. Oral Signs at a Glance
+
+### By Vitamin *(TOM p910-922)*
+
+| Vitamin | Mouth |
+| :--- | :--- |
+| **B1** | Hypersensitive mucosa; pain in tongue, teeth, jaws, face |
+| **B2** | Magenta tongue, angular cheilitis |
+| **B3** | Fiery red mucosa, beefy tongue with tooth marks |
+| **B6** | Cheilosis, glossitis, angular stomatitis, tooth decay, halitosis |
+| **B8** | Tongue wastes |
+| **B9** | Atrophic glossitis, ulcerative stomatitis |
+| **B12** | Hunter's glossitis, denture discomfort |
+| **C** | Scurvy bud, loose teeth |
+| **A** | Enamel hypoplasia, delayed eruption, keratinized gingiva and salivary ducts |
+| **D** | Hypoplasia, large pulp, late eruption, lost lamina dura |
+| **E** | Enamel change, loss of pigment (in rats) |
+| **K** | Gingival bleeding |
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **A, D, E, K keep; B and C leak away** (rhyme extra; fact *(TOM p908-909, p917)*).
+
+**Must-draw:** Two buckets: a leaking one marked B, C and a covered one marked A, D, E, K over a liver; below, a tongue, a lip and a gingiva. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Primary versus Secondary Deficiency (TOM p908)
+
+| Type | Fault |
+| --- | --- |
+| Primary | Diet |
+| Secondary | Absorption, transport, storage, conversion |
+
+
+##### Vitamin and Provitamin (TOM p908)
+
+| Form | State |
+| --- | --- |
+| Provitamin | Natural, inactive |
+| Vitamin | Active after conversion |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two buckets: a leaking one marked B, C and a covered one marked A, D, E, K over a liver; below, a tongue, a lip and a gingiva.
+
+
+### High-Yield Viva Voce Pearls
+- Do vitamins give energy? (Answer: No [TOM p908].)
+- Name the fat soluble vitamins? (Answer: A, D, E and K [TOM p908].)
+- Which B vitamin is stored in the body? (Answer: B12 [TOM p909].)
+- What is a provitamin? (Answer: The natural inactive form of a vitamin [TOM p908].)
+- Example of a provitamin? (Answer: Carotene [TOM p908].)
+- Which vitamins are made by gut bacteria? (Answer: K and biotin [TOM p908].)
+- What is niacin made from? (Answer: Tryptophan [TOM p908].)
+- Four causes of deficiency? (Answer: Low intake, poor absorption, raised metabolism and poor storage [TOM p908].)
+- What do fat soluble vitamins need for absorption? (Answer: Bile salts [TOM p917].)
+- Where are fat soluble vitamins stored? (Answer: Liver [TOM p917].)
+- Role of B vitamins? (Answer: Coenzymes [TOM p908].)
+- Why do nerves suffer first? (Answer: They depend on glucose [TOM p909].)
+
+
+---
+
+<a id='om_m35_thiamine_b1'></a>
+## Thiamine (Vitamin B1)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Aneurin; vitamin for calm nerves; Eijkman, 1897 (TOM p909).
+- Active form: thiamine pyrophosphate (TOM p909).
+- Pyruvate to acetyl coenzyme A (TOM p909).
+- Men 1.3 mg, women 1.0 mg a day (TOM p909).
+- Lack hits nerves, heart, gut: beriberi (TOM p909).
+
+> [!TIP]
+> **Clinical Pearl:** Nerves live on glucose alone, so they fail first when thiamine is short (TOM p909).
+
+> [!NOTE]
+> **Layman's Intuition — Ticket Checker:**
+> Pyruvate waits at the gate. Without the checker, B1, the crowd grows and pushes the walls apart.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Vitamin B1; (b) Functions of thiamine.
+* **Brief Answers (2 Marks each):** (1) Daily requirement of thiamine; (2) Coenzyme form of thiamine.
+
+
+#### 2. Nature and Fate
+
+### Facts *(TOM p909)*
+* Colorless organic base with a sulfated pyrimidine ring.
+* **Absorbed** from small and large intestine, up to **5 mg a day**; phosphorylated in liver and kidney.
+* **Thiamine pyrophosphate:** coenzyme for decarboxylation of **pyruvate to acetyl coenzyme A**.
+* Excess leaves in the **urine**.
+
+### Sources *(TOM p909)*
+**Cereals:** wheat germ, wheat flour, rice bran. **Pulses:** soya, Bengal gram, lentil, moth, dry beans, red gram. **Vegetables:** lotus stem, capsicum, turnip greens. **Nuts:** groundnut, pistachio, mustard seed. **Fruits:** apricot, pineapple, bael. **Meat:** whole meat, pork, sheep liver. **Milk:** skimmed powder, cow's milk, khoa.
+
+
+#### 3. Requirement and Function
+
+### Daily *(TOM p909)*
+
+| Person | mg |
+| :--- | :--- |
+| **Men; women; children** | 1.3; 1.0; 1.1 |
+| **Pregnancy, lactation** | 2 |
+| **Therapeutic** | 25 to 100 |
+
+### Functions *(TOM p909)*
+Growth, heart muscle, brain; whole nervous system; digestion of carbohydrate; mild diuretic; peristalsis; blood count and circulation; stamina, alertness, skin.
+
+
+#### 4. Deficiency
+
+### By System *(TOM p909-910)*
+* **Nerves:** depression, exhaustion, insomnia.
+* **Gut:** little hydrochloric acid; poor appetite, constipation, weight loss.
+* **Heart:** pyruvic and lactic acid dilate vessels, output rises, heart enlarges: **hypertrophy**.
+* **Beriberi; Wernicke's encephalopathy, peripheral neuritis, Korsakoff's psychosis.**
+
+### Overdose *(TOM p910)*
+No real toxicity. Rarely tremor, herpes, edema, nervousness, rapid heart, allergy; thyroid and insulin production may suffer.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **No thiamine: glucose stops at pyruvate** *(TOM p909)*.
+
+**Must-draw:** Glucose to pyruvate to acetyl coenzyme A, with a gate marked B1; closed gate, pyruvic and lactic acid heap up. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Normal versus Lacking (TOM p909)
+
+| Step | With B1 | Without B1 |
+| --- | --- | --- |
+| Pyruvate | Acetyl coenzyme A | Piles up with lactic acid |
+| Vessels | Normal | Dilated |
+
+
+##### Daily versus Therapeutic Dose (TOM p909)
+
+| Use | Dose |
+| --- | --- |
+| Daily, men | 1.3 mg |
+| Therapeutic | 25 to 100 mg |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Glucose to pyruvate to acetyl coenzyme A, with a gate marked B1; closed gate, pyruvic and lactic acid heap up.
+
+
+### High-Yield Viva Voce Pearls
+- Other name? (Answer: Aneurin [TOM p909].)
+- Who discovered it? (Answer: Eijkman in 1897 [TOM p909].)
+- Coenzyme form? (Answer: Thiamine pyrophosphate [TOM p909].)
+- Reaction it serves? (Answer: Pyruvate to acetyl coenzyme A [TOM p909].)
+- Daily need in men? (Answer: 1.3 mg [TOM p909].)
+- Need in pregnancy? (Answer: 2 mg daily [TOM p909].)
+- Most that can be absorbed in a day? (Answer: About 5 mg [TOM p909].)
+- Route of excretion? (Answer: Urine [TOM p909].)
+- Therapeutic dose? (Answer: 25 to 100 mg [TOM p909].)
+- Why do vessels dilate in deficiency? (Answer: Pyruvic and lactic acid collect [TOM p909].)
+- Part of rice richest in it? (Answer: Bran or husk [TOM p909].)
+- Is it toxic in excess? (Answer: No, excess is excreted [TOM p910].)
+
+
+---
+
+<a id='om_m35_beriberi'></a>
+## Beriberi, Wernicke's Encephalopathy and Korsakoff's Psychosis
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Polished rice, alcohol, infection, pregnancy (TOM p909).
+- Wet, dry, infantile (TOM p909).
+- Wet: edema and heart; dry: nerve and muscle wasting (TOM p909-910).
+- Mouth: hypersensitive mucosa, pain in tongue and teeth (TOM p910).
+- Thiamine 50 mg IM for 3 days, then 10 mg three times daily (TOM p910).
+
+> [!TIP]
+> **Clinical Pearl:** An alcoholic with vague pain in teeth, tongue and jaws and no dental cause may lack thiamine (TOM p909-910).
+
+> [!NOTE]
+> **Layman's Intuition — Flooded House, Dry House:**
+> In the wet house the pump overworks and water fills the floor. In the dry house the wiring dies and the walls shrink.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p923, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) **[TB]** Beriberi; (b) Wernicke's encephalopathy; (c) Korsakoff's psychosis.
+* **Long Essay (15 Marks):** Discuss etiology, pathogenesis, types, oral manifestations and management of beriberi.
+* **Brief Answers (2 Marks each):** (1) Types of beriberi; (2) Triad of Wernicke's encephalopathy.
+
+### Say It Word for Word
+* **Beriberi:** "It is marked by cardiac dilation with four chamber enlargement, pallor and flabbiness of myocardium." *(TOM p909)*
+
+
+#### 2. Etiology and Pathogenesis
+
+### Causes *(TOM p909)*
+**Polished rice:** the husk holds the thiamine. **Alcoholics:** poor food and poor absorption. **Precipitated** by infection, pregnancy, lactation.
+
+### Chain *(TOM p909)*
+Thiamine lack; incomplete glucose metabolism; pyruvic and lactic acid collect; peripheral vessels dilate; fluid leaks: **edema**; high output, **heart dilates**.
+
+
+#### 3. Clinical and Oral Features
+
+### Wet and Dry *(TOM p909-910)*
+
+| Feature | Wet | Dry |
+| :--- | :--- | :--- |
+| **Main organ** | Heart, vessels | Nerves, muscle |
+| **Signs** | Leg pain after walking (lactic acid); tachycardia, raised blood pressure, large heart, raised JVP, palpitation, inverted T waves; warm skin; edema of leg, face, trunk | **Peripheral neuropathy**; sensory and motor fibers degenerate and lose myelin; severe **wasting** |
+
+**Mouth** *(TOM p910)*: hypersensitive mucosa (heading printed hypertensive); pain in tongue, teeth, jaws and face.
+
+
+#### 4. Management
+
+### Steps *(TOM p910)*
+* **Complete rest.** **Thiamine 50 mg IM for 3 days, then 10 mg three times daily** by mouth.
+* **Infantile:** treated through mother's milk; mother printed 10,000 mg twice daily, infant 10,000 to 20,000 mg IM once a day for 3 days (micrograms meant, extra).
+
+
+#### 5. Wernicke and Korsakoff
+
+### Two Brain Disorders *(TOM p910)*
+* **Wernicke's encephalopathy:** alcoholics with persistent vomiting. **Triad: ocular abnormality, ataxia, confusion.** Bilateral symmetrical ophthalmoplegia; symmetrical grayish areas (printed facial). Thiamine 50 mg slowly intravenous, then 50 mg by mouth daily for a week.
+* **Korsakoff's psychosis:** **memory defect**; recall and new learning badly impaired.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Wet swells, dry wastes** *(TOM p909-910)*.
+
+**Must-draw:** Two figures: swollen legs with a large heart, and thin wasted legs; between them a bowl of polished rice. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Wet versus Dry Beriberi (TOM p909-910)
+
+| Feature | Wet | Dry |
+| --- | --- | --- |
+| Edema | Yes | No |
+| Muscle | Aches on walking | Wastes |
+| Skin | Warm | Not described |
+
+
+##### Wernicke versus Korsakoff (TOM p910)
+
+| Disorder | Main fault |
+| --- | --- |
+| Wernicke | Eyes, gait, confusion |
+| Korsakoff | Memory |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two figures: swollen legs with a large heart, and thin wasted legs; between them a bowl of polished rice.
+
+
+### High-Yield Viva Voce Pearls
+- Three types? (Answer: Wet, dry and infantile [TOM p909].)
+- Which rice causes it? (Answer: Polished rice [TOM p909].)
+- Why are alcoholics at risk? (Answer: Poor diet and poor absorption [TOM p909].)
+- Cause of edema? (Answer: Fluid leaks from dilated vessels [TOM p909].)
+- Cause of leg pain in the wet type? (Answer: Lactic acid [TOM p909].)
+- Main sign of the dry type? (Answer: Peripheral neuropathy with wasting [TOM p910].)
+- Oral signs? (Answer: Hypersensitive mucosa and pain in tongue, teeth and jaws [TOM p910].)
+- Dose of thiamine? (Answer: 50 mg IM for 3 days, then 10 mg three times daily [TOM p910].)
+- How is infantile beriberi treated? (Answer: Through the mother's milk [TOM p910].)
+- Triad of Wernicke's encephalopathy? (Answer: Ocular abnormality, ataxia and confusion [TOM p910].)
+- Main fault in Korsakoff's psychosis? (Answer: Memory defect [TOM p910].)
+- T waves in wet beriberi? (Answer: Inverted [TOM p910].)
+
+
+---
+
+<a id='om_m35_riboflavin_b2'></a>
+## Riboflavin (Vitamin B2)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Beauty vitamin; ribose plus flavin, yellow (TOM p910).
+- Part of flavin mononucleotide and dinucleotide (TOM p910).
+- Destroyed by ultraviolet light (TOM p910).
+- Magenta tongue with mushroom fungiform papillae (TOM p911).
+- Angular cheilitis, nasolabial dermatitis, eye changes (TOM p911).
+
+> [!TIP]
+> **Clinical Pearl:** Magenta tongue, cracked corners and greasy scales beside the nose: riboflavin (TOM p911).
+
+> [!NOTE]
+> **Layman's Intuition — Paint That Fades in Sunlight:**
+> Milk left in the sun loses its riboflavin, and the tongue takes on a magenta coat in its place.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss sources, functions, deficiency and oral manifestations of riboflavin.
+* **Short Notes (5 Marks each):** (a) Magenta tongue; (b) Angular cheilitis in vitamin B2 deficiency.
+* **Brief Answers (2 Marks each):** (1) Beauty vitamin; (2) Coenzymes of riboflavin.
+
+
+#### 2. Nature and Requirement
+
+### Facts *(TOM p910)*
+* Yellowish green, fluorescent, water soluble; **oxidation-reduction**. Stable to boiling in acid; decomposed by heat (as printed) and ultraviolet light.
+* Absorbed and phosphorylated in the intestinal wall; stored in **liver, kidney, heart**; excreted in urine, a little in bile and sweat.
+* **Daily:** infants 60 mcg/kg; men **1.5 mg**, women 1.2, children 1.3, pregnancy and lactation 2 to 2.3.
+* **Functions:** growth; metabolism of carbohydrate, fat, protein; nerves; digestion; eye strain and glaucoma; skin, nail, hair, oral mucosa.
+
+### Sources *(TOM p910)*
+Wheat germ, rice bran, bajra, barley; soya, red gram, green gram, peas; lotus stem, turnip greens, spinach, cauliflower, brinjal; almond, walnut, chilgoza, mustard seed; papaya, raisin, custard apple, jack fruit; **milk**; sheep liver, egg, mutton, prawn.
+
+
+#### 3. Deficiency
+
+### Causes *(TOM p911)*
+**Primary:** poor diet. **Secondary:** intestinal disease; long psychotropic drug use; alcohol, burns, trauma.
+
+### Body *(TOM p911)*
+* **Seborrheic dermatitis:** scaly gray skin of the **nasolabial fold and ala**, follicles plugged with sebum.
+* **Eyes:** corneal vessels, photophobia, keratitis, itching, burning.
+* Oily skin, dull hair, wrinkles, split nails; adrenal malfunction, anemia, vaginal itching, cataract.
+
+
+#### 4. Oral Manifestations and Management
+
+### Tongue *(TOM p911)*
+Soreness starts at the **lateral margins**. Filiform papillae atrophy; fungiform stay or swell, **mushroom shaped**: red, coarsely granular. Severe: glazed, smooth, **magenta**.
+
+### Lips *(TOM p911)*
+Red, shiny from desquamation, or pale. **Angular cheilitis:** maceration, fissure, ulcer, pain on opening; spreads to the cheek; bleeds; may be infected.
+
+### Treatment *(TOM p911)*
+Riboflavin 25,000 to 50,000 (printed mg; micrograms meant, extra) daily in divided doses.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Two is magenta, three is beefy** *(TOM p911-912)*.
+
+**Must-draw:** Magenta tongue with large round fungiform papillae, cracked lip corners, and gray scales in the nasolabial fold. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Riboflavin versus Niacin Tongue (TOM p911-912)
+
+| Feature | Riboflavin | Niacin |
+| --- | --- | --- |
+| Color | Magenta | Fiery red, beefy |
+| Starts at | Lateral margins | Tip and margins |
+| Fungiform papillae | Mushroom shaped | May enlarge, then go |
+| Extra | Granular | Tooth marks |
+
+
+##### Primary versus Secondary Lack (TOM p911)
+
+| Type | Cause |
+| --- | --- |
+| Primary | Diet |
+| Secondary | Gut disease, drugs, alcohol, burns |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Magenta tongue with large round fungiform papillae, cracked lip corners, and gray scales in the nasolabial fold.
+
+
+### High-Yield Viva Voce Pearls
+- Popular name? (Answer: Beauty vitamin [TOM p910].)
+- Meaning of flavin? (Answer: Yellow [TOM p910].)
+- Two coenzymes? (Answer: Flavin mononucleotide and flavin adenine dinucleotide [TOM p910].)
+- What destroys it? (Answer: Ultraviolet light [TOM p910].)
+- Where is it stored? (Answer: Liver, kidneys and heart [TOM p910].)
+- Daily need in men? (Answer: 1.5 mg [TOM p910].)
+- Color of the tongue? (Answer: Magenta [TOM p911].)
+- Where does tongue soreness begin? (Answer: Lateral margins [TOM p911].)
+- Shape of fungiform papillae? (Answer: Mushroom shaped [TOM p911].)
+- Site of the skin lesion? (Answer: Nasolabial fold and ala of the nose [TOM p911].)
+- Lip lesion? (Answer: Angular cheilitis [TOM p911].)
+- Eye signs? (Answer: Corneal vessels, photophobia and keratitis [TOM p911].)
+
+
+---
+
+<a id='om_m35_niacin_pellagra'></a>
+## Niacin (Vitamin B3) and Pellagra
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Nicotinic acid, pellagra preventing factor (TOM p911).
+- Forms NAD and NADP (TOM p911).
+- 60 mg tryptophan gives 1 mg niacin (TOM p911).
+- Dermatitis, diarrhea, dementia (TOM p912).
+- Fiery red mucosa; beefy tongue with tooth marks (TOM p912).
+
+> [!TIP]
+> **Clinical Pearl:** Glossitis comes before the skin rash, so the mouth can give the diagnosis first (TOM p912).
+
+> [!NOTE]
+> **Layman's Intuition — Sunburn Inside and Out:**
+> Skin, gut and brain are all burnt: rash, loose stools and confusion.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss clinical features, oral manifestations and management of pellagra.
+* **Short Notes (5 Marks each):** (a) Pellagra; (b) Three Ds; (c) Functions of niacin.
+* **Brief Answers (2 Marks each):** (1) Meaning of pellagra; (2) Amino acid that forms niacin; (3) Black tongue.
+
+
+#### 2. Niacin
+
+### Facts *(TOM p911)*
+* **NAD and NADP:** redox reactions of carbohydrate, protein and lipid.
+* Absorbed from stomach and intestine; stored in all tissues; leaves in urine.
+* **Functions:** nerves and circulation; gut metabolism; dilates vessels; sex hormones, cortisone, thyroxin, insulin; skin.
+
+| Person | Daily mg |
+| :--- | :--- |
+| **Men; women; children** | 17; 13; 15 |
+| **Pregnancy, lactation** | 12 to 15 |
+| **Infants** | 650 per kg (printed mg) |
+| **Therapeutic** | 50 to 500 |
+
+A second line prints children 9 to 16, men 16 to 19, women 13 to 15.
+
+### Sources *(TOM p911)*
+Rice bran, barley, wheat, jowar, finger millet; peas, soya, red gram, kesari; turnip, beet and carrot leaves, potato; groundnut, sunflower, almond, mustard; apricot, passion fruit, custard apple, bael; sheep liver, mutton, beef, prawn; milk. **Tryptophan.**
+
+
+#### 3. Pellagra: Causes and Body Signs
+
+### Causes *(TOM p912)*
+Lack of tryptophan or niacin; high **leucine** (printed lucine) blocks NAD; alcohol, diarrhea, **carcinoid syndrome**.
+
+### Signs *(TOM p911-912)*
+Pellagra means **rough skin**. Prodrome from 3 weeks: poor appetite, gut upset, numbness, burning.
+* **Dermatitis:** like severe **sunburn**, symmetrical, on exposed parts, chiefly the **neck**; sharp border. Acute: vesicles, cracks, crust, ulcer. Chronic: thick, rough, brown.
+* **Diarrhea:** atrophy, inflammation, ulceration of the gut; nausea, dysphagia.
+* **Dementia** in chronic cases; **delirium** in acute.
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p912)*
+* Whole mucosa **fiery red**, painful; **profuse salivation**.
+* **Tongue:** early, tip and margins red and swollen; filiform papillae go first; then bald, **beefy**, so swollen that **teeth leave marks**. **Black tongue** in animals.
+* **Angular stomatitis**; ulcers begin at **interdental papillae**; ANUG or Vincent's infection is common.
+
+
+#### 5. Management
+
+### Steps *(TOM p912)*
+**Niacin 10 mg a day** with B complex. Stop alcohol.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Dermatitis, diarrhea, dementia: three Ds for B3** *(TOM p912)*.
+
+**Must-draw:** Neck with a sharp collar of brown skin, and a swollen beefy tongue with scalloped borders; three Ds beside it. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Acute versus Chronic Pellagra (TOM p912)
+
+| Feature | Acute | Chronic |
+| --- | --- | --- |
+| Skin | Vesicles, crust, ulcer | Thick, brown |
+| Mind | Delirium | Dementia |
+
+
+##### Early versus Late Tongue (TOM p912)
+
+| Stage | Look |
+| --- | --- |
+| Early | Red swollen tip and margins |
+| Late | Bald, intense red, tooth marks |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Neck with a sharp collar of brown skin, and a swollen beefy tongue with scalloped borders; three Ds beside it.
+
+
+### High-Yield Viva Voce Pearls
+- Meaning of pellagra? (Answer: Rough skin [TOM p911].)
+- Two coenzymes? (Answer: NAD and NADP [TOM p911].)
+- How much tryptophan gives 1 mg niacin? (Answer: 60 mg [TOM p911].)
+- Three Ds? (Answer: Dermatitis, diarrhea and dementia [TOM p912].)
+- What does the dermatitis look like? (Answer: Severe sunburn on exposed skin [TOM p912].)
+- Which comes first, tongue or skin lesion? (Answer: Glossitis precedes the skin lesion [TOM p912].)
+- Papillae lost first? (Answer: Filiform [TOM p912].)
+- Why are there tooth marks on the tongue? (Answer: It is very swollen [TOM p912].)
+- Where do oral ulcers begin? (Answer: Interdental papillae [TOM p912].)
+- Infection often added? (Answer: ANUG or Vincent's infection [TOM p912].)
+- Amino acid that blocks NAD synthesis? (Answer: Leucine [TOM p912].)
+- Tumor syndrome that causes it? (Answer: Carcinoid syndrome [TOM p912].)
+- Dose of niacin? (Answer: 10 mg a day [TOM p912].)
+
+
+---
+
+<a id='om_m35_pantothenic_acid_b5'></a>
+## Pantothenic Acid (Vitamin B5)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Discovered by Roger Williams in 1933 (TOM p912).
+- Pantos means everywhere (TOM p912).
+- Adults 10 mg, children 5.5 mg (TOM p912).
+- Anti-stress: stimulates the adrenal (TOM p912).
+- Lack: painful burning feet, gray hair (TOM p913).
+
+> [!TIP]
+> **Clinical Pearl:** Burning feet with fatigue and graying hair (TOM p913).
+
+> [!NOTE]
+> **Layman's Intuition — Spare Tire:**
+> It is found everywhere and thought of only under stress.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Pantothenic acid.
+* **Brief Answers (2 Marks each):** (1) Meaning of pantos; (2) Anti-stress vitamin.
+
+
+#### 2. Nature and Function
+
+### Facts *(TOM p912)*
+* Growth factor for yeast; pale yellow oil, used as the **calcium** salt.
+* Destroyed by processing, caffeine, sulfur drugs, sleeping pills, alcohol. Leaves in urine and milk.
+* **Sources:** oatmeal, wheat germ, brown rice, wheat flour; soya flour, peas, lentil; mushroom, broccoli, cauliflower; peanut, sunflower, cashew; calf liver.
+
+### Functions *(TOM p912-913)*
+Metabolism and synthesis of amino and fatty acids; **porphyrin** of hemoglobin; **cortisone** from the adrenal; anti-stress; recovery; growth of the nervous system; anti-aging, protects from radiation.
+
+
+#### 3. Deficiency and Management
+
+### Signs *(TOM p913)*
+* Fatigue, cramps, **painful burning feet**, weakness.
+* Depression, irritability, dizziness, insomnia.
+* Gastric distress, constipation, duodenal ulcer.
+* Infection, **graying and loss of hair**, skin disorder, low blood sugar and pressure.
+
+**Dose:** 1000 mg daily for 6 weeks. No oral sign is given.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Everywhere in food, everywhere in metabolism** *(TOM p912)*.
+
+**Must-draw:** Foot with flames and a head with gray hair, joined to an adrenal gland marked B5. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### B5 versus B6 (TOM p912-913)
+
+| Feature | B5 | B6 |
+| --- | --- | --- |
+| Discovery | Roger Williams, 1933 | Not given |
+| Typical sign | Burning feet | Neuropathy, cheilosis |
+
+
+##### Requirement and Treatment (TOM p912-913)
+
+| Use | Dose |
+| --- | --- |
+| Daily, adult | 10 mg |
+| Treatment | 1000 mg for 6 weeks |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Foot with flames and a head with gray hair, joined to an adrenal gland marked B5.
+
+
+### High-Yield Viva Voce Pearls
+- Discovered by whom? (Answer: Roger Williams in 1933 [TOM p912].)
+- Meaning of pantos? (Answer: Everywhere [TOM p912].)
+- Adult need? (Answer: 10 mg [TOM p912].)
+- Child's need? (Answer: 5.5 mg [TOM p912].)
+- Which gland does it stimulate? (Answer: Adrenal [TOM p912].)
+- Which pigment needs it? (Answer: Porphyrin of hemoglobin [TOM p912].)
+- Typical foot symptom? (Answer: Painful, burning feet [TOM p913].)
+- Hair change? (Answer: Graying and loss [TOM p913].)
+- Salt in use? (Answer: Calcium [TOM p912].)
+- What destroys it? (Answer: Processing, caffeine, sulfur drugs, sleeping pills and alcohol [TOM p912].)
+- Dose in deficiency? (Answer: 1000 mg daily for 6 weeks [TOM p913].)
+- Ulcer linked to its lack? (Answer: Duodenal ulcer [TOM p913].)
+
+
+---
+
+<a id='om_m35_pyridoxine_biotin'></a>
+## Pyridoxine (Vitamin B6) and Biotin (Vitamin B8)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- B6: coenzyme of amino acid metabolism (TOM p913).
+- B6 lack: neuropathy, anemia, cheilosis, glossitis (TOM p913).
+- Biotin: formerly vitamin H; hair and skin (TOM p913).
+- Biotin lack: dermatitis, alopecia, tongue wastes (TOM p913-914).
+- Pyridoxine 10 to 50 mg daily (TOM p913).
+
+> [!TIP]
+> **Clinical Pearl:** Cracked lips with tingling hands: think of pyridoxine as well as iron (TOM p913).
+
+> [!NOTE]
+> **Layman's Intuition — Electrician and Hairdresser:**
+> B6 keeps the wiring of nerves in order. Biotin looks after hair and skin.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Pyridoxine; (b) Biotin.
+* **Brief Answers (2 Marks each):** (1) Vitamin H; (2) Oral signs of vitamin B6 deficiency.
+
+
+#### 2. Pyridoxine
+
+### Facts *(TOM p913)*
+* White crystals, soluble in water and alcohol. **Coenzyme** for amino acids and glycolipids.
+* Absorbed in **jejunum and ileum** by passive diffusion; leaves by kidney.
+* **Daily:** adults 2 mg, children 1.7, infants 0.1 to 0.4.
+* **Sources:** wheat germ, brown rice, wheat flour, barley; soya, lentil, lima beans; spinach, sprouts, potato, cauliflower; sunflower, walnut, chestnut; banana, avocado, prune, raisin.
+
+### Deficiency *(TOM p913)*
+* **Nerves:** peripheral neuropathy, mental retardation, irritability, confusion. **Blood:** anemia, leukopenia, albuminuria. **Skin:** dermatitis, eczema. **Others:** kidney stones, colitis, pancreas damage, loss of muscular control, migraine, early senility.
+* **Mouth:** **cheilosis, glossitis, angular stomatitis**, tooth decay, halitosis.
+* **Dose:** 10 to 50 mg daily, divided.
+
+
+#### 3. Biotin
+
+### Facts *(TOM p913-914)*
+* Coenzyme for four enzymes (printed carbohydrates) of fatty and amino acid metabolism. **Vitamin H.**
+* **Daily (printed mg):** adults 100 to 200, children 50 to 200, infants 35.
+* **Sources:** rice bran, polishing and germ, barley, oatmeal, brown rice; soya, peas, lentil; mushroom, cauliflower; walnut, peanut, almond; beef liver.
+* **Functions:** metabolism; hair growth, prevents graying and loss; skin, nerves, pigment distribution.
+
+### Deficiency *(TOM p913-914)*
+Scaly dermatitis, eczema, seborrhea, prickling; **alopecia**, dandruff; confusion, depression, drowsiness; weakness; anemia, poor appetite, hearing fault, lung infection. **Mouth:** the fleshy part of the **tongue wastes**. Raw egg white causes it: the book asks this in its questions *(TOM p923)*.
+
+**Dose** *(TOM p914)*: 20 mg IM daily for 10 days for skin; 400 mg by mouth daily for 8 to 12 weeks (as printed); 1 percent shampoo for hair loss.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Six for nerves and lips, eight for hair and skin** *(TOM p913-914)*.
+
+**Must-draw:** Two heads: one with cracked lips and tingling hand (B6), one with bald patches and scaly skin (biotin). View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Pyridoxine versus Biotin (TOM p913-914)
+
+| Feature | B6 | Biotin |
+| --- | --- | --- |
+| Mouth | Cheilosis, glossitis | Tongue wastes |
+| Typical | Neuropathy | Alopecia |
+| Old name | None given | Vitamin H |
+
+
+##### Biotin by Route (TOM p914)
+
+| Route | For |
+| --- | --- |
+| Intramuscular | Skin lesions |
+| Shampoo | Hair loss |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two heads: one with cracked lips and tingling hand (B6), one with bald patches and scaly skin (biotin).
+
+
+### High-Yield Viva Voce Pearls
+- Role of B6? (Answer: Coenzyme in amino acid metabolism [TOM p913].)
+- Adult need of B6? (Answer: 2 mg [TOM p913].)
+- Where is B6 absorbed? (Answer: Jejunum and ileum [TOM p913].)
+- Nerve sign of B6 lack? (Answer: Peripheral neuropathy [TOM p913].)
+- Oral signs of B6 lack? (Answer: Cheilosis, glossitis, angular stomatitis, decay and halitosis [TOM p913].)
+- Dose of B6? (Answer: 10 to 50 mg daily [TOM p913].)
+- Old name of biotin? (Answer: Vitamin H [TOM p913].)
+- Hair sign of biotin lack? (Answer: Alopecia [TOM p914].)
+- Tongue in biotin lack? (Answer: Its fleshy part wastes [TOM p914].)
+- Who makes biotin in the body? (Answer: Intestinal microflora [TOM p908].)
+- Dose of intramuscular biotin? (Answer: 20 mg daily for 10 days [TOM p914].)
+- Skin sign of biotin lack? (Answer: Scaly dermatitis [TOM p913].)
+
+
+---
+
+<a id='om_m35_folic_acid_b9'></a>
+## Folic Acid (Vitamin B9)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Folacin, folate; absorbed mainly in the jejunum (TOM p914).
+- Half is stored in the liver (TOM p914).
+- With B12 it matures red cells; DNA and RNA (TOM p914).
+- Need rises in pregnancy (TOM p914).
+- Atrophic glossitis, ulcerative stomatitis (TOM p914).
+
+> [!TIP]
+> **Clinical Pearl:** Pale pregnant woman with a smooth fiery tongue: folate before anything else (TOM p914).
+
+> [!NOTE]
+> **Layman's Intuition — Photocopier Toner:**
+> Each new cell needs a copy of the DNA page. In pregnancy the copier runs all day and the toner is used up.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss folic acid: sources, functions, deficiency and oral manifestations.
+* **Short Notes (5 Marks each):** (a) Folic acid deficiency; (b) Atrophic glossitis.
+* **Brief Answers (2 Marks each):** (1) Site of folate absorption; (2) Causes of folate deficiency.
+
+
+#### 2. Nature and Requirement
+
+### Facts *(TOM p914)*
+* Yellow crystals, sparingly soluble; destroyed by heat in neutral or alkaline medium.
+* **Daily (printed mg; micrograms meant, extra):** adults 100, children 80, infants 25, **pregnant 400**, lactating 150.
+* **Sources:** bajra, jowar, maize, wheat; cowpea, Bengal, green and black gram, lentil; **spinach**, cluster beans, ladies finger, curry leaves, French beans; gingelly, groundnut, coconut; egg, sheep and goat liver.
+
+### Functions *(TOM p914)*
+Red cells with B12; growth and division of all cells; nerve transmitters; hair and skin; fetus and lactation; antibodies; **RNA and DNA**.
+
+
+#### 3. Deficiency
+
+### Causes *(TOM p914)*
+**Less intake:** diet, malabsorption. **Loss:** hemodialysis. **More need:** pregnancy, infancy, leukemia, hemolytic anemia. **Others:** poor use, disease of the upper small bowel, idiopathic.
+
+### Body *(TOM p914)*
+**Anemia**, mostly in pregnant women and children; hair loss, grayish brown skin; abortion, difficult labor, infant death, loss of libido; dementia, depression, fatigue.
+
+
+#### 4. Oral Manifestations and Management
+
+### Mouth *(TOM p914)*
+* **Atrophic glossitis:** filiform papillae go first, fungiform stay prominent; then all go: thick, smooth, **fiery red**.
+* **Ulcerative stomatitis**, may be severe.
+* Swelling and redness of lips and lateral margins of the tongue.
+
+### Treatment *(TOM p914)*
+**5000 to 10,000 mcg daily; 5000 mcg weekly** to maintain in megaloblastic anemia.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Folate for the fetus and for the red cell** *(TOM p914)*.
+
+**Must-draw:** Leafy plate, a dividing red cell precursor, and a tongue in two stages: dotted with fungiform papillae, then bald. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Folate versus B12 (TOM p914-915)
+
+| Feature | Folate | B12 |
+| --- | --- | --- |
+| Source | Leaves, pulses | Animal food |
+| Absorption | Jejunum | Needs gastric juice |
+| Typical patient | Pregnant woman | Man of 50 to 80 |
+
+
+##### Early versus Severe Tongue (TOM p914)
+
+| Stage | Papillae |
+| --- | --- |
+| Early | Filiform lost, fungiform prominent |
+| Severe | All lost, fiery red |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Leafy plate, a dividing red cell precursor, and a tongue in two stages: dotted with fungiform papillae, then bald.
+
+
+### High-Yield Viva Voce Pearls
+- Other names? (Answer: Folacin and folate [TOM p914].)
+- Main site of absorption? (Answer: Jejunum [TOM p914].)
+- Where is half of it stored? (Answer: Liver [TOM p914].)
+- Partner in making red cells? (Answer: Vitamin B12 [TOM p914].)
+- Who needs most? (Answer: Pregnant women [TOM p914].)
+- Good vegetable source? (Answer: Spinach [TOM p914].)
+- Which treatment removes folate? (Answer: Hemodialysis [TOM p914].)
+- Anemia it causes? (Answer: Megaloblastic [TOM p914].)
+- Papillae lost first? (Answer: Filiform [TOM p914].)
+- Look of the severe tongue? (Answer: Thick, smooth and fiery red [TOM p914].)
+- Other oral lesion? (Answer: Ulcerative stomatitis [TOM p914].)
+- Treatment dose? (Answer: 5000 to 10,000 mcg daily [TOM p914].)
+- Obstetric effect? (Answer: Spontaneous abortion and difficult labor [TOM p914].)
+
+
+---
+
+<a id='om_m35_cyanocobalamin_b12'></a>
+## Cyanocobalamin (Vitamin B12)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Contains cobalt; found in animal food (TOM p915).
+- Gastric juice, calcium and protein help absorption (TOM p915).
+- Stored in the liver in large amount (TOM p915).
+- Lack: megaloblastic anemia, numb extremities (TOM p915).
+- Hunter's glossitis; denture discomfort (TOM p915).
+
+> [!TIP]
+> **Clinical Pearl:** A strict vegetarian or a smoker with burning tongue: check vitamin B12 (TOM p915).
+
+> [!NOTE]
+> **Layman's Intuition — Passenger Who Needs an Escort:**
+> B12 may board only with its escort from the stomach. No escort, no journey, even with a full plate.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss vitamin B12: absorption, functions, deficiency and oral manifestations.
+* **Short Notes (5 Marks each):** (a) Vitamin B12 deficiency; (b) Hunter's glossitis.
+* **Brief Answers (2 Marks each):** (1) Metal in vitamin B12; (2) Why vegetarians lack vitamin B12.
+
+
+#### 2. Nature and Requirement
+
+### Facts *(TOM p915)*
+* **Cobalamine:** cobalt-containing porphyrin; water soluble; stands boiling when neutral; destroyed by acid and alkali.
+* Leaves in urine, stools, breast milk.
+* **Daily (printed mg; micrograms meant, extra):** adults 1, children 0.2 to 1, infants 0.2.
+* **Sources:** sheep and goat liver, shrimp, egg yolk, meat; milk, curd. Vegetarians need more milk or tablets.
+
+### Functions *(TOM p915)*
+**Red cells**; concentration, memory, balance; use of fat, carbohydrate, protein; folate metabolism; growth, appetite.
+
+
+#### 3. Deficiency
+
+### Causes *(TOM p915)*
+Congenital without gastric atrophy; **Crohn's disease** of the terminal ileum; **atrophic gastritis without intrinsic factor**; **smoking**; poor diet.
+
+### Body *(TOM p915)*
+**Megaloblastic or pernicious anemia**; 5th to 8th decade, more men. Weakness, numb tingling extremities, headache, nausea, diarrhea, pallor.
+
+
+#### 4. Oral Manifestations and Management
+
+### Mouth *(TOM p915)*
+* Sore, burning, **beefy or fiery red** tongue; glossodynia.
+* **Hunter's glossitis:** small shallow aphtha-like ulcers with atrophy of papillae and loss of muscle tone.
+* **Dentures** uncomfortable from weak muscle tone.
+
+### Dose *(TOM p915)*
+Mouth 6 to 150; injection 1000 **twice weekly** in anemia (both printed mg; micrograms meant, extra).
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **From animals, through the stomach, into the liver** *(TOM p915)*.
+
+**Must-draw:** Egg, liver and milk going to the stomach, then the ileum, then a store in the liver; beside it a red tongue with shallow ulcers. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Hunter's Glossitis: Two Chapters (TOM p890, p915)
+
+| Page | Description |
+| --- | --- |
+| p890 | Filiform and fungiform papillae lost; smooth, fiery red |
+| p915 | Shallow aphtha-like ulcers, atrophy of papillae, loss of tone |
+
+
+##### Dietary Lack versus Pernicious Anemia (TOM p915)
+
+| Cause | Fault |
+| --- | --- |
+| Diet | No vitamin |
+| Pernicious | No intrinsic factor |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Egg, liver and milk going to the stomach, then the ileum, then a store in the liver; beside it a red tongue with shallow ulcers.
+
+
+### High-Yield Viva Voce Pearls
+- Which metal does it contain? (Answer: Cobalt [TOM p915].)
+- Main source? (Answer: Food of animal origin [TOM p915].)
+- What helps absorption? (Answer: Gastric juice, calcium and protein [TOM p915].)
+- Where is it stored? (Answer: Liver [TOM p915].)
+- Bowel disease that causes its lack? (Answer: Crohn's disease [TOM p915].)
+- Habit that lowers it? (Answer: Smoking [TOM p915].)
+- Anemia it causes? (Answer: Megaloblastic [TOM p915].)
+- Age group? (Answer: 5th to 8th decade [TOM p915].)
+- Color of the tongue? (Answer: Beefy red [TOM p915].)
+- Describe Hunter's glossitis? (Answer: Shallow ulcers with atrophy of papillae and loss of muscle tone [TOM p915].)
+- Why do dentures hurt? (Answer: Weakened muscular tone [TOM p915].)
+- Frequency of injection in anemia? (Answer: Twice weekly [TOM p915].)
+
+
+---
+
+<a id='om_m35_choline_inositol'></a>
+## Choline and Inositol
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Choline is made from methionine with B12 and folate (TOM p917).
+- Choline stops fat collecting in the liver (TOM p917).
+- Choline forms lecithin; aids memory (TOM p917).
+- Inositol: sweet, lowers cholesterol, hair growth (TOM p917).
+- Lack of either: fatty liver, high blood pressure (TOM p917).
+
+> [!TIP]
+> **Clinical Pearl:** Both keep fat moving out of the liver (TOM p917).
+
+> [!NOTE]
+> **Layman's Intuition — Two Delivery Trucks:**
+> They carry fat out of the liver store. When the trucks stop, the store fills up.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Choline; (b) Inositol.
+* **Brief Answers (2 Marks each):** (1) Amino acid that forms choline; (2) Taste of inositol.
+
+
+#### 2. Choline
+
+### Facts *(TOM p916-917)*
+* Colorless crystals, very soluble in water and alcohol; B group; large amount in the body.
+* Made from **methionine**. Leaves in urine. **Source:** fish and sea food.
+* **Functions:** fat transport; **lecithin** of nerve cells, with fatty acid and phosphorus; memory.
+* **Lack:** cirrhosis, fatty liver, high blood pressure, atherosclerosis.
+* **Dose:** 1000 to 2000 mg daily, divided.
+
+
+#### 3. Inositol
+
+### Facts *(TOM p917)*
+* Sweet crystals; not destroyed by heat in any medium.
+* **Functions:** fat transport; feeds brain cells; lowers **cholesterol**; hair growth; prevents eczema.
+* **Sources:** liver, brewer's yeast, wheat germ, molasses, peanut, cabbage.
+* **Lack:** alopecia, gastritis, hypertension, fatty and hard liver, eczema.
+* **Dose:** 2 g a day for 6 to 10 weeks. No oral sign is given for either.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Choline for memory, inositol for hair** *(TOM p917)*.
+
+**Must-draw:** Liver with fat droplets carried away by two trucks marked choline and inositol. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Choline versus Inositol (TOM p916-917)
+
+| Feature | Choline | Inositol |
+| --- | --- | --- |
+| Source | Fish | Liver, yeast |
+| Special | Lecithin, memory | Hair, cholesterol |
+| Dose | 1 to 2 g daily | 2 g daily |
+
+
+##### Shared versus Separate Signs (TOM p917)
+
+| Sign | Seen in |
+| --- | --- |
+| Fatty liver, high pressure | Both |
+| Alopecia, eczema | Inositol |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Liver with fat droplets carried away by two trucks marked choline and inositol.
+
+
+### High-Yield Viva Voce Pearls
+- Amino acid that gives choline? (Answer: Methionine [TOM p917].)
+- Vitamins that help make it? (Answer: B12 and folic acid [TOM p917].)
+- Best source of choline? (Answer: Fish and sea food [TOM p917].)
+- What does choline form? (Answer: Lecithin [TOM p917].)
+- Effect of its lack on the liver? (Answer: Fatty degeneration and cirrhosis [TOM p917].)
+- Dose of choline? (Answer: 1000 to 2000 mg daily [TOM p917].)
+- Taste of inositol? (Answer: Sweet [TOM p917].)
+- Effect of inositol on cholesterol? (Answer: Lowers it [TOM p917].)
+- Hair sign of inositol lack? (Answer: Alopecia [TOM p917].)
+- Dose of inositol? (Answer: 2 g a day for 6 to 10 weeks [TOM p917].)
+- Skin sign of inositol lack? (Answer: Eczema [TOM p917].)
+- Function shared by both? (Answer: Transport of fat [TOM p917].)
+
+
+---
+
+<a id='om_m35_vitamin_c'></a>
+## Vitamin C (Ascorbic Acid)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Antibiotic vitamin; strongest reducing agent (TOM p915).
+- Highest in pituitary, adenoid, eye, white cells (TOM p915).
+- Adults 40 mg; pregnancy and lactation 80 mg (TOM p916).
+- Forms collagen; helps iron absorption (TOM p916).
+- Prolonged lack: scurvy (TOM p916).
+
+> [!TIP]
+> **Clinical Pearl:** Collagen needs vitamin C, so gums, vessels and wounds fail together (TOM p916).
+
+> [!NOTE]
+> **Layman's Intuition — Twist in the Rope:**
+> Vitamin C puts the twist in the collagen rope. Without it the threads lie loose and pull apart.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Vitamin C; (b) Functions of ascorbic acid.
+* **Brief Answers (2 Marks each):** (1) Daily need of vitamin C; (2) Richest sources of vitamin C.
+
+
+#### 2. Nature
+
+### Facts *(TOM p915)*
+* A modified simple sugar; powerful **antioxidant**. Stress and corticotrophin remove it from the adrenal cortex.
+* Keeps the intercellular substance of connective tissue in bone and mesenchymal tissue.
+* Absorbed in the **upper small intestine**; leaves by kidney.
+
+### Sources *(TOM p915-916)*
+**Fruits:** Indian gooseberry, guava, orange, lime, papaya, strawberry, lemon, pineapple, custard apple, raspberry, mango. **Vegetables:** parsley, drumstick, turnip, radish, carrot and beet leaves, cabbage, bitter gourd, cauliflower, cluster beans, tomato, spinach, ladies finger. **Pulses:** red gram, peas, maize, Bengal gram. **Others:** coconut; Indian shad (printed shard), rohu, tengra, sheep liver; khoa, milk powder.
+
+
+#### 3. Requirement and Function
+
+### Daily *(TOM p916)*
+Adults and children **40 mg**; infants 25; pregnant and lactating **80**.
+
+### Functions *(TOM p916)*
+**Collagen**, chondroitin sulfate, neurotransmitter; folate pool; movement and phagocytosis of **neutrophils**; bone, adrenal, thyroid; **iron absorption**; metabolism of tryptophan, norepinephrine, tyrosine; healing, stress.
+
+
+#### 4. Deficiency
+
+### Two Degrees *(TOM p916)*
+**Mild:** lassitude, poor appetite, muscle pain, infection. **Severe or long:** **scurvy**.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **C for collagen** *(TOM p916)*.
+
+**Must-draw:** Gooseberry, guava and lemon feeding a triple-strand collagen rope. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Mild versus Severe Lack (TOM p916)
+
+| Degree | Signs |
+| --- | --- |
+| Mild | Fatigue, anorexia, muscle pain |
+| Severe | Scurvy |
+
+
+##### Need by Person (TOM p916)
+
+| Person | mg daily |
+| --- | --- |
+| Adult | 40 |
+| Pregnant, lactating | 80 |
+| Infant | 25 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Gooseberry, guava and lemon feeding a triple-strand collagen rope.
+
+
+### High-Yield Viva Voce Pearls
+- Other names? (Answer: Ascorbic acid and antibiotic vitamin [TOM p915].)
+- Where is its concentration highest? (Answer: Pituitary, adenoid, eye and white cells [TOM p915].)
+- Where is it absorbed? (Answer: Upper small intestine [TOM p915].)
+- Adult daily need? (Answer: 40 mg [TOM p916].)
+- Need in lactation? (Answer: 80 mg [TOM p916].)
+- Main protein it helps form? (Answer: Collagen [TOM p916].)
+- Which mineral's absorption does it raise? (Answer: Iron [TOM p916].)
+- Effect on neutrophils? (Answer: Keeps mobility and phagocytosis [TOM p916].)
+- Disease of long deficiency? (Answer: Scurvy [TOM p916].)
+- Early signs of lack? (Answer: Fatigue, anorexia, muscular pain and infection [TOM p916].)
+- Which gland loses it in stress? (Answer: Adrenal cortex [TOM p915].)
+- Chemical nature? (Answer: A modified simple sugar [TOM p915].)
+
+
+---
+
+<a id='om_m35_scurvy'></a>
+## Scurvy
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Proline is not hydroxylated: poor collagen (TOM p916).
+- Perifollicular hemorrhage; frog-like child (TOM p916).
+- Scurvy bud: bright red, swollen, shiny gingiva (TOM p916).
+- Ligament bleeds, bone is lost, teeth fall (TOM p916).
+- Vitamin C 250 mg three times daily (TOM p916).
+
+> [!TIP]
+> **Clinical Pearl:** Swollen bleeding gums that do not match the plaque, with bleeding points round the hairs of the leg (TOM p916).
+
+> [!NOTE]
+> **Layman's Intuition — Wall Losing Its Mortar:**
+> Bricks are there, mortar is gone: vessels leak, gums swell and teeth fall like loose stones.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p923, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) **[TB]** Scurvy; (b) Scurvy bud; (c) Scorbutic lattice.
+* **Long Essay (15 Marks):** Discuss pathogenesis, clinical and oral features and management of scurvy.
+* **Brief Answers (2 Marks each):** (1) Defect of collagen in scurvy; (2) Position of the scorbutic child.
+
+### Say It Word for Word
+* **Scurvy:** "It is characterized by weakened blood vessels particularly microvessels having least muscular supports." *(TOM p916)*
+
+
+#### 2. Pathogenesis
+
+### Two Faults *(TOM p916)*
+1. **Collagen:** proline is not changed to **hydroxyproline**. Osteoid is poor; wounds heal badly.
+2. **Capillaries** leak: hemorrhage. Anemia from disturbed erythropoiesis.
+
+
+#### 3. Clinical Features
+
+### Body *(TOM p916)*
+* **Infantile:** lassitude, anorexia, painful limbs, large **costochondral junction**.
+* **Folliculosis:** raised hair follicles, keratin heaped up, **perifollicular bleeding points**.
+* **Hemorrhage:** joints, nerve sheath, under nails and conjunctiva; petechiae on buttocks, abdomen, limbs; epistaxis; slow healing.
+* **Scorbutic child:** **frog-like position**, subperiosteal hemorrhage.
+* **Edema** of limbs and face when severe; early aging, thyroid insufficiency, low resistance.
+
+
+#### 4. Oral Manifestations
+
+### Gingiva and Periodontium *(TOM p916)*
+* **Scurvy bud:** interdental and marginal gingiva bright red, swollen, smooth, shiny; later **violaceous**, boggy, ulcerated, bleeding.
+* **Fetid breath** with fusospirochetal stomatitis.
+* Severe: ligament bleeds and swells, **bone loss, teeth loosen and fall**.
+
+
+#### 5. Diagnosis and Management
+
+### Signs and Tests *(TOM p916)*
+Scurvy buds with bleeding tendency. **Scorbutic lattice:** wide zone of calcified but **non-ossified** matrix in the metaphysis. Anemia mild to moderate, sometimes severe.
+
+### Treatment *(TOM p916)*
+**Vitamin C 250 mg three times daily.**
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **No hydroxyproline, no rope; no rope, no gum, vessel or bone** *(TOM p916)*.
+
+**Must-draw:** Swollen purple-red interdental buds between teeth, a leg with bleeding points round hairs, and a child in frog position. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Scurvy versus Plaque Gingivitis (TOM p916; gingivitis extra)
+
+| Feature | Scurvy | Plaque gingivitis |
+| --- | --- | --- |
+| Color | Violaceous red | Red |
+| Skin bleeding | Yes | No |
+| Answer to scaling alone | Poor | Good |
+
+
+##### Scurvy versus Rickets in the Child (TOM p916, p919)
+
+| Feature | Scurvy | Rickets |
+| --- | --- | --- |
+| Vitamin | C | D |
+| Fault | Osteoid not formed | Osteoid not mineralized |
+| Posture | Frog-like | Bowed legs |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Swollen purple-red interdental buds between teeth, a leg with bleeding points round hairs, and a child in frog position.
+
+
+### High-Yield Viva Voce Pearls
+- Which amino acid change fails? (Answer: Proline to hydroxyproline [TOM p916].)
+- Which vessels suffer most? (Answer: Microvessels with least muscular support [TOM p916].)
+- What is a scurvy bud? (Answer: Bright red, swollen, smooth, shiny interdental and marginal gingiva [TOM p916].)
+- Later color of the gingiva? (Answer: Violaceous red [TOM p916].)
+- Skin sign around hairs? (Answer: Perifollicular hemorrhage [TOM p916].)
+- Position of the child? (Answer: Frog-like [TOM p916].)
+- Why that position? (Answer: Subperiosteal hemorrhage [TOM p916].)
+- What is the scorbutic lattice? (Answer: Calcified but non-ossified matrix in the metaphysis [TOM p916].)
+- Why do teeth fall out? (Answer: Ligament hemorrhage with bone loss [TOM p916].)
+- Breath? (Answer: Fetid [TOM p916].)
+- Treatment? (Answer: Vitamin C 250 mg three times daily [TOM p916].)
+- Which junction enlarges in infants? (Answer: Costochondral [TOM p916].)
+
+
+---
+
+<a id='om_m35_vitamin_a'></a>
+## Vitamin A (Retinol) and Its Deficiency
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Retinol in animal food; carotene in plants (TOM p917).
+- 80 percent absorbed, better with fat (TOM p917).
+- Keeps epithelium; vision; bone and teeth (TOM p918).
+- Night blindness, Bitot's spot, keratomalacia (TOM p918).
+- Enamel hypoplasia, delayed eruption, keratinized salivary glands (TOM p918).
+
+> [!TIP]
+> **Clinical Pearl:** Night blindness with enamel hypoplasia and dry mouth ties eye, tooth and gland together (TOM p918).
+
+> [!NOTE]
+> **Layman's Intuition — Gardener Who Keeps Grass, Not Bark:**
+> Vitamin A keeps linings soft and moist. Without the gardener they turn into dry bark.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss functions, deficiency and oral manifestations of vitamin A.
+* **Short Notes (5 Marks each):** (a) Vitamin A deficiency; (b) Dental changes in vitamin A deficiency; (c) Keratinizing metaplasia.
+* **Brief Answers (2 Marks each):** (1) Bitot's spot; (2) Requirement of vitamin A.
+
+
+#### 2. Nature and Requirement
+
+### Facts *(TOM p917)*
+* Carotene is yellow and becomes vitamin A in the body; stored in **liver**. Retinol is light yellow, solid when cool.
+* Travels with fat in lymph. Faster in men. Poor in diarrhea, jaundice, abdominal disease. The rest leaves in feces in 1 to 2 days.
+* **Sources:** red gram, soya, bajra, lentil; **carrot**, green leaves, spinach; sweet potato, papaya, tomato, mango, persimmon, raspberry; sheep liver, milk, kidney, **fish liver oil**; butter, ghee, oil.
+
+| Person | mcg a day *(TOM p918)* |
+| :--- | :--- |
+| **Adults, children** | 600 |
+| **Pregnancy, lactation** | 950 |
+| **Infants** | 350 |
+
+DMR: 420 to 800-1000 (printed mg) *(DMR p704)*.
+
+
+#### 3. Functions
+
+### Eight *(TOM p918)*
+Epithelium of skin, airway, gut, urinary tract; cell, lysosome and mitochondrial membranes; **bone and teeth**; **vision**; capillary permeability; prevents aging; glucocorticoid and cholesterol synthesis; somatic growth.
+
+
+#### 4. Deficiency
+
+### Body *(TOM p918; DMR p704-705)*
+* **Growth** fails.
+* **Eyes:** **night blindness**, dry conjunctiva, **Bitot's spot**, corneal xerosis, ulcer, **keratomalacia**; xerophthalmia from fewer tears.
+* **Keratinizing metaplasia** of bladder, vagina, skin: infection.
+* **Reproduction:** male sterility; cornified vaginal epithelium.
+* **Bone:** osteoblasts and osteoclasts out of balance; odd shape.
+* **Skin:** pimples, acne, boils, wrinkles.
+
+
+#### 5. Oral Manifestations
+
+### Teeth *(TOM p918)*
+* Odontogenic epithelium fails to differentiate and **grows into the pulp**: characteristic. Incisors and molars distorted.
+* **Enamel hypoplasia.** **Dentin** without regular tubules, holding vessels and cells.
+* More **caries**; eruption late, or stops.
+
+### Other Tissue *(TOM p918; DMR p705)*
+Alveolar bone forms slowly; gingiva hyperplastic, then keratinized; periodontal disease, microabscess; **salivary glands** metaplastic. DMR adds crowding, and roots stunted and thick.
+
+### Radiograph *(DMR p705)*
+Periodontal space widened, or so lost that root touches bone.
+
+
+#### 6. Management
+
+### Dose *(TOM p918)*
+7500 to 15,000 (printed mg; micrograms meant, extra) a day for one month.
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **A guards the lining: eye, duct, gum and enamel organ** *(TOM p918)*.
+
+**Must-draw:** Eye with a foamy Bitot's spot, a pitted incisor, and a salivary duct lined by keratin. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Retinol versus Carotene (TOM p917)
+
+| Form | Source |
+| --- | --- |
+| Retinol | Animal food |
+| Carotene | Plant food; becomes vitamin A |
+
+
+##### Vitamin A versus D in Teeth (TOM p918, p920)
+
+| Feature | A | D |
+| --- | --- | --- |
+| Enamel | Hypoplasia | Hypoplasia, mottled |
+| Dentin | Atypical, with inclusions | Thin, large pulp |
+| Epithelium | Invades the pulp | Not described |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Eye with a foamy Bitot's spot, a pitted incisor, and a salivary duct lined by keratin.
+
+
+### High-Yield Viva Voce Pearls
+- Plant form? (Answer: Carotene [TOM p917].)
+- Where is it stored? (Answer: Liver [TOM p917].)
+- How much is absorbed? (Answer: About 80 percent [TOM p917].)
+- Adult need? (Answer: 600 mcg daily [TOM p918].)
+- Need in pregnancy? (Answer: 950 mcg daily [TOM p918].)
+- Early eye sign? (Answer: Night blindness [TOM p918].)
+- Severe corneal lesion? (Answer: Keratomalacia [TOM p918].)
+- Epithelial change? (Answer: Keratinizing metaplasia [TOM p918].)
+- Characteristic pulpal change? (Answer: Invasion by odontogenic epithelium [TOM p918].)
+- Effect on enamel? (Answer: Hypoplasia [TOM p918].)
+- Effect on eruption? (Answer: Delayed, or stops [TOM p918].)
+- Salivary gland change? (Answer: Keratinizing metaplasia [TOM p918].)
+- Radiographic sign? (Answer: Widened or lost periodontal space [DMR p705].)
+
+
+---
+
+<a id='om_m35_hypervitaminosis_a'></a>
+## Hypervitaminosis A and Carotenemia
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Above 30,000 mcg a day for many months (DMR p705).
+- Painful joints, hair loss, large liver (TOM p918).
+- Acute: one massive dose, vomiting, headache (TOM p918).
+- Film: fragmented distal fibular epiphysis (TOM p918).
+- Carotenemia: yellow skin and mucosa (TOM p918).
+
+> [!TIP]
+> **Clinical Pearl:** Yellow palms and palate in a carrot eater is carotenemia, not always jaundice (TOM p918).
+
+> [!NOTE]
+> **Layman's Intuition — Too Much Fertilizer:**
+> A little feeds the plant; a sack of it burns leaves and roots.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Hypervitaminosis A; (b) Carotenemia.
+* **Brief Answers (2 Marks each):** (1) Radiograph in hypervitaminosis A; (2) Causes of yellow mucosa.
+
+### Say It Word for Word
+* **Hypervitaminosis A (DMR):** "If more than 30,000 mcg is taken daily it can produce toxic effects in adults if continued for many months." *(DMR p705)*
+
+
+#### 2. Hypervitaminosis A
+
+### Dose *(TOM p918; DMR p705)*
+Adults above 30,000 a day (TOM mg, DMR mcg); infants above 5,550 a day; chronic from 12,000 a day.
+
+### Signs *(TOM p918; DMR p705)*
+
+| Form | Picture |
+| :--- | :--- |
+| **General** | Painful joints, thick long bones, anorexia, low fever, hair loss, large liver (DMR adds spleen), blurred vision, rash, irregular menses, fatigue, headache |
+| **Acute** | Abdominal pain, nausea, vomiting, headache, dizziness, sluggishness |
+| **Chronic** | Joint pain, hair loss, **dry fissured lips**, weight loss, low fever |
+
+**Radiograph:** **distal fibular epiphysis fragmented**; marked **periosteal thickening**.
+
+
+#### 3. Carotenemia
+
+### Features *(TOM p918)*
+* **Yellow skin and mucosa** from much carotene in food.
+* Also in hyperlipidemia, diabetes, nephritis, hypothyroidism, and when conversion fails from inborn error or liver disease.
+* **Restrict the diet.**
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Lack hurts the lining; excess hurts the bone** *(TOM p918)*.
+
+**Must-draw:** Lower leg with a broken-up fibular epiphysis and thick periosteum, and a yellow palm beside carrots. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Acute versus Chronic (TOM p918)
+
+| Form | Cause |
+| --- | --- |
+| Acute | One massive dose |
+| Chronic | Months of high dose |
+
+
+##### Carotenemia versus Jaundice (TOM p918; jaundice extra)
+
+| Feature | Carotenemia | Jaundice |
+| --- | --- | --- |
+| Sclera | White | Yellow |
+| Cause | Carotene | Bilirubin |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Lower leg with a broken-up fibular epiphysis and thick periosteum, and a yellow palm beside carrots.
+
+
+### High-Yield Viva Voce Pearls
+- Toxic daily dose in adults? (Answer: Above 30,000 mcg [DMR p705].)
+- Joint symptom? (Answer: Pain [TOM p918].)
+- Lip change? (Answer: Dryness and fissuring [TOM p918].)
+- Which epiphysis is fragmented? (Answer: Distal fibular [TOM p918].)
+- Other bone sign? (Answer: Periosteal thickening [TOM p918].)
+- Cause of acute toxicity? (Answer: A single massive dose [TOM p918].)
+- Hair change? (Answer: Loss of hair [TOM p918].)
+- Organ enlarged? (Answer: Liver [TOM p918].)
+- What is carotenemia? (Answer: Yellow skin and mucosa from excess carotene [TOM p918].)
+- Name two diseases with it? (Answer: Diabetes and hypothyroidism [TOM p918].)
+- Treatment of carotenemia? (Answer: Diet restriction [TOM p918].)
+- Toxic limit in infants? (Answer: 5,550 a day [TOM p918].)
+
+
+---
+
+<a id='om_m35_vitamin_d'></a>
+## Vitamin D: Forms, Metabolism and Functions
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Sunshine vitamin; active form 1,25-dihydroxycholecalciferol (TOM p919).
+- D3 cholecalciferol; D2 ergocalciferol (TOM p919).
+- Liver makes 25(OH)D; kidney makes 1,25(OH)2D (DMR p705).
+- 0.01 mg or 400 IU a day (TOM p919; DMR p705).
+- Lack: rickets in children, osteomalacia in adults (TOM p919).
+
+> [!TIP]
+> **Clinical Pearl:** Skin, liver, kidney, gut: a fault at any stop gives rickets (DMR p705).
+
+> [!NOTE]
+> **Layman's Intuition — Letter With Three Stamps:**
+> Skin, liver and kidney must each stamp the letter before the gut will open the door to calcium.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Vitamin D metabolism; (b) Functions of vitamin D; (c) Hypervitaminosis D.
+* **Long Essay (15 Marks):** Discuss vitamin D and the causes of failure of its action.
+* **Brief Answers (2 Marks each):** (1) D2 and D3; (2) Daily need of vitamin D.
+
+
+#### 2. Forms, Sources, Need
+
+### Facts *(TOM p919; DMR p705)*
+
+| Form | Source |
+| :--- | :--- |
+| **D3 cholecalciferol** | Fish liver oil, animal fat |
+| **D2 ergocalciferol** | Irradiated ergosterol |
+
+* **Sunlight** is the chief source; cod and shark liver oil, egg, ghee, butter.
+* Absorbed from the **jejunum** with **bile** and fat; carried in lymph chylomicrons; leaves in feces.
+* **Need:** 0.01 mg for all; 400 IU.
+
+
+#### 3. Functions
+
+### Three *(TOM p919; DMR p705)*
+1. Normal plasma **calcium and phosphorus**. 2. Formation of **teeth and bone**; prevents caries. 3. Healthy **parathyroid** (heading printed thyroid).
+
+
+#### 4. Where It Can Fail
+
+### Pathway *(DMR p705)*
+1. Lack in **diet**. 2. **Malabsorption.** 3. No **ultraviolet** light for provitamin D3. 4. **Liver** disease: no 25(OH)D. 5. **Kidney** disease: no 1,25(OH)2D. 6. Target **gut** cell does not respond, or calcium is short.
+
+Result: calcium is not taken up and bone is not mineralized.
+
+
+#### 5. Hypervitaminosis D
+
+### Excess *(TOM p921)*
+Nausea, vomiting, constipation, drowsiness, renal failure; **metastatic calcification** in arterioles, kidney and other tissues.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Skin starts it, liver marks it, kidney arms it, gut obeys it** *(DMR p705)*.
+
+**Must-draw:** Sun on skin, arrow to liver (25-OH), to kidney (1,25-OH), to gut taking up calcium, to bone; a red cross possible at each stop. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### D2 versus D3 (TOM p919)
+
+| Form | Name | Origin |
+| --- | --- | --- |
+| D2 | Ergocalciferol | Artificial, irradiated ergosterol |
+| D3 | Cholecalciferol | Fish oil, animal fat |
+
+
+##### Rickets versus Osteomalacia (TOM p919, p921)
+
+| Feature | Rickets | Osteomalacia |
+| --- | --- | --- |
+| Age | Infant, child | Adult |
+| Bone part | Epiphysis, metaphysis | Flat bones, diaphysis |
+| Teeth | Affected | Not affected |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Sun on skin, arrow to liver (25-OH), to kidney (1,25-OH), to gut taking up calcium, to bone; a red cross possible at each stop.
+
+
+### High-Yield Viva Voce Pearls
+- Popular name? (Answer: Sunshine vitamin [TOM p919].)
+- Active form? (Answer: 1,25-dihydroxycholecalciferol [TOM p919].)
+- What is D3? (Answer: Cholecalciferol [TOM p919].)
+- What is D2? (Answer: Ergocalciferol [TOM p919].)
+- Daily need? (Answer: 0.01 mg or 400 IU [DMR p705].)
+- Where is it absorbed? (Answer: Jejunum [TOM p919].)
+- What is essential for absorption? (Answer: Bile [TOM p919].)
+- What does the liver do? (Answer: Converts D3 to 25(OH)D [DMR p705].)
+- What does the kidney do? (Answer: Converts 25(OH)D to 1,25(OH)2D [DMR p705].)
+- Deficiency in children? (Answer: Rickets [TOM p919].)
+- Deficiency in adults? (Answer: Osteomalacia [TOM p919].)
+- Danger of excess? (Answer: Metastatic calcification and renal failure [TOM p921].)
+
+
+---
+
+<a id='om_m35_rickets'></a>
+## Rickets (Vitamin D Deficient)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Failure of endochondral calcification (TOM p919).
+- Craniotabes, frontal bossing, rachitic rosary, pigeon breast (TOM p919).
+- Harrison's groove, bowed legs, lumbar lordosis (TOM p919-920).
+- Late eruption, hypoplasia, large pulp, malocclusion (TOM p920).
+- Thin lamina dura; teeth seem to hang in air (TOM p920).
+
+> [!TIP]
+> **Clinical Pearl:** Teeth hanging in air on the film of a bow-legged child: rickets (TOM p920).
+
+> [!NOTE]
+> **Layman's Intuition — Concrete That Never Set:**
+> The frame is up but the concrete stays soft, so the pillars bend under the weight of the house.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p923, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) **[TB]** Rickets; (b) Radiographic features of rickets; (c) Oral manifestations of rickets.
+* **Long Essay (15 Marks):** Discuss pathogenesis, clinical, oral and radiographic features and management of rickets.
+* **Brief Answers (2 Marks each):** (1) Craniotabes; (2) Rachitic rosary; (3) Harrison's groove.
+
+### Say It Word for Word
+* **Rickets:** "The word ‘Rickets’ refers to any disorder in vitamin D calcium phosphorous axis which results in hypomineralized bone matrix that is failure of endochondral calcification." *(TOM p919)*
+
+
+#### 2. Pathogenesis
+
+### Steps *(TOM p919)*
+1. Epiphyseal cartilage **overgrows**; provisional calcification fails.
+2. Distorted masses of cartilage stay and project into the marrow.
+3. **Osteoid** is laid on poorly mineralized cartilage.
+4. Osteochondral junction **enlarges sideways**.
+5. Microfractures bring capillaries and fibroblasts.
+6. Skeleton loses rigidity: **deformity**.
+
+Cause: little sunlight; low extracellular calcium and phosphate.
+
+
+#### 3. Clinical Features
+
+### By Site *(TOM p919-920; DMR p705-706)*
+
+| Site | Sign |
+| :--- | :--- |
+| **General** | First 6 months: **tetany, convulsions** from hypocalcemia (DMR prints hypercalcemia); short stature |
+| **Wrist, ankle** | Swollen |
+| **Skull** | **Craniotabes:** back of the parietal bone dents under a finger; may be the first sign. **Frontal bossing**, square head |
+| **Chest** | **Rachitic rosary** at costochondral junctions; **pigeon breast**; **Harrison's groove** at the diaphragm |
+| **Spine, pelvis, legs** | **Lumbar lordosis**; bowed legs |
+
+
+#### 4. Oral Manifestations
+
+### Teeth *(TOM p920; DMR p706)*
+Enamel and dentin defects; hypoplastic, mottled, yellow-gray enamel; **late eruption**; more caries; **large pulp, high horns, open apices**; soft osteoid lets teeth shift: **malocclusion**.
+
+
+#### 5. Radiographic Features
+
+### Bones *(TOM p920; DMR p706)*
+* **Epiphysis wide and frayed:** earliest. **Bowing**; fewer fine trabeculae. **Greenstick fracture.**
+* Jaw changes come after ribs and long bones *(DMR)*. Inferior border, canal wall, follicle wall and **lamina dura thin or missing**; teeth seem **suspended in air**.
+
+### Teeth *(TOM p920; DMR p706)*
+Hypoplasia if before **3 years**; deciduous **pulp very large**, dentin a thin sharp rim of normal density; periodontal space narrow; unerupted teeth.
+
+
+#### 6. Diagnosis and Management
+
+### Treatment *(TOM p920)*
+* Vitamin D-enriched **milk**. **Calcium gluconate** IV for tetany.
+* Daily **1000 to 2000 IU vitamin D with 500 to 1000 mg calcium**.
+* Curative 2000 to 4000 IU daily for 6 to 12 weeks, then maintenance (printed IU of calcium, and the same dose for both).
+* Hormonal therapy such as flucytosine (as printed; flucytosine is an antifungal, extra).
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **From the head down: tabes, bossing, rosary, pigeon, groove, lordosis, bow** *(TOM p919-920)*.
+
+**Must-draw:** Child with square head, beaded ribs, groove and bowed legs, and a molar with a huge pulp hanging in thin bone. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Rickets versus Vitamin D Resistant Rickets (TOM p919-921)
+
+| Feature | Deficiency | Resistant |
+| --- | --- | --- |
+| Cause | Diet, sun | X-linked; phosphate lost by kidney |
+| Starts | Infancy | When about to walk |
+| Mouth | Hypoplasia | Abscess of sound teeth |
+| Ordinary vitamin D | Cures | Not enough |
+
+
+##### Rachitic Rosary versus Harrison's Groove (TOM p919-920)
+
+| Sign | Cause |
+| --- | --- |
+| Rosary | Overgrown cartilage or osteoid |
+| Groove | Pull of the diaphragm |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Child with square head, beaded ribs, groove and bowed legs, and a molar with a huge pulp hanging in thin bone.
+
+
+### High-Yield Viva Voce Pearls
+- Basic fault? (Answer: Failure of endochondral calcification [TOM p919].)
+- First sign in the skull? (Answer: Craniotabes [TOM p919].)
+- What is craniotabes? (Answer: Thin skull bone that a finger can indent [TOM p919].)
+- What is the rachitic rosary? (Answer: Beads at the costochondral junctions [TOM p919].)
+- Cause of pigeon breast? (Answer: Respiratory muscles bend weak ribs inward [TOM p919].)
+- What is Harrison's groove? (Answer: A groove at the lower rib margin from the pull of the diaphragm [TOM p920].)
+- Earliest radiographic sign? (Answer: Wide, frayed epiphysis of long bones [TOM p920].)
+- Fracture type? (Answer: Greenstick [TOM p920].)
+- Lamina dura? (Answer: Thin or missing [DMR p706].)
+- Pulp of deciduous teeth? (Answer: Grossly enlarged [TOM p920].)
+- Before what age does it cause hypoplasia? (Answer: 3 years [TOM p920].)
+- Treatment of tetany? (Answer: Intravenous calcium gluconate [TOM p920].)
+- Daily vitamin D in treatment? (Answer: 1000 to 2000 IU with calcium [TOM p920].)
+
+
+---
+
+<a id='om_m35_vitamin_d_resistant_rickets'></a>
+## Vitamin D Resistant Rickets (Familial Hypophosphatemia)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- X-linked dominant; kidney loses phosphate (TOM p920).
+- Seen when the child is about to walk (TOM p920).
+- Globular dentin, pulp horns to the enamel (TOM p920).
+- Abscess and fistula of a sound-looking tooth (TOM p920).
+- Phosphate with calcitriol; root canal treatment (TOM p921).
+
+> [!TIP]
+> **Clinical Pearl:** Many gingival fistulas over caries-free teeth: ask for serum phosphate (TOM p920).
+
+> [!NOTE]
+> **Layman's Intuition — Bucket With a Hole:**
+> Phosphate is poured in, but the kidney lets it run out. Pouring more vitamin D does not mend the hole.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss etiology, clinical, oral and radiographic features and management of vitamin D resistant rickets.
+* **Short Notes (5 Marks each):** (a) Familial hypophosphatemia; (b) Dental changes in vitamin D resistant rickets.
+* **Brief Answers (2 Marks each):** (1) Inheritance of familial hypophosphatemia; (2) Rachitic metaphysis.
+
+### Say It Word for Word
+* **Vitamin D resistant rickets (DMR):** "This represents a group of inherited conditions that produce renal tubular disorders, resulting in excessive loss of phosphorus." *(DMR p707)*
+
+
+#### 2. Cause
+
+### Mechanism *(TOM p920; DMR p707)*
+Also **refractory or hypophosphatemic rickets**.
+1. **Proximal renal tubule** does not reabsorb phosphate: hypophosphatemia.
+2. **X-linked dominant**, familial.
+3. Less calcium and phosphate absorbed by the gut.
+
+**Multiple myeloma** may cause hypophosphatemia by kidney damage *(DMR)*.
+
+
+#### 3. Clinical Features
+
+### Body *(TOM p920; DMR p707-708)*
+Child about to walk: slightly short, **bowed legs**, large epiphyses, skull changes. Bone pain, weakness, vertebral fracture, chiefly in adults. **Bony outgrowths** at muscle attachments and joints limit movement.
+
+
+#### 4. Oral Manifestations
+
+### Teeth *(TOM p920)*
+* **Dentin:** globular, hypocalcified, with clefts and tubular defects at the pulp horns; less dentin, wide canal, interglobular spaces.
+* **Pulp horns** long, often reaching the dentinoenamel junction.
+* **Infection without caries:** organisms enter by a tract at the junction or enamel surface; **periapical abscess and multiple gingival fistulas** in normal-looking teeth of both dentitions.
+* **Cementum** abnormal.
+
+
+#### 5. Radiographic Features
+
+### Jaws and Teeth *(TOM p920-921; DMR p708)*
+* Child: as in rickets. Adult: deformity, fracture, **pseudofracture**.
+* Jaw outline faint, trabeculae almost absent; no cortex round follicles.
+* **Lamina dura** absent or poor. Thin enamel cap, **large pulp and canals**, thin dentin.
+* Periapical and periodontal **abscesses spreading** through bone. DMR adds a view that lesions are primarily periodontal, from poor cementum. Severe: early loss of teeth.
+
+
+#### 6. Diagnosis and Management
+
+### Biopsy *(TOM p921)*
+Bone salt laid between rows of hypertrophic cartilage cells. **Rachitic metaphysis:** broad zone with tongues of cartilage toward the shaft, parted by capillaries.
+
+### Treatment *(TOM p921; DMR p708)*
+* **25-hydroxycholecalciferol** in low dose, better than ordinary vitamin D.
+* **Phosphate many times a day with calcitriol** (printed calcitrol).
+* DMR: vitamin D 15,000 to 50,000 IU/day with oral phosphate.
+* **Endodontic therapy** for periapical disease.
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **The horn touches the enamel, the germ finds the crack** *(TOM p920)*.
+
+**Must-draw:** Molar with pulp horns reaching the enamel, a fine crack, and an abscess with a gingival fistula; kidney leaking phosphate. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Resistant Rickets versus Dentinogenesis Imperfecta (TOM p920; second extra)
+
+| Feature | Resistant rickets | Dentinogenesis imperfecta |
+| --- | --- | --- |
+| Pulp | Very large | Obliterated |
+| Bone | Bowed legs | Normal in type II |
+
+
+##### Two Views of the Apical Lesion (DMR p708)
+
+| View | Reason |
+| --- | --- |
+| Pulpal | Large horns, defective dentin and enamel |
+| Periodontal | Defective cementum |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Molar with pulp horns reaching the enamel, a fine crack, and an abscess with a gingival fistula; kidney leaking phosphate.
+
+
+### High-Yield Viva Voce Pearls
+- Inheritance? (Answer: X-linked dominant [TOM p920].)
+- Where is phosphate lost? (Answer: Proximal renal tubule [DMR p707].)
+- When is it noticed? (Answer: When the child is about to walk [TOM p920].)
+- How far do pulp horns reach? (Answer: To the dentinoenamel junction [TOM p920].)
+- Type of dentin? (Answer: Globular, hypocalcified with clefts [TOM p920].)
+- Why abscess without caries? (Answer: Organisms enter through defects in enamel and dentin [TOM p920].)
+- Lamina dura? (Answer: Absent or poorly defined [TOM p920].)
+- Cementum? (Answer: Abnormal [TOM p920].)
+- Name the zone seen in biopsy? (Answer: Rachitic metaphysis [TOM p921].)
+- Medical treatment? (Answer: Phosphate with calcitriol [TOM p921].)
+- Dental treatment? (Answer: Endodontic therapy [TOM p921].)
+- Tumor that may cause hypophosphatemia? (Answer: Multiple myeloma [DMR p707].)
+- Vitamin D dose in DMR? (Answer: 15,000 to 50,000 IU a day [DMR p708].)
+
+
+---
+
+<a id='om_m35_osteomalacia'></a>
+## Osteomalacia (Adult Rickets)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Flat bones and shafts of long bones (TOM p921).
+- Postmenopausal women, low calcium, little sun (TOM p921).
+- Bone pain, weakness, waddling or penguin gait (TOM p921).
+- Looser's zone: pseudofracture (TOM p921).
+- Alkaline phosphatase three times normal or more (TOM p921).
+
+> [!TIP]
+> **Clinical Pearl:** Ribbon-like lucent line at right angles to the cortex with bone pain: Looser's zone (TOM p921).
+
+> [!NOTE]
+> **Layman's Intuition — Plaster That Never Dries:**
+> The crack is filled again and again, yet it stays visible because the plaster never hardens.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Osteomalacia; (b) Looser's zone; (c) Osteomalacia and hyperparathyroidism.
+* **Long Essay (15 Marks):** Discuss clinical, radiographic and laboratory features and management of osteomalacia.
+* **Brief Answers (2 Marks each):** (1) Pseudofracture; (2) Penguin gait.
+
+### Say It Word for Word
+* **Pseudofracture:** "A poorly calcified ribbon-like zone extending into bone at approximately right angles to the periosteal margin." *(TOM p921)*
+
+
+#### 2. Clinical and Oral Features
+
+### Body *(TOM p921; DMR p706)*
+* Adults; **pelvic deformity** in females. Remodeling without calcium: bone softens and bends.
+* **Bone pain, muscle weakness**, fractures, greenstick fractures, tetany, **waddling or penguin gait**.
+
+### Mouth *(TOM p921; DMR p706)*
+**Severe periodontitis** in some; tooth defects rare.
+
+
+#### 3. Radiographic Features
+
+### Bone *(TOM p921; DMR p706-707)*
+* **Looser's zone:** fracture without displacement; callus and osteoid form but no calcium comes, so it stays visible. Ribs, pelvis, weight-bearing bones; rarely mandible *(DMR)*; near the **angle** *(TOM)*.
+* Cortex thin. Often no jaw change; panoramic view lucent; trabeculae **sparse, coarse**.
+* **Lamina dura** thin or absent when long and severe. **Teeth normal:** formed before the disease.
+
+**Differential** *(DMR p707)*: hyperparathyroidism, rheumatoid arthritis, muscle strain.
+
+
+#### 4. Laboratory and Management
+
+### Serum *(TOM p921)*
+**Alkaline phosphatase three or more times normal**; phosphorus low; calcium low side.
+
+### Treatment *(TOM p921; DMR p707)*
+Vitamin D and calcium. In malabsorption: **40,000 to 100,000 IU vitamin D with 15 to 20 g calcium lactate** a day; watch for excess vitamin D.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **The callus waits for calcium that never comes** *(TOM p921)*.
+
+**Must-draw:** Femur and pelvis with ribbon-like lucent Looser's zones, a figure with a waddling gait, and bars: alkaline phosphatase up, phosphorus down. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Osteomalacia versus Osteoporosis (TOM p921; osteoporosis extra)
+
+| Feature | Osteomalacia | Osteoporosis |
+| --- | --- | --- |
+| Matrix | Normal, not mineralized | Reduced |
+| Alkaline phosphatase | High | Normal |
+
+
+##### Osteomalacia versus Hyperparathyroidism (TOM p865, p921)
+
+| Feature | Osteomalacia | Primary hyperparathyroidism |
+| --- | --- | --- |
+| Calcium | Low | High |
+| Phosphorus | Low | Low |
+| Sign | Looser's zone | Subperiosteal erosion |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Femur and pelvis with ribbon-like lucent Looser's zones, a figure with a waddling gait, and bars: alkaline phosphatase up, phosphorus down.
+
+
+### High-Yield Viva Voce Pearls
+- Other name? (Answer: Adult rickets [TOM p921].)
+- Who is most affected? (Answer: Postmenopausal women [TOM p921].)
+- Which bones? (Answer: Flat bones and diaphyses of long bones [TOM p921].)
+- Gait? (Answer: Waddling or penguin gait [TOM p921].)
+- What is Looser's zone? (Answer: A pseudofracture seen as a ribbon-like uncalcified band [TOM p921].)
+- Why does the fracture stay visible? (Answer: No calcium to mineralize the osteoid [TOM p921].)
+- Where in the jaw? (Answer: Near the angle of the mandible [TOM p921].)
+- Alkaline phosphatase? (Answer: Three or more times normal [TOM p921].)
+- Serum phosphorus? (Answer: Low [TOM p921].)
+- Are teeth affected? (Answer: No, they are already formed [DMR p707].)
+- Oral finding? (Answer: Severe periodontitis in some cases [TOM p921].)
+- Chief differential diagnosis? (Answer: Hyperparathyroidism [DMR p707].)
+- Vitamin D dose in malabsorption? (Answer: 40,000 to 100,000 IU a day [TOM p921].)
+
+
+---
+
+<a id='om_m35_vitamin_e'></a>
+## Vitamin E (Tocopherol)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Tocos, childbirth; pheros, to bear (TOM p921).
+- Anti-aging factor; vegetable oils, wheat germ (TOM p921).
+- Men 15 mg, women 12 mg (TOM p922).
+- Lack: abortion, sterility, muscle atrophy (TOM p922).
+- Enamel change in deficient rats (TOM p922).
+
+> [!TIP]
+> **Clinical Pearl:** The oral changes are from rats; do not claim them in man (TOM p922).
+
+> [!NOTE]
+> **Layman's Intuition — Rust Proof Paint:**
+> It coats the membranes of the cell and also saves vitamin A from rusting (mechanism is extra).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Vitamin E.
+* **Brief Answers (2 Marks each):** (1) Meaning of tocopherol; (2) Richest source of vitamin E.
+
+
+#### 2. Nature and Requirement
+
+### Facts *(TOM p921-922)*
+* Yellow oil; alpha, beta, gamma, lambda (as printed) forms. Stands heat above 100 C; destroyed by ultraviolet light.
+* Absorbed with fat through lymph; **one third** leaves in bile, rest in urine.
+* **Sources:** cold pressed wheat germ, sunflower, safflower, soya oil; sprouted seeds, whole wheat; little in meat and egg.
+* **Daily:** men 15 mg, women 12, children 8.3, infants 4 to 5.
+
+
+#### 3. Functions
+
+### Five *(TOM p922)*
+Reproduction, all three layers of the embryo; dilates capillaries, prevents and dissolves clots; cofactor in **electron transport**; less scar; stores creatinine in muscle, prevents liver necrosis, protects **vitamin A**.
+
+
+#### 4. Deficiency and Management
+
+### Signs *(TOM p922)*
+* Abortion; atrophy of spermatogenic tissue, permanent **sterility**.
+* **Muscle** fibers replaced by connective tissue; heart necrosis and fibrosis.
+* Capillary degeneration: heart and lung disease, pulmonary embolism, stroke.
+* **Mouth:** loss of pigment, atrophic change of enamel in **rats**.
+
+**Dose:** 100 to 400 mg daily.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **E bears the child and guards vitamin A** *(TOM p921-922)*.
+
+**Must-draw:** Oil drop from wheat germ with four arrows: embryo, muscle, capillary, vitamin A shield. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Vitamin E versus K (TOM p921-922)
+
+| Feature | E | K |
+| --- | --- | --- |
+| Blood | Prevents clots | Helps clotting |
+| Source | Oils | Green leaves |
+
+
+##### Heat versus Light (TOM p921)
+
+| Agent | Effect on vitamin E |
+| --- | --- |
+| Heat above 100 C | None |
+| Ultraviolet light | Destroyed |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Oil drop from wheat germ with four arrows: embryo, muscle, capillary, vitamin A shield.
+
+
+### High-Yield Viva Voce Pearls
+- Meaning of tocos? (Answer: Childbirth [TOM p921].)
+- Popular name? (Answer: Anti-aging factor [TOM p921].)
+- Richest source? (Answer: Cold pressed vegetable oils such as wheat germ [TOM p921].)
+- Need in men? (Answer: 15 mg daily [TOM p922].)
+- Need in women? (Answer: 12 mg daily [TOM p922].)
+- What destroys it? (Answer: Ultraviolet light [TOM p921].)
+- Effect of lack in males? (Answer: Permanent sterility [TOM p922].)
+- Effect of lack in pregnancy? (Answer: Abortion [TOM p922].)
+- Muscle change? (Answer: Atrophy with connective tissue replacement [TOM p922].)
+- Which vitamin does it protect? (Answer: Vitamin A [TOM p922].)
+- Oral change and in whom? (Answer: Enamel atrophy and loss of pigment in rats [TOM p922].)
+- Dose? (Answer: 100 to 400 mg daily [TOM p922].)
+
+
+---
+
+<a id='om_m35_vitamin_k'></a>
+## Vitamin K (Phylloquinone)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Anti-hemorrhagic vitamin (TOM p922).
+- K1 from plants, K2 from gut bacteria (TOM p922).
+- Liver makes factors II, V, VII, IX, X, as printed (TOM p922).
+- Lack: long clotting time, gingival bleeding (TOM p922).
+- 10 to 20 mg daily (TOM p923).
+
+> [!TIP]
+> **Clinical Pearl:** Gums bleed after a long antibiotic course: gut bacteria that make K2 may be gone (antibiotic link extra; TOM p922).
+
+> [!NOTE]
+> **Layman's Intuition — Key to the Clotting Factory:**
+> The liver has the machines, but they start only with this key.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Vitamin K; (b) Bleeding in vitamin K deficiency.
+* **Brief Answers (2 Marks each):** (1) Vitamin K dependent factors; (2) K1 and K2.
+
+
+#### 2. Nature and Requirement
+
+### Facts *(TOM p922)*
+* Needed for **prothrombin**. Stands light, heat, air; destroyed by strong acid, alkali and oxidizing agents.
+* **K1** in plants; **K2** by most intestinal bacteria.
+* **Daily (printed mg; micrograms meant, extra):** adults 70 to 140, children 35 to 75.
+* **Sources:** kale, turnip greens, spinach, broccoli, cabbage, lettuce, asparagus, watercress.
+
+
+#### 3. Function and Deficiency
+
+### Function *(TOM p922)*
+Liver synthesis of factors **II, V, VII, IX, X** (factor V is not vitamin K dependent, extra). Stops bleeding only when prothrombin is short. Cofactor in oxidative phosphorylation.
+
+### Deficiency *(TOM p922)*
+**Long clotting time**, profuse bleeding, nasal bleeding. **Mouth: gingival bleeding.**
+
+**Dose:** 10 to 20 mg daily *(TOM p923)*.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **K for koagulation: II, VII, IX, X** (rhyme extra; factors *(TOM p922)*).
+
+**Must-draw:** Green leaf (K1) and gut bacteria (K2) feeding the liver, which sends out factors II, VII, IX and X; bleeding gingiva below. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### K1 versus K2 (TOM p922)
+
+| Form | Origin |
+| --- | --- |
+| K1 | Plants |
+| K2 | Intestinal bacteria |
+
+
+##### Vitamin K versus C Bleeding (TOM p916, p922)
+
+| Vitamin | Why it bleeds |
+| --- | --- |
+| K | Clotting factors lacking |
+| C | Weak vessels |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Green leaf (K1) and gut bacteria (K2) feeding the liver, which sends out factors II, VII, IX and X; bleeding gingiva below.
+
+
+### High-Yield Viva Voce Pearls
+- Popular name? (Answer: Anti-hemorrhagic vitamin [TOM p922].)
+- Source of K1? (Answer: Plants [TOM p922].)
+- Source of K2? (Answer: Intestinal bacteria [TOM p922].)
+- Where are the factors made? (Answer: Liver [TOM p922].)
+- Factors that need it? (Answer: II, V, VII, IX and X as printed [TOM p922].)
+- Clotting time in deficiency? (Answer: Prolonged [TOM p922].)
+- Oral sign? (Answer: Gingival bleeding [TOM p922].)
+- Other bleeding? (Answer: Nasal bleeding [TOM p922].)
+- What destroys it? (Answer: Strong acid, alkali and oxidizing agents [TOM p922].)
+- Dose? (Answer: 10 to 20 mg daily [TOM p923].)
+- Good food source? (Answer: Green leaves such as spinach and kale [TOM p922].)
+- Which drug poisoning does it treat? (Answer: Coumarin overdose [TOM p906].)
+
+
+---
+
 <a id='rad_r01_discovery_and_pioneers'></a>
 ## Discovery of X-rays and the Pioneers of Dental Radiology
 **Category:** Radiology: Physics and Biology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
@@ -88158,6 +90382,32 @@ Head not centred - ramus and posterior teeth **unequally magnified**: the side *
 | **Macroglobulinemia** | IgM binds factors | ESR very high; serum gels (TOM p905) |
 | **Osler-Rendu-Weber syndrome** | Autosomal dominant telangiectasia | Blanches; septal dermoplasty (TOM p905-906) |
 | **Rare bleeding and anticoagulants** | XIII: delayed 24 to 36 hours | Protamine; vitamin K1 (TOM p906) |
+
+
+#### 41. Oral Medicine Chapter 35: Vitamins
+
+| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Vitamins** | B, C water soluble; A, D, E, K fat soluble | Only B12 is stored among water soluble (TOM p908-909) |
+| **Thiamine B1** | Aneurin; men 1.3 mg | Pyruvate to acetyl coenzyme A (TOM p909) |
+| **Beriberi** | Wet: edema, heart. Dry: neuropathy | Thiamine 50 mg IM for 3 days (TOM p909-910) |
+| **Riboflavin B2** | Magenta tongue | Mushroom fungiform papillae; nasolabial dermatitis (TOM p911) |
+| **Niacin B3** | Dermatitis, diarrhea, dementia | 60 mg tryptophan gives 1 mg niacin (TOM p911-912) |
+| **Pantothenic acid B5** | Burning feet, gray hair | Roger Williams, 1933 (TOM p912-913) |
+| **Pyridoxine B6 and biotin B8** | Cheilosis, glossitis; tongue wastes | Biotin was vitamin H (TOM p913-914) |
+| **Folic acid B9** | Atrophic glossitis, ulcerative stomatitis | Need rises in pregnancy (TOM p914) |
+| **Vitamin B12** | Beefy tongue, Hunter's glossitis | Animal food; cobalt (TOM p915) |
+| **Choline and inositol** | Move fat from the liver | Methionine gives choline (TOM p917) |
+| **Vitamin C** | 40 mg; pregnancy 80 mg | Collagen, iron absorption (TOM p916) |
+| **Scurvy** | Scurvy bud; frog-like child | 250 mg three times daily (TOM p916) |
+| **Vitamin A** | 600 mcg; night blindness | Enamel hypoplasia; epithelium invades pulp (TOM p918) |
+| **Hypervitaminosis A** | Over 30,000 mcg a day | Fragmented distal fibular epiphysis (TOM p918; DMR p705) |
+| **Vitamin D** | 0.01 mg or 400 IU | Liver 25(OH)D, kidney 1,25(OH)2D (DMR p705) |
+| **Rickets** | Craniotabes, rosary, Harrison's groove | Teeth hang in air; big pulp (TOM p919-920) |
+| **Resistant rickets** | X-linked dominant; phosphate lost | Abscess without caries (TOM p920) |
+| **Osteomalacia** | Looser's zone; penguin gait | Alkaline phosphatase 3 times normal (TOM p921) |
+| **Vitamin E** | Men 15, women 12 mg | Sterility, muscle atrophy (TOM p921-922) |
+| **Vitamin K** | Factors II, V, VII, IX, X as printed | Gingival bleeding (TOM p922) |
 
 
 ### High-Yield Viva Voce Pearls

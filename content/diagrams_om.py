@@ -12142,3 +12142,251 @@ LAYMAN_ANALOGIES.update({
 })
 
 FLASHCARDS.update(_cards25(_chapters_of("om_blood")))
+
+
+# ---------------------------------------------------------------- TOM Chapter 35 with DMR Chapter 29 (vitamins)
+
+def _liver35(x, y, s=1.0, fill="#9a3412"):
+    q = lambda a, b: f"{x + a * s:.0f} {y + b * s:.0f}"
+    return _path(f"M{q(-52, -8)} Q{q(-50, -34)} {q(-10, -32)} Q{q(30, -32)} {q(56, -14)} Q{q(40, 2)} {q(12, 6)} Q{q(-6, 30)} {q(-34, 28)} Q{q(-54, 20)} {q(-52, -8)} Z", "#fdba74", 1.8, fill)
+
+
+def _rick35(x, y):
+    """Child with rickets, front view."""
+    r = f'<rect x="{x - 24}" y="{y - 86}" width="48" height="42" rx="13" fill="#e2e8f0" stroke="#94a3b8"/>' + _dots([(x - 9, y - 64), (x + 9, y - 64)], 3, "#1e293b")
+    r += _path(f"M{x - 6} {y - 44} h12 v8 h-12 Z", "#94a3b8", 1, "#cbd5e1") + _path(f"M{x - 30} {y - 34} Q{x} {y - 42} {x + 30} {y - 34} L{x + 24} {y + 6} L{x + 32} {y + 14} L{x + 22} {y + 30} H{x - 22} L{x - 32} {y + 14} L{x - 24} {y + 6} Z", "#94a3b8", 1.5, "#64748b")
+    r += "".join(_line(x + k * 6, y - 28 + 9 * i, x + k * 24, y - 32 + 9 * i, "#e2e8f0") for i in range(4) for k in (-1, 1)) + _dots([(x + k * 9, y - 28 + 9 * i) for i in range(4) for k in (-1, 1)], 3.4, "#fbbf24")
+    return r + _path(f"M{x - 13} {y + 30} Q{x - 40} {y + 52} {x - 13} {y + 82} M{x + 13} {y + 30} Q{x + 40} {y + 52} {x + 13} {y + 82}", "#cbd5e1", 9)
+
+
+def _molar35(x, y, pulp=1.0, horns=False, over=""):
+    """Molar, cut open. pulp: size of the chamber."""
+    r = _path(f"M{x - 36} {y - 50} Q{x - 18} {y - 60} {x} {y - 50} Q{x + 18} {y - 60} {x + 36} {y - 50} L{x + 34} {y - 12} L{x + 28} {y + 56} H{x + 14} L{x + 4} {y + 10} H{x - 4} L{x - 14} {y + 56} H{x - 28} L{x - 34} {y - 12} Z", "#e2e8f0", 2.5, _DEN)
+    w = 13 * pulp; t = -44 if horns else -30
+    r += _path(f"M{x - w:.0f} {y + t} L{x - w * 0.3:.0f} {y + t + 14} H{x + w * 0.3:.0f} L{x + w:.0f} {y + t} L{x + w:.0f} {y - 2} L{x + 22} {y + 50} H{x + 19} L{x + w * 0.4:.0f} {y + 6} H{x - w * 0.4:.0f} L{x - 19} {y + 50} H{x - 22} L{x - w:.0f} {y - 2} Z", "#ef4444", 1.2, "#7f1d1d")
+    return r + _path(f"M{x - 36} {y - 12} V{y - 50} Q{x - 18} {y - 60} {x} {y - 50} Q{x + 18} {y - 60} {x + 36} {y - 50} V{y - 12}", "#f8fafc", 5) + over
+
+
+def _svg_m35_over():
+    def b(leak, names, col):
+        def f(x, y):
+            r = _path(f"M{x - 46} {y - 44} H{x + 46} L{x + 36} {y + 36} H{x - 36} Z", col, 3, "#1e293b") + "".join(_t(x, y - 18 + 19 * i, n, _WHT, 12.5, weight="700") for i, n in enumerate(names))
+            if leak: return r + _dots([(x - 26, y + 48), (x - 24, y + 62), (x + 4, y + 48), (x + 6, y + 64), (x + 28, y + 50)], 4, "#60a5fa") + _t(x + 84, y + 60, "to the kidney", "#93c5fd", 11.5)
+            return r + _path(f"M{x - 54} {y - 50} H{x + 54}", col, 6) + _liver35(x + 118, y - 4, 0.7) + _t(x + 118, y + 36, "liver store", "#fdba74", 11.5)
+        return f
+    return _m12("VITAMINS (TOM p908-909, p917)", [("WATER SOLUBLE", b(True, ("B group, C", "choline", "inositol"), "#60a5fa"), []), ("FAT SOLUBLE", b(False, ("A, D", "E, K"), "#fbbf24"), [])],
+        [("B12 is the one B stored", _YEL), ("Bile salts for A, D, E, K", _WHT), ("Provitamin: carotene", _WHT)],
+        [("Low intake, poor absorption, raised metabolism, poor storage", _WHT)], cap=12, art=160)
+
+
+def _svg_m35_b1():
+    def c(x, y):
+        r = _box(x - 330, y - 20, 150, 38, "GLUCOSE", "#fbbf24", 13) + _arr(x - 176, y - 1, x - 108, y - 1) + _box(x - 104, y - 20, 150, 38, "PYRUVATE", "#fb923c", 13) + _arr(x + 50, y - 1, x + 176, y - 1) + _box(x + 180, y - 20, 170, 38, "ACETYL CoA", "#34d399", 13)
+        r += f'<rect x="{x + 92}" y="{y - 46}" width="40" height="34" rx="6" fill="#1d4ed8" stroke="#bfdbfe" stroke-width="2"/>' + _t(x + 112, y - 24, "B1", _WHT, 14, weight="700") + _t(x + 265, y + 40, "energy", _GRN, 12)
+        return r + _arr(x - 29, y + 22, x - 29, y + 52, "#ef4444") + _t(x - 29, y + 70, "without B1: pyruvic and lactic acid pile up, vessels dilate", _RED, 12.5)
+    return _m12("THIAMINE (TOM p909)", [("COENZYME: THIAMINE PYROPHOSPHATE", c, [])],
+        [("Aneurin; Eijkman, 1897", _WHT), ("Men 1.3, women 1.0 mg", _WHT), ("Absorbs 5 mg a day at most", _WHT), ("Excess in urine", _WHT)],
+        [("Lack: nerves, heart, digestion", _RED)], cap=10, art=165)
+
+
+def _svg_m35_beri():
+    w = lambda x, y: _person(x, y - 4, 1.2) + _oval(x, y - 14, 13, 12, "#dc2626", "#fecaca") + _oval(x - 10, y + 44, 11, 24, "#60a5fa", "#bfdbfe") + _oval(x + 10, y + 44, 11, 24, "#60a5fa", "#bfdbfe") + _lb30(x, y, [(8, -16, "big heart", _RED, 1), (16, 44, "edema", "#93c5fd", 1)], 48)
+    b = lambda x, y: _path(f"M{x - 56} {y - 12} Q{x - 46} {y + 40} {x} {y + 40} Q{x + 46} {y + 40} {x + 56} {y - 12} Z", "#93c5fd", 2.5, "#1e3a8a") + "".join(_oval(x - 40 + 13 * i, y - 14 - 9 * (1 - abs(i - 3) / 3.2), 9, 3.5, "#f8fafc", "#94a3b8") for i in range(7))
+    d = lambda x, y: _person(x, y - 4, 1.2) + f'<rect x="{x - 14}" y="{y + 24}" width="9" height="42" fill="#fbbf24"/><rect x="{x + 5}" y="{y + 24}" width="9" height="42" fill="#fbbf24"/>' + _lb30(x, y, [(10, 44, "wasting, numb", _YEL, 1)], 44)
+    return _m12("BERIBERI (TOM p909-910)", [("WET", lambda x, y: w(x - 24, y), []), ("POLISHED RICE", b, [("Husk with thiamine is gone", _YEL)]), ("DRY", lambda x, y: d(x - 24, y), [])],
+        [("Hypersensitive oral mucosa", _WHT), ("Pain in tongue, teeth, jaws", _YEL), ("Alcoholics", _RED)],
+        [("Wernicke: eyes, ataxia, confusion. Korsakoff: memory. Thiamine 50 mg", _GRN)], cap=34, art=170)
+
+
+def _svg_m35_b2():
+    t = lambda x, y: _tng(x, y, 0.95, "#be185d", over="".join(_oval(x + a, y + b, 5, 4, "#f472b6", "#fbcfe8") for a, b in ((-24, -18), (-8, -22), (10, -20), (26, -16), (-28, 2), (-14, -4), (14, -2), (28, 4), (-22, 20), (-8, 14), (10, 16), (22, 22), (-10, 32), (8, 34))))
+    f = lambda x, y: _face(x, y, 1.1) + "".join(_path(f"M{x + k * 10} {y + 14} Q{x + k * 20} {y + 20} {x + k * 24} {y + 34}", "#e2e8f0", 4, "none", "3,3") for k in (-1, 1)) + "".join(_oval(x + k * 18, y - 14, 3, 3, "#ef4444", "none", 0) for k in (-1, 1)) + _lb30(x, y, [(18, 18, "gray scales", _WHT, 1)], 56)
+    l = lambda x, y: _lip20(x, y, 0.95, _path(f"M{x - 58} {y - 2} l-18 -8 M{x - 58} {y + 2} l-19 5 M{x + 58} {y - 2} l18 -8 M{x + 58} {y + 2} l19 5", "#ef4444", 3.5))
+    return _m12("RIBOFLAVIN DEFICIENCY (TOM p910-911)", [("TONGUE", t, [("Magenta, mushroom papillae", "#f9a8d4")]), ("LIPS", l, [("Angular cheilitis", _YEL)]), ("FACE", lambda x, y: f(x - 18, y), [("Seborrheic dermatitis", _YEL)])],
+        [("FMN and FAD", _WHT), ("Men 1.5 mg", _WHT), ("Photophobia, keratitis", _WHT), ("Killed by ultraviolet light", _WHT)],
+        [("Soreness starts at the lateral margins of the tongue", _YEL)], cap=36, art=155)
+
+
+def _svg_m35_b3():
+    n = lambda x, y: _face(x, y - 20, 0.78) + _path(f"M{x - 20} {y + 18} V{y + 42} H{x + 20} V{y + 18} M{x - 20} {y + 42} Q{x - 52} {y + 46} {x - 60} {y + 74} H{x + 60} Q{x + 52} {y + 46} {x + 20} {y + 42}", "#cbd5e1", 1.5, "#5b6b86") + _path(f"M{x - 21} {y + 26} H{x + 21} V{y + 42} Q{x} {y + 58} {x - 21} {y + 42} Z", "#451a03", 1.5, "#92400e") + _lb30(x, y, [(18, 38, "sharp border", _YEL, 1)], 50)
+    t = lambda x, y: _path(f"M{x - 34} {y - 46} q-14 9 -4 18 q-14 9 -3 18 q-13 9 -1 18 q-10 10 4 18 q14 26 38 26 q24 0 38 -26 q14 -8 4 -18 q12 -9 -1 -18 q11 -9 -3 -18 q10 -9 -4 -18 Q{x} {y - 58} {x - 34} {y - 46} Z", "#fecaca", 2, "#dc2626") + _line(x, y - 36, x, y + 36, "#7f1d1d")
+    d = lambda x, y: "".join(_box(x - 96, y - 58 + 44 * i, 192, 34, n, c, 13) for i, (n, c) in enumerate((("DERMATITIS", "#fbbf24"), ("DIARRHEA", "#fb923c"), ("DEMENTIA", "#c084fc"))))
+    return _m12("PELLAGRA: NIACIN DEFICIENCY (TOM p911-912)", [("NECK", lambda x, y: n(x - 20, y), []), ("TONGUE", t, [("Beefy, bald, tooth marks", _RED)]), ("THREE Ds", d, [])],
+        [("NAD, NADP", _WHT), ("60 mg tryptophan: 1 mg niacin", _WHT), ("Alcohol, carcinoid syndrome", _WHT)],
+        [("Glossitis before skin; ulcers at interdental papillae; niacin 10 mg a day", _YEL)], cap=36, art=170)
+
+
+def _svg_m35_b5():
+    f = lambda x, y: _path(f"M{x - 22} {y - 66} V{y + 8} Q{x - 26} {y + 36} {x + 6} {y + 38} H{x + 70} Q{x + 78} {y + 22} {x + 56} {y + 16} Q{x + 20} {y + 8} {x + 14} {y - 14} V{y - 66} Z", "#7c2d12", 1.5, _SKN) + "".join(_path(f"M{x - 8 + 24 * i} {y + 66} q-12 -12 0 -26 q12 14 0 26 Z", "#fbbf24", 1.2, "#ef4444") for i in range(4))
+    h = lambda x, y: _face(x, y + 6, 1.0) + _path(f"M{x - 34} {y - 18} Q{x - 30} {y - 62} {x} {y - 60} Q{x + 30} {y - 62} {x + 34} {y - 18} Q{x + 18} {y - 42} {x} {y - 40} Q{x - 18} {y - 42} {x - 34} {y - 18} Z", "#f8fafc", 1, "#cbd5e1")
+    a = lambda x, y: _kid30(x, y + 16, 0.95) + _path(f"M{x - 18} {y - 22} L{x} {y - 46} L{x + 18} {y - 22} Z", "#fdba74", 2, "#f59e0b") + _t(x, y - 58, "cortisone", _YEL, 12)
+    return _m12("PANTOTHENIC ACID (TOM p912-913)", [("BURNING FEET", f, [("Painful", _RED)]), ("GRAY HAIR", h, [("Graying and loss", _YEL)]), ("ADRENAL", a, [("Anti-stress vitamin", _GRN)])],
+        [("Roger Williams, 1933", _WHT), ("Pantos: everywhere", _WHT), ("10 mg a day", _WHT)], [("Forms the porphyrin of hemoglobin", _WHT)], cap=36, art=160)
+
+
+def _svg_m35_b6():
+    l = lambda x, y: _lip20(x - 58, y - 4, 0.66, _path(f"M{x - 98} {y - 6} l-10 -5 M{x - 98} {y - 2} l-11 4 M{x - 18} {y - 6} l10 -5 M{x - 18} {y - 2} l11 4", "#ef4444", 3)) + '<g transform="translate(0 -6)">' + _hand28(x + 84, y, _SKN) + '</g>' + "".join(_path(f"M{x + 48 + 72 * k} {y - 44} l5 7 l-7 4 l6 8", "#fbbf24", 2.2) for k in (0, 1))
+    b = lambda x, y: _face(x - 62, y, 0.95) + _dots([(x - 80, y - 44), (x - 64, y - 48), (x - 48, y - 42)], 3, "#94a3b8") + "".join(_oval(x - 62 + a, y + c, 7, 4, "#fecaca", "#ef4444") for a, c in ((-22, 14), (20, 18), (4, -26))) + _tng(x + 74, y + 4, 0.62)
+    return _m12("PYRIDOXINE AND BIOTIN (TOM p913-914)", [("B6: LIPS AND NERVES", l, [("Cheilosis, glossitis; tingling", _YEL)]), ("B8: HAIR, SKIN, TONGUE", b, [("Alopecia, scaly skin, tongue wastes", _YEL)])],
+        [("B6 adult 2 mg", _WHT), ("B6 lack: decay, halitosis", _WHT), ("Biotin: vitamin H", _WHT), ("Made by gut bacteria", _WHT)],
+        [("B6 10 to 50 mg daily. Biotin 20 mg IM for 10 days", _GRN)], cap=36, art=155)
+
+
+def _svg_m35_b9():
+    d = lambda x, y: _path(f"M{x - 78} {y + 20} Q{x - 92} {y - 30} {x - 50} {y - 50} Q{x - 36} {y - 10} {x - 78} {y + 20} Z M{x - 78} {y + 20} L{x - 56} {y - 32}", "#bbf7d0", 1.8, "#16a34a") + _arr(x - 38, y - 6, x - 8, y - 6) + _oval(x + 34, y - 26, 20, 20, "#c084fc", "#f3e8ff") + _oval(x + 62, y - 26, 20, 20, "#c084fc", "#f3e8ff") + _oval(x + 34, y - 26, 10, 10, "#5b21b6", "none", 0) + _oval(x + 62, y - 26, 10, 10, "#5b21b6", "none", 0) + _arr(x + 48, y + 2, x + 48, y + 20) + _dots([(x + 26, y + 36), (x + 48, y + 36), (x + 70, y + 36)], 9, "#dc2626") + _t(x + 48, y + 64, "red cells divide", _WHT, 11.5)
+    e = lambda x, y: _tng(x, y, 0.95, over=_dots([(x + a, y + b) for a, b in ((-22, -14), (-6, -18), (12, -16), (24, -8), (-18, 8), (2, 2), (18, 12), (-8, 24), (10, 30))], 4, "#dc2626"))
+    s = lambda x, y: _tng(x, y, 0.95, "#ef4444")
+    return _m12("FOLIC ACID (TOM p914)", [("WITH B12", d, []), ("EARLY TONGUE", e, [("Only fungiform papillae left", _YEL)]), ("SEVERE", s, [("Smooth, thick, fiery red", _RED)])],
+        [("Jejunum; stored in liver", _WHT), ("Pregnancy: need rises", _YEL), ("Hemodialysis: loss", _WHT)],
+        [("5000 to 10,000 mcg daily, then 5000 mcg weekly", _GRN)], cap=36, art=155)
+
+
+def _svg_m35_b12():
+    def p(x, y):
+        r = ""
+        for i, (n, s, c) in enumerate((("ANIMAL FOOD", "meat, egg, milk", "#fbbf24"), ("STOMACH", "juice, intrinsic factor", "#fda4af"), ("ILEUM", "absorbed", "#fb923c"), ("LIVER", "large store", "#f97316"))):
+            yy = y - 78 + 42 * i
+            r += _box(x - 86, yy, 172, 30, n, c, 12) + _t(x + 96, yy + 20, s, _WHT, 11, "start") + (_arr(x, yy + 30, x, yy + 41) if i < 3 else "")
+        return r
+    t = lambda x, y: _tng(x, y, 1.05, "#dc2626", over="".join(_oval(x + a, y + b, 6, 5, "#fef3c7", "#7f1d1d") for a, b in ((-18, -6), (14, 6), (-8, 26), (20, 28))))
+    return _m12("VITAMIN B12 (TOM p915)", [("PATH", lambda x, y: p(x - 50, y), []), ("TONGUE", t, [("Hunter's glossitis: beefy, shallow ulcers", _RED)])],
+        [("Contains cobalt", _WHT), ("Crohn's disease, smoking", _WHT), ("Numb extremities", _YEL), ("Dentures uncomfortable", _YEL)],
+        [("Megaloblastic anemia, 5th to 8th decade. Injection twice weekly", _GRN)], cap=36, art=185)
+
+
+def _svg_m35_chol():
+    def f(x, y):
+        tr = lambda a, c, n: f'<rect x="{a}" y="{y - 16}" width="108" height="34" rx="5" fill="#1e293b" stroke="{c}" stroke-width="2"/>' + _t(a + 54, y + 6, n, c, 12.5) + f'<rect x="{a + 112}" y="{y - 4}" width="24" height="22" rx="4" fill="{c}"/>' + _oval(a + 24, y + 22, 8, 8, "#0b1329", "#cbd5e1", 2) + _oval(a + 88, y + 22, 8, 8, "#0b1329", "#cbd5e1", 2) + _oval(a + 124, y + 22, 8, 8, "#0b1329", "#cbd5e1", 2) + _dots([(a + 24, y - 24), (a + 46, y - 26), (a + 70, y - 24), (a + 90, y - 26)], 7, "#fde68a")
+        return _liver35(x - 270, y, 1.35) + _dots([(x - 300, y - 6), (x - 276, y - 18), (x - 252, y - 8), (x - 286, y + 12)], 7, "#fde68a") + _arr(x - 180, y, x - 140, y) + tr(x - 126, "#60a5fa", "CHOLINE") + tr(x + 70, "#34d399", "INOSITOL") + _t(x - 270, y + 62, "fat in the liver", _YEL, 12) + _t(x + 60, y + 62, "carry fat away", _WHT, 12)
+    return _m12("CHOLINE AND INOSITOL (TOM p916-917)", [("FAT TRANSPORT", f, [])],
+        [("Choline: from methionine", "#93c5fd"), ("Lecithin, memory", "#93c5fd"), ("Inositol: hair, cholesterol", _GRN), ("Lack: alopecia, eczema", _GRN)],
+        [("Lack of either: fatty liver and high blood pressure", _RED)], cap=10, art=150)
+
+
+def _svg_m35_c():
+    f = lambda x, y: _oval(x - 58, y - 14, 26, 26, "#a3e635", "#4d7c0f", 2) + _path(f"M{x - 58} {y - 40} V{y + 12} M{x - 72} {y - 36} Q{x - 82} {y - 14} {x - 72} {y + 8} M{x - 44} {y - 36} Q{x - 34} {y - 14} {x - 44} {y + 8}", "#4d7c0f", 1.4) + _oval(x + 4, y - 14, 24, 28, "#86efac", "#166534", 2) + _oval(x + 64, y - 14, 30, 21, "#fde047", "#a16207", 2) + _t(x - 58, y + 40, "gooseberry", _WHT, 11) + _t(x + 4, y + 40, "guava", _WHT, 11) + _t(x + 64, y + 40, "lemon", _WHT, 11)
+    def c(x, y):
+        r = "".join(_path(f"M{x - 150} {y - 12 + 12 * k} " + " ".join(f"q12 {-20 if (i + k) % 2 else 20} 25 0" for i in range(12)), col, 4) for k, col in enumerate(("#f472b6", "#60a5fa", "#fbbf24")))
+        return r + _t(x, y - 50, "proline to hydroxyproline", _YEL, 12.5) + _t(x, y + 50, "collagen: gum, vessel, bone, wound", _WHT, 12)
+    return _m12("VITAMIN C (TOM p915-916)", [("SOURCES", f, []), ("COLLAGEN", c, [])],
+        [("Adult 40 mg", _WHT), ("Pregnancy, lactation 80 mg", _YEL), ("Raises iron absorption", _WHT), ("Antioxidant", _WHT)],
+        [("Highest in pituitary, adenoid, eye and white cells", _WHT)], cap=12, art=150)
+
+
+def _svg_m35_scurvy():
+    g = lambda x, y: _gum(x, y - 6, "#7e22ce", n=4, tw=36) + "".join(_oval(x - 36 + 36 * i, y - 6, 12, 17, "#a21caf", "#e879f9", 1.5) for i in range(3)) + _dots([(x - 36, y + 18), (x + 2, y + 20), (x + 38, y + 18)], 4, "#ef4444")
+    h = lambda x, y: f'<rect x="{x - 70}" y="{y - 40}" width="140" height="80" rx="10" fill="{_SKN}" stroke="#7c2d12"/>' + "".join(_oval(x - 46 + 30 * i, y - 18 + 34 * j, 7, 7, "#dc2626", "none", 0) + _path(f"M{x - 46 + 30 * i} {y - 18 + 34 * j} q3 -10 -2 -16 q-4 -4 2 -8", "#1e293b", 1.8) for i in range(4) for j in range(2))
+    f = lambda x, y: _oval(x, y - 44, 18, 18, _SKN, "#7c2d12") + _oval(x, y - 2, 20, 26, "#64748b", "#cbd5e1") + _path(f"M{x - 12} {y + 18} L{x - 56} {y + 26} L{x - 30} {y + 58} M{x + 12} {y + 18} L{x + 56} {y + 26} L{x + 30} {y + 58} M{x - 18} {y - 14} L{x - 44} {y - 26} M{x + 18} {y - 14} L{x + 44} {y - 26}", _SKN, 10)
+    return _m12("SCURVY (TOM p916)", [("SCURVY BUD", g, [("Violaceous, shiny, bleeds", "#e879f9")]), ("SKIN", h, [("Bleeding round the hairs", _RED)]), ("CHILD", f, [("Frog-like position", _YEL)])],
+        [("Fetid breath", _WHT), ("Bone loss, loose teeth", _RED), ("Scorbutic lattice", _WHT)],
+        [("Collagen is not hydroxylated. Vitamin C 250 mg three times daily", _GRN)], cap=36, art=155)
+
+
+def _svg_m35_a():
+    e = lambda x, y: _path(f"M{x - 70} {y} Q{x} {y - 58} {x + 70} {y} Q{x} {y + 58} {x - 70} {y} Z", "#94a3b8", 2, "#f8fafc") + _oval(x, y, 24, 24, "#78350f", "#451a03") + _oval(x, y, 10, 10, "#0b1329", "none", 0) + _dots([(x + 36, y - 6), (x + 43, y - 1), (x + 36, y + 5), (x + 44, y + 7), (x + 49, y - 7)], 4, "#d6d3d1") + _line(x + 42, y + 12, x + 42, y + 36, _YEL) + _t(x + 42, y + 52, "Bitot's spot", _YEL, 11.5)
+    t = lambda x, y: _path(f"M{x - 32} {y - 50} Q{x} {y - 58} {x + 32} {y - 50} L{x + 26} {y + 6} L{x + 12} {y + 64} H{x - 12} L{x - 26} {y + 6} Z", "#cbd5e1", 2, "#f1f5f9") + _dots([(x - 16, y - 36), (x + 2, y - 30), (x + 18, y - 38), (x - 8, y - 18), (x + 12, y - 16), (x - 18, y - 8), (x + 4, y - 4)], 4, "#a16207")
+    s = lambda x, y: "".join(_oval(x + a, y + b, 14, 14, "#f9a8d4", "#be185d", 1.5) for a, b in ((-60, -26), (-34, -38), (-62, 2), (-36, 14), (-58, 30))) + f'<rect x="{x - 24}" y="{y - 20}" width="104" height="30" rx="8" fill="#fef3c7" stroke="#a16207" stroke-width="2"/>' + "".join(_line(x - 14, y - 13 + 6 * i, x + 72, y - 13 + 6 * i, "#d97706") for i in range(4)) + _t(x + 28, y + 34, "keratin plug", _YEL, 11.5)
+    return _m12("VITAMIN A DEFICIENCY (TOM p917-918; DMR p704-705)", [("EYE", lambda x, y: e(x - 26, y), [("Night blindness first", _WHT)]), ("TOOTH", t, [("Enamel hypoplasia", _YEL)]), ("SALIVARY DUCT", s, [("Keratinizing metaplasia", _WHT)])],
+        [("600 mcg; pregnancy 950", _WHT), ("Epithelium grows into pulp", _RED), ("Eruption delayed", _WHT), ("More caries", _WHT)],
+        [("Retinol from animals; carotene from plants, changed in the body", _WHT)], cap=36, art=155)
+
+
+def _svg_m35_hypa():
+    l = lambda x, y: f'<rect x="{x - 34}" y="{y - 74}" width="26" height="124" rx="4" fill="#cbd5e1" stroke="#f1f5f9"/><rect x="{x + 14}" y="{y - 74}" width="12" height="112" rx="4" fill="#cbd5e1" stroke="#f1f5f9"/>' + _path(f"M{x - 39} {y - 56} Q{x - 46} {y - 10} {x - 39} {y + 36} M{x + 31} {y - 56} Q{x + 38} {y - 10} {x + 31} {y + 30}", "#fbbf24", 4) + "".join(f'<rect x="{x + a}" y="{y + b}" width="7" height="7" rx="2" fill="#ef4444"/>' for a, b in ((10, 44), (20, 42), (29, 47), (15, 54), (25, 57))) + f'<rect x="{x - 38}" y="{y + 54}" width="34" height="13" rx="5" fill="#cbd5e1"/>' + _lb30(x, y, [(38, -10, "thick periosteum", _YEL, 1), (32, 52, "fragmented epiphysis", _RED, 1)], 58)
+    h = lambda x, y: '<g transform="translate(-48 0)">' + _hand28(x, y, "#facc15") + '</g>' + "".join(_path(f"M{x + 36 + 26 * i} {y - 26} L{x + 47 + 26 * i} {y + 44} L{x + 58 + 26 * i} {y - 26} Z", "#c2410c", 1.2, "#f97316") + _path(f"M{x + 47 + 26 * i} {y - 28} v-18 M{x + 47 + 26 * i} {y - 28} l-7 -15 M{x + 47 + 26 * i} {y - 28} l7 -15", "#22c55e", 2.5) for i in range(3))
+    return _m12("TOO MUCH VITAMIN A (TOM p918; DMR p705)", [("LOWER LEG", lambda x, y: l(x - 40, y), []), ("CAROTENEMIA", h, [("Yellow skin and mucosa", _YEL)])],
+        [("Above 30,000 mcg a day", _RED), ("Painful joints, hair loss", _WHT), ("Dry fissured lips", _WHT), ("Large liver", _WHT)],
+        [("Acute: one massive dose, vomiting and headache", _RED)], cap=34, art=165)
+
+
+def _svg_m35_d():
+    def p(x, y):
+        r = ""
+        for i, (n, s, c) in enumerate((("SKIN", "ultraviolet light", "#fbbf24"), ("LIVER", "25(OH)D", "#fb923c"), ("KIDNEY", "1,25(OH)2D", "#f472b6"), ("GUT", "takes up calcium", "#60a5fa"), ("BONE, TEETH", "mineral laid down", "#34d399"))):
+            a = x - 330 + 165 * i
+            r += _oval(a, y - 16, 34, 34, "#1e293b", c, 2.5) + _t(a, y + 40, n, c, 13, weight="700") + _t(a, y + 58, s, _WHT, 11.5) + (_arr(a + 40, y - 16, a + 122, y - 16) if i < 4 else "")
+        r += _oval(x - 330, y - 16, 13, 13, "#fde047", "none", 0) + "".join(_line(x - 330 + a * 17, y - 16 + b * 17, x - 330 + a * 25, y - 16 + b * 25, "#fde047") for a, b in ((1, 0), (-1, 0), (0, 1), (0, -1), (0.7, 0.7), (-0.7, 0.7), (0.7, -0.7), (-0.7, -0.7)))
+        r += _liver35(x - 165, y - 14, 0.42) + _kid30(x, y - 16, 0.48) + _path(f"M{x + 147} {y - 30} h34 v9 h-32 v9 h32 v9 h-34", "#fda4af", 6) + f'<rect x="{x + 306}" y="{y - 22}" width="48" height="12" rx="6" fill="#e2e8f0"/>' + _dots([(x + 307, y - 24), (x + 307, y - 9), (x + 353, y - 24), (x + 353, y - 9)], 6, "#e2e8f0")
+        return r
+    return _m12("VITAMIN D PATHWAY (TOM p919; DMR p705)", [("FIVE STOPS: A FAULT AT ANY ONE CAUSES RICKETS", p, [])],
+        [("D2 ergocalciferol", _WHT), ("D3 cholecalciferol", _WHT), ("0.01 mg or 400 IU", _YEL), ("Bile for absorption", _WHT)],
+        [("Child: rickets. Adult: osteomalacia. Excess: metastatic calcification", _RED)], cap=10, art=160)
+
+
+def _svg_m35_rick():
+    c = lambda x, y: _rick35(x, y) + _lb30(x, y, [(16, -82, "bossing", _YEL, 1), (24, -58, "craniotabes", _WHT, 1), (-9, -20, "rosary", _YEL, -1), (26, 7, "Harrison's", _YEL, 1), (-28, 54, "bowed legs", _YEL, -1)], 56)
+    e = lambda x, y: f'<rect x="{x - 14}" y="{y - 74}" width="28" height="72" fill="#cbd5e1"/>' + _path(f"M{x - 14} {y - 4} L{x - 36} {y + 24} l8 -4 l4 10 l8 -9 l6 11 l8 -11 l6 10 l8 -9 l5 9 l7 -10 l8 5 L{x + 14} {y - 4} Z", "#f1f5f9", 1.5, "#94a3b8") + _oval(x, y + 52, 28, 13, "#94a3b8", "#cbd5e1")
+    m = lambda x, y: _molar35(x, y - 4, 1.75) + _path(f"M{x - 48} {y - 8} L{x - 40} {y + 62} H{x + 40} L{x + 48} {y - 8}", "#64748b", 1.2, "none", "2,6")
+    return _m12("RICKETS (TOM p919-920; DMR p705-706)", [("CHILD", c, []), ("LONG BONE", e, [("Wide, frayed: earliest", _RED)]), ("TOOTH", m, [("Big pulp, faint lamina dura", _YEL)])],
+        [("Late eruption", _WHT), ("Mottled hypoplastic enamel", _WHT), ("Teeth hang in air", _YEL), ("Greenstick fracture", _WHT)],
+        [("Vitamin D 1000 to 2000 IU with calcium 500 to 1000 mg; IV calcium for tetany", _GRN)], cap=34, art=195)
+
+
+def _svg_m35_vdrr():
+    k = lambda x, y: _kid30(x, y - 22, 1.15) + _dots([(x + 24, y + 26), (x + 16, y + 40), (x + 30, y + 50), (x + 20, y + 62)], 6, "#facc15") + _t(x - 40, y + 50, "phosphate", _YEL, 12)
+    t = lambda x, y: _oval(x - 21, y + 60, 15, 12, "#fde047", "#dc2626", 2) + _molar35(x, y - 6, 1.75, True) + _path(f"M{x + 26} {y - 62} L{x + 23} {y - 48}", "#0b1329", 2.5) + _arr(x + 52, y - 74, x + 30, y - 60, "#ef4444") + _lb30(x, y, [(23, -44, "pulp horn", _RED, 1), (-22, 60, "abscess", _YEL, -1)], 60)
+    g = lambda x, y: _gum(x, y - 6, n=4, tw=36) + _dots([(x - 36, y + 18), (x + 2, y + 22), (x + 36, y + 18)], 6, "#fde047") + "".join(_oval(x + a, y + b, 8, 8, "none", "#dc2626", 2) for a, b in ((-36, 18), (2, 22), (36, 18)))
+    return _m12("VITAMIN D RESISTANT RICKETS (TOM p920-921; DMR p707-708)", [("KIDNEY", k, []), ("TOOTH", t, []), ("GINGIVA", g, [("Fistulas over sound teeth", _RED)])],
+        [("X-linked dominant", _WHT), ("Globular dentin", _WHT), ("Lamina dura lost", _YEL), ("Low serum phosphate", _RED)],
+        [("Phosphate with calcitriol; endodontic therapy", _GRN)], cap=34, art=175)
+
+
+def _svg_m35_osteom():
+    f = lambda x, y: f'<rect x="{x - 15}" y="{y - 62}" width="30" height="130" fill="#94a3b8" stroke="#f1f5f9" stroke-width="2.5"/>' + _oval(x - 20, y - 66, 17, 15, "#94a3b8", "#f1f5f9", 2.5) + f'<rect x="{x - 16}" y="{y - 14}" width="20" height="9" fill="#0b1329"/>' + _path(f"M{x - 18} {y - 18} q-10 8 0 18", "#f1f5f9", 3) + _lb30(x, y, [(0, -10, "Looser's zone", _YEL, 1)], 46)
+    j = lambda x, y: _jaw16(x, y, 0.92) + _teeth16(x, y - 4, (-68, -50, -32, -14)) + _t(x, y + 62, "sparse, coarse trabeculae", _WHT, 11.5)
+    b = lambda x, y: _bar30(x, y - 48, [("Alkaline phosphatase", 0.95, "#ef4444", "3 times or more"), ("Phosphorus", 0.25, "#60a5fa", "low"), ("Calcium", 0.35, "#60a5fa", "low side")], 190)
+    return _m12("OSTEOMALACIA (TOM p921; DMR p706-707)", [("FEMUR", lambda x, y: f(x - 24, y), []), ("JAW", j, []), ("SERUM", b, [])],
+        [("After menopause, little sun", _WHT), ("Bone pain, penguin gait", _YEL), ("Teeth normal", _GRN), ("Severe periodontitis in some", _WHT)],
+        [("Vitamin D with calcium; 40,000 to 100,000 IU in malabsorption", _GRN)], cap=12, art=175)
+
+
+def _svg_m35_e():
+    def e(x, y):
+        r = _path(f"M{x} {y - 58} Q{x + 34} {y - 6} {x} {y + 18} Q{x - 34} {y - 6} {x} {y - 58} Z", "#a16207", 2, "#fbbf24") + _t(x, y - 6, "E", "#451a03", 22, weight="700")
+        for a, b, n, s, c in ((-300, -44, "EMBRYO", "lack: abortion, sterility", "#f9a8d4"), (-300, 40, "MUSCLE", "lack: fibers replaced", "#fca5a5"), (110, -44, "CAPILLARY", "keeps blood flowing", "#93c5fd"), (110, 40, "VITAMIN A", "protected and stored", _GRN)):
+            r += _box(x + a, y + b - 18, 190, 32, n, c, 12.5) + _t(x + a + 95, y + b + 32, s, _WHT, 11.5) + _arr(x + (30 if a > 0 else -30), y - 16, x + (106 if a > 0 else -106), y + b - 2)
+        return r
+    return _m12("VITAMIN E (TOM p921-922)", [("ONE OIL, FOUR JOBS", e, [])],
+        [("Wheat germ, sunflower oil", _WHT), ("Men 15, women 12 mg", _WHT), ("Killed by ultraviolet light", _WHT)],
+        [("Enamel atrophy and loss of pigment are described in rats", _YEL)], cap=10, art=170)
+
+
+def _svg_m35_k():
+    p = lambda x, y: _path(f"M{x - 138} {y - 10} Q{x - 156} {y - 54} {x - 116} {y - 66} Q{x - 100} {y - 32} {x - 138} {y - 10} Z", "#bbf7d0", 1.8, "#16a34a") + _t(x - 126, y + 8, "K1", _GRN, 12.5) + "".join(f'<rect x="{x - 150 + a}" y="{y + 28 + b}" width="18" height="8" rx="4" fill="#a78bfa"/>' for a, b in ((0, 0), (22, 8), (6, 16), (30, -4))) + _t(x - 126, y + 70, "K2, gut bacteria", "#d8b4fe", 11.5) + _arr(x - 98, y - 30, x - 52, y - 12) + _arr(x - 92, y + 34, x - 52, y + 12) + _liver35(x + 6, y, 0.95) + _arr(x + 66, y - 2, x + 92, y - 2) + "".join(_t(x + 120, y - 42 + 22 * i, n, _YEL, 14, weight="700") for i, n in enumerate(("II", "V", "VII", "IX", "X")))
+    g = lambda x, y: _gum(x, y - 6, "#ef4444", n=5, tw=34) + _path(f"M{x - 34} {y + 8} v20 M{x} {y + 10} v28 M{x + 34} {y + 8} v18", "#ef4444", 5)
+    return _m12("VITAMIN K (TOM p922-923)", [("CLOTTING FACTORS", p, []), ("GINGIVA", g, [("Bleeds; clotting time long", _RED)])],
+        [("Anti-hemorrhagic vitamin", _WHT), ("Factor V as printed", _YEL), ("10 to 20 mg daily", _GRN)],
+        [("Kale, spinach, broccoli, cabbage, lettuce", _WHT)], cap=34, art=165)
+
+
+REGISTRY.update({
+    "om_m35_vitamins_overview": _svg_m35_over, "om_m35_thiamine_b1": _svg_m35_b1, "om_m35_beriberi": _svg_m35_beri, "om_m35_riboflavin_b2": _svg_m35_b2, "om_m35_niacin_pellagra": _svg_m35_b3,
+    "om_m35_pantothenic_acid_b5": _svg_m35_b5, "om_m35_pyridoxine_biotin": _svg_m35_b6, "om_m35_folic_acid_b9": _svg_m35_b9, "om_m35_cyanocobalamin_b12": _svg_m35_b12, "om_m35_choline_inositol": _svg_m35_chol,
+    "om_m35_vitamin_c": _svg_m35_c, "om_m35_scurvy": _svg_m35_scurvy, "om_m35_vitamin_a": _svg_m35_a, "om_m35_hypervitaminosis_a": _svg_m35_hypa, "om_m35_vitamin_d": _svg_m35_d,
+    "om_m35_rickets": _svg_m35_rick, "om_m35_vitamin_d_resistant_rickets": _svg_m35_vdrr, "om_m35_osteomalacia": _svg_m35_osteom, "om_m35_vitamin_e": _svg_m35_e, "om_m35_vitamin_k": _svg_m35_k,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m35_vitamins_overview": {"title": "Oil in the Machine", "analogy": "Vitamins are not the fuel; they are the drops of oil without which the wheels stop."},
+    "om_m35_thiamine_b1": {"title": "Ticket Checker", "analogy": "Pyruvate waits at the gate. Without the checker, B1, the crowd grows and pushes the walls apart."},
+    "om_m35_beriberi": {"title": "Flooded House, Dry House", "analogy": "In the wet house the pump overworks and water fills the floor. In the dry house the wiring dies and the walls shrink."},
+    "om_m35_riboflavin_b2": {"title": "Paint That Fades in Sunlight", "analogy": "Milk left in the sun loses its riboflavin, and the tongue takes on a magenta coat in its place."},
+    "om_m35_niacin_pellagra": {"title": "Sunburn Inside and Out", "analogy": "Skin, gut and brain are all burnt: rash, loose stools and confusion."},
+    "om_m35_pantothenic_acid_b5": {"title": "Spare Tire", "analogy": "It is found everywhere and thought of only under stress."},
+    "om_m35_pyridoxine_biotin": {"title": "Electrician and Hairdresser", "analogy": "B6 keeps the wiring of nerves in order. Biotin looks after hair and skin."},
+    "om_m35_folic_acid_b9": {"title": "Photocopier Toner", "analogy": "Each new cell needs a copy of the DNA page. In pregnancy the copier runs all day and the toner is used up."},
+    "om_m35_cyanocobalamin_b12": {"title": "Passenger Who Needs an Escort", "analogy": "B12 may board only with its escort from the stomach. No escort, no journey, even with a full plate."},
+    "om_m35_choline_inositol": {"title": "Two Delivery Trucks", "analogy": "They carry fat out of the liver store. When the trucks stop, the store fills up."},
+    "om_m35_vitamin_c": {"title": "Twist in the Rope", "analogy": "Vitamin C puts the twist in the collagen rope. Without it the threads lie loose and pull apart."},
+    "om_m35_scurvy": {"title": "Wall Losing Its Mortar", "analogy": "Bricks are there, mortar is gone: vessels leak, gums swell and teeth fall like loose stones."},
+    "om_m35_vitamin_a": {"title": "Gardener Who Keeps Grass, Not Bark", "analogy": "Vitamin A keeps linings soft and moist. Without the gardener they turn into dry bark."},
+    "om_m35_hypervitaminosis_a": {"title": "Too Much Fertilizer", "analogy": "A little feeds the plant; a sack of it burns leaves and roots."},
+    "om_m35_vitamin_d": {"title": "Letter With Three Stamps", "analogy": "Skin, liver and kidney must each stamp the letter before the gut will open the door to calcium."},
+    "om_m35_rickets": {"title": "Concrete That Never Set", "analogy": "The frame is up but the concrete stays soft, so the pillars bend under the weight of the house."},
+    "om_m35_vitamin_d_resistant_rickets": {"title": "Bucket With a Hole", "analogy": "Phosphate is poured in, but the kidney lets it run out. Pouring more vitamin D does not mend the hole."},
+    "om_m35_osteomalacia": {"title": "Plaster That Never Dries", "analogy": "The crack is filled again and again, yet it stays visible because the plaster never hardens."},
+    "om_m35_vitamin_e": {"title": "Rust Proof Paint", "analogy": "It coats the membranes of the cell and also saves vitamin A from rusting (mechanism is extra)."},
+    "om_m35_vitamin_k": {"title": "Key to the Clotting Factory", "analogy": "The liver has the machines, but they start only with this key."},
+})
+
+FLASHCARDS.update(_cards25(_chapters_of("om_vitamins")))

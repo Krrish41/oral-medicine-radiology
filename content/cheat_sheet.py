@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708).
 """
 
 CHAPTERS = [
@@ -1015,6 +1015,31 @@ CHAPTERS = [
 | **Macroglobulinemia** | IgM binds factors | ESR very high; serum gels (TOM p905) |
 | **Osler-Rendu-Weber syndrome** | Autosomal dominant telangiectasia | Blanches; septal dermoplasty (TOM p905-906) |
 | **Rare bleeding and anticoagulants** | XIII: delayed 24 to 36 hours | Protamine; vitamin K1 (TOM p906) |"""
+            },
+            {
+                "title": "41. Oral Medicine Chapter 35: Vitamins",
+                "content": """| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Vitamins** | B, C water soluble; A, D, E, K fat soluble | Only B12 is stored among water soluble (TOM p908-909) |
+| **Thiamine B1** | Aneurin; men 1.3 mg | Pyruvate to acetyl coenzyme A (TOM p909) |
+| **Beriberi** | Wet: edema, heart. Dry: neuropathy | Thiamine 50 mg IM for 3 days (TOM p909-910) |
+| **Riboflavin B2** | Magenta tongue | Mushroom fungiform papillae; nasolabial dermatitis (TOM p911) |
+| **Niacin B3** | Dermatitis, diarrhea, dementia | 60 mg tryptophan gives 1 mg niacin (TOM p911-912) |
+| **Pantothenic acid B5** | Burning feet, gray hair | Roger Williams, 1933 (TOM p912-913) |
+| **Pyridoxine B6 and biotin B8** | Cheilosis, glossitis; tongue wastes | Biotin was vitamin H (TOM p913-914) |
+| **Folic acid B9** | Atrophic glossitis, ulcerative stomatitis | Need rises in pregnancy (TOM p914) |
+| **Vitamin B12** | Beefy tongue, Hunter's glossitis | Animal food; cobalt (TOM p915) |
+| **Choline and inositol** | Move fat from the liver | Methionine gives choline (TOM p917) |
+| **Vitamin C** | 40 mg; pregnancy 80 mg | Collagen, iron absorption (TOM p916) |
+| **Scurvy** | Scurvy bud; frog-like child | 250 mg three times daily (TOM p916) |
+| **Vitamin A** | 600 mcg; night blindness | Enamel hypoplasia; epithelium invades pulp (TOM p918) |
+| **Hypervitaminosis A** | Over 30,000 mcg a day | Fragmented distal fibular epiphysis (TOM p918; DMR p705) |
+| **Vitamin D** | 0.01 mg or 400 IU | Liver 25(OH)D, kidney 1,25(OH)2D (DMR p705) |
+| **Rickets** | Craniotabes, rosary, Harrison's groove | Teeth hang in air; big pulp (TOM p919-920) |
+| **Resistant rickets** | X-linked dominant; phosphate lost | Abscess without caries (TOM p920) |
+| **Osteomalacia** | Looser's zone; penguin gait | Alkaline phosphatase 3 times normal (TOM p921) |
+| **Vitamin E** | Men 15, women 12 mg | Sterility, muscle atrophy (TOM p921-922) |
+| **Vitamin K** | Factors II, V, VII, IX, X as printed | Gingival bleeding (TOM p922) |"""
             }
         ]
     }

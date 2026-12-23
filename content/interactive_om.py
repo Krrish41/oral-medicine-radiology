@@ -1722,3 +1722,30 @@ PAIRS.extend([
     {"id": "comp_m34_per", "title": "Iron Deficiency versus Pernicious Anemia (TOM p882, p890-891)", "table": [["Iron deficiency", "Small cells", "Spoon nails"], ["Pernicious", "Large cells", "Numb extremities"]]},
     {"id": "comp_m34_ant", "title": "Heparin versus Coumarin (TOM p906)", "table": [["Heparin", "Protamine"], ["Coumarin", "Vitamin K1"]]},
 ])
+
+
+# ---- TOM Chapter 35 (vitamins)
+PRESETS.update({
+    "om_m35_vitamins_overview": {"title": "Fat and Water Soluble Vitamins (TOM p908, p917)", "types": [{"name": "Water soluble", "badge": "B group and C", "hemodynamics": "Not stored, except B12", "summary": "Leave by the kidney."}, {"name": "Fat soluble", "badge": "A, D, E, K", "hemodynamics": "Stored in the liver", "summary": "Need bile salts."}]},
+    "om_m35_beriberi": {"title": "Types of Beriberi (TOM p909-910)", "types": [{"name": "Wet", "badge": "Heart", "hemodynamics": "Edema | Tachycardia | Warm skin", "summary": "High output failure."}, {"name": "Dry", "badge": "Nerves", "hemodynamics": "Neuropathy | Wasting", "summary": "Loss of myelin."}, {"name": "Infantile", "badge": "Breast-fed infant", "hemodynamics": "Mother lacks thiamine", "summary": "Treat through mother milk."}]},
+    "om_m35_vitamin_d": {"title": "Rickets and Relatives (TOM p919-921)", "types": [{"name": "Rickets", "badge": "Child", "hemodynamics": "Epiphysis wide and frayed", "summary": "Vitamin D with calcium."}, {"name": "Resistant rickets", "badge": "X-linked", "hemodynamics": "Phosphate lost in urine", "summary": "Phosphate with calcitriol."}, {"name": "Osteomalacia", "badge": "Adult", "hemodynamics": "Looser zone", "summary": "Large dose if malabsorption."}]},
+    "om_m35_hypervitaminosis_a": {"title": "Vitamin A Excess (TOM p918)", "types": [{"name": "Acute", "badge": "One massive dose", "hemodynamics": "Vomiting | Headache | Dizziness", "summary": "Short illness."}, {"name": "Chronic", "badge": "Months of high dose", "hemodynamics": "Joint pain | Hair loss | Fissured lips", "summary": "Bone changes."}, {"name": "Carotenemia", "badge": "Carotene", "hemodynamics": "Yellow skin and mucosa", "summary": "Restrict diet."}]},
+    "om_m35_cyanocobalamin_b12": {"title": "Tongue by Vitamin (TOM p911-915)", "types": [{"name": "Riboflavin", "badge": "Magenta", "hemodynamics": "Mushroom papillae", "summary": "Lateral margins first."}, {"name": "Niacin", "badge": "Fiery, beefy", "hemodynamics": "Tooth marks", "summary": "Three Ds."}, {"name": "Folic acid", "badge": "Fiery red", "hemodynamics": "Smooth and thick", "summary": "Pregnancy."}, {"name": "B12", "badge": "Beefy red", "hemodynamics": "Shallow ulcers", "summary": "Numb extremities."}]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m35_mag", "title": "Magenta Tongue", "clue": "Sore lateral borders, large mushroom-like papillae, cracked lip corners, greasy scales beside the nose.", "diagnosis": "Riboflavin deficiency.", "viva_pearl": "Vitamin B2 forms flavin coenzymes (TOM p910-911)."},
+    {"id": "spot_m35_collar", "title": "Sunburn Round the Neck", "clue": "Alcoholic with diarrhea, confusion, a brown sharp-edged rash of the neck and a swollen beefy tongue.", "diagnosis": "Pellagra.", "viva_pearl": "Glossitis precedes the skin lesion (TOM p912)."},
+    {"id": "spot_m35_bud", "title": "Purple Swollen Papillae", "clue": "Old man living on tea and bread; shiny violaceous gingiva that bleeds, spots round the hairs of the leg.", "diagnosis": "Scurvy.", "viva_pearl": "Proline is not hydroxylated (TOM p916)."},
+    {"id": "spot_m35_air", "title": "Teeth Hanging in Air", "clue": "Child with square head, beaded ribs and bowed legs; lamina dura and jaw cortex hardly visible.", "diagnosis": "Rickets.", "viva_pearl": "Earliest film sign is the frayed epiphysis (TOM p920)."},
+    {"id": "spot_m35_fist", "title": "Fistulas Over Sound Teeth", "clue": "Short boy with bowed legs and several gingival fistulas; teeth are caries free with very large pulps.", "diagnosis": "Vitamin D resistant rickets.", "viva_pearl": "Pulp horns reach the dentinoenamel junction (TOM p920)."},
+    {"id": "spot_m35_ribbon", "title": "Ribbon Across the Bone", "clue": "Woman after menopause with bone pain, waddling gait and a lucent band at right angles to the cortex.", "diagnosis": "Osteomalacia.", "viva_pearl": "Looser's zone (TOM p921)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m35_ric", "title": "Rickets versus Osteomalacia (TOM p919-921)", "table": [["Rickets", "Child", "Teeth affected"], ["Osteomalacia", "Adult", "Teeth normal"]]},
+    {"id": "comp_m35_ber", "title": "Wet versus Dry Beriberi (TOM p909-910)", "table": [["Wet", "Edema and heart"], ["Dry", "Neuropathy and wasting"]]},
+    {"id": "comp_m35_bk", "title": "Vitamin C versus Vitamin K Bleeding (TOM p916, p922)", "table": [["Vitamin C", "Weak vessels"], ["Vitamin K", "Clotting factors lacking"]]},
+    {"id": "comp_m35_ton", "title": "Riboflavin versus Niacin Tongue (TOM p911-912)", "table": [["Riboflavin", "Magenta"], ["Niacin", "Fiery red with tooth marks"]]},
+    {"id": "comp_m35_dd", "title": "D2 versus D3 (TOM p919)", "table": [["D2", "Ergocalciferol"], ["D3", "Cholecalciferol"]]},
+])
