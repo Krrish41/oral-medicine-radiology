@@ -10482,3 +10482,633 @@ LAYMAN_ANALOGIES.update({
 })
 
 FLASHCARDS.update(_cards25(_chapters_of("om_bone_diseases")))
+
+
+# ---------------------------------------------------------------- TOM Chapter 30 (specific system disorders)
+
+def _lb30(x, y, items, reach=58, size=11):
+    """Leader lines with labels: (dx, dy, text, colour, side)."""
+    r = ""
+    for a, b, n, c, s in items:
+        r += _line(x + a, y + b, x + reach * s, y + b, c) + _t(x + (reach + 4) * s, y + b + 4, n, c, size, "start" if s > 0 else "end")
+    return r
+
+
+def _bod30(x, y, items, over="", s=1.2, reach=58):
+    return _person(x, y, s) + over + _lb30(x, y, items, reach)
+
+
+def _heart30(x, y, s=1.0, fill="#b91c1c", over=""):
+    q = lambda a, b: f"{x + a * s:.0f} {y + b * s:.0f}"
+    r = _path(f"M{q(-14, -40)} Q{q(-20, -62)} {q(-2, -64)} Q{q(26, -66)} {q(24, -38)}", "#fca5a5", 9 * s)
+    r += _path(f"M{q(0, -34)} Q{q(-46, -48)} {q(-44, -4)} Q{q(-36, 34)} {q(18, 54)} Q{q(50, 20)} {q(44, -12)} Q{q(36, -46)} {q(0, -34)} Z", "#fecaca", 2, fill)
+    return r + over
+
+
+def _kid30(x, y, s=1.0, fill="#9f1239"):
+    q = lambda a, b: f"{x + a * s:.0f} {y + b * s:.0f}"
+    return _path(f"M{q(10, -36)} Q{q(-32, -44)} {q(-32, 0)} Q{q(-32, 44)} {q(10, 36)} Q{q(24, 24)} {q(6, 10)} Q{q(-4, 0)} {q(6, -10)} Q{q(24, -24)} {q(10, -36)} Z", "#fda4af", 2, fill) + _path(f"M{q(4, 0)} Q{q(26, 4)} {q(26, 40)}", "#fde68a", 4 * s)
+
+
+def _bar30(x, y, rows, w=190):
+    """Horizontal bars: (label, fraction, colour, value)."""
+    r = ""
+    for i, (n, f, c, v) in enumerate(rows):
+        yy = y + 38 * i
+        r += _t(x - w / 2, yy - 6, n, _WHT, 11, "start") + f'<rect x="{x - w / 2}" y="{yy}" width="{w}" height="12" rx="6" fill="#1e293b"/><rect x="{x - w / 2}" y="{yy}" width="{w * f:.0f}" height="12" rx="6" fill="{c}"/>' + _t(x + w / 2, yy - 6, v, c, 11, "end")
+    return r
+
+
+def _eyes30(x, y, lid="", s=1.0):
+    """Drooping lids over a _face."""
+    return "".join(_path(f"M{x + k * 18 * s - 10 * s:.0f} {y - 13 * s:.0f} Q{x + k * 18 * s:.0f} {y - 26 * s:.0f} {x + k * 18 * s + 10 * s:.0f} {y - 13 * s:.0f} Z", "#1e293b", 1.2, lid or "#475569") for k in (-1, 1))
+
+
+def _svg_m30_bls():
+    def head(x, y):
+        r = '<g transform="rotate(38 %s %s)">' % (x, y) + _prof(x, y - 4, 0.95) + '</g>'
+        r += _arr(x - 62, y - 48, x - 26, y - 70) + _t(x - 66, y - 54, "tilt head", _YEL, 11, "end") + _arr(x - 78, y + 48, x - 66, y + 12) + _t(x - 78, y + 62, "lift chin", _YEL, 11)
+        return r
+    def cpr(x, y):
+        r = f'<rect x="{x - 70}" y="{y - 40}" width="140" height="104" rx="26" fill="#475569" stroke="#cbd5e1"/><rect x="{x - 8}" y="{y - 30}" width="16" height="66" rx="6" fill="#e2e8f0"/>'
+        r += "".join(_path(f"M{x + 8 * k} {y - 22 + 16 * i} Q{x + 40 * k} {y - 26 + 16 * i} {x + 54 * k} {y - 8 + 16 * i}", "#cbd5e1", 3) for k in (-1, 1) for i in range(4))
+        return r + _oval(x, y + 18, 20, 13, _SKN, "#7c2d12") + _arr(x, y - 66, x, y - 2, _RED, 4) + _t(x + 30, y - 54, "1.5 to 2 inches", _RED, 11, "start")
+    def abc(x, y):
+        return "".join(_oval(x - 92, y - 50 + 48 * i, 17, 17, c, "none", 0) + _t(x - 92, y - 45 + 48 * i, a, "#0b1329", 15, weight="700") + _t(x - 66, y - 46 + 48 * i, b, _WHT, 11.5, "start") for i, (a, b, c) in enumerate((("A", "Airway: head tilt, chin lift", "#fbbf24"), ("B", "Breathing: 12 per minute", "#60a5fa"), ("C", "Circulation: carotid pulse", "#f87171"))))
+    return _m12("BASIC LIFE SUPPORT (TOM p765-766)", [("ORDER", abc, []), ("AIRWAY", head, [("The tongue leaves the back wall of the pharynx", _YEL)]), ("COMPRESSION", cpr, ["Lower sternum, 80 to 100 per minute"])],
+        [("Within 3 minutes", _RED), ("Supine, feet up 10 to 15 degrees", _WHT), ("Pregnant: turn to the left", _WHT), ("Pulse but no breath: 12 per minute", _GRN)],
+        [("Brain level with the heart", _WHT)], cap=46, art=160)
+
+
+def _svg_m30_exam():
+    def chest(x, y):
+        r = f'<rect x="{x - 86}" y="{y - 62}" width="172" height="134" rx="34" fill="#475569" stroke="#cbd5e1"/><rect x="{x - 7}" y="{y - 52}" width="14" height="92" rx="6" fill="#e2e8f0"/>'
+        r += "".join(_path(f"M{x + 7 * k} {y - 44 + 19 * i} Q{x + 50 * k} {y - 50 + 19 * i} {x + 72 * k} {y - 28 + 19 * i}", "#cbd5e1", 4) for k in (-1, 1) for i in range(6))
+        r += _path(f"M{x + 48} {y - 60} V{y + 68}", _YEL, 1.6, "none", "5,4") + _oval(x + 38, y + 43, 7, 7, "#ef4444", "#fff", 1.5)
+        return r + _t(x + 92, y - 48, "midclavicular", _YEL, 11, "start") + _t(x + 92, y - 34, "line", _YEL, 11, "start") + _line(x + 45, y + 43, x + 90, y + 43, _RED) + _t(x + 94, y + 40, "apex beat,", _RED, 11, "start") + _t(x + 94, y + 54, "5th space", _RED, 11, "start")
+    def snd(x, y):
+        r = _line(x - 170, y + 16, x + 170, y + 16, "#94a3b8")
+        for a, h, n, t, c in ((-130, 58, "1st", "mitral closes", _RED), (-20, 48, "2nd", "aortic, pulmonary close", _YEL), (62, 22, "3rd", "", _WHT), (130, 22, "4th", "", _WHT)):
+            r += f'<rect x="{x + a - 9}" y="{y + 16 - h}" width="18" height="{h}" rx="4" fill="{c}"/>' + _t(x + a, y + 32, n, c, 12, weight="700") + (_t(x + a, y + 48, t, c, 11) if t else "")
+        return r
+    return _m12("EXAMINATION OF THE HEART (TOM p766)", [("APEX BEAT", lambda x, y: chest(x - 40, y), []), ("HEART SOUNDS", snd, ["Murmur: turbulent flow across an abnormal valve"])],
+        [("Dyspnea, orthopnea", _WHT), ("Edema, palpitation", _WHT), ("Cyanosis, clubbing", _RED), ("Cold pale hand", _WHT)],
+        [("Central cyanosis: poor saturation or right to left shunt. Peripheral: poor circulation", _YEL)], cap=36, art=155)
+
+
+def _svg_m30_prophylaxis():
+    return _flow16("WHO NEEDS ANTIBIOTIC COVER (TOM p767, p772-773)", [
+        ("The heart", "Prosthetic valve, previous endocarditis, shunt, valve disease, most congenital defects", "#f87171"),
+        ("The procedure", "Is bleeding of the gingiva or mucosa likely?", "#fbbf24"),
+        ("Both yes", "Amoxicillin 3 g one hour before, then 1.5 g six hours after", "#34d399"),
+        ("Allergic to penicillin", "Use the alternative regimen in the table of this topic", "#60a5fa"),
+        ("No cover", "Repair over 6 months old, bypass graft, pacemaker, functional murmur", "#94a3b8"),
+        ("Transplant heart", "Immunosuppressed for life; may need extra steroid", "#c084fc")],
+        [("Doses are as printed; current guidelines use a single smaller dose (extra: check the latest guideline)", _YEL)])
+
+
+def _svg_m30_angina():
+    def body(x, y):
+        r = _face(x, y - 34, 0.62) + _path(f"M{x - 14} {y + 2} L{x - 18} {y + 18} Q{x - 80} {y + 24} {x - 88} {y + 78} H{x + 88} Q{x + 80} {y + 24} {x + 18} {y + 18} L{x + 14} {y + 2} Z", "#cbd5e1", 1.5, "#475569")
+        r += _glow(x + 4, y + 44, 26, 22, "#ef4444", 0.85) + _glow(x + 62, y + 48, 14, 26, "#ef4444", 0.6) + _glow(x, y - 2, 22, 9, "#ef4444", 0.65)
+        return r + _lb30(x, y, [(4, 44, "substernal", _RED, -1), (66, 48, "left arm", _RED, 1), (20, -4, "neck and jaw", _RED, 1)], 96)
+    bar = lambda x, y: _bar30(x, y - 26, [("Angina", 0.14, "#fbbf24", "3 to 5 minutes"), ("Infarction", 1, "#ef4444", "over 30 minutes")], 240) + _t(x, y + 54, "Rest and nitrate relieve angina only", _GRN, 11.5)
+    return _m12("ANGINA PECTORIS (TOM p767-768)", [("WHERE THE PAIN GOES", body, []), ("HOW LONG IT LASTS", bar, [])],
+        [("45 to 65 years, male 4:1", _WHT), ("Nitroglycerine 0.5 mg under the tongue", _GRN), ("Isosorbide dinitrate 5 mg", _GRN)],
+        [("No general anesthesia or sedation for 3 months after an attack", _RED)], cap=20, art=170)
+
+
+def _svg_m30_mi():
+    def h(x, y):
+        o = _path(f"M{x + 6} {y - 34} Q{x + 10} {y - 6} {x + 26} {y + 30}", "#fde68a", 4) + _path(f"M{x + 14} {y + 2} L{x + 44} {y - 4} Q{x + 44} {y + 26} {x + 20} {y + 50} Z", "#fef3c7", 1.5, "#1c1917") + _oval(x + 11, y - 6, 6, 5, "#0b1329", "#fbbf24", 2)
+        return _heart30(x, y, 1.2, over=o) + _lb30(x, y, [(12, -6, "blocked artery", _YEL, -1), (34, 20, "dead wedge", _RED, 1)], 74)
+    def ecg(x, y):
+        w = f"M{x - 160} {y + 20} H{x - 130} q8 -12 16 0 H{x - 96} l6 8 l10 -70 l10 82 l6 -20 H{x - 50} q12 -20 26 0 H{x - 8}"
+        st = f"M{x + 10} {y + 20} H{x + 32} q8 -12 16 0 H{x + 62} l6 8 l10 -74 l8 40 q26 -26 44 6 q8 20 16 20 H{x + 164}"
+        return _path(w, "#86efac", 2.4) + _path(st, "#f87171", 2.8) + _t(x - 86, y + 54, "normal", _GRN, 12) + _t(x + 88, y + 54, "ST raised", _RED, 12, weight="700")
+    return _m12("MYOCARDIAL INFARCTION (TOM p768-769)", [("HEART", h, [("Necrosis goes from the inner to the outer wall", _WHT)]), ("ECG", ecg, ["Diagnostic in only 80 percent"])],
+        [("Complete in 6 hours", _RED), ("CPK, SGOT, LDH raised", _WHT), ("Cold spot on scintigram", _WHT), ("Fever on day 2 to 3", _WHT)],
+        [("Defer all dental procedures for 3 weeks; after that emergencies only", _RED)], cap=36, art=160)
+
+
+def _svg_m30_rf():
+    b = lambda x, y: _bod30(x, y, [(4, -20, "carditis", _RED, 1), (-32, 6, "subcutaneous nodules", _YEL, -1), (32, 14, "chorea", _YEL, 1), (-10, 44, "polyarthritis", _RED, -1), (6, -4, "erythema marginatum", _WHT, 1)],
+        _oval(x + 4, y - 20, 8, 8, "#ef4444", "none", 0) + _dots([(x - 31, y + 4), (x - 30, y + 12)], 3.5, "#fbbf24") + _dots([(x - 10, y + 44), (x + 10, y + 44)], 6, "#ef4444") + _oval(x + 5, y - 3, 6, 4, "none", "#fca5a5", 2))
+    t = lambda x, y: _step28(x, y + 14, [("Streptococcal infection", "#60a5fa"), ("1 to 3 weeks later: fever, joints, heart", "#fbbf24"), ("Valve scar: rheumatic heart disease", "#ef4444"), ("Penicillin G benzathine monthly", "#34d399")], 300)
+    return _m12("RHEUMATIC FEVER (TOM p769-770)", [("MAJOR CRITERIA", b, []), ("COURSE", t, [])],
+        [("6 to 16 years, peak 8", _WHT), ("ECG change is also listed as major", _RED), ("Minor: arthralgia, fever, ESR", _WHT), ("Salicylate relieves pain", _GRN)],
+        [("Fever within 3 months of dental treatment in such a patient: refer to the physician", _YEL)], cap=20, art=170)
+
+
+def _svg_m30_htn():
+    def lad(x, y):
+        r = ""
+        for i, (n, v, c) in enumerate((("Normal", "120/80", "#34d399"), ("Stage I", "diastolic from 90", "#fbbf24"), ("Stage II", "from 100", "#fb923c"), ("Stage III", "from 110", "#f87171"), ("Stage IV", "from 120", "#dc2626"))):
+            yy = y + 48 - 30 * i
+            r += f'<rect x="{x - 130}" y="{yy}" width="{110 + 36 * i}" height="24" rx="5" fill="{c}"/>' + _t(x - 122, yy + 16, n + ": " + v, "#0b1329", 11, "start", "700")
+        return r
+    m = lambda x, y: _face(x - 90, y, 1.0) + _lb30(x - 90, y, [(20, 28, "", _YEL, 1)], 62) + "".join(_t(x - 20, y - 46 + 30 * i, a, _YEL, 11.5, "start", "700") + _t(x - 20, y - 32 + 30 * i, b, _WHT, 11, "start") for i, (a, b) in enumerate((("Nifedipine", "gingival enlargement"), ("Methyldopa, thiazide, propranolol", "lichenoid reaction"), ("ACE inhibitor", "scalded mouth, taste loss"), ("Many drugs", "dry mouth"))))
+    return _m12("HYPERTENSION (TOM p770-771)", [("STAGES", lad, []), ("DRUGS AND THE MOUTH", m, [])],
+        [("Primary: heredity, environment", _WHT), ("Secondary: kidney, adrenal, CNS", _WHT), ("Limit epinephrine", _RED)],
+        [("Measure the blood pressure at every visit", _GRN)], cap=16, art=175)
+
+
+def _svg_m30_ie():
+    def ch(x, y):
+        r = _gum(x - 320, y, "#dc2626", n=3, tw=30) + _arr(x - 262, y, x - 222, y)
+        r += f'<rect x="{x - 212}" y="{y - 24}" width="120" height="48" rx="22" fill="#7f1d1d" stroke="#fca5a5" stroke-width="3"/>' + _dots([(x - 190, y - 6), (x - 176, y + 8), (x - 158, y - 4), (x - 140, y + 9), (x - 122, y - 7), (x - 108, y + 4)], 4.5, "#a78bfa") + _arr(x - 84, y, x - 46, y)
+        r += _heart30(x + 20, y + 4, 1.0, over=_path(f"M{x - 8} {y - 4} L{x + 14} {y + 12} L{x + 36} {y - 6}", "#fef3c7", 4) + _blob(x + 14, y + 8, 11, "#7c3aed", "#fde68a", 2)) + _arr(x + 78, y, x + 116, y)
+        r += _kid30(x + 334, y + 6, 0.7) + _oval(x + 168, y - 6, 34, 26, "#94a3b8", "#e2e8f0") + _path(f"M{x + 142} {y - 10} q12 -12 20 0 t20 0 t12 -2 M{x + 146} {y + 6} q12 -10 20 0 t22 0", "#475569", 2) + _oval(x + 254, y, 18, 28, "#7e22ce", "#e9d5ff")
+        return r + "".join(_t(x + a, y + 72, n, c, 11.5) for a, n, c in ((-320, "1. bleeding gingiva", _WHT), (-152, "2. bacteria in blood", _WHT), (18, "3. clot on a damaged valve", _YEL), (168, "4. brain", _RED), (254, "spleen", _RED), (334, "kidney", _RED)))
+    return _m12("INFECTIVE BACTERIAL ENDOCARDITIS (TOM p771-772)", [("FROM GINGIVA TO EMBOLUS", ch, [("A normal valve lets the blood become sterile again. A damaged valve feeds the bacteria.", _GRN)])],
+        [("Viridans streptococci", _WHT), ("Petechiae: eye and mouth", _RED), ("Osler, Janeway, Roth", _YEL), ("Fever, weight loss", _WHT)],
+        [("Duke: 2 major, or 1 major and 3 minor, or 5 minor. Penicillin with gentamicin", _GRN)], cap=34, art=160)
+
+
+def _svg_m30_ccf():
+    def b(x, y):
+        o = _path(f"M{x - 5} {y - 44} V{y - 34} M{x + 5} {y - 44} V{y - 34}", "#60a5fa", 3) + _oval(x, y - 50, 5, 2.4, "#3b82f6", "none", 0) + _oval(x - 6, y - 2, 12, 9, "#b45309", "#fde68a", 1) + _oval(x - 10, y + 68, 10, 6, "#60a5fa", "none", 0) + _oval(x + 10, y + 68, 10, 6, "#60a5fa", "none", 0) + _heart30(x + 5, y - 20, 0.22)
+        return _bod30(x, y, [(4, -50, "blue lips", "#93c5fd", 1), (-6, -39, "raised neck veins", "#93c5fd", -1), (8, -20, "failing heart", _RED, 1), (-16, -2, "large liver", _YEL, -1), (20, 66, "pitting ankle edema", _YEL, 1)], o)
+    c = lambda x, y: _path(f"M{x - 60} {y + 50} H{x + 40} M{x - 40} {y + 50} V{y + 10} H{x + 30} M{x - 40} {y + 14} L{x - 56} {y - 56}", "#94a3b8", 9) + _oval(x - 30, y - 50, 14, 16, _SKN, "#cbd5e1") + _path(f"M{x - 32} {y - 34} L{x - 22} {y + 2} L{x + 34} {y + 2} L{x + 40} {y + 40}", "#60a5fa", 14) + _t(x + 40, y - 46, "sit up", _GRN, 13, "start", "700") + _t(x + 40, y - 28, "100 percent oxygen", _WHT, 11, "start") + _t(x + 40, y - 12, "frusemide, aminophylline", _WHT, 11, "start")
+    return _m12("CONGESTIVE CARDIAC FAILURE (TOM p772-773)", [("SIGNS", b, []), ("CHAIR EMERGENCY", lambda x, y: c(x - 40, y), [])],
+        [("Low output: lesion in the heart", _WHT), ("High output: anemia, thyrotoxicosis", _WHT), ("Blood-tinged sputum", _RED)],
+        [("Digoxin, diuretics, vasodilators, bed rest. Never lay the patient flat", _GRN)], cap=16, art=170)
+
+
+def _svg_m30_chd():
+    def ao(x, y):
+        r = _path(f"M{x - 50} {y + 66} V{y - 6} Q{x - 46} {y - 46} {x} {y - 46} Q{x + 44} {y - 44} {x + 46} {y - 4} V{y + 70}", "#ef4444", 26)
+        r += "".join(_path(f"M{x + a} {y - 48} V{y - 78}", "#ef4444", 10) for a in (-22, 2, 26))
+        r += f'<path d="M{x + 31} {y - 14} L{x + 42} {y - 2} L{x + 31} {y + 12} Z M{x + 61} {y - 14} L{x + 50} {y - 2} L{x + 61} {y + 12} Z" fill="{_PANEL}" stroke="#fde68a"/>'
+        return r + _lb30(x, y, [(62, -2, "narrow segment", _YEL, 1), (30, -68, "left subclavian", _WHT, 1)], 84)
+    def inc(x, y):
+        r = ""
+        for k, n, pw, c in ((-1, "normal", 5, _WHT), (1, "coarctation", 15, _YEL)):
+            cx = x + 80 * k
+            r += _path(f"M{cx - 20} {y - 60} Q{cx - 30} {y + 10} {cx - 28} {y + 56} H{cx + 28} Q{cx + 30} {y + 10} {cx + 20} {y - 60} Z", "#94a3b8", 1.5, "#f1f5f9") + _path(f"M{cx - 3} {y - 58} L{cx - pw} {y + 28} H{cx + pw} L{cx + 3} {y - 58} Z", "none", 0, "#dc2626") + _t(cx, y + 74, n, c, 12)
+        return r
+    return _m12("CONGENITAL HEART DISEASE AND COARCTATION (TOM p773-774)", [("AORTA", lambda x, y: ao(x - 50, y), [("Large mandibular arteries: arterial bleeding after extraction", _RED)]), ("MAXILLARY INCISOR", inc, [("Funnel-shaped pulp", _YEL)])],
+        [("Septal defects, open ductus", _WHT), ("Pulmonary stenosis", _WHT), ("Bluish red mucosa", _RED), ("Skimmed milk teeth", _WHT)],
+        [("Antibiotic cover. No epinephrine retraction cord", _RED)], cap=36, art=170)
+
+
+def _svg_m30_asthma():
+    def br(tight):
+        def f(x, y):
+            m, e, l = (12, 6, 40) if not tight else (24, 18, 15)
+            r = _oval(x, y, l + e + m, l + e + m, "#b91c1c", "#fecaca", 1.5) + _oval(x, y, l + e, l + e, "#f9a8d4", "none", 0) + _oval(x, y, l, l, "#0b1329", "#fce7f3", 2)
+            return r + (_oval(x - 3, y + 3, 9, 8, "#fde047", "none", 0) if tight else "")
+        return f
+    c = lambda x, y: _step28(x, y + 4, [("Stop; let the patient sit up", "#f59e0b"), ("Adrenaline 1:1000, 0.5 mL", "#ef4444"), ("Aerosol bronchodilator", "#60a5fa"), ("Oxygen", "#34d399")], 230)
+    return _m12("BRONCHIAL ASTHMA (TOM p774-775)", [("NORMAL BRONCHIOLE", br(False), ["Thin muscle, wide lumen"]), ("ASTHMA", br(True), [("Thick muscle, swollen mucosa, mucous plug", _YEL)]), ("ATTACK IN THE CHAIR", c, [])],
+        [("Extrinsic: allergen", _WHT), ("Intrinsic: infection, exercise, emotion", _WHT), ("Status asthmaticus", _RED)],
+        [("Terbutaline group first. The patient should bring the inhaler", _GRN)], cap=40, art=160)
+
+
+def _svg_m30_copd():
+    def alv(x, y):
+        r = "".join(_oval(x - 100 + 24 * (i % 3) + (i // 3 % 2) * 10, y - 34 + 22 * (i // 3), 12, 11, "#fce7f3", "#f472b6", 2) for i in range(12))
+        r += "".join(_oval(x + a, y + b, p, q, "#fce7f3", "#f472b6", 1.2) for a, b, p, q in ((52, -22, 32, 26), (104, -10, 26, 30), (62, 26, 36, 24), (112, 34, 20, 18)))
+        return r + _t(x - 74, y + 62, "normal", _WHT, 12) + _t(x + 78, y + 66, "emphysema", _YEL, 12)
+    def two(x, y):
+        r = _face(x - 90, y - 4, 0.85, "#f9a8d4") + _face(x + 90, y - 4, 0.95, "#60a5fa")
+        return r + _t(x - 90, y + 66, "pink puffer", _RED, 12, weight="700") + _t(x + 90, y + 70, "blue bloater", "#93c5fd", 12, weight="700") + _t(x - 90, y + 80, "emphysema", _WHT, 11) + _t(x + 90, y + 84, "chronic bronchitis", _WHT, 11)
+    return _m12("COPD AND FOREIGN BODIES (TOM p775-776)", [("AIR SPACES", alv, []), ("TWO PATIENTS", two, [])],
+        [("Smoking is the commonest cause", _RED), ("Cough 3 months a year, over 2 years", _WHT), ("Upright chair, short visits", _GRN)],
+        [("COPD: no rubber dam, no general anesthesia. Risk of inhaling an object: use a rubber dam or throat pack", _YEL)], cap=20, art=170)
+
+
+def _svg_m30_renal():
+    def k(x, y):
+        r = _kid30(x - 130, y, 1.3) + _arr(x - 84, y, x - 36, y) + _t(x - 60, y - 12, "urea", _YEL, 12)
+        r += _face(x + 40, y, 1.0) + _oval(x + 40, y + 34, 17, 11, "#4c0519", "#fecaca", 2) + _path(f"M{x + 28} {y + 34} Q{x + 40} {y + 28} {x + 52} {y + 34}", "#fef3c7", 3)
+        return r + _lb30(x + 40, y, [(18, 34, "ammonia taste", _YEL, 1)], 60)
+    arm = lambda x, y: _path(f"M{x - 130} {y - 20} L{x + 60} {y - 12} Q{x + 80} {y} {x + 60} {y + 12} L{x - 130} {y + 26} Z", "#7c2d12", 1.5, _SKN) + _hand28(x + 104, y + 4) + _path(f"M{x - 50} {y - 10} Q{x - 20} {y - 34} {x + 14} {y - 6}", "#dc2626", 5) + _path(f"M{x - 50} {y + 6} Q{x - 20} {y - 14} {x + 14} {y + 4}", "#3b82f6", 5) + f'<rect x="{x - 122}" y="{y - 30}" width="44" height="66" rx="6" fill="#334155" stroke="#94a3b8"/>' + _path(f"M{x - 126} {y - 36} L{x - 74} {y + 42} M{x - 74} {y - 36} L{x - 126} {y + 42}", "#ef4444", 5) + _t(x - 100, y + 62, "no cuff", _RED, 12, weight="700") + _t(x - 14, y + 52, "access vessel", _YEL, 11)
+    return _m12("RENAL FAILURE AND UREMIA (TOM p776-777)", [("KIDNEY TO MOUTH", k, ["Uremic stomatitis: exudate or ulcer on red mucosa"]), ("DIALYSIS ARM", lambda x, y: arm(x - 20, y), ["Protect the access arm"])],
+        [("Low caries", _GRN), ("Dry mouth", _WHT), ("Enamel hypoplasia", _WHT), ("Lamina dura lost", _WHT)],
+        [("Dialyze before surgery. Avoid NSAIDs, tetracycline, steroids, phenacetin", _RED)], cap=36, art=160)
+
+
+def _svg_m30_rod():
+    def ch(x, y):
+        r = _kid30(x - 340, y, 0.9) + _arr(x - 300, y, x - 262, y) + _path(f"M{x - 244} {y - 30} q40 -14 40 8 q0 14 -30 12 q-20 2 -6 16 q14 10 38 2", "#fda4af", 11) + _arr(x - 186, y, x - 148, y)
+        r += _path(f"M{x - 128} {y - 26} Q{x - 100} {y - 40} {x - 94} {y} Q{x - 88} {y - 40} {x - 60} {y - 26} Q{x - 56} {y + 20} {x - 82} {y + 30} Q{x - 94} {y + 10} {x - 106} {y + 30} Q{x - 132} {y + 20} {x - 128} {y - 26} Z", "#fecaca", 1.5, "#b45309") + _dots([(x - 118, y - 14), (x - 70, y - 14), (x - 112, y + 14), (x - 76, y + 14)], 7, "#fde047") + _arr(x - 46, y, x - 8, y)
+        r += _tex31(x + 10, y - 34, 80, 68, "glass") + _arr(x + 98, y, x + 132, y) + _jaw16(x + 250, y + 4, 1.15, "#64748b") + _teeth16(x + 250, y - 2, (-70, -46, -22, 4), 0.85)
+        return r + "".join(_t(x + a, y + 74, n, c, 11.5) for a, n, c in ((-340, "kidney fails", _RED), (-226, "gut: less calcium", _WHT), (-94, "parathyroids enlarge", _YEL), (50, "bone loses calcium", _WHT), (250, "thin cortex, no lamina dura", _RED)))
+    return _m12("RENAL OSTEODYSTROPHY (TOM p777; DMR p708)", [("THE CHAIN", ch, [("No active vitamin D, low calcium, high phosphate, secondary hyperparathyroidism", _YEL)])],
+        [("Child: growth retarded", _WHT), ("Restless legs, foot drop", _WHT), ("Fractures", _RED), ("Sometimes sclerosis", _WHT)],
+        [("The bone change may stay after transplantation (DMR p708)", _RED)], cap=36, art=165)
+
+
+def _svg_m30_tx():
+    def tl(x, y):
+        r = _line(x - 350, y - 6, x + 350, y - 6, "#94a3b8")
+        for a, n, t, c in ((-320, "1", "Clear every infection", "#fbbf24"), (-160, "2", "Transplant", "#ef4444"), (0, "3", "Wait", "#94a3b8"), (160, "4", "Maintenance dose", "#60a5fa"), (320, "5", "Dental treatment", "#34d399")):
+            r += _oval(x + a, y - 6, 19, 19, c, "#0b1329", 2) + _t(x + a, y - 1, n, "#0b1329", 14, weight="700") + _t(x + a, y + 32, t, c, 12)
+        return r + _t(x + 320, y + 50, "with steroid cover", _WHT, 11) + _t(x, y - 44, "immunosuppression for the life of the graft", _RED, 12)
+    return _m12("KIDNEY TRANSPLANTATION (TOM p778)", [("WHEN TO TREAT", tl, [])],
+        [("Moon face, buffalo hump", _WHT), ("Dry mouth, candidiasis", _WHT), ("Large salivary glands", _WHT), ("Ground glass bone", _WHT)],
+        [("Double the dose: day before, day of, two days after", _GRN), ("Or hydrocortisone 100 mg IM before, with 20 mg extra that evening", _GRN)], cap=12, art=140)
+
+
+def _svg_m30_hep():
+    def cards(x, y):
+        r = ""
+        for i, (n, a, b, c) in enumerate((("A", "orofecal", "gamma globulin", "#34d399"), ("B", "blood, contact", "vaccine", "#fbbf24"), ("C", "blood", "no vaccine", "#ef4444"), ("D", "needs HBsAg", "B vaccine protects", "#c084fc"))):
+            xx, yy = x - 140 + 142 * (i % 2), y - 72 + 76 * (i // 2)
+            r += f'<rect x="{xx}" y="{yy}" width="136" height="70" rx="8" fill="#0b1329" stroke="{c}" stroke-width="2"/>' + _t(xx + 22, yy + 43, n, c, 26, weight="700") + _t(xx + 42, yy + 30, a, _WHT, 11, "start") + _t(xx + 42, yy + 50, b, c, 11, "start")
+        return r
+    pal = lambda x, y: _pal20(x - 80, y - 6, over=_glow(x - 80, y - 10, 38, 34, "#facc15", 0.6)) + _oval(x + 80, y, 50, 46, "#4c0519", "#fda4af", 3) + _path(f"M{x + 44} {y - 14} Q{x + 80} {y - 50} {x + 116} {y - 14} Q{x + 80} {y + 6} {x + 44} {y - 14} Z", "#881337", 1.5, _TNG) + _glow(x + 80, y + 18, 34, 16, "#facc15", 0.8) + _t(x - 80, y + 74, "palate", _YEL, 12) + _t(x + 80, y + 66, "under the tongue", _YEL, 12)
+    return _m12("VIRAL HEPATITIS (TOM p779-780)", [("FOUR VIRUSES", cards, []), ("LOOK FOR ICTERUS", pal, [])],
+        [("Prodromal 1 to 2 weeks", _WHT), ("Icteric 6 to 8 weeks", _YEL), ("Bilirubin over 3 mg/dL", _WHT), ("SGPT, SGOT up 10 times", _WHT)],
+        [("Dentists have 3 to 4 times the exposure of other people", _RED)], cap=20, art=170)
+
+
+def _svg_m30_ibd():
+    def wall(x, y):
+        r = ""
+        for k, n, d, t in ((-1, "ULCERATIVE COLITIS", 26, "mucosa and submucosa"), (1, "CROHN'S DISEASE", 84, "entire wall")):
+            cx = x + 96 * k
+            r += "".join(f'<rect x="{cx - 76}" y="{y - 46 + a}" width="152" height="{h}" fill="{c}"/>' for a, h, c in ((0, 16, "#f9a8d4"), (16, 20, "#be185d"), (36, 34, "#7f1d1d"), (70, 12, "#fde68a")))
+            r += _path(f"M{cx - 24} {y - 48} L{cx - 9} {y - 46 + d} H{cx + 9} L{cx + 24} {y - 48} Z", "#fde047", 1.5, _PANEL) + _t(cx, y - 60, n, _YEL, 11.5, weight="700") + _t(cx, y + 58, t, _WHT, 11.5)
+        return r
+    ck = lambda x, y: f'<rect x="{x - 110}" y="{y - 62}" width="220" height="116" rx="14" fill="#9f1239"/>' + "".join(_oval(x - 88 + 35 * (i % 6), y - 42 + 27 * (i // 6), 15, 11, "#fb7185", "#881337", 1.5) for i in range(18)) + _path(f"M{x - 86} {y + 40} Q{x} {y + 28} {x + 86} {y + 40}", "#fef3c7", 7) + _t(x, y + 74, "linear ulcer in the vestibule", _YEL, 11.5)
+    return _m12("INFLAMMATORY BOWEL DISEASE (TOM p780)", [("DEPTH OF THE LESION", wall, []), ("CHEEK: COBBLESTONES", ck, [])],
+        [("Colon only: colitis", _WHT), ("Part of small gut: Crohn's", _WHT), ("Swollen indurated lip", _WHT), ("Mouth may be first", _RED)],
+        [("Sulfasalazine; prednisolone with azathioprine; thalidomide for persistent oral lesions", _GRN)], cap=20, art=165)
+
+
+def _svg_m30_gerd():
+    er = lambda x, y: _path(f"M{x - 22} {y + 66} L{x - 26} {y + 16} Q{x - 24} {y - 40} {x - 4} {y - 66} Q{x + 6} {y - 40} {x + 8} {y - 18} Q{x + 10} {y + 10} {x + 22} {y + 22} L{x + 20} {y + 66} Z", "#a16207", 1.5, _DEN) + _path(f"M{x - 26} {y + 16} Q{x - 24} {y - 40} {x - 4} {y - 66} L{x - 1} {y - 46} Q{x - 16} {y - 24} {x - 17} {y + 14} Z", "#64748b", 1, _ENA) + _path(f"M{x - 4} {y + 66} L{x - 5} {y + 4} L{x + 2} {y + 4} L{x + 4} {y + 66} Z", "none", 0, _PUL) + _arr(x + 74, y - 34, x + 18, y - 14, "#a3e635", 3) + _t(x + 78, y - 40, "acid", "#a3e635", 12, "start") + _t(x + 36, y + 14, "palatal enamel gone", _YEL, 11, "start") + _t(x - 36, y - 20, "labial", _WHT, 11, "end")
+    ca = lambda x, y: _crown18(x, y, _oval(x, y - 24, 14, 12, _CAR, "#92400e", 2)) + _t(x + 60, y - 22, "soft, brown", _RED, 12, "start")
+    return _m12("ACID EROSION VERSUS CARIES (TOM p781)", [("REFLUX: EROSION", lambda x, y: er(x - 30, y), ["Hard, smooth, dished out"]), ("CARIES", lambda x, y: ca(x - 30, y), ["Bacterial breakdown of sugar"])],
+        [("Below pH 5.5 enamel dissolves", _RED), ("Caries is not increased", _GRN), ("Plummer-Vinson: web, dysphagia, anemia", _WHT)],
+        [("Tetracycline swallowed without water can ulcerate the esophagus (TOM p782)", _YEL)], cap=36, art=160)
+
+
+def _svg_m30_jaundice():
+    def ch(x, y):
+        r = "".join(_oval(x - 150 + a, y - 20 + b, 13, 9, "#dc2626", "#7f1d1d") for a, b in ((-10, -14), (12, 0), (-12, 14))) + _arr(x - 118, y - 20, x - 82, y - 20)
+        r += _path(f"M{x - 72} {y - 40} Q{x - 10} {y - 66} {x + 46} {y - 40} Q{x + 20} {y + 12} {x - 40} {y + 10} Q{x - 74} {y} {x - 72} {y - 40} Z", "#fde68a", 1.5, "#92400e") + _path(f"M{x + 20} {y - 4} Q{x + 60} {y + 10} {x + 100} {y - 20} H{x + 146}", "#84cc16", 8) + _oval(x + 80, y - 6, 9, 8, "#f8fafc", "#0b1329", 2)
+        return r + "".join(_t(x + a, y + b, n, c, s) for a, b, n, c, s in ((-150, 26, "red cells", _RED, 11), (-14, 32, "liver", _YEL, 11), (110, 12, "bile duct", _GRN, 11), (-150, 46, "1 HEMOLYTIC", _WHT, 11.5), (-14, 52, "2 HEPATOCELLULAR", _WHT, 11.5), (112, 46, "3 OBSTRUCTIVE", _WHT, 11.5), (80, -20, "stone", _WHT, 11)))
+    eye = lambda x, y: _path(f"M{x - 66} {y - 26} Q{x} {y - 74} {x + 66} {y - 26} Q{x} {y + 18} {x - 66} {y - 26} Z", "#1e293b", 2, "#fde047") + _oval(x, y - 28, 20, 20, "#78350f", "#1e293b") + _oval(x, y - 28, 8, 8, "#0b1329", "none", 0) + _t(x, y + 26, "yellow sclera", _YEL, 12) + _t(x, y + 46, "also palate and sublingual area", _WHT, 11)
+    return _m12("JAUNDICE: WHERE IS THE FAULT (TOM p781)", [("THREE BLOCKS", ch, []), ("LOOK HERE", eye, [])],
+        [("Bilirubin above 2 to 3 mg/dL", _YEL), ("A symptom, not a disease", _WHT), ("Bleeds after surgery", _RED)],
+        [("No extraction until the physician has seen the patient", _RED)], cap=16, art=150)
+
+
+def _svg_m30_ulcer():
+    def st(x, y):
+        r = _path(f"M{x + 24} {y - 78} V{y - 40}", "#fda4af", 15) + _path(f"M{x + 16} {y - 44} Q{x + 80} {y - 66} {x + 78} {y - 4} Q{x + 70} {y + 54} {x} {y + 46} Q{x - 34} {y + 40} {x - 50} {y + 22} L{x - 42} {y + 4} Q{x - 10} {y + 16} {x + 8} {y - 2} Q{x + 20} {y - 18} {x + 16} {y - 44} Z", "#881337", 1.5, "#fb7185") + _path(f"M{x - 46} {y + 12} Q{x - 88} {y} {x - 84} {y + 66}", "#fda4af", 17)
+        for a, b, n in ((-74, 14, "1"), (6, 32, "2"), (24, -58, "3")): r += _oval(x + a, y + b, 10, 10, "#fde047", "#0b1329", 2) + _t(x + a, y + b + 4, n, "#0b1329", 12, weight="700")
+        return r + _t(x - 100, y + 4, "duodenum", _YEL, 11.5, "end") + _t(x + 90, y + 20, "stomach", _WHT, 11.5, "start") + _t(x + 44, y - 66, "lower esophagus", _WHT, 11.5, "start")
+    lp = lambda x, y: _lip20(x - 70, y - 6, 0.95, _dots([(x - 8, y - 8)], 4, "#dc2626") + _path(f"M{x - 26} {y + 12} q6 -10 9 0 t9 0 q-4 10 -12 5", "#dc2626", 2.4) + _oval(x - 66, y + 16, 9, 6, "#4338ca", "#a5b4fc")) + "".join(_t(x + 24, y - 30 + 32 * i, n, c, 11.5, "start", "700") + _t(x + 24, y - 16 + 32 * i, d, _WHT, 11, "start") for i, (n, d, c) in enumerate((("microcherry", "red dot", _RED), ("glomeruli", "tortuous cluster", _RED), ("venous lake", "dilated vein", "#a5b4fc"))))
+    return _m12("PEPTIC ULCERATION (TOM p782)", [("SITES IN ORDER", st, []), ("VASCULAR LESIONS OF THE LIP", lp, [])],
+        [("Burning epigastric pain", _WHT), ("Food relieves it", _GRN), ("Penicillin V, not G", _GRN), ("Avoid aspirin", _RED)],
+        [("Antacids cut the absorption of antibiotics by 75 to 85 percent", _YEL)], cap=16, art=170)
+
+
+def _svg_m30_frey():
+    def f(x, y):
+        r = _prof(x, y, 1.25) + _glow(x - 6, y + 4, 26, 32, "#1e3a8a", 0.65) + "".join(_path(f"M{x - 18 + 14 * i} {y - 18 + 5 * (i % 2)} q-5 8 0 11 q5 -3 0 -11 Z", "#bae6fd", 1, "#7dd3fc") for i in range(3)) + _path(f"M{x + 24} {y + 40} Q{x + 34} {y - 10} {x + 22} {y - 50}", "#fbbf24", 3)
+        return r + _lb30(x, y, [(4, 6, "blue-black patch", "#93c5fd", -1), (26, -48, "auriculotemporal nerve", _YEL, 1)], 88)
+    def w(x, y):
+        r = _path(f"M{x - 130} {y} H{x - 20}", "#fbbf24", 4) + _path(f"M{x - 20} {y} Q{x + 20} {y} {x + 52} {y + 36}", "#94a3b8", 3, "none", "5,5") + _path(f"M{x - 20} {y} Q{x + 20} {y} {x + 52} {y - 36}", "#ef4444", 4) + _path(f"M{x - 8} {y - 12} L{x + 2} {y + 12}", "#f8fafc", 3)
+        r += _blob(x + 84, y + 40, 22, "#78350f", "#fbbf24", 1.5) + _path(f"M{x + 60} {y - 36} q14 -18 24 0 t22 0", "#7dd3fc", 7)
+        return r + _t(x + 84, y + 78, "parotid: lost", _WHT, 11.5) + _t(x + 84, y - 60, "sweat gland: reached", _RED, 11.5) + _t(x - 2, y + 28, "cut", _WHT, 11) + _t(x - 90, y - 12, "food in the mouth", _YEL, 11)
+    return _m12("AURICULOTEMPORAL (FREY'S) SYNDROME (TOM p783)", [("STARCH IODINE TEST", f, []), ("WRONG WIRING", w, [])],
+        [("After parotidectomy, ramus surgery", _WHT), ("Flushing and sweating on eating", _RED), ("Atropine abolishes it", _GRN)],
+        [("Glycopyrrolate, botulinum toxin, or a physical barrier under the skin", _GRN)], cap=16, art=175)
+
+
+def _svg_m30_bell():
+    def f(x, y):
+        r = _oval(x, y, 58, 76, "#5b6b86", "#cbd5e1") + _path(f"M{x - 46} {y - 48} q18 -8 36 0 M{x - 42} {y - 40} q16 -7 32 0", "#1e293b", 1.8)
+        r += _path(f"M{x - 34} {y - 14} Q{x - 23} {y - 8} {x - 12} {y - 14}", "#1e293b", 3) + _oval(x + 23, y - 15, 13, 9, "#f8fafc", "#1e293b") + _oval(x + 23, y - 19, 4.5, 4.5, "#1e293b", "none", 0) + _path(f"M{x - 2} {y - 10} L{x - 8} {y + 14} H{x + 6}", "#1e293b", 1.6) + _path(f"M{x - 34} {y + 26} Q{x - 16} {y + 42} {x + 4} {y + 38} Q{x + 22} {y + 42} {x + 32} {y + 56}", "#fecaca", 5)
+        return r + _lb30(x, y, [(30, -46, "smooth forehead", _YEL, 1), (36, -15, "eye stays open", _RED, 1), (34, 54, "corner drops", _RED, 1), (-34, -14, "closes", _GRN, -1), (-34, 26, "smiles", _GRN, -1)], 72)
+    def les(x, y):
+        r = ""
+        for k, n, up, c, t in ((-1, "CORTEX", False, _YEL, "opposite lower face"), (1, "NERVE", True, _RED, "whole half, same side")):
+            cx = x + 95 * k
+            r += _oval(cx, y - 4, 42, 54, "#5b6b86", "#cbd5e1") + (_path(f"M{cx} {y - 58} A42 54 0 0 1 {cx} {y + 50} Z", "none", 0, "#ef4444") if up else _path(f"M{cx} {y} H{cx + 42} A42 54 0 0 1 {cx} {y + 50} Z", "none", 0, "#fbbf24"))
+            r += _t(cx, y - 66, n, c, 12, weight="700") + _t(cx, y + 70, t, _WHT, 11)
+        return r
+    return _m12("BELL'S PALSY (TOM p783-784)", [("TRYING TO SMILE", f, []), ("WHERE IS THE LESION", les, [])],
+        [("Idiopathic, 7th nerve", _WHT), ("Women, middle age", _WHT), ("Spring and fall", _WHT), ("Sudden, one side", _RED)],
+        [("Forehead moves: lesion above the nucleus. Steroid or ACTH, nicotinic acid, decompression", _GRN)], cap=16, art=175)
+
+
+def _svg_m30_msd():
+    a = lambda x, y: _person(x, y, 1.15) + _path(f"M{x - 9} {y + 26} V{y + 66} M{x + 9} {y + 26} V{y + 66}", "#fbbf24", 4) + _t(x + 40, y + 48, "stork legs", _YEL, 11.5, "start")
+    b = lambda x, y: _tng(x, y, 0.9, over=_path(f"M{x - 34} {y - 4} Q{x - 20} {y + 6} {x - 32} {y + 18} M{x + 34} {y - 4} Q{x + 20} {y + 6} {x + 32} {y + 18} M{x - 14} {y + 10} q8 8 0 16 M{x + 14} {y + 6} q-8 8 0 16", "#881337", 3)) + _path(f"M{x - 62} {y} q-8 6 0 12 q-8 6 0 12 M{x + 62} {y} q8 6 0 12 q8 6 0 12", _YEL, 2)
+    c = lambda x, y: _person(x, y, 1.15) + _path(f"M{x - 38} {y - 40} q-8 5 0 10 q-8 5 0 10 M{x + 38} {y - 40} q8 5 0 10 q8 5 0 10", _YEL, 2) + _glow(x - 28, y - 4, 8, 22, "#ef4444", 0.7) + _glow(x + 28, y - 4, 8, 22, "#ef4444", 0.7)
+    return _m12("MOTOR SYSTEM DISEASE (TOM p785)", [("PROGRESSIVE MUSCULAR ATROPHY", a, ["Childhood; steppage gait"]), ("PROGRESSIVE BULBAR PALSY", b, [("Wasted, twitching tongue", _YEL), "Children and young adults"]), ("AMYOTROPHIC LATERAL SCLEROSIS", c, ["Weak, spastic limbs; twitching", "Men, 40 to 50 years"])],
+        [("Motor cells and pyramidal tract degenerate", _WHT), ("Usually fatal", _RED), ("Riluzole helps a little", _GRN)],
+        [("Motor only: the muscles waste, twitch and weaken", _WHT)], cap=52, art=155)
+
+
+def _svg_m30_ms():
+    b = lambda x, y: _bod30(x, y, [(4, -58, "visual problems, nystagmus", _YEL, 1), (-6, -50, "scanning speech", _YEL, -1), (32, 12, "intention tremor", _YEL, 1), (-10, 50, "unsteady gait", _WHT, -1)], _glow(x - 7, y - 52, 6, 7, "#ef4444", 0.9) + _glow(x + 7, y - 52, 6, 7, "#ef4444", 0.9))
+    n = lambda x, y: _path(f"M{x - 160} {y} H{x + 160}", "#fbbf24", 4) + "".join(_oval(x - 128 + 64 * i, y, 26, 15, "#bfdbfe", "#3b82f6") if i not in (1, 3) else _path(f"M{x - 150 + 64 * i} {y - 10} l10 8 l8 -12 l8 14 l10 -10 M{x - 150 + 64 * i} {y + 12} l12 -8 l8 10 l10 -8", "#ef4444", 2.4) for i in range(5)) + _t(x, y - 34, "myelin sheath with gaps (extra)", _WHT, 11.5) + _t(x, y + 42, "impulse slows and scatters (extra)", _RED, 11.5)
+    return _m12("MULTIPLE SCLEROSIS (TOM p785-786)", [("BODY", b, []), ("NERVE", n, [])],
+        [("20 to 40 years, slight female excess", _WHT), ("Charcot's triad: tremor, nystagmus, speech", _YEL), ("Autoimmune", _WHT)],
+        [("Trigeminal neuralgia on BOTH sides in a young patient: think of this disease", _RED)], cap=16, art=170)
+
+
+def _svg_m30_cp():
+    def arch(x, y):
+        r = ""
+        for k, w, n, c in ((-1, 44, "normal", _WHT), (1, 27, "tapered, high palate", _YEL)):
+            cx = x + 95 * k
+            r += _path(f"M{cx - w} {y + 50} Q{cx - w - 4} {y - 52} {cx} {y - 56} Q{cx + w + 4} {y - 52} {cx + w} {y + 50}", "#f1f5f9", 13) + _t(cx, y + 74, n, c, 11.5)
+        return r
+    limb = lambda x, y: _path(f"M{x - 80} {y - 58} V{y + 50} H{x - 60}", "#ef4444", 14) + _path(f"M{x + 60} {y - 58} q40 20 0 40 q-40 18 0 36 q34 14 4 32 h22", "#60a5fa", 12) + _t(x - 74, y + 74, "spastic: stiff", _RED, 11.5) + _t(x + 70, y + 74, "dyskinetic: writhing", "#93c5fd", 11.5)
+    return _m12("CEREBRAL PALSY (TOM p786)", [("MAXILLARY ARCH", arch, []), ("LIMB", limb, [])],
+        [("Nonprogressive brain damage", _WHT), ("Anoxia in labor, infection", _WHT), ("Drooling, enamel hypoplasia", _WHT)],
+        [("Start physiotherapy early. Benzhexol, atropine or scopolamine for drooling", _GRN)], cap=16, art=165)
+
+
+def _svg_m30_epilepsy():
+    def st(x, y):
+        r = ""
+        for i, (n, t, c) in enumerate((("AURA", "warning", "#fbbf24"), ("TONIC", "rigid", "#ef4444"), ("CLONIC", "jerks", "#c084fc"), ("POSTICTAL", "confusion, sleep", "#60a5fa"))):
+            xx = x - 196 + 100 * i
+            r += _box(xx, y - 30, 88, 32, n, c, 11) + _t(xx + 44, y + 20, t, _WHT, 11) + (_arr(xx + 89, y - 14, xx + 99, y - 14) if i < 3 else "")
+        return r + _path(f"M{x - 190} {y + 52} H{x - 96} V{y + 40} H{x} " + " ".join("l8 -12 l8 12" for _ in range(6)) + f" V{y + 52} H{x + 196}", "#86efac", 2)
+    rec = lambda x, y: _oval(x - 92, y + 6, 18, 16, _SKN, "#cbd5e1") + _path(f"M{x - 74} {y + 10} Q{x - 20} {y - 14} {x + 34} {y + 8}", "#60a5fa", 30) + _path(f"M{x + 34} {y + 10} L{x + 66} {y - 26} L{x + 104} {y + 20} M{x + 30} {y + 18} H{x + 124}", "#475569", 13) + _path(f"M{x - 54} {y + 12} L{x - 76} {y + 34} L{x - 104} {y + 26}", _SKN, 9) + _line(x - 140, y + 42, x + 140, y + 42, "#94a3b8") + _t(x, y + 62, "semiprone: saliva runs out", _GRN, 11.5)
+    return _m12("EPILEPSY: GRAND MAL (TOM p786-787)", [("FOUR PHASES", st, []), ("RECOVERY POSITION", rec, [])],
+        [("Nothing between the teeth", _RED), ("Help if over 5 minutes", _YEL), ("IV diazepam", _GRN), ("Phenytoin: large gingiva", _WHT)],
+        [("Petit mal: a child stares, then carries on; no aura", _WHT)], cap=16, art=150)
+
+
+def _svg_m30_park():
+    s = lambda x, y: _oval(x - 30, y - 52, 13, 15, "#334155", "#94a3b8") + _path(f"M{x - 20} {y - 38} Q{x + 18} {y - 28} {x + 12} {y + 16}", "#334155", 24) + _path(f"M{x + 12} {y + 14} L{x - 2} {y + 42} L{x + 2} {y + 70} H{x - 12} M{x + 14} {y + 14} L{x + 18} {y + 44} L{x + 26} {y + 70} H{x + 12}", "#334155", 11) + _path(f"M{x - 6} {y - 26} L{x - 22} {y + 6} L{x - 44} {y + 2}", "#94a3b8", 8) + _path(f"M{x - 58} {y - 10} q-7 6 0 12 q-7 6 0 12", _YEL, 2) + _lb30(x, y, [(24, -20, "stooped", _WHT, 1), (28, 66, "short shuffling steps", _WHT, 1), (-56, 4, "pill-rolling", _YEL, -1)], 66)
+    f = lambda x, y: _face(x, y, 1.1) + _path(f"M{x + 14} {y + 40} q4 12 0 24", "#7dd3fc", 4) + _lb30(x, y, [(0, -44, "no expression", _YEL, 1), (16, 54, "drooling", "#93c5fd", 1)], 64)
+    return _m12("PARKINSON'S DISEASE (TOM p787-788)", [("POSTURE AND GAIT", s, []), ("MASK-LIKE FACE", lambda x, y: f(x - 40, y), [])],
+        [("Rigidity", _RED), ("Tremor", _RED), ("Bradykinesia", _RED), ("Dopamine is lost", _WHT), ("Over 50 years", _WHT)],
+        [("Levodopa: pressure falls on standing, so raise the chair slowly", _YEL), ("Orofacial dyskinesia: over 60, lip-smacking, from phenothiazine or poor dentures", _WHT)], cap=16, art=170)
+
+
+def _svg_m30_weg():
+    g = lambda x, y: _gum(x, y, "#b91c1c", "#dc2626", n=5, tw=40) + "".join(_blob(x - 60 + 40 * i, y + 2, 13, "#7f1d1d", "#ef4444", 1.5) + _dots([(x - 64 + 40 * i, y - 2), (x - 56 + 40 * i, y + 5), (x - 60 + 40 * i, y + 9)], 1.6, "#fecaca") for i in range(4))
+    b = lambda x, y: _bod30(x, y, [(2, -56, "nose: stuffy, bloody", _YEL, 1), (-10, -22, "lung", _RED, -1), (12, 2, "kidney", _RED, 1)], _dots([(x, y - 55)], 5, "#fbbf24") + _oval(x - 9, y - 20, 7, 11, "#f87171", "none", 0) + _oval(x + 9, y - 20, 7, 11, "#f87171", "none", 0) + _oval(x - 9, y + 3, 5, 7, "#dc2626", "none", 0) + _oval(x + 9, y + 3, 5, 7, "#dc2626", "none", 0))
+    return _m12("WEGENER'S GRANULOMATOSIS (TOM p788-789)", [("STRAWBERRY GINGIVITIS", g, [("Red, granular, bleeding papillae", _YEL)]), ("THREE ORGANS", b, ["Vasculitis with giant cells"])],
+        [("4th to 5th decade", _WHT), ("Slight male excess", _WHT), ("Palate may perforate", _RED)],
+        [("Cotrimoxazole; cyclophosphamide with prednisolone", _GRN)], cap=36, art=165)
+
+
+def _svg_m30_sarc():
+    def chest(x, y):
+        r = ""
+        for i, (n, h, l, f) in enumerate((("0", 0, 0, "normal"), ("1", 1, 0, "nodes"), ("2", 1, 1, "nodes, lung"), ("3", 0, 1, "lung only"))):
+            cx, cy = x - 78 + 156 * (i % 2), y - 44 + 90 * (i // 2)
+            r += '<g transform="translate(%s %s) scale(0.6)">' % (cx, cy) + _lungs29(0, 0, (_dots([(-20, -4), (20, -4), (-22, 10), (22, 10)], 9, "#fbbf24") if h else "") + (_dots([(-40, 6), (-34, 24), (-44, 30), (36, 8), (42, 26), (32, 32)], 5, "#f87171") if l else "")) + '</g>' + _t(cx, cy + 42, f"stage {n}: {f}", _WHT, 11)
+        return r
+    f = lambda x, y: _jowl23(x, y, "#fbbf24", True, 1.05) + _glow(x - 19, y - 15, 10, 6, "#ef4444", 0.8) + _path(f"M{x + 4} {y + 36} Q{x + 18} {y + 40} {x + 24} {y + 50}", "#fecaca", 4) + _lb30(x, y, [(-26, -15, "uveitis", _RED, -1), (52, 22, "parotid swelling", _YEL, 1), (24, 50, "facial palsy", _RED, 1)], 74)
+    return _m12("SARCOIDOSIS (TOM p789-790)", [("CHEST STAGES", chest, []), ("HEERFORDT'S SYNDROME", f, [])],
+        [("Young, female, black patients", _WHT), ("Kveim-Siltzbach test", _YEL), ("Asteroid and Schaumann bodies", _WHT)],
+        [("Lofgren's: bilateral hilar nodes, erythema nodosum, arthralgia", _WHT)], cap=16, art=185)
+
+
+def _svg_m30_mlg():
+    f = lambda x, y: _face(x - 80, y, 1.05) + _pat(x - 80, y + 6, ((-13, -20), (12, -20), (16, 8), (8, 34), (-10, 34), (-17, 6)), "#450a0a", "#fca5a5", 2) + _pal20(x + 80, y - 4, over=_pat(x + 80, y - 2, ((-14, -16), (12, -18), (17, 6), (6, 24), (-12, 20)), "#0b1329", "#fca5a5", 3))
+    n = lambda x, y: _oval(x, y, 74, 62, "#ddd6fe", "#7c3aed", 2) + "".join(_oval(x + a, y + b, 14, 12, "#7c3aed", "none", 0) for a, b in ((-34, -24), (-14, -34), (6, -30))) + "".join(_dots([(x + a + i * 8, y + b + (i % 2) * 7) for i in range(3)], 5, "#facc15") for a, b in ((-34, 12), (10, 4), (-8, 32))) + _t(x + 84, y + 10, "staphylococci", _YEL, 11, "start") + _t(x + 84, y + 24, "still alive", _RED, 11, "start")
+    return _m12("MIDLINE LETHAL GRANULOMA AND CGD (TOM p790-791)", [("DESTRUCTION KEEPS TO THE MIDLINE", f, []), ("CHRONIC GRANULOMATOUS DISEASE", lambda x, y: n(x - 40, y), [("Leukocyte enzyme defect; cannot kill catalase-positive organisms", _WHT)])],
+        [("Lung and kidney are free", _GRN), ("T cell link", _WHT), ("Radiation 5000 rad", _WHT), ("CGD: X-linked, child", _YEL)],
+        [("Palatal hole: gumma, Wegener's, mucormycosis, midline lethal granuloma. Biopsy decides", _RED)], cap=36, art=160)
+
+
+def _svg_m30_sclero():
+    t = lambda x, y: f'<rect x="{x - 58}" y="{y - 30}" width="116" height="92" fill="#64748b"/>' + _path(f"M{x - 28} {y - 32} L{x - 18} {y + 46} Q{x} {y + 60} {x + 18} {y + 46} L{x + 28} {y - 32} Z", "#f8fafc", 3, "#0b1329") + _tooth(x, y - 26, 62, s=1.3) + _t(x, y + 80, "wide ligament, lamina dura intact", _YEL, 11)
+    j = lambda x, y: _jaw16(x, y, 1.25) + _teeth16(x, y - 8, (-88, -64, -40, -16, 8), 0.8) + _path(f"M{x + 96} {y + 2} Q{x + 58} {y + 14} {x + 44} {y + 60} L{x + 110} {y + 66} Z", "#fca5a5", 2, _PANEL) + _arr(x + 106, y + 58, x + 72, y + 34, _RED)
+    m = lambda x, y: _oval(x, y, 82, 60, _SKN, "#7c2d12") + "".join(_path(f"M{x + 26 * a:.0f} {y + 20 * b:.0f} L{x + 62 * a:.0f} {y + 46 * b:.0f}", "#7c2d12", 2) for a, b in ((1, 0), (0.86, 0.5), (0.5, 0.86), (0, 1), (-0.5, 0.86), (-0.86, 0.5), (-1, 0), (-0.86, -0.5), (-0.5, -0.86), (0, -1), (0.5, -0.86), (0.86, -0.5))) + _oval(x, y, 20, 10, "#4c0519", "#c08497", 5)
+    return _m12("SCLERODERMA (TOM p791-793)", [("LIGAMENT SPACE", t, []), ("BOTH ANGLES RESORBED", j, []), ("TOBACCO POUCH MOUTH", m, ["Mask-like face, mouse facies"])],
+        [("Raynaud's phenomenon first", _RED), ("30 to 50 years, female 3:1", _WHT), ("Short lingual frenum", _YEL), ("Anti-Scl-70", _WHT)],
+        [("D-penicillamine; tongue blades to stretch the mouth", _GRN)], cap=34, art=165)
+
+
+def _svg_m30_kawasaki():
+    b = lambda x, y: _bod30(x, y, [(6, -60, "3 red eyes", _RED, 1), (-4, -50, "4 strawberry tongue", _RED, -1), (8, -42, "5 neck node", _YEL, 1), (12, -4, "2 rash", _WHT, 1), (-31, 12, "1 swollen red hands", _WHT, -1)],
+        _dots([(x - 4, y - 60), (x + 5, y - 60)], 3, "#ef4444") + _oval(x, y - 50, 4, 3, "#ef4444", "none", 0) + _node27(x + 9, y - 42, 4, "#fbbf24") + _dots([(x - 8, y - 12), (x + 6, y - 14), (x - 2, y - 2), (x + 10, y + 2), (x - 10, y + 6)], 2.6, "#f87171") + _oval(x - 31, y + 14, 6, 6, "#ef4444", "none", 0) + _oval(x + 31, y + 14, 6, 6, "#ef4444", "none", 0))
+    h = lambda x, y: _heart30(x, y, 1.05, over=_path(f"M{x + 4} {y - 34} Q{x + 6} {y - 4} {x + 22} {y + 30}", "#fde68a", 4) + _oval(x + 8, y - 4, 11, 10, "#fbbf24", "#7f1d1d", 2)) + _lb30(x, y, [(18, -4, "coronary aneurysm", _YEL, 1)], 64)
+    return _m12("KAWASAKI DISEASE (TOM p793)", [("FOUR OF FIVE CRITERIA", b, []), ("THE DANGER", lambda x, y: h(x - 50, y), [])],
+        [("3 months to 12 years", _WHT), ("Fever over 38.5 C for 5 days", _RED), ("Cracked cherry red lips", _YEL), ("Skin peels at 2 to 3 weeks", _WHT)],
+        [("Intravenous gammaglobulin is the most effective treatment", _GRN)], cap=16, art=170)
+
+
+def _svg_m30_pityriasis():
+    bk = lambda x, y: _path(f"M{x - 56} {y - 74} Q{x} {y - 86} {x + 56} {y - 74} L{x + 46} {y + 74} H{x - 46} Z", "#7c2d12", 1.5, _SKN) + _line(x, y - 74, x, y + 70, "#7c2d12") + "".join(f'<ellipse cx="{x + k * (16 + 12 * (i % 2))}" cy="{y - 46 + 20 * i}" rx="9" ry="4.5" fill="#ef4444" stroke="#f1f5f9" transform="rotate({k * 32} {x + k * (16 + 12 * (i % 2))} {y - 46 + 20 * i})"/>' for k in (-1, 1) for i in range(6)) + _oval(x + 30, y - 58, 17, 13, "#dc2626", "#f1f5f9", 2) + _lb30(x, y, [(46, -58, "herald spot, 3 to 4 cm", _YEL, 1), (36, 20, "along cleavage lines", _WHT, 1)], 66)
+    cone = lambda x, y: _path(f"M{x - 110} {y + 6} Q{x} {y - 10} {x + 110} {y + 6} V{y + 44} H{x - 110} Z", "#be185d", 1.2, _GUM) + "".join(_path(f"M{x + a - 13} {y + 8} L{x + a - 3} {y - 38} Q{x + a} {y - 44} {x + a + 3} {y - 38} L{x + a + 13} {y + 8} Z", "#94a3b8", 1.4, "#f8fafc") for a in (-80, -34, 40, 82)) + _t(x + 4, y - 18, "?", _RED, 18, weight="700") + _t(x, y + 64, "peg or cone crowns, missing teeth", _YEL, 11.5)
+    return _m12("PITYRIASIS ROSEA AND INCONTINENTIA PIGMENTI (TOM p793-794)", [("PITYRIASIS ROSEA", lambda x, y: bk(x - 60, y), []), ("INCONTINENTIA PIGMENTI", cone, [])],
+        [("Rash 7 to 10 days after the herald", _WHT), ("Self-limiting", _GRN), ("Females only, from birth", _YEL), ("Blister, wart, swirl, scar", _WHT)],
+        [("Incontinence: melanin drops from the epithelium into the upper dermis", _WHT)], cap=16, art=175)
+
+
+def _svg_m30_acanthosis():
+    n = lambda x, y: _prof(x, y, 1.15) + "".join(_path(f"M{x - 4} {y + 56 + 7 * i} Q{x + 18} {y + 60 + 7 * i} {x + 42} {y + 52 + 7 * i}", "#451a03", 5) for i in range(3)) + _lb30(x, y, [(42, 58, "velvety dark folds", _YEL, 1)], 66)
+    t = lambda x, y: _tng(x - 70, y, 0.95, over="".join(_path(f"M{x - 70 + a} {y + b} l3 -13", "#fef3c7", 3) for a, b in ((-28, 0), (-16, 6), (-4, 0), (8, 6), (20, 0), (-24, 18), (-10, 22), (4, 18), (18, 22), (-12, 36), (4, 38)))) + _lip20(x + 86, y, 0.75, "".join(_blob(x + 86 + k * 46, y + b, 8, "#7f1d1d", "#fb7185", 1.2) for k in (-1, 1) for b in (-6, 8))) + _t(x - 70, y + 76, "shaggy tongue", _WHT, 11.5) + _t(x + 86, y + 66, "papillomas at the angles", _WHT, 11.5)
+    return _m12("ACANTHOSIS NIGRICANS (TOM p795)", [("NECK", lambda x, y: n(x - 40, y - 8), []), ("MOUTH", t, [])],
+        [("Benign: dominant", _GRN), ("Pseudo: commonest, endocrine", _WHT), ("Malignant: cancer of the stomach", _RED)],
+        [("Oral lesions are commonest in the malignant form", _RED)], cap=16, art=175)
+
+
+def _svg_m30_ehlers():
+    g = lambda x, y: _prof(x, y, 1.1) + _path(f"M{x - 50} {y + 28} Q{x - 82} {y + 30} {x - 66} {y + 8}", "#fb7185", 9) + _t(x - 78, y - 14, "touches", _YEL, 11.5, "end") + _t(x - 78, y, "the nose", _YEL, 11.5, "end")
+    s = lambda x, y: _path(f"M{x - 110} {y + 6} H{x - 30} L{x} {y - 58} L{x + 30} {y + 6} H{x + 110} V{y + 46} H{x - 110} Z", "#7c2d12", 1.6, _SKN) + _arr(x, y - 56, x, y - 78, _YEL) + _t(x + 22, y - 54, "skin stretches", _YEL, 11.5, "start") + _path(f"M{x - 92} {y + 28} q12 -9 24 0 t24 0 t24 0 t24 0 t24 0", "#f8fafc", 8) + _t(x, y + 66, "wide scar like cigarette paper", _WHT, 11.5)
+    return _m12("EHLERS-DANLOS SYNDROME (TOM p795)", [("GORLIN SIGN", lambda x, y: g(x + 30, y), []), ("SKIN", s, [])],
+        [("Defective collagen", _WHT), ("Jaw dislocates", _RED), ("Pulp stones", _WHT), ("Clotting time normal", _GRN)],
+        [("Large arteries and intestine may rupture. Wounds heal poorly", _RED)], cap=16, art=170)
+
+
+def _svg_m30_tuberous():
+    f = lambda x, y: _face(x, y, 1.15) + _dots([(x - 14, y + 2), (x - 20, y + 10), (x - 12, y + 14), (x - 24, y + 18), (x + 14, y + 2), (x + 20, y + 10), (x + 12, y + 14), (x + 24, y + 18), (x - 18, y + 24), (x + 18, y + 24)], 3.6, "#f87171") + _t(x, y + 86, "angiofibroma: nasolabial fold", _RED, 11)
+    t = lambda x, y: _gum(x, y, n=4, tw=42) + _dots([(x - 66, y - 26), (x - 58, y - 14), (x - 24, y - 30), (x - 18, y - 16), (x + 18, y - 24), (x + 26, y - 34), (x + 62, y - 20)], 3, "#475569") + "".join(_oval(x + a, y + 12, 8, 7, "#fb7185", "#9f1239") for a in (-42, 0, 42)) + _t(x, y + 72, "pits; fibrous papules", _YEL, 11)
+    o = lambda x, y: _oval(x - 58, y - 4, 48, 40, "#94a3b8", "#e2e8f0") + "".join(_blob(x - 58 + a, y - 4 + b, 9, "#78350f", "#fde68a", 1.2) for a, b in ((-24, -10), (8, -20), (22, 8), (-8, 16))) + _heart30(x + 66, y + 2, 0.75, over=_blob(x + 66, y + 8, 10, "#7f1d1d", "#fde68a", 1.2)) + _t(x - 58, y + 58, "tubers, fits", _WHT, 11) + _t(x + 66, y + 58, "rhabdomyoma", _WHT, 11)
+    return _m12("TUBEROUS SCLEROSIS (TOM p795-796)", [("FACE", f, []), ("TEETH AND GINGIVA", t, []), ("BRAIN AND HEART", o, [])],
+        [("Autosomal dominant", _WHT), ("Shagreen patch: shark skin", _WHT), ("Ash-leaf spot", _WHT), ("Mental retardation", _WHT)],
+        [("Phenytoin for the seizures adds its own gingival enlargement: keep the mouth clean", _YEL)], cap=16, art=185)
+
+
+def _svg_m30_spots():
+    def f(x, y):
+        r = _oval(x, y, 78, 84, "#c9a58c", "#7c2d12", 1.5) + "".join(_oval(x + k * 30, y - 18, 12, 6, "#f8fafc", "#1e293b") + _oval(x + k * 30, y - 18, 4, 4, "#1e293b", "none", 0) + _glow(x + k * 44, y + 14, 22, 14, "#78350f", 0.7) for k in (-1, 1)) + _path(f"M{x - 3} {y - 14} L{x - 11} {y + 18} H{x + 9}", "#7c2d12", 2) + _path(f"M{x - 24} {y + 48} Q{x} {y + 40} {x + 24} {y + 48} Q{x} {y + 60} {x - 24} {y + 48} Z", "#7c2d12", 1.2, "#c08497")
+        r += _blob(x - 44, y - 46, 11, "#1c1917", "#57280a", 2) + _oval(x + 34, y - 52, 9, 8, "#fde68a", "#ca8a04") + _oval(x + 34, y - 52, 2.6, 2.6, "#92400e", "none", 0) + _dots([(x - 66, y + 30), (x - 58, y + 42), (x - 50, y + 50)], 3.4, "#78350f")
+        return r + _lb30(x, y, [(-54, -46, "seborrheic keratosis: stuck on", _YEL, -1), (44, -52, "sebaceous hyperplasia: dimple, sebum", _YEL, 1), (62, 14, "melasma: both sides", _WHT, 1), (-66, 36, "actinic lentigo: under 5 mm", _WHT, -1)], 100, 11.5)
+    return _m12("FOUR SPOTS ON ONE FACE (TOM p796-797)", [("LOOK, THEN PRESS", f, [])],
+        [("Keratosis: liquid nitrogen", _GRN), ("Hyperplasia: excisional biopsy", _GRN), ("Lentigo: retinoic acid, laser", _GRN), ("Melasma: hydroquinone", _GRN)],
+        [("Leser-Trelat sign: a sudden crop of keratoses with itching means internal malignancy", _RED)], cap=10, art=185)
+
+
+def _svg_m30_xeroderma():
+    x1 = lambda x, y: _face(x - 20, y + 4, 1.1) + _dots([(x - 20 + a, y + 4 + b) for a, b in ((-36, -4), (-28, 6), (-32, 18), (-20, 12), (20, 8), (30, 0), (34, 14), (24, 22), (-10, -42), (6, -46), (18, -38), (-26, -36))], 2.8, "#451a03") + _oval(x - 10, y + 44, 9, 6, "#450a0a", "#fca5a5", 2) + _oval(x + 82, y - 56, 16, 16, "#facc15", "none", 0) + "".join(_line(x + 82 + 20 * a, y - 56 + 20 * b, x + 82 + 30 * a, y - 56 + 30 * b, _YEL) for a, b in ((1, 0), (-1, 0), (0, 1), (0, -1), (0.7, 0.7), (-0.7, 0.7), (0.7, -0.7), (-0.7, -0.7))) + _lb30(x - 20, y, [(18, 44, "carcinoma of lower lip", _RED, 1)], 62)
+    def c(x, y):
+        r = _jaw16(x - 96, y + 4, 1.0) + "".join(_path(f"M{x - 96 + a - 7} {y} L{x - 96 + a} {y - 24} L{x - 96 + a + 7} {y} Z", "#64748b", 1, "#f8fafc") for a in (-68, -28, 18))
+        r += f'<rect x="{x + 34}" y="{y - 50}" width="36" height="100" rx="17" fill="{_SKN}" stroke="#7c2d12"/>' + _path(f"M{x + 40} {y - 14} Q{x + 38} {y - 50} {x + 52} {y - 50} Q{x + 68} {y - 48} {x + 64} {y - 14} L{x + 56} {y - 20} L{x + 48} {y - 12} Z", "#78350f", 1.5, "#d6d3d1")
+        r += _face(x + 136, y, 0.8, _SKN)
+        return r + "".join(_t(x + a, y + 72, n, _WHT, 11.5) for a, n in ((-96, "conical teeth"), (52, "thick nail"), (136, "no hair")))
+    return _m12("XERODERMA PIGMENTOSUM AND CLOUSTON SYNDROME (TOM p797-798)", [("XERODERMA PIGMENTOSUM", x1, []), ("CLOUSTON SYNDROME", c, [])],
+        [("Recessive: DNA repair fails", _RED), ("Avoid the sun", _GRN), ("Dominant: GJB6, connexin 30", _YEL), ("Taurodontism", _WHT)],
+        [("Clouston triad: nail dystrophy, alopecia, palmoplantar hyperkeratosis", _YEL)], cap=16, art=170)
+
+
+def _svg_m30_dystrophy():
+    b = lambda x, y: _bod30(x, y, [(24, -34, "weak shoulder", _WHT, 1), (-12, 50, "big weak calf", _YEL, -1), (6, -18, "heart enlarges", _RED, 1)], _oval(x - 11, y + 50, 10, 16, "#fbbf24", "none", 0) + _oval(x + 11, y + 50, 10, 16, "#fbbf24", "none", 0) + _oval(x + 5, y - 18, 7, 7, "#ef4444", "none", 0))
+    l = lambda x, y: _prof(x, y, 1.15) + _path(f"M{x - 52} {y + 18} Q{x - 78} {y + 14} {x - 74} {y + 24} L{x - 52} {y + 27} M{x - 50} {y + 32} Q{x - 78} {y + 34} {x - 70} {y + 44} L{x - 48} {y + 42}", "#881337", 1.5, "#fb7185") + _lb30(x, y, [(-74, 28, "tapir lips", _YEL, -1)], 82)
+    o = lambda x, y: "".join(_tooth(x - 66 + 33 * i, y - 26 - (16 - 8 * abs(i - 2)), 40, True) + _tooth(x - 66 + 33 * i, y + 26 + (16 - 8 * abs(i - 2)), 40) for i in range(5)) + _t(x, y + 6, "open bite", _RED, 12, weight="700")
+    return _m12("MUSCULAR DYSTROPHY (TOM p798-799)", [("BOY, BEFORE 6 YEARS", lambda x, y: b(x, y - 6), []), ("LIPS", lambda x, y: l(x + 24, y - 4), []), ("TEETH", o, ["Diastema and open bite"])],
+        [("Falls; waddling gait", _WHT), ("Creatinine phosphokinase up", _YEL), ("Jaw locks and clicks", _WHT)],
+        [("Death often from sudden cardiac failure. No cure; physical therapy", _RED)], cap=30, art=165)
+
+
+def _svg_m30_myotonia():
+    f = lambda x, y: _path(f"M{x - 46} {y - 26} Q{x - 40} {y - 70} {x} {y - 70} Q{x + 40} {y - 70} {x + 46} {y - 26} Q{x + 34} {y + 10} {x + 18} {y + 38} Q{x} {y + 50} {x - 18} {y + 38} Q{x - 34} {y + 10} {x - 46} {y - 26} Z", "#cbd5e1", 1.6, "#5b6b86") + _path(f"M{x - 9} {y + 40} V{y + 78} M{x + 9} {y + 40} V{y + 78}", "#cbd5e1", 2) + "".join(_oval(x + k * 19, y - 24, 9, 5, "#f8fafc", "#1e293b") for k in (-1, 1)) + _eyes30(x, y - 10) + _path(f"M{x - 10} {y + 22} H{x + 10}", "#fecaca", 3) + _lb30(x, y, [(26, -26, "ptosis", _YEL, 1), (32, 8, "thin jaw muscles", _WHT, 1), (12, 60, "swan neck", _WHT, 1)], 60)
+    def h(x, y):
+        r = f'<rect x="{x - 128}" y="{y - 20}" width="64" height="46" rx="18" fill="{_SKN}" stroke="#7c2d12"/>' + "".join(_line(x - 116 + 14 * i, y - 18, x - 116 + 14 * i, y + 4, "#7c2d12") for i in range(1, 4)) + _arr(x - 52, y, x + 30, y) + _t(x - 12, y - 12, "slowly", _RED, 13, weight="700")
+        return r + _hand28(x + 92, y + 6) + _t(x - 96, y + 48, "grip", _WHT, 11.5) + _t(x + 92, y + 72, "open", _WHT, 11.5)
+    return _m12("MYOTONIA AND PARAMYOTONIA (TOM p799-800)", [("MYOPATHIC FACE", lambda x, y: f(x - 40, y), []), ("SLOW TO LET GO", h, [])],
+        [("Thomsen: no weakness", _WHT), ("Becker: hypertrophy", _WHT), ("Jaw dislocates; cataract", _RED), ("Percussion contraction", _YEL)],
+        [("Paramyotonia: COLD brings cramp and a mask face; gone within an hour; excellent prognosis", "#93c5fd")], cap=16, art=175)
+
+
+def _svg_m30_hfs():
+    def a(x, y):
+        r = _oval(x, y, 56, 74, "#5b6b86", "#cbd5e1") + _oval(x - 22, y - 14, 11, 6, "#f8fafc", "#1e293b") + _oval(x - 22, y - 14, 4, 4, "#1e293b", "none", 0) + _path(f"M{x + 12} {y - 14} H{x + 34} M{x + 14} {y - 22} l18 4 M{x + 14} {y - 6} l18 -4", "#1e293b", 2.6) + _path(f"M{x - 24} {y + 34} Q{x} {y + 36} {x + 28} {y + 20}", "#fecaca", 5)
+        return r + _path(f"M{x + 64} {y - 34} q8 6 0 12 q8 6 0 12 M{x + 64} {y + 10} q8 6 0 12 q8 6 0 12", _YEL, 2.4)
+    def b(x, y):
+        r = _oval(x, y, 56, 74, "#5b6b86", "#cbd5e1") + "".join(_path(f"M{x + k * 23 - 11} {y - 14} H{x + k * 23 + 11} M{x + k * 23 - 10} {y - 23} l20 {4} M{x + k * 23 - 10} {y - 4} l20 -4", "#1e293b", 2.6) for k in (-1, 1)) + _oval(x, y + 32, 11, 9, "#4c0519", "#fecaca", 5)
+        return r + "".join(_path(f"M{x + k * 16} {y + 32} L{x + k * 28} {y + 26} M{x + k * 16} {y + 38} L{x + k * 28} {y + 44}", "#1e293b", 1.8) for k in (-1, 1))
+    return _m12("HEMIFACIAL SPASM AND MEIGE'S SYNDROME (TOM p799-804)", [("HEMIFACIAL SPASM: ONE SIDE", a, [("Seconds long, painless", _YEL), "Nerve pressed near the stylomastoid foramen"]), ("MEIGE'S: BOTH EYES AND MOUTH", b, [("Eyes shut, lips pursed, jaw spasm", _YEL), "Middle aged or elderly, female 2:1"])],
+        [("Decompression of the nerve", _GRN), ("Baclofen, clonazepam, trihexyphenidyl", _GRN), ("Botulinum toxin", _GRN)],
+        [("Meige's = blepharospasm + oromandibular dystonia; also Brueghel's syndrome", _WHT)], cap=52, art=165)
+
+
+def _svg_m30_mg():
+    def j(x, y):
+        r = ""
+        for k, n, c in ((-1, "normal", _GRN), (1, "myasthenia", _RED)):
+            cx = x + 95 * k
+            r += _path(f"M{cx - 10} {y - 74} V{y - 50} Q{cx - 44} {y - 44} {cx - 44} {y - 18} H{cx + 44} Q{cx + 44} {y - 44} {cx + 10} {y - 50} V{y - 74} Z", "#fde68a", 1.5, "#a16207") + _dots([(cx - 28, y - 30), (cx - 10, y - 32), (cx + 10, y - 32), (cx + 28, y - 30), (cx - 20, y - 6), (cx + 4, y - 4), (cx + 24, y - 8)], 4, "#7dd3fc")
+            r += f'<rect x="{cx - 72}" y="{y + 30}" width="144" height="28" rx="6" fill="#991b1b"/>' + "".join(_path(f"M{cx - 44 + 29 * i - 7} {y + 12} V{y + 24} H{cx - 44 + 29 * i + 7} V{y + 12}", "#86efac", 3) + (_path(f"M{cx - 44 + 29 * i} {y + 20} V{y + 12} l-6 -7 M{cx - 44 + 29 * i} {y + 12} l6 -7", "#f87171", 3) if k > 0 else "") for i in range(4)) + _t(cx, y + 78, n, c, 12, weight="700")
+        return r
+    f = lambda x, y: _face(x, y, 1.1) + _eyes30(x, y, s=1.1) + _oval(x, y + 40, 15, 12, "#4c0519", "#c08497", 3) + _lb30(x, y, [(28, -18, "ptosis, double vision", _YEL, 1), (14, 40, "jaw drops", _RED, 1)], 62)
+    return _m12("MYASTHENIA GRAVIS (TOM p800-801)", [("ANTIBODY COATS THE RECEPTOR", j, []), ("SORROWFUL FACE", lambda x, y: f(x - 50, y), [])],
+        [("Middle-aged women", _WHT), ("Thymus hyperplasia or tumor", _WHT), ("Tongue may block the airway", _RED)],
+        [("Pyridostigmine, neostigmine; corticosteroid; thymectomy; plasmapheresis", _GRN)], cap=16, art=175)
+
+
+def _svg_m30_dm():
+    f = lambda x, y: _face(x, y, 1.1) + "".join(_glow(x + k * 20, y - 20, 14, 9, "#a855f7", 0.85) for k in (-1, 1)) + _t(x, y + 86, "lilac eyelids: heliotrope", "#d8b4fe", 11)
+    b = lambda x, y: _bod30(x, y, [(24, -28, "shoulder", _RED, 1), (-10, 20, "thigh", _RED, -1)], "".join(_glow(x + a, y + c, 9, 13, "#ef4444", 0.85) for a, c in ((-26, -28), (26, -28), (-10, 20), (10, 20))) + _dots([(x - 30, y + 2), (x + 30, y + 4), (x - 12, y + 50)], 3.5, "#f8fafc"))
+    t = lambda x, y: _path(f"M{x - 34} {y + 28} Q{x - 52} {y} {x - 41} {y - 34} Q{x - 31} {y - 50} {x - 18} {y - 43} L{x} {y - 30} L{x + 18} {y - 43} Q{x + 31} {y - 50} {x + 41} {y - 34} Q{x + 52} {y} {x + 34} {y + 28} Z", "#64748b", 1.2, _ENA) + _path(f"M{x - 26} {y + 62} L{x - 33} {y + 28} Q{x - 38} {y + 2} {x - 28} {y - 20} L{x} {y - 15} L{x + 28} {y - 20} Q{x + 38} {y + 2} {x + 33} {y + 28} L{x + 26} {y + 62} Z", "#a16207", 1, _DEN) + "".join(_oval(x + a, y + c, p, q, "#f8fafc", "#78716c", 1) for a, c, p, q in ((-8, 8, 8, 7), (8, 10, 8, 8), (0, 24, 7, 8), (0, 42, 5, 7))) + _t(x, y + 82, "calcified, closed pulp", _YEL, 11)
+    return _m12("DERMATOMYOSITIS (TOM p801)", [("SKIN", f, []), ("MUSCLE", b, ["White dots: calcinosis"]), ("TOOTH", t, [])],
+        [("Mostly 5th decade", _WHT), ("Diffuse stomatitis", _RED), ("Tongue swollen, then hard", _WHT), ("Creatinuria, aldolase", _YEL)],
+        [("Proximal limb muscles first; respiratory muscle failure can kill. Corticosteroid", _RED)], cap=26, art=180)
+
+
+def _svg_m30_moebius():
+    f = lambda x, y: _face(x, y, 1.1) + _oval(x, y + 38, 17, 11, "#4c0519", "#c08497", 3) + _path(f"M{x - 4} {y + 42} Q{x + 6} {y + 36} {x + 16} {y + 50} Q{x + 6} {y + 58} {x - 4} {y + 42} Z", "#881337", 1, "#fb7185") + _lb30(x, y, [(26, -42, "no wrinkles", _WHT, 1), (28, -15, "eye cannot turn out", _YEL, 1), (18, 48, "tongue deviates", _YEL, 1)], 62)
+    o = lambda x, y: "".join(_tooth(x - 80 + 32 * i, y - 6 - 7 * max(0, 3 - i), 38, True) + _tooth(x - 80 + 32 * i, y + 8 + 7 * max(0, 3 - i), 38) for i in range(6)) + _t(x - 74, y + 84, "open in front", _RED, 11.5) + _t(x + 66, y + 84, "molars touch", _WHT, 11.5)
+    return _m12("MOEBIUS SYNDROME (TOM p801-803)", [("EXPRESSIONLESS FACE", lambda x, y: f(x - 50, y), []), ("ANTERIOR OPEN BITE", o, [])],
+        [("6th and 7th nerves", _YEL), ("Present at birth, not progressive", _WHT), ("Baby cannot suck", _RED), ("Club foot, webbed fingers", _WHT)],
+        [("Poland anomaly: absent or small pectoralis major with small limbs", _WHT)], cap=16, art=170)
+
+
+def _svg_m30_pid():
+    def tree(x, y):
+        r = _box(x - 90, y - 88, 180, 30, "Inborn immune defect", "#94a3b8", 12)
+        for k, n, g, m, d, c in ((-270, "B CELL", "Bacteria", "Bacterial infection, maxillary sinusitis", "Sex-linked agammaglobulinemia", "#60a5fa"), (0, "BOTH", "Bacteria, virus, fungus", "Candidiasis; death in the first year", "Severe combined; ataxia telangiectasia", "#c084fc"), (270, "T CELL", "Virus, fungus", "Candidiasis, herpes simplex", "DiGeorge's, Nezelof's", "#f87171")):
+            r += _arr(x + k * 0.25, y - 56, x + k * 0.9, y - 38, "#94a3b8", 2) + _box(x + k - 125, y - 36, 250, 28, n, c, 12) + _t(x + k, y + 14, g, _YEL, 12, weight="700") + _t(x + k, y + 36, m, _WHT, 11) + _t(x + k, y + 58, d, c, 11)
+        return r
+    return _m12("PRIMARY IMMUNE DEFICIENCY (TOM p804-805)", [("NAME THE GERM, NAME THE CELL", tree, [])],
+        [("6 months: agammaglobulinemia", _WHT), ("First weeks: severe combined", _RED), ("Adult: one or two Ig classes", _WHT)],
+        [("DiGeorge's: thymus and parathyroid fail, so calcium falls and tetany follows", _YEL), ("Extra gammaglobulin the day before surgery. IgA deficiency: IgA-depleted blood only", _GRN)], cap=10, art=185)
+
+
+def _svg_m30_allergy():
+    def m(x, y):
+        r = _oval(x - 110, y, 46, 42, "#c4b5fd", "#6d28d9", 2) + _oval(x - 110, y, 17, 15, "#6d28d9", "none", 0) + _dots([(x - 140, y - 12), (x - 134, y + 14), (x - 116, y - 28), (x - 96, y + 28), (x - 82, y - 14), (x - 80, y + 10)], 4.5, "#f472b6") + _path(f"M{x - 146} {y - 32} l-10 -10 M{x - 156} {y - 42} l-9 0 M{x - 156} {y - 42} l0 -9 M{x - 64} {y - 14} l12 -6 M{x - 52} {y - 20} l3 -10 M{x - 52} {y - 20} l10 2", "#fbbf24", 3)
+        for i, (n, t, c) in enumerate((("vessel leaks", "edema, low pressure", "#f87171"), ("bronchus tightens", "wheeze", "#60a5fa"), ("skin", "itching, wheals", "#fbbf24"))):
+            yy = y - 48 + 48 * i
+            r += _arr(x - 40, y + (i - 1) * 10, x + 10, yy, c) + _t(x + 18, yy, n, c, 12, "start", "700") + _t(x + 18, yy + 15, t, _WHT, 11, "start")
+        return r + _t(x - 110, y + 62, "IgE on a mast cell", _WHT, 11.5) + _t(x - 110, y - 62, "releases histamine, SRS-A", _RED, 11.5)
+    l = lambda x, y: _step28(x, y - 12, [("Supine; open the airway", "#94a3b8"), ("100 percent oxygen", "#60a5fa"), ("Epinephrine 1:1000 IM", "#ef4444"), ("Aminophylline 250 mg IV in 10 minutes", "#fbbf24"), ("Hydrocortisone 100 mg IV; antihistamine", "#34d399")], 300, 34)
+    return _m12("DRUG ALLERGY AND ANAPHYLAXIS (TOM p805-806)", [("WHAT HAPPENS", m, []), ("WHAT TO DO", l, [])],
+        [("Seconds, or 30 to 40 minutes", _RED), ("Skin shows first", _YEL), ("Injected drugs, penicillin", _WHT), ("Death: airway or shock", _RED)],
+        [("Superficial vessel: urticaria. Deep vessel: angioneurotic edema", _WHT)], cap=12, art=175)
+
+
+def _svg_m30_syncope():
+    ch = lambda x, y: '<g transform="rotate(14 %s %s)">' % (x, y) + f'<rect x="{x - 110}" y="{y + 8}" width="220" height="18" rx="8" fill="#475569" stroke="#94a3b8"/>' + _oval(x + 92, y - 8, 15, 14, _SKN, "#cbd5e1") + f'<rect x="{x - 6}" y="{y - 20}" width="82" height="26" rx="12" fill="#60a5fa"/><rect x="{x - 108}" y="{y - 14}" width="106" height="17" rx="8" fill="#334155" stroke="#94a3b8"/>' + '</g>' + _path(f"M{x} {y + 26} V{y + 60} M{x - 34} {y + 62} H{x + 34}", "#94a3b8", 8)
+    ch2 = lambda x, y: '<g transform="translate(%s 0) scale(-1 1)">' % (2 * x) + ch(x, y) + '</g>' + _t(x + 84, y - 56, "legs up", _GRN, 11.5) + _t(x - 108, y + 66, "head low", _GRN, 11.5)
+    def p(x, y):
+        r = _line(x - 170, y + 30, x + 170, y + 30, "#475569") + _path(f"M{x - 170} {y} Q{x - 130} {y - 2} {x - 110} {y - 42} Q{x - 80} {y - 62} {x - 50} {y - 20} Q{x - 20} {y + 26} {x + 40} {y + 22} Q{x + 80} {y + 14} {x + 104} {y} H{x + 170}", "#f87171", 3.5)
+        return r + _t(x - 88, y - 64, "fast", _RED, 12, weight="700") + _t(x + 14, y + 8, "slow", "#93c5fd", 12, weight="700") + _t(x + 134, y - 12, "recovers", _GRN, 11.5) + "".join(_t(x + a, y + 48, n, _WHT, 11) for a, n in ((-100, "early"), (-30, "late"), (34, "faint"), (134, "after")))
+    return _m12("SYNCOPE AND SHOCK (TOM p806-807)", [("POSITION", ch2, []), ("HEART RATE", p, [])],
+        [("Cerebral anoxia", _WHT), ("Yawning, sweat, pallor", _YEL), ("Ammonia ampule", _GRN), ("Oxygen", _GRN)],
+        [("Shock does not clear on lying flat: ashen, clammy, thready pulse. Stop bleeding, Ringer's lactate, steroid", _RED)], cap=12, art=165)
+
+
+REGISTRY.update({
+    "om_m30_basic_life_support": _svg_m30_bls, "om_m30_cardiac_examination": _svg_m30_exam, "om_m30_cardiac_prophylaxis": _svg_m30_prophylaxis, "om_m30_angina_pectoris": _svg_m30_angina, "om_m30_myocardial_infarction": _svg_m30_mi,
+    "om_m30_rheumatic_fever": _svg_m30_rf, "om_m30_hypertension": _svg_m30_htn, "om_m30_infective_endocarditis": _svg_m30_ie, "om_m30_cardiac_failure": _svg_m30_ccf, "om_m30_congenital_heart": _svg_m30_chd,
+    "om_m30_bronchial_asthma": _svg_m30_asthma, "om_m30_copd_foreign_bodies": _svg_m30_copd, "om_m30_renal_failure": _svg_m30_renal, "om_m30_renal_osteodystrophy": _svg_m30_rod, "om_m30_kidney_transplantation": _svg_m30_tx,
+    "om_m30_hepatitis": _svg_m30_hep, "om_m30_inflammatory_bowel_disease": _svg_m30_ibd, "om_m30_gerd_esophagus": _svg_m30_gerd, "om_m30_jaundice": _svg_m30_jaundice, "om_m30_peptic_ulcer": _svg_m30_ulcer,
+    "om_m30_freys_syndrome": _svg_m30_frey, "om_m30_bells_palsy": _svg_m30_bell, "om_m30_motor_system_disease": _svg_m30_msd, "om_m30_multiple_sclerosis": _svg_m30_ms, "om_m30_cerebral_palsy": _svg_m30_cp,
+    "om_m30_epilepsy": _svg_m30_epilepsy, "om_m30_parkinsons_dyskinesia": _svg_m30_park, "om_m30_wegeners_granulomatosis": _svg_m30_weg, "om_m30_sarcoidosis": _svg_m30_sarc, "om_m30_midline_granuloma_cgd": _svg_m30_mlg,
+    "om_m30_scleroderma": _svg_m30_sclero, "om_m30_kawasaki": _svg_m30_kawasaki, "om_m30_pityriasis_incontinentia": _svg_m30_pityriasis, "om_m30_acanthosis_nigricans": _svg_m30_acanthosis, "om_m30_ehlers_danlos": _svg_m30_ehlers,
+    "om_m30_tuberous_sclerosis": _svg_m30_tuberous, "om_m30_skin_spots_growths": _svg_m30_spots, "om_m30_xeroderma_clouston": _svg_m30_xeroderma, "om_m30_muscular_dystrophy": _svg_m30_dystrophy, "om_m30_myotonias": _svg_m30_myotonia,
+    "om_m30_hemifacial_spasm_meige": _svg_m30_hfs, "om_m30_myasthenia_gravis": _svg_m30_mg, "om_m30_dermatomyositis": _svg_m30_dm, "om_m30_moebius_syndrome": _svg_m30_moebius, "om_m30_primary_immunodeficiency": _svg_m30_pid,
+    "om_m30_drug_allergy": _svg_m30_allergy, "om_m30_syncope_shock": _svg_m30_syncope,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m30_basic_life_support": {"title": "Kinked Garden Hose", "analogy": "Before you turn up the tap, straighten the hose. Tilting the head straightens the airway."},
+    "om_m30_cardiac_examination": {"title": "Doors of a House", "analogy": "The heart sounds are doors shutting. A murmur is wind whistling through a door that does not fit."},
+    "om_m30_cardiac_prophylaxis": {"title": "Guard Before the Gate Opens", "analogy": "The guard must be standing there before the gate opens, not after the thief has gone in."},
+    "om_m30_angina_pectoris": {"title": "Runner Short of Breath", "analogy": "The heart muscle is a runner who must stop for air. After a few minutes of rest it can go on."},
+    "om_m30_myocardial_infarction": {"title": "Field Without Water", "analogy": "The canal is blocked. The far end of the field dies first and no rain brings it back."},
+    "om_m30_rheumatic_fever": {"title": "Wrong Suspect", "analogy": "The police chase the streptococcus but arrest the joints and the heart, which look a little like it."},
+    "om_m30_hypertension": {"title": "Pump Set Too High", "analogy": "No tap complains at first. Then one night a pipe bursts in the kitchen, the brain or the kidney."},
+    "om_m30_infective_endocarditis": {"title": "Seeds on Rough Ground", "analogy": "Seeds blow over a polished floor and leave. On a cracked floor they catch, root and grow."},
+    "om_m30_cardiac_failure": {"title": "Tired Water Pump", "analogy": "The pump slows and water backs up: into the lungs, the neck, the liver and at last the ankles."},
+    "om_m30_congenital_heart": {"title": "Pinched Main Pipe", "analogy": "One pinch in the main pipe: the upstairs taps burst open while the ground floor gets a trickle."},
+    "om_m30_bronchial_asthma": {"title": "Drinking Through a Squeezed Straw", "analogy": "Someone squeezes the straw, the wall swells, and a lump sticks inside. All three can be undone."},
+    "om_m30_copd_foreign_bodies": {"title": "Torn Sponge", "analogy": "Many small holes hold much water. Tear them into a few big ones and the sponge holds little."},
+    "om_m30_renal_failure": {"title": "Blocked Kitchen Drain", "analogy": "When the drain is blocked, the smell comes up in the sink. Urea comes up in the saliva."},
+    "om_m30_renal_osteodystrophy": {"title": "Selling the Furniture", "analogy": "The income of calcium stops, so the body sells the furniture: the bones."},
+    "om_m30_kidney_transplantation": {"title": "Guest With Sleeping Guards", "analogy": "The guards are put to sleep so that the guest can stay. Thieves get in more easily too."},
+    "om_m30_hepatitis": {"title": "Kitchen and Blood Bank", "analogy": "Type A comes through the kitchen. Types B, C and D come through the blood bank, and D rides only on B's ticket."},
+    "om_m30_inflammatory_bowel_disease": {"title": "Scratched Paint, Hole in the Wall", "analogy": "Colitis scratches the paint of the wall. Crohn's disease goes through to the other side."},
+    "om_m30_gerd_esophagus": {"title": "Soap Bar in the Rain", "analogy": "Acid rounds and hollows the tooth like rain on a soap bar. No bacteria are needed."},
+    "om_m30_jaundice": {"title": "Traffic Jam of Yellow Cars", "analogy": "Too many cars arrive, the toll booth is slow, or the exit is shut. The yellow cars pile up in every case."},
+    "om_m30_peptic_ulcer": {"title": "Acid Drip on Marble", "analogy": "One spot of the floor loses its polish and the drip digs there. A meal mops up the acid for an hour or two."},
+    "om_m30_freys_syndrome": {"title": "Crossed Telephone Lines", "analogy": "After the repair, the call for saliva rings in the sweat gland's house."},
+    "om_m30_bells_palsy": {"title": "Two Wires to the Attic", "analogy": "The forehead has a wire from each side of the brain. Cut one brain wire and it still works. Cut the cable at the house and all goes dark."},
+    "om_m30_motor_system_disease": {"title": "Lamps Without Current", "analogy": "The lamps are good, but the wires die one after another. They flicker first, then go out."},
+    "om_m30_multiple_sclerosis": {"title": "Cable With Worn Cover", "analogy": "Where the cover is worn, signals leak. The fault jumps from room to room and from month to month."},
+    "om_m30_cerebral_palsy": {"title": "Old Dent in the Control Panel", "analogy": "The dent never grows, but every machine it controls runs badly unless trained early."},
+    "om_m30_epilepsy": {"title": "Fuse Box Storm", "analogy": "All the switches go on at once, the lights flash, then the house is dark and quiet for a while."},
+    "om_m30_parkinsons_dyskinesia": {"title": "Machine Without Oil", "analogy": "It starts late, moves stiffly and shakes while standing idle. Dopamine is the oil."},
+    "om_m30_wegeners_granulomatosis": {"title": "Same Fire on Three Floors", "analogy": "Smoke in the attic, the nose. Fire on the middle floor, the lung. Damage in the basement, the kidney."},
+    "om_m30_sarcoidosis": {"title": "Heaps of Sand Everywhere", "analogy": "Small neat heaps appear in every room with no sign of who left them."},
+    "om_m30_midline_granuloma_cgd": {"title": "Jailer Without Keys", "analogy": "In chronic granulomatous disease the cell arrests the germ but cannot punish it, so the jail keeps growing."},
+    "om_m30_scleroderma": {"title": "Coat Two Sizes Too Small", "analogy": "The skin becomes a coat that shrinks on the body until the mouth cannot open and the fingers cannot straighten."},
+    "om_m30_kawasaki": {"title": "Red Face, Weak Tire", "analogy": "Everyone sees the red face. The danger is the bulge in the tire that nobody sees, the coronary artery."},
+    "om_m30_pityriasis_incontinentia": {"title": "Herald and Procession", "analogy": "One herald walks a week ahead. The crowd then lines up neatly along the streets of the skin."},
+    "om_m30_acanthosis_nigricans": {"title": "Velvet With a Warning Label", "analogy": "Velvet on the skin may be harmless. If the velvet reaches the mouth, read the label: search for cancer."},
+    "om_m30_ehlers_danlos": {"title": "Worn Elastic Band", "analogy": "It stretches too far, tears too easily and never quite goes back."},
+    "om_m30_tuberous_sclerosis": {"title": "Potatoes in the Field of Nerves", "analogy": "Small potatoes grow in the brain, the heart and on the skin. The gingiva gets its own, and the medicine adds more."},
+    "om_m30_skin_spots_growths": {"title": "Sticker, Dimple, Stain, Mask", "analogy": "Keratosis is a sticker, hyperplasia a dimple, lentigo a stain, melasma a mask."},
+    "om_m30_xeroderma_clouston": {"title": "Copy Editor on Leave", "analogy": "Sunlight makes spelling errors in the DNA. The copy editor is absent, so the errors are printed as cancer."},
+    "om_m30_muscular_dystrophy": {"title": "Rope Turning to Dust", "analogy": "The rope looks thick, but its threads are breaking. In the end only dust is left to pull with."},
+    "om_m30_myotonias": {"title": "Door With a Slow Closer", "analogy": "It moves well one way, then takes its time to come back. In paramyotonia, only winter jams it."},
+    "om_m30_hemifacial_spasm_meige": {"title": "Loose Wire or Faulty Program", "analogy": "One twitching lamp is a loose wire. When every lamp blinks together, look at the program."},
+    "om_m30_myasthenia_gravis": {"title": "Gum in the Keyholes", "analogy": "There are enough keys, but gum fills most of the locks. The door opens a few times and then no more."},
+    "om_m30_dermatomyositis": {"title": "Lilac Curtains, Weak Beams", "analogy": "The curtains of the house turn lilac while the beams that hold the roof go soft."},
+    "om_m30_moebius_syndrome": {"title": "Mask Worn From Birth", "analogy": "The feelings are all there behind the mask, but the strings that move it were never tied."},
+    "om_m30_primary_immunodeficiency": {"title": "Two Armies", "analogy": "One army shoots arrows at bacteria. The other fights hand to hand with viruses and fungi. See who breaks in and you know which army is missing."},
+    "om_m30_drug_allergy": {"title": "Alarm That Floods the House", "analogy": "A small spark sets off every sprinkler. The water, not the spark, ruins the house."},
+    "om_m30_syncope_shock": {"title": "Tank on the Roof", "analogy": "When the pressure is low, water cannot reach the roof tank. Lay the house flat and it fills at once, unless the pipe itself is leaking."},
+})
+
+FLASHCARDS.update(_cards25(_chapters_of("om_specific_system_disorders")))

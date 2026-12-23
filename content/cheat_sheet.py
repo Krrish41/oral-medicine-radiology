@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30.
 """
 
 CHAPTERS = [
@@ -872,6 +872,58 @@ CHAPTERS = [
 | **Fluorosis** | Dense bone, calcified ligaments | Calcium gluconate if acute (TOM p838) |
 | **Van Buchem disease** | Endosteal bone, recessive | Foramina close (TOM p838-839) |
 | **Massive osteolysis** | Gorham; vanishing bone | Resection and graft, radiation (TOM p839) |"""
+            },
+            {
+                "title": "37. Oral Medicine Chapter 30: Specific System Disorders",
+                "content": """| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Basic life support** | ABC; CPR within 3 minutes | Feet up 10 to 15 degrees; pregnant to the left (TOM p765-766) |
+| **Cardiac examination** | Apex beat 5th space | Central versus peripheral cyanosis (TOM p766) |
+| **Prophylaxis** | Amoxicillin 3 g, then 1.5 g (book) | Valve, previous endocarditis, shunt; bleeding procedure (TOM p767, p772-773) |
+| **Angina** | 3 to 5 minutes; nitroglycerine 0.5 mg | No general anesthesia for 3 months (TOM p767-768) |
+| **Myocardial infarction** | Over 30 minutes; ST elevation | Defer all treatment 3 weeks (TOM p768-769) |
+| **Rheumatic fever** | Five major criteria | Benzathine penicillin monthly (TOM p769-770) |
+| **Hypertension** | Stages from 90, 100, 110, 120 | Nifedipine enlarges gingiva (TOM p770-771) |
+| **Infective endocarditis** | Viridans streptococci; Duke criteria | Osler, Janeway, Roth (TOM p771-772) |
+| **Cardiac failure** | Raised neck veins, pitting edema | Sit up, oxygen, frusemide (TOM p772-773) |
+| **Congenital heart, coarctation** | Skimmed milk teeth; funnel-shaped pulp | Arterial bleeding after extraction (TOM p773-774) |
+| **Asthma** | Extrinsic, intrinsic, status | Terbutaline; adrenaline; oxygen (TOM p774-775) |
+| **COPD** | Pink puffer, blue bloater | Upright; no rubber dam (TOM p775) |
+| **Renal failure** | Ammonia taste, uremic stomatitis | Protect the access arm (TOM p776-777) |
+| **Renal osteodystrophy** | Low calcium, high phosphate | Thin cortex, lamina dura lost (TOM p777; DMR p708) |
+| **Transplantation** | Moon face, candidiasis | Steroid cover (TOM p778) |
+| **Hepatitis** | A orofecal; B, C, D parenteral | B vaccine protects against D (TOM p779) |
+| **Inflammatory bowel disease** | Cobblestone cheek, linear ulcer | Colitis shallow, Crohn's whole wall (TOM p780) |
+| **Reflux** | Palatal erosion below pH 5.5 | Caries not increased (TOM p781) |
+| **Jaundice** | Hemolytic, hepatocellular, obstructive | Bilirubin above 2 to 3 mg/dL (TOM p781) |
+| **Peptic ulcer** | Duodenum, stomach, esophagus | Penicillin V; avoid aspirin (TOM p782) |
+| **Frey's syndrome** | Gustatory sweating | Starch iodine test (TOM p783) |
+| **Bell's palsy** | Whole half of the face | Cortical lesion spares the forehead (TOM p783-784) |
+| **Motor system disease** | Atrophy, bulbar palsy, ALS | Riluzole (TOM p785) |
+| **Multiple sclerosis** | Charcot's triad | Bilateral trigeminal neuralgia (TOM p785-786) |
+| **Cerebral palsy** | Spastic, dyskinetic, ataxic | Tapered maxilla, drooling (TOM p786) |
+| **Epilepsy** | Aura, tonic, clonic, postictal | Nothing in the mouth; IV diazepam (TOM p786-787) |
+| **Parkinson's disease** | Rigidity, tremor, bradykinesia | Levodopa: rise slowly (TOM p787-788) |
+| **Wegener's granulomatosis** | Strawberry gingivitis | Nose, lung, kidney (TOM p788-789) |
+| **Sarcoidosis** | Heerfordt's, Lofgren's | Kveim-Siltzbach test (TOM p789-790) |
+| **Midline lethal granuloma** | Midline only; lung and kidney free | Radiation 5000 rad (TOM p790) |
+| **Scleroderma** | Wide ligament space, angle resorbed | Raynaud's phenomenon first (TOM p791-793) |
+| **Kawasaki disease** | 4 of 5 criteria; coronary aneurysm | Gammaglobulin (TOM p793) |
+| **Pityriasis rosea; incontinentia pigmenti** | Herald spot; four stages | Cone-shaped teeth (TOM p793-794) |
+| **Acanthosis nigricans** | Shaggy tongue | Stomach cancer in the malignant form (TOM p795) |
+| **Ehlers-Danlos syndrome** | Gorlin sign | Clotting time normal (TOM p795) |
+| **Tuberous sclerosis** | Adenoma sebaceum, enamel pits | Seizures (TOM p795-796) |
+| **Skin spots** | Leser-Trelat sign; mask of pregnancy | Biopsy sebaceous hyperplasia (TOM p796-797) |
+| **Xeroderma pigmentosum; Clouston** | DNA repair; GJB6 | Lip carcinoma; conical teeth (TOM p797-798) |
+| **Muscular dystrophy** | Tapir lips, waddling gait | Creatinine phosphokinase (TOM p798-799) |
+| **Myotonias** | Slow relaxation, swan neck | Paramyotonia: cold (TOM p799-800) |
+| **Hemifacial spasm; Meige's** | One side; both sides | Decompression; botulinum toxin (TOM p799-804) |
+| **Myasthenia gravis** | Receptor antibody; ptosis | Pyridostigmine, thymectomy (TOM p800-801) |
+| **Dermatomyositis** | Heliotrope lids | Pulp obliterated (TOM p801) |
+| **Moebius syndrome** | 6th and 7th nerves | Open bite (TOM p801-803) |
+| **Immune deficiency** | B: bacteria. T: virus, fungus | IgA-depleted blood (TOM p804-805) |
+| **Anaphylaxis** | Epinephrine 1:1000 IM | Aminophylline 250 mg over 10 minutes (TOM p805-806) |
+| **Syncope; shock** | Fast then slow pulse; thready pulse | Legs up; Ringer's lactate (TOM p806-807) |"""
             }
         ]
     }

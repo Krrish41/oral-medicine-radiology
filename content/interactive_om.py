@@ -1579,3 +1579,63 @@ PAIRS.extend([
     {"id": "comp_m31_buchem", "title": "Van Buchem versus Caffey's Disease (TOM p830-839)", "table": [["Van Buchem", "Endosteal bone", "Whole skeleton"], ["Caffey's", "Subperiosteal bone", "Few bones, under 6 months"]]},
     {"id": "comp_m31_marfan", "title": "Marfan's Syndrome versus Achondroplasia (TOM p834-837)", "table": [["Marfan's", "Long fingers, lax joints", "Long narrow skull"], ["Achondroplasia", "Stubby fingers, stiff joints", "Short broad skull"]]},
 ])
+
+
+# ---- TOM Chapter 30 (specific system disorders)
+PRESETS.update({
+    "om_m30_hypertension": {"title": "Stages of Hypertension (TOM p770)", "types": [
+        {"name": "Stage I, mild", "badge": "Diastolic 90 to 99", "hemodynamics": "Systolic 140 to 160", "summary": "Measure at every visit."},
+        {"name": "Stage II, moderate", "badge": "Diastolic 100 to 109", "hemodynamics": "Systolic 160 to 170", "summary": "Refer; limit epinephrine."},
+        {"name": "Stage III, severe", "badge": "Diastolic 110 to 119", "hemodynamics": "Systolic 170 to 190", "summary": "Refer when the pressure is high."},
+        {"name": "Stage IV, malignant", "badge": "Diastolic over 120", "hemodynamics": "Systolic 190", "summary": "Danger to heart, brain and kidney."},
+    ]},
+    "om_m30_angina_pectoris": {"title": "Types of Angina (TOM p767)", "types": [
+        {"name": "Stable", "badge": "Known effort", "hemodynamics": "Rest and nitrates relieve", "summary": "Worse with cold, smoking and emotion."},
+        {"name": "Nocturnal", "badge": "Middle of the night", "hemodynamics": "Left ventricular failure", "summary": "Dreams may set it off."},
+        {"name": "Unstable", "badge": "20 percent infarct in 4 months", "hemodynamics": "Rest pain or worsening pain", "summary": "Also called peri-infarction angina."},
+        {"name": "Prinzmetal", "badge": "Early morning", "hemodynamics": "Coronary spasm | ST elevation", "summary": "Nifedipine and nitrates help."},
+        {"name": "Postinfarction", "badge": "2 days to 8 weeks", "hemodynamics": "After an infarct", "summary": "Comes after the infarct."},
+    ]},
+    "om_m30_jaundice": {"title": "Types of Jaundice (TOM p781)", "types": [
+        {"name": "Hemolytic", "badge": "Before the liver", "hemodynamics": "Red cell destruction", "summary": "Too much bilirubin is made."},
+        {"name": "Hepatocellular", "badge": "In the liver", "hemodynamics": "Hepatitis | Cirrhosis", "summary": "The liver cannot handle it."},
+        {"name": "Obstructive", "badge": "After the liver", "hemodynamics": "Gallstone", "summary": "Bile cannot leave."},
+    ]},
+    "om_m30_epilepsy": {"title": "Seizures (TOM p787)", "types": [
+        {"name": "Grand mal", "badge": "Commonest", "hemodynamics": "Aura | Tonic | Clonic | Postictal", "summary": "Phenytoin; gingival enlargement."},
+        {"name": "Petit mal", "badge": "Children", "hemodynamics": "No aura | Stare", "summary": "Normal activity at once afterwards."},
+        {"name": "Simple partial", "badge": "Awake", "hemodynamics": "Consciousness kept", "summary": "A focal seizure."},
+        {"name": "Complex partial", "badge": "Psychomotor", "hemodynamics": "Consciousness impaired", "summary": "The child or adult is not fully aware."},
+    ]},
+    "om_m30_primary_immunodeficiency": {"title": "Primary Immune Deficiency (TOM p804-805)", "types": [
+        {"name": "Sex-linked agammaglobulinemia", "badge": "6 months", "hemodynamics": "B cell | Bacteria", "summary": "Small nodes and tonsils."},
+        {"name": "Primary adult deficiency", "badge": "Adult", "hemodynamics": "One or two Ig classes", "summary": "Respiratory infection."},
+        {"name": "Thymic hypoplasia", "badge": "DiGeorge's, Nezelof's", "hemodynamics": "T cell | Virus and fungus", "summary": "Low calcium and tetany."},
+        {"name": "Severe combined", "badge": "First weeks", "hemodynamics": "T and B cell", "summary": "Death in the first year without marrow transplant."},
+        {"name": "Ataxia telangiectasia", "badge": "Child begins to walk", "hemodynamics": "T and B cell", "summary": "Eye and ear telangiectasia at 3 years."},
+    ]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m30_jaw", "title": "Toothache on the Stairs", "clue": "Jaw pain starts on climbing and stops within minutes of rest; the teeth are sound.", "diagnosis": "Angina pectoris.", "viva_pearl": "Known angina: sublingual isosorbide dinitrate before treatment (TOM p768)."},
+    {"id": "spot_m30_funnel", "title": "Funnel Pulps", "clue": "Young patient, high pressure, funnel-shaped pulps of the maxillary incisors.", "diagnosis": "Coarctation of the aorta.", "viva_pearl": "Extraction may cause arterial bleeding (TOM p774)."},
+    {"id": "spot_m30_cobble", "title": "Cobblestone Cheek", "clue": "Teenager with abdominal cramps, linear vestibular ulcers and a swollen lip.", "diagnosis": "Crohn's disease.", "viva_pearl": "The mouth may be the first site (TOM p780)."},
+    {"id": "spot_m30_sweat", "title": "Sweating While Eating", "clue": "Flushing and sweating in front of the ear after parotid surgery.", "diagnosis": "Frey's syndrome.", "viva_pearl": "Minor starch iodine test turns bluish black (TOM p783)."},
+    {"id": "spot_m30_straw", "title": "Strawberry Gingiva", "clue": "Granular red papillae, bloody nose, cough.", "diagnosis": "Wegener's granulomatosis.", "viva_pearl": "Check the kidney and lung (TOM p788)."},
+    {"id": "spot_m30_heer", "title": "Parotid, Eye, Face", "clue": "Bilateral parotid swelling, uveitis, facial palsy and fever.", "diagnosis": "Heerfordt's syndrome of sarcoidosis.", "viva_pearl": "Kveim-Siltzbach test (TOM p789)."},
+    {"id": "spot_m30_pdl", "title": "Wide Ligament Space", "clue": "All ligament spaces 2 to 4 times wide, lamina dura intact, both mandibular angles resorbed.", "diagnosis": "Scleroderma.", "viva_pearl": "Raynaud's phenomenon is the first sign (TOM p791-792)."},
+    {"id": "spot_m30_cherry", "title": "Cherry Lips and Fever", "clue": "Child, fever for 5 days, strawberry tongue, red palms, cervical node.", "diagnosis": "Kawasaki disease.", "viva_pearl": "Look for a coronary aneurysm (TOM p793)."},
+    {"id": "spot_m30_nose", "title": "Tongue Touches the Nose", "clue": "Stretchy skin, loose joints, thin papery scars.", "diagnosis": "Ehlers-Danlos syndrome.", "viva_pearl": "Gorlin sign (TOM p795)."},
+    {"id": "spot_m30_ptosis", "title": "Lids Droop, Jaw Tires", "clue": "Middle-aged woman with double vision and a jaw that drops while chewing.", "diagnosis": "Myasthenia gravis.", "viva_pearl": "Antibody coats the acetylcholine receptor (TOM p800)."},
+    {"id": "spot_m30_lilac", "title": "Lilac Lids", "clue": "Violet eyelids, weak shoulders, obliterated pulp chambers.", "diagnosis": "Dermatomyositis.", "viva_pearl": "Creatinuria is constant (TOM p801)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m30_mi", "title": "Angina versus Infarction (TOM p767-769)", "table": [["Angina", "3 to 5 minutes", "Nitrate relieves"], ["Infarction", "Over 30 minutes", "Not relieved; ST elevation"]]},
+    {"id": "comp_m30_jones", "title": "Jones versus Duke (TOM p769, p771)", "table": [["Rheumatic fever", "Jones criteria", "Child"], ["Infective endocarditis", "Duke criteria", "Damaged valve"]]},
+    {"id": "comp_m30_copd", "title": "Pink Puffer versus Blue Bloater (TOM p775)", "table": [["Pink puffer", "Emphysema", "Near normal gas"], ["Blue bloater", "Chronic bronchitis", "Cyanosis, ankle edema"]]},
+    {"id": "comp_m30_facial", "title": "Cortical versus Nerve Lesion (TOM p783)", "table": [["Cortical", "Opposite lower face", "Forehead spared"], ["Nerve", "Same side, whole half", "Forehead paralyzed"]]},
+    {"id": "comp_m30_sarc", "title": "Heerfordt's versus Lofgren's (TOM p789)", "table": [["Heerfordt's", "Parotid, uveitis, facial palsy"], ["Lofgren's", "Hilar nodes, erythema nodosum, arthralgia"]]},
+    {"id": "comp_m30_bt", "title": "B Cell versus T Cell Defect (TOM p804-805)", "table": [["B cell", "Bacteria", "Gammaglobulin"], ["T cell", "Virus and fungus", "Candidiasis, herpes"]]},
+    {"id": "comp_m30_faint", "title": "Syncope versus Shock (TOM p806-807)", "table": [["Syncope", "Transient", "Legs up"], ["Shock", "Persists", "Fluid, steroid, adrenaline"]]},
+])
