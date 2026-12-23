@@ -2,7 +2,7 @@
 """
 Oral Medicine and Radiology Pro: Rapid Revision Master Cheat Sheet
 High-yield definitions, classifications and numbers (DMR Reference, TOM Reference).
-Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708).
+Current coverage: Part B Radiology, DMR Reference Chapters 1 to 13; Part A Oral Medicine, TOM Reference Chapters 8, 9, 10 (with DMR Chapter 25), 11 and 12 (with DMR Chapter 26), 13 (with DMR Chapter 27), 14, 15, 16 (with DMR Chapter 24), 17, 18 (with DMR Chapter 21) and 21 (with DMR Chapter 22), 19, 20, 22 (with DMR Chapter 30), 23 (with DMR Chapter 35), 24 (with DMR Chapter 31), 25 (with DMR Chapter 33), 26 (with DMR Chapter 32), 27, 28, 29, 31 (with DMR Chapter 28), 30, 32, 33 | DMR 29 (p681-697), 34 | DMR 29 (p709-715), 35 | DMR 29 (p704-708), 36 | DMR 29 (p698-704).
 """
 
 CHAPTERS = [
@@ -1040,6 +1040,26 @@ CHAPTERS = [
 | **Osteomalacia** | Looser's zone; penguin gait | Alkaline phosphatase 3 times normal (TOM p921) |
 | **Vitamin E** | Men 15, women 12 mg | Sterility, muscle atrophy (TOM p921-922) |
 | **Vitamin K** | Factors II, V, VII, IX, X as printed | Gingival bleeding (TOM p922) |"""
+            },
+            {
+                "title": "42. Oral Medicine Chapter 36: Metabolic Disorders",
+                "content": """| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Metabolism** | Sum total of tissue activity | Protein need 1 g/kg (TOM p924; DMR p699) |
+| **Marasmus and kwashiorkor** | All food; protein | Edema and striped flag hair in kwashiorkor (TOM p924-925) |
+| **Amyloidosis** | A secondary, B primary, C aging | Macroglossia; Congo red (TOM p925-926) |
+| **Porphyria** | Erythropoietic, hepatic | Red urine first; teeth fluoresce (TOM p926) |
+| **Langerhans cell histiocytosis** | Three forms | Triad: skull, exophthalmos, diabetes insipidus (TOM p927) |
+| **Its radiograph** | Punched out, scooped out, floating teeth | Birbeck granules (TOM p928-929) |
+| **Gaucher's disease** | Glucocerebrosidase | Crumpled silk cell; worm-eaten jaw (TOM p929) |
+| **Niemann-Pick and Tay-Sachs** | Sphingomyelinase; hexosaminidase A | Foam cell; ganglioside (TOM p930) |
+| **Hurler's syndrome** | Mucopolysaccharide | Claw hand, broad short mandible (TOM p930-931) |
+| **Fructose intolerance, hypoglycemia** | Few caries; glucagon 1 mg | Child 0.025 mg/kg (TOM p931) |
+| **Acrodermatitis enteropathica** | Zinc | Zinc sulfate 220 mg daily (TOM p932) |
+| **Hypophosphatasia** | Alkaline phosphatase low | No cementum: early loss of incisors (TOM p932-933) |
+| **Calcium and magnesium** | 800 mg; 50 to 400 mg | Tetany below 1.30 mEq/L magnesium (TOM p933-934) |
+| **Sodium and potassium** | 0.5 g salt; 2 to 4 g | Low potassium: absent reflexes (TOM p934) |
+| **Malabsorption syndrome** | Sprue, celiac disease | Fungiform papillae persist for a time (TOM p934) |"""
             }
         ]
     }

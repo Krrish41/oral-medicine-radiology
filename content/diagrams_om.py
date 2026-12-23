@@ -12390,3 +12390,175 @@ LAYMAN_ANALOGIES.update({
 })
 
 FLASHCARDS.update(_cards25(_chapters_of("om_vitamins")))
+
+
+# ---------------------------------------------------------------- TOM Chapter 36 with DMR Chapter 29 (metabolic disorders)
+
+def _svg_m36_over():
+    def t(x, y):
+        r = _box(x - 90, y - 84, 180, 34, "METABOLISM", "#fbbf24", 14) + _line(x, y - 50, x, y - 30, "#94a3b8") + _line(x - 330, y - 30, x + 330, y - 30, "#94a3b8")
+        for i, (n, a, b, c) in enumerate((("CARBOHYDRATE", "Hurler's", "hypoglycemia", "#fbbf24"), ("PROTEIN", "kwashiorkor", "amyloid, porphyria", "#f472b6"), ("LIPID", "histiocytosis", "Gaucher's", "#fb923c"), ("VITAMIN", "scurvy", "rickets", "#34d399"), ("MINERAL", "zinc, calcium", "hypophosphatasia", "#60a5fa"), ("OTHER", "malabsorption", "water", "#c084fc"))):
+            a0 = x - 330 + 132 * i
+            r += _line(a0, y - 30, a0, y - 14, "#94a3b8") + _box(a0 - 61, y - 14, 122, 32, n, c, 11) + _t(a0, y + 40, a, _WHT, 11.5) + _t(a0, y + 58, b, _WHT, 11.5)
+        return r
+    return _m12("METABOLIC DISTURBANCES (TOM p924-934; DMR p698-699)", [("CLASSIFICATION", t, [])],
+        [("Primary: low intake", _YEL), ("Secondary: malabsorption, loss, raised metabolism", _YEL), ("Protein 1 g/kg", _WHT)],
+        [("Early oral change can be seen before it becomes irreversible", _GRN)], cap=10, art=190)
+
+
+def _svg_m36_pem():
+    m = lambda x, y: _oval(x, y - 56, 20, 20, _SKN, "#7c2d12") + _path(f"M{x - 12} {y - 74} l-3 -8 M{x} {y - 76} v-9 M{x + 12} {y - 74} l3 -8", "#d6a77a", 2) + f'<rect x="{x - 14}" y="{y - 34}" width="28" height="54" rx="8" fill="{_SKN}" stroke="#7c2d12"/>' + "".join(_line(x - 11, y - 25 + 8 * i, x + 11, y - 25 + 8 * i, "#7c2d12") for i in range(4)) + _path(f"M{x - 14} {y - 28} L{x - 30} {y + 12} M{x + 14} {y - 28} L{x + 30} {y + 12} M{x - 8} {y + 20} L{x - 11} {y + 72} M{x + 8} {y + 20} L{x + 11} {y + 72}", _SKN, 5)
+    k = lambda x, y: _oval(x, y - 50, 24, 22, _SKN, "#7c2d12") + "".join(_path(f"M{x + a} {y - 70} v-14", c, 5) for a, c in ((-15, "#7f1d1d"), (-7, "#7f1d1d"), (1, "#7f1d1d"), (9, "#7f1d1d"), (16, "#7f1d1d"))) + "".join(_line(x - 19, y - 76 - 0 * i, x + 20, y - 76, "#fbbf24") for i in range(1)) + _oval(x, y + 2, 34, 33, _SKN, "#7c2d12") + _path(f"M{x - 32} {y - 12} L{x - 46} {y + 22} M{x + 32} {y - 12} L{x + 46} {y + 22}", _SKN, 11) + _path(f"M{x - 14} {y + 32} V{y + 66} M{x + 14} {y + 32} V{y + 66}", _SKN, 18) + "".join(_pat(x + a, y + b, ((-7, -5), (6, -6), (8, 4), (-4, 6)), "#5b2c0a") for a, b in ((-12, -6), (14, 6), (-4, 18), (-14, 48), (15, 52)))
+    t = lambda x, y: _path(f"M{x - 34} {y - 46} q-14 9 -4 18 q-14 9 -3 18 q-13 9 -1 18 q-10 10 4 18 q14 26 38 26 q24 0 38 -26 q14 -8 4 -18 q12 -9 -1 -18 q11 -9 -3 -18 q10 -9 -4 -18 Q{x} {y - 58} {x - 34} {y - 46} Z", "#fecaca", 2, "#ef4444") + _line(x, y - 36, x, y + 36, "#7f1d1d")
+    return _m12("PROTEIN ENERGY MALNUTRITION (TOM p924-925)", [("MARASMUS", m, [("Skin and bone, sparse hair", _YEL)]), ("KWASHIORKOR", k, [("Edema, flaky paint, striped hair", _RED)]), ("TONGUE", t, [("Red, bald, scalloped", _RED)])],
+        [("Age 1 to 3 years", _WHT), ("Late eruption", _WHT), ("Linear hypoplasia", _WHT), ("Dry mouth, few caries", _YEL)],
+        [("Danger: maxillofacial gangrene. Milk-based formula, antibiotics", _GRN)], cap=36, art=175)
+
+
+def _svg_m36_amy():
+    t = lambda x, y: _tng(x, y, 1.12, "#fb7185", over="".join(_oval(x + a, y + b, 7, 6, "#fde047", "#a16207") for a, b in ((-40, -10), (-39, 12), (-32, 34), (40, -10), (39, 12), (32, 34))) + "".join(_oval(x + a, y + b, 6, 5, "#9f1239", "#fecdd3") for a, b in ((-14, 0), (14, 8), (-4, 28))))
+    f = lambda x, y: _face(x, y, 1.1) + "".join(_oval(x + a, y + b, 7, 4.5, "#fef3c7", "#d97706") for a, b in ((-24, -26), (-14, -28), (18, -27), (28, -24), (-18, 14), (18, 16))) + _dots([(x - 28, y - 40), (x + 26, y - 42), (x - 6, y - 48)], 3, "#7e22ce")
+    c = lambda x, y: _field29(x, y, 64, "#fef2f2") + _oval(x, y, 34, 34, "#f87171", "#dc2626", 2) + _oval(x, y, 18, 18, "#7f1d1d", "none", 0) + "".join(_path(f"M{x + a} {y + b} q8 -8 16 0", "#4ade80", 4) for a, b in ((-34, -10), (14, -20), (12, 18), (-26, 22)))
+    return _m12("AMYLOIDOSIS (TOM p925-926)", [("TONGUE", t, [("Large; garnet and yellow nodules", _YEL)]), ("FACE", f, [("Waxy lesions, purpura", _YEL)]), ("CONGO RED", c, [("Birefringence, dichroism", _GRN)])],
+        [("A: secondary", _WHT), ("B: light chain, myeloma", _RED), ("C: aging, local", _WHT), ("Bluish spongy gingiva", _WHT)],
+        [("Kidney, heart, gut. Melphalan; debulk the tongue", _GRN)], cap=36, art=160)
+
+
+def _svg_m36_porph():
+    def p(x, y):
+        r = _box(x - 150, y - 62, 110, 32, "ALA", "#94a3b8", 12) + _arr(x - 36, y - 46, x - 10, y - 46) + _box(x - 6, y - 62, 156, 32, "PORPHYRINS", "#fb7185", 12) + _arr(x + 72, y - 28, x + 72, y + 6, "#64748b") + _path(f"M{x + 58} {y - 20} l28 18 M{x + 86} {y - 20} l-28 18", "#ef4444", 4) + _box(x - 6, y + 10, 156, 32, "HEME", "#ef4444", 12)
+        return r + f'<rect x="{x - 146}" y="{y + 2}" width="60" height="24" rx="12" fill="#e2e8f0"/><rect x="{x - 137}" y="{y + 8}" width="42" height="12" rx="6" fill="#991b1b"/>' + _t(x - 78, y + 19, "marrow", _WHT, 11, "start") + _liver35(x - 116, y + 52, 0.46) + _t(x - 78, y + 58, "liver", _WHT, 11, "start")
+    t = lambda x, y: _tooth(x - 34, y - 14, 54, col="#9f3a2a", s=1.8) + f'<rect x="{x + 4}" y="{y - 62}" width="66" height="124" rx="8" fill="#1e1b4b"/>' + _glow(x + 37, y, 28, 50, "#fb7185", 0.65) + _tooth(x + 37, y - 14, 54, col="#fb7185", s=1.8)
+    return _m12("PORPHYRIA (TOM p926)", [("BROKEN STEP", p, []), ("TOOTH", t, [("Daylight, then ultraviolet light", _YEL)])],
+        [("Red urine: first sign", _RED), ("Blisters in sunlight", _WHT), ("Hepatic: abdominal crisis", _WHT), ("Erosions, periodontitis", _WHT)],
+        [("Stop trigger drugs; heme arginate, glucose; venesection", _GRN)], cap=34, art=165)
+
+
+def _svg_m36_lchc():
+    h = lambda x, y: _sk33(x, y - 8, 1.0, sella=8, over=_oval(x - 14, y - 52, 11, 10, "#0b1329", "none", 0) + _oval(x + 16, y - 44, 14, 12, "#0b1329", "none", 0) + _oval(x + 42, y - 26, 9, 9, "#0b1329", "none", 0) + _oval(x - 44, y - 10, 13, 12, "#f8fafc", "#ef4444", 2) + _oval(x - 49, y - 10, 5, 5, "#1e293b", "none", 0)) + _path(f"M{x + 68} {y + 28} h26 l-4 34 h-18 Z", "#cbd5e1", 2, "#3b82f6")
+    l = lambda x, y: _oval(x, y - 48, 25, 23, _SKN, "#7c2d12") + _oval(x, y + 4, 30, 32, _SKN, "#7c2d12") + _path(f"M{x - 28} {y - 8} L{x - 50} {y - 24} M{x + 28} {y - 8} L{x + 50} {y - 24} M{x - 14} {y + 32} L{x - 30} {y + 60} M{x + 14} {y + 32} L{x + 30} {y + 60}", _SKN, 13) + _dots([(x - 14, y - 60), (x + 4, y - 66), (x + 15, y - 58), (x - 14, y - 8), (x + 2, y - 14), (x + 15, y - 4), (x - 7, y + 10), (x + 10, y + 16), (x - 40, y - 17), (x + 40, y - 17), (x - 23, y + 47), (x + 23, y + 47)], 3.5, "#dc2626")
+    e = lambda x, y: _jaw16(x, y, 0.92) + _teeth16(x, y - 4, (-68, -50, -32)) + _oval(x + 10, y + 22, 21, 16, "#0b1329", "#cbd5e1", 1)
+    return _m12("LANGERHANS CELL HISTIOCYTOSIS (TOM p927-928; DMR p699-701)", [("HAND-SCHULLER-CHRISTIAN", h, [("Skull, eye, thirst", _YEL)]), ("LETTERER-SIWE", l, [("Infant: rash, fever, fatal", _RED)]), ("EOSINOPHILIC GRANULOMA", e, [("Local round lesion", _YEL)])],
+        [("Boys 2:1", _WHT), ("Sockets fail to heal", _RED), ("10 percent have oral lesions", _WHT)],
+        [("Old name histiocytosis X, 1953. All forms are clonal", _WHT)], cap=36, art=170)
+
+
+def _svg_m36_lchr():
+    def j(x, y):
+        r = f'<rect x="{x - 150}" y="{y - 18}" width="300" height="84" rx="6" fill="#64748b" stroke="#cbd5e1"/>' + _path(f"M{x - 60} {y - 19} V{y - 6} Q{x - 96} {y + 34} {x - 30} {y + 44} Q{x + 50} {y + 52} {x + 78} {y + 22} Q{x + 86} {y} {x + 60} {y - 6} V{y - 19} Z", "none", 0, "#0b1329")
+        return r + "".join(_tooth(x + a, y - 20, 42, s=1.15) for a in (-120, -88, -24, 12, 44, 112)) + _line(x - 150, y + 56, x + 150, y + 56, "#1e293b", "4,3")
+    b = lambda x, y: _oval(x, y, 74, 56, "#fbcfe8", "#be185d", 2) + _path(f"M{x - 40} {y - 22} Q{x} {y - 48} {x + 12} {y - 14} Q{x + 30} {y + 18} {x - 10} {y + 26} Q{x - 56} {y + 22} {x - 40} {y - 22} Z M{x - 34} {y} Q{x - 10} {y - 14} {x + 6} {y + 6}", "#5b21b6", 1.5, "#a78bfa") + "".join(f'<g transform="rotate({k} {x + a} {y + c})"><rect x="{x + a - 11}" y="{y + c - 3}" width="22" height="6" rx="3" fill="#1e3a8a" stroke="#bfdbfe"/></g>' for a, c, k in ((44, -20, 30), (50, 8, -40), (34, 32, 15)))
+    return _m12("HISTIOCYTOSIS: RADIOGRAPH AND CELL (TOM p928-929; DMR p701)", [("FLOATING TEETH, SCOOPED-OUT BONE", j, [("Starts at mid root; crest stays at the sides", _YEL)]), ("LANGERHANS CELL", b, [("Rod-shaped Birbeck granules", "#93c5fd")])],
+        [("Punched out, no cortex", _WHT), ("Little root resorption", _WHT), ("Periosteal new bone", _WHT), ("Leukemia starts deeper", _YEL)],
+        [("Curettage, limited radiation, steroid injection; chemotherapy if disseminated", _GRN)], cap=36, art=160)
+
+
+def _svg_m36_gauch():
+    c = lambda x, y: _oval(x, y, 66, 56, "#e0e7ff", "#818cf8", 2) + "".join(_path(f"M{x - 44 + 4 * i} {y - 30 + 11 * i} q18 -9 34 0 t38 -2", "#6366f1", 1.6) for i in range(6)) + _oval(x + 44, y + 12, 12, 12, "#4c1d95", "none", 0)
+    j = lambda x, y: _jaw16(x, y, 0.92) + _teeth16(x, y - 4, (-68, -50, -32, -14, 6)) + "".join(_oval(x + a, y + b, r1, r2, "#0b1329", "none", 0) for a, b, r1, r2 in ((-34, 24, 8, 6), (-18, 32, 6, 5), (-6, 22, 8, 7), (12, 30, 7, 6), (26, 20, 6, 5), (0, 38, 5, 3)))
+    b = lambda x, y: _person(x, y - 4, 1.2) + _oval(x + 10, y + 2, 13, 17, "#7e22ce", "#e9d5ff") + _oval(x - 9, y - 6, 12, 9, "#9a3412", "#fdba74") + _lb30(x, y, [(14, 2, "spleen", "#d8b4fe", 1), (-12, -6, "liver", "#fdba74", -1)], 44)
+    return _m12("GAUCHER'S DISEASE (TOM p929; DMR p702)", [("GAUCHER CELL", c, [("Crumpled silk", "#c7d2fe")]), ("JAW", j, [("Porous, worm eaten", _YEL)]), ("BODY", b, [("Bone pain, bleeding gums", _RED)])],
+        [("Glucocerebrosidase lacking", _YEL), ("Autosomal recessive", _WHT), ("Pingueculae", _WHT), ("Low platelets", _RED)],
+        [("I: no brain. II: acute infantile. III: subacute. Enzyme replacement", _GRN)], cap=36, art=160)
+
+
+def _svg_m36_nptay():
+    f = lambda x, y: _oval(x, y, 66, 56, "#fef9c3", "#ca8a04", 2) + "".join(_oval(x + a, y + b, 9, 8, "#ffffff", "#eab308") for a, b in ((-40, -16), (-20, -30), (2, -36), (24, -28), (42, -10), (-44, 8), (-22, -6), (22, -4), (44, 14), (-30, 28), (-8, 34), (16, 30), (32, 32), (-6, -14))) + _oval(x, y + 10, 13, 12, "#4c1d95", "none", 0)
+    n = lambda x, y: _path(f"M{x - 40} {y} L{x - 96} {y - 40} M{x - 40} {y} L{x - 100} {y + 6} M{x - 40} {y + 10} L{x - 90} {y + 48} M{x + 40} {y} H{x + 136}", "#60a5fa", 7) + _oval(x, y, 54, 44, "#1e3a8a", "#93c5fd", 2.5) + "".join(_oval(x + a, y + b, 8, 8, "#fbbf24", "#fef3c7") for a, b in ((-32, -8), (-14, -24), (10, -26), (30, -8), (-26, 16), (26, 18), (2, 28))) + _oval(x, y, 12, 12, "#c084fc", "none", 0)
+    return _m12("NIEMANN-PICK AND TAY-SACHS DISEASE (TOM p930)", [("NIEMANN-PICK: FOAM CELL", f, [("Phospholipid droplets", _YEL)]), ("TAY-SACHS: NEURON", n, [("Ganglioside in lysosomes", _YEL)])],
+        [("Sphingomyelinase", _WHT), ("Large liver, spleen", _WHT), ("Hexosaminidase A", _WHT), ("Death at 3 to 5 years", _RED)],
+        [("Niemann-Pick: death within 3 years. Genetic counseling", _RED)], cap=36, art=150)
+
+
+def _svg_m36_hurl():
+    f = lambda x, y: _oval(x, y - 24, 54, 52, _SKN, "#7c2d12") + _oval(x, y + 22, 38, 34, _SKN, "none", 0) + _path(f"M{x - 46} {y - 4} Q{x - 40} {y + 56} {x} {y + 56} Q{x + 40} {y + 56} {x + 46} {y - 4}", "#7c2d12", 1.2) + "".join(_path(f"M{x + k * 38} {y - 22} Q{x + k * 26} {y - 32} {x + k * 13} {y - 22}", "#1e293b", 5) + _oval(x + k * 26, y - 8, 9, 6, "#e2e8f0", "#64748b") + _oval(x + k * 26, y - 8, 4, 4, "#94a3b8", "none", 0) for k in (-1, 1)) + _path(f"M{x - 15} {y + 12} Q{x} {y + 2} {x + 15} {y + 12}", "#7c2d12", 3) + _oval(x, y + 34, 21, 11, "#4c0519", "#e58aa5", 5) + _oval(x, y + 38, 12, 6, _TNG, "none", 0)
+    h = lambda x, y: _oval(x - 6, y + 20, 30, 28, _SKN, "#7c2d12") + "".join(_path(f"M{x - 26 + 14 * i} {y} L{x - 28 + 15 * i} {y - 32} L{x - 12 + 15 * i} {y - 34} L{x - 8 + 15 * i} {y - 16}", _SKN, 9) for i in range(4))
+    j = lambda x, y: f'<path d="M{x - 80} {y - 10} H{x + 34} L{x + 40} {y - 44} H{x + 78} L{x + 84} {y + 40} Q{x + 80} {y + 50} {x + 62} {y + 48} H{x - 66} Q{x - 86} {y + 44} {x - 80} {y - 10} Z" fill="#475569" stroke="#cbd5e1" stroke-width="2"/>' + "".join(_tooth(x + a, y - 14, 26, s=0.8) for a in (-68, -44, -20)) + _oval(x + 26, y + 18, 23, 19, "#0b1329", "#e2e8f0", 1.5) + f'<rect x="{x + 16}" y="{y + 10}" width="20" height="16" rx="5" fill="#f1f5f9"/>'
+    return _m12("HURLER'S SYNDROME (TOM p930-931; DMR p702)", [("FACE", f, [("Coarse; cloudy cornea", _YEL)]), ("HAND", h, [("Claw hand", _YEL)]), ("MANDIBLE", j, [("Short, broad; follicle like a cyst", _YEL)])],
+        [("Autosomal recessive", _WHT), ("Spaced small teeth", _WHT), ("Large liver, spleen", _WHT), ("Gargoyle cells", _WHT)],
+        [("Mucopolysaccharide in urine. No treatment; pneumonia, cardiac failure", _RED)], cap=36, art=165)
+
+
+def _svg_m36_hypog():
+    p = lambda x, y: _face(x, y, 1.1) + "".join(_path(f"M{x + a} {y + b} q6 9 0 13 q-6 -4 0 -13 Z", "#93c5fd", 1, "#60a5fa") for a, b in ((-26, -46), (-4, -54), (20, -48), (-44, 8), (43, 10))) + _path(f"M{x - 58} {y - 20} q-8 10 0 20 M{x + 58} {y - 20} q8 10 0 20", "#fbbf24", 2.5)
+    def d(x, y):
+        r = _box(x - 110, y - 80, 220, 32, "GLUCOMETER, AIRWAY", "#93c5fd", 12) + _arr(x - 60, y - 46, x - 130, y - 18) + _arr(x + 60, y - 46, x + 130, y - 18)
+        r += _box(x - 220, y - 14, 180, 32, "AWAKE", "#34d399", 13) + _box(x + 40, y - 14, 180, 32, "CANNOT SWALLOW", "#ef4444", 12)
+        return r + _t(x - 130, y + 44, "orange juice, fast sugar", _GRN, 12) + _t(x + 130, y + 44, "glucagon 1 mg IM or SC", _YEL, 12) + _t(x + 130, y + 62, "child 0.025 mg/kg", _YEL, 12) + _t(x + 130, y + 80, "repeat in 5 to 20 minutes", _WHT, 11)
+    return _m12("HYPOGLYCEMIA (TOM p931)", [("SIGNS", p, []), ("ACT", lambda x, y: f'<g transform="translate({x * 0.28:.1f} {y * 0.28:.1f}) scale(0.72)">' + d(x, y) + '</g>', [])],
+        [("Hunger, sweat, tremor", _YEL), ("Seems drunk", _RED), ("Cold clammy skin", _WHT), ("Late meal, insulin excess", _WHT)],
+        [("Fructose intolerance: no aldolase, dislikes sweets, few caries", _GRN)], cap=12, art=180)
+
+
+def _svg_m36_zinc():
+    b = lambda x, y: _oval(x, y - 50, 25, 23, _SKN, "#7c2d12") + _oval(x, y + 2, 28, 31, _SKN, "#7c2d12") + _path(f"M{x - 26} {y - 10} L{x - 50} {y + 10} M{x + 26} {y - 10} L{x + 50} {y + 10} M{x - 14} {y + 28} L{x - 28} {y + 62} M{x + 14} {y + 28} L{x + 28} {y + 62}", _SKN, 13) + "".join(_glow(x + a, y + c, r, r * 0.8, "#dc2626", 0.85) for a, c, r in ((0, -40, 11), (-50, 12, 8), (50, 12, 8), (-37, 0, 6), (37, 0, 6), (-29, 64, 8), (29, 64, 8), (0, 27, 13))) + _path(f"M{x - 9} {y - 73} l-3 -8 M{x + 7} {y - 73} l3 -8", "#d6a77a", 2) + _oval(x + 74, y - 50, 15, 11, "#f8fafc", "#94a3b8", 2) + _line(x + 62, y - 50, x + 86, y - 50, "#94a3b8") + _t(x + 74, y - 26, "zinc", _GRN, 11.5)
+    m = lambda x, y: _lip20(x, y, 0.9, _dots([(x - 60, y - 22), (x - 48, y + 26), (x + 50, y + 26), (x + 60, y - 22), (x, y + 38), (x - 24, y - 32), (x + 24, y - 32)], 5, "#dc2626") + _path(f"M{x - 54} {y - 2} l-14 -6 M{x + 54} {y - 2} l14 -6", "#ef4444", 3))
+    t = lambda x, y: _tng(x, y, 0.95, over="".join(_oval(x + a, y + c, 4, 4, "#f8fafc", "#94a3b8") for a, c in ((-33, -10), (-35, 4), (-32, 18), (33, -10), (35, 4), (32, 18), (-24, 32), (24, 32))) + _glow(x, y + 10, 16, 20, "#f8fafc", 0.5))
+    return _m12("ACRODERMATITIS ENTEROPATHICA (TOM p931-932)", [("RASH SITES", b, [("Mouth, elbows, digits, buttocks", _RED)]), ("PERIORAL", m, [("Weeping erosions, fissures", _YEL)]), ("TONGUE", t, [("White papillomas, thrush", _WHT)])],
+        [("After weaning", _WHT), ("Hair loss, nail change", _YEL), ("Diarrhea", _YEL), ("Serum zinc low", _RED)],
+        [("Zinc sulfate 220 mg daily", _GRN)], cap=36, art=165)
+
+
+def _svg_m36_hypop():
+    g = lambda x, y: _path(f"M{x - 74} {y + 4} Q{x} {y - 6} {x + 74} {y + 4} V{y + 54} H{x - 74} Z", "#be185d", 1.5, _GUM) + "".join(f'<rect x="{x + a - 9}" y="{y - 26}" width="18" height="33" rx="5" fill="#f8fafc" stroke="#94a3b8"/>' for a in (-58, -36, 36, 58)) + _oval(x - 11, y + 3, 8, 4, "#7f1d1d", "none", 0) + _oval(x + 11, y + 3, 8, 4, "#7f1d1d", "none", 0) + _tooth(x, y - 56, 34, s=0.95)
+    t = lambda x, y: _path(f"M{x - 22} {y - 56} H{x + 22} L{x + 18} {y - 8} L{x + 8} {y + 58} H{x - 8} L{x - 18} {y - 8} Z", "#e2e8f0", 2, _DEN) + _path(f"M{x - 13} {y - 42} H{x + 13} L{x + 10} {y - 6} L{x + 3} {y + 50} H{x - 3} L{x - 10} {y - 6} Z", "#ef4444", 1, "#7f1d1d") + _lb30(x, y, [(9, -26, "large pulp", _YEL, 1), (14, 18, "no cementum", _RED, 1)], 36)
+    s = lambda x, y: _sk33(x, y - 8, 1.05, over="".join(_oval(x + a, y + b, 12, 9, "#1e293b", "#cbd5e1", 1.5) for a, b in ((-36, -52), (-12, -62), (14, -62), (38, -52), (-22, -38), (4, -42), (30, -34), (54, -32))))
+    return _m12("HYPOPHOSPHATASIA (TOM p932-933; DMR p703-704)", [("LOST INCISORS", g, [("Shed early with the whole root", _RED)]), ("TOOTH", lambda x, y: t(x - 26, y), []), ("SKULL", s, [("Beaten copper", _YEL)])],
+        [("Alkaline phosphatase low", _RED), ("Phosphoethanolamine high", _YEL), ("Autosomal recessive", _WHT), ("Lamina dura thin", _WHT)],
+        [("Perinatal, infantile, juvenile, adult. Prosthesis and genetic counseling", _GRN)], cap=36, art=170)
+
+
+def _svg_m36_camg():
+    c = lambda x, y: _person(x - 60, y, 1.15, "#e2e8f0") + _t(x - 60, y + 84, "99 percent: bone, teeth", _WHT, 11.5) + _path(f"M{x + 76} {y - 46} Q{x + 104} {y - 4} {x + 76} {y + 14} Q{x + 48} {y - 4} {x + 76} {y - 46} Z", "#fca5a5", 2, "#dc2626") + _t(x + 76, y + 36, "1 percent:", _WHT, 11.5) + _t(x + 76, y + 52, "tissue and fluid", _WHT, 11.5)
+    m = lambda x, y: _bar30(x, y - 62, [("Low calcium: serum calcium", 0.2, "#ef4444", "low"), ("Low magnesium: serum calcium", 0.75, "#34d399", "normal"), ("The same: serum magnesium", 0.2, "#ef4444", "below 1.30")], 260) + _t(x + 28, y + 66, "both give tetany and carpopedal spasm", _YEL, 12) + _path(f"M{x - 160} {y + 92} V{y + 66}", _SKN, 16) + _oval(x - 160, y + 58, 14, 12, _SKN, "#7c2d12") + "".join(_path(f"M{x - 168 + 7 * i} {y + 50} l10 -14 l12 10", _SKN, 5) for i in range(3))
+    return _m12("CALCIUM AND MAGNESIUM (TOM p933-934; DMR p702-703)", [("CALCIUM STORE", c, []), ("TWO KINDS OF TETANY", m, [])],
+        [("Infant 360, adult 800 mg", _WHT), ("Pregnancy 1200 mg", _YEL), ("Enamel hypoplasia in both", _WHT), ("Lamina dura lost", _YEL)],
+        [("Magnesium sulfate IM stops magnesium tetany promptly", _GRN)], cap=12, art=190)
+
+
+def _svg_m36_nak():
+    c = lambda x, y: _oval(x, y, 74, 52, "#1e3a8a", "#93c5fd", 3) + "".join(_t(x + a, y + b, "K", _YEL, 15, weight="700") for a, b in ((-36, 0), (-8, -14), (22, 2), (-10, 26), (36, -14))) + "".join(_t(x + a, y + b, "Na", _RED, 13, weight="700") for a, b in ((-96, -30), (-98, 24), (96, -30), (98, 26), (-60, -58), (62, -58)))
+    e = lambda x, y: _t(x - 84, y - 50, "LOW K", "#93c5fd", 13, weight="700") + _t(x + 84, y - 50, "HIGH K", _RED, 13, weight="700") + "".join(_t(x - 84, y - 24 + 22 * i, n, _WHT, 11.5) for i, n in enumerate(("weakness, paralysis", "reflexes absent", "diuretics, cortisone", "vomiting, diarrhea"))) + "".join(_t(x + 84, y - 24 + 22 * i, n, _WHT, 11.5) for i, n in enumerate(("numb, tingling limbs", "cold pale skin", "adrenal insufficiency", "tissue breakdown"))) + _line(x, y - 60, x, y + 82, "#475569") + _path(f"M{x - 150} {y + 72} h22 l4 -8 l4 8 h6 l4 -20 l5 28 l4 -8 h30 l4 -8 l4 8 h6 l4 -20 l5 28 l4 -8 h20", "#93c5fd", 2) + _path(f"M{x + 18} {y + 72} h10 l4 -20 l5 28 l4 -8 h10 l4 -20 l5 28 l4 -8 h46 l4 -20 l5 28 l4 -8 h12", "#f87171", 2) + _t(x - 84, y + 98, "conduction fault", "#93c5fd", 11) + _t(x + 84, y + 98, "uneven rhythm", _RED, 11)
+    return _m12("SODIUM AND POTASSIUM (TOM p934)", [("CELL", c, []), ("POTASSIUM", e, [])],
+        [("Salt at least 0.5 g", _WHT), ("Potassium 2 to 4 g", _WHT), ("90 percent leaves in urine", _WHT), ("Adrenal controls sodium", _YEL)],
+        [("Low sodium: weakness, cramps, vascular collapse", _RED)], cap=12, art=205)
+
+
+def _svg_m36_malab():
+    def v(x, y):
+        r = ""
+        for d, k in ((-78, 0), (78, 1)):
+            r += _path(f"M{x + d - 64} {y + 40} " + " ".join((f"q0 -74 10 -74 q10 0 10 74" if not k else "q0 -16 10 -16 q10 0 10 16") for i in range(6)) + f" V{y + 56} H{x + d - 64} Z", "#fda4af", 1.5, "#be185d")
+            r += _dots([(x + d - 44 + 22 * i, y - 52 + (i % 2) * 8) for i in range(5)], 5, "#fbbf24") + _t(x + d, y + 76, "flat: food passes by" if k else "normal", _RED if k else _GRN, 11.5)
+        return r + _arr(x + 28, y - 20, x + 128, y - 20)
+    t = lambda x, y: _tng(x, y, 0.95, "#fb7185", over=_dots([(x - 20, y - 10), (x + 14, y - 6), (x - 8, y + 12), (x + 20, y + 20), (x - 18, y + 28)], 4, "#dc2626"))
+    return _m12("MALABSORPTION SYNDROME (TOM p934)", [("GUT LINING", v, []), ("TONGUE", t, [("Fungiform papillae stay for a time", _YEL)])],
+        [("Sprue, celiac disease", _WHT), ("Diarrhea, flatulence", _WHT), ("Brown dry skin", _WHT), ("Osteoporosis", _YEL)],
+        [("Burning tongue, palatal aphthae. B12, folic acid, supervised diet", _GRN)], cap=34, art=165)
+
+
+REGISTRY.update({
+    "om_m36_metabolism_overview": _svg_m36_over, "om_m36_protein_energy_malnutrition": _svg_m36_pem, "om_m36_amyloidosis": _svg_m36_amy, "om_m36_porphyria": _svg_m36_porph, "om_m36_lch_clinical": _svg_m36_lchc,
+    "om_m36_lch_radiology": _svg_m36_lchr, "om_m36_gaucher_disease": _svg_m36_gauch, "om_m36_niemann_pick_tay_sachs": _svg_m36_nptay, "om_m36_hurler_syndrome": _svg_m36_hurl, "om_m36_fructose_intolerance_hypoglycemia": _svg_m36_hypog,
+    "om_m36_acrodermatitis_enteropathica": _svg_m36_zinc, "om_m36_hypophosphatasia": _svg_m36_hypop, "om_m36_calcium_magnesium": _svg_m36_camg, "om_m36_sodium_potassium": _svg_m36_nak, "om_m36_malabsorption_syndrome": _svg_m36_malab,
+})
+
+LAYMAN_ANALOGIES.update({
+    "om_m36_metabolism_overview": {"title": "Kitchen of the Body", "analogy": "Goods come in, meals are cooked, waste goes out. Trouble at any counter spoils the whole kitchen."},
+    "om_m36_protein_energy_malnutrition": {"title": "Empty House, Flooded House", "analogy": "In marasmus the shelves are bare. In kwashiorkor the walls lack bricks of protein, so water seeps in."},
+    "om_m36_amyloidosis": {"title": "Wax Poured in the Works", "analogy": "Wax slowly fills the machine. The tongue thickens, the heart stiffens, the kidney clogs."},
+    "om_m36_porphyria": {"title": "Blocked Assembly Line", "analogy": "One worker is missing, so half-made red parts pile up and spill into urine, skin and teeth."},
+    "om_m36_lch_clinical": {"title": "Guards Who Turned Raiders", "analogy": "Cells meant to guard the skin multiply and break into bone. In a baby the raid is everywhere at once."},
+    "om_m36_lch_radiology": {"title": "Ice Cream Scoop", "analogy": "Bone is scooped from the middle of the root, the edges stay, and the teeth are left floating."},
+    "om_m36_gaucher_disease": {"title": "Crumpled Paper in the Bin", "analogy": "The shredder is missing, so the bin cells fill with crumpled waste and swell the spleen and marrow."},
+    "om_m36_niemann_pick_tay_sachs": {"title": "Two Stores Never Emptied", "analogy": "In one the shelves fill with foam, in the other the brain's own wires are buried under stock."},
+    "om_m36_hurler_syndrome": {"title": "Glue That Is Never Cleaned", "analogy": "Sugar glue collects in every joint and organ, so the face coarsens and the fingers stick in a bend."},
+    "om_m36_fructose_intolerance_hypoglycemia": {"title": "Phone at One Percent", "analogy": "The screen flickers and strange things happen before it goes dark. Plug in sugar at once."},
+    "om_m36_acrodermatitis_enteropathica": {"title": "One Missing Screw", "analogy": "Skin, hair, nail and gut all come loose for want of a single screw: zinc."},
+    "om_m36_hypophosphatasia": {"title": "Fence Post Without Cement", "analogy": "The post is whole, but nothing holds it in the ground, so it falls out complete."},
+    "om_m36_calcium_magnesium": {"title": "Bank and Pocket Money", "analogy": "Nearly all calcium is in the bank of bone. The small sum in the pocket keeps muscles calm, and magnesium keeps the purse shut."},
+    "om_m36_sodium_potassium": {"title": "Guests Inside and Outside", "analogy": "Potassium sits in the house, sodium in the garden. When too many leave or enter, the heart loses its rhythm."},
+    "om_m36_malabsorption_syndrome": {"title": "Sponge That Has Gone Flat", "analogy": "Water runs over a flat plate where it once soaked into a sponge."},
+})
+
+FLASHCARDS.update(_cards25(_chapters_of("om_metabolic")))

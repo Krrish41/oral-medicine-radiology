@@ -594,55 +594,70 @@
 589. [Osteomalacia (Adult Rickets)](#om_m35_osteomalacia) - *Oral Medicine: Systemic Diseases*
 590. [Vitamin E (Tocopherol)](#om_m35_vitamin_e) - *Oral Medicine: Systemic Diseases*
 591. [Vitamin K (Phylloquinone)](#om_m35_vitamin_k) - *Oral Medicine: Systemic Diseases*
-592. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
-593. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
-594. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
-595. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
-596. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
-597. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
-598. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
-599. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
-600. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
-601. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
-602. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
-603. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
-604. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
-605. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
-606. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
-607. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
-608. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
-609. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
-610. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
-611. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
-612. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
-613. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
-614. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
-615. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
-616. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
-617. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
-618. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
-619. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
-620. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
-621. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
-622. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
-623. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
-624. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
-625. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
-626. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
-627. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
-628. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
-629. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
-630. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
-631. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
-632. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
-633. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
-634. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
-635. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
-636. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
-637. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
-638. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
-639. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
-640. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+592. [Metabolism and Nutritional Disturbances: Definitions and Classification](#om_m36_metabolism_overview) - *Oral Medicine: Systemic Diseases*
+593. [Protein Energy Malnutrition: Marasmus and Kwashiorkor](#om_m36_protein_energy_malnutrition) - *Oral Medicine: Systemic Diseases*
+594. [Amyloidosis](#om_m36_amyloidosis) - *Oral Medicine: Systemic Diseases*
+595. [Porphyria](#om_m36_porphyria) - *Oral Medicine: Systemic Diseases*
+596. [Langerhans Cell Histiocytosis: Names, Variants and Clinical Features](#om_m36_lch_clinical) - *Oral Medicine: Systemic Diseases*
+597. [Langerhans Cell Histiocytosis: Radiographic Features, Diagnosis and Management](#om_m36_lch_radiology) - *Oral Medicine: Systemic Diseases*
+598. [Gaucher's Disease](#om_m36_gaucher_disease) - *Oral Medicine: Systemic Diseases*
+599. [Niemann-Pick Disease and Tay-Sachs Disease](#om_m36_niemann_pick_tay_sachs) - *Oral Medicine: Systemic Diseases*
+600. [Hurler's Syndrome](#om_m36_hurler_syndrome) - *Oral Medicine: Systemic Diseases*
+601. [Hereditary Fructose Intolerance, Lipoid Proteinosis and Hypoglycemia](#om_m36_fructose_intolerance_hypoglycemia) - *Oral Medicine: Systemic Diseases*
+602. [Acrodermatitis Enteropathica (Zinc Deficiency)](#om_m36_acrodermatitis_enteropathica) - *Oral Medicine: Systemic Diseases*
+603. [Phosphorus and Hypophosphatasia](#om_m36_hypophosphatasia) - *Oral Medicine: Systemic Diseases*
+604. [Calcium and Magnesium](#om_m36_calcium_magnesium) - *Oral Medicine: Systemic Diseases*
+605. [Sodium and Potassium](#om_m36_sodium_potassium) - *Oral Medicine: Systemic Diseases*
+606. [Malabsorption Syndrome (Sprue, Celiac Disease)](#om_m36_malabsorption_syndrome) - *Oral Medicine: Systemic Diseases*
+607. [Discovery of X-rays and the Pioneers of Dental Radiology](#rad_r01_discovery_and_pioneers) - *Radiology: Physics and Biology*
+608. [Evolution of X-ray Equipment, Films, Darkroom, Panoramic Radiography, CT and MRI](#rad_r01_equipment_evolution) - *Radiology: Physics and Biology*
+609. [Atomic Structure, Binding Energy, Ionization and Excitation](#rad_r02_atomic_structure_ionization) - *Radiology: Physics and Biology*
+610. [Ionizing and Electromagnetic Radiation: Wave and Quantum Theory, Properties and the Electromagnetic Spectrum](#rad_r02_electromagnetic_radiation_spectrum) - *Radiology: Physics and Biology*
+611. [Lasers in Dentistry](#rad_r02_lasers_in_dentistry) - *Radiology: Physics and Biology*
+612. [Properties of X-rays: Definition, Classification, Physical Properties, Spectra, Penetration and Attenuation](#rad_r03_physical_properties_spectra) - *Radiology: Physics and Biology*
+613. [Interaction of X-rays with Matter: Coherent Scattering, Photoelectric Effect, Compton Scattering and Pair Production](#rad_r03_interactions_with_matter) - *Radiology: Physics and Biology*
+614. [Luminescence, Ionization, Chemical, Biological and Physiochemical Properties and Uses of X-rays](#rad_r03_luminescence_chemical_biological_uses) - *Radiology: Physics and Biology*
+615. [The Dental X-ray Machine and Tube Head: Components, Filtration, Collimation and PID](#rad_r04_machine_tubehead_filtration) - *Radiology: Physics and Biology*
+616. [The X-ray Tube: Cathode, Anode, Target, Heat Dissipation, Line Focus Principle and Heel Effect](#rad_r04_xray_tube_cathode_anode) - *Radiology: Physics and Biology*
+617. [Electricity, Circuits, Transformers, Timer, Tube Rating and the Steps of X-ray Production](#rad_r04_circuits_transformers_production) - *Radiology: Physics and Biology*
+618. [Radiation Biology: Deterministic and Stochastic Effects, Direct and Indirect Action, Molecular and Cellular Effects](#rad_r05_mechanisms_direct_indirect) - *Radiology: Physics and Biology*
+619. [Somatic and Genetic Effects, Radiosensitivity (Casarett), Factors Affecting Tissue Response and Critical Organs](#rad_r05_somatic_genetic_radiosensitivity) - *Radiology: Physics and Biology*
+620. [Effects of Radiation on Tissues and Organs: Oral Complications, Acute Radiation Syndrome and Effects on the Embryo](#rad_r05_tissue_effects_ars_embryo) - *Radiology: Physics and Biology*
+621. [Radiotherapy: Classification of Tumours, Modalities, Preparation, Fractionation, Advantages and Recent Developments](#rad_r05_radiotherapy) - *Radiology: Physics and Biology*
+622. [ALARA, Sources of Exposure, Dosimetry, Radiation Quantities and Units, and Dose Limits](#rad_r06_alara_dosimetry_units_limits) - *Radiology: Physics and Biology*
+623. [Protection of the Operator and the Patient](#rad_r06_operator_patient_protection) - *Radiology: Physics and Biology*
+624. [Protection of the Environment and X-ray Room Layout](#rad_r06_environment_room_layout) - *Radiology: Physics and Biology*
+625. [Radiation Monitoring: Survey Instruments and Personal Dosimeters (Film Badge and TLD)](#rad_r06_monitoring_dosimeters) - *Radiology: Physics and Biology*
+626. [The Ideal Radiograph: Visual Characteristics - Density, Contrast and the Characteristic Curve](#rad_r07_density_contrast) - *Radiology: Films and Processing*
+627. [Geometric Characteristics: Sharpness (Penumbra, Five Types of Unsharpness), Magnification and Distortion](#rad_r07_geometric_characteristics) - *Radiology: Films and Processing*
+628. [Anatomical Accuracy, Radiographic Coverage and Image Quality; Factors Affecting a Diagnostic Film](#rad_r07_anatomical_accuracy_coverage) - *Radiology: Films and Processing*
+629. [Faulty Radiographs: Classification, Projection Errors and Miscellaneous Technique Errors (Cause and Correction)](#rad_r08_projection_errors) - *Radiology: Films and Processing*
+630. [Exposure Errors: Low Density, High Density, High Contrast, Low Contrast and Fog (Causes and Corrections)](#rad_r08_exposure_errors) - *Radiology: Films and Processing*
+631. [Manual Processing Errors: Streaks, Blisters, Reticulation, Spots, Stains, Static, Deposits and Other Faults](#rad_r08_processing_errors_manual) - *Radiology: Films and Processing*
+632. [Automatic Processing Errors: Density, Fog, Drying, Surface Marks and Transport Failure](#rad_r08_automatic_processing_errors) - *Radiology: Films and Processing*
+633. [X-ray Film: Classification, Composition (Base, Substratum, Emulsion, Super Coat) and Film Speed](#rad_r09_film_classification_composition) - *Radiology: Films and Processing*
+634. [Intraoral Film Packet, Film Sizes, Lead Foil and Film Holders (Snap-A-Ray, Bite Blocks, Hemostat, Rinn XCP)](#rad_r09_intraoral_packet_holders) - *Radiology: Films and Processing*
+635. [Extraoral Films, Cassettes, Intensifying Screens, Duplicating Film and Film Storage](#rad_r09_extraoral_cassettes_screens) - *Radiology: Films and Processing*
+636. [Grids, Filtration, Collimation and the Film Illuminator](#rad_r09_grids_filtration_collimation) - *Radiology: Films and Processing*
+637. [Latent Image Formation and the Chemistry of Processing: Developer and Fixer Constituents, Rinsing, Washing and Drying](#rad_r10_latent_image_chemistry) - *Radiology: Films and Processing*
+638. [The Darkroom: Layout, Illumination, Safe Light, Tests for Unsafe Illumination and Processing Equipment](#rad_r10_darkroom_equipment) - *Radiology: Films and Processing*
+639. [Manual Processing: Time Temperature Method, Solution Changing, Visual and Rapid Methods; Chemical Intensification](#rad_r10_manual_processing_methods) - *Radiology: Films and Processing*
+640. [Automatic Processing and Other Methods: Monobath, Day Light, Digitized (CR and DR) and Self Developing Films](#rad_r10_automatic_other_processing) - *Radiology: Films and Processing*
+641. [Principles of Shadow Casting and the Paralleling (Long Cone) Technique](#rad_r11_paralleling_technique) - *Radiology: Techniques*
+642. [Bisecting Angle (Short Cone) Technique and Comparison With the Paralleling Technique](#rad_r11_bisecting_angle_technique) - *Radiology: Techniques*
+643. [Modifications of the Periapical Technique for Special Situations](#rad_r11_periapical_modifications) - *Radiology: Techniques*
+644. [Bite Wing (Interproximal) Radiography](#rad_r11_bitewing_radiography) - *Radiology: Techniques*
+645. [Occlusal (Sandwich) Radiography](#rad_r11_occlusal_radiography) - *Radiology: Techniques*
+646. [Intraoral Localization Techniques: Buccal Object Rule, Right Angle Technique and Stereoscopy](#rad_r11_localization_techniques) - *Radiology: Techniques*
+647. [Extraoral Radiography: Indications, Drawbacks, Landmarks, Parameters, Equipment and Classification of Views](#rad_r12_extraoral_principles) - *Radiology: Techniques*
+648. [Projections for the Paranasal and Maxillary Sinuses (Granger, Caldwell, Occipitomental, Bregma Menton, Water's)](#rad_r12_sinus_projections) - *Radiology: Techniques*
+649. [Projections for the Mandible (PA, Rotated PA, Lateral Oblique)](#rad_r12_mandible_projections) - *Radiology: Techniques*
+650. [Base of Skull, Zygomatic Arch and TMJ Projections (Submentovertex, Jug Handle, Transcranial, Transpharyngeal, Transorbital, Reverse Towne's)](#rad_r12_skull_base_tmj_projections) - *Radiology: Techniques*
+651. [Skull Projections: Lateral Cephalogram, True Lateral, PA Cephalogram, PA Skull and Towne's](#rad_r12_skull_cephalometric_projections) - *Radiology: Techniques*
+652. [Panoramic Radiography: Principle, Focal Trough, Rotation Centers, Equipment, Procedure, Indications, Advantages and Limitations](#rad_r13_panoramic_principles) - *Radiology: Techniques*
+653. [Errors in Panoramic Radiography: Ghost Images, Positioning and Cassette Errors](#rad_r13_panoramic_errors) - *Radiology: Techniques*
+654. [Interpreting the Panoramic Image: Normal Landmarks, Air Spaces and Soft Tissue Shadows](#rad_r13_panoramic_landmarks) - *Radiology: Techniques*
+655. [Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -79916,6 +79931,1695 @@ Liver synthesis of factors **II, V, VII, IX, X** (factor V is not vitamin K depe
 
 ---
 
+<a id='om_m36_metabolism_overview'></a>
+## Metabolism and Nutritional Disturbances: Definitions and Classification
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Metabolism: sum total of tissue activity (TOM p924).
+- Protein need: 1 g per kg body weight (TOM p924).
+- Primary deficiency: poor intake; secondary: other causes (DMR p698-699).
+- Lipids: simple, compound, derived, miscellaneous (TOM p927).
+- Carbohydrates: mono, oligo, polysaccharide (TOM p930).
+
+> [!TIP]
+> **Clinical Pearl:** An alert dentist may see the early oral change before it becomes irreversible (DMR p699).
+
+> [!NOTE]
+> **Layman's Intuition — Kitchen of the Body:**
+> Goods come in, meals are cooked, waste goes out. Trouble at any counter spoils the whole kitchen.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Classify nutritional and metabolic disturbances with their oral importance.
+* **Short Notes (5 Marks each):** (a) Classification of nutritional disturbances; (b) Functions of lipids; (c) Classification of carbohydrates.
+* **Brief Answers (2 Marks each):** (1) Define metabolism; (2) Primary and secondary nutritional deficiency.
+
+### Say It Word for Word
+* **Metabolism (DMR):** "Metabolism may be defined as the sum total of tissue activity as considered in terms of physiochemical changes associated with and regulated by availability, utilization and disposal of proteins, carbohydrates, fats, vitamins, minerals, and water with the influence that the endocrinal system exerts on these processes." *(DMR p699)*
+
+
+#### 2. Nutrition
+
+### Two Kinds of Deficiency *(DMR p698-699)*
+* **Primary:** inadequate intake.
+* **Secondary:** raised metabolic rate, malabsorption, functional or organic gut disorder, raised excretion.
+
+Severity follows **intensity and duration**. Any change from normal metabolism is a disturbance of metabolism *(TOM p924)*.
+
+
+#### 3. Classification
+
+### Table 29.3 *(DMR p698)*
+
+| Group | Members |
+| :--- | :--- |
+| **Carbohydrate** | Hurler's syndrome, lipoid proteinosis, hereditary fructose intolerance, hypoglycemia |
+| **Protein** | Marasmus, kwashiorkor; amyloidosis A, B, C; porphyria: erythropoietic, hepatic |
+| **Lipid, non-lipid reticuloendotheliosis** | Hand-Schuller-Christian, Letterer-Siwe, eosinophilic granuloma |
+| **Lipid reticuloendotheliosis** | Gaucher's, Niemann-Pick; TOM adds Tay-Sachs *(TOM p927)* |
+| **Vitamin** | B complex, C, choline, inositol; A, D, E, K |
+| **Mineral** | Zinc: acrodermatitis enteropathica; calcium; phosphorus: hypophosphatasia, pseudohypophosphatasia; magnesium; sodium; potassium; iron: iron deficiency anemia, Plummer-Vinson syndrome; fluoride; iodine |
+| **Water** | Listed without detail |
+| **Others** | Malabsorption syndrome |
+
+
+#### 4. Proteins, Lipids, Carbohydrates
+
+### Proteins *(TOM p924)*
+In every living tissue; make cells, hormones, enzymes, plasma proteins, antibodies. **1 g/kg**; more in late pregnancy, lactation, infancy, childhood, adolescence.
+
+### Lipids *(TOM p927)*
+Hardly soluble in water; soluble in ether, chloroform, benzene.
+
+| Class | Meaning |
+| :--- | :--- |
+| **Simple** | Esters of fatty acid and alcohol: fats, waxes |
+| **Compound** | With another group added |
+| **Derived** | From hydrolysis of the first two |
+| **Miscellaneous** | Carotenoids, vitamins E and K |
+
+**Functions:** fuel; insulation; building blocks; essential fatty acids; nervous system; fat soluble vitamins; lipoprotein carries triglyceride and cholesterol.
+
+### Carbohydrates *(TOM p930)*
+**Mono:** glucose, fructose. **Oligo** (2 to 3 units): sucrose, maltose, lactose, raffinose. **Poly:** cellulose, starch, glycogen, dextrin. **Functions:** best energy source; fuel of the fetus; part of cell membrane.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Too little eaten is primary; eaten but lost is secondary** *(DMR p698-699)*.
+
+**Must-draw:** Tree of metabolic disturbances: carbohydrate, protein, lipid, vitamin, mineral, water, with one disease on each branch. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Primary versus Secondary Deficiency (DMR p698-699)
+
+| Type | Cause |
+| --- | --- |
+| Primary | Low intake |
+| Secondary | High metabolism, malabsorption, gut disease, loss |
+
+
+##### Mono, Oligo and Polysaccharide (TOM p930)
+
+| Type | Units | Example |
+| --- | --- | --- |
+| Mono | 1 | Glucose |
+| Oligo | 2 to 3 | Sucrose |
+| Poly | Many | Starch |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Tree of metabolic disturbances: carbohydrate, protein, lipid, vitamin, mineral, water, with one disease on each branch.
+
+
+### High-Yield Viva Voce Pearls
+- Define metabolism? (Answer: The sum total of tissue activity in the use and disposal of nutrients [DMR p699].)
+- Daily protein need? (Answer: 1 g per kg body weight [TOM p924].)
+- Primary nutritional deficiency? (Answer: From inadequate intake [DMR p698].)
+- Two causes of secondary deficiency? (Answer: Malabsorption and increased excretion [DMR p698-699].)
+- Three carbohydrate classes? (Answer: Mono, oligo and polysaccharides [TOM p930].)
+- Example of a disaccharide? (Answer: Sucrose [TOM p930].)
+- Four lipid classes? (Answer: Simple, compound, derived and miscellaneous [TOM p927].)
+- What carries cholesterol in blood? (Answer: Lipoprotein [TOM p927].)
+- A disturbance of carbohydrate metabolism? (Answer: Hurler's syndrome [DMR p698].)
+- A disturbance of zinc? (Answer: Acrodermatitis enteropathica [DMR p698].)
+- Two lipid storage diseases? (Answer: Gaucher's and Niemann-Pick disease [DMR p698].)
+- What does severity depend on? (Answer: Intensity and duration of the deficiency [DMR p699].)
+
+
+---
+
+<a id='om_m36_protein_energy_malnutrition'></a>
+## Protein Energy Malnutrition: Marasmus and Kwashiorkor
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Marasmus: overall food deficit; kwashiorkor: protein (TOM p924).
+- Age 1 to 3 years (TOM p925).
+- Kwashiorkor: edema, flaky paint skin, striped flag hair (TOM p925).
+- Red bald tongue, scalloped by teeth (TOM p925).
+- Late eruption, linear hypoplasia, less caries (TOM p925).
+
+> [!TIP]
+> **Clinical Pearl:** Edema separates kwashiorkor from marasmus at one look (TOM p925).
+
+> [!NOTE]
+> **Layman's Intuition — Empty House, Flooded House:**
+> In marasmus the shelves are bare. In kwashiorkor the walls lack bricks of protein, so water seeps in.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss types, clinical and oral manifestations and management of protein energy malnutrition.
+* **Short Notes (5 Marks each):** (a) Marasmus and kwashiorkor; (b) Oral manifestations of protein deficiency.
+* **Brief Answers (2 Marks each):** (1) Striped flag appearance; (2) Flaky paint dermatosis.
+
+### Say It Word for Word
+* **Marasmus:** "It is an overall deficit of food intake which results from near starvation with deficiency of protein and nonprotein nutrient" *(TOM p924)*
+* **Kwashiorkor:** "It is associated with primary dietary protein deficiency" *(TOM p924)*
+
+
+#### 2. Types and Etiology
+
+### Three Types *(TOM p924)*
+**Marasmus, kwashiorkor, marasmic kwashiorkor** (combined).
+
+### Causes *(TOM p924)*
+Long febrile illness, massive burns, large chronic ulcer; urinary infection, tuberculosis, parasites; hyperthyroidism and hypermetabolism; stress, starvation, vomiting, diarrhea.
+
+
+#### 3. Clinical Features
+
+### Two Children *(TOM p925)*
+
+| Feature | Marasmus | Kwashiorkor |
+| :--- | :--- | :--- |
+| **Body** | Emaciated; fat and muscle wasted | Less wasting; **general edema** |
+| **Hair** | Sparse | Thin, red; **striped flag** from good and bad periods |
+| **Skin** | Not stressed | **Flaky paint dermatosis** |
+| **Liver** | Not stressed | Large, fatty |
+| **Other** | Infantile gastroenteritis | |
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p925)*
+* **Tongue** bright red, smooth; in kwashiorkor swollen, **scalloped**.
+* **Lips:** bilateral angular cheilosis, fissures; circumoral pigment lost.
+* **Dry mouth**, yet **less caries**: no carbohydrate substrate.
+* Epithelium strips off, leaving a raw bleeding surface.
+* **Jaws** small; eruption late; incisors and molars grow slowly.
+* Gingiva and ligament degenerate. **Linear hypoplasia** of deciduous teeth.
+* **Maxillofacial gangrene** from necrotizing gingivitis.
+
+
+#### 5. Diagnosis and Management
+
+### Laboratory *(TOM p925)*
+Mild normocytic normochromic anemia; reticulocytes normal; marrow hypocellular.
+
+### Treatment *(TOM p925)*
+Antibiotics; **milk-based formula** with corn oil and maltodextrin.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Marasmus is all bone; kwashiorkor is all water** *(TOM p925)*.
+
+**Must-draw:** Two children: one skin and bone, one swollen with banded hair and flaking skin; tongue with scalloped edges. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Marasmus versus Kwashiorkor (TOM p924-925)
+
+| Feature | Marasmus | Kwashiorkor |
+| --- | --- | --- |
+| Lack | All food | Protein |
+| Edema | No | Yes |
+| Wasting | Severe | Less |
+| Hair | Sparse | Striped flag |
+
+
+##### Dry Mouth with Few Caries (TOM p925)
+
+| Factor | Effect |
+| --- | --- |
+| Xerostomia | Should raise caries (extra) |
+| No carbohydrate | Lowers caries |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two children: one skin and bone, one swollen with banded hair and flaking skin; tongue with scalloped edges.
+
+
+### High-Yield Viva Voce Pearls
+- Lack in marasmus? (Answer: Protein and all other food [TOM p924].)
+- Lack in kwashiorkor? (Answer: Dietary protein [TOM p924].)
+- Age? (Answer: 1 to 3 years [TOM p925].)
+- Which has edema? (Answer: Kwashiorkor [TOM p925].)
+- What is striped flag hair? (Answer: Bands from alternate poor and good nutrition [TOM p925].)
+- Skin in kwashiorkor? (Answer: Flaky paint dermatosis [TOM p925].)
+- Liver in kwashiorkor? (Answer: Enlarged and fatty [TOM p925].)
+- Tongue? (Answer: Bright red, smooth, may be scalloped [TOM p925].)
+- Why is caries reduced? (Answer: Lack of carbohydrate substrate [TOM p925].)
+- Defect of deciduous teeth? (Answer: Linear hypoplasia [TOM p925].)
+- Severe oral infection? (Answer: Maxillofacial gangrene [TOM p925].)
+- Anemia type? (Answer: Normocytic normochromic [TOM p925].)
+- Diet used? (Answer: Milk-based formula with corn oil and maltodextrin [TOM p925].)
+
+
+---
+
+<a id='om_m36_amyloidosis'></a>
+## Amyloidosis
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Amyloid protein laid down in tissues (TOM p925).
+- Type A secondary, B primary, C aging and local (TOM p925).
+- Macroglossia with yellow nodules and tooth marks (TOM p926).
+- Bluish, spongy gingiva; dry mouth (TOM p926).
+- Congo red: birefringence and dichroism (TOM p926).
+
+> [!TIP]
+> **Clinical Pearl:** A large firm tongue in an adult with fatigue and purpura: think of myeloma behind it (TOM p925-926).
+
+> [!NOTE]
+> **Layman's Intuition — Wax Poured in the Works:**
+> Wax slowly fills the machine. The tongue thickens, the heart stiffens, the kidney clogs.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss types, clinical and oral features, diagnosis and management of amyloidosis.
+* **Short Notes (5 Marks each):** (a) Oral manifestations of amyloidosis; (b) Forms of amyloid.
+* **Brief Answers (2 Marks each):** (1) Stain for amyloid; (2) Cause of macroglossia in amyloidosis.
+
+
+#### 2. Forms and Types
+
+### Forms of Amyloid *(TOM p925)*
+
+| Form | Seen in |
+| :--- | :--- |
+| **A (secondary)** | Long inflammation, genetic disease, familial Mediterranean fever |
+| **B (primary)** | Immunoglobulin **light chain** origin; multiple myeloma, macroglobulinemia |
+| **C** | Aging, localized, pheochromocytoma |
+
+### Types of Disease *(TOM p925)*
+Primary; with multiple myeloma (adults); secondary to chronic inflammation; localized (skin, bladder, airway); familial (Mediterranean, polyneuropathy); hormone related (endocrine tumors).
+
+### Causes *(TOM p925)*
+Rheumatoid arthritis; tuberculosis, osteomyelitis, regional enteritis, ulcerative colitis; myeloma, Hodgkin's lymphoma, renal cell carcinoma.
+
+
+#### 3. Clinical Features
+
+### Body *(TOM p925-926)*
+* **Kidney, heart, gut**, liver, airway, skin, eye, adrenal, nerve, spleen.
+* Fatigue, ankle edema, dyspnea, paresthesia, orthostatic hypotension, weight loss.
+* **Purpura**; **waxy lesions** of eyelid, nasolabial fold, neck, axilla, perineum that bleed on pressure.
+* **Congestive cardiac failure**; large liver, malabsorption, colitis.
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p926)*
+* Hard to chew, swallow, talk; **vocal cord paresis** from deposits in the upper larynx.
+* **Macroglossia** in primary and secondary forms: submucosa and muscle; **garnet-colored** swellings, **yellow nodules** on the lateral border, **tooth marks**, less movement; nodules of cheek and lip.
+* **Gingiva** bluish, spongy, hypertrophied.
+* **Xerostomia** from the salivary glands. Yellow nodules of the face.
+
+
+#### 5. Diagnosis and Management
+
+### Tests *(TOM p926)*
+**Congo red:** birefringence and dichroism. **99mTc scan** finds soft-tissue deposits.
+
+### Treatment *(TOM p926)*
+**Melphalan**; melphalan with prednisone and fluoxymesterone; renal transplant; **debulking** of the tongue.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Waxy skin, big tongue, Congo red** *(TOM p926)*.
+
+**Must-draw:** Large tongue with yellow lateral nodules and tooth marks, a waxy eyelid, and an amyloid deposit under Congo red. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Primary versus Secondary Amyloid (TOM p925)
+
+| Feature | Primary, B | Secondary, A |
+| --- | --- | --- |
+| Origin | Immunoglobulin light chain | Fibrillar protein, unknown origin |
+| Disease | Myeloma | Chronic inflammation |
+
+
+##### Macroglossia of Amyloid versus Acromegaly (TOM p860, p926)
+
+| Feature | Amyloidosis | Acromegaly |
+| --- | --- | --- |
+| Tongue | Nodular, garnet and yellow | Smooth large (extra) |
+| Jaw | Normal | Class III |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Large tongue with yellow lateral nodules and tooth marks, a waxy eyelid, and an amyloid deposit under Congo red.
+
+
+### High-Yield Viva Voce Pearls
+- What is amyloidosis? (Answer: Deposition of amyloid in tissue [TOM p925].)
+- Which form comes from light chains? (Answer: Type B, primary [TOM p925].)
+- Disease linked to type A? (Answer: Familial Mediterranean fever and chronic inflammation [TOM p925].)
+- Tumor linked to type B? (Answer: Multiple myeloma [TOM p925].)
+- Commonest oral sign? (Answer: Macroglossia [TOM p926].)
+- Color of tongue swellings? (Answer: Garnet, with yellowish nodules on the border [TOM p926].)
+- Gingiva? (Answer: Bluish, spongy and hypertrophied [TOM p926].)
+- Why is speech difficult? (Answer: Paresis of the vocal cord from deposits [TOM p926].)
+- Skin lesion? (Answer: Waxy lesions that bleed on pressure [TOM p926].)
+- Stain? (Answer: Congo red [TOM p926].)
+- What does the stain show? (Answer: Birefringence and dichroism [TOM p926].)
+- Alkylating agent used? (Answer: Melphalan [TOM p926].)
+- Surgery for the tongue? (Answer: Debulking [TOM p926].)
+
+
+---
+
+<a id='om_m36_porphyria'></a>
+## Porphyria
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Enzyme defect in heme formation; porphyrins collect (TOM p926).
+- Erythropoietic: marrow; hepatic: liver (TOM p926).
+- First sign: red urine (TOM p926).
+- Red-brown teeth glow red in ultraviolet light (TOM p926).
+- Stop trigger drugs; heme arginate, glucose (TOM p926).
+
+> [!TIP]
+> **Clinical Pearl:** Before giving a new drug to a patient with acute porphyria ask the physician: drugs trigger the attack (TOM p926).
+
+> [!NOTE]
+> **Layman's Intuition — Blocked Assembly Line:**
+> One worker is missing, so half-made red parts pile up and spill into urine, skin and teeth.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p935, Marked TB; Others Predicted)
+* **Long Essay (15 Marks):** **[TB]** Classify porphyria and discuss in detail about clinical features, oral manifestation and management.
+* **Short Notes (5 Marks each):** (a) Classification of porphyria; (b) Teeth in porphyria.
+* **Brief Answers (2 Marks each):** (1) First sign of porphyria; (2) Urine test in porphyria.
+
+### Say It Word for Word
+* **Porphyria:** "It is a group of disorders in which there is defect in enzymes involved in heme mechanism." *(TOM p926)*
+
+
+#### 2. Classification
+
+### Two Sites *(TOM p926; DMR p698)*
+
+| Site | Types |
+| :--- | :--- |
+| **Erythropoietic** (marrow, developing red cells) | Uroporphyria; protoporphyria |
+| **Hepatic** (liver) | Acute intermittent; variegate; cutanea tarda (printed cutaneous); hereditary coproporphyria |
+
+
+#### 3. Clinical Features
+
+### Body *(TOM p926)*
+* Non-sex-linked **recessive**; sexes equal.
+* **Red urine** with uroporphyrin: at birth or in the first two years.
+* **Photosensitivity:** not in the newborn; comes with sunlight.
+* **Vesicles and bullae** of face, back, hands; fluid **fluoresces red**; slow healing, depressed pigmented scars.
+* **Anemia** often.
+* **Hepatic form:** abdominal crisis, psychological symptoms, loss of myelin.
+
+
+#### 4. Oral Manifestations
+
+### Mouth *(TOM p926)*
+* **Teeth:** porphyrin binds **calcium phosphate** in dentin; both dentitions **red or brownish**, red fluorescence in ultraviolet light.
+* **Mucosa:** bullous, erosive lesions.
+* Atrophic **cheilitis**; advanced **periodontal disease**.
+
+
+#### 5. Diagnosis and Management
+
+### Tests *(TOM p926)*
+Red urine, photophobia, oral ulcers. Urine: **5-aminolevulinic acid and porphobilinogen**.
+
+### Treatment *(TOM p926)*
+**Venesection** cuts hepatic iron. **Stop trigger drugs.** Intravenous **heme arginate**, fluid, electrolytes, glucose.
+
+Erythropoietic porphyria with hemolysis is also in the blood chapter *(TOM p889)*.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Red urine first, red teeth later, red glow always** *(TOM p926)*.
+
+**Must-draw:** Heme pathway with a broken step; marrow and liver as two sites; red-brown tooth glowing in ultraviolet light. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Erythropoietic versus Hepatic (TOM p926)
+
+| Feature | Erythropoietic | Hepatic |
+| --- | --- | --- |
+| Site | Marrow | Liver |
+| Main signs | Skin and teeth | Abdomen, nerves, mind |
+
+
+##### Two Chapters on Porphyria (TOM p889, p926)
+
+| Page | Treatment given |
+| --- | --- |
+| p889 | Splenectomy |
+| p926 | Venesection, stop drugs, heme arginate |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Heme pathway with a broken step; marrow and liver as two sites; red-brown tooth glowing in ultraviolet light.
+
+
+### High-Yield Viva Voce Pearls
+- Basic defect? (Answer: Enzyme defect in heme formation [TOM p926].)
+- Two main groups? (Answer: Erythropoietic and hepatic [TOM p926].)
+- Name the hepatic types? (Answer: Acute intermittent, variegate, cutanea tarda and hereditary coproporphyria [TOM p926].)
+- Inheritance? (Answer: Non-sex-linked recessive [TOM p926].)
+- First sign? (Answer: Red urine [TOM p926].)
+- Cause of photosensitivity? (Answer: Porphyrin in the skin [TOM p926].)
+- Why do teeth take up porphyrin? (Answer: It has affinity for calcium phosphate [TOM p926].)
+- Color of the teeth? (Answer: Red or brownish [TOM p926].)
+- Ultraviolet test? (Answer: Red fluorescence [TOM p926].)
+- Urine findings? (Answer: 5-aminolevulinic acid and porphobilinogen [TOM p926].)
+- Why venesection? (Answer: To reduce hepatic iron overload [TOM p926].)
+- Drug given intravenously? (Answer: Heme arginate [TOM p926].)
+- Signs of the hepatic form? (Answer: Abdominal crisis and psychological symptoms [TOM p926].)
+
+
+---
+
+<a id='om_m36_lch_clinical'></a>
+## Langerhans Cell Histiocytosis: Names, Variants and Clinical Features
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Abnormal proliferation of Langerhans cells or precursors (DMR p699).
+- Hand-Schuller-Christian, Letterer-Siwe, eosinophilic granuloma (TOM p927).
+- Triad: punched-out skull, exophthalmos, diabetes insipidus (TOM p927).
+- Letterer-Siwe: infant, rash, fever, fatal (TOM p927; DMR p701).
+- 10 percent have oral lesions, often first (DMR p699).
+
+> [!TIP]
+> **Clinical Pearl:** Socket that will not heal in a child with loose teeth: biopsy the granulation tissue (TOM p928).
+
+> [!NOTE]
+> **Layman's Intuition — Guards Who Turned Raiders:**
+> Cells meant to guard the skin multiply and break into bone. In a baby the raid is everywhere at once.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss Langerhans cell histiocytosis: variants, clinical, oral and radiographic features and management.
+* **Short Notes (5 Marks each):** (a) Hand-Schuller-Christian disease; (b) Letterer-Siwe disease; (c) Eosinophilic granuloma.
+* **Brief Answers (2 Marks each):** (1) Triad of Hand-Schuller-Christian disease; (2) Histiocytosis X.
+
+### Say It Word for Word
+* **Langerhans cell histiocytosis (DMR):** "The disorders included in the category of Langerhan's cell histiocytosis (LCH) are abnormalities that result from the abnormal proliferation of Langerhan's cells or their precursors." *(DMR p699)*
+* **Letterer-Siwe disease:** "It is an acute fulminating disease, which invariably occurs in infants usually before the age of 3 years." *(TOM p927)*
+
+
+#### 2. History of the Names
+
+### Time Line *(TOM p927)*
+
+| Year | Name | Event |
+| :--- | :--- | :--- |
+| **1893** | Hand | Child: diabetes insipidus, large liver and spleen, punched-out skull |
+| **1915, 1920** | Schuller; Christian | Same picture |
+| **1924, 1933** | Letterer; Siwe | Infant: fever, large organs, petechiae |
+| **1940** | Otani and Ehrlich | Seven solitary granulomas of bone |
+| **1953** | Lichtenstein | **Histiocytosis X** |
+| **Now** | | **Langerhans cell histiocytosis** |
+
+Once thought a disturbance of lipid metabolism; TOM ties Hand-Schuller-Christian disease to **cholesterol** error.
+
+
+#### 3. Classification
+
+### Old and New *(TOM p927; DMR p699)*
+* **Old:** eosinophilic granuloma (solitary); Hand-Schuller-Christian (chronic disseminated, xanthomatosis, multifocal); Letterer-Siwe (acute disseminated).
+* **New:** **nonmalignant** (unifocal or multifocal eosinophilic granuloma) and **malignant** (Letterer-Siwe, variants of histiocytic lymphoma). All forms are **clonal**.
+
+
+#### 4. Clinical Features
+
+### Compared *(TOM p927-928; DMR p699-701)*
+
+| Feature | Hand-Schuller-Christian | Letterer-Siwe | Eosinophilic granuloma |
+| :--- | :--- | :--- | :--- |
+| **Age** | Under 5; up to third decade *(DMR)* | Under 1 *(TOM)*, under 3 *(TOM, DMR)* | Older child, young adult |
+| **Sex** | Boys 2:1 | Not given | Male 2:1 |
+| **Main signs** | **Triad**; facial asymmetry; otitis media; papules, nodules | **Skin rash** of trunk, scalp, limbs; spiking low fever; large spleen, liver, nodes; lung, gut; anemia, hemorrhage | **Local dull pain**, swelling; round, well-marked bone lesion |
+| **Sites** | Skull, face | Whole body | Skull, mandible, femur, humerus, rib; pelvis *(DMR)*; rarely soft tissue |
+| **Course** | Chronic, comes and goes; many fatal *(DMR)* | Fulminating, fatal | Best (implied); tissue soft brown, later gray and fibrous |
+
+
+#### 5. Oral Manifestations
+
+### By Form *(TOM p928; DMR p699-701)*
+* **Hand-Schuller-Christian:** sore mouth, ulcers, halitosis, bad taste, loose sore teeth, early exfoliation, **sockets do not heal**, alveolar loss.
+* **Letterer-Siwe:** ulcers, **gingival hyperplasia**, diffuse jaw destruction, early loss of teeth.
+* **Eosinophilic granuloma:** jaw swelling, soft mass, bleeding gingiva, pain, ulcer; mimics **juvenile periodontitis**; teeth slough.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Skull, eye, thirst** *(TOM p927)*.
+
+**Must-draw:** Child's head with punched-out skull holes, bulging eye and a water glass; infant with trunk rash; jaw with one round hole. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three Forms at a Glance (TOM p927-928)
+
+| Form | Patient | Clue |
+| --- | --- | --- |
+| Hand-Schuller-Christian | Child | Triad |
+| Letterer-Siwe | Infant | Rash and fever |
+| Eosinophilic granuloma | Young adult | Solitary bone lesion |
+
+
+##### Age in Letterer-Siwe Disease (TOM p927; DMR p701)
+
+| Place | Age |
+| --- | --- |
+| TOM, variant | Before 3 years |
+| TOM, clinical | Under 1 year |
+| DMR | Below 3 years |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Child's head with punched-out skull holes, bulging eye and a water glass; infant with trunk rash; jaw with one round hole.
+
+
+### High-Yield Viva Voce Pearls
+- Old collective name? (Answer: Histiocytosis X [TOM p927].)
+- Who proposed histiocytosis X? (Answer: Lichtenstein in 1953 [TOM p927].)
+- Classic triad? (Answer: Punched-out skull lesions, exophthalmos and diabetes insipidus [TOM p927].)
+- Which form is fulminating? (Answer: Letterer-Siwe disease [TOM p927].)
+- Which form is solitary? (Answer: Eosinophilic granuloma [TOM p927].)
+- First sign of Letterer-Siwe disease? (Answer: Skin rash of trunk, scalp and extremities [TOM p927].)
+- Sex ratio in eosinophilic granuloma? (Answer: Male to female 2:1 [TOM p928].)
+- What does the jaw lesion mimic? (Answer: Juvenile periodontitis [TOM p928].)
+- What happens to extraction sockets? (Answer: They fail to heal [TOM p928].)
+- How many have oral lesions? (Answer: About 10 percent [DMR p699].)
+- Gingiva in Letterer-Siwe disease? (Answer: Hyperplasia [TOM p928].)
+- Is it clonal? (Answer: Yes, all forms [DMR p699].)
+- Other name of Hand-Schuller-Christian disease? (Answer: Chronic disseminated histiocytosis X or xanthomatosis [TOM p927].)
+
+
+---
+
+<a id='om_m36_lch_radiology'></a>
+## Langerhans Cell Histiocytosis: Radiographic Features, Diagnosis and Management
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Punched-out lucency without cortical margin (TOM p928).
+- Scooped-out alveolar bone, starting at mid root (DMR p701).
+- Floating teeth, little root resorption (TOM p928).
+- Birbeck granules: rod-shaped (TOM p929).
+- Curettage, radiation, intralesional steroid, chemotherapy (TOM p929).
+
+> [!TIP]
+> **Clinical Pearl:** Periodontitis starts at the crest; histiocytosis starts at mid root and scoops the bone (DMR p701).
+
+> [!NOTE]
+> **Layman's Intuition — Ice Cream Scoop:**
+> Bone is scooped from the middle of the root, the edges stay, and the teeth are left floating.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Describe radiographic features, differential diagnosis and management of Langerhans cell histiocytosis.
+* **Short Notes (5 Marks each):** (a) Floating teeth appearance; (b) Scooped-out appearance; (c) Differential diagnosis of eosinophilic granuloma.
+* **Brief Answers (2 Marks each):** (1) Birbeck granules; (2) Punched-out lesion.
+
+
+#### 2. Radiographic Features by Form
+
+### Table *(TOM p928; DMR p701)*
+
+| Form | Signs |
+| :--- | :--- |
+| **Hand-Schuller-Christian** | **Skull:** front of vault, floor of anterior and middle fossa; also long bones, mandible. Lucent, sharp, no cortex, **punched out**. Alveolar: starts below the crest, mesial and distal crest stay: **scooped out** |
+| **Letterer-Siwe** | **Floating teeth** above the mandibular canal, mostly posterior; displaced teeth and follicles; pathological fracture |
+| **Eosinophilic granuloma** | Mandible more, **posterior and ramus**; one or many; round or elliptical; punched out, border rarely hyperostotic; floating teeth; **periosteal new bone**; sclerosis if infected |
+
+
+#### 3. Fine Points
+
+### DMR Adds *(DMR p700-701)*
+* Alveolar lesion begins at **mid root**, grows in a circle, then takes the crest.
+* **Lamina dura** lost; only minor root resorption.
+* Periosteal bone, commoner with **intraosseous** lesions, looks like that of inflammation.
+* Foci may join in time: hanging tooth look.
+* **CT:** outer cortex and soft tissue. **Nuclear scan:** other bones.
+
+
+#### 4. Diagnosis and Differential
+
+### Biopsy and Blood *(TOM p929)*
+**Langerhans cells** with rod-shaped **Birbeck granules**; plasma cells, lymphocytes, giant cells. Anemia; less often low white cells, platelets. **Serum cholesterol normal, tissue cholesterol raised.**
+
+### Differential *(TOM p929; DMR p701)*
+
+| Disease | Difference |
+| :--- | :--- |
+| **Oral carcinoma** | Older; irregular border |
+| **Periodontal disease** | Starts at the crest; condensing osteitis |
+| **Primordial, dentigerous cyst** | Rounder, corticated |
+| **Benign giant cell tumor** | Bone inside, expansion |
+| **Traumatic bone cyst** | Better defined |
+| **Fibrous dysplasia** | Marked, corticated border |
+| **Apical infection** | Dead pulp |
+| **Cherubism** | Bilateral, jaws only |
+| **Metastatic carcinoma** | Known primary; rare in children |
+| **Leukemia** | Starts deep in the medulla; histiocytosis at the crest |
+| **Multiple myeloma** | Albumin-globulin ratio reversed; **Bence Jones** protein |
+
+
+#### 5. Management
+
+### By Extent *(TOM p929; DMR p701)*
+**Curettage** or excision; limited **radiation** if out of reach; **intralesional corticosteroid**; disseminated: **prednisolone, vinblastine, etoposide, cyclophosphamide**.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Punched, scooped, floating** *(TOM p928)*.
+
+**Must-draw:** Skull with sharp round holes, and a mandible with molars floating in a scooped-out lucency; rod-shaped Birbeck granule. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Histiocytosis versus Periodontitis (DMR p701)
+
+| Feature | Histiocytosis | Periodontitis |
+| --- | --- | --- |
+| Starts | Mid root | Crest |
+| Shape | Scooped out | Down the root surface |
+| Border | No sclerosis | Condensing osteitis |
+
+
+##### Local versus Disseminated Disease (TOM p929)
+
+| Extent | Treatment |
+| --- | --- |
+| Local | Curettage, steroid injection |
+| Disseminated | Chemotherapy |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Skull with sharp round holes, and a mandible with molars floating in a scooped-out lucency; rod-shaped Birbeck granule.
+
+
+### High-Yield Viva Voce Pearls
+- Typical border in the skull? (Answer: Punched out, without cortical margin [TOM p928].)
+- Why scooped out? (Answer: Destruction starts below the crest and the crest remains at the sides [TOM p928].)
+- Where does the alveolar lesion begin? (Answer: Mid root region [DMR p701].)
+- What is floating teeth? (Answer: Teeth standing in space after bone support is lost [TOM p928].)
+- Common jaw site? (Answer: Posterior mandible and ramus [DMR p701].)
+- Diagnostic granule? (Answer: Birbeck granule [TOM p929].)
+- Shape of the granule? (Answer: Rod shaped [TOM p929].)
+- Serum cholesterol? (Answer: Normal, but tissue cholesterol is raised [TOM p929].)
+- How is leukemia different? (Answer: It begins deep in the medulla [TOM p929].)
+- Protein that suggests myeloma? (Answer: Bence Jones protein [TOM p929].)
+- Treatment of a local lesion? (Answer: Curettage or excision [TOM p929].)
+- Drugs for disseminated disease? (Answer: Prednisolone, vinblastine, etoposide and cyclophosphamide [TOM p929].)
+- Is root resorption marked? (Answer: No, only minor [DMR p701].)
+
+
+---
+
+<a id='om_m36_gaucher_disease'></a>
+## Gaucher's Disease
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Lack of glucocerebrosidase; autosomal recessive (TOM p929).
+- Type I no brain, II acute, III subacute (TOM p929).
+- Large spleen, liver, nodes; bleeding; pingueculae (TOM p929).
+- Porous jaws; worm-eaten premolar and molar bone (TOM p929).
+- Crumpled silk cytoplasm; enzyme replacement (TOM p929).
+
+> [!TIP]
+> **Clinical Pearl:** Extraction in the affected area may bleed badly: check platelets first (TOM p929).
+
+> [!NOTE]
+> **Layman's Intuition — Crumpled Paper in the Bin:**
+> The shredder is missing, so the bin cells fill with crumpled waste and swell the spleen and marrow.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p935, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) **[TB]** Gaucher disease; (b) Radiographic features of Gaucher's disease; (c) Types of Gaucher's disease.
+* **Long Essay (15 Marks):** Discuss Gaucher's disease.
+* **Brief Answers (2 Marks each):** (1) Pingueculae; (2) Gaucher cell; (3) Enzyme lacking in Gaucher's disease.
+
+### Say It Word for Word
+* **Gaucher's disease (DMR):** "This is a familial derangement of lipid metabolism." *(DMR p702)*
+
+
+#### 2. Cause and Types
+
+### Defect *(TOM p929)*
+Faulty metabolism of **kerasin**. No **glucocerebrosidase**: glucosylceramide fills lysosomes of macrophages and monocytes, chiefly in marrow.
+
+### Types *(TOM p929; DMR p702)*
+
+| Type | Feature |
+| :--- | :--- |
+| **I** chronic, non-neuronopathic | No cerebral involvement |
+| **II** acute, infantile, neuronopathic | Large liver and spleen, central nervous system |
+| **III** subacute neuronopathic | Like II, later and longer |
+
+
+#### 3. Clinical Features
+
+### Body and Mouth *(TOM p929; DMR p702)*
+* Mostly **adults**, slow. Large nodes, spleen, less so liver.
+* **Bone pain** from marrow; anemia, **thrombocytopenia**.
+* **Bleeding** of nose and **gums**, and after extraction.
+* Pigmented skin; **pingueculae:** thick brownish conjunctival tissue.
+* Infantile form: death within the first year *(TOM)*; death usually before 3 years *(DMR)*.
+
+
+#### 4. Radiographic Features
+
+### Bone *(TOM p929; DMR p702)*
+* Gaucher cells replace marrow: **rarefaction**.
+* **Generalized porosity** of both jaws, trabeculae lost, thin mandibular cortex.
+* **Pseudocystic lucencies** in mandibular molar, premolar and mental region and maxillary premolar region: **worm eaten**; also in long bones. Lamina dura lost.
+
+
+#### 5. Diagnosis and Management
+
+### Biopsy *(TOM p929)*
+Spleen, liver: **Gaucher cell**, round, pale, small eccentric nucleus, **wrinkled or crumpled silk** cytoplasm.
+
+### Treatment *(TOM p929; DMR p702)*
+**Macrophage-targeted glucocerebrosidase**, purified or recombinant.
+
+
+#### 6. Viva Pearls & Must-Draw
+
+* **Crumpled silk cell, worm-eaten jaw** *(TOM p929)*.
+
+**Must-draw:** Pale cell with a small side nucleus and silk-like folds, and a mandible with worm-eaten premolar and molar bone. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Gaucher's versus Niemann-Pick (TOM p929-930)
+
+| Feature | Gaucher's | Niemann-Pick |
+| --- | --- | --- |
+| Enzyme | Glucocerebrosidase | Sphingomyelinase |
+| Cell | Crumpled silk | Foam cell |
+| Death | Infant form early; adult slow | Within 3 years |
+
+
+##### Death in Gaucher's Disease: Two Books (TOM p929; DMR p702)
+
+| Book | Statement |
+| --- | --- |
+| TOM | Infantile form within the first year |
+| DMR | Usually before 3 years |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Pale cell with a small side nucleus and silk-like folds, and a mandible with worm-eaten premolar and molar bone.
+
+
+### High-Yield Viva Voce Pearls
+- Enzyme lacking? (Answer: Glucocerebrosidase [TOM p929].)
+- Inheritance? (Answer: Autosomal recessive [TOM p929].)
+- Which type spares the brain? (Answer: Type I [TOM p929].)
+- What are pingueculae? (Answer: Thick brown conjunctival fibrous tissue [TOM p929].)
+- Why do gums bleed? (Answer: Thrombocytopenia is present [TOM p929].)
+- Why bone pain? (Answer: Marrow changes [TOM p929].)
+- Jaw appearance? (Answer: Generalized porosity with worm-eaten areas [TOM p929].)
+- Site in the mandible? (Answer: Molar and premolar region [DMR p702].)
+- Cytoplasm of the Gaucher cell? (Answer: Wrinkled or crumpled silk [TOM p929].)
+- Position of its nucleus? (Answer: Eccentric [TOM p929].)
+- Treatment? (Answer: Enzyme replacement [TOM p929].)
+- Risk at extraction? (Answer: Bleeding [TOM p929].)
+
+
+---
+
+<a id='om_m36_niemann_pick_tay_sachs'></a>
+## Niemann-Pick Disease and Tay-Sachs Disease
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Niemann-Pick: lack of sphingomyelinase (TOM p930).
+- Large liver and spleen, slow growth, nerve signs (TOM p930).
+- Foam cells with lipid droplets (TOM p930).
+- Tay-Sachs: lack of hexosaminidase A (TOM p930).
+- Death within 3 years; at 3 to 5 years (TOM p930).
+
+> [!TIP]
+> **Clinical Pearl:** Both are infant diseases met as a family history rather than in the chair (extra; facts TOM p930).
+
+> [!NOTE]
+> **Layman's Intuition — Two Stores Never Emptied:**
+> In one the shelves fill with foam, in the other the brain's own wires are buried under stock.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Niemann-Pick disease; (b) Tay-Sachs disease.
+* **Brief Answers (2 Marks each):** (1) Foam cell; (2) Enzyme lacking in Tay-Sachs disease.
+
+
+#### 2. Niemann-Pick Disease
+
+### Features *(TOM p930)*
+* **Sphingomyelin lipidosis:** phospholipid stored.
+* Lungs, liver, nervous system. **Hepatosplenomegaly**, poor physical and mental growth, severe nerve disturbance.
+* **Biopsy: foam cell**, large reticuloendothelial cell with many lipid droplets.
+* Symptomatic care; death within **3 years**. Enzyme replacement, organ transplant, **genetic counseling**.
+
+
+#### 3. Tay-Sachs Disease
+
+### Features *(TOM p930)*
+No **hexosaminidase A**: **ganglioside** fills lysosomes of **neurons**. Heterogeneous; nerve degeneration after birth; death at **3 to 5 years**.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Pick has foam, Sachs has ganglioside** *(TOM p930)*.
+
+**Must-draw:** Foam cell full of droplets beside a neuron swollen with ganglioside. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Niemann-Pick versus Tay-Sachs (TOM p930)
+
+| Feature | Niemann-Pick | Tay-Sachs |
+| --- | --- | --- |
+| Enzyme | Sphingomyelinase | Hexosaminidase A |
+| Stored | Phospholipid | Ganglioside |
+| Site | Liver, spleen, lung, nerve | Neuron |
+
+
+##### Age at Death (TOM p930)
+
+| Disease | Age |
+| --- | --- |
+| Niemann-Pick | Within 3 years |
+| Tay-Sachs | 3 to 5 years |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Foam cell full of droplets beside a neuron swollen with ganglioside.
+
+
+### High-Yield Viva Voce Pearls
+- Another name for Niemann-Pick disease? (Answer: Sphingomyelin lipidosis [TOM p930].)
+- Enzyme lacking in it? (Answer: Sphingomyelinase [TOM p930].)
+- What is stored? (Answer: Phospholipid [TOM p930].)
+- Organs involved? (Answer: Lungs, liver and nervous system [TOM p930].)
+- Typical cell? (Answer: Foam cell [TOM p930].)
+- What fills the foam cell? (Answer: Lipid droplets [TOM p930].)
+- Survival? (Answer: Death usually within 3 years of age [TOM p930].)
+- Enzyme lacking in Tay-Sachs disease? (Answer: Hexosaminidase A [TOM p930].)
+- What collects in Tay-Sachs disease? (Answer: Ganglioside [TOM p930].)
+- In which cells? (Answer: Neurons [TOM p930].)
+- Age at death in Tay-Sachs disease? (Answer: 3 to 5 years [TOM p930].)
+- Advice to the family? (Answer: Genetic counseling [TOM p930].)
+
+
+---
+
+<a id='om_m36_hurler_syndrome'></a>
+## Hurler's Syndrome
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Mucopolysaccharide disturbance; autosomal recessive (TOM p930).
+- Seen by 2 years; death before puberty (TOM p930).
+- Large head, saddle nose, corneal clouding, claw hand (TOM p930).
+- Short broad mandible, prominent gonion, spaced small teeth (TOM p930).
+- Lucencies like dentigerous cysts (TOM p930-931).
+
+> [!TIP]
+> **Clinical Pearl:** Child with coarse face, open mouth and several dentigerous-cyst-like lucencies: test the urine (TOM p930-931).
+
+> [!NOTE]
+> **Layman's Intuition — Glue That Is Never Cleaned:**
+> Sugar glue collects in every joint and organ, so the face coarsens and the fingers stick in a bend.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (The Textbook's Own Questions, TOM p935, Marked TB; Others Predicted)
+* **Short Notes (5 Marks each):** (a) **[TB]** Hurler syndrome; (b) Oral manifestations of Hurler's syndrome.
+* **Long Essay (15 Marks):** Discuss Hurler's syndrome.
+* **Brief Answers (2 Marks each):** (1) Claw hand; (2) Gargoyle cells.
+
+### Say It Word for Word
+* **Hurler's syndrome:** "It is disturbance of mucopolysaccharide metabolism, which is characterized by elevated mucopolysaccharide excretion ratio and an excessive intracellular accumulation of chondroitin sulphate B and heparin sulphate in those tissue and organ where they are normally found." *(TOM p930)*
+
+
+#### 2. Clinical Features
+
+### Child *(TOM p930; DMR p702)*
+
+| Part | Sign |
+| :--- | :--- |
+| **Head** | Large, prominent forehead |
+| **Eyes** | Hypertelorism, puffy lids, bushy brows, **corneal clouding** |
+| **Nose** | Broad saddle nose, wide nostrils, noisy breathing |
+| **Mouth** | Thick lips, large tongue, open |
+| **Trunk** | Short neck, spinal defect, large liver and spleen, big abdomen |
+| **Limbs** | **Claw hand** from flexion contracture |
+| **Mind** | Mentally challenged *(DMR)* |
+
+DMR ascribes it to deficiency of mucopolysaccharides; TOM to their **accumulation**.
+
+
+#### 3. Oral and Radiographic Features
+
+### Jaws *(TOM p930-931; DMR p702)*
+* Mandible **short and broad**; **prominent gonions**, wide intergonial distance.
+* Teeth small, misshapen, **spaced**. Gingival hyperplasia; poor hygiene *(DMR)*.
+* **Radiograph:** local bone destruction, seen as **hyperplastic dental follicles** and resembling dentigerous cyst.
+
+
+#### 4. Diagnosis and Management
+
+### Tests *(TOM p931)*
+Mucopolysaccharide in **urine** and in liver, spleen, nerve, cartilage, bone, heart. Fibroblasts become **clear (gargoyle) cells**.
+
+### Outcome *(TOM p930-931; DMR p702)*
+No treatment. Death before **10 years** from pneumonia and cardiac failure; elsewhere before or at puberty.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Big head, clawed hand, broad jaw, cyst-like follicles** *(TOM p930-931)*.
+
+**Must-draw:** Child's face with big forehead, saddle nose, thick lips; claw hand; short broad mandible with a cyst-like follicle. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Hurler's versus Cretinism (TOM p863, p930)
+
+| Feature | Hurler's | Cretinism |
+| --- | --- | --- |
+| Cause | Mucopolysaccharide | Thyroid hormone lack |
+| Cornea | Clouded | Not described |
+| Treatment | None | Thyroxine |
+
+
+##### Hurler Lucency versus Dentigerous Cyst (TOM p930-931)
+
+| Feature | Hurler's | Dentigerous cyst |
+| --- | --- | --- |
+| Nature | Hyperplastic follicle | True cyst |
+| Other signs | Coarse face, claw hand | None |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Child's face with big forehead, saddle nose, thick lips; claw hand; short broad mandible with a cyst-like follicle.
+
+
+### High-Yield Viva Voce Pearls
+- What is disturbed? (Answer: Mucopolysaccharide metabolism [TOM p930].)
+- Inheritance? (Answer: Autosomal recessive [TOM p930].)
+- Two substances that collect? (Answer: Chondroitin sulfate B and heparin sulfate [TOM p930].)
+- Age it appears? (Answer: Within the first two years [TOM p930].)
+- Nose? (Answer: Broad saddle nose [TOM p930].)
+- Cornea? (Answer: Progressive clouding [TOM p930].)
+- Hand? (Answer: Claw hand [TOM p930].)
+- Mandible? (Answer: Short, broad with prominent gonions [TOM p930].)
+- Teeth? (Answer: Small, misshapen and spaced [TOM p930].)
+- Radiographic lesion resembles? (Answer: Dentigerous cyst [TOM p931].)
+- What is it really? (Answer: Hyperplastic dental follicle [TOM p930].)
+- Special cell? (Answer: Clear or gargoyle cell [TOM p931].)
+- Causes of death? (Answer: Pneumonia and cardiac failure [TOM p931].)
+
+
+---
+
+<a id='om_m36_fructose_intolerance_hypoglycemia'></a>
+## Hereditary Fructose Intolerance, Lipoid Proteinosis and Hypoglycemia
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Fructose 1-phosphate aldolase lacking (TOM p931).
+- Aversion to sweets, few caries (TOM p931).
+- Hypoglycemia: hunger, sweat, tremor, confusion (TOM p931).
+- Conscious: orange juice; unconscious: glucagon 1 mg (TOM p931).
+- Child glucagon 0.025 mg/kg (TOM p931).
+
+> [!TIP]
+> **Clinical Pearl:** Diabetic patient turns odd, sweaty and drunk-like in the chair: give sugar at once (TOM p931).
+
+> [!NOTE]
+> **Layman's Intuition — Phone at One Percent:**
+> The screen flickers and strange things happen before it goes dark. Plug in sugar at once.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Hypoglycemia in the dental clinic; (b) Hereditary fructose intolerance.
+* **Long Essay (15 Marks):** Discuss causes, clinical features and emergency management of hypoglycemia.
+* **Brief Answers (2 Marks each):** (1) Dose of glucagon; (2) Why caries is low in fructose intolerance.
+
+### Say It Word for Word
+* **Hypoglycemia:** "It is a subnormal blood glucose level." *(TOM p931)*
+
+
+#### 2. Fructose Intolerance and Lipoid Proteinosis
+
+### Fructose Intolerance *(TOM p931)*
+Autosomal recessive. **Hypoglycemia and vomiting** after fructose; strong **dislike of sweets and fruit**; **fewer caries**.
+
+### Lipoid Proteinosis *(TOM p931)*
+The page sends the reader to Chapter 8 of the book, on keratotic and nonkeratotic lesions.
+
+
+#### 3. Hypoglycemia: Causes and Features
+
+### Causes *(TOM p931)*
+Late meal, low calories, unusual exertion, insulin measurement error or **overdose**, brittle diabetic, oral drugs.
+
+### Features *(TOM p931)*
+* **Early:** sudden hunger, sweating, tremor, anxiety, faintness, nausea, palpitation.
+* **Later:** confusion, bizarre or aggressive behavior, staggering, seems drunk, seizure, **loss of consciousness**.
+* **Signs:** rapid pulse, pressure may rise, mild hypothermia; cold clammy skin.
+
+
+#### 4. Management
+
+### In Order *(TOM p931)*
+1. Call the **physician**; keep **airway** and ventilation.
+2. **Glucometer.**
+3. **Conscious:** orange juice or other fast sugar.
+4. **Cannot swallow: glucagon** IM or SC: adult **1 mg**, child **0.025 mg/kg**; repeat in 5 to 20 minutes.
+5. Response expected in **5 minutes**. It harms veins less than 50 percent dextrose. Start normal saline to keep the vein open.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Awake: juice. Asleep: glucagon** *(TOM p931)*.
+
+**Must-draw:** Sweating patient in the chair; arrow to orange juice if awake and to a glucagon syringe if not. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Hypoglycemia versus Hyperglycemia (TOM p872, p931)
+
+| Feature | Hypoglycemia | Hyperglycemia |
+| --- | --- | --- |
+| Onset | Sudden | Slow |
+| Skin | Cold, clammy | Warm, dry |
+| Treatment | Sugar, glucagon | Refer |
+
+
+##### Adult versus Child Glucagon (TOM p931)
+
+| Patient | Dose |
+| --- | --- |
+| Adult | 1 mg |
+| Child | 0.025 mg/kg |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Sweating patient in the chair; arrow to orange juice if awake and to a glucagon syringe if not.
+
+
+### High-Yield Viva Voce Pearls
+- Enzyme lacking in fructose intolerance? (Answer: Fructose 1-phosphate aldolase [TOM p931].)
+- Its effect on caries? (Answer: Fewer caries [TOM p931].)
+- Its inheritance? (Answer: Autosomal recessive [TOM p931].)
+- Common cause of hypoglycemia in a diabetic? (Answer: Insulin overdose or a delayed meal [TOM p931].)
+- First symptom? (Answer: Sudden hunger with sweating and tremor [TOM p931].)
+- Skin in hypoglycemia? (Answer: Cold and clammy [TOM p931].)
+- Pulse? (Answer: Rapid [TOM p931].)
+- Treatment if conscious? (Answer: Orange juice or fast sugar [TOM p931].)
+- Treatment if unable to swallow? (Answer: Glucagon IM or SC [TOM p931].)
+- Adult dose of glucagon? (Answer: 1 mg [TOM p931].)
+- Child dose? (Answer: 0.025 mg per kg [TOM p931].)
+- How soon should it act? (Answer: Within 5 minutes [TOM p931].)
+- Advantage over 50 percent dextrose? (Answer: Less sclerosing to veins [TOM p931].)
+
+
+---
+
+<a id='om_m36_acrodermatitis_enteropathica'></a>
+## Acrodermatitis Enteropathica (Zinc Deficiency)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Autosomal recessive; zinc cures it (TOM p931).
+- Childhood, after weaning (TOM p932).
+- Skin lesion, hair loss, nail change, diarrhea (TOM p932).
+- Perioral erosions, candidiasis, white papillomas (TOM p932).
+- Zinc sulfate 220 mg daily (TOM p932).
+
+> [!TIP]
+> **Clinical Pearl:** Weeping rash round the mouth, fingers and buttocks soon after weaning: think zinc (TOM p932).
+
+> [!NOTE]
+> **Layman's Intuition — One Missing Screw:**
+> Skin, hair, nail and gut all come loose for want of a single screw: zinc.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Acrodermatitis enteropathica; (b) Oral manifestations of zinc deficiency.
+* **Brief Answers (2 Marks each):** (1) Four primary signs; (2) Dose of zinc sulfate.
+
+
+#### 2. Clinical and Oral Features
+
+### Body *(TOM p931-932)*
+* Rare. **Four signs: skin lesion, hair loss, nail change, diarrhea.**
+* Early: red, pustular, moist erosions of face and mouth. Later: vesiculobullous rash of **buttocks, elbows, fingers, toes**. Slow growth, mental change.
+
+### Mouth *(TOM p932)*
+* **Perioral** weeping erosions, angular fissures, dermatitis.
+* Buccal mucosa, palate, gingiva, tonsil: red and white spots, erosions, ulcers, desquamation.
+* **Candidiasis**; many small **white papillomas** of cheek and tongue border; severe halitosis.
+* Called stomatitis, glossitis, or thrush-like stomatitis.
+
+
+#### 3. Diagnosis and Management
+
+### Test and Treatment *(TOM p932)*
+Serum **zinc** low. **Zinc sulfate 220 mg daily:** remarkable improvement.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Acral rash, enteric trouble, zinc cure** *(TOM p932)*.
+
+**Must-draw:** Infant outline with red patches at mouth, elbows, fingers, buttocks and toes; thin hair; zinc tablet. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Acrodermatitis versus Candidiasis Alone (TOM p932)
+
+| Feature | Acrodermatitis | Candidiasis alone (extra) |
+| --- | --- | --- |
+| Skin of limbs | Rash | None |
+| Hair | Lost | Normal |
+| Zinc | Low | Normal |
+
+
+##### Early versus Full Disease (TOM p932)
+
+| Stage | Site |
+| --- | --- |
+| Early | Orofacial |
+| Full | Buttocks, elbows, fingers, toes |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Infant outline with red patches at mouth, elbows, fingers, buttocks and toes; thin hair; zinc tablet.
+
+
+### High-Yield Viva Voce Pearls
+- Which mineral lacks? (Answer: Zinc [TOM p931].)
+- Inheritance? (Answer: Autosomal recessive [TOM p931].)
+- When does it appear? (Answer: After weaning [TOM p932].)
+- Four primary signs? (Answer: Skin lesions, hair loss, nail changes and diarrhea [TOM p932].)
+- Where is the late rash? (Answer: Buttocks, elbows, fingers and toes [TOM p932].)
+- Perioral lesion? (Answer: Weeping erosions with angular fissures [TOM p932].)
+- Common infection? (Answer: Candidiasis [TOM p932].)
+- White lesions of the cheek and tongue? (Answer: Small papillomas [TOM p932].)
+- Breath? (Answer: Severe halitosis [TOM p932].)
+- Laboratory finding? (Answer: Low serum zinc [TOM p932].)
+- Treatment? (Answer: Zinc sulfate 220 mg daily [TOM p932].)
+- Effect on growth? (Answer: Retarded [TOM p932].)
+
+
+---
+
+<a id='om_m36_hypophosphatasia'></a>
+## Phosphorus and Hypophosphatasia
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Low serum alkaline phosphatase; high urinary phosphoethanolamine (TOM p932).
+- Autosomal recessive; perinatal, infantile, juvenile, adult (TOM p932).
+- Early loss of deciduous incisors: no cementum (TOM p933; DMR p704).
+- Beaten copper skull (TOM p933).
+- No sure cure; prosthesis, counseling (TOM p933).
+
+> [!TIP]
+> **Clinical Pearl:** Baby incisor falls out with a full root and no inflammation: order alkaline phosphatase (TOM p933; DMR p704).
+
+> [!NOTE]
+> **Layman's Intuition — Fence Post Without Cement:**
+> The post is whole, but nothing holds it in the ground, so it falls out complete.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss types, clinical, oral and radiographic features and management of hypophosphatasia.
+* **Short Notes (5 Marks each):** (a) Premature loss of deciduous teeth in hypophosphatasia; (b) Beaten copper appearance; (c) Pseudohypophosphatasia.
+* **Brief Answers (2 Marks each):** (1) Enzyme lacking in hypophosphatasia; (2) Need of phosphorus.
+
+### Say It Word for Word
+* **Hypophosphatasia (DMR):** "This is a rare inherited disorder that is caused by either a reduced production or a defective function of alkaline phosphatase." *(DMR p703)*
+
+
+#### 2. Phosphorus
+
+### Role and Need *(TOM p932)*
+Phosphorylation of fat and carbohydrate; phosphoproteins (casein), nerve polypeptides; **ATP** for muscle; pyridoxal phosphate for tyrosine, tryptophan and arginine (printed arginate). **240 mg** infant to **800 mg** adult; 50 percent more in pregnancy and lactation.
+
+
+#### 3. Types
+
+### Four *(TOM p932)*, Three *(DMR p703)*
+
+| Type | Features |
+| :--- | :--- |
+| **Perinatal** *(TOM)* | At birth; dies in hours of respiratory failure |
+| **Infantile** | TOM: 6 months. DMR: begins in utero. Severe **hypocalcemia**, rib defects, failure to thrive; mostly lethal |
+| **Juvenile** | Infection, slow growth, **rachitic rosary**, bent limbs; lung, gut, kidney trouble. DMR: after 6 months |
+| **Adult** | Mild; past rickets, lucent bone, fracture; **metatarsal** stress fracture may be first |
+
+**Homozygous:** from the uterus, bowed limbs, unossified skull, death in the first year. **Heterozygous:** milder; late walking *(DMR)*.
+
+
+#### 4. Clinical and Oral Features
+
+### Body *(TOM p932-933; DMR p704)*
+Anorexia, irritability, vomiting, mild fever. Sutures close early: bulging, gyral marks (printed gray), brachycephalic (printed brachiocephalic) skull.
+
+### Mouth *(TOM p933; DMR p704)*
+* **Cementum almost absent**, no attached fibers: **early loss of deciduous teeth, incisors first**, often the first sign. Permanent teeth late.
+* Roots short or resorbed at the apex; teeth hypoplastic; **large pulp and canals**; poor alveolar bone; gingivitis.
+
+
+#### 5. Radiographic Features
+
+### Bones and Teeth *(TOM p933; DMR p704)*
+* **Metaphysis** spotty, streaky, irregular; fine uncalcified strands run lengthwise; periosteal new bone.
+* **Skull** poorly calcified; **beaten copper** (convolutional) markings from raised pressure.
+* Jaws lucent; cortex and **lamina dura thin**; alveolar bone lost; enamel thin, pulp large.
+
+
+#### 6. Diagnosis and Management
+
+### Tests *(TOM p933)*
+Low bone, liver and kidney isozyme of **alkaline phosphatase**; high **phosphoethanolamine** in blood and urine. Biopsy: much unmineralized osteoid.
+
+### Treatment *(TOM p933; DMR p704)*
+Symptomatic; enzyme infusion fails. **Prosthesis**; **genetic counseling**. DMR: high vitamin D helps partly but calcifies tissue; high oral phosphate helps moderately.
+
+### Pseudohypophosphatasia *(TOM p933; DMR p704)*
+Same picture with **normal** alkaline phosphatase.
+
+
+#### 7. Viva Pearls & Must-Draw
+
+* **No phosphatase, no cementum, no baby teeth** *(TOM p933)*.
+
+**Must-draw:** Child with missing lower incisors, a shed incisor with full root and no cementum, and a beaten copper skull. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Hypophosphatasia versus Rickets (TOM p920, p933)
+
+| Feature | Hypophosphatasia | Rickets |
+| --- | --- | --- |
+| Alkaline phosphatase | Low | High (extra) |
+| Cementum | Almost absent | Not described |
+| Deciduous teeth | Lost early | Erupt late |
+| Skull | Beaten copper | Craniotabes, bossing |
+
+
+##### Homozygous versus Heterozygous (TOM p932; DMR p704)
+
+| State | Course |
+| --- | --- |
+| Homozygous | Death in first year |
+| Heterozygous | Mild; fractures, late walking |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Child with missing lower incisors, a shed incisor with full root and no cementum, and a beaten copper skull.
+
+
+### High-Yield Viva Voce Pearls
+- Which enzyme is low? (Answer: Alkaline phosphatase [TOM p932].)
+- What rises in urine? (Answer: Phosphoethanolamine [TOM p932].)
+- Inheritance? (Answer: Autosomal recessive [TOM p932].)
+- Four types? (Answer: Perinatal, infantile, juvenile and adult [TOM p932].)
+- First dental sign? (Answer: Premature loss of primary incisors [DMR p704].)
+- Why are teeth lost? (Answer: Cementum is almost absent [TOM p933].)
+- Skull appearance? (Answer: Beaten copper [TOM p933].)
+- Cause of that appearance? (Answer: Raised intracranial pressure [TOM p933].)
+- Pulp? (Answer: Large chamber and canals [TOM p933].)
+- First sign in adults? (Answer: Stress fracture of a metatarsal [TOM p932].)
+- What is pseudohypophosphatasia? (Answer: Same disease with normal alkaline phosphatase [TOM p933].)
+- Is enzyme infusion useful? (Answer: No [TOM p933].)
+- Adult need of phosphorus? (Answer: 800 mg [TOM p932].)
+
+
+---
+
+<a id='om_m36_calcium_magnesium'></a>
+## Calcium and Magnesium
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- 99 percent of calcium is in bone and teeth (DMR p702).
+- 360 mg infant, 800 mg adult, 1200 mg pregnancy (TOM p933).
+- Calcium lack: tetany, hemorrhage, enamel hypoplasia (TOM p933; DMR p702).
+- Magnesium lack: tetany with normal calcium (TOM p933-934).
+- Tetany below 1.30 mEq per liter of magnesium (TOM p934).
+
+> [!TIP]
+> **Clinical Pearl:** Tetany with normal calcium: measure magnesium (TOM p933-934).
+
+> [!NOTE]
+> **Layman's Intuition — Bank and Pocket Money:**
+> Nearly all calcium is in the bank of bone. The small sum in the pocket keeps muscles calm, and magnesium keeps the purse shut.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Long Essay (15 Marks):** Discuss disorders of calcium metabolism and their effect on jaws and teeth.
+* **Short Notes (5 Marks each):** (a) Calcium deficiency; (b) Magnesium deficiency; (c) Classification of calcium metabolism disorders.
+* **Brief Answers (2 Marks each):** (1) Daily need of calcium; (2) Magnesium and tetany.
+
+
+#### 2. Calcium
+
+### Facts *(TOM p933; DMR p702)*
+* **Role:** bone, teeth, membrane permeability, heart rhythm, neuromuscular action, **clotting**.
+* **99 percent** in bone and teeth, 1 percent in tissue and fluid.
+* **Daily:** infant 360 mg, child and adult 800, adolescent, pregnant, lactating 1200.
+* One third is absorbed; high protein diet helps. Leaves in feces and urine.
+
+### Deficiency *(TOM p933; DMR p702-703)*
+* **Internal hemorrhage**, paralysis, irritability, **tetany** with carpopedal spasm, laryngospasm, convulsion; pathologic calcification.
+* **Teeth:** **enamel hypoplasia**, much interglobular dentin. **Alveolar bone** is very sensitive: hemorrhagic, fibro-osteoid; teeth loosen, **lamina dura lost**.
+
+
+#### 3. Disorders of Calcium Metabolism
+
+### Table 29.4 *(DMR p703)*
+
+| Group | Members |
+| :--- | :--- |
+| **1. Calcium homeostasis** | Low dietary calcium; vitamin D lack (rickets, osteomalacia) or excess; abnormal vitamin D metabolism in liver and tubular disease; hyper- and hypoparathyroidism; uremia |
+| **2. Osteoporosis** | Steroid, pituitary, thyroid hormone; senile |
+| **3. Bone destruction** | Carcinomatosis, myelomatosis |
+| **4. Unknown cause** | Paget's disease |
+| **5, 6** | Acidosis; hypercalcemia |
+
+
+#### 4. Magnesium
+
+### Facts *(TOM p933-934)*
+* Every phosphorylating step; phosphatase and carboxylase.
+* **Daily:** 50 mg infant to 400 mg teenage male; 150 mg more in pregnancy and lactation.
+* **Lack:** long diarrhea and vomiting. Carpopedal spasm, positive **Chvostek sign**, athetosis, startle; serum magnesium low, **calcium normal**; **tetany below 1.30 mEq/L**; personality change, anorexia. **Mouth:** local degeneration with **enamel hypoplasia**.
+* **Treatment:** **magnesium sulfate IM**; tetany goes promptly.
+* **Excess:** antacids in renal failure: nervous depression, muscle paralysis. High intake gives rickets in growing animals.
+
+
+#### 5. Viva Pearls & Must-Draw
+
+* **Two minerals, one spasm** *(TOM p933-934)*.
+
+**Must-draw:** Skeleton holding 99 percent of calcium and a drop of blood holding 1 percent; hand in carpopedal spasm with a magnesium meter at 1.30. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Calcium versus Magnesium Tetany (TOM p933-934)
+
+| Feature | Calcium | Magnesium |
+| --- | --- | --- |
+| Serum calcium | Low | Normal |
+| Treatment | Calcium | Magnesium sulfate IM |
+
+
+##### Calcium Need (TOM p933)
+
+| Person | mg daily |
+| --- | --- |
+| Infant | 360 |
+| Adult | 800 |
+| Pregnancy | 1200 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Skeleton holding 99 percent of calcium and a drop of blood holding 1 percent; hand in carpopedal spasm with a magnesium meter at 1.30.
+
+
+### High-Yield Viva Voce Pearls
+- Share of calcium in bone and teeth? (Answer: 99 percent [DMR p702].)
+- Adult calcium need? (Answer: 800 mg [TOM p933].)
+- Need in pregnancy? (Answer: 1200 mg [TOM p933].)
+- How much is absorbed? (Answer: About one third [TOM p933].)
+- Role in blood? (Answer: Coagulation [TOM p933].)
+- Dental effect of calcium lack? (Answer: Enamel hypoplasia and interglobular dentin [DMR p702].)
+- Lamina dura in calcium lack? (Answer: Generalized loss [DMR p703].)
+- Cause of magnesium lack? (Answer: Frequent diarrhea and vomiting [TOM p933].)
+- Serum calcium in magnesium lack? (Answer: Normal [TOM p933].)
+- Magnesium level at which tetany appears? (Answer: Below 1.30 mEq per liter [TOM p934].)
+- Treatment? (Answer: Magnesium sulfate IM [TOM p934].)
+- Who is at risk of magnesium excess? (Answer: Patients with renal insufficiency on antacids [TOM p934].)
+- Oral sign of magnesium lack? (Answer: Enamel hypoplasia [TOM p934].)
+
+
+---
+
+<a id='om_m36_sodium_potassium'></a>
+## Sodium and Potassium
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Sodium: acid-base balance and osmotic pressure (TOM p934).
+- Least salt need about 0.5 g (TOM p934).
+- Potassium: intracellular, 2 to 4 g a day (TOM p934).
+- Low potassium: weakness, absent reflexes, heart change (TOM p934).
+- High potassium: tingling, arrhythmia, collapse (TOM p934).
+
+> [!TIP]
+> **Clinical Pearl:** Diuretics, vomiting or high steroid dose with weakness: ask for potassium before a long procedure (TOM p934).
+
+> [!NOTE]
+> **Layman's Intuition — Guests Inside and Outside:**
+> Potassium sits in the house, sodium in the garden. When too many leave or enter, the heart loses its rhythm.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Potassium deficiency; (b) Hyperkalemia; (c) Sodium metabolism.
+* **Brief Answers (2 Marks each):** (1) Causes of hyperkalemia; (2) Daily need of potassium.
+
+
+#### 2. Sodium
+
+### Facts *(TOM p934)*
+* Acid-base equilibrium, osmotic pressure. Kidney excretes it; the **adrenal** controls tubular reabsorption. None in urine with low-salt diet and heavy sweating.
+* **Lack:** long low-salt diet. Weakness, fatigue, apathy, anorexia, nausea, **muscle cramps**, vascular collapse.
+
+
+#### 3. Potassium
+
+### Facts *(TOM p934)*
+Mostly **intracellular**; most needed in rapid growth; 90 percent leaves in urine.
+
+| State | Causes | Signs |
+| :--- | :--- | :--- |
+| **Low** | Diarrhea, vomiting, malnutrition, diuretics, exchange resins, cortisone excess, insulin treatment of acidosis | Muscle irritability, weakness, reflexes weak or absent, confusion, **paralysis**, heart conduction fault, gut change |
+| **High** | Tissue breakdown, **adrenal insufficiency**, dehydration, excess dose | Confusion, numb tingling limbs, pallor, cold skin, weakness, **arrhythmia**, collapse |
+
+No oral sign is given for either.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Both ends of potassium stop the heart** (rule extra; signs *(TOM p934)*).
+
+**Must-draw:** Cell with potassium inside and sodium outside; two ECG strips and two lists for low and high potassium. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Low versus High Potassium (TOM p934)
+
+| Feature | Low | High |
+| --- | --- | --- |
+| Drug cause | Diuretic, cortisone | Potassium given in excess |
+| Adrenal | Excess hormone | Insufficiency |
+| Nerve sign | Absent reflex | Tingling |
+
+
+##### Sodium versus Potassium (TOM p934)
+
+| Ion | Place | Need |
+| --- | --- | --- |
+| Sodium | Outside the cell (extra) | 0.5 g salt at least |
+| Potassium | Inside the cell | 2 to 4 g |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Cell with potassium inside and sodium outside; two ECG strips and two lists for low and high potassium.
+
+
+### High-Yield Viva Voce Pearls
+- Function of sodium? (Answer: Acid-base balance and osmotic pressure [TOM p934].)
+- Which gland controls sodium reabsorption? (Answer: Adrenal [TOM p934].)
+- Least salt need? (Answer: About 0.5 g [TOM p934].)
+- Muscle sign of sodium lack? (Answer: Cramps [TOM p934].)
+- Where is potassium found? (Answer: Mostly inside cells [TOM p934].)
+- Potassium need? (Answer: 2 to 4 g daily [TOM p934].)
+- How much leaves in urine? (Answer: About 90 percent [TOM p934].)
+- Drugs that lower potassium? (Answer: Diuretics and cortisone [TOM p934].)
+- Reflexes in low potassium? (Answer: Reduced or absent [TOM p934].)
+- Endocrine cause of high potassium? (Answer: Adrenal insufficiency [TOM p934].)
+- Sensory sign of high potassium? (Answer: Numbness and tingling of the extremities [TOM p934].)
+- Heart in high potassium? (Answer: Rhythm disturbance [TOM p934].)
+
+
+---
+
+<a id='om_m36_malabsorption_syndrome'></a>
+## Malabsorption Syndrome (Sprue, Celiac Disease)
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** Short Essay Model | **Reading Time:** 5 min read
+
+### High-Yield Key Points
+- Poor digestion or absorption of many nutrients (TOM p934).
+- Diarrhea, constipation, flatulence; tingling (TOM p934).
+- Brown skin pigment, dry scaly skin (TOM p934).
+- Atrophic glossitis; fungiform papillae last longer (TOM p934).
+- B12, folic acid, supervised diet (TOM p934).
+
+> [!TIP]
+> **Clinical Pearl:** Burning bald tongue with loose stools: the fault is in the gut, not the plate (TOM p934).
+
+> [!NOTE]
+> **Layman's Intuition — Sponge That Has Gone Flat:**
+> Water runs over a flat plate where it once soaked into a sponge.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions & Definitions
+
+### Likely Questions (Predicted - No Past University Papers in Workspace)
+* **Short Notes (5 Marks each):** (a) Malabsorption syndrome; (b) Tongue in sprue.
+* **Brief Answers (2 Marks each):** (1) Other names of malabsorption syndrome; (2) Bone change in malabsorption.
+
+### Say It Word for Word
+* **Malabsorption syndrome:** "It includes conditions causing poor digestion or absorption to a variable degree of a number of nutrients, fats, proteins, carbohydrates, vitamins, minerals and water." *(TOM p934)*
+
+
+#### 2. Clinical and Oral Features
+
+### Body *(TOM p934)*
+**Sprue, idiopathic steatorrhea, celiac disease.** Digestive or absorptive fault. Poor calcium: **osteoporosis**, skeletal anomalies.
+* Diarrhea, constipation, flatulence first; then irritability, numb tingling limbs, malaise, weakness.
+* Irregular **brown pigment** of face, neck, limbs; dry scaly skin.
+
+### Mouth *(TOM p934)*
+* Severe **glossitis:** filiform papillae go, **fungiform stay a while** as small pink or red projections.
+* Painful **burning** of tongue and mucosa.
+* Red swelling; **palatal** lesions like multiple **aphthous ulcers**.
+
+
+#### 3. Diagnosis and Management
+
+### Test and Treatment *(TOM p934)*
+Low **blood calcium**. **Vitamin B12 and folic acid**; careful diet with vitamins and minerals.
+
+
+#### 4. Viva Pearls & Must-Draw
+
+* **Food goes in, nothing gets in** *(TOM p934)*.
+
+**Must-draw:** Flat gut villi letting nutrients pass by, and a bald tongue with a few red dots. View the vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Malabsorption versus Dietary Lack (TOM p934)
+
+| Feature | Malabsorption | Diet |
+| --- | --- | --- |
+| Food | Enough | Poor |
+| Gut signs | Yes | Not first |
+
+
+##### Papillae in Sprue (TOM p934)
+
+| Papilla | Fate |
+| --- | --- |
+| Filiform | Lost |
+| Fungiform | Persist for a time |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Flat gut villi letting nutrients pass by, and a bald tongue with a few red dots.
+
+
+### High-Yield Viva Voce Pearls
+- Other names? (Answer: Sprue, idiopathic steatorrhea and celiac disease [TOM p934].)
+- First symptoms? (Answer: Diarrhea, constipation and flatulence [TOM p934].)
+- Skin change? (Answer: Irregular brown pigmentation with dry scales [TOM p934].)
+- Nerve symptoms? (Answer: Irritability, numbness and tingling [TOM p934].)
+- Bone effect? (Answer: Osteoporosis [TOM p934].)
+- Papillae lost? (Answer: Filiform [TOM p934].)
+- Papillae that persist? (Answer: Fungiform [TOM p934].)
+- Tongue symptom? (Answer: Painful burning [TOM p934].)
+- Palatal lesions resemble? (Answer: Multiple aphthous ulcers [TOM p934].)
+- Blood finding? (Answer: Low calcium [TOM p934].)
+- Vitamins given? (Answer: B12 and folic acid [TOM p934].)
+- Which nutrients are affected? (Answer: Fat, protein, carbohydrate, vitamins, minerals and water [TOM p934].)
+
+
+---
+
 <a id='rad_r01_discovery_and_pioneers'></a>
 ## Discovery of X-rays and the Pioneers of Dental Radiology
 **Category:** Radiology: Physics and Biology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
@@ -90408,6 +92112,27 @@ Head not centred - ramus and posterior teeth **unequally magnified**: the side *
 | **Osteomalacia** | Looser's zone; penguin gait | Alkaline phosphatase 3 times normal (TOM p921) |
 | **Vitamin E** | Men 15, women 12 mg | Sterility, muscle atrophy (TOM p921-922) |
 | **Vitamin K** | Factors II, V, VII, IX, X as printed | Gingival bleeding (TOM p922) |
+
+
+#### 42. Oral Medicine Chapter 36: Metabolic Disorders
+
+| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Metabolism** | Sum total of tissue activity | Protein need 1 g/kg (TOM p924; DMR p699) |
+| **Marasmus and kwashiorkor** | All food; protein | Edema and striped flag hair in kwashiorkor (TOM p924-925) |
+| **Amyloidosis** | A secondary, B primary, C aging | Macroglossia; Congo red (TOM p925-926) |
+| **Porphyria** | Erythropoietic, hepatic | Red urine first; teeth fluoresce (TOM p926) |
+| **Langerhans cell histiocytosis** | Three forms | Triad: skull, exophthalmos, diabetes insipidus (TOM p927) |
+| **Its radiograph** | Punched out, scooped out, floating teeth | Birbeck granules (TOM p928-929) |
+| **Gaucher's disease** | Glucocerebrosidase | Crumpled silk cell; worm-eaten jaw (TOM p929) |
+| **Niemann-Pick and Tay-Sachs** | Sphingomyelinase; hexosaminidase A | Foam cell; ganglioside (TOM p930) |
+| **Hurler's syndrome** | Mucopolysaccharide | Claw hand, broad short mandible (TOM p930-931) |
+| **Fructose intolerance, hypoglycemia** | Few caries; glucagon 1 mg | Child 0.025 mg/kg (TOM p931) |
+| **Acrodermatitis enteropathica** | Zinc | Zinc sulfate 220 mg daily (TOM p932) |
+| **Hypophosphatasia** | Alkaline phosphatase low | No cementum: early loss of incisors (TOM p932-933) |
+| **Calcium and magnesium** | 800 mg; 50 to 400 mg | Tetany below 1.30 mEq/L magnesium (TOM p933-934) |
+| **Sodium and potassium** | 0.5 g salt; 2 to 4 g | Low potassium: absent reflexes (TOM p934) |
+| **Malabsorption syndrome** | Sprue, celiac disease | Fungiform papillae persist for a time (TOM p934) |
 
 
 ### High-Yield Viva Voce Pearls

@@ -1749,3 +1749,30 @@ PAIRS.extend([
     {"id": "comp_m35_ton", "title": "Riboflavin versus Niacin Tongue (TOM p911-912)", "table": [["Riboflavin", "Magenta"], ["Niacin", "Fiery red with tooth marks"]]},
     {"id": "comp_m35_dd", "title": "D2 versus D3 (TOM p919)", "table": [["D2", "Ergocalciferol"], ["D3", "Cholecalciferol"]]},
 ])
+
+
+# ---- TOM Chapter 36 (metabolic disorders)
+PRESETS.update({
+    "om_m36_lch_clinical": {"title": "Langerhans Cell Histiocytosis (TOM p927-928)", "types": [{"name": "Hand-Schuller-Christian", "badge": "Chronic disseminated", "hemodynamics": "Child | Boys 2:1", "summary": "Skull, eye, thirst."}, {"name": "Letterer-Siwe", "badge": "Acute disseminated", "hemodynamics": "Infant | Rash | Fever", "summary": "Fatal."}, {"name": "Eosinophilic granuloma", "badge": "Localized", "hemodynamics": "Young adult | Male 2:1", "summary": "One or many round bone lesions."}]},
+    "om_m36_protein_energy_malnutrition": {"title": "Protein Energy Malnutrition (TOM p924-925)", "types": [{"name": "Marasmus", "badge": "Near starvation", "hemodynamics": "Emaciation | Sparse hair", "summary": "No edema."}, {"name": "Kwashiorkor", "badge": "Protein lack", "hemodynamics": "Edema | Flaky skin | Striped hair", "summary": "Less wasting."}, {"name": "Marasmic kwashiorkor", "badge": "Combined", "hemodynamics": "Signs of both", "summary": "Between the extremes."}]},
+    "om_m36_porphyria": {"title": "Porphyria by Site (TOM p926)", "types": [{"name": "Erythropoietic", "badge": "Marrow", "hemodynamics": "Uroporphyria | Protoporphyria", "summary": "Skin and teeth."}, {"name": "Hepatic", "badge": "Liver", "hemodynamics": "Acute intermittent | Variegate | Cutanea tarda | Coproporphyria", "summary": "Abdomen and nerves."}]},
+    "om_m36_hypophosphatasia": {"title": "Types of Hypophosphatasia (TOM p932)", "types": [{"name": "Perinatal", "badge": "At birth", "hemodynamics": "Respiratory failure", "summary": "Death in hours."}, {"name": "Infantile", "badge": "By 6 months", "hemodynamics": "Hypocalcemia", "summary": "Mostly lethal."}, {"name": "Juvenile", "badge": "Childhood", "hemodynamics": "Rachitic deformity | Infection", "summary": "Wide range."}, {"name": "Adult", "badge": "Late", "hemodynamics": "Metatarsal stress fracture", "summary": "Mild."}]},
+    "om_m36_gaucher_disease": {"title": "Lipid Storage Diseases (TOM p929-930)", "types": [{"name": "Gaucher", "badge": "Glucocerebrosidase", "hemodynamics": "Crumpled silk cell", "summary": "Worm-eaten jaw."}, {"name": "Niemann-Pick", "badge": "Sphingomyelinase", "hemodynamics": "Foam cell", "summary": "Death within 3 years."}, {"name": "Tay-Sachs", "badge": "Hexosaminidase A", "hemodynamics": "Ganglioside in neurons", "summary": "Death at 3 to 5 years."}]},
+})
+
+SPOTTERS.extend([
+    {"id": "spot_m36_float", "title": "Teeth in Space", "clue": "Child of 4 with bulging eyes, constant thirst, loose molars and round holes in the skull film.", "diagnosis": "Hand-Schuller-Christian disease.", "viva_pearl": "Classic triad; biopsy shows Birbeck granules (TOM p927-929)."},
+    {"id": "spot_m36_garnet", "title": "Tongue Too Big for the Mouth", "clue": "Man of 60 with fatigue, purpura, waxy eyelids and a firm large tongue with yellow border nodules.", "diagnosis": "Amyloidosis.", "viva_pearl": "Congo red; look for multiple myeloma (TOM p925-926)."},
+    {"id": "spot_m36_silk", "title": "Worm-Eaten Premolar Bone", "clue": "Adult with a large spleen, bleeding gums, brown conjunctival patches and porous jaws.", "diagnosis": "Gaucher's disease.", "viva_pearl": "Glucocerebrosidase is lacking (TOM p929)."},
+    {"id": "spot_m36_copper", "title": "Incisors Lost at Two Years", "clue": "Lower deciduous incisors shed with full roots, no gingival inflammation, beaten copper skull.", "diagnosis": "Hypophosphatasia.", "viva_pearl": "Serum alkaline phosphatase is low (TOM p933; DMR p704)."},
+    {"id": "spot_m36_claw", "title": "Open Mouth and Clawed Hands", "clue": "Child of 3, coarse face, cloudy corneas, spaced small teeth and lucencies round unerupted molars.", "diagnosis": "Hurler's syndrome.", "viva_pearl": "Urine holds mucopolysaccharide (TOM p930-931)."},
+    {"id": "spot_m36_zinc", "title": "Rash After Weaning", "clue": "Infant with weeping patches round the mouth, fingers and buttocks, hair loss and diarrhea.", "diagnosis": "Acrodermatitis enteropathica.", "viva_pearl": "Zinc sulfate 220 mg daily (TOM p932)."},
+])
+
+PAIRS.extend([
+    {"id": "comp_m36_pem", "title": "Marasmus versus Kwashiorkor (TOM p924-925)", "table": [["Marasmus", "All food lacking", "Wasting"], ["Kwashiorkor", "Protein lacking", "Edema"]]},
+    {"id": "comp_m36_liph", "title": "Gaucher versus Niemann-Pick (TOM p929-930)", "table": [["Gaucher", "Crumpled silk cell"], ["Niemann-Pick", "Foam cell"]]},
+    {"id": "comp_m36_hpr", "title": "Hypophosphatasia versus Rickets (TOM p920, p933)", "table": [["Hypophosphatasia", "Teeth lost early"], ["Rickets", "Teeth erupt late"]]},
+    {"id": "comp_m36_pot", "title": "Low versus High Potassium (TOM p934)", "table": [["Low", "Reflexes absent"], ["High", "Tingling of extremities"]]},
+    {"id": "comp_m36_lcp", "title": "Histiocytosis versus Periodontitis (DMR p701)", "table": [["Histiocytosis", "Starts at mid root"], ["Periodontitis", "Starts at the crest"]]},
+])
