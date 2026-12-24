@@ -501,7 +501,7 @@ def generate_interactive_dashboard(chapters):
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="Oral Medicine and Radiology Pro">
     <meta name="color-scheme" content="light dark">
-    <meta name="theme-color" content="#090a12" id="metaThemeColor">
+    <meta name="theme-color" content="#121514" id="metaThemeColor">
     <title>Oral Medicine and Radiology Pro — University Exam Monograph | BDS Clinical Vault</title>
     <script>
     (function() {{
@@ -523,7 +523,7 @@ def generate_interactive_dashboard(chapters):
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="portal-core/core-shell.css?v={VAULT.core_version()}">
     <script src="portal-core/core-engine.js?v={VAULT.core_version()}"></script>
     <style>
@@ -546,10 +546,10 @@ def generate_interactive_dashboard(chapters):
             --sidebar-w: 304px;
 
             /* Shared Neutral Tokens (Obsidian Dark Default) */
-            --bg-base: #090a12;
-            --bg-surface: #101322;
-            --bg-card: #101322;
-            --bg-card-hover: #171b30;
+            --bg-base: #121514;
+            --bg-surface: #1a1e1d;
+            --bg-card: #1a1e1d;
+            --bg-card-hover: #242a28;
             --border-color: rgba(255, 255, 255, 0.09);
             --border-strong: rgba(255, 255, 255, 0.18);
             --border-active: #3b82f6;
@@ -583,10 +583,10 @@ def generate_interactive_dashboard(chapters):
 
         html[data-theme="dark"], body.dark {{
             color-scheme: dark;
-            --bg-base: #090a12;
-            --bg-surface: #101322;
-            --bg-card: #101322;
-            --bg-card-hover: #171b30;
+            --bg-base: #121514;
+            --bg-surface: #1a1e1d;
+            --bg-card: #1a1e1d;
+            --bg-card-hover: #242a28;
             --border-color: rgba(255, 255, 255, 0.09);
             --border-strong: rgba(255, 255, 255, 0.18);
             --border-active: #3b82f6;
@@ -656,7 +656,6 @@ def generate_interactive_dashboard(chapters):
             position: fixed;
             inset: 0;
             background: rgba(0, 0, 0, 0.6);
-            backdrop-filter: blur(4px);
             z-index: 95;
         }}
         #sidebar-backdrop.active {{
@@ -702,8 +701,6 @@ def generate_interactive_dashboard(chapters):
             justify-content: space-between;
             border-bottom: 1px solid var(--border-color);
             background: var(--bg-surface);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
             position: sticky;
             top: 0;
             z-index: 90;
@@ -792,7 +789,7 @@ def generate_interactive_dashboard(chapters):
             background: var(--accent-btn-hover);
             border-color: var(--accent-primary);
             color: #ffffff !important;
-            box-shadow: 0 0 14px var(--accent-glow);
+            box-shadow: none;
         }}
 
         .sidebar-header {{
@@ -830,7 +827,7 @@ def generate_interactive_dashboard(chapters):
             background: var(--bg-surface);
             border: 1px solid var(--border-color);
             border-radius: 4px;
-            font-size: 0.7rem;
+            font-size: 0.78rem;
             padding: 1px 5px;
             color: var(--text-muted);
             pointer-events: none;
@@ -848,7 +845,7 @@ def generate_interactive_dashboard(chapters):
             background: var(--bg-base);
             border: 1px solid var(--border-color);
             color: var(--text-secondary);
-            font-size: 0.72rem;
+            font-size: 0.78rem;
             font-weight: 600;
             padding: 4px 10px;
             border-radius: 999px;
@@ -864,7 +861,7 @@ def generate_interactive_dashboard(chapters):
             background: var(--accent-btn-bg);
             color: #ffffff !important;
             border-color: var(--accent-btn-border);
-            box-shadow: 0 0 10px var(--accent-glow);
+            box-shadow: none;
             font-weight: 700;
         }}
         .filter-chip.active:hover {{
@@ -917,7 +914,7 @@ def generate_interactive_dashboard(chapters):
             line-height: 1.35;
         }}
         .topic-meta {{
-            font-size: 0.72rem;
+            font-size: 0.78rem;
             color: var(--text-secondary);
             font-weight: 500;
             margin-top: 2px;
@@ -933,7 +930,7 @@ def generate_interactive_dashboard(chapters):
 
         /* Dashboard Hero */
         .dash-hero {{
-            background: linear-gradient(135deg, rgba(59, 130, 246, 0.08), rgba(4, 120, 87, 0.03));
+            background: var(--accent-light);
             border: 1px solid var(--border-color);
             border-radius: 14px;
             padding: 24px;
@@ -948,12 +945,10 @@ def generate_interactive_dashboard(chapters):
             display: inline-block;
             background: var(--accent-light);
             color: var(--accent-primary);
-            font-size: 0.75rem;
+            font-size: 0.78rem;
             font-weight: 700;
             padding: 3px 10px;
             border-radius: 6px;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
             margin-bottom: 8px;
         }}
         .dash-title {{
@@ -987,9 +982,8 @@ def generate_interactive_dashboard(chapters):
             line-height: 1.1;
         }}
         .stat-lbl {{
-            font-size: 0.75rem;
+            font-size: 0.78rem;
             color: var(--text-muted);
-            text-transform: uppercase;
             font-weight: 600;
             margin-top: 4px;
         }}
@@ -1002,11 +996,10 @@ def generate_interactive_dashboard(chapters):
             display: inline-block;
             background: var(--accent-light);
             color: var(--accent-primary);
-            font-size: 0.75rem;
+            font-size: 0.78rem;
             font-weight: 800;
             padding: 3px 10px;
             border-radius: 6px;
-            text-transform: uppercase;
             margin-bottom: 8px;
             border: 1px solid var(--accent-primary);
         }}
@@ -1080,7 +1073,6 @@ def generate_interactive_dashboard(chapters):
         }}
         .pearl-card {{
             background: var(--accent-light);
-            border-left: 4px solid var(--accent-primary);
             border-radius: 0 8px 8px 0;
             padding: 14px 18px;
             margin-bottom: 24px;
@@ -1179,7 +1171,7 @@ def generate_interactive_dashboard(chapters):
         .layman-badge {{
             background: #e0f2fe;
             color: #1d4ed8;
-            font-size: 0.75rem;
+            font-size: 0.78rem;
             font-weight: 700;
             padding: 3px 10px;
             border-radius: 6px;
@@ -1212,14 +1204,13 @@ def generate_interactive_dashboard(chapters):
         }}
         .type-card:hover {{
             border-color: var(--accent-primary);
-            transform: translateY(-2px);
             box-shadow: var(--shadow-md);
         }}
         .type-card-badge {{
             display: inline-block;
             background: var(--accent-light);
             color: var(--accent-primary);
-            font-size: 0.72rem;
+            font-size: 0.78rem;
             font-weight: 700;
             padding: 2px 8px;
             border-radius: 4px;
@@ -1359,15 +1350,14 @@ def generate_interactive_dashboard(chapters):
             position: absolute;
             top: 18px;
             left: 20px;
-            font-size: 0.72rem;
+            font-size: 0.78rem;
             font-weight: 700;
-            text-transform: uppercase;
             color: var(--accent-primary);
         }}
         .flashcard-instruction {{
             position: absolute;
             bottom: 16px;
-            font-size: 0.75rem;
+            font-size: 0.78rem;
             color: var(--text-muted);
         }}
         .flashcard-text {{
@@ -1444,8 +1434,6 @@ def generate_interactive_dashboard(chapters):
             max-width: 1040px;
             z-index: 1050;
             background: rgba(255, 255, 255, 0.92);
-            backdrop-filter: blur(28px) saturate(180%);
-            -webkit-backdrop-filter: blur(28px) saturate(180%);
             border: 1px solid rgba(59, 130, 246, 0.25);
             border-radius: 22px;
             box-shadow: 0 16px 42px -6px rgba(15, 23, 42, 0.25), 0 4px 16px rgba(0, 0, 0, 0.05);
@@ -1456,7 +1444,7 @@ def generate_interactive_dashboard(chapters):
         body.dark .audio-dock {{
             background: rgba(15, 23, 42, 0.94);
             border: 1px solid rgba(16, 185, 129, 0.25);
-            box-shadow: 0 20px 50px -8px rgba(0, 0, 0, 0.75), 0 0 24px rgba(59, 130, 246, 0.18);
+            box-shadow: 0 20px 50px -8px rgba(0, 0, 0, 0.75);
         }}
         .audio-dock.hidden {{
             transform: translate(-50%, 150%);
@@ -1482,7 +1470,7 @@ def generate_interactive_dashboard(chapters):
             width: 42px;
             height: 42px;
             border-radius: 12px;
-            background: linear-gradient(135deg, #059669 0%, #047857 100%);
+            background: var(--accent-btn-bg);
             color: #fff;
             display: flex;
             align-items: center;
@@ -1553,7 +1541,6 @@ def generate_interactive_dashboard(chapters):
         }}
         .audio-btn-playpause:hover {{
             background: var(--accent-btn-hover);
-            transform: scale(1.04);
         }}
         .audio-dock-progress-wrap {{
             display: flex;
@@ -1670,7 +1657,6 @@ def generate_interactive_dashboard(chapters):
             right: 0;
             bottom: 0;
             background: rgba(15, 23, 42, 0.82);
-            backdrop-filter: blur(8px);
             display: none;
             align-items: center;
             justify-content: center;
@@ -1739,7 +1725,7 @@ def generate_interactive_dashboard(chapters):
                 margin-bottom: 12px !important;
             }}
             .dash-hero-badge {{
-                font-size: 0.68rem !important;
+                font-size: 0.78rem !important;
                 letter-spacing: 0.08em !important;
                 line-height: 1.3 !important;
                 border-radius: 9999px !important;
@@ -1749,7 +1735,7 @@ def generate_interactive_dashboard(chapters):
                 gap: 8px !important;
             }}
             .dash-hero-stat {{
-                font-size: 0.76rem !important;
+                font-size: 0.78rem !important;
                 padding: 4px 10px !important;
             }}
             .dash-cheat-sheet-card {{
@@ -1774,7 +1760,7 @@ def generate_interactive_dashboard(chapters):
                 font-size: 1.5rem !important;
             }}
             .stat-card-label {{
-                font-size: 0.68rem !important;
+                font-size: 0.78rem !important;
             }}
             .dashboard-topic-cards-grid {{
                 grid-template-columns: 1fr !important;
@@ -1878,9 +1864,7 @@ def generate_interactive_dashboard(chapters):
             background: var(--bg-surface);
             color: var(--accent-primary);
             font-weight: 700;
-            text-transform: uppercase;
-            font-size: 0.74rem;
-            letter-spacing: 0.06em;
+            font-size: 0.78rem;
             border-bottom: 2px solid var(--accent-primary);
         }}
 
@@ -1898,9 +1882,8 @@ def generate_interactive_dashboard(chapters):
 
         /* Clinical Formula Callout Box */
         .formula-card {{
-            background: linear-gradient(135deg, rgba(59, 130, 246, 0.08) 0%, rgba(59, 130, 246, 0.04) 100%);
+            background: var(--accent-light);
             border: 1px solid rgba(59, 130, 246, 0.3);
-            border-left: 4px solid var(--accent-primary);
             border-radius: 10px;
             padding: 14px 18px;
             margin: 16px 0;
@@ -1910,11 +1893,9 @@ def generate_interactive_dashboard(chapters):
             display: inline-flex;
             align-items: center;
             gap: 6px;
-            font-size: 0.72rem;
+            font-size: 0.78rem;
             font-weight: 700;
             color: var(--accent-primary);
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
             margin-bottom: 6px;
         }}
 
@@ -1941,21 +1922,18 @@ def generate_interactive_dashboard(chapters):
         .callout-alert.alert-tip {{
             background: rgba(16, 185, 129, 0.08);
             border: 1px solid rgba(16, 185, 129, 0.25);
-            border-left: 4px solid #10b981;
             color: var(--text-primary);
         }}
 
         .callout-alert.alert-note {{
             background: rgba(59, 130, 246, 0.08);
             border: 1px solid rgba(59, 130, 246, 0.25);
-            border-left: 4px solid #3b82f6;
             color: var(--text-primary);
         }}
 
         .callout-alert.alert-important {{
             background: rgba(245, 158, 11, 0.08);
             border: 1px solid rgba(245, 158, 11, 0.25);
-            border-left: 4px solid #f59e0b;
             color: var(--text-primary);
         }}
 
@@ -2001,7 +1979,6 @@ def generate_interactive_dashboard(chapters):
         .dash-hero-card {{
             background: var(--bg-card);
             border: 1px solid var(--border-color);
-            border-left: 4px solid var(--accent-primary);
             border-radius: 14px;
             padding: 26px 30px;
             margin-bottom: 22px;
@@ -2015,10 +1992,8 @@ def generate_interactive_dashboard(chapters):
 
         .dash-hero-badge {{
             display: inline-block;
-            font-size: 0.74rem;
+            font-size: 0.78rem;
             font-weight: 700;
-            letter-spacing: 1.2px;
-            text-transform: uppercase;
             background: var(--accent-light);
             color: var(--accent-primary);
             padding: 4px 12px;
@@ -2074,7 +2049,6 @@ def generate_interactive_dashboard(chapters):
         .dash-cheat-sheet-card {{
             background: var(--bg-card);
             border: 1px solid var(--border-color);
-            border-left: 4px solid var(--accent-primary);
             border-radius: 14px;
             padding: 20px 24px;
             margin-bottom: 24px;
@@ -2115,9 +2089,7 @@ def generate_interactive_dashboard(chapters):
         }}
 
         .stat-card-label {{
-            font-size: 0.76rem;
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
+            font-size: 0.78rem;
             color: var(--text-muted);
             margin-bottom: 6px;
             font-weight: 600;
@@ -2150,7 +2122,7 @@ def generate_interactive_dashboard(chapters):
 
         .progress-bar-fill-dash {{
             height: 100%;
-            background: linear-gradient(90deg, #3b82f6 0%, #3b82f6 50%, #10b981 100%);
+            background: var(--accent-strong);
             border-radius: 999px;
             width: 0%;
             transition: width 0.4s ease;
@@ -2175,7 +2147,6 @@ def generate_interactive_dashboard(chapters):
         }}
 
         .dash-topic-card:hover {{
-            transform: translateY(-2px);
             border-color: var(--accent-primary);
             box-shadow: var(--shadow-md);
         }}
@@ -2193,11 +2164,9 @@ def generate_interactive_dashboard(chapters):
         }}
 
         .dash-card-chapter-tag {{
-            font-size: 0.72rem;
+            font-size: 0.78rem;
             font-weight: 700;
             color: var(--accent-primary);
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
         }}
 
         .dash-card-title-text {{
@@ -2264,7 +2233,7 @@ def generate_interactive_dashboard(chapters):
         .btn-focus-timer.running {{
             border-color: var(--accent-primary) !important;
             color: var(--accent-primary) !important;
-            box-shadow: 0 0 10px var(--accent-glow) !important;
+            box-shadow: none !important;
         }}
 
         .search-kbd-btn {{
@@ -2276,7 +2245,7 @@ def generate_interactive_dashboard(chapters):
             border: none;
             color: var(--text-muted);
             cursor: pointer;
-            font-size: 0.72rem;
+            font-size: 0.78rem;
             display: flex;
             align-items: center;
             padding: 0;
@@ -2287,7 +2256,7 @@ def generate_interactive_dashboard(chapters):
             border: 1px solid var(--border-color, rgba(255, 255, 255, 0.12));
             border-radius: 4px;
             padding: 2px 5px;
-            font-size: 0.68rem;
+            font-size: 0.78rem;
             font-family: 'JetBrains Mono', monospace;
             color: var(--text-muted);
             font-weight: 600;
@@ -2362,7 +2331,7 @@ def generate_interactive_dashboard(chapters):
         <div class="audio-section-modal-box" onclick="event.stopPropagation()">
             <div class="modal-header">
                 <div>
-                    <div style="font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent-primary);">Audio Walk • Narration Mode</div>
+                    <div style="font-size: 0.78rem; font-weight: 700; color: var(--accent-primary);">Voice Walk</div>
                     <h3 id="audioModalTopicTitle" style="font-size: 1.05rem; font-weight: 700; color: var(--text-primary); margin-top: 2px;">Select Narration Section</h3>
                 </div>
                 <button class="audio-dock-close" onclick="closeAudioSectionModal()">{ICONS["close"]}</button>
@@ -2373,7 +2342,7 @@ def generate_interactive_dashboard(chapters):
                     <div class="audio-section-card" onclick="selectAndPlaySection('master')">
                         <div class="audio-section-card-header">
                             <span class="audio-section-badge">Standard Essay</span>
-                            <span style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono);">~12-15 min</span>
+                            <span style="font-size: 0.78rem; color: var(--text-muted); font-family: var(--font-mono);">~12-15 min</span>
                         </div>
                         <div class="audio-section-card-title">15-Mark Master Answer</div>
                         <div class="audio-section-card-desc">Comprehensive medical essay covering definition, pathophysiology, clinical criteria, differential diagnosis, investigations, and definitive pharmacotherapy.</div>
@@ -2385,7 +2354,7 @@ def generate_interactive_dashboard(chapters):
                     <div class="audio-section-card" onclick="selectAndPlaySection('viva')">
                         <div class="audio-section-card-header">
                             <span class="audio-section-badge viva">High-Yield Viva</span>
-                            <span style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono);">~4-6 min</span>
+                            <span style="font-size: 0.78rem; color: var(--text-muted); font-family: var(--font-mono);">~4-6 min</span>
                         </div>
                         <div class="audio-section-card-title">Examiner Viva Pearls</div>
                         <div class="audio-section-card-desc">High-frequency viva questions, chairside medical management, dental precautions, drug doses, and examiner traps.</div>
@@ -2930,68 +2899,7 @@ def generate_interactive_dashboard(chapters):
             document.querySelectorAll('.topic-item').forEach(el => el.classList.remove('active'));
 
             let html = `
-                <div class="dash-hero-card">
-                    <div style="flex: 1;">
-                        <span class="dash-hero-badge">YEAR IV · OMR CLINICAL PORTAL</span>
-                        <h1 class="dash-hero-title">Oral Medicine and Radiology Pro Master Exam Hub</h1>
-                        <p class="dash-hero-sub">15-Mark University Essay Blueprints • Verbatim Definitions • Clinical Procedures &amp; Landmarks</p>
-                        <div class="dash-hero-meta">
-                            <span class="dash-hero-stat"><strong>${{total}}</strong> University Topics</span>
-                            <span class="dash-hero-stat"><strong style="color: #4ade80;">${{completed}}</strong> Completed</span>
-                            <span class="dash-hero-stat"><strong style="color: #bfdbfe;">${{pct}}%</strong> Syllabus Ready</span>
-                        </div>
-                    </div>
-                    <div class="dash-hero-image-box">{VAULT.icon("heroIcon")}</div>
-                </div>
-
-                <div class="dash-cheat-sheet-card">
-                    <div style="display: flex; align-items: center; gap: 16px; flex: 1;">
-                        <div class="cheat-sheet-badge-icon">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
-                            </svg>
-                        </div>
-                        <div>
-                            <div style="font-size: 0.72rem; font-weight: 700; color: var(--accent-primary); text-transform: uppercase; letter-spacing: 0.08em;">High-Yield Exam &amp; Viva Matrix</div>
-                            <div style="font-size: 1.15rem; font-weight: 800; color: var(--text-primary);">Rapid Revision Master Cheat Sheet</div>
-                            <div style="font-size: 0.84rem; color: var(--text-secondary); margin-top: 2px;">
-                                Verbatim textbook definitions, named classifications, anatomical landmark significance &amp; numerical cutoffs.
-                            </div>
-                        </div>
-                    </div>
-                    <button class="nav-btn nav-btn-primary" onclick="selectCheatSheet()" style="padding: 10px 20px; font-size: 0.88rem;">
-                        Launch Master Cheat Sheet →
-                    </button>
-                </div>
-
-                <div class="stats-grid-dashboard">
-                    <div class="stat-card-box">
-                        <div class="stat-card-label">Total University Topics</div>
-                        <div class="stat-card-val">${{total}}</div>
-                    </div>
-                    <div class="stat-card-box">
-                        <div class="stat-card-label">Topics Completed</div>
-                        <div class="stat-card-val" style="color: var(--success-ink);">${{completed}}</div>
-                    </div>
-                    <div class="stat-card-box">
-                        <div class="stat-card-label">Topics Remaining</div>
-                        <div class="stat-card-val" style="color: var(--warning-ink);">${{remaining}}</div>
-                    </div>
-                    <div class="stat-card-box">
-                        <div class="stat-card-label">Topics with Notes</div>
-                        <div class="stat-card-val" style="color: var(--accent-primary);">${{notesCount}}</div>
-                    </div>
-                </div>
-
-                <div class="progress-banner-dash">
-                    <div style="display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 0.92rem;">
-                        <span>University Syllabus Completion</span>
-                        <span style="color: var(--accent-primary);">${{pct}}%</span>
-                    </div>
-                    <div class="progress-bar-bg-dash" data-testid="progress">
-                        <div class="progress-bar-fill-dash" style="width: ${{pct}}%;"></div>
-                    </div>
-                </div>
+                ${{CoreEngine.dashHeadHtml({{ total, completed, notes: notesCount, cheat: 'selectCheatSheet()' }})}}
 
                 ${{CoreEngine.booksCardHtml()}}
 
@@ -3003,14 +2911,6 @@ def generate_interactive_dashboard(chapters):
                             <button class="filter-chip ${{currentDashFilter === 'pending' ? 'active' : ''}}" onclick="setDashFilter('pending')">Pending (${{remaining}})</button>
                             <button class="filter-chip ${{currentDashFilter === 'completed' ? 'active' : ''}}" onclick="setDashFilter('completed')">Completed (${{completed}})</button>
                             <button class="filter-chip ${{currentDashFilter === 'notes' ? 'active' : ''}}" onclick="setDashFilter('notes')">Has Notes (${{notesCount}})</button>
-                        </div>
-                        <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;" data-testid="modules">
-                            <button class="filter-chip" data-testid="voice-walk" onclick="togglePlayPauseAudio()" style="cursor: pointer;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>Voice Walk</button>
-                            <button class="filter-chip" data-testid="exam-simulator" onclick="launchExamSimFromDashboard()" style="cursor: pointer;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Exam Simulator</button>
-                            <button class="filter-chip" data-testid="spotters" onclick="openDiagramSpotterFromDashboard()" style="cursor: pointer;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></svg>Spotters</button>
-                            <button class="filter-chip" data-testid="flashcards" onclick="openFlashcardsFromDashboard()" style="cursor: pointer;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true"><rect width="18" height="14" x="3" y="5" rx="2"/><line x1="7" y1="15" x2="7.01" y2="15"/></svg>Flashcards</button>
-                            <button class="filter-chip" data-testid="schematics" onclick="openDiagramSpotterFromDashboard()" style="cursor: pointer;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>Schematics</button>
-                            <button class="filter-chip" data-testid="cheat-sheet" onclick="selectCheatSheet()" style="cursor: pointer;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>Cheat Sheet</button>
                         </div>
                     </div>
                 </div>
@@ -3031,7 +2931,7 @@ def generate_interactive_dashboard(chapters):
                         <div>
                             <div class="dash-card-header-row">
                                 <span class="dash-card-chapter-tag">Chapter ${{idx + 1}}</span>
-                                ${{hasNote ? '<span style="font-size: 0.72rem; background: var(--accent-light); color: var(--accent-primary); padding: 2px 7px; border-radius: 4px; font-weight: 600;">Note Saved</span>' : ''}}
+                                ${{hasNote ? '<span style="font-size: 0.78rem; background: var(--accent-light); color: var(--accent-primary); padding: 2px 7px; border-radius: 4px; font-weight: 600;">Note Saved</span>' : ''}}
                             </div>
                             <div class="dash-card-title-text">${{ch.title}}</div>
                             <div class="dash-card-source-text">${{ch.category}} • ${{ch.reading_time}}</div>
@@ -3041,7 +2941,7 @@ def generate_interactive_dashboard(chapters):
                                 ${{isDone ? 'Completed' : 'Mark Done'}}
                             </button>
                             <button class="nav-btn nav-btn-primary" onclick="selectChapter(${{idx}})" style="padding: 6px 14px; font-size: 0.8rem;">
-                                Study →
+                                Study
                             </button>
                         </div>
                     </div>
@@ -3071,7 +2971,7 @@ def generate_interactive_dashboard(chapters):
             main.innerHTML = `
                 <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
                     <button class="nav-btn" onclick="showDashboard()">
-                        ← Back to Dashboard
+                        Back to dashboard
                     </button>
                     <div style="font-size: 0.82rem; color: var(--text-muted); font-weight: 600;">
                         Chapter ${{currentChapterIdx + 1}} of ${{CHAPTERS.length}}
@@ -3198,7 +3098,7 @@ def generate_interactive_dashboard(chapters):
                     <div class="master-essay-content">
                         <div class="layman-card">
                             <div class="layman-header">
-                                <span class="layman-badge">INTUITIVE CLINICAL ANALOGY</span>
+                                <span class="layman-badge">Intuitive clinical analogy</span>
                                 <h3 class="layman-title">${{layman.title}}</h3>
                             </div>
                             <div class="layman-body">${{layman.analogy}}</div>
@@ -3269,8 +3169,8 @@ def generate_interactive_dashboard(chapters):
                             <span class="flashcard-instruction">Click anywhere to flip</span>
                         </div>
                         <div class="flashcard-controls">
-                            <button class="nav-btn" onclick="prevFlashcard()">← Previous</button>
-                            <button class="nav-btn nav-btn-primary" onclick="nextFlashcard()">Next Card →</button>
+                            <button class="nav-btn" onclick="prevFlashcard()">Previous</button>
+                            <button class="nav-btn nav-btn-primary" onclick="nextFlashcard()">Next card</button>
                         </div>
                     </div>
                 `;
@@ -3380,7 +3280,9 @@ def generate_interactive_dashboard(chapters):
             }}
 
             function formatInline(str) {{
-                let s = str;
+                // Code spans first, so repetition marks such as `***` are never read as bold.
+                const codes = [];
+                let s = str.replace(/`([^`]+)`/g, (m, c) => '\\uE000' + (codes.push(c) - 1) + '\\uE001');
                 const count = (s.match(/\\*\\*/g) || []).length;
                 if (count % 2 !== 0) {{
                     const lastIdx = s.lastIndexOf('**');
@@ -3389,8 +3291,8 @@ def generate_interactive_dashboard(chapters):
                 return s
                     .replace(/\\*\\*(.*?)\\*\\*/g, '<strong style="color:var(--text-primary); font-weight:700;">$1</strong>')
                     .replace(/(?<!\\*)\\*([^*]+?)\\*(?!\\*)/g, '<em>$1</em>')
-                    .replace(/`([^`]+)`/g, '<code class="inline-code">$1</code>')
-                    .replace(/\\$([^$]+)\\$/g, '<span class="inline-math">$1</span>');
+                    .replace(/\\$([^$]+)\\$/g, '<span class="inline-math">$1</span>')
+                    .replace(/\\uE000(\\d+)\\uE001/g, (m, i) => '<code class="inline-code">' + codes[+i] + '</code>');
             }}
 
             function flushTable() {{
@@ -3463,7 +3365,7 @@ def generate_interactive_dashboard(chapters):
                 if (trimmed.startsWith('> ') && !trimmed.startsWith('> [!')) {{
                     closeLists();
                     const qText = formatInline(trimmed.substring(2).trim());
-                    result.push(`<div class="callout-alert alert-note" style="border-left:4px solid var(--accent-primary); background:var(--accent-light);"><div class="alert-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div><div>${{qText}}</div></div>`);
+                    result.push(`<div class="callout-alert alert-note" style="background:var(--accent-light);"><div class="alert-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div><div>${{qText}}</div></div>`);
                     continue;
                 }}
                 if (trimmed.startsWith('> [!TIP]')) {{
@@ -3750,7 +3652,7 @@ def generate_interactive_dashboard(chapters):
                     document.body.classList.add(next);
                 }}
                 const metaTheme = document.getElementById('metaThemeColor') || document.querySelector('meta[name="theme-color"]');
-                if (metaTheme) metaTheme.setAttribute('content', next === 'light' ? '#f8fafc' : '#090a12');
+                if (metaTheme) metaTheme.setAttribute('content', next === 'light' ? '#f8fafc' : '#121514');
                 try {{
                     localStorage.setItem('omr_theme', next);
                     localStorage.setItem('bds.omr.theme', next);
@@ -3783,12 +3685,13 @@ def generate_interactive_dashboard(chapters):
         if (window.CoreEngine) {{
             CoreEngine.init({{
                 portalKey: 'omr',
-                name: 'ORAL MEDICINE AND RADIOLOGY PRO',
+                name: 'Oral Medicine and Radiology Pro',
                 subtitle: 'Year IV · Clinical monograph',
                 logoSvg: OMR_LOGO_SVG,
                 hubUrl: 'https://krrish41.github.io/bds-vault/#omr',
                 pdfUrl: 'Oral_Medicine_and_Radiology_Master_Notes.pdf',
                 sources: {VAULT.sources_json()},
+                dashboard: {VAULT.dashboard_json()},
                 searchPlaceholder: 'Search topics and notes',
                 topics: CHAPTERS,
                 currentTopicIndex: currentChapterIdx,
