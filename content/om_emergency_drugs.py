@@ -24,7 +24,7 @@ def _sec(title, content):
 
 
 _CAT = "Oral Medicine: Drugs"
-_PRED = "### Likely Questions (Predicted - No Past University Papers in Workspace)"
+_PRED = "### Likely Questions (Predicted - No Past University Papers Available)"
 _BOOK = "### Likely Questions (The Textbook's Own Questions, TOM p999, Marked TB; Others Predicted)"
 _VIEW = "View the vector diagram in the **Diagrams & Spotters** tab."
 _KIND = {"L": "Long Essay (15 Marks)", "S": "Short Notes (5 Marks each)", "B": "Brief Answers (2 Marks each)"}
@@ -152,6 +152,8 @@ Oxygen cylinder, delivery system, **Ambu bag**, syringes and needles, tourniquet
 | **Adult** | **0.5 to 1.0** | **500 to 1000** |
 
 **1:1000** for IM and SC; **1:10 000** for IV only. Table 45.1 gives 0.3 mg SC *(TOM p999)*.
+
+**[NOTE]** Extra, not in the source: current guidelines use the **IM** route in the outer thigh, not SC, and **0.5 mg** (0.5 mL of 1:1000) for an adult, repeated after 5 minutes if needed.
 
 **Caution** *(TOM p994)*: supraventricular and ventricular tachydysrhythmia; pregnancy: less placental flow, premature labor."""),
         _sec("Chlorpheniramine", """### Antihistamine *(TOM p994)*

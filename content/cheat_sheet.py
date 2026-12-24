@@ -1150,7 +1150,7 @@ CHAPTERS = [
 | **White cells; platelets** | 4,000 to 11,000; 1.5 to 4.5 lakh | Per cubic mm (TOM p95) |
 | **Indices** | MCV and MCH x 10, MCHC x 100 | Table 5.2 (TOM p96) |
 | **Bleeding time** | 1 to 6 minutes, cuff 40 mm | Platelets and capillaries (TOM p95, p97) |
-| **Clotting time** | 4 to 10 (table), 10 to 25 (text) minutes | Both kept (TOM p95, p99) |
+| **Clotting time** | **4 to 10 minutes** (Lee and White); the text prints 10 to 25 | TOM p95, p99 |
 | **Schilling** | Normal 8 to 25, pernicious under 5 percent | 24 hour urine (TOM p100) |
 | **Postprandial glucose** | Over 140 mg/dL at 2 hours abnormal | 75 g carbohydrate (TOM p101) |
 | **Renal threshold** | 160 to 180 mg/dL | Raised in kidney disease (TOM p101) |

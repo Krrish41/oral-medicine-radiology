@@ -73,7 +73,7 @@ def _sec(title, content):
 
 
 _CAT = "Oral Medicine: Systemic Diseases"
-_PRED = "### Likely Questions (Predicted - No Past University Papers in Workspace)"
+_PRED = "### Likely Questions (Predicted - No Past University Papers Available)"
 _BOOK = "### Likely Questions (The Textbook's Own Questions, TOM p810, Marked TB; Others Predicted)"
 _VIEW = "View the vector diagram in the **Diagrams & Spotters** tab."
 _KIND = {"L": "Long Essay (15 Marks)", "S": "Short Notes (5 Marks each)", "B": "Brief Answers (2 Marks each)"}
@@ -2338,7 +2338,9 @@ Oral physician, pedodontist, orthodontist, oral surgeon. Occlusal, ocular and or
 5. Bronchospasm: **aminophylline 250 mg IV over 10 minutes**; faster can cause fatal arrhythmia.
 6. IV infusion. 7. Monitor pulse, pressure and breathing. 8. **Hydrocortisone 100 mg IV.** 9. Antihistamine. 10. Physician and hospital.
 
-**[NOTE]** Current guidelines give IM epinephrine at once in anaphylaxis, without waiting for a blood pressure of 60 (extra, not in the source)."""),
+**[NOTE]** Current guidelines give IM epinephrine at once in anaphylaxis, without waiting for a blood pressure of 60 (extra, not in the source).
+
+**[WARNING]** The "0.2 mL slowly IV" for angioneurotic edema is printed for **1:1000** *(TOM p806)*, but the same book keeps 1:1000 for IM and SC and only **1:10 000 for IV** *(TOM p993)*. Do not give undiluted 1:1000 IV; the first choice today is IM into the outer thigh (extra)."""),
         _sec("6. Viva Pearls & Must-Draw", """* **Shallow vessel: wheal. Deep vessel: angioedema** *(TOM p805-806)*.
 * **There is no time to call consultants** *(TOM p806)*."""),
     ], [

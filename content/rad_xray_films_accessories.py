@@ -29,7 +29,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the composition of an X-ray film. Add notes on classification and film speed.
 * **Short Notes (5 Marks each):** (a) Emulsion of X-ray film; (b) Film speed and its determinants; (c) Classification of dental X-ray films; (d) Role of silver iodide in emulsion; (e) Gelatin matrix.
 * **Brief Answers (2 Marks each):** (1) Film base material and thickness; (2) What is a safe film; (3) Which film speeds are used intraorally; (4) What is the super coat; (5) Define direct exposure film.
@@ -165,7 +165,7 @@ Film speed determines the amount of radiation and exposure time needed. A **fast
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the intraoral film packet and the film holders used in dental radiography.
 * **Short Notes (5 Marks each):** (a) Lead foil in the film packet; (b) Rinn XCP instruments; (c) Snap-A-Ray film holder; (d) Fitzgerald hemostat; (e) Advantages and disadvantages of film holders; (f) Sterilization of film holding devices; (g) Bite wing film.
 * **Brief Answers (2 Marks each):** (1) Sizes of periapical films; (2) Function of the raised dot; (3) Why are corners of the packet rounded; (4) What is the XCP; (5) Size of occlusal film.
@@ -340,7 +340,7 @@ The XCP has been modified with a **rectangular locator ring that can be rotated 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe intensifying screens - composition, types of phosphors and the effect of screens on the radiograph.
 * **Short Notes (5 Marks each):** (a) Cassette; (b) Rare earth screens; (c) Screen mottle and quantum mottle; (d) Lead intensifying screens; (e) Duplicating film; (f) Storage of X-ray films; (g) Screen films versus non-screen films.
 * **Brief Answers (2 Marks each):** (1) Why the term rare earth; (2) Purpose of the reflecting layer; (3) Optimum film storage temperature; (4) What is a 'first in, first out' rule; (5) Which side of duplicating film is emulsion.
@@ -428,7 +428,7 @@ Used **only with high kV radiography - 250 kV X-rays or cobalt 60 gamma rays**; 
 * **Optimum temperature 50 to 70 degrees F. Optimum relative humidity 30 to 50 percent.**
 * Store in areas adequately **shielded from radiation**, not where patients are exposed; **lead-lined or radiation-resistant dispensers and boxes** are ideal.
 * All film has a **limited shelf life** with an expiration date; **'first in, first out'** - the oldest film used before new stock.
-* *Source note:* Chapter 8 recommends storage at **70 degrees F (or refrigerator) and 50 percent relative humidity** (p118); both kept as printed."""
+* *Source note:* Chapter 8 recommends storage at **70 degrees F (or refrigerator) and 50 percent relative humidity** (p118). **Answer: cool and dry, 50 to 70 degrees F and 30 to 50 percent humidity.**"""
             },
             {
                 "title": "6. High-Yield Viva Pearls & Must-Draw",
@@ -519,7 +519,7 @@ Used **only with high kV radiography - 250 kV X-rays or cobalt 60 gamma rays**; 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the types, working, advantages and disadvantages of grids. Add notes on filtration and collimation.
 * **Short Notes (5 Marks each):** (a) Types of grids; (b) Grid ratio and contrast improvement factor; (c) Potter Bucky diaphragm; (d) Filtration - inherent, added, total; (e) Collimation and types of collimators; (f) Wedge filters; (g) Film illuminator.
 * **Brief Answers (2 Marks each):** (1) Define grid; (2) Grid ratio preferred; (3) Material used for filtration; (4) Total filtration at 70 kVp; (5) Which collimator is used in OPG.

@@ -567,7 +567,7 @@ More dangerous than mandibular lesions: the more porous maxillary bone allows mo
 > **CEOT:** "It is a rare tumor of distinctive microscopic appearance, that appears to arise from the reduced enamel epithelium or dental epithelium. The tumors are usually located within the bone and produce a mineralized substance within amyloid-like material." *(DMR p566)*
 
 * **Synonyms:** Pindborg's tumor, calcifying ameloblastoma *(TOM p261)*; ameloblastoma of unusual type with calcification *(DMR p566)*.
-* **Origin, both kept:** cells of the **stratum intermedium and dental lamina** *(TOM p261)*; **reduced enamel epithelium** or dental epithelium *(DMR p566; also the TOM summary box, p262)*."""
+* **Origin: the stratum intermedium**, the classic answer. The books: cells of the **stratum intermedium and dental lamina** *(TOM p261)*; **reduced enamel epithelium** or dental epithelium *(DMR p566; also the TOM summary box, p262)*."""
             },
             {
                 "title": "2. Clinical Features",
@@ -612,7 +612,7 @@ More dangerous than mandibular lesions: the more porous maxillary bone allows mo
                 "content": """* **8 to 92 years, mean 42** *(TOM p261)*.
 * **2:1** mandible to maxilla *(TOM p261)*.
 * **Driven snow** on film, **Liesegang rings** on the slide *(TOM p262)*.
-* The odontoma differential in both books states that CEOT "develops in the midline"; its own section gives the premolar-molar area. Both are kept *(TOM p261, p266; DMR p592)*.
+* The odontoma differential in both books states that CEOT "develops in the midline"; its own section gives the premolar-molar area. **Answer: the mandibular premolar-molar area** *(TOM p261, p266; DMR p592)*.
 
 **Must-draw:** Unerupted lower molar in a radiolucency with driven snow foci near the crown and fine trabeculae; inset of polyhedral cell sheets with Liesegang rings. View the vector diagram in the **Diagrams & Spotters** tab."""
             }
@@ -1649,7 +1649,7 @@ DMR refers enameloma to its Chapter 23 on dental anomalies *(DMR p559)*."""
 
 * Root resorption is rare *(TOM p279)*; there is no root resorption *(DMR p573)*.
 * Small lesions do not expand the jaw. Larger ones may, with a thin intact outer cortex *(DMR p573)*. The antral floor may be elevated.
-* **In-book conflict on lamina dura:** TOM Stage I states it is lost *(p278)*, but its diagnosis line reads "no loss of lamina dura in early stage" *(p279)*. DMR states that it is lost *(p572-573)*."""
+* **Lamina dura: lost** around the affected roots, with a normal ligament space. TOM Stage I states it is lost *(p278)*, but its diagnosis line reads "no loss of lamina dura in early stage" *(p279)*. DMR states that it is lost *(p572-573)*."""
             },
             {
                 "title": "5. Differential Diagnosis",
@@ -1680,7 +1680,7 @@ DMR refers enameloma to its Chapter 23 on dental anomalies *(DMR p559)*."""
 | **Periapical idiopathic osteosclerosis** | Vital teeth; irregular shape; no radiolucent rim |
 | **Paget's disease, osteoblastic metastatic carcinoma** | Ruled out by absence of systemic symptoms |
 
-**Age conflict kept:** both books first say ossifying fibroma affects a **younger** group than PCD *(TOM p279; DMR p573, p578)*, and later that PCD occurs in the **younger** group *(TOM p280; DMR p579)*.
+**Answer: ossifying fibroma is the younger group** (20s and 30s); PCD is seen from about 40. Both books first say ossifying fibroma affects a **younger** group than PCD *(TOM p279; DMR p573, p578)*, and later that PCD occurs in the **younger** group *(TOM p280; DMR p579)*.
 
 * **Biopsy:** periapical bone replaced by fibrous tissue with small round to ovoid calcifications *(TOM p279)*.
 * **Management:** observation with periodic radiographs. Surgical enucleation for larger lesions that expand the cortical plates or when the working diagnosis is unsure *(TOM p280; DMR p574)*."""
@@ -1862,7 +1862,7 @@ DMR refers enameloma to its Chapter 23 on dental anomalies *(DMR p559)*."""
                 "content": """* **Norberg 1930** *(TOM p280)*.
 * **Halo** separates cementoblastoma from sclerosing osteomyelitis *(TOM p281)*.
 * **Epicenter:** definite in ossifying fibroma, absent in fibrous dysplasia *(DMR p579-580)*.
-* DMR places fibrous dysplasia more in the **mandible** here *(p579)* but more often in the **maxilla** in the PCD differential *(p573)*. Both are kept.
+* DMR places fibrous dysplasia more in the **mandible** here *(p579)* but more often in the **maxilla** in the PCD differential *(p573)*. **Answer: the maxilla.**
 
 **Must-draw:** Lower first molar with a round spoke-patterned mass fused to the root and a dark halo; ossifying fibroma as a concentric, encapsulated body lesion displacing the canal, beside fibrous dysplasia with blending margins. View the vector diagram in the **Diagrams & Spotters** tab."""
             }

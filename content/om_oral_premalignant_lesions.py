@@ -36,7 +36,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define leukoplakia. Write in detail about classification, etiopathogenesis, clinical features, staging, differential diagnosis and management of it (printed long question 1, p226).
 * **Long Essay (15 Marks):** Define precancerous lesions and precancerous conditions (printed long question 2, p226).
 * **Short Notes (5 Marks each):** (a) Precancerous lesion versus condition; (b) WHO definition of leukoplakia; (c) Classification of leukoplakia; (d) Etiology of leukoplakia; (e) Candidal leukoplakia; (f) Banoczy classification.
@@ -178,7 +178,7 @@ Precancerous lesions (leukoplakia, erythroplakia, carcinoma in situ, actinic ker
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, staging and malignant potential of leukoplakia.
 * **Short Notes (5 Marks each):** (a) Commissural leukoplakia; (b) Proliferative verrucous leukoplakia; (c) Nodular leukoplakia; (d) Staging of leukoplakia (LSCP); (e) Sharp staging; (f) Malignant transformation of leukoplakia; (g) Sublingual keratosis.
 * **Brief Answers (2 Marks each):** (1) Ebbing tide type; (2) Percentage of homogeneous leukoplakia; (3) Toluidine blue test; (4) Stage 4 leukoplakia; (5) Pre-leukoplakia.
@@ -334,7 +334,7 @@ Precancerous lesions (leukoplakia, erythroplakia, carcinoma in situ, actinic ker
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the differential diagnosis and management of leukoplakia.
 * **Short Notes (5 Marks each):** (a) Medical management of leukoplakia; (b) Cryosurgery; (c) Laser in leukoplakia; (d) Guidelines for treatment of leukoplakia; (e) Differential diagnosis of leukoplakia; (f) Retinoids in leukoplakia.
 * **Brief Answers (2 Marks each):** (1) Biopsy site selection; (2) Vitamin A dose; (3) Cell death temperature in cryosurgery; (4) Laser peel; (5) Recall interval.
@@ -477,7 +477,7 @@ CO2 laser (contains CO2, nitrogen and helium) is most used because of its **affi
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each, printed at the end of the chapter, p226):** Erythroplakia; Carcinoma in situ; Lupus erythematosus.
 * **Short Notes (5 Marks each):** (a) Toluidine blue test; (b) Erythroleukoplakia; (c) Actinic keratosis; (d) Management of erythroplakia.
 * **Brief Answers (2 Marks each):** (1) Erythroplasia of Queyrat; (2) Why is erythroplakia red; (3) Forms of erythroplakia; (4) Biopsy type; (5) Follow-up schedule.
@@ -621,7 +621,7 @@ Cutaneous premalignant lesion; actinic cheilitis of the lower lip is in Chapter 
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Stomatitis nicotina; (b) Reverse smoking and palatal lesions; (c) Snuff dipper lesion; (d) Tobacco pouch keratosis; (e) Cigarette smoker's lip lesion.
 * **Brief Answers (2 Marks each):** (1) Cause of stomatitis nicotina; (2) Dried mud appearance; (3) Biopsy indication in nicotine stomatitis; (4) Snuff dipper cancer; (5) NNN.
 
@@ -747,7 +747,7 @@ Generally flat or slightly elevated nodular white lesions on one or both lips, a
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define precancerous lesions and precancerous conditions. Write in detail about etiopathogenesis, types, clinical features, differential diagnosis and management of lichen planus (printed long question 2, p226).
 * **Short Notes (5 Marks each):** (a) Six Ps of lichen planus; (b) Wickham's striae; (c) Koebner phenomenon; (d) Reticular lichen planus; (e) Atrophic lichen planus; (f) Graham-Little and Grinspan syndromes; (g) Kaliakatsou scoring.
 * **Brief Answers (2 Marks each):** (1) Origin of the term lichen planus; (2) Vaginogingival syndrome; (3) Commonest oral site; (4) Malignant transformation rate; (5) Pterygium in lichen planus.
@@ -918,7 +918,7 @@ Transformation **0.4 percent to 12.3 percent**; **India 0.4 percent**; more comm
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the differential diagnosis and management of oral lichen planus.
 * **Short Notes (5 Marks each):** (a) Treatment of oral lichen planus; (b) Erosive lichen planus; (c) Histopathology of lichen planus; (d) Table 9.1 management groups; (e) Retinoids and cyclosporine in lichen planus; (f) Steroids in oral lichen planus.
 * **Brief Answers (2 Marks each):** (1) Civatte bodies; (2) Saw-tooth appearance; (3) Direct immunofluorescence finding; (4) Dose of cyclosporine; (5) Dapsone.
@@ -1089,7 +1089,7 @@ Transformation **0.4 percent to 12.3 percent**; **India 0.4 percent**; more comm
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Graft-versus-host disease; (b) Oral manifestations of GVHD; (c) Lichenoid reaction; (d) Drugs causing lichenoid reactions; (e) Difference between lichen planus and lichenoid reaction.
 * **Brief Answers (2 Marks each):** (1) Acute versus chronic GVHD; (2) Drug for resistant chronic GVHD; (3) Lichenoid mucositis; (4) Lichenoid dermatitis; (5) Management of lichenoid reaction.
 
@@ -1197,7 +1197,7 @@ Transformation **0.4 percent to 12.3 percent**; **India 0.4 percent**; more comm
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define oral submucous fibrosis. Write in detail about etiopathogenesis, clinical features, grading and management of OSMF (printed long question 3, p226).
 * **Short Notes (5 Marks each):** (a) Etiopathogenesis of OSMF; (b) Clinical grading of OSMF; (c) Betel nut and areca alkaloids; (d) Clinical stages of OSMF; (e) Malignant potential of OSMF; (f) Khanna and Andrade classification.
 * **Brief Answers (2 Marks each):** (1) Sushruta term; (2) Schwartz term; (3) Hockey stick uvula; (4) Earliest sign; (5) Mouth opening in Grade III.
@@ -1369,7 +1369,7 @@ Atrophic epithelium becomes hyperkeratotic, then intracellular edema and basal c
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the management of oral submucous fibrosis.
 * **Short Notes (5 Marks each):** (a) Medical management of OSMF; (b) Surgical management of OSMF; (c) Placental extract in OSMF; (d) Lycopene in OSMF; (e) Role of laser in OSMF; (f) Oral physiotherapy in OSMF.
 * **Brief Answers (2 Marks each):** (1) Aim of tongue flap; (2) Oral stent; (3) Hyaluronidase action; (4) Pentoxifylline dose; (5) Diathermy parameters.
@@ -1394,7 +1394,7 @@ Stoppage of the habit through public education; explain the disease and its mali
 | **Steroids: systemic** | **Hydrocortisone 25 mg tablets, 100 mg/day** relieves burning; triamcinolone or **90 mg dexamethasone** (as printed); plus local hydrocortisone 25 mg biweekly; fibrinolytic, anti-allergic, anti-inflammatory; reduces fibroblast production and collagen deposition |
 | **Placental extract (Placentrax)** | Biogenic stimulator via tissue therapy; stimulates pituitary-adrenal cortex, regulates tissue metabolism, increases vascularity; contains nucleotides (RNA, ATP), enzymes, vitamins, 17-ketosteroid, fatty acids, trace elements (copper, selenium, magnesium); only the **aqueous extract** acts as biogenic stimulator; **dose: region divided into five, injected around bands intramuscularly every 3 days for 15 days, 2 mL each time; repeat after a month if needed** |
 | **Hyaluronidase** | Breaks down hyaluronic acid (ground substance), lowers viscosity of intercellular cement and decreases cell formation, improving mucosa, burning and trismus |
-| **Lycopene** | Antioxidant from tomato; **tablet 2000 mg for 3 months**, review every 15 days |
+| **Lycopene** | Antioxidant from tomato; **tablet 2000 mg for 3 months** (as printed, p221; probably a misprint for 2000 **micrograms**, since usual lycopene doses are a few mg a day: extra), review every 15 days |
 | **Vitamin E** | With dexamethasone and hyaluronidase injections; prevents oxidation of cellular constituents, scavenges free radicals, may improve erythrocyte survival |
 | **Vasodilator injection** | Relieves ischemia; with fluorouracil (anti-metabolite) |
 | **Interferon gamma** | Intralesional; improved mouth opening, reduced burning |
@@ -1484,7 +1484,7 @@ CO2 laser under general anesthesia incises the buccal mucosa and **vaporizes sub
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each, printed p226):** Lupus erythematosus.
 * **Short Notes (5 Marks each):** (a) Dyskeratosis congenita; (b) Discoid lupus erythematosus; (c) Systemic lupus erythematosus and its oral manifestations; (d) Dental considerations in SLE; (e) Butterfly rash.
 * **Brief Answers (2 Marks each):** (1) Eponym of dyskeratosis congenita; (2) Triad of dyskeratosis congenita; (3) Carpet tack extension; (4) Wire loop lesion; (5) Lupus band test.

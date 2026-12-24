@@ -54,7 +54,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the host defense mechanisms against infection and the microbial factors that decide its outcome.
 * **Short Notes (5 Marks each):** (a) Local defense of the oral cavity; (b) Humoral defense; (c) Virulence; (d) Oral microflora; (e) Compromised host.
 * **Brief Answers (2 Marks each):** (1) Define pathogenicity; (2) Exaltation and attenuation; (3) Exotoxin versus endotoxin; (4) Microbial floral interference; (5) Role of T lymphocytes.
@@ -198,7 +198,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the anatomic considerations in dentoalveolar infection and the routes by which odontogenic infection spreads.
 * **Short Notes (5 Marks each):** (a) Spread of infection from mandibular second and third molars; (b) Spread of infection within bone; (c) Stages of infection in soft tissue; (d) Lymphatic and hematogenous spread.
 * **Brief Answers (2 Marks each):** (1) Muscle that decides spread from the maxillary canine; (2) Path of least resistance; (3) Round cell infiltration; (4) Mentalis muscle and lower incisors; (5) Stage of inoculation.
@@ -343,7 +343,7 @@ As printed, the text says the third molar apex is "much closer to the buccal cor
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the diagnosis and principles of management of odontogenic infection.
 * **Short Notes (5 Marks each):** (a) Cardinal signs of inflammation; (b) Assessment of the airway in facial infection; (c) Empiric antibiotic therapy; (d) Etiology of major facial infection; (e) Incision and drainage.
 * **Brief Answers (2 Marks each):** (1) Most universal sign of infection; (2) Pyrogen; (3) Temperature that causes concern; (4) Laboratory studies in odontogenic infection; (5) Where to avoid an intraoral incision.
@@ -465,7 +465,7 @@ As printed, the text says the third molar apex is "much closer to the buccal cor
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the sequelae of pulpitis and their radiographic appearances.
 * **Short Notes (5 Marks each):** (a) Table of inflammatory changes in the periapical tissues; (b) CT in head and neck infection; (c) Lamina dura in periapical disease; (d) Fate of the periapical granuloma.
 * **Brief Answers (2 Marks each):** (1) Percentage of bone destruction needed for radiographic change; (2) Rests involved in radicular cyst; (3) CT appearance of an abscess; (4) Causes of external root resorption; (5) Periapical scar.
@@ -585,7 +585,7 @@ Inflammatory disease of the pulp is a common source; agents reach bone through t
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features, radiographic features and management of acute apical periodontitis and phoenix abscess.
 * **Short Notes (5 Marks each):** (a) Acute apical periodontitis; (b) Phoenix abscess; (c) Chronic apical periodontitis; (d) Trauma as a cause of apical periodontitis.
 * **Brief Answers (2 Marks each):** (1) Why the tooth feels high; (2) Another name for acute exacerbation of a chronic lesion; (3) Vitality in phoenix abscess; (4) Radiographic mark of chronicity; (5) Trephination.
@@ -715,7 +715,7 @@ Inflammatory disease of the pulp is a common source; agents reach bone through t
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define abscess. Describe the pathogenesis, clinical features, radiographic features, differential diagnosis and management of periapical abscess.
 * **Short Notes (5 Marks each):** (a) Periapical abscess (TOM p478 chapter question); (b) Chronic alveolar abscess; (c) Parulis; (d) Radiographic features of periapical abscess; (e) Sinus formation.
 * **Brief Answers (2 Marks each):** (1) Role of coagulase; (2) Effect of ice and heat; (3) Turner hypoplasia; (4) Drugs and doses; (5) Antral halo.
@@ -872,7 +872,7 @@ DMR: drainage under antibiotic cover; extraction or root canal treatment for den
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiopathogenesis, clinical features, radiographic features, differential diagnosis and management of periapical granuloma.
 * **Short Notes (5 Marks each):** (a) Histopathology of periapical granuloma; (b) Periapical rarefying osteitis; (c) Granuloma versus radicular cyst; (d) Causes of failure of treatment.
 * **Brief Answers (2 Marks each):** (1) Commonest periapical radiolucency; (2) Size limit; (3) Immunoglobulin raised in the lesion; (4) Why the tooth darkens; (5) Russell bodies.
@@ -982,7 +982,7 @@ A vital tooth rules out dental granuloma and cyst *(DMR p492)*.
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe periapical scar and periapical cyst with their differential diagnosis.
 * **Short Notes (5 Marks each):** (a) Periapical scar; (b) Radiographic features of periapical cyst; (c) Differential diagnosis of a radiolucency at the apex; (d) Formation of a periapical scar.
 * **Brief Answers (2 Marks each):** (1) Commonest site of periapical scar; (2) Size of periapical cyst; (3) Tumors arising from cyst lining; (4) Traumatic bone cyst versus periapical cyst; (5) Treatment of scar.
@@ -1014,7 +1014,7 @@ The full account of the radicular cyst (TOM Ch 10 with DMR Ch 25) is in the topi
 ### Clinical Features *(DMR p493)*
 * Third decade; males more than females; maxillary anterior teeth.
 * Usually asymptomatic, with a non-vital tooth not sensitive to percussion.
-* "Does not cause expansion of the adjacent bone"; the radiographic list adds that there **may be buccal expansion**. Both are kept as printed.
+* "Does not cause expansion of the adjacent bone"; the radiographic list adds that there **may be buccal expansion**. **Answer:** small cysts do not expand bone; large ones do.
 * Swelling, when present, is bony hard; crepitant when bone is thinned; rubbery or fluctuant when bone is destroyed.
 * **Ameloblastoma, epidermoid carcinoma and mucoepidermoid carcinoma** may arise in its lining.
 
@@ -1101,7 +1101,7 @@ The full account of the radicular cyst (TOM Ch 10 with DMR Ch 25) is in the topi
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, radiographic features, complications and management of pericoronitis.
 * **Short Notes (5 Marks each):** (a) Pericoronal abscess (TOM p478 chapter question); (b) Radiographic features of pericoronitis; (c) Pericoronal infection of infancy; (d) Folliculitis; (e) Operculectomy.
 * **Brief Answers (2 Marks each):** (1) Commonest tooth; (2) Radiation of pain; (3) Semilunar bone loss; (4) Drugs with dose; (5) Turner's hypoplasia.
@@ -1221,7 +1221,7 @@ The full account of the radicular cyst (TOM Ch 10 with DMR Ch 25) is in the topi
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define cellulitis. Describe its bacteriology, clinical features and management.
 * **Short Notes (5 Marks each):** (a) Cellulitis (TOM p478 chapter question); (b) Technique of incision and drainage in cellulitis; (c) Superficial abscess; (d) Antibiotics in cellulitis; (e) CT in cellulitis.
 * **Brief Answers (2 Marks each):** (1) Another name for cellulitis; (2) Enzymes that spread infection; (3) Pathognomonic sign of superficial pus; (4) Ring block; (5) Why a superficial abscess is yellow.
@@ -1342,7 +1342,7 @@ It occurs when an abscess cannot drain through the skin and infection progresses
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define Ludwig's angina. Describe its etiology, clinical features, complications and management.
 * **Short Notes (5 Marks each):** (a) Ludwig's angina (TOM p478 chapter question); (b) Airway management in Ludwig's angina; (c) Fatal complications of Ludwig's angina; (d) Imaging of Ludwig's angina.
 * **Brief Answers (2 Marks each):** (1) Meaning of angina; (2) Woody tongue; (3) Bull neck; (4) Spaces involved; (5) Classic incision.
@@ -1477,7 +1477,7 @@ DMR agrees: incision and drainage under high parenteral antibiotic cover, with e
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features and management of impetigo and erysipelas.
 * **Short Notes (5 Marks each):** (a) Impetigo (TOM p478 chapter question); (b) Erysipelas; (c) Oral manifestations of erysipelas; (d) Predisposing factors of impetigo.
 * **Brief Answers (2 Marks each):** (1) Stuck on appearance; (2) Saint Anthony's fire; (3) Causative organisms; (4) Mupirocin; (5) Age groups.
@@ -1581,7 +1581,7 @@ DMR agrees: incision and drainage under high parenteral antibiotic cover, with e
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, diagnosis and management of pyostomatitis vegetans.
 * **Short Notes (5 Marks each):** (a) Pyostomatitis vegetans; (b) Cobblestone appearance in the mouth; (c) Oral signs of inflammatory bowel disease; (d) Management of pyostomatitis vegetans.
 * **Brief Answers (2 Marks each):** (1) Site that is spared; (2) Snail track ulcers; (3) Origin of the name; (4) Drug for relapse; (5) Biopsy finding.
@@ -1679,7 +1679,7 @@ DMR agrees: incision and drainage under high parenteral antibiotic cover, with e
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe chronic hyperplastic pulpitis and pulp necrosis with their diagnosis and management.
 * **Short Notes (5 Marks each):** (a) Pulp polyp (TOM p478 chapter question); (b) Types of pulp necrosis; (c) Pulp polyp versus gingival polyp; (d) Diagnosis of pulp necrosis.
 * **Brief Answers (2 Marks each):** (1) Pulpitis aperta; (2) Teeth commonly affected by pulp polyp; (3) Caseation; (4) First sign of a dead pulp; (5) Why a partly necrotic tooth responds to heat.
@@ -1790,7 +1790,7 @@ DMR agrees: incision and drainage under high parenteral antibiotic cover, with e
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify pulp calcifications and describe their etiology, clinical significance and radiographic features.
 * **Short Notes (5 Marks each):** (a) Pulp calcification (TOM p478 chapter question); (b) True and false denticles; (c) Diffuse calcification; (d) Sundell's schematic presentation.
 * **Brief Answers (2 Marks each):** (1) Interstitial denticle; (2) Calcific degeneration; (3) Nidus; (4) Radiographic appearance of pulp stone; (5) Organism grown from pulp stones.
@@ -1902,7 +1902,7 @@ Various calcifications are found in the pulp chamber or root canals, in either s
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define osteomyelitis. Write in detail about etiology, pathogenesis, microbiology, classification and clinical staging of osteomyelitis. (Part of TOM p478 chapter question 1)
 * **Short Notes (5 Marks each):** (a) Predisposing factors of osteomyelitis; (b) Sequestrum, involucrum and cloacae; (c) Classification of osteomyelitis; (d) Why osteomyelitis is commoner in the mandible; (e) Clinical staging.
 * **Brief Answers (2 Marks each):** (1) Critical factor in pathogenesis; (2) Common organisms; (3) Signs of anaerobic infection; (4) Osteonecrotic stage; (5) Paresthesia of the lip.
@@ -2058,7 +2058,7 @@ Thrombi, formed by lysosomal destruction, feed the organisms, isolate them from 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, radiographic features and differential diagnosis of acute and chronic osteomyelitis of the jaws. (Part of TOM p478 chapter question 1)
 * **Short Notes (5 Marks each):** (a) Radiographic features of chronic osteomyelitis; (b) Sequestrum on the radiograph; (c) Osteomyelitis versus carcinoma; (d) Subperiosteal osteomyelitis; (e) Bone scan in osteomyelitis.
 * **Brief Answers (2 Marks each):** (1) Days before radiographic change; (2) Moth eaten appearance; (3) Why a sequestrum looks dense; (4) Periosteal reaction; (5) Septic arthritis.
@@ -2220,7 +2220,7 @@ Acute suppurative osteomyelitis is a sequel of periapical infection that spreads
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the management of osteomyelitis of the jaws, including hyperbaric oxygen therapy. (Part of TOM p478 chapter question 1)
 * **Short Notes (5 Marks each):** (a) Sequestrectomy and saucerization; (b) Decortication; (c) Hyperbaric oxygen therapy; (d) Antibiotics in osteomyelitis; (e) Closed wound irrigation and suction.
 * **Brief Answers (2 Marks each):** (1) Oxygen tension of osteomyelitic bone; (2) Contraindications of hyperbaric oxygen; (3) Regimen I; (4) Drugs in penicillin allergy; (5) When sequestra appear.
@@ -2371,7 +2371,7 @@ Both books print staphylococci as gram -ve cocci and Bacteroides as gram +ve rod
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the sclerosing forms of osteomyelitis with radiographic features and differential diagnosis.
 * **Short Notes (5 Marks each):** (a) Condensing osteitis; (b) Diffuse sclerosing osteomyelitis; (c) Osteosclerosis; (d) Differential diagnosis of a periapical radiopacity; (e) Socket sclerosis.
 * **Brief Answers (2 Marks each):** (1) Bone scar; (2) Appositional bone deposition; (3) Mosaic pattern; (4) SLOB technique; (5) Size of osteosclerosis.
@@ -2393,7 +2393,7 @@ Both books print staphylococci as gram -ve cocci and Bacteroides as gram +ve rod
 ### Radiographic Features
 * **Appearance:** localized radiopacity around the affected tooth, may extend below the apex *(TOM p459)*. Well circumscribed apical mass often mimicking benign cementoblastoma, but the **root outline is always visible** *(DMR p503)*.
 * **Margins:** well-defined to very diffuse; at a diffuse margin thickened trabeculae run into normal ones *(TOM p459-460; DMR p494)*.
-* Lies **outside the lamina dura and periodontal space**, except when so dense that root details are obscured *(DMR p494)*. (This differs from p503, where the outline is always visible; both kept.)
+* Lies **outside the lamina dura and periodontal space**, except when so dense that root details are obscured *(DMR p494)*. (This differs from p503, where the outline is always visible. **Answer: the root outline is usually visible.**)
 * Trabeculae enlarge and the marrow space shrinks or disappears *(DMR p494)*.
 * May extend between two teeth to the crest without periodontal disease; the inferior dental canal may be narrowed *(TOM p460)*.
 * **Bone scar:** residual condensing osteitis after resolution of infection *(TOM p460)*.
@@ -2514,7 +2514,7 @@ Both books print staphylococci as gram -ve cocci and Bacteroides as gram +ve rod
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features, radiographic features, differential diagnosis and management of Garre's osteomyelitis.
 * **Short Notes (5 Marks each):** (a) Garre's osteomyelitis; (b) Infantile osteomyelitis; (c) Onion skin appearance; (d) Garre's osteomyelitis versus Ewing's sarcoma; (e) Conditions needed for proliferative periostitis.
 * **Brief Answers (2 Marks each):** (1) Who described it and when; (2) Site in the jaw; (3) Caffey's disease; (4) Routes of infantile osteomyelitis; (5) Why the term is controversial.
@@ -2647,7 +2647,7 @@ Both books print staphylococci as gram -ve cocci and Bacteroides as gram +ve rod
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the specific chronic infections of the jaws and radiation osteomyelitis.
 * **Short Notes (5 Marks each):** (a) SAPHO syndrome (TOM p478 chapter question); (b) Osteoradionecrosis; (c) Actinomycotic osteomyelitis; (d) Chronic tendoperiostitis; (e) Tuberculous osteomyelitis.
 * **Brief Answers (2 Marks each):** (1) Lumpy jaw; (2) Sulphur granules; (3) Triad of osteoradionecrosis; (4) Expand SAPHO; (5) Organisms in radiation osteomyelitis.
@@ -2784,7 +2784,7 @@ Tuberculosis, syphilis, brucellosis, actinomycosis, blastomycosis and coccidioid
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify fascial spaces according to location and describe the infections of the maxillary spaces. (Classification from TOM p478 chapter question 2)
 * **Short Notes (5 Marks each):** (a) Buccal space infection (TOM p478 chapter question); (b) Canine space; (c) Parotid space infection; (d) Infratemporal space; (e) Classification of fascial spaces.
 * **Brief Answers (2 Marks each):** (1) Contents of buccal space; (2) Everted ear lobule; (3) Contents of infratemporal space; (4) Primary and secondary spaces; (5) Nasolabial fold.
@@ -2941,7 +2941,7 @@ The pterygomandibular space is printed in both the primary mandibular and the se
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the anatomy, source and clinical features of infections of the submental, submandibular and sublingual spaces.
 * **Short Notes (5 Marks each):** (a) Submandibular space infection; (b) Sublingual space; (c) Submental space; (d) Space of the body of mandible.
 * **Brief Answers (2 Marks each):** (1) Floor of the sublingual space; (2) Contents of submandibular space; (3) Nodes of the submental space; (4) Teeth that infect the submandibular space; (5) Perforation below the mylohyoid line.
@@ -3076,7 +3076,7 @@ All four are primary spaces, directly related to the mandibular teeth *(TOM p463
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the anatomy, clinical features and complications of infections of the masticatory and pharyngeal spaces.
 * **Short Notes (5 Marks each):** (a) Pterygomandibular space infection; (b) Lateral pharyngeal space; (c) Retropharyngeal space (danger space); (d) Submasseteric space; (e) Temporal space.
 * **Brief Answers (2 Marks each):** (1) Dumb-bell swelling; (2) Shape of the lateral pharyngeal space; (3) Danger space; (4) Contents of pterygomandibular space; (5) Cause of trismus in submasseteric infection.
@@ -3231,7 +3231,7 @@ The location text says the medial wall is continuous with the carotid sheath, wh
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the management of fascial space infection with the technique of incision and drainage.
 * **Short Notes (5 Marks each):** (a) Incision and drainage; (b) Principles of placing the incision; (c) Blunt dissection with sinus forceps; (d) Antibiotics in space infection.
 * **Brief Answers (2 Marks each):** (1) Two reasons for surgical evacuation; (2) Dependent drainage; (3) Ring block; (4) Why the beaks are not closed; (5) How deep to dissect.
@@ -3320,7 +3320,7 @@ The location text says the medial wall is continuous with the carotid sheath, wh
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the intracranial complications of odontogenic infection with their management.
 * **Short Notes (5 Marks each):** (a) Cavernous sinus thrombosis (TOM p478 chapter question); (b) Bacterial meningitis; (c) Brain abscess; (d) Odontogenic infection of the orbit; (e) Anatomy of the cavernous sinus.
 * **Brief Answers (2 Marks each):** (1) Kernig's sign; (2) Brudzinski's signs; (3) Nerves in the lateral wall of the cavernous sinus; (4) CSF in cavernous sinus thrombosis; (5) Papilledema.
@@ -3470,7 +3470,7 @@ Bacterial meningitis, brain abscess, cavernous sinus thrombosis, odontogenic inf
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the systemic and spreading complications of odontogenic infection: mediastinitis, septicemia and necrotizing fasciitis.
 * **Short Notes (5 Marks each):** (a) Septicemia (TOM p478 chapter question); (b) Necrotizing fasciitis (TOM p478 chapter question); (c) Descending necrotizing mediastinitis; (d) Septic shock; (e) Hyperdynamic versus gram-negative shock.
 * **Brief Answers (2 Marks each):** (1) Bacteremia; (2) Diagnostic criteria of DNM; (3) Warm shock; (4) Who described necrotizing fasciitis; (5) Commonest cause of death in deep space infection.
@@ -3612,7 +3612,7 @@ Bacterial meningitis, brain abscess, cavernous sinus thrombosis, odontogenic inf
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss oral foci of infection and their significance in systemic disease. (From TOM p478 chapter question 2)
 * **Short Notes (5 Marks each):** (a) Mechanism of focal infection; (b) Oral foci of infection; (c) Subacute bacterial endocarditis and dental treatment; (d) Points for and against the septic foci theory; (e) Ocular disease and oral foci.
 * **Brief Answers (2 Marks each):** (1) Define focus of infection; (2) Define focal infection; (3) Pumping action; (4) Organism in endocarditis; (5) Scarlet fever as an example.
@@ -3737,7 +3737,7 @@ Bacterial meningitis, brain abscess, cavernous sinus thrombosis, odontogenic inf
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the pits, fistulae and draining sinuses seen in and around the oral cavity.
 * **Short Notes (5 Marks each):** (a) Oronasal fistula; (b) Fovea palatini; (c) Second branchial arch sinus; (d) Salivary gland fistula; (e) Patent nasopalatine duct.
 * **Brief Answers (2 Marks each):** (1) Post-surgical pit; (2) Post-infection pit; (3) Pustule; (4) Draining cyst; (5) Familial sinus of the neck.

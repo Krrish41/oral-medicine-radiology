@@ -31,7 +31,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify the causes of faulty radiographs. Describe the projection errors in intraoral radiography with their causes and corrections.
 * **Short Notes (5 Marks each):** (a) Cone cut; (b) Foreshortening and elongation; (c) Herring bone or tyre track effect; (d) Adumbration (cervical burn out); (e) Phalangioma; (f) Double exposure; (g) Overlapping of contacts.
 * **Brief Answers (2 Marks each):** (1) Why is a black dot seen in the apical area; (2) Correct vertical angle for bite wing; (3) How to avoid writing lines; (4) Cause of herring bone pattern; (5) Define phalangioma.
@@ -194,7 +194,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the causes and corrections of light films, dark films and fogged films.
 * **Short Notes (5 Marks each):** (a) Causes of low density radiograph; (b) Causes of high density radiograph; (c) Film fog and its prevention; (d) Faults leading to high and low contrast.
 * **Brief Answers (2 Marks each):** (1) How do you check the accuracy of the timer; (2) Safe light filter for screen films; (3) Developer temperature; (4) Causes of film deterioration.
@@ -371,7 +371,7 @@ Fig. 8.26 caption: fogged film may be due to out dated film, storage in a warm p
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the errors of manual processing with their causes and corrections.
 * **Short Notes (5 Marks each):** (a) Reticulation; (b) Streaks on films; (c) Static electricity marks; (d) Stains on radiographs; (e) Air bells; (f) Dark flow marks; (g) Frilling.
 * **Brief Answers (2 Marks each):** (1) Cause of blisters; (2) Cause of frilling; (3) How to remove fluoride contamination from fingers; (4) Cause of clear film; (5) Cause of black film.
@@ -470,7 +470,7 @@ Fig. 8.26 caption: fogged film may be due to out dated film, storage in a warm p
 | **22. Grainy appearance (Fig. 8.39)** | Developer solution too warm (optimal temperature **68 degrees F** as printed in the Fig. 8.39 caption) | (no correction printed) |
 | **23. Vertical white line on panoramic radiograph (Fig. 8.40)** | Push button of the exposure switch accidentally released then pressed down for the remainder of the excursion - a blank space as radiation to the film is cut off | Keep the exposure button pressed until the entire exposure cycle is through |
 
-*Temperature note (both kept as printed):* developer corrections in this chapter quote **70 degrees F** (p116, p118), the grainy film caption quotes **68 degrees F** (p123), and chapter 10 gives an optimum of **68 to 70 degrees F** (p153)."""
+*Temperature: **68 to 70 degrees F** is the answer.* Developer corrections in this chapter quote **70 degrees F** (p116, p118), the grainy film caption quotes **68 degrees F** (p123), and chapter 10 gives an optimum of **68 to 70 degrees F** (p153)."""
             },
             {
                 "title": "5. High-Yield Viva Pearls & Must-Draw",
@@ -545,7 +545,7 @@ Fig. 8.26 caption: fogged film may be due to out dated film, storage in a warm p
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the errors encountered with automatic processors and their remedies.
 * **Short Notes (5 Marks each):** (a) Fogged films in automatic processing; (b) Films that are not dry after automatic processing; (c) Roller marks and scratches; (d) Film jams in the automatic processor.
 * **Brief Answers (2 Marks each):** (1) Safe light bulb for automatic processors; (2) Incoming water flow; (3) Cause of dark spots from rollers.

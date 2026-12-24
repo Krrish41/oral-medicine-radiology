@@ -33,7 +33,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the principles of shadow casting. Discuss the paralleling technique of intraoral periapical radiography with its advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Principles of projection geometry; (b) Film holders; (c) Indications of periapical radiography; (d) Five basic rules of the paralleling technique; (e) Advantages of the long cone technique.
 * **Brief Answers (2 Marks each):** (1) Expand XCP; (2) Why is the paralleling technique called the long cone technique; (3) Which principles of shadow casting does the paralleling technique satisfy; (4) Permissible margin of error from parallelism; (5) Define a film holder.
@@ -277,7 +277,7 @@ Primary disadvantage: **difficulty in film placement and patient discomfort.**
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the bisecting angle technique of periapical radiography. Compare it with the paralleling technique.
 * **Short Notes (5 Marks each):** (a) Rule of isometry; (b) Vertical and horizontal angulation; (c) Finger holding method; (d) Foreshortening and elongation; (e) Perpendicular locating lines.
 * **Brief Answers (2 Marks each):** (1) State Ciesenzky's rule; (2) Expand BAI; (3) Vertical angulation for maxillary canine; (4) Vertical angulation for bite wing; (5) What is the line of concentration for maxillary teeth.
@@ -377,7 +377,7 @@ Primary disadvantage: **difficulty in film placement and patient discomfort.**
 | **Premolars** | **+30 to +40** | **+30** | **-10 to -15** | **-15** |
 | **Molars** | **+20 to +30** | **+30** | **-5 to 0** | **-10 to 0** |
 
-> **[NOTE] In-book conflict, kept as printed:** the region figures (Figs 11.37 to 11.45a) give different values from the p180 table for some regions - maxillary central incisors +45 to +50 (p184), maxillary lateral incisors **+45 to +55** (p185), maxillary canine **+40 to +45** (p186), maxillary premolars **+25 to +30** (p187), maxillary molars +30 (p188), maxillary third molar +25 to +30 (p189), mandibular molars and third molar **-5 to -10** (p193-194). Quote the table for "recommended angulations" and the figure value when describing a single projection.
+> **[NOTE] Answer: use the p180 table.** The region figures (Figs 11.37 to 11.45a) give different values from the p180 table for some regions - maxillary central incisors +45 to +50 (p184), maxillary lateral incisors **+45 to +55** (p185), maxillary canine **+40 to +45** (p186), maxillary premolars **+25 to +30** (p187), maxillary molars +30 (p188), maxillary third molar +25 to +30 (p189), mandibular molars and third molar **-5 to -10** (p193-194).
 
 ### External Guidelines for Directing the Central Ray *(p183; Figs 11.33 to 11.35)*
 * **A* - line of concentration for maxillary teeth:** approximately **1/4th inch above the ala tragus line**.
@@ -536,7 +536,7 @@ Primary disadvantage: **difficulty in film placement and patient discomfort.**
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 Marks):** Describe the modifications of the periapical technique for special patients and situations.
 * **Short Notes (5 Marks each):** (a) Radiography of the impacted mandibular third molar; (b) Radiographic problems in endodontics; (c) Le Master technique; (d) Intraoral radiography in children and handicapped patients.
 * **Brief Answers (2 Marks each):** (1) Formula for actual tooth length; (2) Film placement with a mandibular torus; (3) What is the Endoray; (4) Two methods of managing gagging; (5) Permissible tilt in a shallow palate.
@@ -705,7 +705,7 @@ Modifications "may be used to accommodate variations in anatomic conditions and 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 Marks):** Describe the bite wing technique with its indications, film sizes and positioning.
 * **Short Notes (5 Marks each):** (a) Indications of bite wing radiography; (b) Bite wing tab versus holder; (c) Reproducible film packet holder.
 * **Brief Answers (2 Marks each):** (1) Vertical angulation for bite wing; (2) Why +10 degrees; (3) Which film size is not recommended; (4) Another name for bite wing; (5) Why reduce exposure for calculus.
@@ -867,7 +867,7 @@ A recent advance: a holder with **two localization scales** recording its positi
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify occlusal radiographs. Describe the indications and techniques of maxillary and mandibular occlusal projections.
 * **Short Notes (5 Marks each):** (a) Indications of occlusal radiography; (b) Mandibular cross-sectional occlusal; (c) Vertex occlusal; (d) Occlusal view for Wharton's duct calculus.
 * **Brief Answers (2 Marks each):** (1) Vertical angulation for maxillary cross-sectional view; (2) Point of entry for mandibular topographic anterior; (3) Head position for mandibular occlusal; (4) Why double the exposure for tuberosity view; (5) Another name of occlusal radiography.
@@ -1025,7 +1025,7 @@ Taken with an intraoral **cassette containing intensifying screens**.
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 Marks):** What are localization techniques? Describe the buccal object rule and the right angle technique.
 * **Short Notes (5 Marks each):** (a) Clark's rule; (b) SLOB rule; (c) Stereoscopy; (d) Localization of impacted maxillary canine.
 * **Brief Answers (2 Marks each):** (1) Expand SLOB; (2) Which angulation is changed to locate the mandibular canal; (3) Tube shift for stereoscopy; (4) Two films in the right angle technique; (5) Synonyms of the buccal object rule.

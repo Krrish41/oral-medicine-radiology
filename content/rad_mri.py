@@ -38,7 +38,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the principle of magnetic resonance imaging and its applications in the maxillofacial region.
 * **Short Notes (5 Marks each):** (a) Indications of MRI in dentistry; (b) Larmor frequency; (c) Net magnetization vector; (d) Precession; (e) Resonance.
 * **Brief Answers (2 Marks each):** (1) Why is hydrogen used in MRI; (2) What are parallel and antiparallel states; (3) State the Larmor equation; (4) Field strength used in clinical MRI; (5) Who received the Nobel Prize for MR.
@@ -191,7 +191,7 @@ Every physical system can be made to vibrate and has its own resonance frequency
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the equipment of an MRI scanner with special reference to the coils.
 * **Short Notes (5 Marks each):** (a) Gradient coils; (b) Radiofrequency coils; (c) Surface coils; (d) Types of magnets in MRI.
 * **Brief Answers (2 Marks each):** (1) What is a shim coil; (2) What is a transceiver coil; (3) Diameter of a head coil; (4) What is a phased array system; (5) Why are transmitter and receiver coils decoupled.
@@ -355,7 +355,7 @@ RF coils are components of every scanner, used for **transmitting and receiving*
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain T1 and T2 relaxation. Compare T1-weighted and T2-weighted images with the signal of common tissues.
 * **Short Notes (5 Marks each):** (a) T1 relaxation; (b) T2 relaxation; (c) TR and TE; (d) T1-weighted images; (e) T2-star.
 * **Brief Answers (2 Marks each):** (1) Why are T1 images called fat images; (2) Why are T2 images called water images; (3) What is repetition time; (4) What is echo time; (5) Appearance of CSF on T1 and T2.
@@ -424,7 +424,7 @@ As TE is lengthened relative to T2, there is more time for dephasing and the sig
 * Acquired with a **long repetition time and a long signal recovery time**.
 * Called **water images**, because water has the longest T2 and appears bright; **CSF is white**.
 * Used to look for **inflammatory or pathologic changes**; they **show disease well**.
-* The book also prints that a tissue with a long T2 "produces a high intensity signal and a dark image". This conflicts with its own statement that water appears bright; see the Viva PDF list of doubtful places."""
+* The book also prints that a tissue with a long T2 "produces a high intensity signal and a dark image". **Answer: a long T2, as in water, is bright on a T2 image.**"""
             },
             {
                 "title": "4. Tables: TR, TE and Tissue Signal",
@@ -535,7 +535,7 @@ The outflow effect belongs to flowing blood in the text *(p316)*, so the entry a
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate and explain the factors that affect the MR signal. Outline the steps in the production of an MR image.
 * **Short Notes (5 Marks each):** (a) Flip angle; (b) Magnetic susceptibility; (c) Chemical shift; (d) Proton density; (e) Free induction decay; (f) MR imaging process.
 * **Brief Answers (2 Marks each):** (1) Why does cortical bone give no signal; (2) What is a ghost artifact; (3) Name a superparamagnetic substance; (4) Use of the Fourier transform; (5) Which hemoglobin product is diamagnetic.
@@ -682,7 +682,7 @@ Between fat and water the effect gives:
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the basic pulse sequences used in MRI.
 * **Short Notes (5 Marks each):** (a) Spin-echo sequence; (b) Inversion-recovery sequence; (c) STIR; (d) Gradient-echo sequence; (e) Outflow effect; (f) Multislice imaging.
 * **Brief Answers (2 Marks each):** (1) What is inversion time; (2) Other names of gradient-echo; (3) Effect of gadolinium on T1; (4) Why is blood black on spin-echo; (5) Inversion time for fat suppression at 1.5 T.
@@ -834,7 +834,7 @@ Several echoes are generated: by additional 180 degree pulses (spin-echo) or by 
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss fast imaging sequences in MRI.
 * **Short Notes (5 Marks each):** (a) Fast or turbo spin-echo; (b) HASTE; (c) Echo-planar imaging; (d) GRASE; (e) Effective echo time.
 * **Brief Answers (2 Marks each):** (1) What is echo train length; (2) Formula of acquisition time in FSE; (3) Two problems of EPI; (4) Uses of HASTE; (5) What is K-space.
@@ -970,7 +970,7 @@ Fill K-space in a **spiral** fashion; based on gradient-echo with **two oscillat
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss contrast media used in MRI: mechanism, chemistry, dosage and adverse effects.
 * **Short Notes (5 Marks each):** (a) Gadolinium; (b) Relaxivity; (c) Positive and negative contrast media; (d) MR arthrography.
 * **Brief Answers (2 Marks each):** (1) Dose of gadolinium; (2) Why is gadolinium chelated; (3) Define relaxivity; (4) Give an example of a negative contrast medium; (5) Side effects of gadolinium.
@@ -1143,7 +1143,7 @@ Tissue containing the medium shows a stronger signal on T1-weighting and a weake
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify MR contrast media according to their distribution in the body and describe each group.
 * **Short Notes (5 Marks each):** (a) Extracellular contrast media; (b) Blood-pool contrast media; (c) Lymph node specific contrast media; (d) Hyperpolarized gases.
 * **Brief Answers (2 Marks each):** (1) Name two extracellular agents; (2) What is USPIO; (3) Cheapest oral contrast medium for MRI; (4) Gases used for lung MRI; (5) Example of a hepatocyte-specific agent.
@@ -1287,7 +1287,7 @@ Nuclear spin of noble gases is polarized with lasers. **Helium-3 and Xenon-129**
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the advantages, limitations, hazards and contraindications of MRI.
 * **Short Notes (5 Marks each):** (a) Contraindications of MRI; (b) Missile effect; (c) Quenching; (d) Fringe field; (e) Interventional MRI.
 * **Brief Answers (2 Marks each):** (1) What is SAR; (2) MRI in pregnancy; (3) Effect of dental metal on MRI; (4) Why is an oxygen monitor kept in the scan room; (5) How is claustrophobia reduced.
@@ -1444,7 +1444,7 @@ Cardiac pacemakers, tissue expanders, cochlear implants, ocular prostheses, **de
         "sections": [
             {
                 "title": "1. Likely Exam Questions and How to Use This List",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) K-space; (b) Signal-to-noise ratio; (c) Superconductive magnet; (d) MR angiography; (e) MR spectroscopy.
 * **Brief Answers (2 Marks each):** (1) Define aliasing; (2) Define tesla; (3) Define crosstalk; (4) Define gating; (5) What is a Faraday shield.
 

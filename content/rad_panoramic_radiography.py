@@ -30,7 +30,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the principle of panoramic radiography. Add notes on the focal trough, indications, advantages and limitations.
 * **Short Notes (5 Marks each):** (a) Focal trough; (b) Rotation centers in panoramic machines; (c) Patient positioning for OPG; (d) Advantages and disadvantages of OPG.
 * **Brief Answers (2 Marks each):** (1) Define focal trough; (2) Synonyms of panoramic radiography; (3) Exposure time of OPG - can it be changed; (4) Why is a thyroid collar not used for OPG; (5) What is ellipso-pantomography.
@@ -100,7 +100,7 @@ Units differ in the number of rotational centers, size and shape of the focal tr
 | Full mouth, **14 intraoral films**: 60 | 07-10 | 0.35 per film | **0.712 mR +/- 0.052** |
 
 * Effective dose equivalent of a panoramic film **approximately 0.08 mSv - about one-third** of a full mouth intraoral survey *(p264)*.
-* *Cross-chapter note:* Table 6.1 of the same book gives panoramic **26 microsievert** (Chapter 6, p78). Both kept as printed."""
+* *Cross-chapter note:* Table 6.1 of the same book gives panoramic **26 microsievert** (Chapter 6, p78). The dose varies with the machine; **about 10 to 25 microsievert** is a fair answer (extra)."""
             },
             {
                 "title": "5. Step-by-Step Procedure",
@@ -256,7 +256,7 @@ Units differ in the number of rotational centers, size and shape of the focal tr
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the common errors in panoramic radiography and their correction.
 * **Short Notes (5 Marks each):** (a) Ghost images; (b) Positioning errors of the Frankfort plane; (c) Errors from positioning the teeth in the focal trough; (d) Cassette positioning errors.
 * **Brief Answers (2 Marks each):** (1) Define ghost image; (2) Why do ghost images appear higher; (3) What is the reverse smile line; (4) Cause of skinny anterior teeth; (5) Cause of a pyramid shaped radiopacity.
@@ -435,7 +435,7 @@ Head not centred - ramus and posterior teeth **unequally magnified**: the side *
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the normal anatomical landmarks seen on a panoramic radiograph.
 * **Short Notes (5 Marks each):** (a) Air spaces on OPG; (b) Soft tissue shadows on OPG; (c) Real and ghost shadows; (d) Landmarks of the maxilla on OPG.
 * **Brief Answers (2 Marks each):** (1) Appearance of the zygomatic process of maxilla; (2) Appearance of the hyoid bone; (3) Glossopharyngeal air space; (4) Hamulus; (5) Genial tubercles.

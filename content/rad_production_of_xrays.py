@@ -29,7 +29,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the parts of a dental X-ray machine with a labelled diagram of the tube head.
 * **Short Notes (5 Marks each):** (a) Filtration; (b) Collimation; (c) Position indicating device; (d) Insulating oil and the metal bellows.
 * **Brief Answers (2 Marks each):** (1) Minimum total filtration at 70 kVp; (2) Inherent filtration of a dental machine; (3) Diameter of a circular collimated beam; (4) Lengths of PIDs; (5) Why is a conical PID no longer used?
@@ -179,7 +179,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Draw a labelled diagram of the dental X-ray tube and describe its parts.
 * **Short Notes (5 Marks each):** (a) Line focus principle; (b) Heel effect; (c) Why tungsten is used as target material; (d) Rotating anode; (e) Thermionic emission.
 * **Brief Answers (2 Marks each):** (1) What is the angle of truncation? (2) Why is thorium added to the filament? (3) Effective versus actual focal spot sizes; (4) Methods of heat dissipation; (5) Function of the focusing cup.
@@ -360,7 +360,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the production of X-rays in a dental X-ray machine with a circuit diagram.
 * **Short Notes (5 Marks each):** (a) Transformers in X-ray production; (b) Self rectification; (c) Filament and high voltage circuits; (d) General versus characteristic radiation; (e) Tube rating and duty cycle.
 * **Brief Answers (2 Marks each):** (1) Define rectification; (2) Formula for heat units; (3) What percentage of energy becomes X-rays? (4) Function of the autotransformer; (5) Why does characteristic radiation need 70 kVp?

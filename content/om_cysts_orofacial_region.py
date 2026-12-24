@@ -42,7 +42,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define cyst. Describe the general clinical and radiographic features of cysts of the jaws and the aids used to diagnose them.
 * **Short Notes (5 Marks each):** (a) Aspiration of a jaw cyst; (b) General radiographic features of cysts; (c) Window formation and egg shell crackling; (d) CT protocol for jaw cysts; (e) Effect of a cyst on teeth.
 * **Brief Answers (2 Marks each):** (1) Kramer's definition of cyst; (2) Killey and Key's definition; (3) Why anesthesia is unusual in a jaw cyst; (4) Shape of the common jaw cysts on a radiograph; (5) Contrast study of a sinus cyst.

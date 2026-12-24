@@ -55,7 +55,7 @@ def _sec(title, content):
 
 
 _CAT = "Oral Medicine: Developmental Disorders"
-_PRED = "### Likely Questions (Predicted - No Past University Papers in Workspace)"
+_PRED = "### Likely Questions (Predicted - No Past University Papers Available)"
 _BOOK = "### Likely Questions (The Textbook's Own Questions, TOM p171, Marked TB; Others Predicted)"
 _VIEW = "View the vector diagram in the **Diagrams & Spotters** tab."
 _KIND = {"L": "Long Essay (15 Marks)", "S": "Short Notes (5 Marks each)", "B": "Brief Answers (2 Marks each)"}
@@ -307,7 +307,7 @@ Agnathia, micrognathia, macrognathia, facial hemihypertrophy, facial hemiatrophy
         "What is a gummy smile due to?|An upper jaw that is too long [TOM p150]",
         "Skeletal class?|Class III [DMR p845]",
         "Treatment?|Osteotomy with resection of a part of the mandible, then orthodontics [TOM p150, DMR p846]",
-        "How do the books differ on the ramus?|Less steep angle in TOM, steep angle in DMR [TOM p150, DMR p846]"
+        "What is the angle of the ramus like?|Steep in DMR; TOM prints less steep [TOM p150, DMR p846]"
     ]),
 
     _topic("facial_clefts", "Facial Clefts (Oral Fissures): Origin, Features and Radiology", _LONG, [

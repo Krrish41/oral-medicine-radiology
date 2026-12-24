@@ -33,7 +33,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the importance of prescribing dental radiographs and compare the common dental radiographic examinations.
 * **Short Notes (5 Marks each):** (a) Responsibilities of the dental professional in radiography; (b) Professional goals in dental radiography; (c) Relative exposure of dental radiographs.
 * **Brief Answers (2 Marks each):** (1) Two reasons for taking dental radiographs; (2) Which intraoral view shows expansion of the jaw; (3) Effect of round collimation on exposure.
@@ -151,7 +151,7 @@ The dentist must have sufficient knowledge and technical skill to take a radiogr
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is quality assurance in dental radiography? Describe the quality control tests.
 * **Short Notes (5 Marks each):** (a) Quality control tests for X-ray machines; (b) Fresh film test; (c) Coin test; (d) Tests for screens and cassettes.
 * **Brief Answers (2 Marks each):** (1) Define quality control tests; (2) How often is an X-ray machine tested; (3) Appearance of a fresh film; (4) What does a coin outline mean.
@@ -284,7 +284,7 @@ Minor malfunctions, output variations, collimation problems, tube head drift, ti
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the quality control of film processing and the quality administration procedures in a dental office.
 * **Short Notes (5 Marks each):** (a) Stepwedge radiograph; (b) Reference radiograph; (c) Quality administration procedures; (d) Radiation dosimetry report.
 * **Brief Answers (2 Marks each):** (1) How is developer strength tested; (2) What is the clearing test; (3) When are processing solutions replaced; (4) Who is responsible for the quality assurance plan.
@@ -402,7 +402,7 @@ The names and doses in the sample are not reproduced here."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe infection control in dental radiography before, during and after exposure.
 * **Short Notes (5 Marks each):** (a) Routes of disease transmission in dentistry; (b) Recommended infection control practices; (c) Preparation of the treatment area for radiography; (d) Handling of film holding devices.
 * **Brief Answers (2 Marks each):** (1) Conditions needed for infection; (2) Purpose of infection control; (3) What is done after glove removal; (4) Who published the guidelines.
@@ -525,7 +525,7 @@ The Center for Disease Control and Prevention published **"Recommended Infection
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the infection control protocol for handling and processing dental films.
 * **Short Notes (5 Marks each):** (a) Barrier envelopes; (b) Opening a contaminated film packet; (c) Film handling in the darkroom.
 * **Brief Answers (2 Marks each):** (1) What is a barrier envelope; (2) When are the darkroom lights turned off with barrier envelopes; (3) What is done with the lead foil.
@@ -615,7 +615,7 @@ The Center for Disease Control and Prevention published **"Recommended Infection
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the legal aspects of dental radiography.
 * **Short Notes (5 Marks each):** (a) Informed consent in radiography; (b) Ownership of dental radiographs; (c) Patient refusal of radiographs.
 * **Brief Answers (2 Marks each):** (1) Who owns the radiograph; (2) What must be recorded after exposure; (3) Is a signed refusal valid.

@@ -34,7 +34,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify the normal anatomical landmarks seen on intraoral periapical radiographs. Describe the radiographic anatomy of the tooth.
 * **Short Notes (5 Marks each):** (a) Radiolucent landmarks of the maxilla; (b) Radiopaque landmarks of the mandible; (c) Cervical burn out; (d) Radiographic appearance of the pulp cavity and its changes with age.
 * **Brief Answers (2 Marks each):** (1) Why is cementum not seen on a radiograph; (2) What is the dental papilla on a radiograph; (3) Two causes of a small pulp chamber.
@@ -214,7 +214,7 @@ Pulp, periodontal ligament space, nutrient canals.
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the normal radiographic appearance of the supporting structures of the teeth and their variations.
 * **Short Notes (5 Marks each):** (a) Lamina dura; (b) Alveolar crest; (c) Periodontal ligament space on a radiograph; (d) Trabecular pattern of the maxilla and mandible.
 * **Brief Answers (2 Marks each):** (1) Normal distance of the crest from the cementoenamel junction; (2) What is double lamina dura; (3) Where is the periodontal ligament space thinnest and why.
@@ -345,7 +345,7 @@ Predominantly radiolucent, with trabeculae appearing radiopaque in a **criss cro
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the anatomical landmarks of the maxilla seen on intraoral periapical radiographs and describe those of the anterior region.
 * **Short Notes (5 Marks each):** (a) Incisive foramen; (b) Median palatine suture; (c) Lateral fossa; (d) Nasolacrimal canal; (e) Nasolabial fold.
 * **Brief Answers (2 Marks each):** (1) Radiographic appearance of the anterior nasal spine; (2) Which cyst does the lateral fossa mimic; (3) Which bones form the nasal septum.
@@ -484,7 +484,7 @@ Predominantly radiolucent, with trabeculae appearing radiopaque in a **criss cro
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the radiographic anatomy of the posterior maxilla as seen on intraoral radiographs.
 * **Short Notes (5 Marks each):** (a) Maxillary sinus on periapical radiographs; (b) Inverted Y; (c) Zygomatic process of the maxilla; (d) Hamular process and pterygoid plates.
 * **Brief Answers (2 Marks each):** (1) What forms the inverted Y; (2) Appearance of nutrient canals in the sinus wall; (3) Shape of the zygomatic process on the film.
@@ -619,7 +619,7 @@ When the rounded sinus floor dips between the buccal and palatal molar roots and
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate and describe the anatomical landmarks of the mandible seen on intraoral periapical radiographs.
 * **Short Notes (5 Marks each):** (a) Mental foramen; (b) Mandibular canal; (c) External and internal oblique ridges; (d) Mylohyoid ridge and submandibular fossa; (e) Genial tubercles and lingual foramen.
 * **Brief Answers (2 Marks each):** (1) Muscles attached to the genial tubercles; (2) When does the symphysis fuse; (3) Why is the submandibular fossa radiolucent on the film.
@@ -747,7 +747,7 @@ After marked resorption the mental foramen may appear on the occlusal surface of
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set alone; include it in an essay on normal radiographic appearances.
 * **Short Notes (5 Marks each):** (a) Radiographic appearance of restorative materials; (b) Radiolucent restorative materials.
 * **Brief Answers (2 Marks each):** (1) Three factors that decide the radiographic appearance of a material; (2) Two completely radiopaque materials; (3) One completely radiolucent material.
@@ -828,7 +828,7 @@ After marked resorption the mental foramen may appear on the occlusal surface of
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the principles of radiographic interpretation. Describe a systematic method of viewing intraoral and panoramic radiographs.
 * **Short Notes (5 Marks each):** (a) Ideal viewing conditions; (b) Systematic sequence for viewing a panoramic radiograph; (c) Sequence for intraoral images.
 * **Brief Answers (2 Marks each):** (1) Differentiate interpretation and diagnosis; (2) Which intraoral image is examined first; (3) Four features examined in the alveolar process.
@@ -961,7 +961,7 @@ The professional must be confident in identifying normal anatomical structures a
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the step-by-step analysis of an intraosseous lesion on a radiograph.
 * **Short Notes (5 Marks each):** (a) Epicenter of a lesion and its significance; (b) Borders of intraosseous lesions; (c) Effects of a lesion on surrounding structures; (d) Periosteal reactions; (e) Internal septa and their patterns.
 * **Brief Answers (2 Marks each):** (1) What is the Aunt Minnie method; (2) Punched out border with an example; (3) Meaning of superior displacement of the inferior alveolar canal; (4) Tennis racket appearance.
@@ -1174,7 +1174,7 @@ Radiographic analysis leads to **normal variation** or **abnormal**. Abnormal le
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify radiopaque lesions of the jaws. Add a note on characteristic radiographic appearances.
 * **Short Notes (5 Marks each):** (a) Multilocular radiolucencies; (b) Mixed radiolucent and radiopaque lesions; (c) Causes of external root resorption; (d) Floating teeth.
 * **Brief Answers (2 Marks each):** (1) Onion peel appearance; (2) Cotton wool appearance; (3) Hair on end appearance; (4) Codman's triangle; (5) Moth eaten versus soap bubble.

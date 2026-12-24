@@ -29,7 +29,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 to 15 Marks):** Write the history of the discovery of X-rays and the contribution of the pioneers of dental radiology.
 * **Short Notes (5 Marks each):** (a) Wilhelm Conrad Roentgen and the discovery of X-rays; (b) Contributions of C. Edmund Kells; (c) Contributions of William Herbert Rollins to radiation protection; (d) McCormack long distance technique.
 * **Brief Answers (2 Marks each):** (1) Who is the Father of Dental Radiology? (2) Who took the first dental radiograph? (3) Who introduced the bisecting angle technique? (4) Who is called the father of radiation protection? (5) What did Roentgen name the new rays and why?
@@ -197,7 +197,7 @@ CHAPTERS = [
 | 1987 | Denta scan designed | - |
 | 2000 | Introduction of 'F' speed films | - |
 
-**Dates that differ inside the source (both kept):** the text gives Raper's first textbook as **1916** (p27) and the table **1913**; the text gives the first machine-wrapped film packet (Regular film, Kodak) as **1919** (p26) and the table gives prewrapped films **1913** and machine-made packets **1920**; Kells is introduced as **(1880)** (p21) though his radiographs are dated 1896; the text dates Fitzgerald's long cone **1940** and his articles **1947 to 1950** (p28)."""
+**Dates to give:** Raper's textbook **1913**, machine-made film packet **1919**, Kells' radiographs **1896**, Fitzgerald's long cone **1947**. In the source: the text gives Raper's first textbook as **1916** (p27) and the table **1913**; the text gives the first machine-wrapped film packet (Regular film, Kodak) as **1919** (p26) and the table gives prewrapped films **1913** and machine-made packets **1920**; Kells is introduced as **(1880)** (p21) though his radiographs are dated 1896; the text dates Fitzgerald's long cone **1940** and his articles **1947 to 1950** (p28)."""
             },
             {
                 "title": "8. Comparison: Who Did What First",
@@ -290,7 +290,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Terms",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Trace the evolution of the X-ray tube from the gas tube to the Coolidge tube and the shockproof dental unit.
 * **Short Notes (5 Marks each):** (a) Interrupters in early X-ray machines; (b) Tube testing methods of early radiographers; (c) History of panoramic radiography; (d) History of computed tomography.
 * **Brief Answers (2 Marks each):** (1) Who developed the hot cathode tube? (2) What is a 'cranky' tube? (3) Who is the Father of Panoramic Radiography? (4) What is 1 H unit? (5) Who shared the Nobel Prize for CT?

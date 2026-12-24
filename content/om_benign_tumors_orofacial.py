@@ -1045,7 +1045,7 @@ It is a superficial lesion of so called **nevus cells**, hence the terms cellula
 | **Biopsy** | Central nidus of compact osteoid with vascular connective tissue |
 | **Management** | Aspirin for pain; **complete excision** |
 
-TOM describes the small lesion as a radio**opaque** area with central radiolucency *(p303-304)*; DMR describes it as a corticated radio**lucency** whose center may calcify *(p598)*. Both are kept."""
+TOM describes the small lesion as a radio**opaque** area with central radiolucency *(p303-304)*; DMR describes it as a corticated radio**lucency** whose center may calcify *(p598)*. **Answer:** a **radiolucent nidus**, which may calcify at its center, inside a rim of sclerotic bone."""
             },
             {
                 "title": "3. Osteoid Osteoma: Differential Diagnosis",

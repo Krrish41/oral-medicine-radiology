@@ -68,7 +68,7 @@ def _sec(title, content):
 
 
 _CAT = "Oral Medicine: Developmental Disorders"
-_PRED = "### Likely Questions (Predicted - No Past University Papers in Workspace)"
+_PRED = "### Likely Questions (Predicted - No Past University Papers Available)"
 _BOOK = "### Likely Questions (The Textbook's Own Questions, TOM p147, Marked TB; Others Predicted)"
 _VIEW = "View the vector diagram in the **Diagrams & Spotters** tab."
 _KIND = {"L": "Long Essay (15 Marks)", "S": "Short Notes (5 Marks each)", "B": "Brief Answers (2 Marks each)"}
@@ -441,7 +441,7 @@ CHAPTERS = [
         _sec("2. Etiology", """* **Trauma:** a blow displaces the calcified portion of a partly formed tooth. The part formed afterwards grows in a different direction *(TOM p111, DMR p458)*.
 * **Developmental defect** in some cases *(TOM p111)*."""),
         _sec("3. Clinical Features", """* **Sex:** equal *(TOM p112)*.
-* **Site:** maxillary incisors *(TOM p112)*; permanent maxillary molars *(DMR p458)*. Both kept.
+* **Site: permanent maxillary molars** *(DMR p458)*; TOM prints maxillary incisors *(p112)*.
 * The bend is anywhere: cervical, midway along the root or at the apex *(TOM p112)*.
 * A sharp angle may stop the tooth from erupting *(TOM p112, DMR p458)*.
 * **Crown** dilaceration is seen in the mouth; **root** dilaceration is not *(DMR p458)*."""),
@@ -807,7 +807,7 @@ Enamel on the buccal root surface over the bifurcation. It causes local loss of 
 | **Paget's disease** | Excess cementum and loss of lamina dura |
 | **Others** | Hyperpituitarism (gigantism, acromegaly), calcinosis, thyroid goiter, vitamin A deficiency, cleidocranial dysostosis, rheumatic fever |"""),
         _sec("3. Clinical Features", """* **Adults** *(TOM p118)*. **Premolars**, often bilateral and symmetrical; permanent more than deciduous; one or more roots.
-* No change in sensitivity; teeth are **vital and not tender to percussion** unless the periapex is infected *(TOM p118)*. DMR: no signs or symptoms *(p481)*. *(A DMR figure legend, p482, says it most frequently involves nonvital teeth. Both kept.)*
+* No change in sensitivity; teeth are **vital and not tender to percussion** unless the periapex is infected *(TOM p118)*. DMR: no signs or symptoms *(p481)*. *(A DMR figure legend, p482, says it most frequently involves nonvital teeth. **Answer: vital teeth.**)*
 * **Difficult extraction.** Severe cases **fuse adjacent teeth** *(TOM p118)*.
 * Roots thicker, with rounded apices *(TOM p118)*.
 * **Cemental spikes:** small outgrowths in excessive occlusal trauma, from cementum laid down in groups of ligament fibers *(TOM p118)*."""),
@@ -1541,7 +1541,7 @@ Both dentitions; enamel of normal thickness, **very thin dentin**; opalescent, *
 * Crown **narrower at the occlusal surface** than at the cervical margin; smaller, constricted occlusal third *(TOM p129, DMR p473)*.
 * **Moon's molar:** rounded or nodular cusps, narrow mesiodistally, squarish cusp outline from loss of occlusal angulation *(TOM p117)*.
 * **Names:** TOM describes them apart on p117 but uses mulberry, Moon's and **Fournier's** molar for the same tooth on p129. DMR treats mulberry and Moon's as one *(p472)*.
-* Enamel is called **hyperplastic** in TOM p117 and **hypoplastic** in DMR p473. Both kept."""),
+* Enamel is called **hyperplastic** in TOM p117 and **hypoplastic** in DMR p473. **Answer: hypoplastic.**"""),
         _sec("5. Radiographic Features and Management", """* The changed shape is seen on the film *(DMR p473)*.
 * Crowns form at about **1 year**, so films may show it **4 to 5 years before eruption** *(DMR p473)*.
 * **Management:** esthetic correction of the defects *(DMR p473)*."""),
@@ -1859,7 +1859,7 @@ The film shows the extent and type of impaction; Winter's lines help to plan sur
             [("Transposition", "Tooth may be found occupying an unusual position in relation to other teeth, in the dental arch, i.e. two teeth apparently exchanging their position.", "TOM p134"),
              ("Eruption sequestrum", "It is a tiny irregular spicule of nonviable bone overlying the crown of an erupting permanent molar.", "TOM p135"),
              ("Ectopic eruption", "In this condition, eruption of the teeth does not occur at normal location.", "TOM p135")]),
-        _sec("2. Transposition", """* **Permanent canine** most often: with the **lateral incisor** *(TOM p134)*; with the **first premolar** *(DMR p463; also the TOM figures 6.68 and 6.69)*. Both kept.
+        _sec("2. Transposition", """* **Permanent canine** most often: with the **lateral incisor** *(TOM p134)*; with the **first premolar** *(DMR p463; also the TOM figures 6.68 and 6.69)*. **Answer: canine with first premolar.**
 * The **second premolar** may lie between the first and second molars *(TOM p134, DMR p463)*.
 * Central with lateral incisor is rare. **Not in the primary dentition** *(TOM p134)*.
 * **Film:** unusual sequence of teeth *(TOM p134, DMR p463)*.
@@ -2154,7 +2154,7 @@ Occlusal wear should reduce occlusal face height and increase the freeway space,
 | **Overextended root filling** | Sides of the root go; bone may embrace the filling, which holds the crown |
 | **Idiopathic** | Burrowing type, single or multiple erupted teeth |
 | **Others** | Trauma, grafting of alveolar clefts, hormonal imbalance, intracoronal bleaching, Paget's disease, periodontal treatment |"""),
-        _sec("3. Clinical Features", """* **Site:** upper incisors, upper and lower premolars *(TOM p140)*; mandibular teeth, mostly central incisors, canines and premolars *(DMR p477)*. Both kept.
+        _sec("3. Clinical Features", """* **Site:** upper incisors, upper and lower premolars *(TOM p140)*; mandibular teeth, mostly central incisors, canines and premolars *(DMR p477)*. **Answer: any tooth; incisors and premolars most often.**
 * **Asymptomatic** until much structure is lost *(TOM p140, DMR p477)*.
 * A tooth without a root becomes **mobile**. With **ankylosis** it is immobile, in infraocclusion, with a high percussion sound *(TOM p140)*."""),
         _sec("4. Radiographic Features", """* **Apex:** smooth; the cone is replaced by a **blunt or square** end *(TOM p140, DMR p478)*. The canal looks wide at the apex *(DMR p478)*.
@@ -2223,7 +2223,7 @@ Occlusal wear should reduce occlusal face height and increase the freeway space,
 * **Internal inflammatory resorption:** intense inflammation; dentin replaced by inflamed granulation tissue.
 * **Internal replacement (metaplastic) resorption:** no inflammatory reaction; walls replaced by bone or cementum-like bone."""),
         _sec("4. Clinical Features", """* **Fourth and fifth decades**, males *(TOM p141, DMR p476)*.
-* **Teeth:** central incisor, lateral, premolar, canine, third molar in falling order *(TOM p141)*; central incisors, first and second molars *(DMR p476)*. Both kept. Permanent more than primary; may be multiple.
+* **Teeth:** central incisor, lateral, premolar, canine, third molar in falling order *(TOM p141)*; central incisors, first and second molars *(DMR p476)*. **Answer: the central incisor.** Permanent more than primary; may be multiple.
 * **Asymptomatic**, found on routine films *(TOM p141)*.
 * **Pink tooth of Mummery:** pink area of the crown from hyperplastic pulp in the resorbed area *(TOM p141)*; pink spot *(DMR p476)*.
 * **Crown:** dark shadow from pulp necrosis; perforation with bleeding tissue; infectious pulpitis *(TOM p141, DMR p476)*.

@@ -47,7 +47,7 @@ def _sec(title, content):
 
 
 _CAT = "Oral Medicine: Tongue, Lip and TMJ"
-_PRED = "### Likely Questions (Predicted - No Past University Papers in Workspace)"
+_PRED = "### Likely Questions (Predicted - No Past University Papers Available)"
 _BOOK = "### Likely Questions (The Textbook's Own Questions, TOM p623, Marked TB; Others Predicted)"
 _VIEW = "View the vector diagram in the **Diagrams & Spotters** tab."
 

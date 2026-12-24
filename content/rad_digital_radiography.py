@@ -32,7 +32,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is digital radiography? Describe the methods of obtaining a digital image, the equipment, and its advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Direct digital imaging; (b) Indirect digital imaging; (c) Storage phosphor imaging; (d) Equipment for digital radiography.
 * **Brief Answers (2 Marks each):** (1) Define digital radiography; (2) Dose reduction in digital radiography; (3) Expand PSP and CCD; (4) CR and DR systems.
@@ -141,7 +141,7 @@ The sensor is **more sensitive to X-rays** than film. Exposure time is **50 to 8
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain how a digital radiographic image is formed. Add a note on detector characteristics.
 * **Short Notes (5 Marks each):** (a) Pixel; (b) Analog-to-digital conversion; (c) Spatial and contrast resolution; (d) Detector latitude and sensitivity.
 * **Brief Answers (2 Marks each):** (1) What is sampling; (2) What is quantization; (3) Define a line pair; (4) What is dynamic range; (5) What is signal to noise ratio.
@@ -278,7 +278,7 @@ The computer organizes the pixels in their proper locations and gives each the *
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify digital detectors and describe the structure and working of CCD and PSP receptors.
 * **Short Notes (5 Marks each):** (a) Charge coupled device; (b) CMOS sensor; (c) Photostimulable phosphor plates; (d) Flat panel detectors.
 * **Brief Answers (2 Marks each):** (1) What is bucket brigade reading; (2) Role of europium in PSP; (3) What are ghost images; (4) How does CID differ from CCD.
@@ -421,7 +421,7 @@ Relatively large matrix areas with pixel sizes **less than 100 microns**; allow 
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Compare film, CCD/CMOS and PSP receptors in clinical handling and physical properties.
 * **Short Notes (5 Marks each):** (a) Clinical handling of PSP plates; (b) Limitations of rigid sensors; (c) Exposure latitude and patient dose.
 * **Brief Answers (2 Marks each):** (1) Order of spatial resolution; (2) Which receptor has the widest latitude; (3) Why is a sleeve used on a sensor; (4) Risk of wide latitude.
@@ -538,7 +538,7 @@ Relatively large matrix areas with pixel sizes **less than 100 microns**; allow 
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe digital image processing and its applications in dentistry.
 * **Short Notes (5 Marks each):** (a) Image enhancement; (b) Image compression; (c) Image synthesis; (d) Digital image display.
 * **Brief Answers (2 Marks each):** (1) What is segmentation; (2) Lossless versus lossy; (3) What is split screen technology; (4) What is tomosynthesis; (5) Two parts of the drum scan system.
@@ -667,7 +667,7 @@ Film images are converted to a digital format and enhanced. Two parts:
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss digital subtraction radiography and its role in monitoring periodontal disease.
 * **Short Notes (5 Marks each):** (a) Digital subtraction radiography; (b) Noise in radiographic interpretation.
 * **Brief Answers (2 Marks each):** (1) How does bone gain appear in a subtraction image; (2) Two uses of subtraction radiography; (3) What is a reference radiograph.
@@ -761,7 +761,7 @@ The features of disease are **buried in a background of normal anatomical struct
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the advantages and disadvantages of digital radiography over conventional radiography.
 * **Short Notes (5 Marks each):** (a) Advantages of digital radiography; (b) Legal issues in digital radiography; (c) Intraoral cameras; (d) Fiberoptic imaging of root canals.
 * **Brief Answers (2 Marks each):** (1) Two disadvantages of digital sensors; (2) Uses of an intraoral camera; (3) What is PPR.

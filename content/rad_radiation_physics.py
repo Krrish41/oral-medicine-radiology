@@ -30,7 +30,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 Marks):** Describe the structure of the atom. Explain binding energy, ionization and excitation.
 * **Short Notes (5 Marks each):** (a) Ionization and the ion pair; (b) Binding energy with the example of tungsten; (c) Characteristic radiation.
 * **Brief Answers (2 Marks each):** (1) Define atomic number; (2) Maximum number of electrons in a shell; (3) K-shell binding energy of tungsten; (4) Define ion; (5) Define excitation.
@@ -198,7 +198,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define radiation. Classify ionizing radiation. Describe the properties of electromagnetic radiation and the electromagnetic spectrum.
 * **Short Notes (5 Marks each):** (a) Wave and quantum theories of electromagnetic radiation; (b) Inverse square law; (c) Particulate radiation; (d) Ultraviolet radiation and its uses in dentistry.
 * **Brief Answers (2 Marks each):** (1) Define radioactivity; (2) Velocity of electromagnetic radiation; (3) Relation of wavelength and energy; (4) Name the types of X-rays by wavelength; (5) What are cosmic rays?
@@ -429,7 +429,7 @@ Low frequency = long wavelength = less energy; high frequency = short wavelength
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definition",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Note (5 Marks):** Lasers in dentistry: principle, types, applications and advantages.
 * **Brief Answers (2 Marks each):** (1) Expand LASER; (2) Four characteristics of laser light; (3) Wavelength of hard tissue lasers; (4) What is LAUP?
 

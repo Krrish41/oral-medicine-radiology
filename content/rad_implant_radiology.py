@@ -44,7 +44,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the role of radiology in dental implants. Describe the objectives and phases of implant imaging and classify the imaging modalities.
 * **Short Notes (5 Marks each):** (a) Phases of implant imaging; (b) Classification of implant imaging modalities; (c) Osseointegration and the types of implants.
 * **Brief Answers (2 Marks each):** (1) What is a voxel; (2) Name the three basic types of implants; (3) What was Denta Scan; (4) When was interactive CT introduced.
@@ -200,7 +200,7 @@ Once the decision to image is made on clinical need, use the modality that yield
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Verbatim Text",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the preprosthetic radiographic evaluation of a patient for dental implants and compare the techniques available.
 * **Short Notes (5 Marks each):** (a) Radiographic schedule for an implant patient; (b) Objectives of preprosthetic imaging; (c) Comparison of implant imaging techniques.
 * **Brief Answers (2 Marks each):** (1) What does the screening radiograph show; (2) When is MRI used; (3) What do S, M, E and A mean.
@@ -274,7 +274,7 @@ PA = periapical; pan = panoramic radiography; tomo = conventional tomography; CT
                 "content": """* **Reformatted CT is not listed for a single implant** in Table 36.2 (p938).
 * **Occlusal is not listed for the edentulous (6+) case** (p938).
 * **Maintenance films about every 3 years** if there are no problems (p899).
-* **MRI is second line** in this section (p900); later the chapter says it deserves consideration as an alternative to CT (p925). Quote both.
+* **MRI is second line** in this section (p900); later the chapter says it deserves consideration as an alternative to CT (p925). **Answer: second line.**
 
 **Must-draw:** the time line of Table 36.1 with the films at each stage. View the vector diagram in the **Diagrams & Spotters** tab."""
             }
@@ -341,7 +341,7 @@ PA = periapical; pan = panoramic radiography; tomo = conventional tomography; CT
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Verbatim Text",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss conventional and digital intraoral radiography in implant planning with their merits and limitations.
 * **Short Notes (5 Marks each):** (a) IOPA in implant site assessment; (b) Advantages of digital intraoral images in implantology.
 * **Brief Answers (2 Marks each):** (1) Why is the bisecting technique avoided; (2) Magnification with the long cone paralleling technique; (3) What is RVG.
@@ -481,7 +481,7 @@ Digital radiology began to take shape in the **early 1980's**, when Dr. Francis 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Verbatim Text",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Occlusal radiography in implantology; (b) Lateral cephalogram in implant planning.
 * **Brief Answers (2 Marks each):** (1) Why is the maxillary occlusal view of no quantitative use; (2) Magnification of a cephalogram; (3) What does the mandibular occlusal view show of the bone width.
 
@@ -517,7 +517,7 @@ Digital radiology began to take shape in the **early 1980's**, when Dr. Francis 
 4. Spatial relationship between critical structures and the site is lost.
 5. Degree of mineralization of trabecular bone is not determined.
 
-The book lists generalized bone density as an advantage, yet says trabecular mineralization is not determined. Quote both points as they stand."""
+The book lists generalized bone density as an advantage, yet says trabecular mineralization is not determined. **Answer:** it shows bone density in general, not trabecular mineralization."""
             },
             {
                 "title": "4. Cephalometric Radiography: Technique",
@@ -608,7 +608,7 @@ The book lists generalized bone density as an advantage, yet says trabecular min
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Verbatim Text",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss panoramic radiography in the assessment of implant sites with its technique, merits and limitations.
 * **Short Notes (5 Marks each):** (a) Ball bearing technique; (b) Limitations of the OPG in implantology.
 * **Brief Answers (2 Marks each):** (1) Magnification of a panoramic film; (2) Width of the focal trough; (3) What is zonography.
@@ -735,7 +735,7 @@ A technique for posterior mandibular implants identifies the **mental foramen** 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Verbatim Text",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the principle of conventional tomography and discuss its role in implant imaging.
 * **Short Notes (5 Marks each):** (a) Linear versus complex motion tomography; (b) TACT in implantology; (c) Disadvantages of linear tomography at implant sites.
 * **Brief Answers (2 Marks each):** (1) What is the fulcrum; (2) Slice thickness of hypocycloidal tomograms; (3) Recommendation of the AAOMR.
@@ -894,7 +894,7 @@ Tomograms increased the efficacy of periapical and panoramic images in predictin
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Verbatim Text",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss computed tomography in implant planning: technique of the reformatted examination, advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Direct coronal CT of the jaws; (b) Multiplanar reformatting; (c) Geometric and contrast resolution.
 * **Brief Answers (2 Marks each):** (1) Percentage of implant patients who need CT; (2) Slice thickness for the mandible; (3) Who introduced MPR.
@@ -945,7 +945,7 @@ CT is an **adjunct**, not necessary or even useful for every case.
 5. Often **no useful extra information**: a proper examination, diagnostic wax up and two radiographic views may be enough.
 6. **Expensive and time-consuming**.
 
-**Conflicts to know:** p909 calls CT images very high-resolution, p911 calls CT resolution lower than spiral tomograms. The dose is 100 times conventional cross section tomography on p911 and as much as 300 times a panoramic film on p924. The comparators differ, so state them.
+**Answer:** CT resolution is **lower than tomography or film**, and its dose is **far higher**. p909 calls CT images very high-resolution, p911 calls CT resolution lower than spiral tomograms. The dose is 100 times conventional cross section tomography on p911 and as much as 300 times a panoramic film on p924.
 
 ### Choice of Scanner *(p911)*
 The most important single variable is the **experience of the technologist and the supervising radiologist**. Most CT operators have never examined dental patients."""
@@ -1074,7 +1074,7 @@ Do a **single slice reformatting** on the scanner's own program. Repeat the scan
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Verbatim Text",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe Dentascan imaging: scan parameters, running of the program, interpretation and limitations.
 * **Short Notes (5 Marks each):** (a) Dentascan; (b) The dictated CT report for an implant patient; (c) Image Master 101.
 * **Brief Answers (2 Marks each):** (1) Number of points on the curve; (2) Window settings; (3) Spacing of cross sectional images.
@@ -1123,7 +1123,7 @@ Do a **single slice reformatting** on the scanner's own program. Repeat the scan
 * Laser printer, usually two original sets.
 * Window (width) **3000-4000**, level (center) **300-500**.
 
-**Conflict:** p912 gives cross sectional and panoramic images 1 mm apart; p913 gives 2 mm as the general spacing."""
+**Answer: 1 to 2 mm apart.** p912 gives cross sectional and panoramic images 1 mm apart; p913 gives 2 mm as the general spacing."""
             },
             {
                 "title": "4. Interpretation and the Dictated Report",
@@ -1223,7 +1223,7 @@ Do a **single slice reformatting** on the scanner's own program. Repeat the scan
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Verbatim Text",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the anatomic parameters assessed on CT of the mandible before implant placement.
 * **Short Notes (5 Marks each):** (a) Position of the inferior alveolar canal in implant planning; (b) Methods of locating the canal when it is not visible; (c) CT types of mandible.
 * **Brief Answers (2 Marks each):** (1) Cortical niche sign; (2) What is the genu; (3) Appearance of the mental foramen on CT.
@@ -1372,7 +1372,7 @@ Chapter 20 (p412) teaches the same subject with interpolation measured from the 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Verbatim Text",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the anatomic parameters assessed on CT of the maxilla before implant placement.
 * **Short Notes (5 Marks each):** (a) Maxillary sinus evaluation before implants; (b) Incisive canal and implants; (c) CT of the enhanced alveolar ridge.
 * **Brief Answers (2 Marks each):** (1) Retention cyst versus mucocele; (2) Site of the dense bony pyramid; (3) Effect of pneumatization.
@@ -1508,7 +1508,7 @@ Normal mucosa is **invisible** on CT because it is thinner than the resolution o
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Verbatim Text",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss interactive CT in implant treatment planning: functions, advantages and limitations.
 * **Short Notes (5 Marks each):** (a) CBCT in implantology; (b) SIM/Plant software; (c) Electronic surgery.
 * **Brief Answers (2 Marks each):** (1) Scan time of CBCT; (2) Year of release of SIM/Plant; (3) What is the "cup" around the implant.
@@ -1657,7 +1657,7 @@ It displays an **axial image, a panoramic image and a neighborhood of cross sect
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Verbatim Text",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the role of MRI in dental implantology, before and after implant placement.
 * **Short Notes (5 Marks each):** (a) MRI versus CT for implant planning; (b) Safety of MRI in patients with implants.
 * **Brief Answers (2 Marks each):** (1) Contraindications to MRI; (2) Artifacts caused by implants; (3) Appearance of cortical bone.
@@ -1790,7 +1790,7 @@ The page says that ferromagnetic materials cause extensive field distortion and 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Verbatim Text",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe imaging stents and surgical templates used in implantology.
 * **Short Notes (5 Marks each):** (a) Radiopaque markers for implant stents; (b) Metal sleeve guide; (c) CAD/CAM stereotactic templates.
 * **Brief Answers (2 Marks each):** (1) Advantage of gutta percha; (2) Which guide is for imaging only; (3) Use of set-up disks.
@@ -1926,7 +1926,7 @@ When the planned prosthetic angulation conflicts with the bone or anatomy, the m
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Verbatim Text",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe computer assisted implant surgery: components, procedure, advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Navigation in implant surgery; (b) Tools of CAS software.
 * **Brief Answers (2 Marks each):** (1) Error margin of CAS; (2) What is a referencing star; (3) Tracking system used.
@@ -2055,7 +2055,7 @@ One can also **scroll** through the data in all three orthogonal planes simultan
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Verbatim Text",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the computer profile image and the radiographic analysis of implant sites with it.
 * **Short Notes (5 Marks each):** (a) Fabrication of a barium coated template; (b) Implant compatible line; (c) Prediction of the prosthesis type from the CPI.
 * **Brief Answers (2 Marks each):** (1) Minimum ridge width; (2) What is line CD; (3) Significance of 25 percent vertical loss.
@@ -2194,7 +2194,7 @@ Multiplanar reformatted CT with maxillofacial software, the patient wearing the 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Verbatim Text",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the radiographic assessment of bone quality and density for dental implants.
 * **Short Notes (5 Marks each):** (a) Lekholm and Zarb classification; (b) Mandibular cortical index; (c) Quantitative CT.
 * **Brief Answers (2 Marks each):** (1) Type 4 bone; (2) Gold standard for bone mineral measurement; (3) Why may dense bone cause failure.
@@ -2225,7 +2225,7 @@ Multiplanar reformatted CT with maxillofacial software, the patient wearing the 
 * Bone **width** is found by tomography; number and size of trabeculae are best seen on an **intraoral periapical** film.
 * These mainly reflect the **junction between compact and trabecular bone**. A trabecular pattern does **not guarantee** trabeculae inside the jaw, but its **absence** definitely means less dense or buccolingually thin bone.
 
-**Conflict in the book:** p932 blames dense bone and then adds that increased density "didn't seem to be a problem"; p938-939 reports higher CT numbers at failed sites but concludes "inadequate host bone". Present both."""
+**Answer: poor quality or insufficient bone is the main cause;** very dense bone can overheat while drilling. p932 blames dense bone and then adds that increased density "didn't seem to be a problem"; p938-939 reports higher CT numbers at failed sites but concludes "inadequate host bone"."""
             },
             {
                 "title": "3. Bone Quality Index (Lekholm and Zarb)",
@@ -2347,7 +2347,7 @@ Widely accepted **gold standard** of clinical bone mineral measurement. Jaw valu
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Verbatim Text",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the radiographic evaluation of dental implants during surgery and after the prosthesis is placed.
 * **Short Notes (5 Marks each):** (a) Digital sensors during implant surgery; (b) Digital subtraction radiography; (c) Indications for CT after implant placement.
 * **Brief Answers (2 Marks each):** (1) Best view for crestal bone loss; (2) Why can films not prove osseointegration; (3) Conditions for subtraction radiography.
@@ -2516,7 +2516,7 @@ Osseointegration is defined at the light microscopic level, but histology would 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Verbatim Text",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the radiographic evaluation of successful and failing endosseous implants.
 * **Short Notes (5 Marks each):** (a) Radiographic signs of a failing implant; (b) Evaluation of the symptomatic implant; (c) CT and the subperiosteal implant.
 * **Brief Answers (2 Marks each):** (1) CT sign of failure; (2) Beam hardening between implants; (3) Indication for blade implants.
@@ -2649,7 +2649,7 @@ Other appearances illustrated: marginal bone loss, saucerization type moderate l
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Verbatim Text",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Radiation dose in implant imaging; (b) Steps of a tomographic implant examination recommended by the AAOMR.
 * **Brief Answers (2 Marks each):** (1) Effective dose of a panoramic film; (2) How does the number of sites affect dose; (3) Goals of implant treatment.
 
@@ -2679,7 +2679,7 @@ Other appearances illustrated: marginal bone loss, saucerization type moderate l
                 "content": """### Comparison of Dose *(DMR Reference, p940-941)*
 * **Tomography:** dose increases with the number of sites.
 * **CT:** increases only if **both arches** need imaging. Choice of scanner and protocol can profoundly influence it.
-* **Conclusion in the book:** the sentence reads that multiple site tomography "will less likely subject the patient to less radiation risk than from CT". The wording is doubtful, probably a misprint. Elsewhere (p908, p911) the book states clearly that tomography gives significantly less radiation than CT. Recorded as unsure."""
+* **Conclusion in the book:** the sentence reads that multiple site tomography "will less likely subject the patient to less radiation risk than from CT". **Answer: tomography gives significantly less radiation than CT**, as p908 and p911 state clearly."""
             },
             {
                 "title": "4. AAOMR Steps for a Tomographic Implant Examination",

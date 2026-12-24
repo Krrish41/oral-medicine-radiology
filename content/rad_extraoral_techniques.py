@@ -33,7 +33,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the extraoral radiographic projections used in dentistry. Give the indications and drawbacks of extraoral radiography and the landmarks used for positioning.
 * **Short Notes (5 Marks each):** (a) Indications of extraoral radiography; (b) Frankfort horizontal versus orbitomeatal line; (c) Film focus distance in extraoral radiography; (d) Patient preparation for extraoral films.
 * **Brief Answers (2 Marks each):** (1) Define the orbitomeatal line; (2) Film focus distance in cephalometry; (3) Why no thyroid collar for extraoral films; (4) Devices for head immobilization; (5) Define the Frankfort horizontal line.
@@ -185,7 +185,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the radiographic projections used to examine the maxillary sinus. Add a note on the Water's view.
 * **Short Notes (5 Marks each):** (a) PA Water's view; (b) Occipitomental projections; (c) Caldwell projection; (d) Radiographic views for middle third fractures.
 * **Brief Answers (2 Marks each):** (1) Angle of canthomeatal line in Water's; (2) Why are sinuses radiographed erect; (3) Point of entry in the Caldwell view; (4) How to show the sphenoid sinus on a Water's; (5) What touches the cassette in the bregma menton view.
@@ -337,7 +337,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 Marks):** Describe the lateral oblique projections of the mandible.
 * **Short Notes (5 Marks each):** (a) PA mandible; (b) Rotated PA view; (c) Radiographic views for mandibular fractures; (d) Radiographic views for salivary glands.
 * **Brief Answers (2 Marks each):** (1) Why is the symphysis poorly seen on PA mandible; (2) Rotation in the rotated PA view; (3) Point of entry of the lateral oblique; (4) Which region is lost behind the spine if the head turns away; (5) Views for condylar neck fracture.
@@ -463,7 +463,7 @@ All three: ray from 2 cm below the opposite angle, -10 to -15 degrees upward *(D
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the radiographic projections for the temporomandibular joint.
 * **Short Notes (5 Marks each):** (a) Submentovertex view; (b) Jug handle view; (c) Transcranial projection; (d) Transorbital projection; (e) Reverse Towne's view.
 * **Brief Answers (2 Marks each):** (1) Another name for the transpharyngeal view; (2) Parma modification; (3) Exposure time of the jug handle view relative to SMV; (4) Point of entry in Gill's approach; (5) Which TMJ view shows the medial surface.
@@ -608,7 +608,7 @@ All three: ray from 2 cm below the opposite angle, -10 to -15 degrees upward *(D
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 Marks):** Describe the technique of the lateral cephalogram. Add a note on the PA cephalogram.
 * **Short Notes (5 Marks each):** (a) True lateral skull; (b) PA skull; (c) Towne's projection; (d) Radiographic views for skull and cervical spine fractures.
 * **Brief Answers (2 Marks each):** (1) Source to midsagittal distance in cephalometry; (2) Purpose of the soft tissue filter; (3) Point of entry in the lateral ceph; (4) Angle in Towne's view; (5) Conditions seen on PA skull.

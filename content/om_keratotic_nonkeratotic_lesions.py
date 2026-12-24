@@ -32,7 +32,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify white lesions of the oral cavity. Describe the clinical features, diagnosis and differential diagnosis of leukoedema and Fordyce's granules.
 * **Short Notes (5 Marks each):** (a) Leukoedema; (b) Fordyce's granules; (c) Linea alba; (d) Differential diagnosis of leukoedema; (e) Normal variations of the oral mucosa.
 * **Brief Answers (2 Marks each):** (1) Mother of pearl appearance; (2) Site of Fordyce's granules; (3) Test to differentiate leukoedema from leukoplakia; (4) Pathogenesis of Fordyce's granules; (5) Management of linea alba.
@@ -214,7 +214,7 @@ No treatment is necessary as it has **no pre-malignant potential**.
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify oral burns. Describe the causes, clinical features and management of thermal, electrical and chemical burns of the oral mucosa.
 * **Short Notes (5 Marks each):** (a) Chronic cheek biting; (b) Pizza burn; (c) Popsicle panniculitis; (d) Electrical burn of the lip; (e) Chemical burns of the oral mucosa; (f) Cotton roll stomatitis.
 * **Brief Answers (2 Marks each):** (1) Morsicatio buccarum; (2) Treatment of cheek biting; (3) Why electrical burns are painless; (4) Hydrogen peroxide concentration that causes necrosis; (5) Intraoral splint in electrical burns.
@@ -410,7 +410,7 @@ Can occur in children who hold a drug in the mouth for an extended period.
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe radiation mucositis and uremic stomatitis: etiology, clinical features, diagnosis and management.
 * **Short Notes (5 Marks each):** (a) Radiation mucositis; (b) Uremic stomatitis; (c) Oral complications of radiotherapy; (d) Types of uremic stomatitis.
 * **Brief Answers (2 Marks each):** (1) Dose at which mucositis occurs; (2) First tissue involved in radiation mucositis; (3) Why is uremic stomatitis alkaline; (4) Odor of breath in uremia; (5) Betamethasone mouthwash.
@@ -529,7 +529,7 @@ Most cases occur in **acute renal failure**.
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify oral candidiasis. Describe its etiology, predisposing factors, clinical features and management. (Long answer question printed at the end of the chapter: "Classify keratotic and non-keratotic lesions. Write in detail about candidiasis." p192.)
 * **Short Notes (5 Marks each):** (a) Predisposing factors of oral candidiasis; (b) Candida albicans; (c) Classification of candidiasis; (d) Conditions increasing vulnerability to oral candidiasis.
 * **Brief Answers (2 Marks each):** (1) Synonyms of candidiasis; (2) Dimorphism of Candida; (3) Colony on blood agar; (4) Candida species other than albicans; (5) Two drug causes of candidiasis.
@@ -673,7 +673,7 @@ Most cases occur in **acute renal failure**.
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical types of oral candidiasis with their differential diagnosis.
 * **Short Notes (5 Marks each):** (a) Thrush; (b) Antibiotics sore mouth; (c) Candidal leukoplakia; (d) Denture stomatitis; (e) Id reaction; (f) Differential diagnosis of oral thrush.
 * **Brief Answers (2 Marks each):** (1) Appearance of thrush plaques; (2) Neonatal thrush onset; (3) Composition of the plaque; (4) Another name for chronic hyperplastic candidiasis; (5) Site of denture stomatitis.
@@ -861,7 +861,7 @@ Secondary response in chronic candida infection: **localized or generalized ster
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the management of oral candidiasis with drug doses. Describe chronic mucocutaneous candidiasis.
 * **Short Notes (5 Marks each):** (a) Antifungal drugs in oral candidiasis; (b) Chronic mucocutaneous candidiasis; (c) Systemic candidiasis; (d) Candidiasis endocrinopathy syndrome; (e) Di George syndrome; (f) Candidal onychia and paronychia.
 * **Brief Answers (2 Marks each):** (1) Dose of fluconazole; (2) Dose of ketoconazole and its toxicity; (3) Contraindications of itraconazole; (4) Candida granuloma; (5) Inheritance of CMC.
@@ -1024,7 +1024,7 @@ Autosomal recessive; due to defect in **cellular immunity** and defect in the st
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe psoriasis with its oral manifestations and management. Short answer questions printed in the chapter: Psoriasis; Heck disease (p192).
 * **Short Notes (5 Marks each):** (a) Traumatic keratosis; (b) Psoriasis; (c) Heck disease (focal epithelial hyperplasia); (d) Auspitz's sign; (e) Glassblower's white patch; (f) Oral lesions of psoriasis.
 * **Brief Answers (2 Marks each):** (1) Cause of focal epithelial hyperplasia; (2) Auspitz's sign; (3) Types of psoriasis; (4) Histology of psoriasis; (5) Time for resolution of traumatic keratosis.
@@ -1210,7 +1210,7 @@ Sites: lip, buccal mucosa, palate, gingiva, floor of mouth. Appearance: plaques,
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify oral genodermatoses and describe white sponge nevus and its differential diagnosis.
 * **Short Notes (5 Marks each):** (a) White sponge nevus; (b) Witkop-Von Sallmann syndrome; (c) Pachyonychia congenita; (d) Mibelli's disease (printed short answer p192); (e) Darier's disease; (f) Pseudoxanthoma elasticum; (g) Lipoid proteinosis.
 * **Brief Answers (2 Marks each):** (1) Synonyms of white sponge nevus; (2) Inheritance of porokeratosis; (3) Corps ronds and grains; (4) Hound dog appearance; (5) Oral sign of hyalinosis cutis et mucosa oris.

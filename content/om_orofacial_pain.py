@@ -38,7 +38,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define pain. Describe the types and nature of pain and their value in the diagnosis of orofacial pain.
 * **Short Notes (5 Marks each):** (a) Types of pain according to quality; (b) Types of pain according to localization; (c) Factors on which diagnosis of orofacial pain depends; (d) Pain and suffering.
 * **Brief Answers (2 Marks each):** (1) IASP definition of pain; (2) Derivation of the word pain; (3) Intractable pain; (4) Lancinating pain; (5) Triggered pain.
@@ -199,7 +199,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the neurophysiology of pain with a note on sensory receptors and conduction of a pain impulse.
 * **Short Notes (5 Marks each):** (a) Structure of a nerve; (b) Sensory receptors; (c) Resting potential and depolarization; (d) Reflex arc; (e) Neurotransmitters.
 * **Brief Answers (2 Marks each):** (1) Nodes of Ranvier; (2) Sodium pump; (3) Merkel's corpuscles; (4) Convergence and summation; (5) Substantia gelatinosa.
@@ -362,7 +362,7 @@ Unipolar, bipolar and multipolar.
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the theories of pain. Describe the gate control theory in detail and add a note on measurement of pain.
 * **Short Notes (5 Marks each):** (a) Gate control theory; (b) Pattern theory; (c) McGill pain questionnaire; (d) Visual analogue scale; (e) Multiaxial assessment of pain.
 * **Brief Answers (2 Marks each):** (1) Specificity theory; (2) Doctrine of specific nerve energies; (3) Peripheral pattern theory; (4) T-cell in gate control; (5) Quantitative sensory testing.
@@ -511,7 +511,7 @@ Unipolar, bipolar and multipolar.
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify orofacial pain. Write in detail about etiology, clinical features, differential diagnosis and management of trigeminal neuralgia. *(Set as the long question of the chapter in TOM p432.)*
 * **Short Notes (5 Marks each):** (a) Classification of orofacial pain; (b) Chronic pain syndrome; (c) Pathophysiology of chronic pain; (d) Non-dental causes of orofacial pain.
 * **Brief Answers (2 Marks each):** (1) Hyperalgesia; (2) Allodynia; (3) Neuroplasticity; (4) Causalgia; (5) Gene linked to pain in man.
@@ -625,7 +625,7 @@ Pain that arises outside the peripheral nerve and affects the nerves and their r
             },
             {
                 "title": "6. High-Yield Viva Pearls & Must-Draw",
-                "content": """* **Two durations for chronic pain in one paragraph:** 6 months, and nowadays 3 months *(TOM p415)*. Quote both.
+                "content": """* **Chronic pain lasts more than 3 months** *(TOM p415)*; the older limit was 6 months.
 * **Neuropathic nerves:** V, VII, IX, X *(TOM p414)*.
 * **Migraine and cluster headache** sit under atypical neuralgias in Table 15.3 but under vascular pain in the first classification *(TOM p414)*.
 * **Tension headache** is grouped as musculoskeletal *(TOM p414)*.
@@ -691,7 +691,7 @@ Pain that arises outside the peripheral nerve and affects the nerves and their r
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the pains of dental origin. How will you differentiate pulpal from periodontal pain?
 * **Short Notes (5 Marks each):** (a) Superficial pain; (b) Mucogingival pain; (c) Deep pain; (d) Cracked tooth syndrome; (e) Aerodontalgia; (f) Toothache of non-dental origin.
 * **Brief Answers (2 Marks each):** (1) Primary hyperalgesia; (2) Why pulpal pain is worse at night; (3) Referred mucogingival pain; (4) Tests for a cracked tooth; (5) Cause of aerodontalgia.
@@ -861,7 +861,7 @@ Continued low-grade infection. The pain becomes milder, less variable, a vague d
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe musculoskeletal pain of the orofacial region with its mechanism, types and clinical features.
 * **Short Notes (5 Marks each):** (a) Muscle splinting pain; (b) Myofascial trigger points and zones of reference; (c) Temporomandibular joint pain; (d) Retrodiscitis.
 * **Brief Answers (2 Marks each):** (1) Mechanism of muscle pain; (2) Capsulitis; (3) Zone of reference of temporalis; (4) Splinting versus spasm; (5) Intermittent arthralgia.
@@ -993,7 +993,7 @@ Temporomandibular disorders are covered in full in TOM Chapter 22."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe vascular orofacial pain. Write in detail on etiology, clinical features and management of migraine.
 * **Short Notes (5 Marks each):** (a) Cluster headache; (b) Characteristics of vascular pain; (c) Triggering factors of migraine; (d) Migraine with aura; (e) Drugs used in migraine.
 * **Brief Answers (2 Marks each):** (1) Alarm clock headache; (2) Horton syndrome; (3) Prophylactic drug in migraine; (4) Aura; (5) Oxygen in cluster headache.
@@ -1159,7 +1159,7 @@ Abnormal hypothalamic function, head trauma, abnormal release from mast cells. *
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the headaches that present as orofacial pain. Describe temporal arteritis in detail.
 * **Short Notes (5 Marks each):** (a) Temporal arteritis; (b) Tension headache; (c) Chronic paroxysmal hemicrania; (d) Carotidynia.
 * **Brief Answers (2 Marks each):** (1) Polymyalgia rheumatica; (2) Complications of temporal arteritis; (3) Commonest headache; (4) Drug of choice in paroxysmal hemicrania; (5) Site of carotid tenderness.
@@ -1305,7 +1305,7 @@ Polymyalgia rheumatica with severe headache in the temporal region.
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, diagnosis and management of atypical facial pain. How does it differ from trigeminal neuralgia?
 * **Short Notes (5 Marks each):** (a) Atypical facial pain; (b) Psychogenic pain; (c) Conversion hysteria pain; (d) Psychogenic intensification pain.
 * **Brief Answers (2 Marks each):** (1) Hot spot; (2) Delusional pain; (3) Diseases to be ruled out in atypical facial pain; (4) Tricyclic antidepressants in facial pain.
@@ -1423,7 +1423,7 @@ Sinus allergy, cracked tooth syndrome, headache with pain referred to the face, 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify orofacial pain. Write in detail about etiology, clinical features, differential diagnosis and management of trigeminal neuralgia. *(Set as the long question of the chapter in TOM p432.)*
 * **Short Notes (5 Marks each):** (a) Trigger zones; (b) Medical management of trigeminal neuralgia; (c) Surgical management of trigeminal neuralgia; (d) Carbamazepine; (e) Characteristics of neurogenous pain; (f) Painful neuritis.
 * **Brief Answers (2 Marks each):** (1) Tic douloureux; (2) Frozen face; (3) Microvascular decompression; (4) Percutaneous radiofrequency neurolysis; (5) Side effects of carbamazepine.
@@ -1626,7 +1626,7 @@ Abrupt pain with a trigger point, extreme in nature, short in duration, localize
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Glossopharyngeal neuralgia *(set as a short question of the chapter in TOM p432)*; (b) Geniculate neuralgia; (c) Ramsay Hunt syndrome; (d) Occipital neuralgia.
 * **Brief Answers (2 Marks each):** (1) Trigger zone in glossopharyngeal neuralgia; (2) Nerve of Wrisberg; (3) Duration of a glossopharyngeal attack; (4) Cardiac effects of glossopharyngeal neuralgia; (5) Management of occipital neuralgia.
 
@@ -1740,7 +1740,7 @@ The book discusses it in TOM Chapter 28, Viral Infections *(TOM p425)*. For the 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is symptomatic neuralgia? Enumerate its causes and describe Eagle's syndrome in detail.
 * **Short Notes (5 Marks each):** (a) Eagle's syndrome *(set as a short question of the chapter in TOM p432)*; (b) Trotter's syndrome; (c) Raeder's syndrome; (d) Costen's syndrome; (e) Multiple sclerosis and orofacial pain.
 * **Brief Answers (2 Marks each):** (1) Types of Eagle's syndrome; (2) Length of the styloid process; (3) Jacod's syndrome; (4) Godtfredsen's syndrome; (5) Foix's syndrome.
@@ -1884,7 +1884,7 @@ Elongation and mineralization, more commonly seen in the **panoramic radiograph*
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define burning mouth syndrome. Discuss its etiology, clinical features and management.
 * **Short Notes (5 Marks each):** (a) Burning mouth syndrome; (b) Local causes of burning mouth; (c) Systemic causes of burning mouth.
 * **Brief Answers (2 Marks each):** (1) Scalded mouth syndrome; (2) Commonest site; (3) Relieving factors; (4) Drugs used.
@@ -2011,7 +2011,7 @@ Elongation and mineralization, more commonly seen in the **panoramic radiograph*
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the therapeutic modalities used in the control of orofacial pain.
 * **Short Notes (5 Marks each):** (a) Analgesics in orofacial pain; (b) Adjuvant drugs; (c) Transcutaneous electrical nerve stimulation; (d) Trigger point therapy; (e) Biofeedback; (f) Occlusal disengagement; (g) Stellate ganglion block.
 * **Brief Answers (2 Marks each):** (1) Mechanism of NSAIDs; (2) Spray and stretch; (3) Effleurage and petrissage; (4) Acupoint; (5) Neurolytic agent.

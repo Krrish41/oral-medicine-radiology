@@ -55,7 +55,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define dental caries. Discuss its etiology and pathogenesis.
 * **Short Notes (5 Marks each):** (a) Demineralization and remineralization; (b) Critical pH; (c) Role of Streptococcus mutans; (d) White spot lesion.
 * **Brief Answers (2 Marks each):** (1) Black's definition; (2) Critical pH; (3) Dietary factors; (4) Meaning of the word caries; (5) Acids formed in plaque.
@@ -414,7 +414,7 @@ Orthodontic separators for a few days around the contact improve visibility and 
 * White light from a cold source passes through a fiber to a probe on the buccal or lingual side; the tooth is viewed from the **occlusal**. Demineralized areas are **darker**.
 * Superior to clinical examination; some report detection of **70 to 90 percent** of dentinal lesions.
 * No advantage over radiographs for interproximal caries; depth and cavitation are difficult to estimate in close contacts.
-* DMR adds that it helps to quantify mineral loss on proximal surfaces but **cannot detect small lesions** *(DMR p422)*. TOM calls it qualitative; both are kept.
+* DMR adds that it helps to quantify mineral loss on proximal surfaces but **cannot detect small lesions** *(DMR p422)*. **Answer:** a **qualitative** aid.
 
 ### Digital Imaging FOTI (DIFOTI) *(TOM p509)*
 * FOTI plus a digital **CCD camera**; the image goes to a computer for analysis.
@@ -475,7 +475,7 @@ Orthodontic separators for a few days around the contact improve visibility and 
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss recent advances in the detection of dental caries.
 * **Short Notes (5 Marks each):** (a) Electrical conductance measurement; (b) Caries detector dyes; (c) Ultrasonic imaging; (d) Dermatoglyphics; (e) Bluetooth technology for pH detection.
 * **Brief Answers (2 Marks each):** (1) Colors of the caries meter; (2) Basic fuchsin; (3) Videoscope; (4) QLF; (5) DNA chip technology."""
@@ -706,7 +706,7 @@ Also called **edge enhancement radiography**: areas of different density are dif
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definition",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features and radiographic stages of interproximal caries.
 * **Short Notes (5 Marks each):** (a) Incipient proximal caries; (b) Advanced proximal caries; (c) White spot lesion; (d) Spread of caries at the dentinoenamel junction.
 * **Brief Answers (2 Marks each):** (1) Site; (2) Percentages of the three appearances; (3) Size of the susceptible zone; (4) Severe caries; (5) Use of a magnifying glass.
@@ -792,7 +792,7 @@ The pulp exposure itself **cannot be determined from the film**: superimposition
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical and radiographic features of pit and fissure caries.
 * **Short Notes (5 Marks each):** (a) Occlusal caries; (b) Mach band effect; (c) Cervical caries; (d) Errors in the interpretation of occlusal caries.
 * **Brief Answers (2 Marks each):** (1) Shape of cervical caries; (2) First radiographic sign of occlusal caries; (3) Band of increased opacity; (4) Buccal pit caries; (5) Why the opening is tiny."""
@@ -890,7 +890,7 @@ A line at the junction of enamel and dentin in **unaffected** teeth: an **optica
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe root caries and recurrent caries with their radiographic features.
 * **Short Notes (5 Marks each):** (a) Root caries; (b) Recurrent caries; (c) Radiopaque zone beneath amalgam; (d) Difficulties in the diagnosis of recurrent caries.
 * **Brief Answers (2 Marks each):** (1) Surfaces in root caries; (2) Saucer-like crater; (3) Incidence of recurrent caries; (4) Tin and zinc ions; (5) Definition of amalgam.
@@ -987,7 +987,7 @@ A line at the junction of enamel and dentin in **unaffected** teeth: an **optica
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define rampant caries. Describe its etiology and features, and compare it with nursing bottle caries and radiation caries.
 * **Short Notes (5 Marks each):** (a) Nursing bottle caries; (b) Radiation caries; (c) Rampant caries; (d) Prevention of nursing caries.
 * **Brief Answers (2 Marks each):** (1) Teeth involved in nursing caries; (2) Types of radiation caries; (3) Ten lesions a year; (4) Role of tranquilizers; (5) Age to stop the bottle.
@@ -1186,7 +1186,7 @@ A line at the junction of enamel and dentin in **unaffected** teeth: an **optica
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definition",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the radiographic differential diagnosis of dental caries. Add a note on cervical burnout.
 * **Short Notes (5 Marks each):** (a) Cervical burnout; (b) Internal versus external resorption; (c) Differences between cervical burnout and cervical caries; (d) Conditions that mimic caries.
 * **Brief Answers (2 Marks each):** (1) Cause of burnout; (2) Pink tooth; (3) Non-opaque filling; (4) Hypoplasia on the film; (5) Effect of exposure on burnout.
@@ -1289,7 +1289,7 @@ At the edges of the teeth in the cervical region there is less tissue, so less a
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the control of dental caries by nutritional, mechanical and chemical measures.
 * **Short Notes (5 Marks each):** (a) Fluoride in caries control; (b) Pit and fissure sealants; (c) Chlorhexidine; (d) Mechanical measures of caries control.
 * **Brief Answers (2 Marks each):** (1) First therapeutic dentifrice; (2) Urea and ammonia; (3) Sarcosinate; (4) Vitamin K; (5) Fibrous food."""

@@ -43,7 +43,7 @@ def _cmp(title, headers, *rows):
 
 
 _CAT = "Oral Medicine: Teeth and Periodontium"
-_PRED = "### Likely Questions (Predicted - No Past University Papers in Workspace)"
+_PRED = "### Likely Questions (Predicted - No Past University Papers Available)"
 _VIEW = "View the vector diagram in the **Diagrams & Spotters** tab."
 
 CHAPTERS = [
@@ -1690,7 +1690,7 @@ Very rare; begins during or immediately after eruption of the primary teeth. Def
 | **TOM p585** | Autosomal recessive |
 | **DMR p447** | Autosomal dominant |
 
-Both are kept; autosomal recessive is the usual statement in other texts (extra).
+**Answer: autosomal recessive** (extra).
 
 ### Course *(TOM p585; DMR p447-448)*
 * Begins after eruption of the primary second molars. Inflamed, swollen gingiva, **severe halitosis**.

@@ -45,7 +45,7 @@ def _sec(title, content):
 
 
 _CAT = "Oral Medicine: Basics"
-_PRED = "### Likely Questions (Predicted - No Past University Papers in Workspace)"
+_PRED = "### Likely Questions (Predicted - No Past University Papers Available)"
 _BOOK = "### Likely Questions (The Textbook's Own Questions, TOM p104, Marked TB; Others Predicted)"
 _VIEW = "View the vector diagram in the **Diagrams & Spotters** tab."
 _KIND = {"L": "Long Essay (15 Marks)", "S": "Short Notes (5 Marks each)", "B": "Brief Answers (2 Marks each)"}
@@ -718,7 +718,7 @@ Tourniquet or **Rumpel Leede** test: suspected platelet disorder; **petechiae** 
         _sec("4. Clotting Time", """### Technique *(TOM p99)*
 1 mL (printed "millimeter") venous blood in each of **four dry tubes** in a water bath. Tilt the first every **30 seconds** until blood stops flowing; then the next, and so on. Result: average of the **last three tubes**.
 
-**Normal:** text **10 to 25 minutes** *(TOM p99)*; Table 5.1: capillary 3 to 5, Lee and White 4 to 10 minutes *(TOM p95)*. Both are kept.
+**Normal:** text **10 to 25 minutes** *(TOM p99)*; Table 5.1: capillary 3 to 5, Lee and White 4 to 10 minutes *(TOM p95)*. **Answer: 4 to 10 minutes, Lee and White.**
 
 **Prolonged:** stage II and stage IV disorders, cirrhosis, hemophilia A and B, factor XI deficiency, hypofibrinogenemia, heparin, dicumarol."""),
         _sec("5. Viva Pearls & Must-Draw", """* **Bleeding time asks the platelet and the vessel, clotting time asks the factors** *(TOM p98-99)*."""),

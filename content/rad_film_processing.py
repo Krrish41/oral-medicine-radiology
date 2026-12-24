@@ -30,7 +30,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the formation of the latent image and the chemistry of the developer and fixer solutions.
 * **Short Notes (5 Marks each):** (a) Latent image; (b) Constituents of the developing solution; (c) Constituents of the fixing solution; (d) Role of hydroquinone and metol; (e) Developer replenishment; (f) Rinsing and washing of films.
 * **Brief Answers (2 Marks each):** (1) Role of potassium bromide; (2) Role of acetic acid in the fixer; (3) Role of sodium sulphite; (4) What is selective reduction; (5) When is the fixer exhausted.
@@ -202,7 +202,7 @@ An overexposed or grossly overdeveloped film is too dark. A **photographic reduc
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the requirements and layout of a darkroom, the safe light, and the equipment for manual processing.
 * **Short Notes (5 Marks each):** (a) Safe light and its filters; (b) Coin or penny test; (c) Master tank and insert tanks; (d) Darkroom illumination; (e) Darkroom size and ventilation; (f) Equipment of manual processing.
 * **Brief Answers (2 Marks each):** (1) Wattage and distance of a safe light; (2) Filters used in a safe light; (3) Material preferred for the tanks; (4) Why fluorescent lights are not used in the darkroom; (5) Which films cannot use a Moralite filter.
@@ -353,7 +353,7 @@ The tank has **two parts (Fig. 10.5)**:
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the time temperature method of manual film processing with the steps and precautions.
 * **Short Notes (5 Marks each):** (a) Time temperature method; (b) Visual method; (c) Rapid processing; (d) When should processing solutions be changed; (e) Chemical intensification of a radiograph; (f) Mounting of radiographs.
 * **Brief Answers (2 Marks each):** (1) Developing time at 68 degrees F; (2) Time in fixer relative to developer; (3) Maximum dryer temperature; (4) How do you know the solutions need changing; (5) Rapid processing development time.
@@ -509,7 +509,7 @@ A film too light from **underexposure, underdevelopment or both** can be chemica
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe automatic film processing - mechanism, advantages, disadvantages and maintenance. Add notes on other methods of processing.
 * **Short Notes (5 Marks each):** (a) Automatic processor; (b) Replenishment in automatic processing; (c) Monobath method; (d) Day light method; (e) CR and DR systems; (f) Self developing films; (g) Maintenance schedule of an automatic processor.
 * **Brief Answers (2 Marks each):** (1) Types of automatic processors; (2) Time for automatic processing; (3) Drawback of the monobath; (4) Why is the daylight film yellow; (5) What is an IP cassette.

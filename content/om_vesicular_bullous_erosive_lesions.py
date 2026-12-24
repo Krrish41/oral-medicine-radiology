@@ -37,7 +37,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify ulcers of the oral cavity. Discuss the approach to an oral ulcer according to its duration. *(The textbook's own long question 1 on p407 opens with "Classify ulcers".)*
 * **Short Notes (5 Marks each):** (a) Burket's classification of ulcers; (b) Persistent ulcers; (c) Vesicle, bulla, erosion and ulcer; (d) Viral ulcers of the oral cavity; (e) Cutaneous diseases that produce oral ulcers.
 * **Brief Answers (2 Marks each):** (1) Define ulcer; (2) Define vesicle and bulla; (3) Define erosion; (4) Define short-term ulcer; (5) Name four causes of a single ulcer.
@@ -184,7 +184,7 @@ Ulcers associated with infection are described in the respective infection chapt
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features, diagnosis and management of traumatic ulcer of the oral mucosa.
 * **Short Notes (5 Marks each):** (a) Traumatic ulcer *(textbook short question 1, p407)*; (b) Anesthetic necrosis; (c) Oral trauma from sexual practice; (d) Management of mucositis after radiotherapy or chemotherapy; (e) Chemical causes of oral ulceration.
 * **Brief Answers (2 Marks each):** (1) Synonyms of traumatic ulcer; (2) Healing time of a traumatic ulcer; (3) Crater-like ulcer; (4) Commonest site of anesthetic necrosis; (5) Cunnilingus lesion.
@@ -351,7 +351,7 @@ Usually the traumatic agent can be readily identified, but sometimes the patient
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write in detail about etiology, precipitating factors, classification, clinical features, differential diagnosis and management of aphthous stomatitis. *(Textbook long question 1, p407.)*
 * **Short Notes (5 Marks each):** (a) Etiology of recurrent aphthous stomatitis; (b) Major aphthae; (c) Herpetiform ulcers; (d) Simple and complex aphthosis; (e) Endocrine and genetic factors in aphthous ulcer.
 * **Brief Answers (2 Marks each):** (1) Canker sore; (2) Sutton's disease; (3) HLA type in RAS; (4) Prodromal symptoms of RAS; (5) Effect of stopping smoking on RAS.
@@ -503,7 +503,7 @@ It is considered an idiopathic disease associated with many predisposing factors
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the differential diagnosis and management of recurrent aphthous stomatitis. Add a note on Behcet's disease.
 * **Short Notes (5 Marks each):** (a) Behcet's syndrome *(textbook short question 7, p407)*; (b) Topical treatment of aphthous ulcer; (c) Difference between aphthous ulcer and recurrent intraoral herpes; (d) Difference between major aphtha and squamous cell carcinoma; (e) Systemic treatment of RAS.
 * **Brief Answers (2 Marks each):** (1) Pathergy test; (2) Bednar's aphthae; (3) Tetracycline mouthwash; (4) Amlexanox; (5) Laser in aphthous ulcer.
@@ -722,7 +722,7 @@ Hydrogen peroxide **0.5 percent**, silver nitrate **1 to 2 percent**, or a silve
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiopathogenesis, oral manifestations, differential diagnosis and management of drug allergy. Add a note on contact stomatitis.
 * **Short Notes (5 Marks each):** (a) Angioedema *(textbook short question 2, p407)*; (b) Stomatitis medicamentosa; (c) Stomatitis venenata; (d) Fixed drug eruption; (e) Contact allergy to dental amalgam.
 * **Brief Answers (2 Marks each):** (1) Patch test; (2) Plasma cell gingivitis; (3) Quincke's edema; (4) Hapten; (5) Why is contact allergy rare in the mouth?
@@ -928,7 +928,7 @@ Clinical: a proper medical history. Mucosal ulceration may clear after cessation
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is erythema multiforme? Write in detail about etiology, types, clinical features, oral manifestations, differential diagnosis and management of it. *(Textbook long question 2, p407.)*
 * **Short Notes (5 Marks each):** (a) Target lesion; (b) Erythema multiforme minor and major; (c) Difference between erythema multiforme and herpetic gingivostomatitis; (d) Difference between erythema multiforme and pemphigus; (e) Oral manifestations of erythema multiforme.
 * **Brief Answers (2 Marks each):** (1) Why the term 'multiforme'; (2) Commonest trigger of the minor form; (3) Nikolsky's sign in erythema multiforme; (4) Dose of acyclovir in recurrent cases; (5) Hemorrhagic crusting of the lip.
@@ -1063,7 +1063,7 @@ Clinical: a proper medical history. Mucosal ulceration may clear after cessation
 * **Lips** are the most prominent oral site; **gingiva is rarely involved** *(p391)*.
 * **Steroids help EM but are contraindicated in herpetic gingivostomatitis** *(Table 14.4, p392)*.
 * **Healing: 3 weeks minor, 6 weeks major** *(p391)*.
-* **In-book conflict:** the pemphigus differential list on p399 describes erythema multiforme as occurring in "older patients"; every other statement (p391 to 393) says children and young adults.
+* **Answer: children and young adults.** The pemphigus differential list on p399 describes erythema multiforme as occurring in "older patients"; every other statement (p391 to 393) says children and young adults.
 
 **Must-draw:** the target lesion in plan view with its three zones, and the lip with hemorrhagic crusts. View the vector diagram in the **Diagrams & Spotters** tab."""
             }
@@ -1143,7 +1143,7 @@ Clinical: a proper medical history. Mucosal ulceration may clear after cessation
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss Stevens-Johnson syndrome and toxic epidermal necrolysis: classification, pathogenesis, clinical features, management and prognosis.
 * **Short Notes (5 Marks each):** (a) Stevens-Johnson syndrome *(textbook short question 6, p407)*; (b) Lyell's disease; (c) Differences between erythema multiforme and SJS/TEN; (d) Pathogenesis of SJS/TEN.
 * **Brief Answers (2 Marks each):** (1) Body surface area in SJS, overlap and TEN; (2) Drugs causing SJS; (3) Mortality of TEN; (4) Fas/FasL system; (5) Nikolsky's sign in TEN.
@@ -1278,7 +1278,7 @@ Average reported mortality: **SJS 1 to 5 percent; TEN 25 to 35 percent**.
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is pemphigus? Mention its types and write in detail about clinical features, oral manifestations, differential diagnosis and management of it. *(Textbook long question 3, p407.)*
 * **Short Notes (5 Marks each):** (a) Nikolsky's sign; (b) Pathogenesis of pemphigus vulgaris; (c) Immunofluorescence in pemphigus; (d) Histopathology of pemphigus vulgaris; (e) Oral manifestations of pemphigus.
 * **Brief Answers (2 Marks each):** (1) Acantholysis; (2) Tzanck cells; (3) Tombstone appearance; (4) Asboe-Hansen sign; (5) Desmoglein 3.
@@ -1474,7 +1474,7 @@ The clinical diagnosis is **always confirmed by direct and indirect immunofluore
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify pemphigus and describe the variants other than pemphigus vulgaris.
 * **Short Notes (5 Marks each):** (a) Pemphigus vegetans; (b) Paraneoplastic pemphigus; (c) Drug-induced pemphigus; (d) Hailey-Hailey disease; (e) Pemphigus foliaceous.
 * **Brief Answers (2 Marks each):** (1) Senear-Usher syndrome; (2) Neumann and Hallopeau types; (3) Brazilian pemphigus; (4) Dilapidated brick wall appearance; (5) Antigen in IgA pemphigus.
@@ -1522,7 +1522,7 @@ Early acantholytic bullae, then epithelial hyperplasia and **intraepithelial abs
 
 Skin manifestations in any form of pemphigus may be accompanied by **fever and malaise** *(p398)*.
 
-**In-book conflict:** p395 lists pemphigus erythematosus as a variant of pemphigus foliaceous; p398 calls foliaceous a variant of erythematosus. Both are kept."""
+**Answer: erythematosus is the milder, localized variant of foliaceous.** p395 lists pemphigus erythematosus as a variant of pemphigus foliaceous; p398 calls foliaceous a variant of erythematosus."""
             },
             {
                 "title": "4. Paraneoplastic Pemphigus and IgA Pemphigus",
@@ -1651,7 +1651,7 @@ Discontinuing the drug may alleviate clinical manifestations and reduce the need
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the differential diagnosis and management of pemphigus vulgaris.
 * **Short Notes (5 Marks each):** (a) Systemic corticosteroid therapy in pemphigus; (b) Adjuvant drugs in pemphigus; (c) Difference between pemphigus and mucous membrane pemphigoid; (d) Pulsed intravenous therapy; (e) Topical therapy of oral pemphigus.
 * **Brief Answers (2 Marks each):** (1) Starting dose of prednisolone; (2) Azathioprine dose; (3) Extracorporeal photopheresis; (4) Plasma exchange; (5) Prognostic variables in pemphigus vulgaris.
@@ -1815,7 +1815,7 @@ Maintenance with the minimum drug doses; reduce doses slowly; patients remain un
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiopathogenesis, clinical features, oral manifestations, diagnosis and management of mucous membrane pemphigoid. How does it differ from pemphigus vulgaris?
 * **Short Notes (5 Marks each):** (a) Bullous pemphigoid *(textbook short question 3, p407)*; (b) Cicatricial pemphigoid *(short question 4, p407)*; (c) Desquamative gingivitis; (d) Immunofluorescence in pemphigoid; (e) Ocular lesions of cicatricial pemphigoid.
 * **Brief Answers (2 Marks each):** (1) BP 180 and BP 230; (2) Symblephron; (3) Cicatrix; (4) Aging pemphigus; (5) Contraindication of dapsone.
@@ -1932,7 +1932,7 @@ The source describes the variants of mucous membrane pemphigoid as bullous pemph
                 "content": """### Diagnosis *(TOM Reference, p401-402)*
 * **Clinical:** desquamative gingivitis with erosive oral lesions and typical eye lesion.
 * **Histopathology:** vesicles and bullae **subepidermal rather than suprabasilar**; **no acantholysis**.
-* **Direct immunofluorescence:** immunoglobulins and complement in the basement membrane zone (the source adds "i.e. in intercellular substance of prickle cell layer", which conflicts with the subepithelial site and is recorded as unsure).
+* **Direct immunofluorescence:** immunoglobulins and complement in the basement membrane zone (the source adds "i.e. in intercellular substance of prickle cell layer"; that belongs to pemphigus).
 * **Indirect immunofluorescence:** detects circulating antibodies, but sensitivity is very low, **only 10 percent**.
 
 ### Differential Diagnosis *(p402)*
@@ -2054,7 +2054,7 @@ The source describes the variants of mucous membrane pemphigoid as bullous pemph
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the IgA-mediated subepithelial blistering diseases with their oral manifestations and management.
 * **Short Notes (5 Marks each):** (a) Dermatitis herpetiformis; (b) Linear IgA disease; (c) Oral manifestations of celiac disease-related skin disease.
 * **Brief Answers (2 Marks each):** (1) Duhring-Brocq disease; (2) Drug of choice in dermatitis herpetiformis; (3) Direct immunofluorescence in linear IgA disease; (4) Halogen sensitivity; (5) Autoantigen in dermatitis herpetiformis.
@@ -2181,7 +2181,7 @@ The source gives no treatment for linear IgA disease in this chapter."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify epidermolysis bullosa. Describe its clinical features, oral and dental manifestations and management.
 * **Short Notes (5 Marks each):** (a) Epidermolysis bullosa *(textbook short question 5, p407)*; (b) Dystrophic recessive epidermolysis bullosa; (c) Epidermolysis bullosa acquisita; (d) Angina bullosa hemorrhagica; (e) Dental management of epidermolysis bullosa.
 * **Brief Answers (2 Marks each):** (1) Weber-Cockayne syndrome; (2) Mitten deformity; (3) Herlitz's disease; (4) Traumatic oral hemophlyctenosis; (5) Antigen in the acquired form.

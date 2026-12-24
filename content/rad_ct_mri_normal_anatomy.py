@@ -37,7 +37,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What does a CT image show? Explain the Hounsfield scale and windowing.
 * **Short Notes (5 Marks each):** (a) Scanned projection radiography (scout view); (b) Hounsfield units; (c) Window level and window width.
 * **Brief Answers (2 Marks each):** (1) CT number of water and air; (2) Why is windowing needed; (3) CT number range of spongy bone.
@@ -92,7 +92,7 @@ CHAPTERS = [
 | **Lungs** | -550 to -950 |
 | **Air** | -990 to -1000 |
 
-**Conflict within the book:** Table 14.1 in Chapter 14 gives different values for some tissues, for example lung -300. Quote the table you are asked about."""
+**Use the values here;** they vary with the scanner. Table 14.1 in Chapter 14 gives different values for some tissues, for example lung -300."""
             },
             {
                 "title": "5. Windowing",
@@ -184,7 +184,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss image evaluation and image processing in CT.
 * **Short Notes (5 Marks each):** (a) Multiplanar reformation; (b) Three-dimensional displays; (c) Advantages of two-dimensional displays.
 * **Brief Answers (2 Marks each):** (1) What is ROI; (2) What is STS; (3) Two structures suited to 3D display.
@@ -289,7 +289,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain image contrast in MRI. How are T1, T2 and proton density weighted images obtained?
 * **Short Notes (5 Marks each):** (a) T1 and T2 weighting; (b) T2* decay and the spin echo; (c) Spatial encoding; (d) Contrast agents in MRI; (e) Advantages of MRI over CT.
 * **Brief Answers (2 Marks each):** (1) Appearance of water on T1 and T2; (2) TR and TE for proton density; (3) Three tasks of gradients.
@@ -469,7 +469,7 @@ Gradients add to or subtract from the main static field **B0**; they can also de
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the CT and MRI anatomy of the neck with special reference to cervical lymph nodes.
 * **Short Notes (5 Marks each):** (a) Surgical levels of cervical lymph nodes; (b) Differentiating vessels from nodes on CT; (c) Sternocleidomastoid as a landmark; (d) Thyroid gland on CT and MRI.
 * **Brief Answers (2 Marks each):** (1) Size limit of a normal cervical node; (2) What are Delphian nodes; (3) Importance of the anterior facial vein.
@@ -636,7 +636,7 @@ Normally not identified as discrete structures on CT. If seen, they usually have
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the CT anatomy of the nasopharynx and parapharyngeal space and its importance in tumor spread.
 * **Short Notes (5 Marks each):** (a) Fossa of Rosenmuller; (b) Parapharyngeal space; (c) Carotid space; (d) CT of the masseter.
 * **Brief Answers (2 Marks each):** (1) What is the torus tubarius; (2) Capping deformity; (3) Contents of the retrostyloid compartment.
@@ -795,7 +795,7 @@ Asymmetry of the airway, thickening of the tonsillar pillar, exophytic masses, u
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the CT and MRI anatomy of the tongue and floor of the mouth.
 * **Short Notes (5 Marks each):** (a) Lingual septum; (b) Lingual tonsil on CT; (c) Contents of the sublingual space.
 * **Brief Answers (2 Marks each):** (1) Which muscle forms the floor of the mouth; (2) Why is genioglossus less dense; (3) What is the ranine vein.
@@ -903,7 +903,7 @@ Extrinsic tongue muscles lie superior and medial within the muscular sling of th
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the CT anatomy of the major salivary glands.
 * **Short Notes (5 Marks each):** (a) Locating the facial nerve on CT; (b) Submandibular gland on CT; (c) Deep lobe parotid tumor versus parapharyngeal tumor.
 * **Brief Answers (2 Marks each):** (1) CT number of the parotid gland; (2) Structures within the parotid; (3) What divides the submandibular gland.
@@ -1024,7 +1024,7 @@ Extrinsic tongue muscles lie superior and medial within the muscular sling of th
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the CT anatomy of the maxillary sinus and the features to be evaluated in sinonasal disease.
 * **Short Notes (5 Marks each):** (a) Retroantral fat pad; (b) Septa of the maxillary sinus; (c) Checklist for a paranasal sinus CT.
 * **Brief Answers (2 Marks each):** (1) What is the lamina papyracea; (2) What is the ethmomaxillary plate; (3) Recesses of the maxillary sinus.
@@ -1119,7 +1119,7 @@ Extrinsic tongue muscles lie superior and medial within the muscular sling of th
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set alone; include it in an essay on implant imaging.
 * **Short Notes (5 Marks each):** (a) Methods of locating the mandibular canal on dentascan images; (b) Interpolation.
 * **Brief Answers (2 Marks each):** (1) Cortical niche sign; (2) Why is interpolation reliable; (3) When is triangulation used.
@@ -1194,7 +1194,7 @@ Extrinsic tongue muscles lie superior and medial within the muscular sling of th
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set alone; it is used for spotters and labelled diagrams.
 * **Short Notes (5 Marks each):** (a) Landmarks on an axial CT at the level of the pharynx; (b) Landmarks on a coronal CT of the sinonasal region.
 * **Brief Answers (2 Marks each):** Name four structures seen at the level of (1) the trachea; (2) the tongue base; (3) the mandible.

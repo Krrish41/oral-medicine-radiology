@@ -30,7 +30,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define an ideal radiograph and describe its visual characteristics. Discuss the factors that affect density and contrast of a dental radiograph.
 * **Short Notes (5 Marks each):** (a) Factors affecting radiographic density; (b) Radiographic contrast and scale of contrast; (c) Characteristic curve; (d) Relationship between contrast and density; (e) Radiolucent and radiopaque.
 * **Brief Answers (2 Marks each):** (1) Define optical density; (2) Useful range of film density; (3) Which exposure factor controls contrast; (4) Short scale contrast is produced by which kVp; (5) What is a penetrometer.
@@ -121,7 +121,7 @@ Optical density = log10 (I0 / It), where **I0** = intensity of incident light (f
 * Plot of **film density against exposure**; also the **H and D curve** after **Hurter and Driffield, 1890**.
 * The curve is **typical of a screen-film combination** and reveals information about **film contrast, speed and latitude**.
 * As exposure increases, density also increases.
-* The film has **greatest diagnostic value at the relatively straight portion** of the graph, **between 0.6 and 3 optical density units** (as printed; compare the 0.3 to 2 useful range above - both kept).
+* The film has **greatest diagnostic value at the relatively straight portion** of the graph, **between 0.6 and 3 optical density units** (as printed; **0.3 to 2** above is the useful range to answer).
 * Figure 7.1 caption: characteristic curve of **direct exposure film**; the **contrast (slope of the curve) is greater in the high density region than in the low density region**."""
             },
             {
@@ -262,7 +262,7 @@ Increase in time produces increased contrast, but any **excessive increase or de
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the geometric characteristics of a dental radiograph. Discuss the factors controlling sharpness, magnification and distortion.
 * **Short Notes (5 Marks each):** (a) Penumbra; (b) Geometric unsharpness and its control; (c) Motion unsharpness; (d) Magnification and its formula; (e) Dimensional distortion - foreshortening and elongation; (f) Role of grids in radiography.
 * **Brief Answers (2 Marks each):** (1) Define sharpness; (2) Meaning of penumbra; (3) Normal focal spot size; (4) Effect of long PID; (5) Why are lingual cusps sharper than buccal cusps.
@@ -475,7 +475,7 @@ Caused by **unequal magnification of different parts of the same object**. It ma
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the factors affecting the production of an ideal radiograph; discuss anatomical accuracy and coverage.
 * **Short Notes (5 Marks each):** (a) Anatomical accuracy of a radiograph; (b) Radiographic coverage; (c) Image quality and DQE; (d) Factors affecting the radiographic quality of a diagnostic film.
 * **Brief Answers (2 Marks each):** (1) List the criteria of anatomical accuracy; (2) What is DQE; (3) Which technique gives more accuracy in periapical radiography; (4) Factors adequate coverage depends on.

@@ -59,7 +59,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Long Essay is the Textbook's Own Question; Others Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Long Essay is the Textbook's Own Question; Others Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give the classification of oral pigmentation. Write in detail about the types, clinical features, oral manifestations, radiological features, differential diagnosis and management of melanoma *(TOM p503)*.
 * **Short Notes (5 Marks each):** (a) Melanin and its types; (b) Endogenous pigmentation; (c) Classification of pigmentation by color; (d) Macule, papule, plaque and wheal.
 * **Brief Answers (2 Marks each):** (1) Constitutive skin color; (2) Facultative skin color; (3) Poliosis and canities; (4) Petechiae and ecchymoses; (5) Leukoderma.
@@ -171,7 +171,7 @@ CHAPTERS = [
 | **Hematoma** | Localized collection of blood, usually clotted, in a tissue or organ |
 | **Purpura** | Classified by size as petechiae or ecchymoses; does not blanch when pressed |
 | **Petechiae** | Purpuric lesions 1 to 2 mm in diameter |
-| **Ecchymoses** | Greater than 3 mm (the chapter later says larger than 2 cm, p494; both kept) |
+| **Ecchymoses** | Greater than 3 mm (petechiae are smaller than 3 mm; the chapter later says larger than 2 cm, p494) |
 | **Burrow** | Linear or curvilinear papule caused by a burrowing scabies mite |
 | **Comedo** | Plug of keratin and sebum wedged in a dilated pilosebaceous orifice |
 | **Telangiectasia** | Visible dilatation of small cutaneous blood vessels |
@@ -328,7 +328,7 @@ The full account of hemangioma, with its radiographic features, is in the topic 
 * **Cause:** genetically transmitted, **autosomal dominant**.
 * **Site:** there may be hundreds of papules on the vermilion border and mucosal surface of the lips, tongue and buccal mucosa.
 * **Shape and size:** multiple, round or oval papules **less than 0.5 cm** in diameter.
-* **Color:** the book first calls them purple papules, then says they are **red or brown rather than purple**; both are kept.
+* **Color:** the book first calls them purple papules, then says they are **red or brown rather than purple**. **Answer: red to brown.**
 * **Management:** cauterized by **electrocautery**.
 
 **Must-draw:** Diascopy: glass slide pressed on a hemangioma (blanches) and on a thrombosed varix (does not blanch). View the vector diagram in the **Diagrams & Spotters** tab."""
@@ -382,7 +382,7 @@ The full account of hemangioma, with its radiographic features, is in the topic 
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Synonyms & Nature",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, types, oral manifestations, differential diagnosis and management of Kaposi's sarcoma.
 * **Short Notes (5 Marks each):** (a) Kaposi's sarcoma; (b) Endemic Kaposi's sarcoma; (c) AIDS related Kaposi's sarcoma; (d) Intralesional chemotherapy.
 * **Brief Answers (2 Marks each):** (1) Synonyms; (2) Four types; (3) Oral sites; (4) Dose of vinblastine; (5) Treatment by CD4 count.
@@ -515,7 +515,7 @@ The unit of the count is printed as cells/ml in the book (normally given per mic
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define nevus. Describe the types, clinical features, differential diagnosis and management of intraoral nevi.
 * **Short Notes (5 Marks each):** (a) Blue nevus; (b) Pigmented nevus; (c) Tyndall effect; (d) Cellular blue nevus.
 * **Brief Answers (2 Marks each):** (1) Types of oral nevi; (2) Origin of nevus cells; (3) Why all nevi are excised; (4) Malignant blue nevus; (5) Diascopy of a nevus.
@@ -638,7 +638,7 @@ The unit of the count is printed as cells/ml in the book (normally given per mic
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify brown melanotic lesions of the oral cavity. Describe melanotic macule, melanoacanthoma and melanoplakia.
 * **Short Notes (5 Marks each):** (a) Oral melanotic macule; (b) Melanoacanthoma; (c) Melanoplakia; (d) Differential diagnosis of a brown macule of the lip.
 * **Brief Answers (2 Marks each):** (1) Ephelis; (2) Who coined melanoacanthoma; (3) Racial pigmentation; (4) When to biopsy melanoplakia; (5) Site of melanotic macule.
@@ -775,7 +775,7 @@ Biopsy when the patch **appears recently** rather than from birth or childhood, 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definition",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the effects of tobacco on oral pigmentation. Describe the etiology, clinical features and management of smoker's melanosis.
 * **Short Notes (5 Marks each):** (a) Smoker's melanosis; (b) Role of nicotine in melanin production; (c) Differential diagnosis of gingival melanosis.
 * **Brief Answers (2 Marks each):** (1) Prevalence; (2) Usual site; (3) Effect of cigarette number; (4) Role of estrogen; (5) Is it precancerous.
@@ -1000,7 +1000,7 @@ A further account is given in the topic on malignant melanoma under Cysts and Tu
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss diffuse melanin pigmentation of the oral cavity. Describe drug-induced and physiologic pigmentation.
 * **Short Notes (5 Marks each):** (a) Drug-induced pigmentation; (b) Physiologic pigmentation of gingiva; (c) Postinflammatory pigmentation; (d) HIV oral melanosis.
 * **Brief Answers (2 Marks each):** (1) Minocycline pigmentation; (2) Amodiaquine; (3) Dummett's view; (4) Cryotherapy for black gums; (5) Tongue in physiologic pigmentation.
@@ -1108,7 +1108,7 @@ Alone or in combination: **direct deposition** on oral surfaces; **local accumul
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definition",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, pathogenesis, clinical features, oral manifestations, diagnosis and management of Addison's disease.
 * **Short Notes (5 Marks each):** (a) Oral manifestations of Addison's disease; (b) Pathogenesis of pigmentation in Addison's disease; (c) Differential diagnosis of diffuse melanosis.
 * **Brief Answers (2 Marks each):** (1) Causes; (2) Role of ACTH; (3) Oral site and color; (4) 17-ketosteroids; (5) Maintenance dose of cortisone.
@@ -1428,7 +1428,7 @@ Increased secretion of **ACTH and MSH** raises the melanization rate.
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define hematoma. Describe the etiology, clinical features, differential diagnosis and treatment of oral hematoma.
 * **Short Notes (5 Marks each):** (a) Petechiae and ecchymoses; (b) Lingual hematoma; (c) Color changes of a bruise; (d) Management of a contusion.
 * **Brief Answers (2 Marks each):** (1) Why a hematoma does not blanch; (2) Palatal petechiae in infectious mononucleosis; (3) Self-limiting nature; (4) Cold packs; (5) Hematoma without trauma.
@@ -1635,7 +1635,7 @@ Heavy iron deposits **destroy the adrenal cortex**, ACTH rises, and **melanin** 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definition",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify exogenous pigmentation of the oral cavity. Describe amalgam tattoo.
 * **Short Notes (5 Marks each):** (a) Amalgam tattoo; (b) Graphite tattoo; (c) Accidental pigmentation; (d) Iatrogenic pigmentation.
 * **Brief Answers (2 Marks each):** (1) Localized argyrosis; (2) Metals in the amalgam tattoo; (3) Commonest site; (4) How to separate it from hemangioma; (5) When to biopsy.
@@ -1850,7 +1850,7 @@ Stop bismuth; establish and maintain oral hygiene; topical **lignocaine hydrochl
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definition",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features, oral manifestations, radiographic features and management of mercurialism.
 * **Short Notes (5 Marks each):** (a) Acrodynia; (b) Oral manifestations of mercury poisoning; (c) Raw beef appearance; (d) Causes of premature loss of teeth in infants.
 * **Brief Answers (2 Marks each):** (1) Synonyms; (2) Sources of mercury; (3) Age; (4) Chelating agents; (5) Atropine in mercurialism.

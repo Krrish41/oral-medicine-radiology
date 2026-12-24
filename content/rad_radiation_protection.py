@@ -31,7 +31,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the ALARA principle. Describe the units of radiation measurement and the maximum permissible dose for radiation workers and the public.
 * **Short Notes (5 Marks each):** (a) Equivalent dose and effective dose; (b) Sources of radiation exposure; (c) Maximum permissible dose and OAD; (d) Kerma and the roentgen; (e) NCRP and ICRP dose limits.
 * **Brief Answers (2 Marks each):** (1) Expand ALARA; (2) Define gray; (3) Radiation weighting factor of alpha particles; (4) Formula for OAD; (5) Define erythema dose.
@@ -155,7 +155,7 @@ Natural radiation contributes more than artificial; **medical X-ray diagnosis is
 * **OAD = 5(N - 18)**, N = age (printed "the age of the patient"); also called **MAD (Maximum Accumulated Dose)**.
 * Higher occupational limits do not apply under 18; **dental assistants under 18** are limited to the public level, **0.005 Sv/year**.
 
-*Public limits differ inside the chapter (both kept): ALARA gives 1 mSv annual and 5 mSv in any one year (p76); MPD gives 0.005 Sv/year (p80).*
+**Answer: 1 mSv a year for the public.** *ALARA gives 1 mSv annual and 5 mSv in any one year (p76); MPD gives 0.005 Sv/year (p80).*
 
 ### Table 6.4: Annual Limits (NCRP Report 116, 1993; ICRP Publication 60, 1990) *(p80)*
 | Recommendation | NCRP | ICRP |
@@ -257,7 +257,7 @@ Negligible individual dose = the dose below which any effort to reduce exposure 
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the methods of radiation protection for the patient and the operator in dental radiography.
 * **Short Notes (5 Marks each):** (a) Position and distance rule; (b) Lead apron and thyroid collar; (c) Role of collimation and filtration in patient protection; (d) Sources of radiation in a dental radiology department.
 * **Brief Answers (2 Marks each):** (1) Lead equivalent of a lead apron; (2) Why is lead used as a barrier? (3) What is a dead-man timer? (4) Recommended beam diameter at the face; (5) Define leakage radiation.
@@ -371,7 +371,7 @@ Removes low energy photons that add skin dose but do not form the image.
 * **Rare earth filters** (samarium, yttrium, niobium) with aluminium reduce exposure by **20 percent**.
 * Disadvantage of filters: longer exposure time and lower contrast.
 
-*Filtration values differ from Chapter 4 (1.5 mm at or below 70 kVp, 2.5 mm above 70 kVp, p54); both kept.*
+*Filtration values differ from Chapter 4 (1.5 mm at or below 70 kVp, 2.5 mm above 70 kVp, p54). **Answer: 1.5 mm up to 70 kVp, 2.5 mm** above it.*
 
 ### vi. High kVp *(p85)*
 Keeps incident skin dose acceptable; equipment should operate at **60 kVp or higher**.
@@ -493,7 +493,7 @@ Fewer retakes; external guide to film position; fewer **cone cuts**; some collim
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Protection of the environment in dental radiology; (b) Layout of a dental X-ray room; (c) Primary and secondary barriers; (d) Quality assurance.
 * **Brief Answers (2 Marks each):** (1) Thickness of a primary wall in brick; (2) Minimum dental X-ray room size; (3) Alternative to lead for walls; (4) Height of unshielded openings; (5) When must the control panel be in a separate room?
 
@@ -626,7 +626,7 @@ Fewer retakes; external guide to film position; fewer **cone cuts**; some collim
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify radiation monitoring devices. Describe the film badge and the thermoluminescent dosimeter.
 * **Short Notes (5 Marks each):** (a) TLD badge; (b) Film badge; (c) Pocket dosimeter; (d) Ionization chamber and Geiger counter; (e) Glow curve.
 * **Brief Answers (2 Marks each):** (1) Principle of TLD; (2) Filters in a film badge; (3) Where is the film badge worn with a lead apron? (4) Accuracy of the film badge; (5) Parts of the TLD reader.

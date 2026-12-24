@@ -30,7 +30,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define X-rays. Classify and describe the properties of X-rays.
 * **Short Notes (5 Marks each):** (a) Bremsstrahlung and characteristic radiation; (b) Factors affecting attenuation; (c) Quality of the X-ray beam; (d) Diagnostic properties of X-rays.
 * **Brief Answers (2 Marks each):** (1) Define X-rays; (2) What is Bremsstrahlung? (3) Arrange body tissues by X-ray absorption; (4) Why can X-rays not be deflected by a magnet? (5) What determines beam quality?
@@ -75,7 +75,7 @@ CHAPTERS = [
 16. Can release **photoelectrons from metals** on which they fall (p48).
 17. **Heating effect:** heat arises from slowing of primary electrons and as an end product of radiation-induced chemical reactions; the change is very small and detected only by very sensitive instruments (p48).
 
-*Wavelength range differs between chapters (both kept): Chapter 3 gives **10 A to 0.01 A** (p43); Chapter 2 gives **1 to 2 A to 0.001 A** (p40).*"""
+**Answer: 10 A to 0.01 A.** *Chapter 3 gives **10 A to 0.01 A** (p43); Chapter 2 gives **1 to 2 A to 0.001 A** (p40).*"""
             },
             {
                 "title": "4. Mechanism: Property 13 - Production and the Two X-ray Spectra",
@@ -220,7 +220,7 @@ Change in direction of a photon **with or without loss of energy** (mechanisms i
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the interactions of X-rays with matter. Add a note on their significance in diagnostic radiography.
 * **Short Notes (5 Marks each):** (a) Photoelectric effect; (b) Compton scattering; (c) Coherent scattering; (d) Pair production.
 * **Brief Answers (2 Marks each):** (1) What percentage of dental beam photons are absorbed photoelectrically? (2) What is a recoil electron? (3) Minimum energy for pair production; (4) What is annihilation radiation?
@@ -373,7 +373,7 @@ Fig. 3.7: (A) photon gives all its energy to an inner electron, ejected as a pho
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Fluorescence and its mechanism; (b) Chemical and biological properties of X-rays; (c) Photographic effect - film density and contrast; (d) Uses of X-rays.
 * **Brief Answers (2 Marks each):** (1) Phosphorescence versus fluorescence; (2) What is an electron trap? (3) Name devices based on ionization; (4) What is the Frickle dosimeter? (5) Diagnostic properties of X-rays (Table 3.2).
 

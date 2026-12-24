@@ -24,7 +24,7 @@ def _sec(title, content):
 
 
 _CAT = "Oral Medicine: Drugs"
-_PRED = "### Likely Questions (Predicted - No Past University Papers in Workspace)"
+_PRED = "### Likely Questions (Predicted - No Past University Papers Available)"
 _BOOK = "### Likely Questions (The Textbook's Own Questions, TOM p949, Marked TB; Others Predicted)"
 _VIEW = "View the vector diagram in the **Diagrams & Spotters** tab."
 _KIND = {"L": "Long Essay (15 Marks)", "S": "Short Notes (5 Marks each)", "B": "Brief Answers (2 Marks each)"}
@@ -729,7 +729,7 @@ Clinical improvement correlates with how far the subgingival pathogens are reduc
 
 **Contraindicated in children:** chloramphenicol, tetracycline *(TOM p948)*. The same page still lists a child dose for chloramphenicol, doxycycline and minocycline."""),
         _sec("Pregnancy and Liver", """### Safe in Pregnancy *(TOM p947-948)*
-Penicillins, cephalosporins, erythromycin. (Table 37.1 on the same page lists pregnancy as a contraindication to penicillin; the two disagree.)
+Penicillins, cephalosporins, erythromycin. (Table 37.1 lists pregnancy as a contraindication to penicillin; **the answer is that penicillin is safe**.)
 
 ### Avoid in Liver Disorders *(TOM p947)*
 Erythromycin estolate, tetracycline, ampicillin, chloramphenicol, metronidazole, clindamycin."""),

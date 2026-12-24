@@ -24,7 +24,7 @@ def _sec(title, content):
 
 
 _CAT = "Oral Medicine: Drugs"
-_PRED = "### Likely Questions (Predicted - No Past University Papers in Workspace)"
+_PRED = "### Likely Questions (Predicted - No Past University Papers Available)"
 _BOOK = "### Likely Questions (The Textbook's Own Questions, TOM p991, Marked TB; Others Predicted)"
 _VIEW = "View the vector diagram in the **Diagrams & Spotters** tab."
 _KIND = {"L": "Long Essay (15 Marks)", "S": "Short Notes (5 Marks each)", "B": "Brief Answers (2 Marks each)"}
@@ -144,7 +144,7 @@ Made by the Food and Drug Administration in **1979** from the quality of animal 
 | | Rifampicin, pyrazinamide | C |
 | **Vitamins B, C, D, E, folic acid** | | **A** |
 
-**Conflict inside the chapter:** aspirin and metronidazole are category B here, but Table 44.2 says **No** to both in every trimester *(TOM p990)*. In the clinic follow Table 44.2."""),
+**Answer: avoid aspirin throughout pregnancy, and metronidazole in the first trimester** (extra). The chapter: aspirin and metronidazole are category B here, but Table 44.2 says **No** to both in every trimester *(TOM p990)*. In the clinic follow Table 44.2."""),
         _sec("Viva Pearls & Must-Draw", """* **Vitamins are the only A** in the list *(TOM p989)*."""),
     ], [
         _cmp("Category D versus X (TOM p989)", "Point|D|X", "Human risk|Shown|Shown, or in animals", "Use|If benefit outweighs risk|Contraindicated", "Dental example|Tetracycline|None listed"),

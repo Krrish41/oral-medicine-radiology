@@ -535,30 +535,30 @@ COMPARISON_PAIRS = [
 
 EXAM_RUBRIC_CRITERIA = [
     {
-        "section": "1. Definitions & Physics Principles",
+        "section": "1. Definition",
         "weight": "2 Marks",
-        "criteria": "Exact DMR Reference wording with page citation for definitions, units and laws."
+        "criteria": "The textbook definition, with units or criteria where they apply."
     },
     {
-        "section": "2. Classification & Equipment",
+        "section": "2. Classification or Aetiology",
         "weight": "3 Marks",
-        "criteria": "Every type named and described; tube, film and exposure parameters stated exactly (kVp, mA, time, distance)."
+        "criteria": "Every type named and described, or every cause grouped."
     },
     {
-        "section": "3. Mechanism, Interactions & Biological Effects",
+        "section": "3. Clinical & Radiographic Features, or Mechanism",
         "weight": "4 Marks",
-        "criteria": "Stepwise mechanism with numbers; radiation biology and protection limits quoted with the page."
+        "criteria": "For a disease: signs, symptoms and appearance. For radiology: the mechanism step by step with numbers."
     },
     {
-        "section": "4. Comparison Tables",
+        "section": "4. Differential Diagnosis & Investigations",
         "weight": "3 Marks",
-        "criteria": "Differentiate-between tables such as gas versus Coolidge tube, direct versus indirect effect, stochastic versus deterministic."
+        "criteria": "Close look-alikes in a table, and the test that separates them."
     },
     {
-        "section": "5. Diagrams & Viva Numbers",
+        "section": "5. Management, Diagram & Numbers",
         "weight": "3 Marks",
-        "criteria": "Labelled must-draw diagrams (tube, spectrum, interactions, survival curve, barrier geometry) and exact numbers."
-    },
+        "criteria": "Treatment with exact doses or safety limits, and one labelled diagram."
+    }
 ]
 
 

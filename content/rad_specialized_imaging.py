@@ -31,7 +31,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the specialized imaging techniques used in dentistry and describe any two.
 * **Short Notes (5 Marks each):** (a) Scanography; (b) Rotational and linear scanography; (c) Laser optical storage of radiographs.
 * **Brief Answers (2 Marks each):** (1) What is a scanogram; (2) Name a unit used for scanography; (3) Two uses of rotational scanography; (4) Advantages of laser optical storage.
@@ -120,7 +120,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe radionuclide imaging and its applications in the maxillofacial region.
 * **Short Notes (5 Marks each):** (a) Scintigraphy; (b) Bone scan; (c) Salivary gland scan; (d) Radionuclide tracers; (e) Gamma camera.
 * **Brief Answers (2 Marks each):** (1) What are target tissues; (2) Name two radionuclides; (3) Why is a salivary scan done before sialography; (4) Give two disadvantages of radioisotope imaging.
@@ -273,7 +273,7 @@ Made possible by the **rectilinear scanner** and the **gamma scintillation camer
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the principle, types and clinical applications of diagnostic ultrasound in the head and neck.
 * **Short Notes (5 Marks each):** (a) Principle of ultrasonography; (b) A-scan and B-scan; (c) Applications of ultrasound in dentistry; (d) Piezoelectric transducer.
 * **Brief Answers (2 Marks each):** (1) Define ultrasound; (2) What is acoustic impedance; (3) What is real time imaging; (4) Why is ultrasound of limited use in the jaws.
@@ -397,7 +397,7 @@ It is now regarded as the **investigation of choice for differentiating between 
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe arthrography of the temporomandibular joint: indications, technique, interpretation and limitations.
 * **Short Notes (5 Marks each):** (a) TMJ arthrography; (b) Arthroscopy of the TMJ; (c) Appearance of the disk in an arthrogram.
 * **Brief Answers (2 Marks each):** (1) Volume of contrast medium in TMJ arthrography; (2) Sign of disk perforation; (3) Two contraindications of arthrography; (4) Interventional uses of arthroscopy.
@@ -522,7 +522,7 @@ Direct visualization of the internal joint structure. It aids surgical and biops
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe xeroradiography: principle, procedure, applications, advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Xeroradiography; (b) Edge enhancement; (c) Positive and negative xeroradiographs; (d) Dental 110 system.
 * **Brief Answers (2 Marks each):** (1) What is a xerox plate; (2) What is toner; (3) Exposure compared with conventional radiographs; (4) Why is the image a mirror image.
@@ -672,7 +672,7 @@ Mammography; cephalometry; bone lesions in the mandible; sialography; study of a
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define sialography. Describe its indications, contraindications, contrast media and technique.
 * **Short Notes (5 Marks each):** (a) Indications of sialography; (b) Contraindications of sialography; (c) Contrast media used in sialography; (d) Ideal requirements of a sialographic contrast medium.
 * **Brief Answers (2 Marks each):** (1) Name two water soluble media; (2) Name a fat soluble medium; (3) Why should thyroid tests be done first; (4) Why is sialography therapeutic.
@@ -788,7 +788,7 @@ Mammography; cephalometry; bone lesions in the mandible; sialography; study of a
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the step by step procedure of sialography of the parotid and submandibular glands.
 * **Short Notes (5 Marks each):** (a) Armamentarium for sialography; (b) Filling phase; (c) Evacuation phase; (d) Projections used in sialography.
 * **Brief Answers (2 Marks each):** (1) Volume of contrast medium for the parotid; (2) Name two sialagogues; (3) What is plesioradiography; (4) When is the injection stopped.

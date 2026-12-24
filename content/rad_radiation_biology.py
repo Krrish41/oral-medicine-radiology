@@ -31,7 +31,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define radiation biology. Describe the direct and indirect theories of radiation injury and the effects of radiation at the molecular and cellular levels.
 * **Short Notes (5 Marks each):** (a) Deterministic versus stochastic effects; (b) Radiolysis of water / indirect action; (c) Dose-response curves; (d) Effect of radiation on cell kinetics.
 * **Brief Answers (2 Marks each):** (1) Define radiation biology; (2) Define stochastic effect; (3) What is mitotic delay? (4) Give an example of a deterministic effect; (5) What toxin can free radicals form?
@@ -214,7 +214,7 @@ Affects cell division and maturation; depends on:
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify cells according to radiosensitivity. Discuss the factors affecting the response of tissues to radiation and the critical organs in dental radiography.
 * **Short Notes (5 Marks each):** (a) Casarett's classification; (b) Somatic versus genetic effects; (c) Doubling dose; (d) Radiosensitivity, radioresponsiveness and radiocurability.
 * **Brief Answers (2 Marks each):** (1) Define doubling dose; (2) Most radiosensitive cells; (3) Bone marrow dose from FMX; (4) Effect of hypoxia on radioresistance; (5) Cataract threshold.
@@ -312,7 +312,7 @@ Affects cell division and maturation; depends on:
 | **Gonads** | A single intraoral film gives **100 to 900 mR** to the face; **male gonads 0.3 mR**; **female gonads 0.03 to 0.001 mR** (placed internally) | Average person receives 0.3 mR from the sun and other radioactive materials - gonadal exposure minimal; mainly via **scattered** radiation |
 | **Eye** | A full mouth series gives **only a few mR** | **Cataract after 500 R** |
 
-*Cataract threshold is given as **2 Gy to more than 5 Gy** (p65) and as **500 R** (p67); both kept as printed.*"""
+*Cataract threshold is given as **2 Gy to more than 5 Gy** (p65) and as **500 R** (p67). **Answer: about 2 Gy** for a single dose; newer guidance lowers it to 0.5 Gy (extra).*"""
             },
             {
                 "title": "6. Comparison Tables",
@@ -400,7 +400,7 @@ Affects cell division and maturation; depends on:
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the effects of radiation on oral tissues in a patient receiving radiotherapy for oral cancer.
 * **Short Notes (5 Marks each):** (a) Radiation caries; (b) Osteoradionecrosis; (c) Acute radiation syndrome; (d) Effects of radiation on the embryo and fetus; (e) Effect of radiation on salivary glands.
 * **Brief Answers (2 Marks each):** (1) Three types of radiation caries; (2) Why is ORN commoner in the mandible? (3) Dose for early skin erythema; (4) Most sensitive period of gestation; (5) Taste loss pattern.
@@ -516,7 +516,7 @@ Different cells respond differently; **increased haemangioma** in children irrad
 * **Gastrointestinal syndrome (7 to 15 Gy):** anorexia, nausea, vomiting, severe diarrhoea, malaise; denuded intestinal mucosa -> loss of plasma and electrolytes, haemorrhage, ulceration, dehydration, weight loss, **septicaemia**.
 * **Cardiovascular and CNS syndrome (more than 50 Gy):** death within **one or two days**; intermittent stupor, incoordination, disorientation, convulsions.
 
-*Dose bands differ between Table 5.1 (Sv) and the text (Gy); both kept as printed.*
+*Dose bands differ between Table 5.1 (Sv) and the text (Gy). For x-rays 1 Gy equals 1 Sv, so the bands can be read together.*
 
 ### 13. Shortening of the Life Span *(p70)*
 After brief whole body exposure or small doses over a long period - **accelerated ageing**."""
@@ -529,7 +529,7 @@ After brief whole body exposure or small doses over a long period - **accelerate
 * **Most sensitive period for developmental abnormalities: organogenesis, 18 to 45 days** of gestation - **deterministic** effects.
 * **Fetal period (more than 50 days)**: no gross malformations, but general growth retardation may persist; **increased risk of childhood cancer** (leukaemia and solid tumours).
 
-*Embryo dose from a full set of dental films with lead apron is given as **less than 3 mSv** on p65 and **less than 0.25 mGy** on p71; both kept.*
+*Embryo dose from a full set of dental films with lead apron is given as **less than 3 mSv** on p65 and **less than 0.25 mGy** on p71. **Answer: far below 0.25 mGy**, too small to harm the embryo.*
 
 ### Table 5.2: Comparative Risks During Pregnancy *(p70)*
 | Risk factor | Result | Rate of risk |
@@ -644,7 +644,7 @@ After brief whole body exposure or small doses over a long period - **accelerate
         "sections": [
             {
                 "title": "1. Likely Exam Questions & Definitions",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify malignant tumours according to their response to radiotherapy. Describe the modalities of radiotherapy and the types of fractionation.
 * **Short Notes (5 Marks each):** (a) Brachytherapy; (b) Fractionation and the four R's; (c) Advantages and disadvantages of radiotherapy; (d) Preparation for external irradiation.
 * **Brief Answers (2 Marks each):** (1) Define radiotherapy; (2) Curative versus palliative therapy; (3) Tolerance dose of the mandible; (4) Dose per fraction in conventional fractionation; (5) Uses of 131I and 32P.

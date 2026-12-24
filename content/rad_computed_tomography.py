@@ -36,7 +36,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define tomography. Describe the principle, the types of tomographic movement and the applications of conventional tomography in the maxillofacial region.
 * **Short Notes (5 Marks each):** (a) Body section radiography; (b) Fulcrum in tomography; (c) Tomography of the TMJ and sinuses.
 * **Brief Answers (2 Marks each):** (1) Meaning of the word tomography; (2) What are parasite lines; (3) Relation of tube angle to layer thickness; (4) Name the tomographic movements; (5) Disadvantage of the adjustable fulcrum system.
@@ -156,7 +156,7 @@ In normal radiography the pattern formed by the structures of interest is very o
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the principle, equipment, indications, advantages and limitations of computed tomography.
 * **Short Notes (5 Marks each):** (a) CT gantry; (b) Detectors in CT; (c) Indications of CT in the maxillofacial region; (d) Shortcomings of conventional radiography overcome by CT.
 * **Brief Answers (2 Marks each):** (1) What is CAT scanning; (2) Diameter of the gantry aperture; (3) Name two scintillation detectors; (4) Function of the detectors; (5) Who developed the first CT scanner.
@@ -350,7 +350,7 @@ In its simplest form a CT scanner is a radiographic tube emitting a **finely col
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the scanner parameters that determine CT image quality, and the factors that decide radiation dose to the patient in CT.
 * **Short Notes (5 Marks each):** (a) Pitch; (b) Collimation in CT; (c) Increment and overlapping reconstruction; (d) Preparation and positioning of the patient for head and neck CT; (e) CARE Dose.
 * **Brief Answers (2 Marks each):** (1) Define pitch; (2) What is effective mAs; (3) What is Reid's base line; (4) Advantages of a short rotation time; (5) Why must the patient fast.
@@ -549,7 +549,7 @@ A **subsecond rotation time** is recommended for short examinations or large reg
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are Hounsfield units? Describe how a CT image is displayed and manipulated.
 * **Short Notes (5 Marks each):** (a) Hounsfield units; (b) Pixel and voxel; (c) Partial volume effect; (d) Windowing; (e) CT consoles; (f) Reconstruction filters.
 * **Brief Answers (2 Marks each):** (1) CT number of air, water and dense bone; (2) Define window width; (3) Define window level; (4) CT number of D2 bone; (5) What is an algorithm in CT.
@@ -630,7 +630,7 @@ where mu m and mu water are the linear attenuation coefficients of the tissue an
 | Trabecular bone | 300-500 | Gray matter | 40 |
 | Cortical bone | 600-3000 | | |
 
-The text gives the scale as -1000 to +1000, while the table lists cortical bone, dentine and enamel above +1000; both are kept as printed.
+The text gives the scale as -1000 to +1000, while the table lists cortical bone, dentine and enamel above +1000. **Answer:** air -1000, water 0, dense bone about +1000; enamel goes higher.
 
 ### Table 14.2: Bone Quality *(p282)*
 | Density | Hounsfield units |
@@ -743,7 +743,7 @@ The highest number is assigned to **white** and the lowest to **black**, with a 
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe how a CT image is generated. Add a note on CT artifacts, advantages and limitations.
 * **Short Notes (5 Marks each):** (a) CT artifacts; (b) Filtered back projection; (c) Advantages of CT; (d) Limitations of CT.
 * **Brief Answers (2 Marks each):** (1) Define a CT artifact; (2) What is convolution; (3) Name three high density artifacts; (4) What is an attenuation profile; (5) Why is bolus material packed around the patient.
@@ -868,7 +868,7 @@ The highest number is assigned to **white** and the lowest to **black**, with a 
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the generations of CT scanners with diagrams, and add a note on recent advances in CT.
 * **Short Notes (5 Marks each):** (a) Spiral CT; (b) Multislice CT; (c) Third generation CT; (d) Electron beam CT; (e) Dual source CT; (f) Adaptive array detector.
 * **Brief Answers (2 Marks each):** (1) What are ring artifacts; (2) What are slip rings; (3) Beam shape in first and second generation CT; (4) Who introduced helical CT; (5) Which generation are current scanners.
@@ -1067,7 +1067,7 @@ Several slices per rotation are possible when the fan beam is broadened along th
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe three-dimensional CT, its techniques and its applications in maxillofacial surgery.
 * **Short Notes (5 Marks each):** (a) Shaded surface display; (b) Maximum intensity projection; (c) Volume rendering technique; (d) Virtual endoscopy; (e) CT angiography.
 * **Brief Answers (2 Marks each):** (1) What is interpolation; (2) What are cuberilles; (3) Drawback of SSD; (4) What is a MinIP image; (5) Two uses of 3D CT.
@@ -1213,7 +1213,7 @@ Multiplanar CT images are two-dimensional and require **mental integration by th
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss Dentascan imaging and its role in implant planning and oral diagnosis.
 * **Short Notes (5 Marks each):** (a) Dentascan; (b) Role of Dentascan in implantology; (c) Interactive CT.
 * **Brief Answers (2 Marks each):** (1) Who developed Dentascan; (2) Slice thickness used; (3) What are paraxial images; (4) Two limitations of Dentascan; (5) What is bone quantity.
@@ -1270,7 +1270,7 @@ Multiplanar CT images are two-dimensional and require **mental integration by th
 ### Limitations *(p295)*
 1. The image may **not be of the true size** and may require compensation for magnification. (The advantages list says 1:1 ratio; both statements are kept as printed.)
 2. Limited range of diagnostic gray scale.
-3. Determination of bone quality requires other aids. (The advantages list includes bone quality; both kept.)
+3. Determination of bone quality requires other aids. (The advantages list includes bone quality; it gives a guide, not a measurement.)
 
 ### Interactive CT *(p295)*
 Bridges the gap in information transfer between radiologist and clinician, in the form of a **computer file**."""
@@ -1333,7 +1333,7 @@ Bridges the gap in information transfer between radiologist and clinician, in th
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe cone beam computed tomography. Compare it with conventional CT and discuss its applications in dentistry.
 * **Short Notes (5 Marks each):** (a) CBCT; (b) CBCT versus CT; (c) Applications of CBCT in dentistry.
 * **Brief Answers (2 Marks each):** (1) Beam geometry of CBCT; (2) Radiation dose of CBCT relative to CT; (3) Number of projections; (4) Slice thickness of CBCT; (5) Patient position for CBCT.
@@ -1444,7 +1444,7 @@ CBCT images are **lower in contrast than CT**."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions, Definitions & Terminology",
-                "content": """### Likely Questions (Predicted - No Past University Papers in Workspace)
+                "content": """### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) TACT; (b) SPECT/CT and PET/CT; (c) Hybrid scanners.
 * **Brief Answers (2 Marks each):** (1) Expand TACT; (2) Difference between TACT and tomosynthesis; (3) Why is CT combined with SPECT; (4) Define matrix; (5) Define resolution.
 

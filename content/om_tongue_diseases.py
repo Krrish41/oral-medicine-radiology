@@ -42,7 +42,7 @@ def _cmp(title, headers, *rows):
 
 
 _CAT = "Oral Medicine: Tongue, Lip and TMJ"
-_PRED = "### Likely Questions (Predicted - No Past University Papers in Workspace)"
+_PRED = "### Likely Questions (Predicted - No Past University Papers Available)"
 _BOOK = "### Likely Questions (The Textbook's Own Questions, p546, Marked TB; Others Predicted)"
 _VIEW = "View the vector diagram in the **Diagrams & Spotters** tab."
 
@@ -1819,7 +1819,7 @@ Unilateral injury of the nucleus in the medulla or the peripheral hypoglossal ne
 
 **Management:** taste returns to normal when the cause is removed.
 
-**In-book conflicts:** the text says no stimulus is required, then lists certain foods and liquids as stimulus; hypogeusia is "diminished" in the text but "absence" in the points to remember. Use "diminished"."""
+**Answers:** the pain may come without a stimulus, and food can set it off; hypogeusia is **diminished** taste. The text says no stimulus is required, then lists certain foods and liquids as stimulus; hypogeusia is "diminished" in the text but "absence" in the points to remember."""
             },
             {
                 "title": "5. Viva Pearls & Must-Draw",

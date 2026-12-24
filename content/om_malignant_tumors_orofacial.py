@@ -1814,7 +1814,7 @@ Its benign look misleads and delays the diagnosis, endangering the patient's lif
                 "title": "7. High-Yield Viva Pearls & Must-Draw",
                 "content": """* **Flocculent = snow** *(TOM p352)*.
 * **Expands more than it destroys**, unlike most malignancies *(DMR p635)*.
-* **The books disagree** on age by type, sex ratio, site and margin.
+* **Chondrosarcoma in one line:** an adult of 30 to 60, slightly more often male, most often the anterior maxilla, with an ill-defined margin (extra).
 
 **Must-draw:** Condylar chondrosarcoma with flocculent snow and a remodeled fossa, a speckled focus with a lucent nidus, and band-like ligament widening. View the vector diagram in the **Diagrams & Spotters** tab."""
             }
@@ -2081,7 +2081,7 @@ Its benign look misleads and delays the diagnosis, endangering the patient's lif
 | **Eosinophilic granuloma** | Laminar periosteal reaction. TOM states that Ewing's does **not** produce it *(p357)*; DMR that it is **quite rare** in Ewing's *(p640)* |
 | **Osteosarcoma, chondrosarcoma** (DMR: osteochondroma, fibrosarcoma) | Difficult on film; histopathology is conclusive *(TOM p357; DMR p640)* |
 
-**In-book conflict:** the same TOM page gives onion skin as the radiological sign of Ewing's sarcoma *(p357)*.
+**Onion skin points to Ewing's sarcoma first**, though osteosarcoma can show it. The same TOM page gives onion skin as the radiological sign of Ewing's sarcoma *(p357)*.
 
 **Management:** surgery with multidrug chemotherapy gives a better survival rate *(TOM p357)*. Poor prognosis; surgery, radiotherapy and chemotherapy alone or combined *(DMR p640)*."""
             },
@@ -2706,7 +2706,7 @@ DMR gives the same wording as the definition of **malignant lymphoma**, with two
 | **Nerve involvement** | Maxillary and mandibular nerves not involved | Not common |
 | **Antibody titer** | Negative | Positive |
 
-**In-book conflicts kept:** the TOM text gives males 2:1 and paresthesia of the inferior alveolar nerve as common, and higher EBV antibody levels *(p363)*; its table gives no sex predilection in the endemic form, nerves not involved and a negative titer. DMR also notes that paresthesia may occur although the nerves are not involved *(p644)*."""
+**Answer:** males **2:1**, **raised EBV antibodies** in the African form, and paresthesia **may** occur. The TOM text gives males 2:1 and paresthesia of the inferior alveolar nerve as common, and higher EBV antibody levels *(p363)*; its table gives no sex predilection in the endemic form, nerves not involved and a negative titer. DMR also notes that paresthesia may occur although the nerves are not involved *(p644)*."""
             },
             {
                 "title": "3. Clinical Features",

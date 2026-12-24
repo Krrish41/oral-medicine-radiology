@@ -52,7 +52,7 @@ def _sec(title, content):
 
 
 _CAT = "Oral Medicine: Systemic Diseases"
-_PRED = "### Likely Questions (Predicted - No Past University Papers in Workspace)"
+_PRED = "### Likely Questions (Predicted - No Past University Papers Available)"
 _BOOK = "### Likely Questions (The Textbook's Own Questions, TOM p841, Marked TB; Others Predicted)"
 _VIEW = "View the vector diagram in the **Diagrams & Spotters** tab."
 _KIND = {"L": "Long Essay (15 Marks)", "S": "Short Notes (5 Marks each)", "B": "Brief Answers (2 Marks each)"}
@@ -269,7 +269,7 @@ Expansion and **ballooning** of the jaws, facial asymmetry; **disturbed eruption
 * **Severe malocclusion** and facial deformity.
 * Narrowed nerve foramina: **anosmia, deafness and blindness**. **Proptosis** of the affected eye."""),
         _sec("7. Viva Pearls & Must-Draw", """* **Maxilla, premolar-molar, painless, buccal** is the one-line description of the jaw lesion *(TOM p813)*.
-* The two books **disagree on the age** of the monostotic type: under 10 years *(TOM p812)*, older age group *(DMR p652)*. State both."""),
+* **Answer: it starts in childhood or adolescence** and is often found later. The books: under 10 years *(TOM p812)*, older age group *(DMR p652)*."""),
     ], [
         _cmp("Monostotic versus Polyostotic (TOM p812-813; DMR p652-653)", "Feature|Monostotic|Polyostotic", "Bones|One|More than one", "Sex|Equal|Female to male 3:1", "Pain|Usually painless|Recurrent bone pain", "Fracture|Rare|Common complication", "Skin|Occasional pigment|Cafe-au-lait spots"),
         _cmp("Jaffe Type versus McCune-Albright (TOM p812)", "Feature|Jaffe type|McCune-Albright", "Bones|Variable number|Nearly all", "Endocrine disease|Absent|Present", "Precocious puberty|No|By 5 years"),
@@ -481,7 +481,7 @@ The WHO type is restricted to lesions that fit the **1992 WHO monograph**."""),
 * **Under 15 years.** Both jaws equally, though one report favors the maxilla *(TOM)*.
 * **Swelling** is the presenting symptom.
 * **Pressure effects:** nasal obstruction, exophthalmos, proptosis; sometimes **permanent blindness**. **Meningitis** from intracranial extension *(TOM)*.
-* DMR says it is "**neither fatal nor locally invasive**" *(DMR p659)*. TOM's list of complications does not agree; quote both."""),
+* DMR says it is "**neither fatal nor locally invasive**" *(DMR p659)*. **Answer:** benign, but **locally aggressive**, as TOM's list of complications shows."""),
         _sec("4. Radiographs, Diagnosis and Treatment", """### Radiographic Features *(TOM p816; DMR p659)*
 Unilocular or multilocular; **radiolucent or mixed** with radiopaque foci; **distinct radiopaque border**.
 
@@ -746,7 +746,7 @@ Deformity, limb fracture, compression of the spine, giant cell lesions, **renal 
 
 **Suspect sarcoma** when bone pain and alkaline phosphatase rise markedly. The prognosis is then **poor** *(TOM p822)*."""),
         _sec("7. Viva Pearls & Must-Draw", """* **Hat, hearing, hips and denture:** ask about all four *(TOM p821-822)*.
-* Books differ on **pain** (consistent or inconsistent) and on **places**. State both *(TOM p821; DMR p662-663)*."""),
+* **Pain:** the most common complaint when there are symptoms, though many patients have none. **Places:** pelvis, spine, femur, skull; in the jaws, maxilla more than mandible *(TOM p821; DMR p662-663)*."""),
     ], [
         _cmp("Paget's Disease versus Fibrous Dysplasia (TOM p812-822)", "Feature|Paget's disease|Fibrous dysplasia", "Age|Over 40|Under 20 when active", "Side in the jaws|Bilateral|Usually unilateral", "Alkaline phosphatase|Markedly raised|Usually normal", "Process|Resorption then apposition|Fibrous replacement"),
         _cmp("Where the Books Differ (TOM p821-822; DMR p662-663)", "Point|TOM|DMR", "Bone pain|Consistent|Inconsistent", "Places|Britain, less in North America and Western Europe|Great Britain, Australia, less in North America"),
