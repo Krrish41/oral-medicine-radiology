@@ -1,7 +1,7 @@
 {
-  "name": "Oral Medicine and Radiology Pro \u2014 University Exam Monograph | BDS Clinical Vault",
-  "short_name": "Oral Medicine and Radiology Pro",
-  "description": "Year IV \u00b7 OMR: Oral Medicine and Radiology University Exam Preparation Suite & Clinical Monograph",
+  "name": "Oral Medicine and Radiology Pro | BDS Clinical Vault",
+  "short_name": "OMR Pro",
+  "description": "Case history, ulcers and white lesions, orofacial pain, salivary gland and systemic disease, radiation physics, projections, and radiographic interpretation.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -13,6 +13,22 @@
       "src": "./favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

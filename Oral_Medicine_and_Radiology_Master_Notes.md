@@ -2,6 +2,13 @@
 
 *Comprehensive Clinical Oral Medicine and Radiology Study Guide for Final-Year BDS (Year IV) Examinations based on primary references & Year IV University Blueprints*
 
+**[Star BDS Clinical Vault on GitHub](https://github.com/Krrish41/bds-vault)** if these notes help you.
+
+**Books behind these notes**
+
+- **TOM** = Textbook of Oral Medicine, 3rd edition (Anil Govindrao Ghom, Savita Anil Ghom). Printed page = page shown minus 24 (minus 25 in chapters 1 to 5, minus 23 from chapter 37).
+- **DMR** = Textbook of Dental and Maxillofacial Radiology, 2nd edition (Freny R Karjodkar). Printed page = page shown minus 16.
+
 ## Curriculum Table of Contents
 1. [Oral Medicine: Definitions, History, Goals and Objectives](#om_m01_definition_history_goals) - *Oral Medicine: Basics*
 2. [Scope of Oral Medicine, the Medically Compromised Patient and Hospital Dentistry](#om_m01_scope_hospital_dentistry) - *Oral Medicine: Basics*
@@ -999,7 +1006,7 @@
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define oral medicine. Describe its history, goals and objectives.
 * **Short Notes (5 Marks each):** (a) Definition of oral medicine; (b) Goals and objectives of oral medicine; (c) History of oral medicine.
 * **Brief Answers (2 Marks each):** (1) Define stomatology; (2) Define diagnosis; (3) Define oral diagnosis; (4) Who was William Gies; (5) When was the American Academy of Oral Medicine formed.
@@ -1131,7 +1138,7 @@ Changing trends in epidemiology suggest that oral medicine professionals will co
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the scope of oral medicine and its role in the care of medically compromised patients.
 * **Short Notes (5 Marks each):** (a) Oral health and overall health; (b) Role of the hospital dental department; (c) Role of imaging in oral medicine.
 * **Brief Answers (2 Marks each):** (1) What does the word oral include; (2) Why are medically compromised patients increasing; (3) Name four conditions treated in oral medicine practice; (4) Which hospital patients get oral complications; (5) What is a consultation.
@@ -1276,7 +1283,7 @@ Its role varies with the problem. **Orofacial pain** often needs imaging to find
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define neoplasm. Differentiate between benign and malignant tumors.
 * **Short Notes (5 Marks each):** (a) Nomenclature of tumors; (b) Microscopic differences between benign and malignant tumors.
 * **Brief Answers (2 Marks each):** (1) Define neoplasm; (2) Define oncology; (3) Sarcoma; (4) Carcinoma; (5) Why the word cancer.
@@ -1410,7 +1417,7 @@ Its role varies with the problem. **Orofacial pain** often needs imaging to find
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the normal cell cycle and the biology of tumor growth.
 * **Short Notes (5 Marks each):** (a) Cell cycle; (b) Kinetics of tumor cell growth; (c) Oncogenes and anti-oncogenes.
 * **Brief Answers (2 Marks each):** (1) Growth fraction; (2) G0 phase; (3) Smallest clinically detectable mass; (4) Proto-oncogene; (5) S phase.
@@ -1537,7 +1544,7 @@ So a detectable tumor has already completed a **major part of its life cycle**.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the predisposing factors for the development of neoplasm.
 * **Short Notes (5 Marks each):** (a) Environmental and cultural factors in cancer; (b) Acquired preneoplastic conditions.
 * **Brief Answers (2 Marks each):** (1) Two hereditary cancers; (2) Cancers of betel nut chewers; (3) Cancers more common in women; (4) Name three industrial carcinogens; (5) A cancer of infancy.
@@ -1794,7 +1801,7 @@ Does **not** damage DNA; it enhances the effect of the carcinogen. Result: furth
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe physical and hormonal carcinogenesis.
 * **Short Notes (5 Marks each):** (a) Radiation carcinogenesis; (b) Hormones and cancer; (c) Non-radiation physical carcinogenesis.
 * **Brief Answers (2 Marks each):** (1) Three radiation induced cancers; (2) Latent period; (3) Estrogen and cancer; (4) Anabolic steroids in athletes; (5) Name four hormone sensitive tissues.
@@ -2326,7 +2333,7 @@ The tumor biology section names three: local invasion, blood vessels, lymphatics
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss grading of tumors with Broder's classification.
 * **Short Notes (5 Marks each):** (a) Broder's classification; (b) CIN grading; (c) Low, intermediate and high grade tumors.
 * **Brief Answers (2 Marks each):** (1) Define grading; (2) Warren's grading; (3) CIN III; (4) Broder's grade I; (5) Two histologic features used in grading.
@@ -2619,7 +2626,7 @@ First reported by **Pierre Denoix in the 1940s**; universally accepted; develope
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss transmission of infection in the dental environment and the infections that can be transmitted.
 * **Short Notes (5 Marks each):** (a) Modes of transmission of infection; (b) Hepatitis B in the dental office; (c) Transmission of HIV.
 * **Brief Answers (2 Marks each):** (1) Cross infection; (2) Index case; (3) Fomite; (4) Reservoir of herpes virus; (5) Four routes of entry.
@@ -2988,7 +2995,7 @@ Commonest sources of aerosol: **high speed air rotor handpiece and ultrasonic sc
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss hand hygiene in the dental office.
 * **Short Notes (5 Marks each):** (a) Steps of handwashing; (b) Indications for hand hygiene; (c) Surgical scrub solutions.
 * **Brief Answers (2 Marks each):** (1) Alcohol hand rub; (2) Time of rubbing; (3) Non-touch taps; (4) Wounds on the hand; (5) Strength of chlorhexidine scrub.
@@ -3335,7 +3342,7 @@ Ultraviolet sterilizer and **formalin chamber** (figures only).
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss disposal of dental waste.
 * **Short Notes (5 Marks each):** (a) Color coding of waste bags; (b) Management of sharps; (c) Waste treatment and inertization.
 * **Brief Answers (2 Marks each):** (1) Yellow bag; (2) Inertization; (3) Disposal of extracted teeth; (4) Sharps container; (5) Waste minimization.
@@ -3452,7 +3459,7 @@ Used syringes, needles, scalpels, blades. The **healthcare worker who uses them 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss infection control in dental radiography.
 * **Short Notes (5 Marks each):** (a) Infection control in radiography; (b) Waterlines and water quality; (c) Immunization of dental staff; (d) Pre-procedural mouth rinse.
 * **Brief Answers (2 Marks each):** (1) Flushing time of waterlines; (2) Barriers used on X-ray equipment; (3) Disinfectant for X-ray equipment; (4) Sterile irrigants; (5) Gloves of the radiographer.
@@ -3561,7 +3568,7 @@ Best method: **touch as few areas as possible**. Cover every surface that will b
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define case history. Describe the diagnostic procedure and types of diagnosis.
 * **Short Notes (5 Marks each):** (a) Types of diagnosis; (b) Definitions of case history; (c) Establishing rapport.
 * **Brief Answers (2 Marks each):** (1) Provisional diagnosis; (2) Diagnosis ex juvantibus; (3) Diagnosis of exclusion; (4) Provocative diagnosis; (5) Direct diagnosis.
@@ -3825,7 +3832,7 @@ Diagnosis means "through knowledge": acquiring data about the patient and compla
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the importance of personal information in case history.
 * **Short Notes (5 Marks each):** (a) Occupational diseases of oral importance; (b) Geographic distribution of oral disease; (c) Diseases more common in females and males.
 * **Brief Answers (2 Marks each):** (1) Countryman's lip; (2) Chutta; (3) Student's elbow; (4) Drugs causing gynecomastia; (5) Registration number.
@@ -3985,7 +3992,7 @@ Full postal address for future correspondence.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss chief complaint and history of present illness.
 * **Short Notes (5 Marks each):** (a) Chief complaint; (b) Causes of loose teeth; (c) Causes of xerostomia; (d) History of present illness.
 * **Brief Answers (2 Marks each):** (1) Define chief complaint; (2) Negative history; (3) Causes of halitosis; (4) Causes of paresthesia; (5) Causes of burning sensation.
@@ -4117,7 +4124,7 @@ From the **beginning of the first symptom** to the time of examination:
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the history to be taken in a patient with pain.
 * **Short Notes (5 Marks each):** (a) History of a swelling; (b) History of an ulcer; (c) Nature and duration of pain.
 * **Brief Answers (2 Marks each):** (1) Protracted pain; (2) Momentary pain; (3) Rapidly growing masses; (4) Mass with fever; (5) Questions for a patient with pain.
@@ -4243,7 +4250,7 @@ Sharp or dull? Spontaneous or provoked? Constant or periodic? Builds gradually o
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the importance of past medical history in dental practice.
 * **Short Notes (5 Marks each):** (a) Consultation letter; (b) Medical questionnaire; (c) Past dental history; (d) Indications for medical consultation.
 * **Brief Answers (2 Marks each):** (1) Four goals of medical history; (2) Cardiovascular questions; (3) Questions for bleeding disorders; (4) Drug history; (5) Allergy history.
@@ -4372,7 +4379,7 @@ Place, date; patient's name; referring doctor's name; addressed to Dr X. Body: p
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the significance of personal history in dentistry.
 * **Short Notes (5 Marks each):** (a) Oral habits and their effects; (b) Diet history; (c) Family history; (d) Menstrual and obstetric history.
 * **Brief Answers (2 Marks each):** (1) Bobby pin habit; (2) Bruxism; (3) Tongue thrusting; (4) Masochistic habit; (5) Three smoking habits.
@@ -4505,7 +4512,7 @@ Diseases that recur in families: **hemophilia, diabetes mellitus, hypertension, 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the examination of pulse.
 * **Short Notes (5 Marks each):** (a) Methods of palpation; (b) Types of build; (c) Characters of pulse; (d) Pulse pressure.
 * **Brief Answers (2 Marks each):** (1) Bidigital palpation; (2) Water hammer pulse; (3) Sites of pulse; (4) Cachexia; (5) Dicrotic pulse.
@@ -4649,7 +4656,7 @@ Index of severity of illness and of abnormality of heart and vessels: hypertensi
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe recording of blood pressure and its significance.
 * **Short Notes (5 Marks each):** (a) Types of fever; (b) Errors in blood pressure recording; (c) Respiration; (d) Benefits and harm of fever.
 * **Brief Answers (2 Marks each):** (1) Silent gap; (2) Quotidian fever; (3) Hypothermia; (4) Tachypnea; (5) Conversion of Fahrenheit to Celsius.
@@ -4785,7 +4792,7 @@ Used under anesthesia and in early postoperative days. Count with the pulse by w
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss clubbing, cyanosis and icterus.
 * **Short Notes (5 Marks each):** (a) Causes of clubbing; (b) Central and peripheral cyanosis; (c) Icterus.
 * **Brief Answers (2 Marks each):** (1) Pseudoclubbing; (2) Sites to look for icterus; (3) Hypercarotenemia; (4) Clubbing in heroin addicts; (5) Mixed cyanosis.
@@ -5046,7 +5053,7 @@ Page 62 describes the medial pterygoid from the medial aspect of the mandible in
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe examination of the lymph nodes of the head and neck.
 * **Short Notes (5 Marks each):** (a) Causes of lymph node enlargement; (b) Palpation of deep cervical nodes; (c) Examination of the neck.
 * **Brief Answers (2 Marks each):** (1) Position of patient for node palpation; (2) Jugular venous distension; (3) Generalized lymphadenopathy; (4) Thyroid swelling on swallowing; (5) Epistaxis.
@@ -5179,7 +5186,7 @@ For number, situation, temperature, surface, margin, consistency. Use the **palm
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the examination of the tongue.
 * **Short Notes (5 Marks each):** (a) Examination of palate; (b) Examination of lip; (c) Examination of floor of mouth; (d) Position of the operator.
 * **Brief Answers (2 Marks each):** (1) Diagnostic instruments; (2) Site of ulcers on the tongue; (3) Perforation of the palate; (4) Deviation of tongue; (5) Ranula versus dermoid.
@@ -5346,7 +5353,7 @@ Tonsil: color, size, discharge, tenderness. Airway. Faucial pillars: nodules, pa
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical examination of parotid and submandibular glands.
 * **Short Notes (5 Marks each):** (a) Test for stone in the submandibular duct; (b) Bimanual palpation of submandibular gland; (c) Stensen's duct.
 * **Brief Answers (2 Marks each):** (1) Position of the parotid; (2) Facial nerve in parotid tumors; (3) Mikulicz's disease; (4) Wharton's duct; (5) Blood from the parotid duct.
@@ -5459,7 +5466,7 @@ Color, texture, swelling, fistula. Palpate over the roots; press laterally over 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss examination of teeth.
 * **Short Notes (5 Marks each):** (a) Tooth numbering systems; (b) Percussion test; (c) Tooth mobility; (d) Differences between primary and permanent teeth.
 * **Brief Answers (2 Marks each):** (1) FDI system; (2) Universal system; (3) Depressibility test; (4) Adaptive mobility; (5) Calculus grading.
@@ -5627,7 +5634,7 @@ Quick, moderate blow; first with the finger, low intensity, then with an instrum
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the examination of dental arch and occlusion.
 * **Short Notes (5 Marks each):** (a) Angle's classification; (b) Furcation involvement; (c) Deciduous molar relation; (d) Dewey's modification.
 * **Brief Answers (2 Marks each):** (1) Class II division 2; (2) Naber's probe; (3) Mesial step; (4) Walking the probe; (5) Class III subdivision.
@@ -5756,7 +5763,7 @@ True or false. Insert the probe **parallel to the vertical axis** and **walk** i
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the methods of pulp vitality testing.
 * **Short Notes (5 Marks each):** (a) Electric pulp test; (b) Thermal tests; (c) Anesthetic test; (d) Test cavity.
 * **Brief Answers (2 Marks each):** (1) Agent for cold test; (2) Electrolyte in electric test; (3) False response; (4) Heat test materials; (5) Meaning of response to cold.
@@ -5872,7 +5879,7 @@ When other methods fail. Drill through the dentinoenamel junction of an **unanes
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe normal gingiva and its examination.
 * **Short Notes (5 Marks each):** (a) Features of normal gingiva; (b) Cancrum oris; (c) Signs of gingivitis and periodontitis.
 * **Brief Answers (2 Marks each):** (1) Color of gingiva; (2) Stippling; (3) Earliest sign of periodontitis; (4) Blue line; (5) Epulis.
@@ -6438,7 +6445,7 @@ Glossy, red, edematous: acute inflammation. Eczematous, pigmented: varicose. Sca
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the examination of a sinus or fistula.
 * **Short Notes (5 Marks each):** (a) Sinus and fistula; (b) Tracing a sinus with gutta percha; (c) Preauricular sinus and branchial fistula.
 * **Brief Answers (2 Marks each):** (1) Define sinus; (2) Define fistula; (3) Sprouting granulation; (4) Tuberculous sinus; (5) Discharge of actinomycosis.
@@ -6543,7 +6550,7 @@ Both are lined by **granulation tissue**, which may later become epithelialized.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe examination of the cranial nerves of dental importance.
 * **Short Notes (5 Marks each):** (a) Examination of trigeminal nerve; (b) Examination of facial nerve; (c) Examination of vagus and hypoglossal nerves.
 * **Brief Answers (2 Marks each):** (1) von Frey hairs; (2) Jaw jerk; (3) Chorda tympani test; (4) Gag reflex; (5) Olfactory nerve test.
@@ -6659,7 +6666,7 @@ The chapter gives no separate test for III, IV, VI, VIII and XI.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss medical risk assessment with ASA classification.
 * **Short Notes (5 Marks each):** (a) Parts of a prescription; (b) Guidelines for prescription writing; (c) Provisional and final diagnosis; (d) Case history format.
 * **Brief Answers (2 Marks each):** (1) ASA PS3; (2) BDS and TDS; (3) SOS; (4) Superscription; (5) Transcription.
@@ -6952,7 +6959,7 @@ Retained in **normal** squamous cells, not in dysplastic or malignant cells. Les
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe optical methods for early detection of oral cancer.
 * **Short Notes (5 Marks each):** (a) ViziLite; (b) Photodiagnosis; (c) 5-aminolevulinic acid; (d) Autofluorescence spectroscopy.
 * **Brief Answers (2 Marks each):** (1) Contents of ViziLite kit; (2) Acridine binding method; (3) Photosensitizers; (4) Endogenous fluorophores; (5) Fluorescence photography.
@@ -7063,7 +7070,7 @@ Light induced fluorescence (**LIF**) spectroscopy: fluorescence of a photosensit
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define biopsy. Discuss its indications and method of submitting a specimen.
 * **Short Notes (5 Marks each):** (a) Indications of biopsy; (b) Features in which biopsy should not be delayed; (c) Fixation of specimen.
 * **Brief Answers (2 Marks each):** (1) Karnovsky's fixative; (2) Iodine and biopsy; (3) Submission of teeth; (4) Uses of biopsy; (5) Instruments for biopsy.
@@ -7190,7 +7197,7 @@ Diagnosis (neoplastic or not), **grading**, metastatic lesion, **recurrence**, m
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are the different types of biopsies? Describe excisional and incisional biopsy.
 * **Short Notes (5 Marks each):** (a) Excisional biopsy; (b) Incisional biopsy; (c) Frozen section; (d) Punch biopsy; (e) Intraosseous biopsy.
 * **Brief Answers (2 Marks each):** (1) Site for incisional biopsy; (2) Angle of the blade; (3) Uses of frozen section; (4) Size for excisional biopsy; (5) Drawback of frozen section.
@@ -7465,7 +7472,7 @@ Glass slide, lead pencil, cement spatula or wax carver, wooden tongue depressor,
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe fine-needle aspiration cytology.
 * **Short Notes (5 Marks each):** (a) FNAC; (b) Oral CDx test; (c) Indications of FNAC.
 * **Brief Answers (2 Marks each):** (1) Discovery of FNAC; (2) Fixation of FNAC smear; (3) Atypical result of brush biopsy; (4) Ideal use of brush biopsy; (5) Neural network in brush biopsy.
@@ -7579,7 +7586,7 @@ Ideal to decide the need for scalpel biopsy in **benign-looking leukoplakia**.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe immunofluorescence and its techniques.
 * **Short Notes (5 Marks each):** (a) Tumor markers; (b) Direct and indirect immunofluorescence; (c) Sandwich technique; (d) Quantification of nuclear DNA.
 * **Brief Answers (2 Marks each):** (1) Flow cytometer; (2) Fluorescein isothiocyanate; (3) Microsatellite markers; (4) Aneuploidy; (5) Loss of heterozygosity.
@@ -7832,7 +7839,7 @@ Sampled with tongue blades (tooth air dried for plaque). Culture on **MSB agar**
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe caries activity tests other than bacterial counts.
 * **Short Notes (5 Marks each):** (a) Buffer capacity test; (b) Fosdick test; (c) Reductase test; (d) Dewar test.
 * **Brief Answers (2 Marks each):** (1) Low buffer capacity; (2) Diazoresorcinol; (3) Swab test; (4) Highly conductive; (5) Powdered enamel in caries testing.
@@ -7956,7 +7963,7 @@ Activity of the salivary enzyme reductase. Saliva with **diazoresorcinol** turns
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe collection of blood and give normal hematological values.
 * **Short Notes (5 Marks each):** (a) Collection of venous blood; (b) Capillary blood specimen; (c) Normal hematological values.
 * **Brief Answers (2 Marks each):** (1) Normal hemoglobin; (2) Normal platelet count; (3) Normal ESR; (4) Normal differential count; (5) Arterial specimen.
@@ -8089,7 +8096,7 @@ Most laboratory tests; **antecubital vein**.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss investigations of red blood cells.
 * **Short Notes (5 Marks each):** (a) Erythrocyte indices; (b) Hematocrit; (c) Estimation of hemoglobin; (d) Total erythrocyte count.
 * **Brief Answers (2 Marks each):** (1) MCV formula; (2) MCHC formula; (3) Drabkin's solution; (4) Sahli's method; (5) Indices in macrocytic anemia.
@@ -8229,7 +8236,7 @@ In g/dL; shows oxygen carrying capacity; needed for MCH and MCHC.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss white blood cell count and its interpretation.
 * **Short Notes (5 Marks each):** (a) Differential leukocyte count; (b) Causes of leukopenia; (c) Causes of thrombocytopenia; (d) Eosinophilia.
 * **Brief Answers (2 Marks each):** (1) Wright's stain; (2) Neutrophilia; (3) Causes of leukocytosis; (4) Megakaryocyte; (5) Thrombocytosis.
@@ -8354,7 +8361,7 @@ Air dried smear; **Wright's** or another Romanovsky stain; **100 to 200 cells** 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe tests for bleeding disorders in the dental office.
 * **Short Notes (5 Marks each):** (a) Bleeding time; (b) Rumpel Leede test; (c) Clotting time.
 * **Brief Answers (2 Marks each):** (1) Positive tourniquet test; (2) Causes of prolonged clotting time; (3) Cuff pressure in bleeding time; (4) Petechia versus pressure; (5) Tourniquet test and scurvy.
@@ -8398,7 +8405,7 @@ Tourniquet or **Rumpel Leede** test: suspected platelet disorder; **petechiae** 
 ### Technique *(TOM p99)*
 1 mL (printed "millimeter") venous blood in each of **four dry tubes** in a water bath. Tilt the first every **30 seconds** until blood stops flowing; then the next, and so on. Result: average of the **last three tubes**.
 
-**Normal:** text **10 to 25 minutes** *(TOM p99)*; Table 5.1: capillary 3 to 5, Lee and White 4 to 10 minutes *(TOM p95)*. Both are kept.
+**Normal:** text **10 to 25 minutes** *(TOM p99)*; Table 5.1: capillary 3 to 5, Lee and White 4 to 10 minutes *(TOM p95)*. **Answer: 4 to 10 minutes, Lee and White.**
 
 **Prolonged:** stage II and stage IV disorders, cirrhosis, hemophilia A and B, factor XI deficiency, hypofibrinogenemia, heparin, dicumarol.
 
@@ -8600,7 +8607,7 @@ In thrombocytopenic purpura. Platelets labeled with **chromium 51** are injected
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss investigations for diabetes mellitus and its importance in dentistry.
 * **Short Notes (5 Marks each):** (a) Oral glucose tolerance test; (b) Postprandial blood glucose; (c) Urine glucose; (d) Indications of testing for diabetes.
 * **Brief Answers (2 Marks each):** (1) Renal threshold; (2) Renal glycosuria; (3) Preservative for glucose sample; (4) Fasting glucose; (5) Oral disease in diabetes.
@@ -8740,7 +8747,7 @@ Separates diabetes from other hyperglycemia such as hyperthyroidism. Fasting pla
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the biochemical investigations of importance in dentistry.
 * **Short Notes (5 Marks each):** (a) Serum calcium and phosphorus; (b) Serum alkaline phosphatase; (c) Serum uric acid; (d) Serum protein electrophoresis.
 * **Brief Answers (2 Marks each):** (1) Chvostek's sign; (2) Serum bilirubin in jaundice; (3) Biochemistry in hyperparathyroidism; (4) Normal creatinine; (5) Thyroid function test.
@@ -8882,7 +8889,7 @@ Mostly from **osteoblasts**; also obstructive liver disease, liver malignancy or
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the radiological investigations used in dentistry.
 * **Short Notes (5 Marks each):** (a) Intraoral projections; (b) Extraoral projections; (c) Special radiological examinations.
 * **Brief Answers (2 Marks each):** (1) Bitewing radiograph; (2) Occlusal radiograph; (3) Water's view; (4) Sialography; (5) OPG.
@@ -9102,7 +9109,7 @@ The techniques are covered in the radiology topics of this portal, from the DMR 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the anomalies of size of teeth: types, causes, clinical and radiographic features and management.
 * **Short Notes (5 Marks each):** (a) Microdontia; (b) Macrodontia; (c) Peg-shaped lateral; (d) Relative microdontia and relative macrodontia.
 * **Brief Answers (2 Marks each):** (1) Define microdontia; (2) Synonyms of macrodontia; (3) Three conditions with true generalized microdontia; (4) Hemihypertrophy and the teeth; (5) Change of cusps in microdont molars.
@@ -9384,7 +9391,7 @@ A positive correlation exists between **tooth size** (mesiodistal by buccolingua
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Concrescence; (b) True and acquired concrescence.
 * **Brief Answers (2 Marks each):** (1) Define concrescence; (2) Synonym; (3) Commonest site; (4) Which tissue joins the teeth; (5) Why is it important before extraction.
 
@@ -9495,7 +9502,7 @@ A positive correlation exists between **tooth size** (mesiodistal by buccolingua
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe talon's cusp: definition, pathogenesis, clinical and radiographic features, differential diagnosis and management.
 * **Short Notes (5 Marks each):** (a) Talon's cusp; (b) Cusp of Carabelli; (c) Shovel-shaped incisor; (d) Paramolar tubercle.
 * **Brief Answers (2 Marks each):** (1) Syndromes with talon's cusp; (2) What is a protostylid; (3) Composition of a talon cusp; (4) Why a talon cusp decays; (5) Which lobe forms the talon cusp.
@@ -9621,7 +9628,7 @@ A positive correlation exists between **tooth size** (mesiodistal by buccolingua
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe dilaceration: etiology, clinical features, radiographic features, differential diagnosis and management.
 * **Short Notes (5 Marks each):** (a) Dilaceration; (b) Bull's eye appearance.
 * **Brief Answers (2 Marks each):** (1) Define dilaceration; (2) Cause; (3) What casts the dark center of the bull's eye; (4) Three differential diagnoses; (5) Problem at extraction.
@@ -9640,7 +9647,7 @@ A positive correlation exists between **tooth size** (mesiodistal by buccolingua
 #### 3. Clinical Features
 
 * **Sex:** equal *(TOM p112)*.
-* **Site:** maxillary incisors *(TOM p112)*; permanent maxillary molars *(DMR p458)*. Both kept.
+* **Site: permanent maxillary molars** *(DMR p458)*; TOM prints maxillary incisors *(p112)*.
 * The bend is anywhere: cervical, midway along the root or at the apex *(TOM p112)*.
 * A sharp angle may stop the tooth from erupting *(TOM p112, DMR p458)*.
 * **Crown** dilaceration is seen in the mouth; **root** dilaceration is not *(DMR p458)*.
@@ -9894,7 +9901,7 @@ A positive correlation exists between **tooth size** (mesiodistal by buccolingua
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Dens evaginatus; (b) Leong's premolar.
 * **Brief Answers (2 Marks each):** (1) Define dens evaginatus; (2) Synonyms; (3) Why does the pulp die; (4) Appearance after wear; (5) Tuberculated appearance.
 
@@ -9998,7 +10005,7 @@ A positive correlation exists between **tooth size** (mesiodistal by buccolingua
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Taurodontism; (b) Classification of taurodontism.
 * **Brief Answers (2 Marks each):** (1) Meaning of taurodont; (2) Who described it; (3) Four associated syndromes; (4) Cause; (5) How a developing molar differs.
 
@@ -10114,7 +10121,7 @@ The name joins *tauro* (bull) and *dont* (tooth); the teeth resemble those of cu
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Enamel pearl; (b) Supernumerary roots; (c) Cervical enamel extension.
 * **Brief Answers (2 Marks each):** (1) Synonyms of enamel pearl; (2) Origin of enamel pearl; (3) Two differential diagnoses of enamel pearl; (4) How to detect an extra root; (5) Importance of an extra root.
 
@@ -10235,7 +10242,7 @@ Enamel on the buccal root surface over the bifurcation. It causes local loss of 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Globodontia; (b) Otodental syndrome.
 * **Brief Answers (2 Marks each):** (1) Define globodontia; (2) Synonyms of otodental syndrome; (3) Type of hearing loss; (4) Eye signs; (5) Inheritance.
 
@@ -10374,7 +10381,7 @@ Enamel on the buccal root surface over the bifurcation. It causes local loss of 
 #### 3. Clinical Features
 
 * **Adults** *(TOM p118)*. **Premolars**, often bilateral and symmetrical; permanent more than deciduous; one or more roots.
-* No change in sensitivity; teeth are **vital and not tender to percussion** unless the periapex is infected *(TOM p118)*. DMR: no signs or symptoms *(p481)*. *(A DMR figure legend, p482, says it most frequently involves nonvital teeth. Both kept.)*
+* No change in sensitivity; teeth are **vital and not tender to percussion** unless the periapex is infected *(TOM p118)*. DMR: no signs or symptoms *(p481)*. *(A DMR figure legend, p482, says it most frequently involves nonvital teeth. **Answer: vital teeth.**)*
 * **Difficult extraction.** Severe cases **fuse adjacent teeth** *(TOM p118)*.
 * Roots thicker, with rounded apices *(TOM p118)*.
 * **Cemental spikes:** small outgrowths in excessive occlusal trauma, from cementum laid down in groups of ligament fibers *(TOM p118)*.
@@ -10473,7 +10480,7 @@ Enamel on the buccal root surface over the bifurcation. It causes local loss of 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify and describe congenital absence of teeth: etiology, clinical features, radiographic features and management.
 * **Short Notes (5 Marks each):** (a) Anodontia; (b) Oligodontia; (c) Hypodontia; (d) Pseudoanodontia.
 * **Brief Answers (2 Marks each):** (1) Define oligodontia; (2) Commonest missing teeth; (3) Three syndromes with missing teeth; (4) False anodontia; (5) When is a tooth called developmentally missing.
@@ -10598,7 +10605,7 @@ Enamel on the buccal root surface over the bifurcation. It causes local loss of 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Hereditary ectodermal dysplasia; (b) Oral findings in ectodermal dysplasia.
 * **Brief Answers (2 Marks each):** (1) Inheritance; (2) Triad; (3) Why hyperpyrexia occurs; (4) Shape of teeth; (5) Management.
 
@@ -10701,7 +10708,7 @@ Enamel on the buccal root surface over the bifurcation. It causes local loss of 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define supernumerary teeth. Describe their etiology, types, clinical and radiographic features, effects and management.
 * **Short Notes (5 Marks each):** (a) Mesiodens; (b) Classification of supernumerary teeth; (c) Theories of supernumerary teeth.
 * **Brief Answers (2 Marks each):** (1) Define hyperdontia; (2) Paramolar and distomolar; (3) Syndromes with supernumerary teeth; (4) Supplemental tooth; (5) Peridens.
@@ -10830,7 +10837,7 @@ Enamel on the buccal root surface over the bifurcation. It causes local loss of 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Natal and neonatal teeth; (b) Riga-Fede disease; (c) Post-permanent dentition.
 * **Brief Answers (2 Marks each):** (1) Define natal teeth; (2) Define neonatal teeth; (3) Synonyms of pre-deciduous dentition; (4) Mature and immature types; (5) When to extract.
 
@@ -11097,7 +11104,7 @@ Enamel does not reach its normal thickness *(TOM p123, DMR p465)*. DMR: dentin s
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe dentinogenesis imperfecta: classification, clinical features, radiographic features, differential diagnosis and management.
 * **Short Notes (5 Marks each):** (a) Shields classification; (b) Shell teeth; (c) Brandywine type; (d) Radiographic features of dentinogenesis imperfecta.
 * **Brief Answers (2 Marks each):** (1) Synonyms; (2) Inheritance; (3) Type associated with osteogenesis imperfecta; (4) Why enamel is lost; (5) Flame-shaped pulp.
@@ -11233,7 +11240,7 @@ Both dentitions; enamel of normal thickness, **very thin dentin**; opalescent, *
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Osteogenesis imperfecta; (b) Oral manifestations of osteogenesis imperfecta.
 * **Brief Answers (2 Marks each):** (1) Synonyms; (2) Basic defect; (3) Vrolik's and Lobstein's types; (4) Wormian bones; (5) Frequency of dentinogenesis imperfecta.
 
@@ -11483,7 +11490,7 @@ Both dentitions; enamel of normal thickness, **very thin dentin**; opalescent, *
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Regional odontodysplasia; (b) Ghost teeth.
 * **Brief Answers (2 Marks each):** (1) Synonyms; (2) Suggested causes; (3) Why abscess is frequent; (4) Commonest site; (5) Difference from shell teeth of dentinogenesis imperfecta.
 
@@ -11592,7 +11599,7 @@ Both dentitions; enamel of normal thickness, **very thin dentin**; opalescent, *
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define enamel hypoplasia. Describe its types, causes and management.
 * **Short Notes (5 Marks each):** (a) Types of environmental enamel hypoplasia; (b) Nutritional hypoplasia; (c) Management of hypoplastic teeth; (d) Calcium sucrose phosphate gel.
 * **Brief Answers (2 Marks each):** (1) Define enamel hypoplasia; (2) Vitamins involved; (3) Three exanthematous diseases; (4) Hypoplasia of hypocalcemia; (5) Birth injury and the teeth.
@@ -11735,7 +11742,7 @@ Both dentitions; enamel of normal thickness, **very thin dentin**; opalescent, *
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Turner's hypoplasia; (b) Turner's tooth.
 * **Brief Answers (2 Marks each):** (1) Define Turner's tooth; (2) Two causes; (3) Commonest tooth and why; (4) Radiographic appearance; (5) Difference from radiation caries.
 
@@ -11832,7 +11839,7 @@ Both dentitions; enamel of normal thickness, **very thin dentin**; opalescent, *
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Hutchinson's incisors; (b) Mulberry molar; (c) Dental signs of congenital syphilis.
 * **Brief Answers (2 Marks each):** (1) Shape of Hutchinson's incisor; (2) Cause of the notch; (3) Moon's molar; (4) Frequency; (5) When can they be seen on a film.
 
@@ -11861,7 +11868,7 @@ Both dentitions; enamel of normal thickness, **very thin dentin**; opalescent, *
 * Crown **narrower at the occlusal surface** than at the cervical margin; smaller, constricted occlusal third *(TOM p129, DMR p473)*.
 * **Moon's molar:** rounded or nodular cusps, narrow mesiodistally, squarish cusp outline from loss of occlusal angulation *(TOM p117)*.
 * **Names:** TOM describes them apart on p117 but uses mulberry, Moon's and **Fournier's** molar for the same tooth on p129. DMR treats mulberry and Moon's as one *(p472)*.
-* Enamel is called **hyperplastic** in TOM p117 and **hypoplastic** in DMR p473. Both kept.
+* Enamel is called **hyperplastic** in TOM p117 and **hypoplastic** in DMR p473. **Answer: hypoplastic.**
 
 
 #### 5. Radiographic Features and Management
@@ -11935,7 +11942,7 @@ Both dentitions; enamel of normal thickness, **very thin dentin**; opalescent, *
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe dental fluorosis: pathogenesis, classification, clinical and radiographic features and management.
 * **Short Notes (5 Marks each):** (a) Mottled enamel; (b) Clinical scores of dental fluorosis; (c) Pathogenesis of fluorosis.
 * **Brief Answers (2 Marks each):** (1) Level of fluoride that causes mottling; (2) Snow-capping; (3) Score 5; (4) Why fluorosed teeth stain; (5) Radiographic picture of the severe form.
@@ -12069,7 +12076,7 @@ Both dentitions; enamel of normal thickness, **very thin dentin**; opalescent, *
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Premature eruption; (b) Delayed eruption; (c) Premature exfoliation.
 * **Brief Answers (2 Marks each):** (1) Endocrine causes of premature eruption; (2) Systemic causes of delayed eruption; (3) Local cause of delayed eruption; (4) Syndrome with premature exfoliation; (5) Two blood or metabolic disorders with early tooth loss.
 
@@ -12168,7 +12175,7 @@ Both dentitions; enamel of normal thickness, **very thin dentin**; opalescent, *
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define embedded and impacted teeth. Describe the etiology, clinical features, Winter's classification, complications and management.
 * **Short Notes (5 Marks each):** (a) Winter's classification of impacted mandibular third molars; (b) Effects of impacted teeth; (c) Causes of impaction.
 * **Brief Answers (2 Marks each):** (1) Embedded versus impacted; (2) Commonest impacted teeth; (3) Systemic diseases with impaction; (4) Mesioangular impaction; (5) Complications of surgical removal.
@@ -12417,7 +12424,7 @@ Three imaginary lines on a **geometrically accurate periapical radiograph** *(TO
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Ankylosis of teeth; (b) Submerged teeth; (c) Infraocclusion.
 * **Brief Answers (2 Marks each):** (1) Define ankylosis; (2) Commonest tooth; (3) Percussion sound; (4) Radiographic sign; (5) Effects on the permanent tooth.
 
@@ -12513,7 +12520,7 @@ Three imaginary lines on a **geometrically accurate periapical radiograph** *(TO
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Transposition; (b) Eruption sequestrum; (c) Ectopic eruption.
 * **Brief Answers (2 Marks each):** (1) Tooth most often transposed; (2) Does transposition occur in primary teeth; (3) Site of eruption sequestrum; (4) Causes of ectopic eruption; (5) Appliance for ectopic first molar.
 
@@ -12525,7 +12532,7 @@ Three imaginary lines on a **geometrically accurate periapical radiograph** *(TO
 
 #### 2. Transposition
 
-* **Permanent canine** most often: with the **lateral incisor** *(TOM p134)*; with the **first premolar** *(DMR p463; also the TOM figures 6.68 and 6.69)*. Both kept.
+* **Permanent canine** most often: with the **lateral incisor** *(TOM p134)*; with the **first premolar** *(DMR p463; also the TOM figures 6.68 and 6.69)*. **Answer: canine with first premolar.**
 * The **second premolar** may lie between the first and second molars *(TOM p134, DMR p463)*.
 * Central with lateral incisor is rare. **Not in the primary dentition** *(TOM p134)*.
 * **Film:** unusual sequence of teeth *(TOM p134, DMR p463)*.
@@ -12617,7 +12624,7 @@ Three imaginary lines on a **geometrically accurate periapical radiograph** *(TO
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe attrition: types, etiology, clinical and radiographic features and management.
 * **Short Notes (5 Marks each):** (a) Physiological and pathological attrition; (b) Dentoalveolar compensation; (c) Splints in bruxism.
 * **Brief Answers (2 Marks each):** (1) Define attrition; (2) First sign; (3) Cusps most worn; (4) Pulp changes; (5) Occupational attrition.
@@ -12744,7 +12751,7 @@ Occlusal wear should reduce occlusal face height and increase the freeway space,
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe abrasion of teeth: etiology, clinical and radiographic features, differential diagnosis and management.
 * **Short Notes (5 Marks each):** (a) Toothbrush injury; (b) Dental floss injury; (c) Demastication.
 * **Brief Answers (2 Marks each):** (1) Define abrasion; (2) Side affected in a right-handed person; (3) Occupational abrasion; (4) Shape on the film; (5) Ritual abrasion.
@@ -12869,7 +12876,7 @@ Occlusal wear should reduce occlusal face height and increase the freeway space,
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe dental erosion: types, etiology, clinical and radiographic features and management.
 * **Short Notes (5 Marks each):** (a) Intrinsic and extrinsic erosion; (b) Erosion in anorexia nervosa and chronic vomiting; (c) Management of erosion.
 * **Brief Answers (2 Marks each):** (1) Define erosion; (2) Acid in chronic vomiting; (3) Cupping; (4) Two medicines causing erosion; (5) Occupations at risk.
@@ -12989,7 +12996,7 @@ Occlusal wear should reduce occlusal face height and increase the freeway space,
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Compare attrition, abrasion, erosion and abfraction.
 * **Short Notes (5 Marks each):** (a) Abfraction; (b) Non-carious cervical lesions.
 * **Brief Answers (2 Marks each):** (1) Define abfraction; (2) Synonym; (3) Mechanism; (4) Shape; (5) How it differs from abrasion.
@@ -13102,7 +13109,7 @@ Occlusal wear should reduce occlusal face height and increase the freeway space,
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe resorption of teeth. Write in detail about external resorption.
 * **Short Notes (5 Marks each):** (a) Causes of external root resorption; (b) Invasive cervical resorption; (c) Differentiation of external from internal resorption.
 * **Brief Answers (2 Marks each):** (1) Define external resorption; (2) Cells responsible; (3) Effect of a cyst on roots; (4) Appearance of the apex; (5) SLOB technique.
@@ -13133,7 +13140,7 @@ Occlusal wear should reduce occlusal face height and increase the freeway space,
 
 #### 3. Clinical Features
 
-* **Site:** upper incisors, upper and lower premolars *(TOM p140)*; mandibular teeth, mostly central incisors, canines and premolars *(DMR p477)*. Both kept.
+* **Site:** upper incisors, upper and lower premolars *(TOM p140)*; mandibular teeth, mostly central incisors, canines and premolars *(DMR p477)*. **Answer: any tooth; incisors and premolars most often.**
 * **Asymptomatic** until much structure is lost *(TOM p140, DMR p477)*.
 * A tooth without a root becomes **mobile**. With **ankylosis** it is immobile, in infraocclusion, with a high percussion sound *(TOM p140)*.
 
@@ -13235,7 +13242,7 @@ Occlusal wear should reduce occlusal face height and increase the freeway space,
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe internal resorption: etiology, mechanism, types, clinical and radiographic features, differential diagnosis and management.
 * **Short Notes (5 Marks each):** (a) Pink tooth of Mummery; (b) Types of internal resorption; (c) Internal granuloma.
 * **Brief Answers (2 Marks each):** (1) Define internal resorption; (2) Mechanism in one line; (3) Age and sex; (4) Difference from caries on the film; (5) Treatment.
@@ -13272,7 +13279,7 @@ Occlusal wear should reduce occlusal face height and increase the freeway space,
 #### 4. Clinical Features
 
 * **Fourth and fifth decades**, males *(TOM p141, DMR p476)*.
-* **Teeth:** central incisor, lateral, premolar, canine, third molar in falling order *(TOM p141)*; central incisors, first and second molars *(DMR p476)*. Both kept. Permanent more than primary; may be multiple.
+* **Teeth:** central incisor, lateral, premolar, canine, third molar in falling order *(TOM p141)*; central incisors, first and second molars *(DMR p476)*. **Answer: the central incisor.** Permanent more than primary; may be multiple.
 * **Asymptomatic**, found on routine films *(TOM p141)*.
 * **Pink tooth of Mummery:** pink area of the crown from hyperplastic pulp in the resorbed area *(TOM p141)*; pink spot *(DMR p476)*.
 * **Crown:** dark shadow from pulp necrosis; perforation with bleeding tissue; infectious pulpitis *(TOM p141, DMR p476)*.
@@ -13487,7 +13494,7 @@ Occlusal wear should reduce occlusal face height and increase the freeway space,
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Tetracycline staining of teeth; (b) Tetracycline hypoplasia.
 * **Brief Answers (2 Marks each):** (1) Complex formed; (2) Dose; (3) Fluorescence; (4) Color with each drug; (5) Age limit.
 
@@ -13587,7 +13594,7 @@ Occlusal wear should reduce occlusal face height and increase the freeway space,
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the extrinsic stains of teeth and their management.
 * **Short Notes (5 Marks each):** (a) Green stain; (b) Black stain; (c) Chlorhexidine stain; (d) Chromogenic bacteria; (e) Bleaching of fluoride stains.
 * **Brief Answers (2 Marks each):** (1) Composition of black bacterial stain; (2) Bacteria of orange stain; (3) Stain of stannous fluoride; (4) Brown stain; (5) Bleaching solution.
@@ -13706,7 +13713,7 @@ Occlusal wear should reduce occlusal face height and increase the freeway space,
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the regressive changes of dentin and pulp and their radiographic features.
 * **Short Notes (5 Marks each):** (a) Secondary dentin; (b) Pulp stones; (c) Pulpal sclerosis; (d) Dentinal sclerosis.
 * **Brief Answers (2 Marks each):** (1) Transparent dentin; (2) Tertiary dentin; (3) Percentage of pulp stones seen on films; (4) Pulp stone versus secondary dentin; (5) Clinical importance.
@@ -13974,7 +13981,7 @@ Agnathia, micrognathia, macrognathia, facial hemihypertrophy, facial hemiatrophy
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Agnathia; (b) Agenesis of the condyle.
 * **Brief Answers (2 Marks each):** (1) Define agnathia; (2) Synonym of agnathia; (3) Agnathia versus agenesis; (4) Four abnormalities seen with agnathia; (5) To which side does the chin deviate in agenesis.
 
@@ -14068,7 +14075,7 @@ Agnathia, micrognathia, macrognathia, facial hemihypertrophy, facial hemiatrophy
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define micrognathia. Describe its types, etiology, clinical features and management.
 * **Short Notes (5 Marks each):** (a) True micrognathia; (b) Acquired micrognathia; (c) Syndromes associated with micrognathia.
 * **Brief Answers (2 Marks each):** (1) Apparent micrognathia; (2) Pierre Robin triad; (3) Two causes of acquired micrognathia; (4) Look of maxillary micrognathia; (5) Chin button in micrognathia.
@@ -14176,7 +14183,7 @@ Agnathia, micrognathia, macrognathia, facial hemihypertrophy, facial hemiatrophy
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Macrognathia; (b) Mandibular prognathism.
 * **Brief Answers (2 Marks each):** (1) Define macrognathia; (2) Synonym; (3) Three causes; (4) Gummy smile; (5) Treatment.
 
@@ -14246,7 +14253,7 @@ Agnathia, micrognathia, macrognathia, facial hemihypertrophy, facial hemiatrophy
 - What is a gummy smile due to? (Answer: An upper jaw that is too long [TOM p150].)
 - Skeletal class? (Answer: Class III [DMR p845].)
 - Treatment? (Answer: Osteotomy with resection of a part of the mandible, then orthodontics [TOM p150, DMR p846].)
-- How do the books differ on the ramus? (Answer: Less steep angle in TOM, steep angle in DMR [TOM p150, DMR p846].)
+- What is the angle of the ramus like? (Answer: Steep in DMR; TOM prints less steep [TOM p150, DMR p846].)
 
 
 ---
@@ -14273,7 +14280,7 @@ Agnathia, micrognathia, macrognathia, facial hemihypertrophy, facial hemiatrophy
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify facial clefts. Describe the development, clinical and radiographic features of cleft lip and palate.
 * **Short Notes (5 Marks each):** (a) Radiographic features of cleft palate; (b) Submucous cleft; (c) Causes of cleft lip and palate.
 * **Brief Answers (2 Marks each):** (1) Define facial cleft; (2) Four oral fissures; (3) Van der Woude syndrome; (4) Dental anomalies in a cleft; (5) Sex distribution.
@@ -14392,7 +14399,7 @@ Not completely understood.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe facial hemihypertrophy under etiology, clinical features, oral manifestations, radiology, differential diagnosis and management.
 * **Short Notes (5 Marks each):** (a) Dentition in facial hemihypertrophy; (b) Hemihypertrophy versus condylar hyperplasia; (c) Terminology of hemihyperplasia.
 * **Brief Answers (2 Marks each):** (1) Synonyms; (2) Two associated syndromes; (3) Simple and complex hemihyperplasia; (4) Tongue changes; (5) Treatment.
@@ -14657,7 +14664,7 @@ Reduced size of the bone on the affected side: condyle, coronoid process, body a
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe hemifacial microsomia under etiology, clinical features, radiology, differential diagnosis and management.
 * **Short Notes (5 Marks each):** (a) Goldenhar syndrome; (b) Radiographic features of hemifacial microsomia.
 * **Brief Answers (2 Marks each):** (1) Synonyms of hemifacial microsomia; (2) Arches involved; (3) What is microtia; (4) Cranial nerves involved; (5) Boering's arthrosis.
@@ -14768,7 +14775,7 @@ Orthognathic surgery, orthodontics, plastic surgery and maxillofacial prosthesis
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Segmental odontomaxillary dysplasia; (b) Segmental odontomaxillary dysplasia versus fibrous dysplasia.
 * **Brief Answers (2 Marks each):** (1) Define; (2) Becker's nevus; (3) Teeth that are missing; (4) Trabecular pattern; (5) Maxillary sinus.
 
@@ -15106,7 +15113,7 @@ Orthognathic surgery, orthodontics, plastic surgery and maxillofacial prosthesis
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Apert syndrome; (b) Crouzon versus Apert syndrome.
 * **Brief Answers (2 Marks each):** (1) Synonym; (2) Digits fused; (3) Shape of the lip; (4) Skull film; (5) Palatal features.
 
@@ -15318,7 +15325,7 @@ Orthognathic surgery, orthodontics, plastic surgery and maxillofacial prosthesis
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Hyperplasia of the maxillary tuberosity; (b) Hyperplasia of the coronoid process.
 * **Brief Answers (2 Marks each):** (1) Effect on dentures; (2) Radiographic density of the tuberosity; (3) Onset of coronoid hyperplasia; (4) Main sign of coronoid hyperplasia.
 
@@ -15402,7 +15409,7 @@ DMR refers to its TMJ chapter *(DMR p853)*; see the topic Bifid Condyle and Coro
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Focal osteoporotic bone marrow defect; (b) Differential diagnosis of a radiolucency at an old extraction site.
 * **Brief Answers (2 Marks each):** (1) Define; (2) Three theories of origin; (3) Common site; (4) Lamina dura; (5) Treatment.
 
@@ -15504,7 +15511,7 @@ Diagnosis is made **by exclusion** *(TOM p157)*.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe Ellis-van Creveld syndrome under clinical features, oral manifestations, radiology and differential diagnosis.
 * **Short Notes (5 Marks each):** (a) Oral manifestations of chondroectodermal dysplasia; (b) Ellis-van Creveld versus asphyxiating thoracic dystrophy.
 * **Brief Answers (2 Marks each):** (1) Tetrad; (2) Acromesomelia; (3) Partial harelip; (4) Shape of deciduous molars; (5) Bardet-Biedl syndrome.
@@ -15623,7 +15630,7 @@ First described by **Ellis of Edinburgh** and **van Creveld of Amsterdam** *(TOM
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Arhinencephaly; (b) Hypotelorism versus hypertelorism.
 * **Brief Answers (2 Marks each):** (1) Define; (2) Prow of a boat; (3) Cause of hypotelorism; (4) Type of cleft; (5) Metopic suture.
 
@@ -15709,7 +15716,7 @@ First described by **Ellis of Edinburgh** and **van Creveld of Amsterdam** *(TOM
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Phlebectasia; (b) Imaging of venous ectasia.
 * **Brief Answers (2 Marks each):** (1) Define; (2) Synonyms; (3) Veins affected; (4) Phleboliths; (5) Treatment.
 
@@ -15998,7 +16005,7 @@ See also the topic Osteoma and Gardner's Syndrome.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Turner syndrome; (b) Oral manifestations of Turner syndrome.
 * **Brief Answers (2 Marks each):** (1) Synonym; (2) Webbed neck; (3) Why osteoporosis; (4) Palate; (5) Treatment.
 
@@ -16090,7 +16097,7 @@ See also the topic Osteoma and Gardner's Syndrome.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Kallmann syndrome; (b) Oral manifestations of Kallmann syndrome.
 * **Brief Answers (2 Marks each):** (1) Define; (2) Cause of anosmia; (3) Hormone reduced; (4) Dental finding; (5) Treatment.
 
@@ -16173,7 +16180,7 @@ See also the topic Osteoma and Gardner's Syndrome.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Johanson-Blizzard syndrome.
 * **Brief Answers (2 Marks each):** (1) Inheritance; (2) Shape of the nose; (3) Pancreas; (4) Scalp defect; (5) Oral features.
 
@@ -16257,7 +16264,7 @@ See also the topic Osteoma and Gardner's Syndrome.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe Hallermann-Streiff syndrome with its diagnostic criteria, oral manifestations and radiographic features.
 * **Short Notes (5 Marks each):** (a) Diagnostic criteria of Hallermann-Streiff syndrome; (b) Oral manifestations of Hallermann-Streiff syndrome.
 * **Brief Answers (2 Marks each):** (1) Synonym; (2) Who gave the criteria; (3) Eye findings; (4) Ghost teeth; (5) Embryological defect.
@@ -16373,7 +16380,7 @@ From 22 published cases *(TOM p166)*:
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Russell-Silver syndrome; (b) Diagnostic criteria of Russell-Silver syndrome.
 * **Brief Answers (2 Marks each):** (1) Shape of the face; (2) Shark mouth; (3) Clinodactyly; (4) Blood sugar; (5) Treatment.
 
@@ -16468,7 +16475,7 @@ Five core criteria *(TOM p167, p169)*:
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Distal arthrogryposis syndrome; (b) Whistling face.
 * **Brief Answers (2 Marks each):** (1) Define arthrogryposis; (2) Inheritance; (3) Joints affected; (4) Skull film; (5) Treatment.
 
@@ -16566,7 +16573,7 @@ Five core criteria *(TOM p167, p169)*:
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe lingual salivary gland depression of the mandible and its differential diagnosis.
 * **Short Notes (5 Marks each):** (a) Stafne bone cyst; (b) Variants of lingual mandibular bone depression; (c) Radiographic features of static bone cavity.
 * **Brief Answers (2 Marks each):** (1) Synonyms; (2) Why it is not a cyst; (3) Size; (4) Relation to the canal; (5) Glands responsible.
@@ -16684,7 +16691,7 @@ See also the salivary gland topic Developmental Salivary Gland Defect.
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify white lesions of the oral cavity. Describe the clinical features, diagnosis and differential diagnosis of leukoedema and Fordyce's granules.
 * **Short Notes (5 Marks each):** (a) Leukoedema; (b) Fordyce's granules; (c) Linea alba; (d) Differential diagnosis of leukoedema; (e) Normal variations of the oral mucosa.
 * **Brief Answers (2 Marks each):** (1) Mother of pearl appearance; (2) Site of Fordyce's granules; (3) Test to differentiate leukoedema from leukoplakia; (4) Pathogenesis of Fordyce's granules; (5) Management of linea alba.
@@ -16882,7 +16889,7 @@ No treatment is necessary as it has **no pre-malignant potential**.
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify oral burns. Describe the causes, clinical features and management of thermal, electrical and chemical burns of the oral mucosa.
 * **Short Notes (5 Marks each):** (a) Chronic cheek biting; (b) Pizza burn; (c) Popsicle panniculitis; (d) Electrical burn of the lip; (e) Chemical burns of the oral mucosa; (f) Cotton roll stomatitis.
 * **Brief Answers (2 Marks each):** (1) Morsicatio buccarum; (2) Treatment of cheek biting; (3) Why electrical burns are painless; (4) Hydrogen peroxide concentration that causes necrosis; (5) Intraoral splint in electrical burns.
@@ -17093,7 +17100,7 @@ Can occur in children who hold a drug in the mouth for an extended period.
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe radiation mucositis and uremic stomatitis: etiology, clinical features, diagnosis and management.
 * **Short Notes (5 Marks each):** (a) Radiation mucositis; (b) Uremic stomatitis; (c) Oral complications of radiotherapy; (d) Types of uremic stomatitis.
 * **Brief Answers (2 Marks each):** (1) Dose at which mucositis occurs; (2) First tissue involved in radiation mucositis; (3) Why is uremic stomatitis alkaline; (4) Odor of breath in uremia; (5) Betamethasone mouthwash.
@@ -17225,7 +17232,7 @@ Most cases occur in **acute renal failure**.
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify oral candidiasis. Describe its etiology, predisposing factors, clinical features and management. (Long answer question printed at the end of the chapter: "Classify keratotic and non-keratotic lesions. Write in detail about candidiasis." p192.)
 * **Short Notes (5 Marks each):** (a) Predisposing factors of oral candidiasis; (b) Candida albicans; (c) Classification of candidiasis; (d) Conditions increasing vulnerability to oral candidiasis.
 * **Brief Answers (2 Marks each):** (1) Synonyms of candidiasis; (2) Dimorphism of Candida; (3) Colony on blood agar; (4) Candida species other than albicans; (5) Two drug causes of candidiasis.
@@ -17383,7 +17390,7 @@ Classifications are made on the basis of clinical presentation, location, etc. *
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical types of oral candidiasis with their differential diagnosis.
 * **Short Notes (5 Marks each):** (a) Thrush; (b) Antibiotics sore mouth; (c) Candidal leukoplakia; (d) Denture stomatitis; (e) Id reaction; (f) Differential diagnosis of oral thrush.
 * **Brief Answers (2 Marks each):** (1) Appearance of thrush plaques; (2) Neonatal thrush onset; (3) Composition of the plaque; (4) Another name for chronic hyperplastic candidiasis; (5) Site of denture stomatitis.
@@ -17586,7 +17593,7 @@ Secondary response in chronic candida infection: **localized or generalized ster
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the management of oral candidiasis with drug doses. Describe chronic mucocutaneous candidiasis.
 * **Short Notes (5 Marks each):** (a) Antifungal drugs in oral candidiasis; (b) Chronic mucocutaneous candidiasis; (c) Systemic candidiasis; (d) Candidiasis endocrinopathy syndrome; (e) Di George syndrome; (f) Candidal onychia and paronychia.
 * **Brief Answers (2 Marks each):** (1) Dose of fluconazole; (2) Dose of ketoconazole and its toxicity; (3) Contraindications of itraconazole; (4) Candida granuloma; (5) Inheritance of CMC.
@@ -17764,7 +17771,7 @@ Autosomal recessive; due to defect in **cellular immunity** and defect in the st
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe psoriasis with its oral manifestations and management. Short answer questions printed in the chapter: Psoriasis; Heck disease (p192).
 * **Short Notes (5 Marks each):** (a) Traumatic keratosis; (b) Psoriasis; (c) Heck disease (focal epithelial hyperplasia); (d) Auspitz's sign; (e) Glassblower's white patch; (f) Oral lesions of psoriasis.
 * **Brief Answers (2 Marks each):** (1) Cause of focal epithelial hyperplasia; (2) Auspitz's sign; (3) Types of psoriasis; (4) Histology of psoriasis; (5) Time for resolution of traumatic keratosis.
@@ -17965,7 +17972,7 @@ Sites: lip, buccal mucosa, palate, gingiva, floor of mouth. Appearance: plaques,
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify oral genodermatoses and describe white sponge nevus and its differential diagnosis.
 * **Short Notes (5 Marks each):** (a) White sponge nevus; (b) Witkop-Von Sallmann syndrome; (c) Pachyonychia congenita; (d) Mibelli's disease (printed short answer p192); (e) Darier's disease; (f) Pseudoxanthoma elasticum; (g) Lipoid proteinosis.
 * **Brief Answers (2 Marks each):** (1) Synonyms of white sponge nevus; (2) Inheritance of porokeratosis; (3) Corps ronds and grains; (4) Hound dog appearance; (5) Oral sign of hyalinosis cutis et mucosa oris.
@@ -18185,7 +18192,7 @@ Histologic similarity to keratosis follicularis but a **single isolated focus**.
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define leukoplakia. Write in detail about classification, etiopathogenesis, clinical features, staging, differential diagnosis and management of it (printed long question 1, p226).
 * **Long Essay (15 Marks):** Define precancerous lesions and precancerous conditions (printed long question 2, p226).
 * **Short Notes (5 Marks each):** (a) Precancerous lesion versus condition; (b) WHO definition of leukoplakia; (c) Classification of leukoplakia; (d) Etiology of leukoplakia; (e) Candidal leukoplakia; (f) Banoczy classification.
@@ -18342,7 +18349,7 @@ Precancerous lesions (leukoplakia, erythroplakia, carcinoma in situ, actinic ker
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, staging and malignant potential of leukoplakia.
 * **Short Notes (5 Marks each):** (a) Commissural leukoplakia; (b) Proliferative verrucous leukoplakia; (c) Nodular leukoplakia; (d) Staging of leukoplakia (LSCP); (e) Sharp staging; (f) Malignant transformation of leukoplakia; (g) Sublingual keratosis.
 * **Brief Answers (2 Marks each):** (1) Ebbing tide type; (2) Percentage of homogeneous leukoplakia; (3) Toluidine blue test; (4) Stage 4 leukoplakia; (5) Pre-leukoplakia.
@@ -18513,7 +18520,7 @@ Precancerous lesions (leukoplakia, erythroplakia, carcinoma in situ, actinic ker
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the differential diagnosis and management of leukoplakia.
 * **Short Notes (5 Marks each):** (a) Medical management of leukoplakia; (b) Cryosurgery; (c) Laser in leukoplakia; (d) Guidelines for treatment of leukoplakia; (e) Differential diagnosis of leukoplakia; (f) Retinoids in leukoplakia.
 * **Brief Answers (2 Marks each):** (1) Biopsy site selection; (2) Vitamin A dose; (3) Cell death temperature in cryosurgery; (4) Laser peel; (5) Recall interval.
@@ -18671,7 +18678,7 @@ CO2 laser (contains CO2, nitrogen and helium) is most used because of its **affi
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each, printed at the end of the chapter, p226):** Erythroplakia; Carcinoma in situ; Lupus erythematosus.
 * **Short Notes (5 Marks each):** (a) Toluidine blue test; (b) Erythroleukoplakia; (c) Actinic keratosis; (d) Management of erythroplakia.
 * **Brief Answers (2 Marks each):** (1) Erythroplasia of Queyrat; (2) Why is erythroplakia red; (3) Forms of erythroplakia; (4) Biopsy type; (5) Follow-up schedule.
@@ -18829,7 +18836,7 @@ Cutaneous premalignant lesion; actinic cheilitis of the lower lip is in Chapter 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Stomatitis nicotina; (b) Reverse smoking and palatal lesions; (c) Snuff dipper lesion; (d) Tobacco pouch keratosis; (e) Cigarette smoker's lip lesion.
 * **Brief Answers (2 Marks each):** (1) Cause of stomatitis nicotina; (2) Dried mud appearance; (3) Biopsy indication in nicotine stomatitis; (4) Snuff dipper cancer; (5) NNN.
 
@@ -18968,7 +18975,7 @@ Generally flat or slightly elevated nodular white lesions on one or both lips, a
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define precancerous lesions and precancerous conditions. Write in detail about etiopathogenesis, types, clinical features, differential diagnosis and management of lichen planus (printed long question 2, p226).
 * **Short Notes (5 Marks each):** (a) Six Ps of lichen planus; (b) Wickham's striae; (c) Koebner phenomenon; (d) Reticular lichen planus; (e) Atrophic lichen planus; (f) Graham-Little and Grinspan syndromes; (g) Kaliakatsou scoring.
 * **Brief Answers (2 Marks each):** (1) Origin of the term lichen planus; (2) Vaginogingival syndrome; (3) Commonest oral site; (4) Malignant transformation rate; (5) Pterygium in lichen planus.
@@ -19154,7 +19161,7 @@ Transformation **0.4 percent to 12.3 percent**; **India 0.4 percent**; more comm
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the differential diagnosis and management of oral lichen planus.
 * **Short Notes (5 Marks each):** (a) Treatment of oral lichen planus; (b) Erosive lichen planus; (c) Histopathology of lichen planus; (d) Table 9.1 management groups; (e) Retinoids and cyclosporine in lichen planus; (f) Steroids in oral lichen planus.
 * **Brief Answers (2 Marks each):** (1) Civatte bodies; (2) Saw-tooth appearance; (3) Direct immunofluorescence finding; (4) Dose of cyclosporine; (5) Dapsone.
@@ -19339,7 +19346,7 @@ Transformation **0.4 percent to 12.3 percent**; **India 0.4 percent**; more comm
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Graft-versus-host disease; (b) Oral manifestations of GVHD; (c) Lichenoid reaction; (d) Drugs causing lichenoid reactions; (e) Difference between lichen planus and lichenoid reaction.
 * **Brief Answers (2 Marks each):** (1) Acute versus chronic GVHD; (2) Drug for resistant chronic GVHD; (3) Lichenoid mucositis; (4) Lichenoid dermatitis; (5) Management of lichenoid reaction.
 
@@ -19460,7 +19467,7 @@ Transformation **0.4 percent to 12.3 percent**; **India 0.4 percent**; more comm
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define oral submucous fibrosis. Write in detail about etiopathogenesis, clinical features, grading and management of OSMF (printed long question 3, p226).
 * **Short Notes (5 Marks each):** (a) Etiopathogenesis of OSMF; (b) Clinical grading of OSMF; (c) Betel nut and areca alkaloids; (d) Clinical stages of OSMF; (e) Malignant potential of OSMF; (f) Khanna and Andrade classification.
 * **Brief Answers (2 Marks each):** (1) Sushruta term; (2) Schwartz term; (3) Hockey stick uvula; (4) Earliest sign; (5) Mouth opening in Grade III.
@@ -19647,7 +19654,7 @@ Atrophic epithelium becomes hyperkeratotic, then intracellular edema and basal c
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the management of oral submucous fibrosis.
 * **Short Notes (5 Marks each):** (a) Medical management of OSMF; (b) Surgical management of OSMF; (c) Placental extract in OSMF; (d) Lycopene in OSMF; (e) Role of laser in OSMF; (f) Oral physiotherapy in OSMF.
 * **Brief Answers (2 Marks each):** (1) Aim of tongue flap; (2) Oral stent; (3) Hyaluronidase action; (4) Pentoxifylline dose; (5) Diathermy parameters.
@@ -19673,7 +19680,7 @@ Stoppage of the habit through public education; explain the disease and its mali
 | **Steroids: systemic** | **Hydrocortisone 25 mg tablets, 100 mg/day** relieves burning; triamcinolone or **90 mg dexamethasone** (as printed); plus local hydrocortisone 25 mg biweekly; fibrinolytic, anti-allergic, anti-inflammatory; reduces fibroblast production and collagen deposition |
 | **Placental extract (Placentrax)** | Biogenic stimulator via tissue therapy; stimulates pituitary-adrenal cortex, regulates tissue metabolism, increases vascularity; contains nucleotides (RNA, ATP), enzymes, vitamins, 17-ketosteroid, fatty acids, trace elements (copper, selenium, magnesium); only the **aqueous extract** acts as biogenic stimulator; **dose: region divided into five, injected around bands intramuscularly every 3 days for 15 days, 2 mL each time; repeat after a month if needed** |
 | **Hyaluronidase** | Breaks down hyaluronic acid (ground substance), lowers viscosity of intercellular cement and decreases cell formation, improving mucosa, burning and trismus |
-| **Lycopene** | Antioxidant from tomato; **tablet 2000 mg for 3 months**, review every 15 days |
+| **Lycopene** | Antioxidant from tomato; **tablet 2000 mg for 3 months** (as printed, p221; probably a misprint for 2000 **micrograms**, since usual lycopene doses are a few mg a day: extra), review every 15 days |
 | **Vitamin E** | With dexamethasone and hyaluronidase injections; prevents oxidation of cellular constituents, scavenges free radicals, may improve erythrocyte survival |
 | **Vasodilator injection** | Relieves ischemia; with fluorouracil (anti-metabolite) |
 | **Interferon gamma** | Intralesional; improved mouth opening, reduced burning |
@@ -19775,7 +19782,7 @@ CO2 laser under general anesthesia incises the buccal mucosa and **vaporizes sub
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each, printed p226):** Lupus erythematosus.
 * **Short Notes (5 Marks each):** (a) Dyskeratosis congenita; (b) Discoid lupus erythematosus; (c) Systemic lupus erythematosus and its oral manifestations; (d) Dental considerations in SLE; (e) Butterfly rash.
 * **Brief Answers (2 Marks each):** (1) Eponym of dyskeratosis congenita; (2) Triad of dyskeratosis congenita; (3) Carpet tack extension; (4) Wire loop lesion; (5) Lupus band test.
@@ -19964,7 +19971,7 @@ Systemic corticosteroids managed by a physician; **antimalarial hydroxychloroqui
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define cyst. Describe the general clinical and radiographic features of cysts of the jaws and the aids used to diagnose them.
 * **Short Notes (5 Marks each):** (a) Aspiration of a jaw cyst; (b) General radiographic features of cysts; (c) Window formation and egg shell crackling; (d) CT protocol for jaw cysts; (e) Effect of a cyst on teeth.
 * **Brief Answers (2 Marks each):** (1) Kramer's definition of cyst; (2) Killey and Key's definition; (3) Why anesthesia is unusual in a jaw cyst; (4) Shape of the common jaw cysts on a radiograph; (5) Contrast study of a sinus cyst.
@@ -23472,7 +23479,7 @@ More dangerous than mandibular lesions: the more porous maxillary bone allows mo
 > **CEOT:** "It is a rare tumor of distinctive microscopic appearance, that appears to arise from the reduced enamel epithelium or dental epithelium. The tumors are usually located within the bone and produce a mineralized substance within amyloid-like material." *(DMR p566)*
 
 * **Synonyms:** Pindborg's tumor, calcifying ameloblastoma *(TOM p261)*; ameloblastoma of unusual type with calcification *(DMR p566)*.
-* **Origin, both kept:** cells of the **stratum intermedium and dental lamina** *(TOM p261)*; **reduced enamel epithelium** or dental epithelium *(DMR p566; also the TOM summary box, p262)*.
+* **Origin: the stratum intermedium**, the classic answer. The books: cells of the **stratum intermedium and dental lamina** *(TOM p261)*; **reduced enamel epithelium** or dental epithelium *(DMR p566; also the TOM summary box, p262)*.
 
 
 #### 2. Clinical Features
@@ -23522,7 +23529,7 @@ More dangerous than mandibular lesions: the more porous maxillary bone allows mo
 * **8 to 92 years, mean 42** *(TOM p261)*.
 * **2:1** mandible to maxilla *(TOM p261)*.
 * **Driven snow** on film, **Liesegang rings** on the slide *(TOM p262)*.
-* The odontoma differential in both books states that CEOT "develops in the midline"; its own section gives the premolar-molar area. Both are kept *(TOM p261, p266; DMR p592)*.
+* The odontoma differential in both books states that CEOT "develops in the midline"; its own section gives the premolar-molar area. **Answer: the mandibular premolar-molar area** *(TOM p261, p266; DMR p592)*.
 
 **Must-draw:** Unerupted lower molar in a radiolucency with driven snow foci near the crown and fine trabeculae; inset of polyhedral cell sheets with Liesegang rings. View the vector diagram in the **Diagrams & Spotters** tab.
 
@@ -24676,7 +24683,7 @@ Site: apex of the tooth; rarely the epicenter is high, over the apical third of 
 
 * Root resorption is rare *(TOM p279)*; there is no root resorption *(DMR p573)*.
 * Small lesions do not expand the jaw. Larger ones may, with a thin intact outer cortex *(DMR p573)*. The antral floor may be elevated.
-* **In-book conflict on lamina dura:** TOM Stage I states it is lost *(p278)*, but its diagnosis line reads "no loss of lamina dura in early stage" *(p279)*. DMR states that it is lost *(p572-573)*.
+* **Lamina dura: lost** around the affected roots, with a normal ligament space. TOM Stage I states it is lost *(p278)*, but its diagnosis line reads "no loss of lamina dura in early stage" *(p279)*. DMR states that it is lost *(p572-573)*.
 
 
 #### 5. Differential Diagnosis
@@ -24708,7 +24715,7 @@ Site: apex of the tooth; rarely the epicenter is high, over the apical third of 
 | **Periapical idiopathic osteosclerosis** | Vital teeth; irregular shape; no radiolucent rim |
 | **Paget's disease, osteoblastic metastatic carcinoma** | Ruled out by absence of systemic symptoms |
 
-**Age conflict kept:** both books first say ossifying fibroma affects a **younger** group than PCD *(TOM p279; DMR p573, p578)*, and later that PCD occurs in the **younger** group *(TOM p280; DMR p579)*.
+**Answer: ossifying fibroma is the younger group** (20s and 30s); PCD is seen from about 40. Both books first say ossifying fibroma affects a **younger** group than PCD *(TOM p279; DMR p573, p578)*, and later that PCD occurs in the **younger** group *(TOM p280; DMR p579)*.
 
 * **Biopsy:** periapical bone replaced by fibrous tissue with small round to ovoid calcifications *(TOM p279)*.
 * **Management:** observation with periodic radiographs. Surgical enucleation for larger lesions that expand the cortical plates or when the working diagnosis is unsure *(TOM p280; DMR p574)*.
@@ -24908,7 +24915,7 @@ Site: apex of the tooth; rarely the epicenter is high, over the apical third of 
 * **Norberg 1930** *(TOM p280)*.
 * **Halo** separates cementoblastoma from sclerosing osteomyelitis *(TOM p281)*.
 * **Epicenter:** definite in ossifying fibroma, absent in fibrous dysplasia *(DMR p579-580)*.
-* DMR places fibrous dysplasia more in the **mandible** here *(p579)* but more often in the **maxilla** in the PCD differential *(p573)*. Both are kept.
+* DMR places fibrous dysplasia more in the **mandible** here *(p579)* but more often in the **maxilla** in the PCD differential *(p573)*. **Answer: the maxilla.**
 
 **Must-draw:** Lower first molar with a round spoke-patterned mass fused to the root and a dark halo; ossifying fibroma as a concentric, encapsulated body lesion displacing the canal, beside fibrous dysplasia with blending margins. View the vector diagram in the **Diagrams & Spotters** tab.
 
@@ -26391,7 +26398,7 @@ It is a superficial lesion of so called **nevus cells**, hence the terms cellula
 | **Biopsy** | Central nidus of compact osteoid with vascular connective tissue |
 | **Management** | Aspirin for pain; **complete excision** |
 
-TOM describes the small lesion as a radio**opaque** area with central radiolucency *(p303-304)*; DMR describes it as a corticated radio**lucency** whose center may calcify *(p598)*. Both are kept.
+TOM describes the small lesion as a radio**opaque** area with central radiolucency *(p303-304)*; DMR describes it as a corticated radio**lucency** whose center may calcify *(p598)*. **Answer:** a **radiolucent nidus**, which may calcify at its center, inside a rim of sclerotic bone.
 
 
 #### 3. Osteoid Osteoma: Differential Diagnosis
@@ -29932,7 +29939,7 @@ Its benign look misleads and delays the diagnosis, endangering the patient's lif
 
 * **Flocculent = snow** *(TOM p352)*.
 * **Expands more than it destroys**, unlike most malignancies *(DMR p635)*.
-* **The books disagree** on age by type, sex ratio, site and margin.
+* **Chondrosarcoma in one line:** an adult of 30 to 60, slightly more often male, most often the anterior maxilla, with an ill-defined margin (extra).
 
 **Must-draw:** Condylar chondrosarcoma with flocculent snow and a remodeled fossa, a speckled focus with a lucent nidus, and band-like ligament widening. View the vector diagram in the **Diagrams & Spotters** tab.
 
@@ -30230,7 +30237,7 @@ Its benign look misleads and delays the diagnosis, endangering the patient's lif
 | **Eosinophilic granuloma** | Laminar periosteal reaction. TOM states that Ewing's does **not** produce it *(p357)*; DMR that it is **quite rare** in Ewing's *(p640)* |
 | **Osteosarcoma, chondrosarcoma** (DMR: osteochondroma, fibrosarcoma) | Difficult on film; histopathology is conclusive *(TOM p357; DMR p640)* |
 
-**In-book conflict:** the same TOM page gives onion skin as the radiological sign of Ewing's sarcoma *(p357)*.
+**Onion skin points to Ewing's sarcoma first**, though osteosarcoma can show it. The same TOM page gives onion skin as the radiological sign of Ewing's sarcoma *(p357)*.
 
 **Management:** surgery with multidrug chemotherapy gives a better survival rate *(TOM p357)*. Poor prognosis; surgery, radiotherapy and chemotherapy alone or combined *(DMR p640)*.
 
@@ -30929,7 +30936,7 @@ T cell lymphoma with a propensity to invade the epidermis, printed as **epidermo
 | **Nerve involvement** | Maxillary and mandibular nerves not involved | Not common |
 | **Antibody titer** | Negative | Positive |
 
-**In-book conflicts kept:** the TOM text gives males 2:1 and paresthesia of the inferior alveolar nerve as common, and higher EBV antibody levels *(p363)*; its table gives no sex predilection in the endemic form, nerves not involved and a negative titer. DMR also notes that paresthesia may occur although the nerves are not involved *(p644)*.
+**Answer:** males **2:1**, **raised EBV antibodies** in the African form, and paresthesia **may** occur. The TOM text gives males 2:1 and paresthesia of the inferior alveolar nerve as common, and higher EBV antibody levels *(p363)*; its table gives no sex predilection in the endemic form, nerves not involved and a negative titer. DMR also notes that paresthesia may occur although the nerves are not involved *(p644)*.
 
 
 #### 3. Clinical Features
@@ -32093,7 +32100,7 @@ Oral cancer is an attractive target for gene therapy: frequent mutations and eas
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify ulcers of the oral cavity. Discuss the approach to an oral ulcer according to its duration. *(The textbook's own long question 1 on p407 opens with "Classify ulcers".)*
 * **Short Notes (5 Marks each):** (a) Burket's classification of ulcers; (b) Persistent ulcers; (c) Vesicle, bulla, erosion and ulcer; (d) Viral ulcers of the oral cavity; (e) Cutaneous diseases that produce oral ulcers.
 * **Brief Answers (2 Marks each):** (1) Define ulcer; (2) Define vesicle and bulla; (3) Define erosion; (4) Define short-term ulcer; (5) Name four causes of a single ulcer.
@@ -32255,7 +32262,7 @@ Ulcers associated with infection are described in the respective infection chapt
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features, diagnosis and management of traumatic ulcer of the oral mucosa.
 * **Short Notes (5 Marks each):** (a) Traumatic ulcer *(textbook short question 1, p407)*; (b) Anesthetic necrosis; (c) Oral trauma from sexual practice; (d) Management of mucositis after radiotherapy or chemotherapy; (e) Chemical causes of oral ulceration.
 * **Brief Answers (2 Marks each):** (1) Synonyms of traumatic ulcer; (2) Healing time of a traumatic ulcer; (3) Crater-like ulcer; (4) Commonest site of anesthetic necrosis; (5) Cunnilingus lesion.
@@ -32438,7 +32445,7 @@ Usually the traumatic agent can be readily identified, but sometimes the patient
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Write in detail about etiology, precipitating factors, classification, clinical features, differential diagnosis and management of aphthous stomatitis. *(Textbook long question 1, p407.)*
 * **Short Notes (5 Marks each):** (a) Etiology of recurrent aphthous stomatitis; (b) Major aphthae; (c) Herpetiform ulcers; (d) Simple and complex aphthosis; (e) Endocrine and genetic factors in aphthous ulcer.
 * **Brief Answers (2 Marks each):** (1) Canker sore; (2) Sutton's disease; (3) HLA type in RAS; (4) Prodromal symptoms of RAS; (5) Effect of stopping smoking on RAS.
@@ -32605,7 +32612,7 @@ It is considered an idiopathic disease associated with many predisposing factors
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the differential diagnosis and management of recurrent aphthous stomatitis. Add a note on Behcet's disease.
 * **Short Notes (5 Marks each):** (a) Behcet's syndrome *(textbook short question 7, p407)*; (b) Topical treatment of aphthous ulcer; (c) Difference between aphthous ulcer and recurrent intraoral herpes; (d) Difference between major aphtha and squamous cell carcinoma; (e) Systemic treatment of RAS.
 * **Brief Answers (2 Marks each):** (1) Pathergy test; (2) Bednar's aphthae; (3) Tetracycline mouthwash; (4) Amlexanox; (5) Laser in aphthous ulcer.
@@ -32840,7 +32847,7 @@ Hydrogen peroxide **0.5 percent**, silver nitrate **1 to 2 percent**, or a silve
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiopathogenesis, oral manifestations, differential diagnosis and management of drug allergy. Add a note on contact stomatitis.
 * **Short Notes (5 Marks each):** (a) Angioedema *(textbook short question 2, p407)*; (b) Stomatitis medicamentosa; (c) Stomatitis venenata; (d) Fixed drug eruption; (e) Contact allergy to dental amalgam.
 * **Brief Answers (2 Marks each):** (1) Patch test; (2) Plasma cell gingivitis; (3) Quincke's edema; (4) Hapten; (5) Why is contact allergy rare in the mouth?
@@ -33062,7 +33069,7 @@ Clinical: a proper medical history. Mucosal ulceration may clear after cessation
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is erythema multiforme? Write in detail about etiology, types, clinical features, oral manifestations, differential diagnosis and management of it. *(Textbook long question 2, p407.)*
 * **Short Notes (5 Marks each):** (a) Target lesion; (b) Erythema multiforme minor and major; (c) Difference between erythema multiforme and herpetic gingivostomatitis; (d) Difference between erythema multiforme and pemphigus; (e) Oral manifestations of erythema multiforme.
 * **Brief Answers (2 Marks each):** (1) Why the term 'multiforme'; (2) Commonest trigger of the minor form; (3) Nikolsky's sign in erythema multiforme; (4) Dose of acyclovir in recurrent cases; (5) Hemorrhagic crusting of the lip.
@@ -33204,7 +33211,7 @@ Clinical: a proper medical history. Mucosal ulceration may clear after cessation
 * **Lips** are the most prominent oral site; **gingiva is rarely involved** *(p391)*.
 * **Steroids help EM but are contraindicated in herpetic gingivostomatitis** *(Table 14.4, p392)*.
 * **Healing: 3 weeks minor, 6 weeks major** *(p391)*.
-* **In-book conflict:** the pemphigus differential list on p399 describes erythema multiforme as occurring in "older patients"; every other statement (p391 to 393) says children and young adults.
+* **Answer: children and young adults.** The pemphigus differential list on p399 describes erythema multiforme as occurring in "older patients"; every other statement (p391 to 393) says children and young adults.
 
 **Must-draw:** the target lesion in plan view with its three zones, and the lip with hemorrhagic crusts. View the vector diagram in the **Diagrams & Spotters** tab.
 
@@ -33294,7 +33301,7 @@ Clinical: a proper medical history. Mucosal ulceration may clear after cessation
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss Stevens-Johnson syndrome and toxic epidermal necrolysis: classification, pathogenesis, clinical features, management and prognosis.
 * **Short Notes (5 Marks each):** (a) Stevens-Johnson syndrome *(textbook short question 6, p407)*; (b) Lyell's disease; (c) Differences between erythema multiforme and SJS/TEN; (d) Pathogenesis of SJS/TEN.
 * **Brief Answers (2 Marks each):** (1) Body surface area in SJS, overlap and TEN; (2) Drugs causing SJS; (3) Mortality of TEN; (4) Fas/FasL system; (5) Nikolsky's sign in TEN.
@@ -33444,7 +33451,7 @@ Average reported mortality: **SJS 1 to 5 percent; TEN 25 to 35 percent**.
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is pemphigus? Mention its types and write in detail about clinical features, oral manifestations, differential diagnosis and management of it. *(Textbook long question 3, p407.)*
 * **Short Notes (5 Marks each):** (a) Nikolsky's sign; (b) Pathogenesis of pemphigus vulgaris; (c) Immunofluorescence in pemphigus; (d) Histopathology of pemphigus vulgaris; (e) Oral manifestations of pemphigus.
 * **Brief Answers (2 Marks each):** (1) Acantholysis; (2) Tzanck cells; (3) Tombstone appearance; (4) Asboe-Hansen sign; (5) Desmoglein 3.
@@ -33656,7 +33663,7 @@ The clinical diagnosis is **always confirmed by direct and indirect immunofluore
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify pemphigus and describe the variants other than pemphigus vulgaris.
 * **Short Notes (5 Marks each):** (a) Pemphigus vegetans; (b) Paraneoplastic pemphigus; (c) Drug-induced pemphigus; (d) Hailey-Hailey disease; (e) Pemphigus foliaceous.
 * **Brief Answers (2 Marks each):** (1) Senear-Usher syndrome; (2) Neumann and Hallopeau types; (3) Brazilian pemphigus; (4) Dilapidated brick wall appearance; (5) Antigen in IgA pemphigus.
@@ -33706,7 +33713,7 @@ Early acantholytic bullae, then epithelial hyperplasia and **intraepithelial abs
 
 Skin manifestations in any form of pemphigus may be accompanied by **fever and malaise** *(p398)*.
 
-**In-book conflict:** p395 lists pemphigus erythematosus as a variant of pemphigus foliaceous; p398 calls foliaceous a variant of erythematosus. Both are kept.
+**Answer: erythematosus is the milder, localized variant of foliaceous.** p395 lists pemphigus erythematosus as a variant of pemphigus foliaceous; p398 calls foliaceous a variant of erythematosus.
 
 
 #### 4. Paraneoplastic Pemphigus and IgA Pemphigus
@@ -33849,7 +33856,7 @@ Discontinuing the drug may alleviate clinical manifestations and reduce the need
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the differential diagnosis and management of pemphigus vulgaris.
 * **Short Notes (5 Marks each):** (a) Systemic corticosteroid therapy in pemphigus; (b) Adjuvant drugs in pemphigus; (c) Difference between pemphigus and mucous membrane pemphigoid; (d) Pulsed intravenous therapy; (e) Topical therapy of oral pemphigus.
 * **Brief Answers (2 Marks each):** (1) Starting dose of prednisolone; (2) Azathioprine dose; (3) Extracorporeal photopheresis; (4) Plasma exchange; (5) Prognostic variables in pemphigus vulgaris.
@@ -34028,7 +34035,7 @@ Maintenance with the minimum drug doses; reduce doses slowly; patients remain un
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiopathogenesis, clinical features, oral manifestations, diagnosis and management of mucous membrane pemphigoid. How does it differ from pemphigus vulgaris?
 * **Short Notes (5 Marks each):** (a) Bullous pemphigoid *(textbook short question 3, p407)*; (b) Cicatricial pemphigoid *(short question 4, p407)*; (c) Desquamative gingivitis; (d) Immunofluorescence in pemphigoid; (e) Ocular lesions of cicatricial pemphigoid.
 * **Brief Answers (2 Marks each):** (1) BP 180 and BP 230; (2) Symblephron; (3) Cicatrix; (4) Aging pemphigus; (5) Contraindication of dapsone.
@@ -34151,7 +34158,7 @@ The source describes the variants of mucous membrane pemphigoid as bullous pemph
 ### Diagnosis *(TOM Reference, p401-402)*
 * **Clinical:** desquamative gingivitis with erosive oral lesions and typical eye lesion.
 * **Histopathology:** vesicles and bullae **subepidermal rather than suprabasilar**; **no acantholysis**.
-* **Direct immunofluorescence:** immunoglobulins and complement in the basement membrane zone (the source adds "i.e. in intercellular substance of prickle cell layer", which conflicts with the subepithelial site and is recorded as unsure).
+* **Direct immunofluorescence:** immunoglobulins and complement in the basement membrane zone (the source adds "i.e. in intercellular substance of prickle cell layer"; that belongs to pemphigus).
 * **Indirect immunofluorescence:** detects circulating antibodies, but sensitivity is very low, **only 10 percent**.
 
 ### Differential Diagnosis *(p402)*
@@ -34284,7 +34291,7 @@ The source describes the variants of mucous membrane pemphigoid as bullous pemph
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the IgA-mediated subepithelial blistering diseases with their oral manifestations and management.
 * **Short Notes (5 Marks each):** (a) Dermatitis herpetiformis; (b) Linear IgA disease; (c) Oral manifestations of celiac disease-related skin disease.
 * **Brief Answers (2 Marks each):** (1) Duhring-Brocq disease; (2) Drug of choice in dermatitis herpetiformis; (3) Direct immunofluorescence in linear IgA disease; (4) Halogen sensitivity; (5) Autoantigen in dermatitis herpetiformis.
@@ -34426,7 +34433,7 @@ The source gives no treatment for linear IgA disease in this chapter.
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify epidermolysis bullosa. Describe its clinical features, oral and dental manifestations and management.
 * **Short Notes (5 Marks each):** (a) Epidermolysis bullosa *(textbook short question 5, p407)*; (b) Dystrophic recessive epidermolysis bullosa; (c) Epidermolysis bullosa acquisita; (d) Angina bullosa hemorrhagica; (e) Dental management of epidermolysis bullosa.
 * **Brief Answers (2 Marks each):** (1) Weber-Cockayne syndrome; (2) Mitten deformity; (3) Herlitz's disease; (4) Traumatic oral hemophlyctenosis; (5) Antigen in the acquired form.
@@ -34623,7 +34630,7 @@ Antiseptic mouthwash to control infection. The blister ruptures spontaneously an
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define pain. Describe the types and nature of pain and their value in the diagnosis of orofacial pain.
 * **Short Notes (5 Marks each):** (a) Types of pain according to quality; (b) Types of pain according to localization; (c) Factors on which diagnosis of orofacial pain depends; (d) Pain and suffering.
 * **Brief Answers (2 Marks each):** (1) IASP definition of pain; (2) Derivation of the word pain; (3) Intractable pain; (4) Lancinating pain; (5) Triggered pain.
@@ -34798,7 +34805,7 @@ Antiseptic mouthwash to control infection. The blister ruptures spontaneously an
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the neurophysiology of pain with a note on sensory receptors and conduction of a pain impulse.
 * **Short Notes (5 Marks each):** (a) Structure of a nerve; (b) Sensory receptors; (c) Resting potential and depolarization; (d) Reflex arc; (e) Neurotransmitters.
 * **Brief Answers (2 Marks each):** (1) Nodes of Ranvier; (2) Sodium pump; (3) Merkel's corpuscles; (4) Convergence and summation; (5) Substantia gelatinosa.
@@ -34976,7 +34983,7 @@ Unipolar, bipolar and multipolar.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the theories of pain. Describe the gate control theory in detail and add a note on measurement of pain.
 * **Short Notes (5 Marks each):** (a) Gate control theory; (b) Pattern theory; (c) McGill pain questionnaire; (d) Visual analogue scale; (e) Multiaxial assessment of pain.
 * **Brief Answers (2 Marks each):** (1) Specificity theory; (2) Doctrine of specific nerve energies; (3) Peripheral pattern theory; (4) T-cell in gate control; (5) Quantitative sensory testing.
@@ -35140,7 +35147,7 @@ Unipolar, bipolar and multipolar.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify orofacial pain. Write in detail about etiology, clinical features, differential diagnosis and management of trigeminal neuralgia. *(Set as the long question of the chapter in TOM p432.)*
 * **Short Notes (5 Marks each):** (a) Classification of orofacial pain; (b) Chronic pain syndrome; (c) Pathophysiology of chronic pain; (d) Non-dental causes of orofacial pain.
 * **Brief Answers (2 Marks each):** (1) Hyperalgesia; (2) Allodynia; (3) Neuroplasticity; (4) Causalgia; (5) Gene linked to pain in man.
@@ -35259,7 +35266,7 @@ Pain that arises outside the peripheral nerve and affects the nerves and their r
 
 #### 6. High-Yield Viva Pearls & Must-Draw
 
-* **Two durations for chronic pain in one paragraph:** 6 months, and nowadays 3 months *(TOM p415)*. Quote both.
+* **Chronic pain lasts more than 3 months** *(TOM p415)*; the older limit was 6 months.
 * **Neuropathic nerves:** V, VII, IX, X *(TOM p414)*.
 * **Migraine and cluster headache** sit under atypical neuralgias in Table 15.3 but under vascular pain in the first classification *(TOM p414)*.
 * **Tension headache** is grouped as musculoskeletal *(TOM p414)*.
@@ -35335,7 +35342,7 @@ Pain that arises outside the peripheral nerve and affects the nerves and their r
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the pains of dental origin. How will you differentiate pulpal from periodontal pain?
 * **Short Notes (5 Marks each):** (a) Superficial pain; (b) Mucogingival pain; (c) Deep pain; (d) Cracked tooth syndrome; (e) Aerodontalgia; (f) Toothache of non-dental origin.
 * **Brief Answers (2 Marks each):** (1) Primary hyperalgesia; (2) Why pulpal pain is worse at night; (3) Referred mucogingival pain; (4) Tests for a cracked tooth; (5) Cause of aerodontalgia.
@@ -35522,7 +35529,7 @@ Continued low-grade infection. The pain becomes milder, less variable, a vague d
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe musculoskeletal pain of the orofacial region with its mechanism, types and clinical features.
 * **Short Notes (5 Marks each):** (a) Muscle splinting pain; (b) Myofascial trigger points and zones of reference; (c) Temporomandibular joint pain; (d) Retrodiscitis.
 * **Brief Answers (2 Marks each):** (1) Mechanism of muscle pain; (2) Capsulitis; (3) Zone of reference of temporalis; (4) Splinting versus spasm; (5) Intermittent arthralgia.
@@ -35668,7 +35675,7 @@ Temporomandibular disorders are covered in full in TOM Chapter 22.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe vascular orofacial pain. Write in detail on etiology, clinical features and management of migraine.
 * **Short Notes (5 Marks each):** (a) Cluster headache; (b) Characteristics of vascular pain; (c) Triggering factors of migraine; (d) Migraine with aura; (e) Drugs used in migraine.
 * **Brief Answers (2 Marks each):** (1) Alarm clock headache; (2) Horton syndrome; (3) Prophylactic drug in migraine; (4) Aura; (5) Oxygen in cluster headache.
@@ -35849,7 +35856,7 @@ Abnormal hypothalamic function, head trauma, abnormal release from mast cells. *
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the headaches that present as orofacial pain. Describe temporal arteritis in detail.
 * **Short Notes (5 Marks each):** (a) Temporal arteritis; (b) Tension headache; (c) Chronic paroxysmal hemicrania; (d) Carotidynia.
 * **Brief Answers (2 Marks each):** (1) Polymyalgia rheumatica; (2) Complications of temporal arteritis; (3) Commonest headache; (4) Drug of choice in paroxysmal hemicrania; (5) Site of carotid tenderness.
@@ -36010,7 +36017,7 @@ Polymyalgia rheumatica with severe headache in the temporal region.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, diagnosis and management of atypical facial pain. How does it differ from trigeminal neuralgia?
 * **Short Notes (5 Marks each):** (a) Atypical facial pain; (b) Psychogenic pain; (c) Conversion hysteria pain; (d) Psychogenic intensification pain.
 * **Brief Answers (2 Marks each):** (1) Hot spot; (2) Delusional pain; (3) Diseases to be ruled out in atypical facial pain; (4) Tricyclic antidepressants in facial pain.
@@ -36142,7 +36149,7 @@ Sinus allergy, cracked tooth syndrome, headache with pain referred to the face, 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify orofacial pain. Write in detail about etiology, clinical features, differential diagnosis and management of trigeminal neuralgia. *(Set as the long question of the chapter in TOM p432.)*
 * **Short Notes (5 Marks each):** (a) Trigger zones; (b) Medical management of trigeminal neuralgia; (c) Surgical management of trigeminal neuralgia; (d) Carbamazepine; (e) Characteristics of neurogenous pain; (f) Painful neuritis.
 * **Brief Answers (2 Marks each):** (1) Tic douloureux; (2) Frozen face; (3) Microvascular decompression; (4) Percutaneous radiofrequency neurolysis; (5) Side effects of carbamazepine.
@@ -36363,7 +36370,7 @@ Abrupt pain with a trigger point, extreme in nature, short in duration, localize
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Glossopharyngeal neuralgia *(set as a short question of the chapter in TOM p432)*; (b) Geniculate neuralgia; (c) Ramsay Hunt syndrome; (d) Occipital neuralgia.
 * **Brief Answers (2 Marks each):** (1) Trigger zone in glossopharyngeal neuralgia; (2) Nerve of Wrisberg; (3) Duration of a glossopharyngeal attack; (4) Cardiac effects of glossopharyngeal neuralgia; (5) Management of occipital neuralgia.
 
@@ -36491,7 +36498,7 @@ The book discusses it in TOM Chapter 28, Viral Infections *(TOM p425)*. For the 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is symptomatic neuralgia? Enumerate its causes and describe Eagle's syndrome in detail.
 * **Short Notes (5 Marks each):** (a) Eagle's syndrome *(set as a short question of the chapter in TOM p432)*; (b) Trotter's syndrome; (c) Raeder's syndrome; (d) Costen's syndrome; (e) Multiple sclerosis and orofacial pain.
 * **Brief Answers (2 Marks each):** (1) Types of Eagle's syndrome; (2) Length of the styloid process; (3) Jacod's syndrome; (4) Godtfredsen's syndrome; (5) Foix's syndrome.
@@ -36650,7 +36657,7 @@ Elongation and mineralization, more commonly seen in the **panoramic radiograph*
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define burning mouth syndrome. Discuss its etiology, clinical features and management.
 * **Short Notes (5 Marks each):** (a) Burning mouth syndrome; (b) Local causes of burning mouth; (c) Systemic causes of burning mouth.
 * **Brief Answers (2 Marks each):** (1) Scalded mouth syndrome; (2) Commonest site; (3) Relieving factors; (4) Drugs used.
@@ -36791,7 +36798,7 @@ Elongation and mineralization, more commonly seen in the **panoramic radiograph*
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the therapeutic modalities used in the control of orofacial pain.
 * **Short Notes (5 Marks each):** (a) Analgesics in orofacial pain; (b) Adjuvant drugs; (c) Transcutaneous electrical nerve stimulation; (d) Trigger point therapy; (e) Biofeedback; (f) Occlusal disengagement; (g) Stellate ganglion block.
 * **Brief Answers (2 Marks each):** (1) Mechanism of NSAIDs; (2) Spray and stretch; (3) Effleurage and petrissage; (4) Acupoint; (5) Neurolytic agent.
@@ -36990,7 +36997,7 @@ Elongation and mineralization, more commonly seen in the **panoramic radiograph*
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the host defense mechanisms against infection and the microbial factors that decide its outcome.
 * **Short Notes (5 Marks each):** (a) Local defense of the oral cavity; (b) Humoral defense; (c) Virulence; (d) Oral microflora; (e) Compromised host.
 * **Brief Answers (2 Marks each):** (1) Define pathogenicity; (2) Exaltation and attenuation; (3) Exotoxin versus endotoxin; (4) Microbial floral interference; (5) Role of T lymphocytes.
@@ -37149,7 +37156,7 @@ Elongation and mineralization, more commonly seen in the **panoramic radiograph*
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the anatomic considerations in dentoalveolar infection and the routes by which odontogenic infection spreads.
 * **Short Notes (5 Marks each):** (a) Spread of infection from mandibular second and third molars; (b) Spread of infection within bone; (c) Stages of infection in soft tissue; (d) Lymphatic and hematogenous spread.
 * **Brief Answers (2 Marks each):** (1) Muscle that decides spread from the maxillary canine; (2) Path of least resistance; (3) Round cell infiltration; (4) Mentalis muscle and lower incisors; (5) Stage of inoculation.
@@ -37311,7 +37318,7 @@ Muscle and fascia act as anatomic barriers because muscles have a tight dense ca
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the diagnosis and principles of management of odontogenic infection.
 * **Short Notes (5 Marks each):** (a) Cardinal signs of inflammation; (b) Assessment of the airway in facial infection; (c) Empiric antibiotic therapy; (d) Etiology of major facial infection; (e) Incision and drainage.
 * **Brief Answers (2 Marks each):** (1) Most universal sign of infection; (2) Pyrogen; (3) Temperature that causes concern; (4) Laboratory studies in odontogenic infection; (5) Where to avoid an intraoral incision.
@@ -37447,7 +37454,7 @@ Muscle and fascia act as anatomic barriers because muscles have a tight dense ca
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the sequelae of pulpitis and their radiographic appearances.
 * **Short Notes (5 Marks each):** (a) Table of inflammatory changes in the periapical tissues; (b) CT in head and neck infection; (c) Lamina dura in periapical disease; (d) Fate of the periapical granuloma.
 * **Brief Answers (2 Marks each):** (1) Percentage of bone destruction needed for radiographic change; (2) Rests involved in radicular cyst; (3) CT appearance of an abscess; (4) Causes of external root resorption; (5) Periapical scar.
@@ -37581,7 +37588,7 @@ Inflammatory disease of the pulp is a common source; agents reach bone through t
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features, radiographic features and management of acute apical periodontitis and phoenix abscess.
 * **Short Notes (5 Marks each):** (a) Acute apical periodontitis; (b) Phoenix abscess; (c) Chronic apical periodontitis; (d) Trauma as a cause of apical periodontitis.
 * **Brief Answers (2 Marks each):** (1) Why the tooth feels high; (2) Another name for acute exacerbation of a chronic lesion; (3) Vitality in phoenix abscess; (4) Radiographic mark of chronicity; (5) Trephination.
@@ -37726,7 +37733,7 @@ Inflammatory disease of the pulp is a common source; agents reach bone through t
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define abscess. Describe the pathogenesis, clinical features, radiographic features, differential diagnosis and management of periapical abscess.
 * **Short Notes (5 Marks each):** (a) Periapical abscess (TOM p478 chapter question); (b) Chronic alveolar abscess; (c) Parulis; (d) Radiographic features of periapical abscess; (e) Sinus formation.
 * **Brief Answers (2 Marks each):** (1) Role of coagulase; (2) Effect of ice and heat; (3) Turner hypoplasia; (4) Drugs and doses; (5) Antral halo.
@@ -37900,7 +37907,7 @@ DMR: drainage under antibiotic cover; extraction or root canal treatment for den
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiopathogenesis, clinical features, radiographic features, differential diagnosis and management of periapical granuloma.
 * **Short Notes (5 Marks each):** (a) Histopathology of periapical granuloma; (b) Periapical rarefying osteitis; (c) Granuloma versus radicular cyst; (d) Causes of failure of treatment.
 * **Brief Answers (2 Marks each):** (1) Commonest periapical radiolucency; (2) Size limit; (3) Immunoglobulin raised in the lesion; (4) Why the tooth darkens; (5) Russell bodies.
@@ -38025,7 +38032,7 @@ A vital tooth rules out dental granuloma and cyst *(DMR p492)*.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe periapical scar and periapical cyst with their differential diagnosis.
 * **Short Notes (5 Marks each):** (a) Periapical scar; (b) Radiographic features of periapical cyst; (c) Differential diagnosis of a radiolucency at the apex; (d) Formation of a periapical scar.
 * **Brief Answers (2 Marks each):** (1) Commonest site of periapical scar; (2) Size of periapical cyst; (3) Tumors arising from cyst lining; (4) Traumatic bone cyst versus periapical cyst; (5) Treatment of scar.
@@ -38059,7 +38066,7 @@ The full account of the radicular cyst (TOM Ch 10 with DMR Ch 25) is in the topi
 ### Clinical Features *(DMR p493)*
 * Third decade; males more than females; maxillary anterior teeth.
 * Usually asymptomatic, with a non-vital tooth not sensitive to percussion.
-* "Does not cause expansion of the adjacent bone"; the radiographic list adds that there **may be buccal expansion**. Both are kept as printed.
+* "Does not cause expansion of the adjacent bone"; the radiographic list adds that there **may be buccal expansion**. **Answer:** small cysts do not expand bone; large ones do.
 * Swelling, when present, is bony hard; crepitant when bone is thinned; rubbery or fluctuant when bone is destroyed.
 * **Ameloblastoma, epidermoid carcinoma and mucoepidermoid carcinoma** may arise in its lining.
 
@@ -38158,7 +38165,7 @@ The full account of the radicular cyst (TOM Ch 10 with DMR Ch 25) is in the topi
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, radiographic features, complications and management of pericoronitis.
 * **Short Notes (5 Marks each):** (a) Pericoronal abscess (TOM p478 chapter question); (b) Radiographic features of pericoronitis; (c) Pericoronal infection of infancy; (d) Folliculitis; (e) Operculectomy.
 * **Brief Answers (2 Marks each):** (1) Commonest tooth; (2) Radiation of pain; (3) Semilunar bone loss; (4) Drugs with dose; (5) Turner's hypoplasia.
@@ -38294,7 +38301,7 @@ The full account of the radicular cyst (TOM Ch 10 with DMR Ch 25) is in the topi
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define cellulitis. Describe its bacteriology, clinical features and management.
 * **Short Notes (5 Marks each):** (a) Cellulitis (TOM p478 chapter question); (b) Technique of incision and drainage in cellulitis; (c) Superficial abscess; (d) Antibiotics in cellulitis; (e) CT in cellulitis.
 * **Brief Answers (2 Marks each):** (1) Another name for cellulitis; (2) Enzymes that spread infection; (3) Pathognomonic sign of superficial pus; (4) Ring block; (5) Why a superficial abscess is yellow.
@@ -38430,7 +38437,7 @@ It occurs when an abscess cannot drain through the skin and infection progresses
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define Ludwig's angina. Describe its etiology, clinical features, complications and management.
 * **Short Notes (5 Marks each):** (a) Ludwig's angina (TOM p478 chapter question); (b) Airway management in Ludwig's angina; (c) Fatal complications of Ludwig's angina; (d) Imaging of Ludwig's angina.
 * **Brief Answers (2 Marks each):** (1) Meaning of angina; (2) Woody tongue; (3) Bull neck; (4) Spaces involved; (5) Classic incision.
@@ -38581,7 +38588,7 @@ DMR agrees: incision and drainage under high parenteral antibiotic cover, with e
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features and management of impetigo and erysipelas.
 * **Short Notes (5 Marks each):** (a) Impetigo (TOM p478 chapter question); (b) Erysipelas; (c) Oral manifestations of erysipelas; (d) Predisposing factors of impetigo.
 * **Brief Answers (2 Marks each):** (1) Stuck on appearance; (2) Saint Anthony's fire; (3) Causative organisms; (4) Mupirocin; (5) Age groups.
@@ -38700,7 +38707,7 @@ DMR agrees: incision and drainage under high parenteral antibiotic cover, with e
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, diagnosis and management of pyostomatitis vegetans.
 * **Short Notes (5 Marks each):** (a) Pyostomatitis vegetans; (b) Cobblestone appearance in the mouth; (c) Oral signs of inflammatory bowel disease; (d) Management of pyostomatitis vegetans.
 * **Brief Answers (2 Marks each):** (1) Site that is spared; (2) Snail track ulcers; (3) Origin of the name; (4) Drug for relapse; (5) Biopsy finding.
@@ -38812,7 +38819,7 @@ DMR agrees: incision and drainage under high parenteral antibiotic cover, with e
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe chronic hyperplastic pulpitis and pulp necrosis with their diagnosis and management.
 * **Short Notes (5 Marks each):** (a) Pulp polyp (TOM p478 chapter question); (b) Types of pulp necrosis; (c) Pulp polyp versus gingival polyp; (d) Diagnosis of pulp necrosis.
 * **Brief Answers (2 Marks each):** (1) Pulpitis aperta; (2) Teeth commonly affected by pulp polyp; (3) Caseation; (4) First sign of a dead pulp; (5) Why a partly necrotic tooth responds to heat.
@@ -38937,7 +38944,7 @@ DMR agrees: incision and drainage under high parenteral antibiotic cover, with e
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify pulp calcifications and describe their etiology, clinical significance and radiographic features.
 * **Short Notes (5 Marks each):** (a) Pulp calcification (TOM p478 chapter question); (b) True and false denticles; (c) Diffuse calcification; (d) Sundell's schematic presentation.
 * **Brief Answers (2 Marks each):** (1) Interstitial denticle; (2) Calcific degeneration; (3) Nidus; (4) Radiographic appearance of pulp stone; (5) Organism grown from pulp stones.
@@ -39063,7 +39070,7 @@ Various calcifications are found in the pulp chamber or root canals, in either s
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define osteomyelitis. Write in detail about etiology, pathogenesis, microbiology, classification and clinical staging of osteomyelitis. (Part of TOM p478 chapter question 1)
 * **Short Notes (5 Marks each):** (a) Predisposing factors of osteomyelitis; (b) Sequestrum, involucrum and cloacae; (c) Classification of osteomyelitis; (d) Why osteomyelitis is commoner in the mandible; (e) Clinical staging.
 * **Brief Answers (2 Marks each):** (1) Critical factor in pathogenesis; (2) Common organisms; (3) Signs of anaerobic infection; (4) Osteonecrotic stage; (5) Paresthesia of the lip.
@@ -39235,7 +39242,7 @@ Thrombi, formed by lysosomal destruction, feed the organisms, isolate them from 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, radiographic features and differential diagnosis of acute and chronic osteomyelitis of the jaws. (Part of TOM p478 chapter question 1)
 * **Short Notes (5 Marks each):** (a) Radiographic features of chronic osteomyelitis; (b) Sequestrum on the radiograph; (c) Osteomyelitis versus carcinoma; (d) Subperiosteal osteomyelitis; (e) Bone scan in osteomyelitis.
 * **Brief Answers (2 Marks each):** (1) Days before radiographic change; (2) Moth eaten appearance; (3) Why a sequestrum looks dense; (4) Periosteal reaction; (5) Septic arthritis.
@@ -39414,7 +39421,7 @@ Acute suppurative osteomyelitis is a sequel of periapical infection that spreads
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the management of osteomyelitis of the jaws, including hyperbaric oxygen therapy. (Part of TOM p478 chapter question 1)
 * **Short Notes (5 Marks each):** (a) Sequestrectomy and saucerization; (b) Decortication; (c) Hyperbaric oxygen therapy; (d) Antibiotics in osteomyelitis; (e) Closed wound irrigation and suction.
 * **Brief Answers (2 Marks each):** (1) Oxygen tension of osteomyelitic bone; (2) Contraindications of hyperbaric oxygen; (3) Regimen I; (4) Drugs in penicillin allergy; (5) When sequestra appear.
@@ -39581,7 +39588,7 @@ Both books print staphylococci as gram -ve cocci and Bacteroides as gram +ve rod
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the sclerosing forms of osteomyelitis with radiographic features and differential diagnosis.
 * **Short Notes (5 Marks each):** (a) Condensing osteitis; (b) Diffuse sclerosing osteomyelitis; (c) Osteosclerosis; (d) Differential diagnosis of a periapical radiopacity; (e) Socket sclerosis.
 * **Brief Answers (2 Marks each):** (1) Bone scar; (2) Appositional bone deposition; (3) Mosaic pattern; (4) SLOB technique; (5) Size of osteosclerosis.
@@ -39604,7 +39611,7 @@ Both books print staphylococci as gram -ve cocci and Bacteroides as gram +ve rod
 ### Radiographic Features
 * **Appearance:** localized radiopacity around the affected tooth, may extend below the apex *(TOM p459)*. Well circumscribed apical mass often mimicking benign cementoblastoma, but the **root outline is always visible** *(DMR p503)*.
 * **Margins:** well-defined to very diffuse; at a diffuse margin thickened trabeculae run into normal ones *(TOM p459-460; DMR p494)*.
-* Lies **outside the lamina dura and periodontal space**, except when so dense that root details are obscured *(DMR p494)*. (This differs from p503, where the outline is always visible; both kept.)
+* Lies **outside the lamina dura and periodontal space**, except when so dense that root details are obscured *(DMR p494)*. (This differs from p503, where the outline is always visible. **Answer: the root outline is usually visible.**)
 * Trabeculae enlarge and the marrow space shrinks or disappears *(DMR p494)*.
 * May extend between two teeth to the crest without periodontal disease; the inferior dental canal may be narrowed *(TOM p460)*.
 * **Bone scar:** residual condensing osteitis after resolution of infection *(TOM p460)*.
@@ -39739,7 +39746,7 @@ Both books print staphylococci as gram -ve cocci and Bacteroides as gram +ve rod
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features, radiographic features, differential diagnosis and management of Garre's osteomyelitis.
 * **Short Notes (5 Marks each):** (a) Garre's osteomyelitis; (b) Infantile osteomyelitis; (c) Onion skin appearance; (d) Garre's osteomyelitis versus Ewing's sarcoma; (e) Conditions needed for proliferative periostitis.
 * **Brief Answers (2 Marks each):** (1) Who described it and when; (2) Site in the jaw; (3) Caffey's disease; (4) Routes of infantile osteomyelitis; (5) Why the term is controversial.
@@ -39887,7 +39894,7 @@ Both books print staphylococci as gram -ve cocci and Bacteroides as gram +ve rod
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the specific chronic infections of the jaws and radiation osteomyelitis.
 * **Short Notes (5 Marks each):** (a) SAPHO syndrome (TOM p478 chapter question); (b) Osteoradionecrosis; (c) Actinomycotic osteomyelitis; (d) Chronic tendoperiostitis; (e) Tuberculous osteomyelitis.
 * **Brief Answers (2 Marks each):** (1) Lumpy jaw; (2) Sulphur granules; (3) Triad of osteoradionecrosis; (4) Expand SAPHO; (5) Organisms in radiation osteomyelitis.
@@ -40040,7 +40047,7 @@ Tuberculosis, syphilis, brucellosis, actinomycosis, blastomycosis and coccidioid
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify fascial spaces according to location and describe the infections of the maxillary spaces. (Classification from TOM p478 chapter question 2)
 * **Short Notes (5 Marks each):** (a) Buccal space infection (TOM p478 chapter question); (b) Canine space; (c) Parotid space infection; (d) Infratemporal space; (e) Classification of fascial spaces.
 * **Brief Answers (2 Marks each):** (1) Contents of buccal space; (2) Everted ear lobule; (3) Contents of infratemporal space; (4) Primary and secondary spaces; (5) Nasolabial fold.
@@ -40213,7 +40220,7 @@ The pterygomandibular space is printed in both the primary mandibular and the se
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the anatomy, source and clinical features of infections of the submental, submandibular and sublingual spaces.
 * **Short Notes (5 Marks each):** (a) Submandibular space infection; (b) Sublingual space; (c) Submental space; (d) Space of the body of mandible.
 * **Brief Answers (2 Marks each):** (1) Floor of the sublingual space; (2) Contents of submandibular space; (3) Nodes of the submental space; (4) Teeth that infect the submandibular space; (5) Perforation below the mylohyoid line.
@@ -40363,7 +40370,7 @@ All four are primary spaces, directly related to the mandibular teeth *(TOM p463
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the anatomy, clinical features and complications of infections of the masticatory and pharyngeal spaces.
 * **Short Notes (5 Marks each):** (a) Pterygomandibular space infection; (b) Lateral pharyngeal space; (c) Retropharyngeal space (danger space); (d) Submasseteric space; (e) Temporal space.
 * **Brief Answers (2 Marks each):** (1) Dumb-bell swelling; (2) Shape of the lateral pharyngeal space; (3) Danger space; (4) Contents of pterygomandibular space; (5) Cause of trismus in submasseteric infection.
@@ -40534,7 +40541,7 @@ The location text says the medial wall is continuous with the carotid sheath, wh
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the management of fascial space infection with the technique of incision and drainage.
 * **Short Notes (5 Marks each):** (a) Incision and drainage; (b) Principles of placing the incision; (c) Blunt dissection with sinus forceps; (d) Antibiotics in space infection.
 * **Brief Answers (2 Marks each):** (1) Two reasons for surgical evacuation; (2) Dependent drainage; (3) Ring block; (4) Why the beaks are not closed; (5) How deep to dissect.
@@ -40637,7 +40644,7 @@ The location text says the medial wall is continuous with the carotid sheath, wh
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the intracranial complications of odontogenic infection with their management.
 * **Short Notes (5 Marks each):** (a) Cavernous sinus thrombosis (TOM p478 chapter question); (b) Bacterial meningitis; (c) Brain abscess; (d) Odontogenic infection of the orbit; (e) Anatomy of the cavernous sinus.
 * **Brief Answers (2 Marks each):** (1) Kernig's sign; (2) Brudzinski's signs; (3) Nerves in the lateral wall of the cavernous sinus; (4) CSF in cavernous sinus thrombosis; (5) Papilledema.
@@ -40803,7 +40810,7 @@ Bacterial meningitis, brain abscess, cavernous sinus thrombosis, odontogenic inf
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the systemic and spreading complications of odontogenic infection: mediastinitis, septicemia and necrotizing fasciitis.
 * **Short Notes (5 Marks each):** (a) Septicemia (TOM p478 chapter question); (b) Necrotizing fasciitis (TOM p478 chapter question); (c) Descending necrotizing mediastinitis; (d) Septic shock; (e) Hyperdynamic versus gram-negative shock.
 * **Brief Answers (2 Marks each):** (1) Bacteremia; (2) Diagnostic criteria of DNM; (3) Warm shock; (4) Who described necrotizing fasciitis; (5) Commonest cause of death in deep space infection.
@@ -40960,7 +40967,7 @@ Bacterial meningitis, brain abscess, cavernous sinus thrombosis, odontogenic inf
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss oral foci of infection and their significance in systemic disease. (From TOM p478 chapter question 2)
 * **Short Notes (5 Marks each):** (a) Mechanism of focal infection; (b) Oral foci of infection; (c) Subacute bacterial endocarditis and dental treatment; (d) Points for and against the septic foci theory; (e) Ocular disease and oral foci.
 * **Brief Answers (2 Marks each):** (1) Define focus of infection; (2) Define focal infection; (3) Pumping action; (4) Organism in endocarditis; (5) Scarlet fever as an example.
@@ -41100,7 +41107,7 @@ Bacterial meningitis, brain abscess, cavernous sinus thrombosis, odontogenic inf
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the pits, fistulae and draining sinuses seen in and around the oral cavity.
 * **Short Notes (5 Marks each):** (a) Oronasal fistula; (b) Fovea palatini; (c) Second branchial arch sinus; (d) Salivary gland fistula; (e) Patent nasopalatine duct.
 * **Brief Answers (2 Marks each):** (1) Post-surgical pit; (2) Post-infection pit; (3) Pustule; (4) Draining cyst; (5) Familial sinus of the neck.
@@ -41209,7 +41216,7 @@ The openings may be normal (fovea palatini), developmental (patent nasopalatine 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Long Essay is the Textbook's Own Question; Others Predicted - No Past University Papers in Workspace)
+### Likely Questions (Long Essay is the Textbook's Own Question; Others Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give the classification of oral pigmentation. Write in detail about the types, clinical features, oral manifestations, radiological features, differential diagnosis and management of melanoma *(TOM p503)*.
 * **Short Notes (5 Marks each):** (a) Melanin and its types; (b) Endogenous pigmentation; (c) Classification of pigmentation by color; (d) Macule, papule, plaque and wheal.
 * **Brief Answers (2 Marks each):** (1) Constitutive skin color; (2) Facultative skin color; (3) Poliosis and canities; (4) Petechiae and ecchymoses; (5) Leukoderma.
@@ -41325,7 +41332,7 @@ The openings may be normal (fovea palatini), developmental (patent nasopalatine 
 | **Hematoma** | Localized collection of blood, usually clotted, in a tissue or organ |
 | **Purpura** | Classified by size as petechiae or ecchymoses; does not blanch when pressed |
 | **Petechiae** | Purpuric lesions 1 to 2 mm in diameter |
-| **Ecchymoses** | Greater than 3 mm (the chapter later says larger than 2 cm, p494; both kept) |
+| **Ecchymoses** | Greater than 3 mm (petechiae are smaller than 3 mm; the chapter later says larger than 2 cm, p494) |
 | **Burrow** | Linear or curvilinear papule caused by a burrowing scabies mite |
 | **Comedo** | Plug of keratin and sebum wedged in a dilated pilosebaceous orifice |
 | **Telangiectasia** | Visible dilatation of small cutaneous blood vessels |
@@ -41506,7 +41513,7 @@ The full account of hemangioma, with its radiographic features, is in the topic 
 * **Cause:** genetically transmitted, **autosomal dominant**.
 * **Site:** there may be hundreds of papules on the vermilion border and mucosal surface of the lips, tongue and buccal mucosa.
 * **Shape and size:** multiple, round or oval papules **less than 0.5 cm** in diameter.
-* **Color:** the book first calls them purple papules, then says they are **red or brown rather than purple**; both are kept.
+* **Color:** the book first calls them purple papules, then says they are **red or brown rather than purple**. **Answer: red to brown.**
 * **Management:** cauterized by **electrocautery**.
 
 **Must-draw:** Diascopy: glass slide pressed on a hemangioma (blanches) and on a thrombosed varix (does not blanch). View the vector diagram in the **Diagrams & Spotters** tab.
@@ -41580,7 +41587,7 @@ The full account of hemangioma, with its radiographic features, is in the topic 
 
 #### 1. Likely Exam Questions, Synonyms & Nature
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, types, oral manifestations, differential diagnosis and management of Kaposi's sarcoma.
 * **Short Notes (5 Marks each):** (a) Kaposi's sarcoma; (b) Endemic Kaposi's sarcoma; (c) AIDS related Kaposi's sarcoma; (d) Intralesional chemotherapy.
 * **Brief Answers (2 Marks each):** (1) Synonyms; (2) Four types; (3) Oral sites; (4) Dose of vinblastine; (5) Treatment by CD4 count.
@@ -41732,7 +41739,7 @@ The unit of the count is printed as cells/ml in the book (normally given per mic
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define nevus. Describe the types, clinical features, differential diagnosis and management of intraoral nevi.
 * **Short Notes (5 Marks each):** (a) Blue nevus; (b) Pigmented nevus; (c) Tyndall effect; (d) Cellular blue nevus.
 * **Brief Answers (2 Marks each):** (1) Types of oral nevi; (2) Origin of nevus cells; (3) Why all nevi are excised; (4) Malignant blue nevus; (5) Diascopy of a nevus.
@@ -41879,7 +41886,7 @@ The unit of the count is printed as cells/ml in the book (normally given per mic
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify brown melanotic lesions of the oral cavity. Describe melanotic macule, melanoacanthoma and melanoplakia.
 * **Short Notes (5 Marks each):** (a) Oral melanotic macule; (b) Melanoacanthoma; (c) Melanoplakia; (d) Differential diagnosis of a brown macule of the lip.
 * **Brief Answers (2 Marks each):** (1) Ephelis; (2) Who coined melanoacanthoma; (3) Racial pigmentation; (4) When to biopsy melanoplakia; (5) Site of melanotic macule.
@@ -42040,7 +42047,7 @@ Biopsy when the patch **appears recently** rather than from birth or childhood, 
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the effects of tobacco on oral pigmentation. Describe the etiology, clinical features and management of smoker's melanosis.
 * **Short Notes (5 Marks each):** (a) Smoker's melanosis; (b) Role of nicotine in melanin production; (c) Differential diagnosis of gingival melanosis.
 * **Brief Answers (2 Marks each):** (1) Prevalence; (2) Usual site; (3) Effect of cigarette number; (4) Role of estrogen; (5) Is it precancerous.
@@ -42308,7 +42315,7 @@ A further account is given in the topic on malignant melanoma under Cysts and Tu
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss diffuse melanin pigmentation of the oral cavity. Describe drug-induced and physiologic pigmentation.
 * **Short Notes (5 Marks each):** (a) Drug-induced pigmentation; (b) Physiologic pigmentation of gingiva; (c) Postinflammatory pigmentation; (d) HIV oral melanosis.
 * **Brief Answers (2 Marks each):** (1) Minocycline pigmentation; (2) Amodiaquine; (3) Dummett's view; (4) Cryotherapy for black gums; (5) Tongue in physiologic pigmentation.
@@ -42435,7 +42442,7 @@ Alone or in combination: **direct deposition** on oral surfaces; **local accumul
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, pathogenesis, clinical features, oral manifestations, diagnosis and management of Addison's disease.
 * **Short Notes (5 Marks each):** (a) Oral manifestations of Addison's disease; (b) Pathogenesis of pigmentation in Addison's disease; (c) Differential diagnosis of diffuse melanosis.
 * **Brief Answers (2 Marks each):** (1) Causes; (2) Role of ACTH; (3) Oral site and color; (4) 17-ketosteroids; (5) Maintenance dose of cortisone.
@@ -42822,7 +42829,7 @@ Increased secretion of **ACTH and MSH** raises the melanization rate.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define hematoma. Describe the etiology, clinical features, differential diagnosis and treatment of oral hematoma.
 * **Short Notes (5 Marks each):** (a) Petechiae and ecchymoses; (b) Lingual hematoma; (c) Color changes of a bruise; (d) Management of a contusion.
 * **Brief Answers (2 Marks each):** (1) Why a hematoma does not blanch; (2) Palatal petechiae in infectious mononucleosis; (3) Self-limiting nature; (4) Cold packs; (5) Hematoma without trauma.
@@ -43077,7 +43084,7 @@ Heavy iron deposits **destroy the adrenal cortex**, ACTH rises, and **melanin** 
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify exogenous pigmentation of the oral cavity. Describe amalgam tattoo.
 * **Short Notes (5 Marks each):** (a) Amalgam tattoo; (b) Graphite tattoo; (c) Accidental pigmentation; (d) Iatrogenic pigmentation.
 * **Brief Answers (2 Marks each):** (1) Localized argyrosis; (2) Metals in the amalgam tattoo; (3) Commonest site; (4) How to separate it from hemangioma; (5) When to biopsy.
@@ -43329,7 +43336,7 @@ Stop bismuth; establish and maintain oral hygiene; topical **lignocaine hydrochl
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features, oral manifestations, radiographic features and management of mercurialism.
 * **Short Notes (5 Marks each):** (a) Acrodynia; (b) Oral manifestations of mercury poisoning; (c) Raw beef appearance; (d) Causes of premature loss of teeth in infants.
 * **Brief Answers (2 Marks each):** (1) Synonyms; (2) Sources of mercury; (3) Age; (4) Chelating agents; (5) Atropine in mercurialism.
@@ -43717,7 +43724,7 @@ Also called **pink disease, Swift's disease, dermatopolyneuritis and acrodynia**
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define dental caries. Discuss its etiology and pathogenesis.
 * **Short Notes (5 Marks each):** (a) Demineralization and remineralization; (b) Critical pH; (c) Role of Streptococcus mutans; (d) White spot lesion.
 * **Brief Answers (2 Marks each):** (1) Black's definition; (2) Critical pH; (3) Dietary factors; (4) Meaning of the word caries; (5) Acids formed in plaque.
@@ -44141,7 +44148,7 @@ Orthodontic separators for a few days around the contact improve visibility and 
 * White light from a cold source passes through a fiber to a probe on the buccal or lingual side; the tooth is viewed from the **occlusal**. Demineralized areas are **darker**.
 * Superior to clinical examination; some report detection of **70 to 90 percent** of dentinal lesions.
 * No advantage over radiographs for interproximal caries; depth and cavitation are difficult to estimate in close contacts.
-* DMR adds that it helps to quantify mineral loss on proximal surfaces but **cannot detect small lesions** *(DMR p422)*. TOM calls it qualitative; both are kept.
+* DMR adds that it helps to quantify mineral loss on proximal surfaces but **cannot detect small lesions** *(DMR p422)*. **Answer:** a **qualitative** aid.
 
 ### Digital Imaging FOTI (DIFOTI) *(TOM p509)*
 * FOTI plus a digital **CCD camera**; the image goes to a computer for analysis.
@@ -44223,7 +44230,7 @@ Orthodontic separators for a few days around the contact improve visibility and 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss recent advances in the detection of dental caries.
 * **Short Notes (5 Marks each):** (a) Electrical conductance measurement; (b) Caries detector dyes; (c) Ultrasonic imaging; (d) Dermatoglyphics; (e) Bluetooth technology for pH detection.
 * **Brief Answers (2 Marks each):** (1) Colors of the caries meter; (2) Basic fuchsin; (3) Videoscope; (4) QLF; (5) DNA chip technology.
@@ -44502,7 +44509,7 @@ Also called **edge enhancement radiography**: areas of different density are dif
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features and radiographic stages of interproximal caries.
 * **Short Notes (5 Marks each):** (a) Incipient proximal caries; (b) Advanced proximal caries; (c) White spot lesion; (d) Spread of caries at the dentinoenamel junction.
 * **Brief Answers (2 Marks each):** (1) Site; (2) Percentages of the three appearances; (3) Size of the susceptible zone; (4) Severe caries; (5) Use of a magnifying glass.
@@ -44607,7 +44614,7 @@ The pulp exposure itself **cannot be determined from the film**: superimposition
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical and radiographic features of pit and fissure caries.
 * **Short Notes (5 Marks each):** (a) Occlusal caries; (b) Mach band effect; (c) Cervical caries; (d) Errors in the interpretation of occlusal caries.
 * **Brief Answers (2 Marks each):** (1) Shape of cervical caries; (2) First radiographic sign of occlusal caries; (3) Band of increased opacity; (4) Buccal pit caries; (5) Why the opening is tiny.
@@ -44729,7 +44736,7 @@ A line at the junction of enamel and dentin in **unaffected** teeth: an **optica
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe root caries and recurrent caries with their radiographic features.
 * **Short Notes (5 Marks each):** (a) Root caries; (b) Recurrent caries; (c) Radiopaque zone beneath amalgam; (d) Difficulties in the diagnosis of recurrent caries.
 * **Brief Answers (2 Marks each):** (1) Surfaces in root caries; (2) Saucer-like crater; (3) Incidence of recurrent caries; (4) Tin and zinc ions; (5) Definition of amalgam.
@@ -44845,7 +44852,7 @@ A line at the junction of enamel and dentin in **unaffected** teeth: an **optica
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define rampant caries. Describe its etiology and features, and compare it with nursing bottle caries and radiation caries.
 * **Short Notes (5 Marks each):** (a) Nursing bottle caries; (b) Radiation caries; (c) Rampant caries; (d) Prevention of nursing caries.
 * **Brief Answers (2 Marks each):** (1) Teeth involved in nursing caries; (2) Types of radiation caries; (3) Ten lesions a year; (4) Role of tranquilizers; (5) Age to stop the bottle.
@@ -45082,7 +45089,7 @@ A line at the junction of enamel and dentin in **unaffected** teeth: an **optica
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the radiographic differential diagnosis of dental caries. Add a note on cervical burnout.
 * **Short Notes (5 Marks each):** (a) Cervical burnout; (b) Internal versus external resorption; (c) Differences between cervical burnout and cervical caries; (d) Conditions that mimic caries.
 * **Brief Answers (2 Marks each):** (1) Cause of burnout; (2) Pink tooth; (3) Non-opaque filling; (4) Hypoplasia on the film; (5) Effect of exposure on burnout.
@@ -45209,7 +45216,7 @@ At the edges of the teeth in the cervical region there is less tissue, so less a
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the control of dental caries by nutritional, mechanical and chemical measures.
 * **Short Notes (5 Marks each):** (a) Fluoride in caries control; (b) Pit and fissure sealants; (c) Chlorhexidine; (d) Mechanical measures of caries control.
 * **Brief Answers (2 Marks each):** (1) First therapeutic dentifrice; (2) Urea and ammonia; (3) Sarcosinate; (4) Vitamin K; (5) Fibrous food.
@@ -45339,7 +45346,7 @@ Antiplaque agents. Chlorhexidine is adsorbed on the tooth and salivary mucins an
 
 #### 1. Likely Exam Questions & Terms
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the development and surface anatomy of the tongue. Add a note on the lingual papillae.
 * **Short Notes (5 Marks each):** (a) Development of the tongue; (b) Lingual papillae; (c) Sulcus terminalis and foramen cecum; (d) Ventral surface of the tongue.
 * **Brief Answers (2 Marks each):** (1) Tuberculum impar; (2) Copula; (3) Lingual tonsil; (4) Plica fimbriata; (5) Papillae simplices.
@@ -45472,7 +45479,7 @@ Peripheral gustatory organs of modified epithelial cells. Most numerous on the s
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the muscles, blood supply, nerve supply and lymphatic drainage of the tongue.
 * **Short Notes (5 Marks each):** (a) Extrinsic muscles; (b) Intrinsic muscles; (c) Nerve supply; (d) Lymphatic drainage and its importance in carcinoma.
 * **Brief Answers (2 Marks each):** (1) Action of genioglossus; (2) Nerve of palatoglossus; (3) Deep lingual vein; (4) Taste from the anterior two-thirds; (5) Drainage of the tip.
@@ -45600,7 +45607,7 @@ They form the greater part of the organ.
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the functions of the tongue and describe the special methods of examining it.
 * **Short Notes (5 Marks each):** (a) Functions of the tongue; (b) Role in deglutition; (c) Taste testing; (d) Imaging of the tongue.
 * **Brief Answers (2 Marks each):** (1) Taste map; (2) Cineradiography; (3) Real time ultrasound; (4) Isotopic scanning; (5) Salivary lipase.
@@ -45851,7 +45858,7 @@ They form the greater part of the organ.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify macroglossia. Describe its etiology, clinical features and management.
 * **Short Notes (5 Marks each):** (a) Macroglossia; (b) Aglossia and microglossia; (c) Causes of macroglossia; (d) Beckwith's hypoglycemic syndrome.
 * **Brief Answers (2 Marks each):** (1) Relative macroglossia; (2) Apparent macroglossia; (3) Crenated border; (4) Indications for glossectomy; (5) Oromandibular limb hypogenesis syndrome.
@@ -46133,7 +46140,7 @@ Physician education, parental education and reassurance.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the pathogenesis, clinical features, investigations and management of lingual thyroid nodule.
 * **Short Notes (5 Marks each):** (a) Lingual thyroid nodule; (b) Thyroglossal duct cyst; (c) Scintigraphy in lingual thyroid; (d) Midline swellings of the tongue and neck.
 * **Brief Answers (2 Marks each):** (1) Ectopic thyroid; (2) Sex ratio of lingual thyroid; (3) Why no contrast in CT; (4) Suppressive thyroxin; (5) Aspirate of thyroglossal cyst.
@@ -46253,7 +46260,7 @@ Physician education, parental education and reassurance.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the developmental disorders of the tongue and describe the minor variations.
 * **Short Notes (5 Marks each):** (a) Lingual varices; (b) Tongue thrusting; (c) Variations in tongue movement; (d) Lingual cyst.
 * **Brief Answers (2 Marks each):** (1) Gorlin sign; (2) Trefoil tongue; (3) Reactive lymphoid aggregate; (4) Curling of the tongue; (5) Varix.
@@ -46360,7 +46367,7 @@ Physician education, parental education and reassurance.
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the local disorders of the tongue. Describe fissured tongue with its types, patterns, features and management.
 * **Short Notes (5 Marks each):** (a) Fissured tongue; (b) Patterns of tongue fissuring; (c) Melkersson-Rosenthal syndrome.
 * **Brief Answers (2 Marks each):** (1) Synonyms; (2) Types; (3) Etiology; (4) Effect of age; (5) Treatment.
@@ -46832,7 +46839,7 @@ Concentrations and durations are not given in the source.
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the local tongue disorders and describe any three of them.
 * **Short Notes (5 Marks each):** (a) Crenated tongue; (b) Foliate papillitis; (c) Smoker's tongue.
 * **Brief Answers (2 Marks each):** (1) Golf ball appearance; (2) Structure of the foliate papilla; (3) Causes of crenation; (4) Management of foliate papillitis.
@@ -47168,7 +47175,7 @@ Peripheral vascular disease is listed in Table 19.3 but not described in the tex
 
 #### 1. Likely Exam Questions & Terms
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the etiology, clinical features and management of glossodynia.
 * **Short Notes (5 Marks each):** (a) Glossodynia; (b) Causes of burning tongue; (c) Topical treatment of painful tongue.
 * **Brief Answers (2 Marks each):** (1) Glossopyrosis; (2) Stomatodynia; (3) Electrogalvanic discharge; (4) Idiopathic glossodynia; (5) Lingual paresthesia.
@@ -47288,7 +47295,7 @@ Burning mouth syndrome is covered with orofacial pain (TOM Chapter 15).
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify the neurological disorders of the tongue and describe dyskinesia.
 * **Short Notes (5 Marks each):** (a) Buccolingual masticatory syndrome; (b) Tongue in amyotrophic lateral sclerosis; (c) Tongue in chorea.
 * **Brief Answers (2 Marks each):** (1) Dyskinesia; (2) Fly-catcher's tongue; (3) Rabbit syndrome; (4) Vermicular movements; (5) Tourette's syndrome.
@@ -47396,7 +47403,7 @@ No treatment is given in the source.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the causes, clinical features and associated syndromes of paralysis of the tongue.
 * **Short Notes (5 Marks each):** (a) Glossoplegia; (b) Oropharyngeal dysphagia; (c) Dysgeusia; (d) Syndromes with tongue paralysis.
 * **Brief Answers (2 Marks each):** (1) Deviation of the tongue; (2) Phantom taste; (3) Hypogeusia; (4) Drugs that alter taste; (5) Jackson-MacKenzie syndrome.
@@ -47446,7 +47453,7 @@ Unilateral injury of the nucleus in the medulla or the peripheral hypoglossal ne
 
 **Management:** taste returns to normal when the cause is removed.
 
-**In-book conflicts:** the text says no stimulus is required, then lists certain foods and liquids as stimulus; hypogeusia is "diminished" in the text but "absence" in the points to remember. Use "diminished".
+**Answers:** the pain may come without a stimulus, and food can set it off; hypogeusia is **diminished** taste. The text says no stimulus is required, then lists certain foods and liquids as stimulus; hypogeusia is "diminished" in the text but "absence" in the points to remember.
 
 
 #### 5. Viva Pearls & Must-Draw
@@ -47520,7 +47527,7 @@ Unilateral injury of the nucleus in the medulla or the peripheral hypoglossal ne
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features and staging of leukoplakia of the tongue.
 * **Short Notes (5 Marks each):** (a) Chronic superficial glossitis; (b) Staging of leukoplakia of the tongue; (c) Six S.
 * **Brief Answers (2 Marks each):** (1) Six S; (2) Stage I; (3) Stage III; (4) Signs of malignant change; (5) Site.
@@ -47615,7 +47622,7 @@ The book sends the reader to **Chapter 9 (oral premalignant lesions)** and **Cha
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features, spread and management of carcinoma of the tongue.
 * **Short Notes (5 Marks each):** (a) Clinical varieties of carcinoma of the tongue; (b) Spread of carcinoma of the tongue; (c) Pigmentation of the tongue; (d) Treatment by size and site.
 * **Brief Answers (2 Marks each):** (1) Commonest site; (2) Cause of fetor oris; (3) Causes of death; (4) Doxorubicin and the tongue; (5) Lymph nodes of the posterior third.
@@ -47870,7 +47877,7 @@ Other malignant tumors of the tongue are rare; see TOM Chapter 13.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the developmental disorders of the lip other than clefts.
 * **Short Notes (5 Marks each):** (a) Congenital lip pits; (b) Commissural pits; (c) Double lip; (d) Van der Woude's syndrome; (e) Ascher's syndrome.
 * **Brief Answers (2 Marks each):** (1) Popliteal pterygium syndrome; (2) Cupid bow appearance; (3) Blepharochalasis; (4) Size of lip pits; (5) Syngnathia.
@@ -48331,7 +48338,7 @@ Congenital heart disease, polydactyly, syndactyly, hydrocephalus, microcephalus,
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify cheilitis. Describe glandular cheilitis in detail.
 * **Short Notes (5 Marks each):** (a) Cheilitis glandularis; (b) Volkmann's cheilitis; (c) Baelz's disease; (d) Vermilionectomy.
 * **Brief Answers (2 Marks each):** (1) Types of glandular cheilitis; (2) Malignant potential; (3) Myxadenitis labialis; (4) Etiology; (5) Sign on pressure.
@@ -48653,7 +48660,7 @@ Chronic sun exposure; familial occurrence (heredity); inflammation of enlarged h
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe contact cheilitis with its causes, features, diagnosis and management.
 * **Short Notes (5 Marks each):** (a) Contact cheilitis; (b) Lipstick cheilitis; (c) Eczematous cheilitis; (d) Drug-induced cheilitis.
 * **Brief Answers (2 Marks each):** (1) Eosin; (2) Propolis; (3) Patch test; (4) Retinoids and the lip; (5) Topical steroid used.
@@ -48892,7 +48899,7 @@ Regular sunscreen lip salve. A waterproof liquid or gel with **para-aminobenzoic
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify cheilitis and describe exfoliative cheilitis.
 * **Short Notes (5 Marks each):** (a) Exfoliative cheilitis; (b) Plasma cell cheilitis; (c) Factitious lesions of the lip.
 * **Brief Answers (2 Marks each):** (1) Factitious cheilitis; (2) Role of psychotherapy; (3) Iodoquinol; (4) Sites of plasma cell infiltrate; (5) Diagnosis of plasma cell cheilitis.
@@ -48996,7 +49003,7 @@ Regular sunscreen lip salve. A waterproof liquid or gel with **para-aminobenzoic
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features, spread and management of carcinoma of the lip.
 * **Short Notes (5 Marks each):** (a) Carcinoma of the lip; (b) Papillary and ulcerative forms; (c) Metastasis from lip carcinoma.
 * **Brief Answers (2 Marks each):** (1) Preceding lesion; (2) Usual site; (3) Nodes involved first; (4) Upper versus lower lip; (5) Prognosis.
@@ -49112,7 +49119,7 @@ Difficulty in speech and eating, inability to close the mouth, pain, bleeding, p
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the miscellaneous disorders of the lip.
 * **Short Notes (5 Marks each):** (a) Caliber persistent artery; (b) Actinic elastosis; (c) Chapping of the lips.
 * **Brief Answers (2 Marks each):** (1) Cutis rhomboidalis; (2) Cause of the ulcer in caliber persistent artery; (3) Treatment of chapping; (4) Senile elastosis; (5) Direction of pulsation.
@@ -49223,7 +49230,7 @@ No treatment is given in the source.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the normal periodontium with its clinical and radiographic features.
 * **Short Notes (5 Marks each):** (a) Gingival fibers; (b) Principal fibers of the periodontal ligament; (c) Col; (d) Frenum attachments.
 * **Brief Answers (2 Marks each):** (1) Color of normal gingiva; (2) Width of the ligament; (3) Transseptal fibers; (4) Alveolar bone proper; (5) Lymphatic drainage of the gingiva.
@@ -49602,7 +49609,7 @@ Significant **bone loss** can be present; the soft tissue is also visible.
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify gingivitis. Describe its stages, clinical features and management.
 * **Short Notes (5 Marks each):** (a) Stages of gingivitis; (b) Pathogenesis of plaque-associated gingivitis; (c) Characteristics of plaque-induced gingival disease; (d) Management of gingivitis.
 * **Brief Answers (2 Marks each):** (1) Papillary gingivitis; (2) Diffuse gingivitis; (3) Earliest signs; (4) Established lesion; (5) Role of chlorhexidine.
@@ -49731,7 +49738,7 @@ No direct evidence of soft tissue involvement in gingivitis.
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the systemic factors that modify gingivitis.
 * **Short Notes (5 Marks each):** (a) Plasma cell gingivitis; (b) Scurvy and the gingiva; (c) Leukemia-associated gingivitis; (d) Local contributing factors in gingivitis.
 * **Brief Answers (2 Marks each):** (1) Enamel pearl; (2) Biologic width; (3) Puberty gingivitis; (4) Cyclic neutropenia; (5) Atypical gingivostomatitis.
@@ -49843,7 +49850,7 @@ No direct evidence of soft tissue involvement in gingivitis.
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify gingival enlargement. Describe chronic inflammatory enlargement and its management.
 * **Short Notes (5 Marks each):** (a) Gingival abscess; (b) Mouth breathing and the gingiva; (c) Chronic inflammatory enlargement; (d) Management of gingival enlargement.
 * **Brief Answers (2 Marks each):** (1) Combined enlargement; (2) Life preserver-like bulge; (3) Cause of gingival abscess; (4) Discrete enlargement; (5) When antibiotics are given.
@@ -50070,7 +50077,7 @@ Both inflammatory and fibrous components; localized or generalized.
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe hormonal influences on the gingiva with emphasis on pregnancy-induced enlargement.
 * **Short Notes (5 Marks each):** (a) Pregnancy tumor; (b) Puberty-induced enlargement; (c) Management of pregnancy enlargement; (d) Marginal enlargement in pregnancy.
 * **Brief Answers (2 Marks each):** (1) Time of appearance; (2) Shape of the pregnancy tumor; (3) Safe trimester for scaling; (4) Why facial gingiva enlarges in puberty; (5) Histology of pregnancy tumor.
@@ -50323,7 +50330,7 @@ Agranulocytosis (blood picture, little inflammation); cytostatic or immunosuppre
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss non-plaque-induced gingival diseases.
 * **Short Notes (5 Marks each):** (a) Primary herpetic gingivostomatitis; (b) Linear gingival erythema; (c) Desquamative gingivitis; (d) Gingiva in leukemia.
 * **Brief Answers (2 Marks each):** (1) Latency of herpes simplex; (2) Shingles; (3) Gingival candidiasis; (4) Histoplasmosis; (5) Allergic reaction types.
@@ -50447,7 +50454,7 @@ Agranulocytosis (blood picture, little inflammation); cytostatic or immunosuppre
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify gingival recession and discuss its causes and management.
 * **Short Notes (5 Marks each):** (a) Miller's classification; (b) Traumatic lesions of the gingiva; (c) Factitious injury; (d) Foreign body reaction of the gingiva.
 * **Brief Answers (2 Marks each):** (1) Class II recession; (2) Aspirin burn; (3) Pizza burn; (4) Root coverage in class III; (5) Oral piercing.
@@ -50547,7 +50554,7 @@ Agranulocytosis (blood picture, little inflammation); cytostatic or immunosuppre
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe carcinoma of the gingiva and its differentiation from periodontitis.
 * **Short Notes (5 Marks each):** (a) Clinical features of gingival carcinoma; (b) Radiographic types of bone destruction; (c) Periodontitis versus carcinoma of gingiva; (d) Invasion in gingival carcinoma.
 * **Brief Answers (2 Marks each):** (1) Permeated type; (2) Moth-eaten type; (3) Pressure type; (4) Commonest site; (5) Cure rate.
@@ -50654,7 +50661,7 @@ DMR adds: extensive localized destruction with a very invasive tendency; correla
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define periodontitis. Discuss its etiology and the pathogenesis of the periodontal pocket.
 * **Short Notes (5 Marks each):** (a) Classification of pockets; (b) Pathogenesis of the pocket; (c) Open contacts; (d) Management of pockets.
 * **Brief Answers (2 Marks each):** (1) False pocket; (2) Infrabony pocket; (3) Role of neutrophils; (4) Guttapercha points; (5) Secondary local factors.
@@ -50780,7 +50787,7 @@ Irrigation with chemotherapeutic agents (squeeze bottle, blunt needle); **flap s
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the pathogenesis, features and management of periodontal abscess.
 * **Short Notes (5 Marks each):** (a) Periodontal abscess; (b) Gingival versus periodontal abscess; (c) Drainage of a periodontal abscess; (d) Perio-endo lesion.
 * **Brief Answers (2 Marks each):** (1) Critical pocket depth; (2) Where pus exudes; (3) When to extract; (4) Radiographic change; (5) Histology.
@@ -50875,7 +50882,7 @@ Irrigation with chemotherapeutic agents (squeeze bottle, blunt needle); **flap s
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical and radiographic features and management of chronic periodontitis.
 * **Short Notes (5 Marks each):** (a) Risk factors; (b) Radiographic features; (c) Management of chronic periodontitis; (d) Diabetes and periodontitis.
 * **Brief Answers (2 Marks each):** (1) Extent in sites; (2) Floating teeth; (3) Smoking risk; (4) Percussion sound; (5) Desensitizing agents.
@@ -51171,7 +51178,7 @@ Very rare; begins during or immediately after eruption of the primary teeth. Def
 | **TOM p585** | Autosomal recessive |
 | **DMR p447** | Autosomal dominant |
 
-Both are kept; autosomal recessive is the usual statement in other texts (extra).
+**Answer: autosomal recessive** (extra).
 
 ### Course *(TOM p585; DMR p447-448)*
 * Begins after eruption of the primary second molars. Inflamed, swollen gingiva, **severe halitosis**.
@@ -51247,7 +51254,7 @@ Both are kept; autosomal recessive is the usual statement in other texts (extra)
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the causes and radiographic features of tooth mobility.
 * **Short Notes (5 Marks each):** (a) Occlusal trauma; (b) Tooth mobility; (c) Open contacts; (d) Local irritating factors.
 * **Brief Answers (2 Marks each):** (1) Physiologic mobility; (2) Hourglass shape; (3) Hypercementosis; (4) Mobility in pregnancy; (5) Tipped teeth.
@@ -51354,7 +51361,7 @@ Calculus (spurs or massive), overhanging or poorly contoured margins, crowns wit
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the role and limitations of radiographs in the diagnosis of periodontal disease.
 * **Short Notes (5 Marks each):** (a) Radiographic features of a healthy periodontium; (b) Limitations of radiographs; (c) Radiographs used in periodontal disease; (d) Digital subtraction radiography.
 * **Brief Answers (2 Marks each):** (1) Bone loss; (2) Recommended kVp; (3) OPG in periodontal disease; (4) Intraoral grid; (5) Only reliable feature of health.
@@ -51481,7 +51488,7 @@ Does not always mean disease: technique error, overexposure or normal variation 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the radiographic features of early, moderate and advanced periodontitis.
 * **Short Notes (5 Marks each):** (a) Osseous defects; (b) Horizontal bone loss; (c) Furcation involvement; (d) Radiographic differential diagnosis of periodontitis.
 * **Brief Answers (2 Marks each):** (1) Hemiseptum; (2) Interproximal crater; (3) Alveolar dehiscence; (4) Unfavorable crown to root ratio; (5) Ice cream scoop defect.
@@ -51622,7 +51629,7 @@ Systemic disease does not cause periodontal disease but limits repair: diabetes 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the anatomy of the temporomandibular joint with a labelled diagram.
 * **Short Notes (5 Marks each):** (a) Articular disc; (b) Glenoid fossa; (c) Mandibular condyle; (d) Bilaminar zone; (e) How the TMJ differs from other joints.
 * **Brief Answers (2 Marks each):** (1) Ginglymodiarthrodial joint; (2) Post-glenoid process; (3) Poles of the condyle; (4) Intermediate zone; (5) Radius of the articular eminence.
@@ -51805,7 +51812,7 @@ Dense fibrous connective tissue **without blood vessels or nerve fibers**.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the ligaments of the TMJ and the functional movements of the mandible.
 * **Short Notes (5 Marks each):** (a) Collateral ligaments; (b) Temporomandibular ligament; (c) Synovial fluid; (d) Muscles acting on the TMJ; (e) Accessory ligaments.
 * **Brief Answers (2 Marks each):** (1) Gelation; (2) Nerve supply of the TMJ; (3) Volume of the joint cavities; (4) Stylomandibular ligament; (5) Lateral excursion.
@@ -52126,7 +52133,7 @@ Psychophysiologic (MPDS), Costen's syndrome, myofascial pain, myositis, myositis
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give the diagnostic terms and clinical criteria for temporomandibular disorders.
 * **Short Notes (5 Marks each):** (a) Disc displacement with reduction; (b) Disc displacement without reduction; (c) Osteoarthrosis versus osteoarthritis; (d) Protective muscle splinting; (e) Deviation in form.
 * **Brief Answers (2 Marks each):** (1) Contracture; (2) Delayed onset myositis; (3) Capsulitis; (4) Trigger point; (5) MRI sign of synovitis.
@@ -52235,7 +52242,7 @@ Psychophysiologic (MPDS), Costen's syndrome, myofascial pain, myositis, myositis
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the imaging methods for the TMJ with their indications and findings.
 * **Short Notes (5 Marks each):** (a) MRI of the TMJ; (b) Arthrography; (c) Normal radiographic appearance of the TMJ; (d) CT of the TMJ; (e) Significance of condylar position.
 * **Brief Answers (2 Marks each):** (1) 12 o'clock position; (2) T2-weighted image in effusion; (3) Marrow edema; (4) Radioisotope scan in hyperplasia; (5) Limits of plain films.
@@ -52553,7 +52560,7 @@ Malocclusion and an elongated body on the unaffected side; condyle size is easil
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the causes, features and management of condylar hyperplasia.
 * **Short Notes (5 Marks each):** (a) Condylar hyperplasia; (b) Causes of condylar hyperplasia; (c) Radiographic features; (d) Unilateral versus bilateral hyperplasia.
 * **Brief Answers (2 Marks each):** (1) Relative microdontia; (2) Scintigraphy in condylar hyperplasia; (3) Condylectomy; (4) Differential diagnosis of condylar hyperplasia; (5) Klinefelter syndrome and the condyle.
@@ -52705,7 +52712,7 @@ Malocclusion and an elongated body on the unaffected side; condyle size is easil
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Bifid condyle; (b) Coronoid hyperplasia; (c) Causes of bifid condyle; (d) Radiographic features of both.
 * **Brief Answers (2 Marks each):** (1) Coronoidectomy; (2) Bilobed appearance; (3) Sex ratio of coronoid hyperplasia; (4) Fibrous septa theory; (5) Unilateral coronoid enlargement.
 
@@ -52847,7 +52854,7 @@ None is needed as such; surgery only if it causes problems.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Juvenile arthrosis; (b) Remodeling of the TMJ; (c) Remodeling versus degenerative joint disease; (d) Toad stool condyle.
 * **Brief Answers (2 Marks each):** (1) Boering's arthrosis; (2) First site of remodeling; (3) How juvenile arthrosis differs from hypoplasia; (4) Three radiographic signs of remodeling.
 
@@ -53353,7 +53360,7 @@ None is needed as such; surgery only if it causes problems.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Psoriatic arthritis; (b) Ankylosing spondylitis; (c) TMJ involvement in psoriasis; (d) Seronegative arthritis of the TMJ.
 * **Brief Answers (2 Marks each):** (1) Auspitz's sign; (2) Marie-Strumpell disease; (3) Screw wedge appliance; (4) HLA and psoriasis; (5) Radiograph in ankylosing spondylitis.
 
@@ -53474,7 +53481,7 @@ NSAIDs for pain and inflammation.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the inflammatory disorders of the TMJ. Write in detail on infective arthritis.
 * **Short Notes (5 Marks each):** (a) Septic arthritis of the TMJ; (b) Radiographic features of acute infective arthritis; (c) Chronic infective arthritis; (d) Management of septic arthritis.
 * **Brief Answers (2 Marks each):** (1) Organisms in septic arthritis; (2) Cup-shaped excavation; (3) Sequestrum; (4) Sign that separates it from other TMJ disorders; (5) Brucellosis.
@@ -54451,7 +54458,7 @@ Unilateral: mostly trauma or infection. Bilateral: rheumatoid arthritis, rarely 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Gout of the TMJ; (b) Steroid-induced osteoarthritis; (c) Tophi; (d) Radiographic features of gout.
 * **Brief Answers (2 Marks each):** (1) Colchicine dose; (2) Microtophi; (3) Predisposing factors for gout; (4) Diet in gout; (5) Triamcinolone and parathormone.
 
@@ -54578,7 +54585,7 @@ Same as TOM: dose, potency and duration decide the effect. Triamcinolone raised 
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Benign tumors of the TMJ; (b) Malignant tumors of the TMJ; (c) Benign versus malignant condylar tumors.
 * **Brief Answers (2 Marks each):** (1) Intrinsic malignant tumors; (2) Extrinsic tumors; (3) Radiograph of condylar osteoma; (4) Deviation in condylar tumors.
 
@@ -54823,7 +54830,7 @@ Removal of loose bodies; total synovectomy prevents recurrence. Removal of metap
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Articular loose bodies; (b) Chondrocalcinosis; (c) Joint effusion; (d) Gout versus pseudogout.
 * **Brief Answers (2 Marks each):** (1) Crystals of pseudogout; (2) MRI sign of effusion; (3) Tumoral calcinosis; (4) Differential diagnosis of loose bodies.
 
@@ -55258,7 +55265,7 @@ They look like soft tissue calcifications around the condylar head.
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the conservative management of TMJ disorders with drug doses and splints.
 * **Short Notes (5 Marks each):** (a) Arthrocentesis; (b) Occlusal splints; (c) Drugs in MPDS; (d) Physiotherapy; (e) Intra-articular injection.
 * **Brief Answers (2 Marks each):** (1) Stabilization splint; (2) Relaxation splint; (3) Cryotherapy; (4) Ultrasound dose; (5) Post-arthrocentesis medication.
@@ -55410,7 +55417,7 @@ Naproxen sodium **275 mg** 3 times a day and diazepam **2.5 to 5 mg** at bedtime
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define trismus and classify its causes.
 * **Short Notes (5 Marks each):** (a) Causes of trismus; (b) TMJ pain; (c) Retrodiscal pain; (d) Capsulitis; (e) Intra-articular causes of limited opening.
 * **Brief Answers (2 Marks each):** (1) Lock jaw; (2) Drugs that cause trismus; (3) Systemic causes of trismus; (4) Disc interference pain; (5) Trotter's syndrome in trismus.
@@ -55538,7 +55545,7 @@ Condylar hyperplasia; coronoid exostosis; hyperplasia of coronoid or zygomatic a
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the development and surgical anatomy of the major salivary glands with their ducts.
 * **Short Notes (5 Marks each):** (a) Parotid gland; (b) Stensen's duct; (c) Submandibular gland and Wharton's duct; (d) Sublingual gland; (e) Development of salivary glands.
 * **Brief Answers (2 Marks each):** (1) Accessory parotid; (2) Bartholin's duct; (3) Nerve supply of the parotid; (4) Lymph drainage of the submandibular gland; (5) Exocrine gland.
@@ -55710,7 +55717,7 @@ DMR keeps the name Bartholin's duct for the united principal duct only *(DMR p86
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Minor salivary glands; (b) Lingual glands; (c) Glands of von Ebner.
 * **Brief Answers (2 Marks each):** (1) Function of minor glands; (2) Gland of Blandin and Nuhn; (3) Purely mucus glands; (4) Incisive glands; (5) Retromolar glands.
 
@@ -55813,7 +55820,7 @@ DMR lists the anterior glands of the tongue, labial, small lingual (von Ebner, B
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the composition, functions and methods of collection of saliva.
 * **Short Notes (5 Marks each):** (a) Functions of saliva; (b) Composition of saliva; (c) Collection of saliva; (d) Parotid collector; (e) Segregator.
 * **Brief Answers (2 Marks each):** (1) Resting flow rate; (2) Share of each gland; (3) Inorganic ions; (4) Anti-carcinogenic action; (5) Formula for stimulated flow.
@@ -55957,7 +55964,7 @@ DMR prints "anticariogenic activity" in the place where TOM prints anti-carcinog
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the examination of the major salivary glands. Add the differential diagnosis of parotid swelling.
 * **Short Notes (5 Marks each):** (a) Bimanual palpation; (b) Bilateral parotid enlargement; (c) Submandibular swellings.
 * **Brief Answers (2 Marks each):** (1) Milking of the duct; (2) Node or gland; (3) Signs of malignancy in a parotid mass; (4) Painful bilateral parotid swelling; (5) Causes of acute intermittent swelling.
@@ -56207,7 +56214,7 @@ In the floor of the mouth near the middle third of the tongue. The duct pattern 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define sialography. Describe its indications, contraindications, contrast media and normal appearances.
 * **Short Notes (5 Marks each):** (a) Contrast media in sialography; (b) Contraindications; (c) Tree in winter appearance; (d) Plain films for salivary stones.
 * **Brief Answers (2 Marks each):** (1) Width of the normal parotid duct; (2) Bush in winter; (3) Leafless tree; (4) Film for a parotid duct stone; (5) Post-procedure film.
@@ -56353,7 +56360,7 @@ The normal ductal architecture is also described as a **leafless tree** appearan
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the sialographic appearances in diseases of the salivary glands.
 * **Short Notes (5 Marks each):** (a) Sialectasis; (b) Sausage link appearance; (c) Snowstorm appearance; (d) Ball in hand appearance; (e) Interventional sialography.
 * **Brief Answers (2 Marks each):** (1) Filling defect; (2) Three grades of sialectasis; (3) Dormia basket; (4) Emptying film; (5) Underfilling.
@@ -56462,7 +56469,7 @@ The normal ductal architecture is also described as a **leafless tree** appearan
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe radionuclide imaging of the salivary glands.
 * **Short Notes (5 Marks each):** (a) Ultrasonography of salivary glands; (b) Time activity curve; (c) Flow-rate studies.
 * **Brief Answers (2 Marks each):** (1) Acoustic shadow; (2) Dose of technetium; (3) Washout phase; (4) Two hot tumors; (5) Limits of ultrasound.
@@ -56604,7 +56611,7 @@ Comparative flow from the major glands over a period of time.
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Compare CT and MRI in the evaluation of salivary gland disease.
 * **Short Notes (5 Marks each):** (a) CT of the parotid; (b) MRI of the parotid; (c) Contraindications of MRI.
 * **Brief Answers (2 Marks each):** (1) Lower limit of axial cuts; (2) Signal void; (3) Semiaxial position; (4) CT sialography; (5) MR sialography.
@@ -56708,7 +56715,7 @@ Comparative flow from the major glands over a period of time.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify and describe the developmental disorders of the salivary glands.
 * **Short Notes (5 Marks each):** (a) Aberrant salivary gland; (b) Aplasia of salivary glands; (c) Hyperplasia of palatal glands; (d) Congenital fistula.
 * **Brief Answers (2 Marks each):** (1) Gingival salivary gland choristoma; (2) Atresia; (3) Accessory parotid duct; (4) Diverticuli; (5) Causes of hyperplasia.
@@ -56837,7 +56844,7 @@ Comparative flow from the major glands over a period of time.
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Stafne's bone cyst; (b) Static bone cavity; (c) Radiolucencies below the mandibular canal.
 * **Brief Answers (2 Marks each):** (1) Synonyms; (2) Why static; (3) Anterior variant; (4) Reason for the dense border; (5) Treatment.
 
@@ -57576,7 +57583,7 @@ Most common in the **buccal mucosa**, near the commissure or the mandibular muco
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the obstructive disorders of the salivary glands other than sialolithiasis.
 * **Short Notes (5 Marks each):** (a) Parotid fistula; (b) Strictures of the salivary duct; (c) Sialodochitis; (d) Mucus plug.
 * **Brief Answers (2 Marks each):** (1) Foreign bodies in the duct; (2) Extraductal causes; (3) Ductoplasty; (4) External fistula; (5) Sausage-string appearance.
@@ -57701,7 +57708,7 @@ Most common in the **buccal mucosa**, near the commissure or the mandibular muco
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the cysts of the salivary glands with their imaging and management.
 * **Short Notes (5 Marks each):** (a) Mucocele; (b) Mucus retention cyst; (c) Superficial mucocele; (d) Parotid cysts in HIV.
 * **Brief Answers (2 Marks each):** (1) Muciphage; (2) Why a mucocele is blue; (3) True and false cyst; (4) Aspirate; (5) Cryosurgery.
@@ -57968,7 +57975,7 @@ Also called mucus extravasation phenomenon or mucus escape reaction.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the asymptomatic enlargements of the salivary glands.
 * **Short Notes (5 Marks each):** (a) Sialosis; (b) Allergic sialadenitis; (c) Parotid enlargement in alcoholism.
 * **Brief Answers (2 Marks each):** (1) Leafless tree appearance; (2) Salivary electrolytes in sialosis; (3) Drugs in allergic sialadenitis; (4) Hormonal sialadenosis; (5) Role of surgery.
@@ -58093,7 +58100,7 @@ Significant rise of salivary **potassium** with a fall of **sodium**.
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe mumps: etiology, clinical features, complications and management.
 * **Short Notes (5 Marks each):** (a) Mumps; (b) Complications of mumps; (c) Cytomegalovirus inclusion disease.
 * **Brief Answers (2 Marks each):** (1) Incubation period; (2) Orchitis; (3) Mumps vaccine; (4) Viruses that infect salivary glands; (5) Serum lipase.
@@ -58221,7 +58228,7 @@ Significant rise of salivary **potassium** with a fall of **sodium**.
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features, spread, investigations and management of acute bacterial sialadenitis.
 * **Short Notes (5 Marks each):** (a) Postoperative parotitis; (b) Subacute necrotizing sialadenitis; (c) Parotid abscess on imaging.
 * **Brief Answers (2 Marks each):** (1) Organisms; (2) Routes of spread; (3) Drugs that predispose; (4) Sialogogue in treatment; (5) When to drain.
@@ -58355,7 +58362,7 @@ Neither book names the antibiotic or its dose for this stage.
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe chronic bacterial sialadenitis with its sialographic features and management.
 * **Short Notes (5 Marks each):** (a) Kuttner's disease; (b) Intraductal antibiotics; (c) Sialectasis.
 * **Brief Answers (2 Marks each):** (1) Organisms; (2) Ligation of Stensen's duct; (3) Risk of radiation treatment; (4) Sausage-link appearance; (5) Apple tree in blossom.
@@ -58860,7 +58867,7 @@ DMR: treatment aims at relief of symptoms.
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify salivary gland tumors. Add a note on their staging.
 * **Short Notes (5 Marks each):** (a) WHO classification; (b) Spiro staging; (c) Firm and soft tumors; (d) Imaging of benign and malignant tumors.
 * **Brief Answers (2 Marks each):** (1) Benign tumors that often recur; (2) Tumor-like lesions; (3) T4b; (4) Malignant share of sublingual tumors; (5) Why a tumor is firm.
@@ -59278,7 +59285,7 @@ Cuboidal cells in tubes or duct-like structures that resemble normal ductal epit
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the monomorphic adenomas of the salivary glands.
 * **Short Notes (5 Marks each):** (a) Basal cell adenoma; (b) Canalicular adenoma; (c) Ductal papillomas; (d) Myoepithelioma.
 * **Brief Answers (2 Marks each):** (1) Party wall; (2) Membranous basal cell adenoma; (3) Sialadenoma papilliferum; (4) Plasmacytoid cell; (5) Groups of monomorphic adenoma.
@@ -59391,7 +59398,7 @@ Uncommon; adults, equal sexes; **parotid**, and **palate** in the mouth. Clinica
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Parotid hemangioma; (b) Phleboliths; (c) Connective tissue tumors of salivary glands.
 * **Brief Answers (2 Marks each):** (1) Share in the parotid; (2) MRI of hemangioma; (3) Treatment; (4) Neural tumor of the parotid; (5) Lipoma.
 
@@ -59494,7 +59501,7 @@ Local excision for those that do not undergo **spontaneous remission**.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe mucoepidermoid carcinoma of the salivary glands with its imaging and management.
 * **Short Notes (5 Marks each):** (a) Central mucoepidermoid carcinoma; (b) Low grade versus high grade; (c) MRI of high grade tumor.
 * **Brief Answers (2 Marks each):** (1) Three cell types; (2) Origin of the central type; (3) Site of distant metastasis; (4) Treatment of an early tumor; (5) Effect on the mandibular canal.
@@ -59628,7 +59635,7 @@ The radiology of the central type from DMR Ch 27 is in the malignant tumors modu
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe adenoid cystic carcinoma. Compare it with acinic cell tumor and polymorphous low grade adenocarcinoma.
 * **Short Notes (5 Marks each):** (a) Cylindroma; (b) Acinic cell tumor; (c) PLGA; (d) Perineural spread.
 * **Brief Answers (2 Marks each):** (1) Swiss cheese pattern; (2) Why cylindroma; (3) Site of acinic cell tumor; (4) Synonyms of PLGA; (5) Metastasis of adenoid cystic carcinoma.
@@ -59741,7 +59748,7 @@ The radiology of the central type from DMR Ch 27 is in the malignant tumors modu
 
 #### 1. Likely Exam Questions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe malignant pleomorphic adenoma with its types, imaging and management.
 * **Short Notes (5 Marks each):** (a) Carcinoma ex pleomorphic adenoma; (b) Metastatic tumors of the parotid; (c) Squamous cell carcinoma of salivary glands.
 * **Brief Answers (2 Marks each):** (1) Three types; (2) Fixation; (3) Lymph follicles in the parotid; (4) Undifferentiated carcinoma; (5) Blood-borne metastases.
@@ -59855,7 +59862,7 @@ CT and MRI show malignant change *(TOM p658)*; like high grade mucoepidermoid ca
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe necrotizing sialometaplasia with differential diagnosis of palatal ulcers.
 * **Short Notes (5 Marks each):** (a) Necrotizing sialometaplasia; (b) Minor salivary gland tumors; (c) Palatal ulcers.
 * **Brief Answers (2 Marks each):** (1) Cause; (2) Histology; (3) Healing time; (4) Saucer-like depression; (5) Commonest site of minor gland tumors.
@@ -59980,7 +59987,7 @@ Self-limiting: heals in **6 to 12 weeks** by secondary intention. Debridement an
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Essay (10 Marks):** Describe the development of the maxillary sinus.
 * **Short Notes (5 Marks each):** (a) Pneumatization of the maxilla; (b) Frontal sinus; (c) Ethmoidal air cells; (d) Sphenoid sinus.
 * **Brief Answers (2 Marks each):** (1) Paranasal sinuses; (2) Sinus at birth; (3) Antronasal duct; (4) Volume of the maxillary sinus; (5) Intersinus septum.
@@ -60106,7 +60113,7 @@ Self-limiting: heals in **6 to 12 weeks** by secondary intention. Debridement an
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the anatomy of the maxillary sinus with its walls, relations and functions.
 * **Short Notes (5 Marks each):** (a) Floor of the maxillary sinus; (b) Functions of the maxillary sinus; (c) Radiological anatomy of the sinus; (d) Ostium of the sinus.
 * **Brief Answers (2 Marks each):** (1) Antrum of Highmore; (2) Epithelial lining; (3) Nerve supply; (4) Tooth nearest to the sinus; (5) Lymph drainage.
@@ -60234,7 +60241,7 @@ Air reservoir, ventilation, protection, insulation of the cerebrum and orbits, p
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Essay (10 Marks):** Describe the clinical examination and investigation of the maxillary sinus.
 * **Short Notes (5 Marks each):** (a) Transillumination test; (b) Proof puncture of the antrum; (c) Fiberoptic antroscopy; (d) Rhinoscopy.
 * **Brief Answers (2 Marks each):** (1) Nasendoscopy; (2) Trocar and cannula; (3) Site for palpating the sinus; (4) Epiphora.
@@ -60354,7 +60361,7 @@ Air reservoir, ventilation, protection, insulation of the cerebrum and orbits, p
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the radiographic views and advanced imaging used for the maxillary sinus.
 * **Short Notes (5 Marks each):** (a) Water's view; (b) CT of the paranasal sinuses; (c) MRI of the sinus; (d) Panoramic view of the sinus; (e) Scintigraphy in antral carcinoma.
 * **Brief Answers (2 Marks each):** (1) Caldwell view; (2) Submentovertex view; (3) Osteomeatal complex; (4) Ultrasound of the sinus.
@@ -60604,7 +60611,7 @@ Feeling of pressure; altered voice; pain on movement of the head; teeth or cheek
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Essay (10 Marks):** Describe the changes in the sinus caused by dental inflammatory disease.
 * **Short Notes (5 Marks each):** (a) Mucositis; (b) Periostitis of the antral floor.
 * **Brief Answers (2 Marks each):** (1) Normal thickness of sinus mucosa; (2) Halo-like layer; (3) Radiopaque band in the sinus.
@@ -60859,7 +60866,7 @@ Tiredness, low grade fever, feeling unwell, stuffy feeling on one side of the fa
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Essay (10 Marks):** Describe the radiographic features of acute and chronic maxillary sinusitis.
 * **Short Notes (5 Marks each):** (a) Air-fluid level; (b) Antral halo appearance; (c) Empyema of the maxillary sinus; (d) MRI in chronic sinusitis.
 * **Brief Answers (2 Marks each):** (1) Allergic sinusitis on the film; (2) Reactive sclerosis; (3) Inspissated mucus on MRI; (4) Resolution of sinusitis.
@@ -61006,7 +61013,7 @@ The frontal and sphenoidal sinuses may show the same changes.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Essay (10 Marks):** Describe the management of acute and chronic maxillary sinusitis.
 * **Short Notes (5 Marks each):** (a) Antral lavage; (b) Nasal decongestants; (c) Antrostomy; (d) Steam inhalation.
 * **Brief Answers (2 Marks each):** (1) Dose of doxycycline; (2) Rebound effect; (3) Transnasal endoscopic surgery.
@@ -61275,7 +61282,7 @@ Chronic inflammatory cells in the connective tissue wall. Fluid is thick, tenaci
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Essay (10 Marks):** Describe the etiopathogenesis, clinical and radiographic features of sinus mucocele.
 * **Short Notes (5 Marks each):** (a) Pyocele; (b) Effects of mucocele on each sinus; (c) MRI of a mucocele.
 * **Brief Answers (2 Marks each):** (1) Proptosis; (2) Diplopia; (3) Lamina papyracea; (4) Scalloped border of the frontal sinus.
@@ -61407,7 +61414,7 @@ Cyst, benign tumor, malignancy. A lesion with an **occluded ostium** should be t
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Surgical ciliated cyst of the maxilla; (b) Contrast study in postoperative maxillary cyst.
 * **Brief Answers (2 Marks each):** (1) Caldwell-Luc incision and cyst; (2) Lining of a surgical ciliated cyst; (3) Why it may look malignant.
 
@@ -61511,7 +61518,7 @@ Cyst, benign tumor, malignancy. A lesion with an **occluded ostium** should be t
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Essay (10 Marks):** Discuss the radiographic features of odontogenic cysts and tumors that involve the maxillary sinus.
 * **Short Notes (5 Marks each):** (a) Dentigerous cyst in the sinus; (b) Radicular cyst in the sinus; (c) Ameloblastoma of the maxillary sinus; (d) Antral loculation.
 * **Brief Answers (2 Marks each):** (1) Halo appearance; (2) Saddle-shaped sinus; (3) Extrinsic tumor of the sinus.
@@ -61747,7 +61754,7 @@ Simple excision by endoscopic surgery or a Caldwell-Luc operation.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Antral papilloma; (b) Osteoma of the maxillary sinus; (c) Differential diagnosis of a dense radiopacity in the sinus.
 * **Brief Answers (2 Marks each):** (1) Risk of carcinoma in papilloma; (2) Osteoma after surgery; (3) Mycolith.
 
@@ -61847,7 +61854,7 @@ Apart from inflammatory polyps, benign neoplasms of the sinuses are **rare** and
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features, radiographic features and management of carcinoma of the maxillary sinus.
 * **Short Notes (5 Marks each):** (a) Dental signs of antral carcinoma; (b) Signs by the wall involved; (c) Occupational causes.
 * **Brief Answers (2 Marks each):** (1) Epiphora; (2) Trismus in antral carcinoma; (3) Mean age; (4) Nickel workers.
@@ -61969,7 +61976,7 @@ Apart from inflammatory polyps, benign neoplasms of the sinuses are **rare** and
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Essay (10 Marks):** Describe the radiographic features and management of antral carcinoma.
 * **Short Notes (5 Marks each):** (a) CT and MRI in antral carcinoma; (b) Metastatic tumors of the maxillary sinus; (c) Early radiographic signs.
 * **Brief Answers (2 Marks each):** (1) Lateral wall line; (2) Commonest primary for sinus metastasis; (3) Intra-arterial infusion.
@@ -62099,7 +62106,7 @@ Apart from inflammatory polyps, benign neoplasms of the sinuses are **rare** and
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Fungal sinusitis or pseudotumor of the sinus; (b) Craniofacial fibrous dysplasia of the sinus; (c) Ground glass opacity of the maxilla.
 * **Brief Answers (2 Marks each):** (1) Antifungal for invasive fungal sinusitis; (2) Orange peel appearance; (3) Paget's disease and the sinus.
 
@@ -62225,7 +62232,7 @@ In fibrous dysplasia the new bone inside the antrum often runs **parallel to the
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Essay (10 Marks):** Describe the causes, diagnosis and management of a root displaced into the maxillary sinus.
 * **Short Notes (5 Marks each):** (a) Root in socket versus root in sinus; (b) Foreign bodies in the antrum; (c) Radiographic localization of a displaced root.
 * **Brief Answers (2 Marks each):** (1) Valsalva maneuver; (2) Submucosal root; (3) Overfilled root canal; (4) Caldwell-Luc approach.
@@ -62348,7 +62355,7 @@ Through the **tooth socket**, or through the **canine fossa** by the **Caldwell-
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Essay (10 Marks):** Describe the mechanism, features and radiology of blow-out fracture of the orbit.
 * **Short Notes (5 Marks each):** (a) Hanging drop appearance; (b) Sinus contusion; (c) Contusion versus sinusitis.
 * **Brief Answers (2 Marks each):** (1) Enophthalmos; (2) Diplopia on upward gaze; (3) Greenstick fracture of the sinus.
@@ -62461,7 +62468,7 @@ Through the **tooth socket**, or through the **canine fossa** by the **Caldwell-
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Fracture of the maxillary tuberosity; (b) Zygomatic complex fracture and the sinus; (c) Isolated fracture of the antral wall.
 * **Brief Answers (2 Marks each):** (1) Bright line sign; (2) Fluid level after trauma; (3) Line of weakness in zygomatic fracture.
 
@@ -62909,7 +62916,7 @@ Remove when symptomatic.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the traumatic lesions of the oral soft tissues, with their diagnosis and management.
 * **Short Notes (5 Marks each):** (a) Traumatic erythematous macule; (b) Ecchymosis; (c) Factitious injury; (d) Iatrogenic injury of the head and neck.
 * **Brief Answers (2 Marks each):** (1) Blanching test; (2) Hematoma of the tongue; (3) Contusion; (4) Laceration; (5) Abrasion.
@@ -63176,7 +63183,7 @@ Forced air from the orofacial region may spread to the **mediastinal and retroph
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify traumatic injuries to the teeth. Add the factors that decide the type of injury.
 * **Short Notes (5 Marks each):** (a) Ellis and Davey's classification; (b) Andreasen's classification; (c) Garcia Godoy's classification; (d) Factors affecting trauma to teeth.
 * **Brief Answers (2 Marks each):** (1) Ellis class III; (2) Ellis class IX; (3) Crown infraction; (4) Subluxation; (5) Comminution of the alveolar socket.
@@ -63342,7 +63349,7 @@ Laceration, contusion and abrasion (see the soft tissue topic).
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the role and the limits of radiography in injuries of the teeth and jaws.
 * **Short Notes (5 Marks each):** (a) Ideal radiographs for an injured tooth; (b) Limitations of radiographs in fracture; (c) What a trauma film should tell you.
 * **Brief Answers (2 Marks each):** (1) Two-view rule; (2) Views for an inhaled tooth; (3) Signs of root fracture on film.
@@ -63460,7 +63467,7 @@ Radiolucent line between the fragments, change in the outline of the root, and d
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Concussion of a tooth; (b) Pulp changes after concussion.
 * **Brief Answers (2 Marks each):** (1) Percussion in concussion; (2) First film sign; (3) Treatment of concussion.
 
@@ -63717,7 +63724,7 @@ External root resorption, ankylosis, obliteration of root canals, pulp necrosis 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define avulsion. Describe its clinical and radiographic features and the management of an avulsed permanent incisor.
 * **Short Notes (5 Marks each):** (a) Replantation; (b) Transport media; (c) Transplantation of teeth; (d) Socket changes after avulsion.
 * **Brief Answers (2 Marks each):** (1) Extraoral dry time; (2) Fluoride soak; (3) Care of the root surface; (4) Chest film in avulsion.
@@ -63998,7 +64005,7 @@ The book says evidence that exercise and drugs work is non-existent *(TOM p687)*
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify crown fractures. Describe their features and management in mature and immature teeth.
 * **Short Notes (5 Marks each):** (a) Crown infraction; (b) Uncomplicated crown fracture; (c) Complicated crown fracture.
 * **Brief Answers (2 Marks each):** (1) Test for enamel cracks; (2) Prognosis of oblique fracture; (3) Pulp shine through dentin; (4) Coronal fracture of a deciduous tooth with pulp exposure.
@@ -64119,7 +64126,7 @@ The book says evidence that exercise and drugs work is non-existent *(TOM p687)*
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, radiographic features and management of root fracture.
 * **Short Notes (5 Marks each):** (a) Root fracture; (b) Differential diagnosis of a root fracture line; (c) Prognosis by level of fracture.
 * **Brief Answers (2 Marks each):** (1) Commonest level; (2) Finger test for mobility; (3) Time for return of sensitivity; (4) Lip line.
@@ -64236,7 +64243,7 @@ The book says evidence that exercise and drugs work is non-existent *(TOM p687)*
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe vertical root fracture: causes, features, radiology and management.
 * **Short Notes (5 Marks each):** (a) Crown-root fracture; (b) Vertical root fracture; (c) Cracked tooth syndrome; (d) Hemisection.
 * **Brief Answers (2 Marks each):** (1) Commonest tooth; (2) Plane of the crack; (3) Best imaging; (4) Root length that decides extraction.
@@ -64373,7 +64380,7 @@ The crack usually lies in the **facial-lingual plane** in front and back teeth *
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Perforation of the root; (b) Ankylosis of teeth.
 * **Brief Answers (2 Marks each):** (1) Percussion note in ankylosis; (2) Sign of a lateral perforation; (3) Causes of ankylosis.
 
@@ -64479,7 +64486,7 @@ Good prognosis; no treatment is required.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the general radiographic features of jaw fractures and the significance of a tooth in the line of fracture.
 * **Short Notes (5 Marks each):** (a) Radiographic signs of fracture; (b) Double fracture line; (c) Tooth in the fracture line; (d) Greenstick fracture.
 * **Brief Answers (2 Marks each):** (1) Impacted fracture on film; (2) Step defect; (3) Indications to remove a tooth from the fracture line.
@@ -64602,7 +64609,7 @@ Good prognosis; no treatment is required.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe dentoalveolar fractures: clinical features, radiographic features and management.
 * **Short Notes (5 Marks each):** (a) Dentoalveolar fracture; (b) Fracture of the maxillary tuberosity; (c) Cracked pot sound.
 * **Brief Answers (2 Marks each):** (1) Commonest site; (2) Plate most often broken; (3) View for posterior palatal fracture.
@@ -64866,7 +64873,7 @@ DMR: **favourable** when muscles hold the fragments together, **unfavourable** w
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features of mandibular fractures.
 * **Short Notes (5 Marks each):** (a) Occlusal changes in mandibular fracture; (b) Lip numbness after trauma; (c) Airway in bilateral mandibular fracture.
 * **Brief Answers (2 Marks each):** (1) Sublingual hematoma; (2) Deviation on opening; (3) Causes of anterior open bite after trauma.
@@ -64992,7 +64999,7 @@ In bilateral fractures the **digastric and mylohyoid** pull the mandible against
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the radiological features and differential diagnosis of mandibular fractures.
 * **Short Notes (5 Marks each):** (a) Radiographic views for mandibular fractures by site; (b) Shadows that mimic mandibular fracture; (c) Double fracture line.
 * **Brief Answers (2 Marks each):** (1) Reverse Towne's view; (2) Lower 45 and 90 degree occlusal; (3) Air space shadow; (4) Role of CT.
@@ -65125,7 +65132,7 @@ TOM prints the clue as "the dark line is continued on the bone" *(TOM p694)*. Bo
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the emergency and definitive management of a mandibular fracture.
 * **Short Notes (5 Marks each):** (a) First aid in jaw fracture; (b) Reduction and immobilization; (c) Drugs in maxillofacial injury; (d) Postoperative care.
 * **Brief Answers (2 Marks each):** (1) Intermaxillary fixation; (2) Why morphine is avoided; (3) Position of the patient.
@@ -65245,7 +65252,7 @@ TOM prints the clue as "the dark line is continued on the bone" *(TOM p694)*. Bo
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify condylar fractures. Describe the clinical features, radiology and management.
 * **Short Notes (5 Marks each):** (a) Condylar neck fracture; (b) Remodeling after condylar fracture; (c) Radiographic views for the condyle.
 * **Brief Answers (2 Marks each):** (1) Direction of displacement; (2) Muscle responsible; (3) Effect in early life; (4) Fracture dislocation angle.
@@ -65391,7 +65398,7 @@ TMJ dislocation, ankylosis and other joint disorders are in the TMJ module (TOM 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Coronoid fracture; (b) Fracture of the ramus; (c) Fracture of the angle; (d) Symphysis and parasymphysis fracture.
 * **Brief Answers (2 Marks each):** (1) Muscle in coronoid fracture; (2) Why ramus fragments stay in place; (3) Signs of angle fracture; (4) Airway risk in symphysis fracture.
 
@@ -65626,7 +65633,7 @@ These fractures are **rare in children** *(DMR p815)*.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe a systematic approach to the radiographic diagnosis of middle third fractures.
 * **Short Notes (5 Marks each):** (a) Campbell's lines; (b) Radiographic views for midface fractures; (c) Lines that mimic a maxillary fracture; (d) CT in facial trauma.
 * **Brief Answers (2 Marks each):** (1) Four lines of McGregor and Campbell; (2) View for the zygomatic arch; (3) Infraorbital canal shadow; (4) Fluid level in the antrum.
@@ -65770,7 +65777,7 @@ Axial and coronal slices without overlap; shows bone, **herniation of orbital fa
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe Le Fort I fracture: course, clinical features, radiology and management.
 * **Short Notes (5 Marks each):** (a) Le Fort I fracture; (b) Cracked pot sound; (c) Effect of a high level Le Fort I.
 * **Brief Answers (2 Marks each):** (1) Guerin fracture; (2) Pterygoid involvement; (3) Associated fractures.
@@ -65893,7 +65900,7 @@ The pterygoid muscles pull the fragment **back and down**. The upper posterior t
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe Le Fort II fracture: course, clinical features, radiology and management.
 * **Short Notes (5 Marks each):** (a) Le Fort II fracture; (b) Circumorbital and subconjunctival ecchymosis; (c) CSF rhinorrhea.
 * **Brief Answers (2 Marks each):** (1) Moon face; (2) Dish-face deformity; (3) Nerve injured; (4) Test for the mobile pyramid.
@@ -66031,7 +66038,7 @@ On Water's view the orbital floor shows two lines: the thick **inferior rim** ab
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe Le Fort III fracture: course, clinical features, radiology and management.
 * **Short Notes (5 Marks each):** (a) Le Fort III fracture; (b) Hooding of the eye; (c) Sutures separated in Le Fort III.
 * **Brief Answers (2 Marks each):** (1) Whitnall's tubercle; (2) Lockwood's ligament; (3) Craniofacial disjunction; (4) Timing of surgery.
@@ -66299,7 +66306,7 @@ Occlusal plane drops: **anterior open bite** with **gagging** in the molar area.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe nasoethmoidal injuries: classification, clinical features and management.
 * **Short Notes (5 Marks each):** (a) Nasoethmoidal injury; (b) Traumatic telecanthus; (c) Orbital blow-out fracture; (d) Imaging of skull and cervical spine injuries.
 * **Brief Answers (2 Marks each):** (1) Interorbital space; (2) Vessel that bleeds; (3) Hanging drop; (4) View for the odontoid peg.
@@ -66418,7 +66425,7 @@ Signs, trapped muscle and mimics are in the topic on sinus contusion and blow-ou
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the radiographic changes in a healing jaw fracture and the complications of healing.
 * **Short Notes (5 Marks each):** (a) Non-union; (b) Fibrous union; (c) Radiographic monitoring of fracture healing.
 * **Brief Answers (2 Marks each):** (1) Eburnation; (2) Pseudoarthrosis; (3) Time of remineralization; (4) Callus in jaw fractures.
@@ -66802,7 +66809,7 @@ Often no significant signs or symptoms. Most are an **incidental finding** on a 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) General dystrophic calcification of the oral region; (b) Mechanism of dystrophic calcification.
 * **Brief Answers (2 Marks each):** (1) Role of phosphatase; (2) Oral sites of dystrophic calcification; (3) Radiographic appearance.
 
@@ -67264,7 +67271,7 @@ Larger calcifications with symptoms are removed **surgically** (TOM heads this *
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe arterial calcifications seen on dental radiographs. Add their differential diagnosis and importance.
 * **Short Notes (5 Marks each):** (a) Calcified carotid artery; (b) Monckeberg's medial calcinosis; (c) Calcified atherosclerotic plaque.
 * **Brief Answers (2 Marks each):** (1) Pipe stem appearance; (2) Atheroma; (3) Sturge-Weber syndrome and arteries; (4) Triticeous cartilage versus plaque.
@@ -67416,7 +67423,7 @@ Refer to the physician for **cerebrovascular and cardiovascular workup**.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features, imaging and differential diagnosis of sialoliths.
 * **Short Notes (5 Marks each):** (a) Why stones favor the submandibular gland; (b) Radiographic views for sialoliths; (c) Differential diagnosis of a sialolith; (d) Other causes of duct obstruction.
 * **Brief Answers (2 Marks each):** (1) Radiolucent sialolith; (2) When sialography is avoided; (3) Mucous plug; (4) Lithotripsy.
@@ -67683,7 +67690,7 @@ Treat the underlying cause.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Laryngeal cartilage calcification; (b) Triticeous cartilage versus carotid plaque.
 * **Brief Answers (2 Marks each):** (1) Meaning of triticeous; (2) Size of the triticeous cartilage; (3) Position of the superior cornu of the thyroid cartilage.
 
@@ -67775,7 +67782,7 @@ No treatment is required. TOM does not describe this condition in its text.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the pathogenesis, types, clinical features, radiology and complications of rhinoliths.
 * **Short Notes (5 Marks each):** (a) True and false rhinoliths; (b) Complications of a rhinolith; (c) Antrolith versus root fragment.
 * **Brief Answers (2 Marks each):** (1) Nasal calculi; (2) Nidus of an antrolith; (3) Rhinoscopy; (4) Site of a rhinolith.
@@ -68602,7 +68609,7 @@ Repeat the examination and the VDRL at **1, 3, 6, 9, 12, 18 and 24 months**. A n
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features and oral manifestations of primary and secondary syphilis.
 * **Short Notes (5 Marks each):** (a) Chancre; (b) Mucus patches and snail track ulcers; (c) Split papule; (d) Condyloma latum.
 * **Brief Answers (2 Marks each):** (1) Lues maligna; (2) Extraoral lip chancre; (3) Lymph nodes in primary and secondary syphilis; (4) Extragenital sites of chancre.
@@ -68755,7 +68762,7 @@ Serology, and biopsy with silver stain for oral lesions. Benzathine penicillin 2
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe tertiary syphilis with its oral manifestations.
 * **Short Notes (5 Marks each):** (a) Gumma; (b) Tabes dorsalis; (c) Luetic glossitis; (d) Cardiovascular syphilis.
 * **Brief Answers (2 Marks each):** (1) Argyll Robertson pupil; (2) Romberg's sign; (3) Charcot's joint; (4) Tabetic crises; (5) Tufted tongue.
@@ -68918,7 +68925,7 @@ Small vessels, including the **vasa vasorum** of the aorta and other large vesse
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the radiographic features of syphilis of the jaws.
 * **Short Notes (5 Marks each):** (a) Central and cortical gumma; (b) Syphilitic periostitis; (c) Diffuse gummatous infiltration.
 * **Brief Answers (2 Marks each):** (1) Network of lattice; (2) Syphilitic osteitis; (3) Stage of syphilis in which bone is involved.
@@ -69040,7 +69047,7 @@ Small superficial areas of rarefaction in the bone beneath.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, oral manifestations and prevention of congenital syphilis.
 * **Short Notes (5 Marks each):** (a) Hutchinson's triad; (b) Dental changes in congenital syphilis; (c) Syphilitic rhagades.
 * **Brief Answers (2 Marks each):** (1) Moon's molar; (2) Higoumenakis's sign; (3) Saber shin; (4) Screwdriver incisor.
@@ -69183,7 +69190,7 @@ Antenatal and postnatal check up of the mother. Treatment is penicillin as in th
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the non-venereal treponematoses.
 * **Short Notes (5 Marks each):** (a) Bejel; (b) Pinta; (c) Yaws; (d) Rhinopharyngitis mutilans.
 * **Brief Answers (2 Marks each):** (1) Goundou; (2) Gangosa; (3) Pintides; (4) Sabre tibia; (5) Framboesia.
@@ -69342,7 +69349,7 @@ Contact with the exudate of early lesions, or contaminated utensils.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe gonorrhea with its oral manifestations and management.
 * **Short Notes (5 Marks each):** (a) Gonococcal stomatitis; (b) Gonococcal arthritis of the TMJ; (c) Pharyngeal gonorrhea.
 * **Brief Answers (2 Marks each):** (1) Cooper abscess; (2) Ophthalmia neonatorum; (3) Wright's two categories; (4) Gonococcal septicemia.
@@ -69506,7 +69513,7 @@ Contact with the exudate of early lesions, or contaminated utensils.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay; use with scarlet fever as a streptococcal infection answer.
 * **Short Notes (5 Marks each):** (a) Streptococcal tonsillitis and pharyngitis.
 * **Brief Answers (2 Marks each):** (1) Causes of tonsillitis; (2) Oral signs of streptococcal pharyngitis; (3) Drug for a patient sensitive to penicillin.
@@ -69612,7 +69619,7 @@ Tonsillitis with cervical lymphadenopathy.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify leprosy and describe its pathogenesis and clinical features.
 * **Short Notes (5 Marks each):** (a) Tuberculoid leprosy; (b) Lepromatous leprosy; (c) Erythema nodosum leprosum.
 * **Brief Answers (2 Marks each):** (1) Paucibacillary leprosy; (2) Borderline leprosy; (3) Claw hand; (4) Leproma.
@@ -69760,7 +69767,7 @@ Tonsillitis with cervical lymphadenopathy.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the facial and oral manifestations, diagnosis and management of leprosy.
 * **Short Notes (5 Marks each):** (a) Lepromin test; (b) Facies leprosa; (c) Oral lesions of leprosy; (d) Drug regimens in leprosy.
 * **Brief Answers (2 Marks each):** (1) Leonine facies; (2) Morphological index; (3) Fernandez reaction; (4) Mitsuda reaction; (5) Saddle nose.
@@ -69927,7 +69934,7 @@ Reconstructive and plastic surgery of hand and face. **BCG** gives some protecti
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the etiology, types and clinical features of tuberculosis.
 * **Short Notes (5 Marks each):** (a) International classification of tuberculosis; (b) Scrofula; (c) Miliary tuberculosis; (d) Pathogenesis of tuberculosis.
 * **Brief Answers (2 Marks each):** (1) Cold abscess; (2) Lupus vulgaris; (3) Pott's disease; (4) Consumption.
@@ -70073,7 +70080,7 @@ Low income, unhygienic living conditions, malnutrition, overcrowding.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the oral manifestations, diagnosis, dental considerations and management of tuberculosis.
 * **Short Notes (5 Marks each):** (a) Tuberculous ulcer; (b) Mantoux test; (c) Radiographic features of tuberculosis of the jaws; (d) Dental considerations in tuberculosis.
 * **Brief Answers (2 Marks each):** (1) Sentinel tubercle; (2) Tuberculous gingivitis; (3) Predisposing local factors; (4) Tine test.
@@ -70261,7 +70268,7 @@ Rare. For a persisting cavity with acid-fast positive sputum **despite 6 months*
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, types, clinical and radiographic features and management of actinomycosis.
 * **Short Notes (5 Marks each):** (a) Cervicofacial actinomycosis; (b) Sulfur granules and ray fungus; (c) Two-fold therapy of actinomycosis.
 * **Brief Answers (2 Marks each):** (1) Central and peripheral forms; (2) Why antibiotics penetrate poorly; (3) Radiographic first sign.
@@ -70679,7 +70686,7 @@ Blue-black skin with sloughing tissue.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, pathogenesis, clinical and oral features and management of diphtheria.
 * **Short Notes (5 Marks each):** (a) Diphtheritic membrane; (b) Antitoxin therapy; (c) Complications of diphtheria.
 * **Brief Answers (2 Marks each):** (1) Bull neck; (2) Klebs-Loeffler bacillus; (3) Soft palate paralysis in diphtheria.
@@ -70825,7 +70832,7 @@ Active immunization with **diphtheria toxoid**.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay; use in a differential diagnosis of cervical lymphadenopathy.
 * **Short Notes (5 Marks each):** (a) Cat scratch disease; (b) Diagnostic criteria of cat scratch disease.
 * **Brief Answers (2 Marks each):** (1) Oculoglandular syndrome of Parinaud; (2) Organism of cat scratch disease; (3) How the node is aspirated.
@@ -70941,7 +70948,7 @@ Non-pruritic macular or maculopapular rash, thrombocytopenia, pneumonia, conjunc
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay.
 * **Short Notes (5 Marks each):** (a) Tularemia and its oral manifestations.
 * **Brief Answers (2 Marks each):** (1) Rabbit fever; (2) Types of tularemia; (3) Tests for tularemia.
@@ -71053,7 +71060,7 @@ Cutaneous, ophthalmic, pleuropulmonary, oral and abdominal.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the pathogenesis, types, clinical and oral features and management of tetanus.
 * **Short Notes (5 Marks each):** (a) Risus sardonicus; (b) Types of tetanus; (c) Tetanus neonatorum; (d) Treatment of tetanus.
 * **Brief Answers (2 Marks each):** (1) Lock jaw; (2) Opisthotonos; (3) Tetanospasmin; (4) Cephalic tetanus.
@@ -71196,7 +71203,7 @@ Lock jaw, risus sardonicus and opisthotonos.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay.
 * **Short Notes (5 Marks each):** (a) Rhinoscleroma.
 * **Brief Answers (2 Marks each):** (1) Hebra nose; (2) Stages of rhinoscleroma; (3) Oral signs of rhinoscleroma.
@@ -71302,7 +71309,7 @@ Antibiotics to control the infection; the source names no drug or dose.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe granuloma inguinale and its oral manifestations.
 * **Short Notes (5 Marks each):** (a) Oral lesions of granuloma inguinale; (b) Donovan bodies.
 * **Brief Answers (2 Marks each):** (1) Pseudobubo; (2) Safety-pin appearance; (3) Three oral types.
@@ -71420,7 +71427,7 @@ Antibiotics to control the infection; the source names no drug or dose.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay.
 * **Short Notes (5 Marks each):** (a) Lymphogranuloma venereum and its oral manifestations.
 * **Brief Answers (2 Marks each):** (1) Groove sign; (2) Organism of LGV; (3) Tongue in LGV.
@@ -71788,7 +71795,7 @@ Herpes simplex; varicella zoster (chickenpox, herpes zoster, postherpetic neural
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the etiopathogenesis and clinical forms of herpes simplex infection.
 * **Short Notes (5 Marks each):** (a) Latency and reactivation of HSV; (b) Herpetic whitlow; (c) Herpetic eczema.
 * **Brief Answers (2 Marks each):** (1) Scrumpox; (2) HSV-1 versus HSV-2; (3) Herpes of the newborn; (4) Herpetic meningoencephalitis.
@@ -71923,7 +71930,7 @@ Herpes simplex; varicella zoster (chickenpox, herpes zoster, postherpetic neural
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, differential diagnosis and management of primary herpetic gingivostomatitis.
 * **Short Notes (5 Marks each):** (a) Acute herpetic gingivostomatitis; (b) Acute marginal gingivitis in herpes.
 * **Brief Answers (2 Marks each):** (1) Incubation period; (2) Lipschutz bodies; (3) Size of herpetic ulcers.
@@ -72035,7 +72042,7 @@ Herpes simplex; varicella zoster (chickenpox, herpes zoster, postherpetic neural
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe recurrent herpes simplex infection and its management.
 * **Short Notes (5 Marks each):** (a) Herpes labialis; (b) Recurrent intraoral herpes; (c) HSV in immunocompromised patients.
 * **Brief Answers (2 Marks each):** (1) Trigger factors; (2) Prodrome of herpes labialis; (3) Asymptomatic shedding.
@@ -72171,7 +72178,7 @@ Acyclovir, valacyclovir or famciclovir for **5 to 10 days** in symptomatic patie
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Give the differential diagnosis, laboratory diagnosis and management of herpes simplex infection.
 * **Short Notes (5 Marks each):** (a) Differential diagnosis of herpetic gingivostomatitis; (b) Laboratory diagnosis of HSV; (c) Antiviral drugs in herpes simplex.
 * **Brief Answers (2 Marks each):** (1) Cytology of herpes; (2) Tissue culture of HSV; (3) Drugs for pain relief.
@@ -72313,7 +72320,7 @@ Vaccines were under development when the book was written.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the pathogenesis, clinical features, oral manifestations and management of chickenpox.
 * **Short Notes (5 Marks each):** (a) Dewdrop on rose petal appearance; (b) Pathogenesis of varicella zoster infection; (c) Oral lesions of chickenpox.
 * **Brief Answers (2 Marks each):** (1) Meaning of zoster; (2) Complications of chickenpox; (3) Vaccine schedule; (4) Why aspirin is avoided.
@@ -72456,7 +72463,7 @@ Live attenuated vaccine at **12 and 18 months**, usually combined with **MMR**.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, oral manifestations, diagnosis and management of herpes zoster.
 * **Short Notes (5 Marks each):** (a) Trigeminal zoster; (b) Hutchinson's sign; (c) Zoster in the immunocompromised patient; (d) Herpes zoster versus recurrent herpes simplex.
 * **Brief Answers (2 Marks each):** (1) Zoster sine herpete; (2) The 72 hour rule; (3) Dental sequelae of zoster.
@@ -72721,7 +72728,7 @@ Live attenuated zoster vaccine after **60 years**; antiviral drugs early.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, oral manifestations and management of measles.
 * **Short Notes (5 Marks each):** (a) Koplik's spots; (b) Complications of measles; (c) Prevention of measles.
 * **Brief Answers (2 Marks each):** (1) Rubeola; (2) Grains of salt appearance; (3) Passive immunization.
@@ -72851,7 +72858,7 @@ Isolation; analgesic and antipyretic. **No drug has proved useful;** ribavirin, 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay.
 * **Short Notes (5 Marks each):** (a) Rubella; (b) Congenital rubella syndrome.
 * **Brief Answers (2 Marks each):** (1) Forschheimer's sign; (2) Nodes in rubella; (3) Rubella vaccine.
@@ -73185,7 +73192,7 @@ The source gives no treatment for this disease; it lasts 3 to 7 days *(TOM p748)
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay.
 * **Short Notes (5 Marks each):** (a) Acute lymphonodular pharyngitis.
 * **Brief Answers (2 Marks each):** (1) Virus; (2) Difference from herpangina; (3) Temperature in the disease.
@@ -73281,7 +73288,7 @@ Self-limiting in **one to two weeks**. Antipyretic, topical anesthetic, and prop
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe cytomegalovirus infection and its oral manifestations.
 * **Short Notes (5 Marks each):** (a) Oral lesions of cytomegalovirus; (b) Owl's eye appearance.
 * **Brief Answers (2 Marks each):** (1) HHV-5; (2) Transmission of CMV; (3) CMV chorioretinitis; (4) Risk to dental staff.
@@ -73397,7 +73404,7 @@ Self-limiting in **one to two weeks**. Antipyretic, topical anesthetic, and prop
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay.
 * **Short Notes (5 Marks each):** (a) Foot and mouth disease.
 * **Brief Answers (2 Marks each):** (1) Aphthous fever; (2) How man is infected; (3) Oral sites.
@@ -73499,7 +73506,7 @@ The source gives no treatment.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay.
 * **Short Notes (5 Marks each):** (a) Condyloma acuminatum; (b) Management of oral venereal warts.
 * **Brief Answers (2 Marks each):** (1) Juvenile onset respiratory papillomatosis; (2) Virus of condyloma acuminatum; (3) Condyloma acuminatum versus latum.
@@ -73615,7 +73622,7 @@ The source gives no treatment.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay.
 * **Short Notes (5 Marks each):** (a) Verruca vulgaris.
 * **Brief Answers (2 Marks each):** (1) HPV types of the common wart; (2) Cutaneous horn; (3) Action of cryotherapy.
@@ -73716,7 +73723,7 @@ Hyperkeratotic stratified squamous epithelium in **finger-like projections**, wi
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay.
 * **Short Notes (5 Marks each):** (a) Molluscum contagiosum.
 * **Brief Answers (2 Marks each):** (1) Molluscum bodies; (2) Incubation period; (3) Topical agents used.
@@ -73949,7 +73956,7 @@ Airway obstruction, **splenic rupture**, progressive neurological involvement, h
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not set as a long essay now.
 * **Short Notes (5 Marks each):** (a) Smallpox and its eradication.
 * **Brief Answers (2 Marks each):** (1) Date of eradication; (2) Oral lesions of smallpox; (3) Smallpox versus chickenpox.
@@ -74043,7 +74050,7 @@ Immunization is called essential in early life (a statement from the time of the
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay.
 * **Short Notes (5 Marks each):** (a) Chikungunya and its oral manifestations.
 * **Brief Answers (2 Marks each):** (1) Vector of chikungunya; (2) Skin signs; (3) Oral signs.
@@ -74148,7 +74155,7 @@ No treatment is available. Analgesics for symptoms.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the deep fungal infections and discuss their oral manifestations and drug treatment.
 * **Short Notes (5 Marks each):** (a) General characters of fungi; (b) Laboratory diagnosis of fungal infection; (c) Antifungal drugs.
 * **Brief Answers (2 Marks each):** (1) Mycology; (2) Aflatoxin; (3) Three forms of pathogenic fungi; (4) Uses of amphotericin B.
@@ -74425,7 +74432,7 @@ There is **no satisfactory classification** of fungal disease.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay.
 * **Short Notes (5 Marks each):** (a) African histoplasmosis.
 * **Brief Answers (2 Marks each):** (1) Histoplasma duboisii; (2) Jaw involvement in African histoplasmosis.
@@ -74522,7 +74529,7 @@ Multiple skin lesions with loose teeth.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, oral manifestations, radiographic features and management of blastomycosis.
 * **Short Notes (5 Marks each):** (a) Blastomycosis; (b) Blastomycosis versus squamous cell carcinoma.
 * **Brief Answers (2 Marks each):** (1) Gilchrist disease; (2) Pseudoepitheliomatous hyperplasia; (3) Skin lesion of blastomycosis.
@@ -74809,7 +74816,7 @@ Nose, palate and neurological signs together. Microscopy: **non-septate hyphae b
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay.
 * **Short Notes (5 Marks each):** (a) Cryptococcosis and its oral manifestations.
 * **Brief Answers (2 Marks each):** (1) Torulosis; (2) Coin lesion; (3) Capsule of Cryptococcus.
@@ -74916,7 +74923,7 @@ Brown skin lesions, neurological signs and an oral ulcer. Gram positive capsulat
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay.
 * **Short Notes (5 Marks each):** (a) Coccidioidomycosis.
 * **Brief Answers (2 Marks each):** (1) Valley fever; (2) Skin signs of coccidioidomycosis; (3) Cause of death.
@@ -75024,7 +75031,7 @@ Respiratory symptoms with an oral ulcer. Biopsy: mononuclear cells, lymphocytes,
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay.
 * **Short Notes (5 Marks each):** (a) Paracoccidioidomycosis.
 * **Brief Answers (2 Marks each):** (1) Lutz disease; (2) Mulberry-like ulceration; (3) Endocrine effect.
@@ -75124,7 +75131,7 @@ Lung signs with mulberry-like ulcers. The organism is **larger than the North Am
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay.
 * **Short Notes (5 Marks each):** (a) Geotrichosis.
 * **Brief Answers (2 Marks each):** (1) Shape of Geotrichum; (2) Geotrichosis versus candidiasis.
@@ -75218,7 +75225,7 @@ Topical and systemic **nystatin and amphotericin B**.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay.
 * **Short Notes (5 Marks each):** (a) Sporotrichosis; (b) Jaw lesion of sporotrichosis.
 * **Brief Answers (2 Marks each):** (1) Sporotrichotic chancre; (2) Drug for sporotrichosis; (3) Causes of sporotrichosis.
@@ -75328,7 +75335,7 @@ Oral **potassium iodide** in suitable doses.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay.
 * **Short Notes (5 Marks each):** (a) Rhinosporidiosis.
 * **Brief Answers (2 Marks each):** (1) Oral site of rhinosporidiosis; (2) Sporangium; (3) Treatment.
@@ -75426,7 +75433,7 @@ Pedunculated wart, nasal polyp and a soft palatal growth. **Sporangia** with man
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical forms, oral manifestations and management of aspergillosis.
 * **Short Notes (5 Marks each):** (a) Aspergillosis; (b) Aspergilloma; (c) Oral aspergillosis in hematological malignancy.
 * **Brief Answers (2 Marks each):** (1) Common species; (2) Antrolith; (3) Allergic fungal sinusitis.
@@ -75547,7 +75554,7 @@ Gray oral ulcer with nasal infection and chest pain. The organism is seen on **b
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay.
 * **Short Notes (5 Marks each):** (a) Leishmaniasis and its oral manifestations; (b) Kala azar.
 * **Brief Answers (2 Marks each):** (1) Vector; (2) Incubation of visceral leishmaniasis; (3) Drug of choice.
@@ -75661,7 +75668,7 @@ Facial pigmentation with edematous gingiva. The organism is isolated from the le
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set as a long essay.
 * **Short Notes (5 Marks each):** (a) Trichinosis.
 * **Brief Answers (2 Marks each):** (1) Source of trichinosis; (2) Trismus in trichinosis; (3) Blood finding.
@@ -75893,7 +75900,7 @@ Remove any **head support** from the chair first: it flexes the neck and makes t
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the symptoms and signs of cardiovascular disease and the examination of the heart.
 * **Short Notes (5 Marks each):** (a) Heart sounds; (b) Cyanosis; (c) Dyspnea and orthopnea.
 * **Brief Answers (2 Marks each):** (1) Apex beat; (2) Murmur; (3) Clubbing; (4) Palpitation.
@@ -76027,7 +76034,7 @@ Remove any **head support** from the chair first: it flexes the neck and makes t
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss antibiotic prophylaxis for dental procedures in patients with cardiovascular disease.
 * **Short Notes (5 Marks each):** (a) Cardiac conditions that need prophylaxis; (b) Dental procedures that do not need prophylaxis; (c) Cardiac transplantation.
 * **Brief Answers (2 Marks each):** (1) Prophylactic dose of amoxicillin; (2) Regimen in penicillin allergy; (3) Prophylaxis for intraligamentary injection.
@@ -76168,7 +76175,7 @@ Remove any **head support** from the chair first: it flexes the neck and makes t
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define angina pectoris. Describe its types, clinical features, diagnosis, management and dental considerations.
 * **Short Notes (5 Marks each):** (a) Types of angina; (b) Angina in the dental chair; (c) Anginal pain versus dental pain.
 * **Brief Answers (2 Marks each):** (1) Prinzmetal's angina; (2) Unstable angina; (3) Dose of sublingual nitroglycerine.
@@ -76319,7 +76326,7 @@ Avoid exertion and walking uphill; **diazepam 5 to 10 mg 6 to 8 hourly**; nitrat
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, diagnosis, management and dental considerations of myocardial infarction.
 * **Short Notes (5 Marks each):** (a) Diagnosis of myocardial infarction; (b) Emergency management in the dental office; (c) Dental care after an infarct.
 * **Brief Answers (2 Marks each):** (1) Cold spot; (2) Prophylactic lidocaine; (3) Serum enzymes in infarction.
@@ -76453,7 +76460,7 @@ Ischemia and necrosis spread from the **subendocardial to the subpericardial** r
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, diagnostic criteria, management and dental considerations of rheumatic fever.
 * **Short Notes (5 Marks each):** (a) Jones criteria; (b) Prophylaxis of rheumatic fever; (c) Dental care in rheumatic heart disease.
 * **Brief Answers (2 Marks each):** (1) Chorea; (2) Erythema marginatum; (3) Peak age of rheumatic fever.
@@ -76725,7 +76732,7 @@ Semisitting rest, then oxygen, then diazepam very slowly, then the physician. Me
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the pathogenesis, clinical features, diagnosis, management and prevention of infective endocarditis.
 * **Short Notes (5 Marks each):** (a) Duke criteria; (b) The mouth as a source of endocarditis; (c) Prevention of endocarditis in dental practice.
 * **Brief Answers (2 Marks each):** (1) Vegetation; (2) Oral bacteremia; (3) Osler's nodes and Janeway lesions.
@@ -76876,7 +76883,7 @@ Valvular disease with **unexplained fever for a week or more**, embolic phenomen
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define congestive cardiac failure. Describe its classification, causes, features, management and dental considerations.
 * **Short Notes (5 Marks each):** (a) High output and low output failure; (b) Acute pulmonary edema in the dental office.
 * **Brief Answers (2 Marks each):** (1) First line drug in cardiac failure; (2) Oral sign of cardiac failure.
@@ -76987,7 +76994,7 @@ Valvular disease with **unexplained fever for a week or more**, embolic phenomen
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the types, oral manifestations and dental management of congenital heart disease.
 * **Short Notes (5 Marks each):** (a) Oral manifestations of congenital heart disease; (b) Coarctation of the aorta; (c) Persistent ductus arteriosus.
 * **Brief Answers (2 Marks each):** (1) Skimmed milk teeth; (2) Atrial septal defect.
@@ -77109,7 +77116,7 @@ Breathlessness, inability to thrive, growth retardation, **central cyanosis**.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the types, predisposing factors, clinical features, management and dental considerations of bronchial asthma.
 * **Short Notes (5 Marks each):** (a) Status asthmaticus; (b) Extrinsic and intrinsic asthma; (c) Acute asthma in the dental chair.
 * **Brief Answers (2 Marks each):** (1) Omalizumab; (2) Drugs that can start asthma; (3) Position in asthma.
@@ -77256,7 +77263,7 @@ Symptoms, **pulmonary function test**, expiratory wheeze in the attack. **Raised
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the types, clinical features, management and dental considerations of chronic obstructive pulmonary disease.
 * **Short Notes (5 Marks each):** (a) Pink puffer and blue bloater; (b) Pulmonary foreign bodies in dentistry.
 * **Brief Answers (2 Marks each):** (1) Definition of chronic bronchitis; (2) Alpha 1-antitrypsin; (3) Why a denture is missed on a radiograph.
@@ -77386,7 +77393,7 @@ Symptoms, **pulmonary function test**, expiratory wheeze in the attack. **Raised
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features, oral manifestations and dental management of a patient with renal failure.
 * **Short Notes (5 Marks each):** (a) Oral manifestations of renal failure; (b) Uremic stomatitis; (c) Drugs avoided in dialysis patients.
 * **Brief Answers (2 Marks each):** (1) Uremic frost; (2) Peritoneal dialysis; (3) Uremic thrombopathy.
@@ -77537,7 +77544,7 @@ Headache, itching, nausea, convulsions and eventually **coma**. **Urinous breath
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the pathogenesis, clinical and radiographic features and management of renal osteodystrophy.
 * **Short Notes (5 Marks each):** (a) Radiographic features of renal osteodystrophy; (b) Vitamin D and the kidney.
 * **Brief Answers (2 Marks each):** (1) Restless leg syndrome; (2) Renal rickets.
@@ -77671,7 +77678,7 @@ Headache, itching, nausea, convulsions and eventually **coma**. **Urinous breath
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the oral manifestations and dental management of a kidney transplant patient.
 * **Short Notes (5 Marks each):** (a) Steroid cover for dental treatment; (b) Radiological features after kidney transplantation.
 * **Brief Answers (2 Marks each):** (1) Buffalo hump; (2) Side effect of cyclosporine; (3) When to resume routine dental care.
@@ -77793,7 +77800,7 @@ Demineralization with loss of trabeculation, sometimes **ground glass** appearan
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify viral hepatitis. Describe its clinical features, laboratory findings, management, prevention and dental considerations.
 * **Short Notes (5 Marks each):** (a) Hepatitis B; (b) Phases of hepatitis; (c) Prevention of hepatitis in dental practice.
 * **Brief Answers (2 Marks each):** (1) Australia antigen; (2) Delta agent; (3) Hepatitis C and lichen planus.
@@ -77952,7 +77959,7 @@ Most resolve within **4 months**; some become fulminating or chronic.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the types, clinical features, oral manifestations and management of inflammatory bowel disease.
 * **Short Notes (5 Marks each):** (a) Oral manifestations of Crohn's disease; (b) Ulcerative colitis versus Crohn's disease.
 * **Brief Answers (2 Marks each):** (1) Cobblestone mucosa; (2) Biopsy in Crohn's disease.
@@ -78058,7 +78065,7 @@ Linear ulceration and granulomatous lesion with bowel symptoms. **Biopsy: non-ne
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the oral effects of gastroesophageal reflux disease and the esophageal diseases of dental interest.
 * **Short Notes (5 Marks each):** (a) Dental erosion in reflux disease; (b) Plummer-Vinson syndrome; (c) Erosion versus caries.
 * **Brief Answers (2 Marks each):** (1) Critical pH; (2) Drug-induced esophageal ulcer; (3) Dysphagia.
@@ -78167,7 +78174,7 @@ Erosion is **irreversible**; only restoration repairs it. **Early recognition an
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define jaundice. Describe its types, causes, clinical and oral features and dental importance.
 * **Short Notes (5 Marks each):** (a) Types of jaundice; (b) Oral manifestations of jaundice.
 * **Brief Answers (2 Marks each):** (1) Gilbert's syndrome; (2) Bilirubin level at which jaundice appears.
@@ -78274,7 +78281,7 @@ Icterus on examination and raised serum bilirubin. **Send the patient to a physi
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, oral manifestations, management and dental considerations of peptic ulcer.
 * **Short Notes (5 Marks each):** (a) Vascular lesions of the lip in peptic ulcer; (b) Drug precautions in peptic ulcer.
 * **Brief Answers (2 Marks each):** (1) Coffee ground vomitus; (2) Microcherry; (3) Omeprazole.
@@ -78404,7 +78411,7 @@ Rare. Inner surface of the **labial commissure**, males more.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the pathogenesis, etiology, clinical features, diagnosis and management of Frey's syndrome.
 * **Short Notes (5 Marks each):** (a) Minor starch iodine test; (b) Pathogenesis of gustatory sweating.
 * **Brief Answers (2 Marks each):** (1) Crocodile tears; (2) Chorda tympani syndrome; (3) Botulinum toxin in Frey's syndrome.
@@ -78658,7 +78665,7 @@ Removal of a parotid tumor or the mandibular ramus, superficial parotidectomy, p
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the types, clinical features and oral importance of motor system disease.
 * **Short Notes (5 Marks each):** (a) Amyotrophic lateral sclerosis; (b) Progressive bulbar palsy.
 * **Brief Answers (2 Marks each):** (1) Lou Gehrig's disease; (2) Stork-leg appearance; (3) Riluzole.
@@ -78769,7 +78776,7 @@ Dysphagia, steppage gait, stork legs, tongue weakness and fasciculation are diag
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features, oral manifestations and management of multiple sclerosis.
 * **Short Notes (5 Marks each):** (a) Charcot's triad; (b) Oral manifestations of multiple sclerosis.
 * **Brief Answers (2 Marks each):** (1) Staccato speech; (2) Trigeminal neuralgia in multiple sclerosis.
@@ -78881,7 +78888,7 @@ Bilateral trigeminal neuralgia with speech difficulty and visual problems.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the causes, forms, oral manifestations and management of cerebral palsy.
 * **Short Notes (5 Marks each):** (a) Oral manifestations of cerebral palsy; (b) Dyskinetic cerebral palsy.
 * **Brief Answers (2 Marks each):** (1) Lead-pipe movement; (2) Sialorrhea.
@@ -78985,7 +78992,7 @@ Lead-pipe movement with hemiplegia; delayed motor skills.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify epilepsy. Describe grand mal seizure, its emergency care and the dental considerations in epilepsy.
 * **Short Notes (5 Marks each):** (a) Phases of grand mal epilepsy; (b) Emergency care of a seizure; (c) Oral effects of phenytoin.
 * **Brief Answers (2 Marks each):** (1) Status epilepticus; (2) Petit mal; (3) Drug of choice in petit mal.
@@ -79123,7 +79130,7 @@ High fever, brain tumor, head injury, hypoglycemia, hypocalcemia, drug toxicity.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, oral manifestations, management and dental considerations of Parkinson's disease.
 * **Short Notes (5 Marks each):** (a) Orofacial dyskinesia; (b) Oral effects of levodopa.
 * **Brief Answers (2 Marks each):** (1) Pill-rolling movement; (2) Triad of Parkinson's disease; (3) Bromocriptine.
@@ -79240,7 +79247,7 @@ High fever, brain tumor, head injury, hypoglycemia, hypocalcemia, drug toxicity.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the types, clinical features, oral manifestations, diagnosis and management of Wegener's granulomatosis.
 * **Short Notes (5 Marks each):** (a) Strawberry gingivitis; (b) Oral manifestations of Wegener's granulomatosis.
 * **Brief Answers (2 Marks each):** (1) Cause of death in Wegener's granulomatosis; (2) Role of cotrimoxazole.
@@ -79641,7 +79648,7 @@ Uncommon, **X-linked**. Leukocyte enzyme defect with less oxidative metabolism: 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the types, etiology, clinical, oral and radiographic features and management of scleroderma.
 * **Short Notes (5 Marks each):** (a) Oral manifestations of scleroderma; (b) Radiographic features of scleroderma; (c) Morphea.
 * **Brief Answers (2 Marks each):** (1) Raynaud's phenomenon; (2) En coup de sabre; (3) Tobacco pouch mouth; (4) Mouse facies.
@@ -79795,7 +79802,7 @@ Claw-like ulcerated fingers, Raynaud's phenomenon, shiny skin, tobacco pouch mou
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, oral manifestations, diagnostic criteria and management of Kawasaki disease.
 * **Short Notes (5 Marks each):** (a) Diagnostic criteria of Kawasaki disease; (b) Oral manifestations of Kawasaki disease.
 * **Brief Answers (2 Marks each):** (1) Strawberry tongue; (2) Cardiac sequelae of Kawasaki disease.
@@ -79904,7 +79911,7 @@ Claw-like ulcerated fingers, Raynaud's phenomenon, shiny skin, tobacco pouch mou
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical and oral features of pityriasis rosea and incontinentia pigmenti.
 * **Short Notes (5 Marks each):** (a) Pityriasis rosea; (b) Incontinentia pigmenti; (c) Stages of incontinentia pigmenti.
 * **Brief Answers (2 Marks each):** (1) Herald spot; (2) Why the name incontinentia pigmenti; (3) Teeth in Bloch-Sulzberger syndrome.
@@ -80019,7 +80026,7 @@ Both dentitions: delayed eruption, **peg and cone shaped crowns**, missing and m
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the types, clinical features and oral manifestations of acanthosis nigricans.
 * **Short Notes (5 Marks each):** (a) Malignant acanthosis nigricans; (b) Oral manifestations of acanthosis nigricans.
 * **Brief Answers (2 Marks each):** (1) Pseudoacanthosis nigricans; (2) Tongue in acanthosis nigricans.
@@ -80122,7 +80129,7 @@ Brown skin with velvety white buccal mucosa (the book prints "scleroderma" in th
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical and oral manifestations of Ehlers-Danlos syndrome and its dental importance.
 * **Short Notes (5 Marks each):** (a) Oral manifestations of Ehlers-Danlos syndrome; (b) Scars in Ehlers-Danlos syndrome.
 * **Brief Answers (2 Marks each):** (1) Gorlin sign; (2) Rubber man.
@@ -80225,7 +80232,7 @@ No specific treatment. Operate carefully: healing is poor.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, oral manifestations and management of tuberous sclerosis.
 * **Short Notes (5 Marks each):** (a) Skin lesions of tuberous sclerosis; (b) Oral lesions of tuberous sclerosis.
 * **Brief Answers (2 Marks each):** (1) Adenoma sebaceum; (2) Shagreen patch; (3) Ash-leaf spot.
@@ -80333,7 +80340,7 @@ Anticonvulsants for seizures. **Phenytoin makes oral hygiene very important.**
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the benign spots and growths of the facial skin that a dentist may see.
 * **Short Notes (5 Marks each):** (a) Seborrheic keratosis; (b) Melasma; (c) Actinic lentigo; (d) Sebaceous hyperplasia.
 * **Brief Answers (2 Marks each):** (1) Leser-Trelat sign; (2) Dermatosis papulosa nigra; (3) Mask of pregnancy.
@@ -80441,7 +80448,7 @@ Anticonvulsants for seizures. **Phenytoin makes oral hygiene very important.**
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe xeroderma pigmentosum and its oral importance.
 * **Short Notes (5 Marks each):** (a) Xeroderma pigmentosum; (b) Clouston syndrome; (c) Dental management of hidrotic ectodermal dysplasia.
 * **Brief Answers (2 Marks each):** (1) DNA defect in xeroderma pigmentosum; (2) Triad of Clouston syndrome.
@@ -80542,7 +80549,7 @@ Anticonvulsants for seizures. **Phenytoin makes oral hygiene very important.**
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the types, clinical features and oral manifestations of muscular dystrophy.
 * **Short Notes (5 Marks each):** (a) Oral manifestations of muscular dystrophy; (b) Types of muscular dystrophy.
 * **Brief Answers (2 Marks each):** (1) Tapir lips; (2) Waddling gait.
@@ -80654,7 +80661,7 @@ Anticonvulsants for seizures. **Phenytoin makes oral hygiene very important.**
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the types and clinical features of the myotonias.
 * **Short Notes (5 Marks each):** (a) Dystrophic myotonia; (b) Paramyotonia.
 * **Brief Answers (2 Marks each):** (1) Percussion contraction; (2) Swan neck; (3) Thomsen's disease.
@@ -80763,7 +80770,7 @@ Scattered enlarged fibers; **central nuclei in long rows**; true hypertrophy in 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features and management of Meige's syndrome.
 * **Short Notes (5 Marks each):** (a) Hemifacial spasm; (b) Oromandibular dystonia.
 * **Brief Answers (2 Marks each):** (1) Blepharospasm; (2) Site of nerve compression in hemifacial spasm.
@@ -80870,7 +80877,7 @@ Scattered enlarged fibers; **central nuclei in long rows**; true hypertrophy in 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features, oral manifestations and management of myasthenia gravis.
 * **Short Notes (5 Marks each):** (a) Oral manifestations of myasthenia gravis; (b) Role of the thymus.
 * **Brief Answers (2 Marks each):** (1) Sorrowful face; (2) Lymphorrhage; (3) Plasmapheresis.
@@ -80991,7 +80998,7 @@ Scattered enlarged fibers; **central nuclei in long rows**; true hypertrophy in 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical, oral, radiographic and laboratory features of dermatomyositis.
 * **Short Notes (5 Marks each):** (a) Oral manifestations of dermatomyositis; (b) Calcinosis in dermatomyositis.
 * **Brief Answers (2 Marks each):** (1) Heliotrope rash; (2) Pulp change in dermatomyositis.
@@ -81103,7 +81110,7 @@ Severe **calcification and obliteration of the pulp chambers** in both dentition
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features, oral manifestations and management of Moebius syndrome.
 * **Short Notes (5 Marks each):** (a) Oral manifestations of Moebius syndrome.
 * **Brief Answers (2 Marks each):** (1) Nerves involved in Moebius syndrome; (2) Poland anomaly.
@@ -81209,7 +81216,7 @@ Oral physician, pedodontist, orthodontist, oral surgeon. Occlusal, ocular and or
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify primary immune deficiency. Describe the clinical and oral features and dental management.
 * **Short Notes (5 Marks each):** (a) DiGeorge's syndrome; (b) Sex-linked agammaglobulinemia; (c) Dental management in immune deficiency.
 * **Brief Answers (2 Marks each):** (1) Ataxia telangiectasia; (2) Blood transfusion in IgA deficiency.
@@ -81300,7 +81307,7 @@ Oral physician, pedodontist, orthodontist, oral surgeon. Occlusal, ocular and or
 
 <a id='om_m30_drug_allergy'></a>
 ## Drug Allergy and Anaphylaxis
-**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+**Category:** Oral Medicine: Systemic Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
 
 ### High-Yield Key Points
 - IgE on mast cells releases histamine and SRS-A (TOM p805).
@@ -81320,7 +81327,7 @@ Oral physician, pedodontist, orthodontist, oral surgeon. Occlusal, ocular and or
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the mechanism, clinical types and management of drug allergy in dental practice.
 * **Short Notes (5 Marks each):** (a) Management of anaphylaxis; (b) Angioneurotic edema; (c) Serum sickness.
 * **Brief Answers (2 Marks each):** (1) SRS-A; (2) Dose of epinephrine in angioneurotic edema.
@@ -81384,6 +81391,8 @@ Oral physician, pedodontist, orthodontist, oral surgeon. Occlusal, ocular and or
 6. IV infusion. 7. Monitor pulse, pressure and breathing. 8. **Hydrocortisone 100 mg IV.** 9. Antihistamine. 10. Physician and hospital.
 
 **[NOTE]** Current guidelines give IM epinephrine at once in anaphylaxis, without waiting for a blood pressure of 60 (extra, not in the source).
+
+**[WARNING]** The "0.2 mL slowly IV" for angioneurotic edema is printed for **1:1000** *(TOM p806)*, but the same book keeps 1:1000 for IM and SC and only **1:10 000 for IV** *(TOM p993)*. Do not give undiluted 1:1000 IV; the first choice today is IM into the outer thigh (extra).
 
 
 #### 6. Viva Pearls & Must-Draw
@@ -81459,7 +81468,7 @@ Oral physician, pedodontist, orthodontist, oral surgeon. Occlusal, ocular and or
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the causes, stages, clinical features and management of syncope in the dental office.
 * **Short Notes (5 Marks each):** (a) Presyncope; (b) Clinical features and management of shock.
 * **Brief Answers (2 Marks each):** (1) Other names for syncope; (2) Types of shock; (3) Ammonia ampule.
@@ -81742,7 +81751,7 @@ Osteoporosis, infantile cortical hyperostosis, osteopetrosis, osteogenesis imper
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the etiopathogenesis and classification of fibrous dysplasia, and describe each type.
 * **Short Notes (5 Marks each):** (a) Etiology of fibrous dysplasia; (b) Classification of fibrous dysplasia; (c) Subclinical fibrous dysplasia.
 * **Brief Answers (2 Marks each):** (1) GNAS I; (2) Monomelic; (3) Synonyms of fibrous dysplasia; (4) Jaffe type.
@@ -81870,7 +81879,7 @@ An **unsuspected lesion found by accident on a routine radiograph**, with no cli
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features and oral manifestations of the monostotic and polyostotic types of fibrous dysplasia.
 * **Short Notes (5 Marks each):** (a) McCune-Albright's syndrome; (b) Craniofacial fibrous dysplasia; (c) Oral manifestations of monostotic fibrous dysplasia.
 * **Brief Answers (2 Marks each):** (1) Cafe-au-lait spots; (2) Precocious puberty; (3) Dental anomalies in fibrous dysplasia; (4) Most common jaw site.
@@ -81939,7 +81948,7 @@ Expansion and **ballooning** of the jaws, facial asymmetry; **disturbed eruption
 #### 7. Viva Pearls & Must-Draw
 
 * **Maxilla, premolar-molar, painless, buccal** is the one-line description of the jaw lesion *(TOM p813)*.
-* The two books **disagree on the age** of the monostotic type: under 10 years *(TOM p812)*, older age group *(DMR p652)*. State both.
+* **Answer: it starts in childhood or adolescence** and is often found later. The books: under 10 years *(TOM p812)*, older age group *(DMR p652)*.
 
 **Must-draw:** A face with a one-sided maxillary swelling, a cafe-au-lait patch, and an orbit pushed up with nerve foramina narrowed. View the vector diagram in the **Diagrams & Spotters** tab.
 
@@ -82013,7 +82022,7 @@ Expansion and **ballooning** of the jaws, facial asymmetry; **disturbed eruption
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the radiographic features of fibrous dysplasia in its early, mixed and mature stages.
 * **Short Notes (5 Marks each):** (a) Obisesan's classification; (b) Craniofacial fibrous dysplasia on radiographs; (c) CT features.
 * **Brief Answers (2 Marks each):** (1) Orange peel appearance; (2) Ground glass appearance; (3) Thumb print appearance; (4) Pagetoid type.
@@ -82169,7 +82178,7 @@ Abnormal trabeculae are **shorter, thinner, irregular and more numerous**. Matur
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the diagnosis, differential diagnosis and management of fibrous dysplasia.
 * **Short Notes (5 Marks each):** (a) Fibrous dysplasia versus ossifying fibroma; (b) Fibrous dysplasia versus Paget's disease; (c) Histology of fibrous dysplasia.
 * **Brief Answers (2 Marks each):** (1) Chinese character trabeculae; (2) Osseous contouring; (3) Serum alkaline phosphatase in fibrous dysplasia.
@@ -82323,7 +82332,7 @@ In the maxilla *(DMR p659)*: bone altered around teeth **without displacement fr
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the classification, clinical features, radiographic features and management of juvenile ossifying fibroma.
 * **Short Notes (5 Marks each):** (a) Juvenile ossifying fibroma; (b) Psammomatoid variant; (c) Juvenile ossifying fibroma versus ossifying fibroma.
 * **Brief Answers (2 Marks each):** (1) Slootweg's classification; (2) Psammoma-like ossicles; (3) Synonyms.
@@ -82354,7 +82363,7 @@ The WHO type is restricted to lesions that fit the **1992 WHO monograph**.
 * **Under 15 years.** Both jaws equally, though one report favors the maxilla *(TOM)*.
 * **Swelling** is the presenting symptom.
 * **Pressure effects:** nasal obstruction, exophthalmos, proptosis; sometimes **permanent blindness**. **Meningitis** from intracranial extension *(TOM)*.
-* DMR says it is "**neither fatal nor locally invasive**" *(DMR p659)*. TOM's list of complications does not agree; quote both.
+* DMR says it is "**neither fatal nor locally invasive**" *(DMR p659)*. **Answer:** benign, but **locally aggressive**, as TOM's list of complications shows.
 
 
 #### 4. Radiographs, Diagnosis and Treatment
@@ -82603,7 +82612,7 @@ Rapid growth to **7 to 8 years**; static or slow until **puberty**; then the max
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss central giant cell granuloma under types, clinical features, radiographic features, differential diagnosis and management.
 * **Short Notes (5 Marks each):** (a) Central giant cell granuloma; (b) Giant cell tumor versus giant cell granuloma; (c) Medical management of central giant cell granuloma.
 * **Brief Answers (2 Marks each):** (1) Synonyms; (2) Recurrence rate; (3) Wispy septa; (4) Conditions with giant cells in the jaw.
@@ -82770,7 +82779,7 @@ Loose fibrillar stroma with proliferating **fibroblasts**, small capillaries and
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the etiology, clinical features, oral manifestations and complications of Paget's disease.
 * **Short Notes (5 Marks each):** (a) Etiology of Paget's disease; (b) Oral manifestations of Paget's disease; (c) Complications of Paget's disease.
 * **Brief Answers (2 Marks each):** (1) Osteitis deformans; (2) Simian appearance; (3) Slow virus theory; (4) Extraction in Paget's disease.
@@ -82841,7 +82850,7 @@ Deformity, limb fracture, compression of the spine, giant cell lesions, **renal 
 #### 7. Viva Pearls & Must-Draw
 
 * **Hat, hearing, hips and denture:** ask about all four *(TOM p821-822)*.
-* Books differ on **pain** (consistent or inconsistent) and on **places**. State both *(TOM p821; DMR p662-663)*.
+* **Pain:** the most common complaint when there are symptoms, though many patients have none. **Places:** pelvis, spine, femur, skull; in the jaws, maxilla more than mandible *(TOM p821; DMR p662-663)*.
 
 **Must-draw:** A stooped figure with a large skull, curved spine and bowed legs, and a broad flat palate beside it. View the vector diagram in the **Diagrams & Spotters** tab.
 
@@ -82912,7 +82921,7 @@ Deformity, limb fracture, compression of the spine, giant cell lesions, **renal 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the radiographic stages, laboratory findings, differential diagnosis and management of Paget's disease.
 * **Short Notes (5 Marks each):** (a) Radiographic features of Paget's disease; (b) Osteoporosis circumscripta; (c) Medical management of Paget's disease.
 * **Brief Answers (2 Marks each):** (1) Cotton wool appearance; (2) Lincoln's sign; (3) Mosaic bone; (4) Hypercementosis.
@@ -83228,7 +83237,7 @@ Painless expansion with mixed or opaque lesions in **four quadrants** and active
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the nomenclature, clinical features, radiographic features, differential diagnosis and management of cemento-ossifying fibroma.
 * **Short Notes (5 Marks each):** (a) Nomenclature of cemento-ossifying fibroma; (b) Radiographic features of ossifying fibroma; (c) Cemento-ossifying fibroma versus cementoblastoma.
 * **Brief Answers (2 Marks each):** (1) Giant ossifying fibroma; (2) Flocculent pattern; (3) WHO 1992; (4) Origin.
@@ -83405,7 +83414,7 @@ Many **fibroblasts with flat elongated nuclei** in interlacing collagen; **Chine
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical and radiographic features of peripheral ossifying fibroma.
 * **Short Notes (5 Marks each):** (a) Peripheral ossifying fibroma; (b) Radiographic features of peripheral ossifying fibroma.
 * **Brief Answers (2 Marks each):** (1) Irritants; (2) Low penetration film.
@@ -83499,7 +83508,7 @@ No biopsy, differential diagnosis or management is given under this heading, and
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss osteoporosis under types, mechanism of bone loss, clinical and radiographic features and management.
 * **Short Notes (5 Marks each):** (a) Mechanism of bone loss in osteoporosis; (b) Radiographic features in the jaws; (c) Drugs in osteoporosis.
 * **Brief Answers (2 Marks each):** (1) Colles' fracture; (2) Osteopenia; (3) DEXA; (4) Secondary osteoporosis.
@@ -83667,7 +83676,7 @@ Both books place facts here that match their account of **osteopetrosis**: persi
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features, radiographic features and differential diagnosis of infantile cortical hyperostosis.
 * **Short Notes (5 Marks each):** (a) Caffey's disease; (b) Radiographic features of Caffey's disease; (c) Caffey's disease versus osteomyelitis.
 * **Brief Answers (2 Marks each):** (1) Two forms; (2) Commonest bones; (3) Laboratory findings.
@@ -83790,7 +83799,7 @@ Anemia, leukocytosis, monocytosis, **raised ESR** and alkaline phosphatase.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss osteopetrosis under types, clinical features, oral manifestations, radiographic features and management.
 * **Short Notes (5 Marks each):** (a) Types of osteopetrosis; (b) Oral manifestations of osteopetrosis; (c) Radiographic features of osteopetrosis.
 * **Brief Answers (2 Marks each):** (1) Marble bone disease; (2) Bladder of lard; (3) Melorheostosis; (4) Extraction in osteopetrosis.
@@ -83948,7 +83957,7 @@ Anemia, leukocytosis, monocytosis, **raised ESR** and alkaline phosphatase.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the pathogenesis, types, clinical features, oral manifestations and radiographic features of osteogenesis imperfecta.
 * **Short Notes (5 Marks each):** (a) Blue sclera; (b) Oral manifestations of osteogenesis imperfecta; (c) Clinical types of osteogenesis imperfecta.
 * **Brief Answers (2 Marks each):** (1) Vrolik's type; (2) Osteopsathyrosis; (3) Wormian bones.
@@ -84070,7 +84079,7 @@ Treat the **fractures**. Treat the **teeth as in dentinogenesis imperfecta**.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the causes, types, clinical features and radiographic features of leontiasis ossea.
 * **Short Notes (5 Marks each):** (a) Leontiasis ossea; (b) Three types of leontiasis ossea.
 * **Brief Answers (2 Marks each):** (1) Meaning of the term; (2) W-shaped mandible; (3) Causes.
@@ -84174,7 +84183,7 @@ Treat the **fractures**. Treat the **teeth as in dentinogenesis imperfecta**.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical and radiographic features of progressive systemic sclerosis in the jaws, with the differential diagnosis.
 * **Short Notes (5 Marks each):** (a) Scleroderma: radiographic features; (b) Causes of widened periodontal ligament space.
 * **Brief Answers (2 Marks each):** (1) Mandibular erosions in scleroderma; (2) Risk at the mandibular angle.
@@ -84278,7 +84287,7 @@ Bone loss at the **mandibular angle may lead to fracture**: take **periodic radi
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe Pierre Robin syndrome: triad, sequence of events, clinical features and management.
 * **Short Notes (5 Marks each):** (a) Pierre Robin syndrome; (b) Triad of Pierre Robin syndrome.
 * **Brief Answers (2 Marks each):** (1) Bird facies; (2) Glossoptosis; (3) Robin anomalad.
@@ -84369,7 +84378,7 @@ Bone loss at the **mandibular angle may lead to fracture**: take **periodic radi
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the etiology, clinical features and oral manifestations of Marfan's syndrome.
 * **Short Notes (5 Marks each):** (a) Marfan's syndrome; (b) Oral manifestations of Marfan's syndrome.
 * **Brief Answers (2 Marks each):** (1) Arachnodactyly; (2) Ectopia lentis; (3) Cardiovascular complications.
@@ -84592,7 +84601,7 @@ Bone loss at the **mandibular angle may lead to fracture**: take **periodic radi
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the pathogenesis, clinical features, oral manifestations and radiographic features of achondroplasia.
 * **Short Notes (5 Marks each):** (a) Achondroplasia; (b) Radiographic features of achondroplasia.
 * **Brief Answers (2 Marks each):** (1) Chondrodystrophia fetalis; (2) Relative prognathism; (3) Narrow foramen magnum.
@@ -84690,7 +84699,7 @@ The **zone of provisional calcification** is retarded or absent. Cartilage colum
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the acute and chronic features, radiographic features and management of fluoride toxicity.
 * **Short Notes (5 Marks each):** (a) Skeletal fluorosis; (b) Management of acute fluoride toxicity.
 * **Brief Answers (2 Marks each):** (1) Radiographic features; (2) Use of calcium gluconate; (3) Two forms of toxicity.
@@ -84789,7 +84798,7 @@ TOM gives one mixed list; the split into acute and chronic is DMR's. Both mentio
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical and radiographic features of generalized cortical hyperostosis and compare it with Caffey's disease.
 * **Short Notes (5 Marks each):** (a) Van Buchem disease; (b) Cranial nerve effects.
 * **Brief Answers (2 Marks each):** (1) Inheritance; (2) Site of new bone; (3) Biopsy.
@@ -84877,7 +84886,7 @@ TOM gives one mixed list; the split into acute and chronic is DMR's. Both mentio
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the pathogenesis, clinical features, radiographic features and management of massive osteolysis.
 * **Short Notes (5 Marks each):** (a) Massive osteolysis; (b) Management of vanishing bone disease.
 * **Brief Answers (2 Marks each):** (1) Phantom bone; (2) Gorham syndrome; (3) Biopsy.
@@ -84990,7 +84999,7 @@ A **proliferative vascular and connective tissue response** of unknown mechanism
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define AIDS. Describe its epidemiology, risk groups and modes of transmission.
 * **Short Notes (5 Marks each):** (a) WHO definition of AIDS; (b) Modes of transmission of HIV; (c) Risk groups.
 * **Brief Answers (2 Marks each):** (1) Expand AIDS; (2) Perinatal transmission; (3) HIV in saliva.
@@ -85124,7 +85133,7 @@ These figures are the book's own and are dated.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the structure and nomenclature of HIV.
 * **Short Notes (5 Marks each):** (a) Structure of HIV; (b) History of the name HIV.
 * **Brief Answers (2 Marks each):** (1) Provirus; (2) HTLV-III; (3) Enzymes of HIV.
@@ -85232,7 +85241,7 @@ Extremely sensitive to **heat**: boiling and autoclaving are very effective.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the mechanism of action of HIV and how AIDS develops.
 * **Short Notes (5 Marks each):** (a) Window period; (b) Role of CD4 cells in AIDS.
 * **Brief Answers (2 Marks each):** (1) gp120; (2) CCR-5; (3) CD4 count that defines AIDS.
@@ -85334,7 +85343,7 @@ About **1 to 3 months**. The person can infect others.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the 1993 revised classification system for HIV infection.
 * **Short Notes (5 Marks each):** (a) Category B conditions; (b) Category C conditions; (c) CD4 categories.
 * **Brief Answers (2 Marks each):** (1) A3; (2) Three conditions added in 1993.
@@ -85461,7 +85470,7 @@ Attributed to HIV or to defective cell-mediated immunity, or with a course or ma
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the WHO clinical staging of HIV/AIDS.
 * **Short Notes (5 Marks each):** (a) WHO clinical stage 3; (b) USPHS-CDC classification; (c) Walter Reed staging.
 * **Brief Answers (2 Marks each):** (1) Oral lesions of stage 2; (2) Platelet limit of stage 3.
@@ -85582,7 +85591,7 @@ Uses CD4 count, skin-test response, lymphadenopathy, oral candidiasis and opport
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical features of AIDS.
 * **Short Notes (5 Marks each):** (a) AIDS-related complex; (b) Persistent generalized lymphadenopathy; (c) Opportunistic infections in AIDS.
 * **Brief Answers (2 Marks each):** (1) Cutaneous anergy; (2) AIDS dementia complex.
@@ -85804,7 +85813,7 @@ Lymphadenopathy is listed on its own.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical types and management of oral candidiasis in HIV infection.
 * **Short Notes (5 Marks each):** (a) Erythematous candidiasis; (b) Treatment of candidiasis in AIDS.
 * **Brief Answers (2 Marks each):** (1) Thrush; (2) Angular cheilitis in HIV.
@@ -85917,7 +85926,7 @@ Itraconazole is also used. **Many drug interactions.**
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the types, clinical features and management of HIV-associated periodontal disease.
 * **Short Notes (5 Marks each):** (a) Linear gingival erythema; (b) Necrotizing ulcerative periodontitis; (c) HIV and non-HIV periodontitis.
 * **Brief Answers (2 Marks each):** (1) Cratered papilla; (2) Antibiotic for NUP.
@@ -86025,7 +86034,7 @@ History and appearance. **Severe pain, rapid onset and rapid destruction in an e
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe herpes virus infections of the mouth in HIV patients.
 * **Short Notes (5 Marks each):** (a) Herpes zoster in HIV; (b) Herpes simplex in HIV.
 * **Brief Answers (2 Marks each):** (1) Drug for acyclovir resistance; (2) Bone change in intraoral zoster.
@@ -86357,7 +86366,7 @@ History and appearance. **Severe pain, rapid onset and rapid destruction in an e
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the uncommon oral manifestations of AIDS.
 * **Short Notes (5 Marks each):** (a) HIV-associated salivary gland disease; (b) Aphthous ulcers in HIV; (c) Lymphoma in AIDS.
 * **Brief Answers (2 Marks each):** (1) DILS; (2) Thalidomide in HIV.
@@ -86472,7 +86481,7 @@ History and appearance. **Severe pain, rapid onset and rapid destruction in an e
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the diagnostic tests for AIDS.
 * **Short Notes (5 Marks each):** (a) ELISA; (b) Western blot; (c) Viral load testing.
 * **Brief Answers (2 Marks each):** (1) Three band rule; (2) OraSure; (3) P24 antigen.
@@ -86599,7 +86608,7 @@ More specific; removes false positives.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the management of AIDS.
 * **Short Notes (5 Marks each):** (a) HAART; (b) Classification of antiretroviral drugs; (c) Immunotherapy in AIDS.
 * **Brief Answers (2 Marks each):** (1) NNRTI; (2) IRIS; (3) Agents that inactivate HIV.
@@ -86724,7 +86733,7 @@ Autoclave or hot air oven; **glutaraldehyde 2 percent; hypochlorite 10,000 ppm**
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the prevention of HIV transmission in dental practice and post-exposure prophylaxis.
 * **Short Notes (5 Marks each):** (a) Post-exposure prophylaxis; (b) Guidelines to protect the dentist; (c) Prevention of AIDS in the community.
 * **Brief Answers (2 Marks each):** (1) First aid after a needle prick; (2) Time limits of PEP.
@@ -86826,7 +86835,7 @@ Education and counseling; avoid suspect, high-risk and multiple partners, intima
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Name the endocrine glands and their secretions, and classify endocrine disorders.
 * **Short Notes (5 Marks each):** (a) Functions of the endocrine system; (b) Classification of endocrine disorders; (c) Negative feedback.
 * **Brief Answers (2 Marks each):** (1) Hormones; (2) Hormones of the anterior pituitary; (3) Two hormones of the posterior pituitary.
@@ -86958,7 +86967,7 @@ The table prints adrenal insufficiency under hyperfunction, where it does not be
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) General radiographic features of systemic disease in the jaws; (b) Bone remodeling.
 * **Brief Answers (2 Marks each):** (1) Turnover rate of trabecular bone; (2) Dental changes when disease occurs during tooth formation.
 
@@ -87064,7 +87073,7 @@ Accelerated or delayed eruption, hypoplasia, hypocalcification, loss of a distin
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the anatomy and physiology of the thyroid and parathyroid glands.
 * **Short Notes (5 Marks each):** (a) Lobes of the pituitary; (b) Actions of PTH; (c) Hormones of the adrenal gland.
 * **Brief Answers (2 Marks each):** (1) Prohormone; (2) Chief cells; (3) Parafollicular cells.
@@ -87354,7 +87363,7 @@ Stature, radiographic findings and **radioimmunoassay of growth hormone**. **Inh
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe hypopituitarism with its oral and radiographic features.
 * **Short Notes (5 Marks each):** (a) Pituitary dwarfism; (b) Simmond's disease; (c) Sheehan's syndrome.
 * **Brief Answers (2 Marks each):** (1) Panhypopituitarism; (2) Hallmark of dwarfism.
@@ -87483,7 +87492,7 @@ Weight loss, diminished sexual function, low basal metabolic rate, atrophic skin
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Progeria; (b) Facial features of progeria.
 * **Brief Answers (2 Marks each):** (1) Dentin in progeria; (2) Voice in progeria.
 
@@ -87586,7 +87595,7 @@ Recognized clinically, with osteoporosis, late ossification and underhung chin. 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss etiology, clinical features, oral manifestations and management of hyperthyroidism.
 * **Short Notes (5 Marks each):** (a) Thyroid crisis; (b) Exophthalmic goiter; (c) Antithyroid drugs.
 * **Brief Answers (2 Marks each):** (1) Dental age in hyperthyroidism; (2) TSH level.
@@ -88031,7 +88040,7 @@ High PTH with hypercalcemia is **diagnostic of primary disease** *(DMR p690)*.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the radiographic features and differential diagnosis of hyperparathyroidism.
 * **Short Notes (5 Marks each):** (a) Brown tumor; (b) Pepper-pot skull; (c) Loss of lamina dura.
 * **Brief Answers (2 Marks each):** (1) Earliest radiographic change; (2) Osteitis fibrosa generalisata.
@@ -88154,7 +88163,7 @@ High PTH with hypercalcemia is **diagnostic of primary disease** *(DMR p690)*.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe etiology, clinical features, oral manifestations and management of hypoparathyroidism.
 * **Short Notes (5 Marks each):** (a) Trousseau's sign; (b) Chvostek sign; (c) Tetany.
 * **Brief Answers (2 Marks each):** (1) Serum calcium in hypoparathyroidism; (2) Endocrine-candidiasis syndrome.
@@ -88277,7 +88286,7 @@ Calcium and vitamin D by severity. Severe: **intravenous calcium gluconate**.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Pseudohypoparathyroidism; (b) Types of Albright hereditary osteodystrophy; (c) Dental features.
 * **Brief Answers (2 Marks each):** (1) Acrodysostosis; (2) Osteoma cutis; (3) Dagger-shaped calcification.
 
@@ -88389,7 +88398,7 @@ Also **acrodysostosis**. Described by Fuller **Albright in 1942**; with or witho
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define diabetes mellitus. Give its classification, etiology and pathogenesis.
 * **Short Notes (5 Marks each):** (a) Type I and type II diabetes; (b) Secondary diabetes; (c) Gestational diabetes.
 * **Brief Answers (2 Marks each):** (1) MODY; (2) Why polyuria occurs.
@@ -88507,7 +88516,7 @@ DMR prints hypoglycemia in its definition; **hyperglycemia** is meant. It also g
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the clinical features, oral manifestations and complications of diabetes mellitus.
 * **Short Notes (5 Marks each):** (a) Diabetes and periodontal disease; (b) Diabetic sialadenosis; (c) Complications of diabetes.
 * **Brief Answers (2 Marks each):** (1) Three Ps of diabetes; (2) Diabetes and dry socket.
@@ -88638,7 +88647,7 @@ Diabetes **does not cause periodontal disease directly**. It alters the response
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the diagnosis and management of diabetes mellitus.
 * **Short Notes (5 Marks each):** (a) Oral hypoglycemic drugs; (b) Insulin therapy; (c) Diet in diabetes.
 * **Brief Answers (2 Marks each):** (1) Glycated hemoglobin; (2) Side effects of insulin; (3) Contraindications to metformin.
@@ -88865,7 +88874,7 @@ The 140 mg/dL level is older than current criteria (extra).
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Diabetes insipidus; (b) Diabetes insipidus and diabetes mellitus.
 * **Brief Answers (2 Marks each):** (1) Hormone lacking in diabetes insipidus; (2) Drug of choice.
 
@@ -88959,7 +88968,7 @@ The summary box on p872 also lists polyphagia, diabetic coma and insulin shock. 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss etiology, clinical features, oral manifestations and management of Addison's disease.
 * **Short Notes (5 Marks each):** (a) Oral pigmentation in Addison's disease; (b) Laboratory findings in Addison's disease.
 * **Brief Answers (2 Marks each):** (1) Drugs that cause Addison's disease; (2) Electrolytes in Addison's disease.
@@ -89074,7 +89083,7 @@ No radiographic change *(DMR p696)*.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Adrenogenital syndrome; (b) Causes of premature eruption.
 * **Brief Answers (2 Marks each):** (1) Sexual precocity; (2) Treatment of adrenogenital syndrome.
 
@@ -89171,7 +89180,7 @@ Corticosteroid or estrogen.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss etiology, classification, clinical and radiographic features and management of Cushing's syndrome.
 * **Short Notes (5 Marks each):** (a) Moon face and buffalo hump; (b) Classification of Cushing's syndrome; (c) Dexamethasone suppression.
 * **Brief Answers (2 Marks each):** (1) Cushing's disease; (2) Purple striae.
@@ -89302,7 +89311,7 @@ Serum ACTH and cortisol after **dexamethasone:** fall in the normal person, **un
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe adrenal crisis: cause, features, management in the dental chair and prevention.
 * **Short Notes (5 Marks each):** (a) Waterhouse-Friderichsen syndrome; (b) Steroid cover for dental surgery; (c) Primary and secondary adrenal insufficiency.
 * **Brief Answers (2 Marks each):** (1) Dose of hydrocortisone in adrenal crisis; (2) When steroid cover is not needed.
@@ -89425,7 +89434,7 @@ Plasma cortisol low and **does not rise after ACTH**; plasma ACTH high; serum so
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Hypogonadism; (b) Hypergonadism; (c) Jaw changes in hypogonadism.
 * **Brief Answers (2 Marks each):** (1) Precocious puberty and height; (2) Sinuses in hypogonadism.
 
@@ -89517,7 +89526,7 @@ Plasma cortisol low and **does not rise after ACTH**; plasma ACTH high; serum so
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the oral manifestations and dental management of a pregnant patient.
 * **Short Notes (5 Marks each):** (a) Pregnancy gingivitis; (b) Supine hypotension syndrome; (c) Radiographs in pregnancy.
 * **Brief Answers (2 Marks each):** (1) Safest trimester; (2) Pregnancy tumor.
@@ -89635,7 +89644,7 @@ Lying flat, the gravid uterus presses the **inferior vena cava**; less blood ret
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Oral manifestations of menopause; (b) Desquamative gingivitis in menopause.
 * **Brief Answers (2 Marks each):** (1) Hormone lacking in menopause; (2) Age of menopause.
 
@@ -89729,7 +89738,7 @@ Irritability, insomnia, nervousness, **osteoporosis**, back and joint pain.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Composition of blood; (b) Functions of plasma proteins; (c) Plasma and serum.
 * **Brief Answers (2 Marks each):** (1) Hemocytes; (2) pH of blood; (3) Specific gravity of blood.
 
@@ -89848,7 +89857,7 @@ Total 6.5 to 7.5 percent, average 7.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the red blood cell and the factors that control erythropoiesis.
 * **Short Notes (5 Marks each):** (a) Functions of hemoglobin; (b) Factors controlling erythropoiesis; (c) Variations in red cell count.
 * **Brief Answers (2 Marks each):** (1) Life span of RBC; (2) Erythropoietin.
@@ -89970,7 +89979,7 @@ Oxygen and carbon dioxide carriage, acid-base balance, viscosity, source of pigm
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Functions of leukocytes; (b) Functions of platelets; (c) Differential leukocyte count.
 * **Brief Answers (2 Marks each):** (1) Granulocytes; (2) Normal platelet count; (3) Physiologic leukocytosis.
 
@@ -90320,7 +90329,7 @@ Coagulation: shed blood loses its fluidity in a few minutes and sets into a semi
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Posthemorrhagic anemia; (b) Signs by volume of blood loss.
 * **Brief Answers (2 Marks each):** (1) Blood picture after acute hemorrhage; (2) Treatment of acute blood loss.
 
@@ -90422,7 +90431,7 @@ Plasma volume and red cell mass fall in proportion. **Normocytic, normochromic.*
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss etiology, clinical features, oral manifestations and management of iron deficiency anemia.
 * **Short Notes (5 Marks each):** (a) Stages of iron deficiency; (b) Tongue in anemia; (c) Sideroblastic anemia.
 * **Brief Answers (2 Marks each):** (1) Koilonychia; (2) Ring sideroblast; (3) Dose of ferrous sulfate.
@@ -90548,7 +90557,7 @@ Plasma volume and red cell mass fall in proportion. **Normocytic, normochromic.*
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Plummer-Vinson syndrome; (b) Dysphagia with glossitis.
 * **Brief Answers (2 Marks each):** (1) Other name of Plummer-Vinson syndrome; (2) Treatment of esophageal web.
 
@@ -90646,7 +90655,7 @@ It is known as a precancerous condition (extra; not in this section).
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss pathogenesis, clinical and oral features and management of erythroblastosis fetalis.
 * **Short Notes (5 Marks each):** (a) Rh hump; (b) Rh incompatibility; (c) Intrinsic staining in erythroblastosis fetalis.
 * **Brief Answers (2 Marks each):** (1) Kernicterus; (2) Strongest Rh antigen.
@@ -90765,7 +90774,7 @@ Red count from under 1,000,000 to near normal; **icterus index up to 100 units**
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss sickle cell anemia: pathogenesis, clinical, oral and radiographic features and dental considerations.
 * **Short Notes (5 Marks each):** (a) Sickle cell crisis; (b) Sickle cell trait; (c) Oral manifestations of sickle cell anemia.
 * **Brief Answers (2 Marks each):** (1) Tactoids; (2) Acute chest syndrome.
@@ -90886,7 +90895,7 @@ Described by **Herrick, 1910**. TOM: autosomal **dominant**; DMR: autosomal **re
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the radiographic features, management and dental considerations of sickle cell anemia.
 * **Short Notes (5 Marks each):** (a) Hair-on-end appearance; (b) Step-ladder effect; (c) General anesthesia in sickle cell anemia.
 * **Brief Answers (2 Marks each):** (1) Hydroxyurea; (2) When to transfuse in sickle cell anemia.
@@ -91143,7 +91152,7 @@ Both books list hemoglobin H and Bart under major; they are alpha forms (extra).
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe radiographic features, laboratory diagnosis and management of thalassemia.
 * **Short Notes (5 Marks each):** (a) Compensatory lamellar striation; (b) Hair-on-end appearance; (c) Iron overload.
 * **Brief Answers (2 Marks each):** (1) Safety pin cells; (2) Chelating agent in thalassemia.
@@ -91249,7 +91258,7 @@ Hypochromic microcytic; reticulocytes raised; marrow active; serum bilirubin, fe
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Erythropoietic porphyria; (b) Erythrodontia.
 * **Brief Answers (2 Marks each):** (1) Urine in porphyria; (2) Test for porphyrin in teeth.
 
@@ -91581,7 +91590,7 @@ Also **primary, Addison's or Biermer's anemia**. Atrophy of gastric mucosa, so n
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss etiology, clinical features, oral manifestations and management of aplastic anemia.
 * **Short Notes (5 Marks each):** (a) Drugs causing aplastic anemia; (b) Pancytopenia; (c) Oral lesions in aplastic anemia.
 * **Brief Answers (2 Marks each):** (1) Types of aplastic anemia; (2) Antifibrinolytic drugs.
@@ -91697,7 +91706,7 @@ Remove the cause. Antibiotics, transfusion. **Androgenic steroid.** Marrow trans
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Fanconi's anemia; (b) Congenital anomalies in Fanconi's anemia.
 * **Brief Answers (2 Marks each):** (1) Thumb in Fanconi's anemia; (2) Dose of tranexamic acid.
 
@@ -91791,7 +91800,7 @@ Aminocaproic acid; **tranexamic acid 20 mg/kg four times a day**, from 24 hours 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Hereditary spherocytosis; (b) Glucose-6-phosphate dehydrogenase deficiency; (c) Autoimmune hemolytic anemia; (d) Paroxysmal nocturnal hemoglobinuria.
 * **Brief Answers (2 Marks each):** (1) Warm and cold antibodies; (2) Drugs causing hemolytic anemia.
 
@@ -91907,7 +91916,7 @@ Aminocaproic acid; **tranexamic acid 20 mg/kg four times a day**, from 24 hours 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Dental management of an anemic patient.
 * **Brief Answers (2 Marks each):** (1) Minimum hemoglobin for general anesthesia; (2) Why avoid nerve block in thrombocytopenia.
 
@@ -92112,7 +92121,7 @@ Hemoglobin **above 18 g/dL**; white cells and platelets raised; marrow hypercell
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Classification of white blood cell disorders; (b) Leukocytosis; (c) Eosinophilia.
 * **Brief Answers (2 Marks each):** (1) Causes of lymphocytosis; (2) Qualitative disorders of WBC.
 
@@ -92212,7 +92221,7 @@ DMR adds leukemia types (acute lymphocytic, acute myelocytic, chronic granulocyt
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss etiology, clinical features, oral manifestations, differential diagnosis and management of agranulocytosis.
 * **Short Notes (5 Marks each):** (a) Types of neutropenia; (b) Oral lesions of agranulocytosis; (c) Differential diagnosis of necrotic oral ulcer.
 * **Brief Answers (2 Marks each):** (1) Agranulocytic angina; (2) Drugs causing agranulocytosis.
@@ -92359,7 +92368,7 @@ Antibacterial rinse; **soft splint** with a drug well over palatal ulcers; **5 p
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the clinical, oral and radiographic features, diagnosis and management of cyclic neutropenia.
 * **Short Notes (5 Marks each):** (a) Cyclic neutropenia; (b) Prepubertal periodontitis.
 * **Brief Answers (2 Marks each):** (1) Length of the cycle; (2) Diagnostic neutrophil count.
@@ -92467,7 +92476,7 @@ Antibiotics; corticosteroid, ACTH or testosterone; oral hygiene, recall every **
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Chronic idiopathic neutropenia; (b) Variants of neutropenia; (c) Transitory neonatal neutropenia.
 * **Brief Answers (2 Marks each):** (1) Maturation arrest; (2) Compensatory monocytosis.
 
@@ -92563,7 +92572,7 @@ Antibiotics; corticosteroid, ACTH or testosterone; oral hygiene, recall every **
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Lazy leukocyte syndrome; (b) Chediak-Higashi syndrome; (c) Qualitative disorders of neutrophils.
 * **Brief Answers (2 Marks each):** (1) Schwachman syndrome; (2) Giant granules.
 
@@ -92798,7 +92807,7 @@ Platelets usually **below 60,000**; **bleeding time prolonged, clotting time nor
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss von Willebrand disease.
 * **Short Notes (5 Marks each):** (a) Von Willebrand disease; (b) Difference between von Willebrand disease and hemophilia.
 * **Brief Answers (2 Marks each):** (1) Pseudohemophilia; (2) Why aspirin is avoided.
@@ -92904,7 +92913,7 @@ Platelets usually **below 60,000**; **bleeding time prolonged, clotting time nor
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Wiskott-Aldrich syndrome; (b) Glanzmann's disease; (c) Platelet aggregation defects.
 * **Brief Answers (2 Marks each):** (1) Platelet size in Aldrich syndrome; (2) Clot retraction in thrombasthenia.
 
@@ -92997,7 +93006,7 @@ Platelets usually **below 60,000**; **bleeding time prolonged, clotting time nor
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Onyalai; (b) Thrombocytosis.
 * **Brief Answers (2 Marks each):** (1) Meaning of onyalai; (2) Bleeding time in thrombocytosis.
 
@@ -93231,7 +93240,7 @@ Platelets usually **below 60,000**; **bleeding time prolonged, clotting time nor
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the dental management of a patient with hemophilia.
 * **Short Notes (5 Marks each):** (a) Local anesthesia in hemophilia; (b) Extraction in a hemophiliac; (c) Local hemostatic measures.
 * **Brief Answers (2 Marks each):** (1) Drugs to avoid in hemophilia; (2) Why electrosurgery is avoided.
@@ -93335,7 +93344,7 @@ Platelets usually **below 60,000**; **bleeding time prolonged, clotting time nor
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Parahemophilia; (b) Hypofibrinogenemia.
 * **Brief Answers (2 Marks each):** (1) Factor lacking in parahemophilia; (2) Clotting time in hypofibrinogenemia.
 
@@ -93433,7 +93442,7 @@ Platelets usually **below 60,000**; **bleeding time prolonged, clotting time nor
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Macroglobulinemia; (b) Why macroglobulinemia bleeds.
 * **Brief Answers (2 Marks each):** (1) Immunoglobulin in macroglobulinemia; (2) Bing-Neel syndrome.
 
@@ -93534,7 +93543,7 @@ Hemoglobin **4 to 6 g/dL**; **ESR extremely high**; euglobulins; serum **gels on
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss hereditary hemorrhagic telangiectasia with its oral manifestations and management.
 * **Short Notes (5 Marks each):** (a) Osler-Rendu-Weber syndrome; (b) Telangiectasia and purpura.
 * **Brief Answers (2 Marks each):** (1) Crushed spider appearance; (2) Septal dermoplasty.
@@ -93639,7 +93648,7 @@ Defect of **endothelial cells** that lets them detach, or of the perivascular ti
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss hemorrhage in patients on anticoagulant therapy and its management in dental practice.
 * **Short Notes (5 Marks each):** (a) Disseminated intravascular coagulation; (b) Hemophilia C; (c) Fibrin stabilizing factor deficiency.
 * **Brief Answers (2 Marks each):** (1) Antidote of heparin; (2) Antidote of coumarin.
@@ -93887,7 +93896,7 @@ Dermatitis, stomatitis, gastritis; blood and marrow disorder, since **B12 and fo
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Vitamin B1; (b) Functions of thiamine.
 * **Brief Answers (2 Marks each):** (1) Daily requirement of thiamine; (2) Coenzyme form of thiamine.
 
@@ -94111,7 +94120,7 @@ Thiamine lack; incomplete glucose metabolism; pyruvic and lactic acid collect; p
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss sources, functions, deficiency and oral manifestations of riboflavin.
 * **Short Notes (5 Marks each):** (a) Magenta tongue; (b) Angular cheilitis in vitamin B2 deficiency.
 * **Brief Answers (2 Marks each):** (1) Beauty vitamin; (2) Coenzymes of riboflavin.
@@ -94222,7 +94231,7 @@ Riboflavin 25,000 to 50,000 (printed mg; micrograms meant, extra) daily in divid
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss clinical features, oral manifestations and management of pellagra.
 * **Short Notes (5 Marks each):** (a) Pellagra; (b) Three Ds; (c) Functions of niacin.
 * **Brief Answers (2 Marks each):** (1) Meaning of pellagra; (2) Amino acid that forms niacin; (3) Black tongue.
@@ -94343,7 +94352,7 @@ Pellagra means **rough skin**. Prodrome from 3 weeks: poor appetite, gut upset, 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Pantothenic acid.
 * **Brief Answers (2 Marks each):** (1) Meaning of pantos; (2) Anti-stress vitamin.
 
@@ -94438,7 +94447,7 @@ Metabolism and synthesis of amino and fatty acids; **porphyrin** of hemoglobin; 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Pyridoxine; (b) Biotin.
 * **Brief Answers (2 Marks each):** (1) Vitamin H; (2) Oral signs of vitamin B6 deficiency.
 
@@ -94540,7 +94549,7 @@ Scaly dermatitis, eczema, seborrhea, prickling; **alopecia**, dandruff; confusio
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss folic acid: sources, functions, deficiency and oral manifestations.
 * **Short Notes (5 Marks each):** (a) Folic acid deficiency; (b) Atrophic glossitis.
 * **Brief Answers (2 Marks each):** (1) Site of folate absorption; (2) Causes of folate deficiency.
@@ -94647,7 +94656,7 @@ Red cells with B12; growth and division of all cells; nerve transmitters; hair a
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss vitamin B12: absorption, functions, deficiency and oral manifestations.
 * **Short Notes (5 Marks each):** (a) Vitamin B12 deficiency; (b) Hunter's glossitis.
 * **Brief Answers (2 Marks each):** (1) Metal in vitamin B12; (2) Why vegetarians lack vitamin B12.
@@ -94753,7 +94762,7 @@ Mouth 6 to 150; injection 1000 **twice weekly** in anemia (both printed mg; micr
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Choline; (b) Inositol.
 * **Brief Answers (2 Marks each):** (1) Amino acid that forms choline; (2) Taste of inositol.
 
@@ -94847,7 +94856,7 @@ Mouth 6 to 150; injection 1000 **twice weekly** in anemia (both printed mg; micr
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Vitamin C; (b) Functions of ascorbic acid.
 * **Brief Answers (2 Marks each):** (1) Daily need of vitamin C; (2) Richest sources of vitamin C.
 
@@ -95060,7 +95069,7 @@ Scurvy buds with bleeding tendency. **Scorbutic lattice:** wide zone of calcifie
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss functions, deficiency and oral manifestations of vitamin A.
 * **Short Notes (5 Marks each):** (a) Vitamin A deficiency; (b) Dental changes in vitamin A deficiency; (c) Keratinizing metaplasia.
 * **Brief Answers (2 Marks each):** (1) Bitot's spot; (2) Requirement of vitamin A.
@@ -95189,7 +95198,7 @@ Periodontal space widened, or so lost that root touches bone.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Hypervitaminosis A; (b) Carotenemia.
 * **Brief Answers (2 Marks each):** (1) Radiograph in hypervitaminosis A; (2) Causes of yellow mucosa.
 
@@ -95289,7 +95298,7 @@ Adults above 30,000 a day (TOM mg, DMR mcg); infants above 5,550 a day; chronic 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Vitamin D metabolism; (b) Functions of vitamin D; (c) Hypervitaminosis D.
 * **Long Essay (15 Marks):** Discuss vitamin D and the causes of failure of its action.
 * **Brief Answers (2 Marks each):** (1) D2 and D3; (2) Daily need of vitamin D.
@@ -95529,7 +95538,7 @@ Hypoplasia if before **3 years**; deciduous **pulp very large**, dentin a thin s
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss etiology, clinical, oral and radiographic features and management of vitamin D resistant rickets.
 * **Short Notes (5 Marks each):** (a) Familial hypophosphatemia; (b) Dental changes in vitamin D resistant rickets.
 * **Brief Answers (2 Marks each):** (1) Inheritance of familial hypophosphatemia; (2) Rachitic metaphysis.
@@ -95654,7 +95663,7 @@ Bone salt laid between rows of hypertrophic cartilage cells. **Rachitic metaphys
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Osteomalacia; (b) Looser's zone; (c) Osteomalacia and hyperparathyroidism.
 * **Long Essay (15 Marks):** Discuss clinical, radiographic and laboratory features and management of osteomalacia.
 * **Brief Answers (2 Marks each):** (1) Pseudofracture; (2) Penguin gait.
@@ -95762,7 +95771,7 @@ Vitamin D and calcium. In malabsorption: **40,000 to 100,000 IU vitamin D with 1
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Vitamin E.
 * **Brief Answers (2 Marks each):** (1) Meaning of tocopherol; (2) Richest source of vitamin E.
 
@@ -95861,7 +95870,7 @@ Reproduction, all three layers of the embryo; dilates capillaries, prevents and 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Vitamin K; (b) Bleeding in vitamin K deficiency.
 * **Brief Answers (2 Marks each):** (1) Vitamin K dependent factors; (2) K1 and K2.
 
@@ -95954,7 +95963,7 @@ Liver synthesis of factors **II, V, VII, IX, X** (factor V is not vitamin K depe
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify nutritional and metabolic disturbances with their oral importance.
 * **Short Notes (5 Marks each):** (a) Classification of nutritional disturbances; (b) Functions of lipids; (c) Classification of carbohydrates.
 * **Brief Answers (2 Marks each):** (1) Define metabolism; (2) Primary and secondary nutritional deficiency.
@@ -96078,7 +96087,7 @@ Hardly soluble in water; soluble in ether, chloroform, benzene.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss types, clinical and oral manifestations and management of protein energy malnutrition.
 * **Short Notes (5 Marks each):** (a) Marasmus and kwashiorkor; (b) Oral manifestations of protein deficiency.
 * **Brief Answers (2 Marks each):** (1) Striped flag appearance; (2) Flaky paint dermatosis.
@@ -96202,7 +96211,7 @@ Antibiotics; **milk-based formula** with corn oil and maltodextrin.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss types, clinical and oral features, diagnosis and management of amyloidosis.
 * **Short Notes (5 Marks each):** (a) Oral manifestations of amyloidosis; (b) Forms of amyloid.
 * **Brief Answers (2 Marks each):** (1) Stain for amyloid; (2) Cause of macroglossia in amyloidosis.
@@ -96439,7 +96448,7 @@ Erythropoietic porphyria with hemolysis is also in the blood chapter *(TOM p889)
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss Langerhans cell histiocytosis: variants, clinical, oral and radiographic features and management.
 * **Short Notes (5 Marks each):** (a) Hand-Schuller-Christian disease; (b) Letterer-Siwe disease; (c) Eosinophilic granuloma.
 * **Brief Answers (2 Marks each):** (1) Triad of Hand-Schuller-Christian disease; (2) Histiocytosis X.
@@ -96564,7 +96573,7 @@ Once thought a disturbance of lipid metabolism; TOM ties Hand-Schuller-Christian
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe radiographic features, differential diagnosis and management of Langerhans cell histiocytosis.
 * **Short Notes (5 Marks each):** (a) Floating teeth appearance; (b) Scooped-out appearance; (c) Differential diagnosis of eosinophilic granuloma.
 * **Brief Answers (2 Marks each):** (1) Birbeck granules; (2) Punched-out lesion.
@@ -96808,7 +96817,7 @@ Spleen, liver: **Gaucher cell**, round, pale, small eccentric nucleus, **wrinkle
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Niemann-Pick disease; (b) Tay-Sachs disease.
 * **Brief Answers (2 Marks each):** (1) Foam cell; (2) Enzyme lacking in Tay-Sachs disease.
 
@@ -97010,7 +97019,7 @@ No treatment. Death before **10 years** from pneumonia and cardiac failure; else
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Hypoglycemia in the dental clinic; (b) Hereditary fructose intolerance.
 * **Long Essay (15 Marks):** Discuss causes, clinical features and emergency management of hypoglycemia.
 * **Brief Answers (2 Marks each):** (1) Dose of glucagon; (2) Why caries is low in fructose intolerance.
@@ -97119,7 +97128,7 @@ Late meal, low calories, unusual exertion, insulin measurement error or **overdo
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Acrodermatitis enteropathica; (b) Oral manifestations of zinc deficiency.
 * **Brief Answers (2 Marks each):** (1) Four primary signs; (2) Dose of zinc sulfate.
 
@@ -97212,7 +97221,7 @@ Serum **zinc** low. **Zinc sulfate 220 mg daily:** remarkable improvement.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss types, clinical, oral and radiographic features and management of hypophosphatasia.
 * **Short Notes (5 Marks each):** (a) Premature loss of deciduous teeth in hypophosphatasia; (b) Beaten copper appearance; (c) Pseudohypophosphatasia.
 * **Brief Answers (2 Marks each):** (1) Enzyme lacking in hypophosphatasia; (2) Need of phosphorus.
@@ -97342,7 +97351,7 @@ Same picture with **normal** alkaline phosphatase.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss disorders of calcium metabolism and their effect on jaws and teeth.
 * **Short Notes (5 Marks each):** (a) Calcium deficiency; (b) Magnesium deficiency; (c) Classification of calcium metabolism disorders.
 * **Brief Answers (2 Marks each):** (1) Daily need of calcium; (2) Magnesium and tetany.
@@ -97454,7 +97463,7 @@ Same picture with **normal** alkaline phosphatase.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Potassium deficiency; (b) Hyperkalemia; (c) Sodium metabolism.
 * **Brief Answers (2 Marks each):** (1) Causes of hyperkalemia; (2) Daily need of potassium.
 
@@ -97548,7 +97557,7 @@ No oral sign is given for either.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Malabsorption syndrome; (b) Tongue in sprue.
 * **Brief Answers (2 Marks each):** (1) Other names of malabsorption syndrome; (2) Bone change in malabsorption.
 
@@ -97643,7 +97652,7 @@ Low **blood calcium**. **Vitamin B12 and folic acid**; careful diet with vitamin
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define antibiotic. Classify antimicrobial drugs and add a note on their mechanisms of action.
 * **Short Notes (5 Marks each):** (a) Classification of antibiotics by mechanism of action; (b) Bactericidal versus bacteriostatic drugs; (c) Antibiotics useful for orofacial infections.
 * **Brief Answers (2 Marks each):** (1) Chemotherapy; (2) First miracle drug; (3) Two narrow-spectrum antibiotics; (4) Two beta-lactam antibiotics; (5) Two antimalignancy antibiotics.
@@ -97971,7 +97980,7 @@ Most effective method: **"short term administrations of a narrow spectrum antibi
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the principles for choosing the appropriate antibiotic.
 * **Short Notes (5 Marks each):** (a) Microbiology of odontogenic infection; (b) Indications for culture and sensitivity; (c) Advantages of bactericidal drugs; (d) Empirical therapy.
 * **Brief Answers (2 Marks each):** (1) MIC; (2) Fusobacterium with Streptococcus milleri; (3) Why narrow spectrum; (4) Drug with no activity against Streptococcus; (5) When is a newer antibiotic justified.
@@ -98113,7 +98122,7 @@ Only when they offer a clear advantage: active where no other drug works (as **m
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the principles of administration of antibiotics and the causes of failure of treatment.
 * **Short Notes (5 Marks each):** (a) Mechanisms of bacterial resistance; (b) Combination antibiotic therapy; (c) Antibiotic associated colitis; (d) Superinfection.
 * **Brief Answers (2 Marks each):** (1) Define MIC; (2) Usual dosage interval; (3) Biotransformation; (4) Treatment of pseudomembranous colitis; (5) Vertical transfer.
@@ -98294,7 +98303,7 @@ Oral **candidiasis**, mainly from penicillins; secondary **pneumonia** in hospit
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify penicillins. Describe their action, dose, uses in dentistry and adverse reactions.
 * **Short Notes (5 Marks each):** (a) Amoxicillin; (b) Penicillinase-resistant penicillins; (c) Penicillin allergy; (d) Extended-spectrum penicillins.
 * **Brief Answers (2 Marks each):** (1) 6-APA; (2) Augmentin; (3) Penicillin V; (4) Dose of cloxacillin; (5) Rash of ampicillin.
@@ -98567,7 +98576,7 @@ Not with **aminoglycosides**: penicillin may inactivate them.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe antimicrobial agents that act on the cell membrane.
 * **Short Notes (5 Marks each):** (a) Polyenes; (b) Amphotericin B; (c) Toxic effects of systemic polyenes.
 * **Brief Answers (2 Marks each):** (1) Two classes of membrane agents; (2) Use of polymyxins; (3) Sterol binding; (4) Forms of amphotericin B; (5) Local use of nystatin.
@@ -98677,7 +98686,7 @@ Mammalian membranes contain **cholesterol**: headache, fever, chills, muscle and
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the mechanism, uses in dentistry, dose, adverse effects and interactions of metronidazole.
 * **Short Notes (5 Marks each):** (a) Metronidazole; (b) Metronidazole and alcohol; (c) Nitroimidazoles in periodontitis.
 * **Brief Answers (2 Marks each):** (1) Five nitroimidazoles; (2) Color of urine; (3) Interaction with warfarin; (4) Two severe rare reactions; (5) Dose of tinidazole.
@@ -98807,7 +98816,7 @@ Rapid, almost complete (**80 percent**) absorption from the small bowel; food ha
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe quinolones: mechanism, uses, dose, adverse effects and interactions.
 * **Short Notes (5 Marks each):** (a) Ciprofloxacin; (b) Drug interactions of quinolones; (c) Why quinolones are not routine in dentistry.
 * **Brief Answers (2 Marks each):** (1) Prototype quinolone; (2) DNA gyrase; (3) Effect on theophylline; (4) Dose of ofloxacin; (5) Contraindications.
@@ -99054,7 +99063,7 @@ Clinical improvement correlates with how far the subgingival pathogens are reduc
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Tabulate the antibiotics commonly used in dentistry with dose, indications, contraindications and adverse effects.
 * **Short Notes (5 Marks each):** (a) Antibiotics in pregnancy; (b) Toxic effects of antibiotics; (c) Calculation of the child's dose; (d) Unfavorable drug interactions.
 * **Brief Answers (2 Marks each):** (1) Young's formula; (2) Drugs avoided in liver disorders; (3) Antibiotics contraindicated in children; (4) Tetracycline and teeth; (5) Ampicillin and the contraceptive pill.
@@ -99111,7 +99120,7 @@ Clinical improvement correlates with how far the subgingival pathogens are reduc
 #### 4. Pregnancy and Liver
 
 ### Safe in Pregnancy *(TOM p947-948)*
-Penicillins, cephalosporins, erythromycin. (Table 37.1 on the same page lists pregnancy as a contraindication to penicillin; the two disagree.)
+Penicillins, cephalosporins, erythromycin. (Table 37.1 lists pregnancy as a contraindication to penicillin; **the answer is that penicillin is safe**.)
 
 ### Avoid in Liver Disorders *(TOM p947)*
 Erythromycin estolate, tetracycline, ampicillin, chloramphenicol, metronidazole, clindamycin.
@@ -99470,7 +99479,7 @@ Prostaglandins give the erythema, edema and fever of inflammation. They cause pa
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss aspirin: mechanism, uses, dose, adverse effects and contraindications.
 * **Short Notes (5 Marks each):** (a) Reye's syndrome; (b) Salicylism; (c) Acute salicylate poisoning; (d) Drug interactions of aspirin.
 * **Brief Answers (2 Marks each):** (1) Antiplatelet dose; (2) Aspirin before extraction; (3) Fatal dose; (4) Half-life of aspirin; (5) Why vitamin K in aspirin bleeding.
@@ -99643,7 +99652,7 @@ From stomach and small intestine; **80 percent** protein bound. Half-life: **15 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the NSAIDs commonly used in dentistry with dose, uses, adverse effects and contraindications.
 * **Short Notes (5 Marks each):** (a) Ibuprofen; (b) Diclofenac; (c) Ketorolac; (d) Nimesulide; (e) Fixed combinations of analgesics.
 * **Brief Answers (2 Marks each):** (1) Dose of ibuprofen; (2) Half-life of piroxicam; (3) Limit of ketorolac therapy; (4) Dose of etoricoxib; (5) Serratiopeptidase.
@@ -99778,7 +99787,7 @@ Adverse effects: nausea, vomiting, headache, vertigo, tinnitus; rash and vision 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Paracetamol; (b) Paracetamol poisoning; (c) Why paracetamol is not anti-inflammatory.
 * **Long Essay (15 Marks):** Discuss paracetamol: action, dose, uses and toxicity.
 * **Brief Answers (2 Marks each):** (1) Parent drug of paracetamol; (2) Child dose; (3) Maximum doses a day; (4) Effect on clotting; (5) First-line drug in osteoarthritis.
@@ -100026,7 +100035,7 @@ Severe pain (traumatic, visceral, ischemic, postoperative, burns, cancer); prean
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the principles for prescribing analgesics and postoperative pain control.
 * **Short Notes (5 Marks each):** (a) WHO three-step ladder; (b) Routes of analgesic administration; (c) Postoperative analgesia.
 * **Brief Answers (2 Marks each):** (1) Around the clock dosing; (2) Transdermal fentanyl; (3) Limit of meperidine; (4) Bowel regimen; (5) Why not intramuscular.
@@ -100655,7 +100664,7 @@ About **20 percent** of all new cancers are treated by chemotherapy alone.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe antimetabolites used in cancer: mechanism, uses, toxicity and dose.
 * **Short Notes (5 Marks each):** (a) Methotrexate; (b) 5-fluorouracil; (c) Purine antagonists.
 * **Brief Answers (2 Marks each):** (1) Intrathecal methotrexate; (2) Reversal of methotrexate toxicity; (3) Methotrexate in ascites; (4) Dose of 6-mercaptopurine; (5) Use of cytarabine.
@@ -100770,7 +100779,7 @@ High doses may damage the kidney *(TOM p966)*. (Folinic acid, leucovorin, is the
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe antitumor antibiotics with action, indications, toxicity and dose.
 * **Short Notes (5 Marks each):** (a) Bleomycin; (b) Doxorubicin; (c) Actinomycin D.
 * **Brief Answers (2 Marks each):** (1) Intercalation; (2) Mithramycin; (3) Topoisomerase II; (4) Cardiotoxic drugs; (5) Dose of bleomycin.
@@ -100869,7 +100878,7 @@ Practically all **intercalate between DNA strands** and interfere with template 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the plant alkaloids used in cancer chemotherapy.
 * **Short Notes (5 Marks each):** (a) Vinca alkaloids; (b) Paclitaxel; (c) L-asparaginase; (d) Hydroxyurea.
 * **Brief Answers (2 Marks each):** (1) Vincristine toxicity; (2) Source of paclitaxel; (3) Etoposide phase of action; (4) Procarbazine; (5) Hexamethylamine.
@@ -100986,7 +100995,7 @@ Vinblastine is IV and a **vesicant**; half-life in three phases: 4 minutes, 1 ho
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the toxicity of cancer chemotherapy.
 * **Short Notes (5 Marks each):** (a) Combination chemotherapy; (b) Hematological toxicity; (c) Neoadjuvant chemotherapy; (d) Routes of administration of cytotoxic drugs.
 * **Brief Answers (2 Marks each):** (1) Nadir; (2) Scalp cooling; (3) Extravasation; (4) Drugs causing pulmonary fibrosis; (5) Neuropathy of vinca alkaloids.
@@ -101117,7 +101126,7 @@ Sensitivity of the cell, whether it is in cycle, and whether enough drug reaches
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify antiviral drugs. Describe viral replication and the site of action of each group.
 * **Short Notes (5 Marks each):** (a) Targets of antiviral drugs; (b) Classification of antiviral drugs; (c) Anti-influenza drugs.
 * **Brief Answers (2 Marks each):** (1) Uncoating inhibitors; (2) Neuraminidase inhibitors; (3) Fomivirsen; (4) Non-selective antiviral drugs; (5) Why viral chemotherapy is difficult.
@@ -101253,7 +101262,7 @@ Drugs marked (dev) are printed in italics: still in development when the table w
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the mechanism, uses, dose and adverse effects of acyclovir.
 * **Short Notes (5 Marks each):** (a) Mechanism of action of acyclovir; (b) Drug treatment of herpes labialis; (c) Adverse effects of acyclovir.
 * **Brief Answers (2 Marks each):** (1) Role of thymidine kinase; (2) Oral bioavailability of acyclovir; (3) Topical acyclovir; (4) Dose in herpes zoster; (5) Prophylactic dose.
@@ -101389,7 +101398,7 @@ It is the drug of choice for herpes infections; also used for mucocutaneous and 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the newer anti-herpes drugs and their advantages over acyclovir.
 * **Short Notes (5 Marks each):** (a) Valacyclovir; (b) Famciclovir; (c) Penciclovir cream; (d) Prevention of herpes associated erythema multiforme.
 * **Brief Answers (2 Marks each):** (1) Prodrug of penciclovir; (2) Dose of valacyclovir in herpes labialis; (3) Prophylactic valacyclovir; (4) Contraindications of valacyclovir; (5) Adverse effects of famciclovir.
@@ -101516,7 +101525,7 @@ Early treatment of recurrent HSV prevents recurrent attacks of erythema multifor
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Ganciclovir; (b) Foscarnet; (c) Docosanol; (d) Idoxuridine.
 * **Brief Answers (2 Marks each):** (1) Drug of choice for CMV; (2) Drug for acyclovir-resistant HSV; (3) Mode of action of docosanol; (4) Dose limiting toxicity of ganciclovir; (5) Topical drug for herpes keratoconjunctivitis.
 
@@ -101619,7 +101628,7 @@ Fomivirsen and vidarabine.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the drug treatment of viral hepatitis.
 * **Short Notes (5 Marks each):** (a) Interferon alpha; (b) Drugs in chronic hepatitis B; (c) Treatment of hepatitis C.
 * **Brief Answers (2 Marks each):** (1) JAK STAT pathway; (2) Pegylated interferon; (3) Drug of choice in chronic HBV; (4) Ribavirin; (5) Treatment of acute HBV.
@@ -101855,7 +101864,7 @@ All four are **simple and highly potent**.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the nucleoside reverse transcriptase inhibitors.
 * **Short Notes (5 Marks each):** (a) Zidovudine; (b) Lamivudine; (c) Abacavir; (d) Tenofovir.
 * **Brief Answers (2 Marks each):** (1) Chain termination; (2) Drug causing oral ulceration; (3) Interactions of zidovudine; (4) HLA B-5701; (5) Didanosine and food.
@@ -101979,7 +101988,7 @@ Resistance emerges rapidly if used alone. All doses below are for combination us
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe post-exposure prophylaxis for HIV in dental practice.
 * **Short Notes (5 Marks each):** (a) Non-nucleoside reverse transcriptase inhibitors; (b) Nevirapine; (c) Protease inhibitors; (d) Post-exposure prophylaxis.
 * **Brief Answers (2 Marks each):** (1) Allosteric inhibition; (2) Etravirine; (3) Two-drug PEP regimen; (4) Drugs avoided in PEP; (5) Why 48 hours matters.
@@ -102102,7 +102111,7 @@ Block the **protease** needed for maturation of infectious virions. Saquinavir, 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify corticosteroids. Describe the regulation of their secretion.
 * **Short Notes (5 Marks each):** (a) Hypothalamic-pituitary-adrenal axis; (b) Classification of glucocorticoids; (c) Relative potency of corticosteroids; (d) Synthesis of steroids.
 * **Brief Answers (2 Marks each):** (1) Zones of the adrenal cortex; (2) Diurnal rhythm of cortisol; (3) StAR protein; (4) Addison's disease and Cushing's syndrome; (5) Long acting glucocorticoids.
@@ -102237,7 +102246,7 @@ The substrate is **cholesterol**. The **StAR** protein moves it from the outer t
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the pharmacological actions of glucocorticoids.
 * **Short Notes (5 Marks each):** (a) Anti-inflammatory action of corticosteroids; (b) Metabolic actions; (c) Mechanism of action at cellular level.
 * **Brief Answers (2 Marks each):** (1) Permissive action; (2) Buffalo hump and moon face; (3) Effect on blood cells; (4) Effect on bone; (5) Human glucocorticoid receptor.
@@ -102486,7 +102495,7 @@ Edema, fibrin deposition, capillary dilatation, leukocyte migration, phagocytosi
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the uses and doses of hydrocortisone and prednisolone.
 * **Short Notes (5 Marks each):** (a) Hydrocortisone in oral submucous fibrosis; (b) Prednisolone; (c) Methylprednisolone.
 * **Brief Answers (2 Marks each):** (1) Dose in status asthmaticus; (2) Dose in Addison's disease; (3) Prednisone in post-herpetic neuralgia; (4) Pulse therapy; (5) Trade names of prednisolone.
@@ -102628,7 +102637,7 @@ Uses as prednisolone; known for **pulse therapy**: rheumatoid arthritis, renal t
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the topical and intralesional steroids used in oral medicine.
 * **Short Notes (5 Marks each):** (a) Triamcinolone; (b) Dexamethasone; (c) Betamethasone; (d) Newer corticosteroids.
 * **Brief Answers (2 Marks each):** (1) Kenacort; (2) Dose of intralesional triamcinolone; (3) Betnovate; (4) Clobetasol; (5) Steroid for benign migratory glossitis.
@@ -102771,7 +102780,7 @@ Slightly more potent than prednisolone, highly selective.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the adverse effects and contraindications of corticosteroid therapy.
 * **Short Notes (5 Marks each):** (a) Adverse effects of glucocorticoids; (b) Contraindications of steroids; (c) HPA axis suppression.
 * **Brief Answers (2 Marks each):** (1) Cushingoid appearance; (2) Ocular effects of steroids; (3) Steroid in pregnancy; (4) Steroid in herpes simplex; (5) Steroid myopathy.
@@ -102887,7 +102896,7 @@ Slightly more potent than prednisolone, highly selective.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Mineralocorticoids; (b) Fludrocortisone; (c) Desoxycorticosterone acetate.
 * **Brief Answers (2 Marks each):** (1) Action of aldosterone; (2) Dose of fludrocortisone; (3) Adverse effects of mineralocorticoids; (4) Contraindications; (5) Drug of choice in autonomic neuropathy.
 
@@ -102986,7 +102995,7 @@ Slightly more potent than prednisolone, highly selective.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the dental management of a patient on long term corticosteroid therapy.
 * **Short Notes (5 Marks each):** (a) Steroid cover for dental procedures; (b) Adrenal suppression and dentistry; (c) Oral and jaw changes in long term steroid therapy.
 * **Brief Answers (2 Marks each):** (1) Doubling the dose; (2) Procedures needing no change of dose; (3) Signs of adrenal insufficiency; (4) Cover for major surgery; (5) Tapering after surgery.
@@ -103090,7 +103099,7 @@ Collapse with hypoglycemia and hypotension during stress. Give **hydrocortisone*
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define and classify immunomodulators. Discuss their use in oral mucosal disease.
 * **Short Notes (5 Marks each):** (a) Classification of immunosuppressants; (b) Immunostimulants; (c) Steroid-sparing drugs.
 * **Brief Answers (2 Marks each):** (1) Immunosuppressant defined; (2) Calcineurin inhibitors; (3) Autoimmune disease; (4) Limits of immunomodulators; (5) Three modes of immunostimulation.
@@ -103320,7 +103329,7 @@ Oral bioavailability **20 to 50 percent**. In blood: 50 percent on red cells, 10
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the cytotoxic immunosuppressants used in oral mucosal disease.
 * **Short Notes (5 Marks each):** (a) Azathioprine; (b) Methotrexate as immunosuppressant; (c) Mycophenolate mofetil.
 * **Brief Answers (2 Marks each):** (1) Active metabolite of azathioprine; (2) Oral effect of methotrexate; (3) Mycophenolic acid; (4) Adverse effects of prednisolone; (5) Uses of azathioprine in the mouth.
@@ -103419,7 +103428,7 @@ Oral bioavailability **20 to 50 percent**. In blood: 50 percent on red cells, 10
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Monoclonal antibodies; (b) Antilymphocytic serum; (c) Antithymocytic globulin.
 * **Brief Answers (2 Marks each):** (1) Muromonab; (2) Anti-CD25 antibodies; (3) Source of antithymocytic globulin; (4) Dose of antilymphocytic serum; (5) Risks of repeated IV use.
 
@@ -103738,7 +103747,7 @@ A drug can act at three stages: fertilization and implantation, organogenesis, g
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) FDA categories of drugs in pregnancy; (b) Categories of common dental drugs.
 * **Brief Answers (2 Marks each):** (1) Category X; (2) Category B; (3) Category of metronidazole; (4) Category of tetracycline; (5) Year of the FDA system.
 
@@ -103782,7 +103791,7 @@ Made by the Food and Drug Administration in **1979** from the quality of animal 
 | | Rifampicin, pyrazinamide | C |
 | **Vitamins B, C, D, E, folic acid** | | **A** |
 
-**Conflict inside the chapter:** aspirin and metronidazole are category B here, but Table 44.2 says **No** to both in every trimester *(TOM p990)*. In the clinic follow Table 44.2.
+**Answer: avoid aspirin throughout pregnancy, and metronidazole in the first trimester** (extra). The chapter: aspirin and metronidazole are category B here, but Table 44.2 says **No** to both in every trimester *(TOM p990)*. In the clinic follow Table 44.2.
 
 
 #### 4. Viva Pearls & Must-Draw
@@ -104306,7 +104315,7 @@ Oxygen cylinder, delivery system, **Ambu bag**, syringes and needles, tourniquet
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the drugs used in the management of anaphylactic shock.
 * **Short Notes (5 Marks each):** (a) Adrenaline as an emergency drug; (b) Oxygen in dental emergencies; (c) Antihistamines in emergency.
 * **Brief Answers (2 Marks each):** (1) Contraindication of oxygen; (2) Dose of adrenaline by age; (3) Beta 2 effects of adrenaline; (4) Two concentrations of adrenaline; (5) Biphasic anaphylaxis.
@@ -104359,6 +104368,8 @@ Oxygen cylinder, delivery system, **Ambu bag**, syringes and needles, tourniquet
 | **Adult** | **0.5 to 1.0** | **500 to 1000** |
 
 **1:1000** for IM and SC; **1:10 000** for IV only. Table 45.1 gives 0.3 mg SC *(TOM p999)*.
+
+**[NOTE]** Extra, not in the source: current guidelines use the **IM** route in the outer thigh, not SC, and **0.5 mg** (0.5 mL of 1:1000) for an adult, repeated after 5 minutes if needed.
 
 **Caution** *(TOM p994)*: supraventricular and ventricular tachydysrhythmia; pregnancy: less placental flow, premature labor.
 
@@ -104445,7 +104456,7 @@ Oxygen cylinder, delivery system, **Ambu bag**, syringes and needles, tourniquet
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** A patient develops chest pain during extraction. Discuss the drugs you would use.
 * **Short Notes (5 Marks each):** (a) Nitroglycerin; (b) Aspirin in myocardial infarction; (c) Salbutamol; (d) Nitrous oxide in infarction.
 * **Brief Answers (2 Marks each):** (1) Mechanism of nitrates; (2) Storage of nitroglycerin tablets; (3) Dose of aspirin in infarction; (4) Angina defined; (5) Contraindications of aspirin.
@@ -104566,7 +104577,7 @@ Smooth muscle: nitroglycerin becomes **nitric oxide**, activates **soluble guany
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Management of hypoglycemia; (b) Benzodiazepines in emergency; (c) Atropine; (d) Hydrocortisone in emergency; (e) Aromatic ammonia.
 * **Long Essay (15 Marks):** Describe the additional emergency drugs in a dental kit.
 * **Brief Answers (2 Marks each):** (1) Hypoglycemia defined; (2) Glucagon; (3) Phenylephrine; (4) Contraindications of atropine; (5) Steroid contraindicated in adrenal insufficiency.
@@ -104670,7 +104681,7 @@ Smooth muscle: nitroglycerin becomes **nitric oxide**, activates **soluble guany
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the antidotal drugs used in dental sedation emergencies.
 * **Short Notes (5 Marks each):** (a) Naloxone; (b) Flumazenil; (c) Lidocaine as antidysrhythmic; (d) Dopamine.
 * **Brief Answers (2 Marks each):** (1) Physostigmine; (2) Procaine in the emergency kit; (3) Verapamil; (4) Emergence delirium; (5) Withdrawal with naloxone.
@@ -104794,7 +104805,7 @@ The patient seems to **lose contact with reality**, moves more and makes unintel
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify antifungal drugs. Describe their mechanism of action and the management of oral candidiasis.
 * **Short Notes (5 Marks each):** (a) Classification of antifungal agents; (b) Mechanism of action of antifungal drugs; (c) Predisposing factors of opportunistic fungal infection.
 * **Brief Answers (2 Marks each):** (1) Role of ergosterol; (2) Aims of antifungal management; (3) Two triazoles; (4) Indications for systemic therapy; (5) Organisms of candidiasis.
@@ -105034,7 +105045,7 @@ Better tolerated, but costly and hard to get.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Clotrimazole; (b) Miconazole mucoadhesive buccal tablet; (c) Ketoconazole; (d) Mechanism of azoles.
 * **Long Essay (15 Marks):** Describe the topical antifungal drugs used in oral candidiasis.
 * **Brief Answers (2 Marks each):** (1) First azole; (2) Dose of clotrimazole troche; (3) Site of the buccal tablet; (4) Hepatotoxic antifungal; (5) Drugs for angular cheilitis.
@@ -105148,7 +105159,7 @@ It sticks because of its **milk protein concentrate**. One tablet is as effectiv
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Fluconazole; (b) Itraconazole; (c) Voriconazole; (d) Posaconazole.
 * **Long Essay (15 Marks):** Describe the systemic azoles used in oral medicine.
 * **Brief Answers (2 Marks each):** (1) Loading dose of fluconazole; (2) Interactions of fluconazole; (3) Drug of choice for invasive aspergillosis; (4) Posaconazole with food; (5) Visual side effect.
@@ -105256,7 +105267,7 @@ Solution is absorbed better than the capsule. **Onychomycosis:** 200 mg/day for 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Echinocandins; (b) Caspofungin; (c) Terbinafine; (d) Flucytosine.
 * **Long Essay (15 Marks):** Describe the newer antifungal drugs.
 * **Brief Answers (2 Marks each):** (1) Mode of action of echinocandins; (2) Flucytosine toxicity; (3) Diluent for caspofungin; (4) Squalene epoxidase; (5) Dose of anidulafungin.
@@ -105636,7 +105647,7 @@ Fluconazole with **flucytosine**, with an **echinocandin**, or with **terbinafin
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the theories of dentinal hypersensitivity.
 * **Short Notes (5 Marks each):** (a) Hydrodynamic theory; (b) Odontoblast receptor theory; (c) Evidence against direct innervation.
 * **Brief Answers (2 Marks each):** (1) Proposer of the hydrodynamic theory; (2) Nerve fibers involved; (3) Two stimuli that draw fluid outward; (4) Difference between sensitive and non-sensitive dentin; (5) Plexus of Rashkow.
@@ -105735,7 +105746,7 @@ Fluconazole with **flucytosine**, with an **echinocandin**, or with **terbinafin
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the methods of measuring dentinal hypersensitivity.
 * **Short Notes (5 Marks each):** (a) Yeaple probe; (b) Visual analog scale; (c) Verbal rating scales; (d) Schiff's cold air score; (e) Thermal testing.
 * **Brief Answers (2 Marks each):** (1) Force of the explorer; (2) Why cold is preferred to heat; (3) Osmotic test; (4) Pre-pain; (5) Disadvantage of VAS.
@@ -105882,7 +105893,7 @@ Patient marks a line between no pain and extreme pain; measure in **millimeters 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the diagnosis, prevention and management of dentinal hypersensitivity.
 * **Short Notes (5 Marks each):** (a) Differential diagnosis of dentinal hypersensitivity; (b) Prevention of dentinal hypersensitivity; (c) Instructions to patients.
 * **Brief Answers (2 Marks each):** (1) Four questions in the history; (2) Test for a cracked tooth; (3) Dietary advice; (4) Site of erosion in reflux; (5) When is endodontic treatment done?
@@ -106011,7 +106022,7 @@ Sensitivity is inevitable once plaque and calculus are removed; it fades over we
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify desensitizing agents. Describe at-home and in-office desensitizing therapy.
 * **Short Notes (5 Marks each):** (a) Ideal requisites of a desensitizing agent; (b) Potassium nitrate; (c) Gluma; (d) CPP-ACP; (e) Lasers in dentinal hypersensitivity.
 * **Brief Answers (2 Marks each):** (1) Grossman's requisites; (2) Action of fluoride; (3) Potassium oxalate; (4) Bioglass; (5) Two protein precipitants.
@@ -106319,7 +106330,7 @@ Alcohol is a preservative and semiactive ingredient.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe chlorhexidine: structure, mechanism of action, indications and adverse effects.
 * **Short Notes (5 Marks each):** (a) Substantivity; (b) Mechanism of action of chlorhexidine; (c) Adverse effects of chlorhexidine; (d) Indications of chlorhexidine.
 * **Brief Answers (2 Marks each):** (1) Chemical nature; (2) Two strengths; (3) Cause of staining; (4) Drinks to avoid; (5) Denture stomatitis regimen.
@@ -106561,7 +106572,7 @@ Others: Sensorok (zinc sulfate, massage 2 to 3 times daily), Gumex, Pyastringent
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define forensic odontology. Describe its scope and the methods of dental identification.
 * **Short Notes (5 Marks each):** (a) Scope of forensic odontology; (b) Management of dental records; (c) Methods of identification; (d) History of forensic odontology.
 * **Brief Answers (2 Marks each):** (1) Origin of the word forensic; (2) First reported case; (3) Correcting a dental record; (4) Period of storage; (5) Principles of dental identification.
@@ -106688,7 +106699,7 @@ Age, sex, race, blood group, genetic findings; **occupational and prosthetic mar
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the role of teeth in establishing identity and the procedure of dental identification.
 * **Short Notes (5 Marks each):** (a) Antemortem and postmortem tooth loss; (b) Occupational and habit marks on teeth; (c) Problems in dental identification; (d) Identification of edentulous bodies.
 * **Brief Answers (2 Marks each):** (1) Socket healing at 14 days; (2) Copper line; (3) Hutchinson's teeth; (4) Effect of fire on teeth; (5) Denture marking.
@@ -106833,7 +106844,7 @@ DMR adds upholsterers and shoemakers who hold nails or pins; tobacco stain *(DMR
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the techniques of identification in a mass disaster.
 * **Short Notes (5 Marks each):** (a) DNA profiling; (b) CAPMI; (c) Ultraviolet light in forensic dentistry; (d) Digital autopsy; (e) Orthopantomogram in forensic odontology.
 * **Brief Answers (2 Marks each):** (1) RFLP and PCR; (2) Fluorescence of seminal stains; (3) Occupational signs on radiographs; (4) Two limits of MSCT; (5) Postmortem serology.
@@ -106962,7 +106973,7 @@ Blood or stored semen; compare with parents, children, siblings by single probe 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the radiographic techniques used on postmortem material.
 * **Short Notes (5 Marks each):** (a) Exposure factors in forensic radiography; (b) Radiography in the mortuary; (c) Oblique lateral view of a cadaver; (d) Auxiliary equipment.
 * **Brief Answers (2 Marks each):** (1) Exposure for a waterlogged skull; (2) Anode distance for true size; (3) Field view; (4) Occlusal angles; (5) Ideal oblique lateral angles.
@@ -107111,7 +107122,7 @@ Tape measure; **radiopaque measure**; clear plastic plate; foam wedge and skull 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe comparison radiography and the role of skull radiographs in identification.
 * **Short Notes (5 Marks each):** (a) Frontal sinus in identification; (b) Superimposition technique; (c) Facial reconstruction; (d) Sassouni's cephalometric identification.
 * **Brief Answers (2 Marks each):** (1) Growth of the frontal sinus; (2) Value of root canal fillings; (3) Restorations that disappear; (4) Ruxton case; (5) Four planes of Sassouni.
@@ -107231,7 +107242,7 @@ Anodontia in ectodermal dysplasia; supernumerary teeth in cleidocranial dysostos
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Identification of dental implants on radiographs; (b) Branemark fixture on radiographs; (c) IMZ and Astra fixtures.
 * **Long Essay (15 Marks):** Describe the radiographic features used to identify dental implants.
 * **Brief Answers (2 Marks each):** (1) Threads in a Branemark standard fixture; (2) Fixture without threads; (3) Fixture with nine holes; (4) Peripheral burnout; (5) Fixture with three cuts.
@@ -107337,7 +107348,7 @@ Anodontia in ectodermal dysplasia; supernumerary teeth in cleidocranial dysostos
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe age estimation from teeth in the first two decades of life.
 * **Short Notes (5 Marks each):** (a) Nolla's method; (b) Demirjian's method; (c) Schour and Massler chart; (d) Third molar in age estimation; (e) Types of age.
 * **Brief Answers (2 Marks each):** (1) Chronologic age; (2) Calcification age; (3) Stages of Moorrees; (4) Two drawbacks of Demirjian's method; (5) Thomson's rule.
@@ -107581,7 +107592,7 @@ No crypt; crypt; initial calcification; one third crown; two thirds crown; crown
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe age estimation from teeth and jaws in adults.
 * **Short Notes (5 Marks each):** (a) Gustafson's method; (b) Cementum annulation; (c) Age changes in the mandible; (d) Harvold's values.
 * **Brief Answers (2 Marks each):** (1) Six criteria of Gustafson; (2) Standard error; (3) Modified Gustafson formula; (4) Mental foramen in old age; (5) Rate of cementum growth.
@@ -107749,7 +107760,7 @@ CSS combined skin score; CBFS combined bone fusion score; MRA, MLA right and lef
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the methods of sex determination in forensic odontology.
 * **Short Notes (5 Marks each):** (a) Sex differences in the skull and mandible; (b) Sex determination from dental pulp; (c) Mandibular canine index; (d) Racial characteristics of teeth.
 * **Brief Answers (2 Marks each):** (1) Barr body; (2) Drumstick; (3) Amelogenin; (4) Shovel-shaped incisor; (5) Accuracy of sexing from the pelvis.
@@ -108229,7 +108240,7 @@ Reasonable **skill**; attend and examine; suitable medicines; instructions; cont
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define halitosis. Describe the formation of oral malodor and the normal variations of breath.
 * **Short Notes (5 Marks each):** (a) Volatile sulfur compounds; (b) Physiologic halitosis; (c) Fetor ex ore; (d) Social effects of halitosis.
 * **Brief Answers (2 Marks each):** (1) Meaning of the word halitosis; (2) Two main odor gases; (3) Three amino acids; (4) Hunger breath; (5) Morning breath.
@@ -108445,7 +108456,7 @@ Also diet, smoking, time since a meal. Physiologic odors are **transient**.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the systemic causes of halitosis.
 * **Short Notes (5 Marks each):** (a) Characteristic odors in systemic disease; (b) Drugs causing halitosis; (c) Halitosis from the respiratory tract.
 * **Brief Answers (2 Marks each):** (1) Acetone breath; (2) Mousy odor; (3) Dimethyl sulfoxide; (4) Three drugs causing dry mouth; (5) Odor in uremia.
@@ -108563,7 +108574,7 @@ Also diet, smoking, time since a meal. Physiologic odors are **transient**.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the investigations and treatment of halitosis.
 * **Short Notes (5 Marks each):** (a) Osmoscope; (b) Gas chromatography in halitosis; (c) Treatment of halitosis; (d) Tetralog.
 * **Brief Answers (2 Marks each):** (1) Organoleptic test; (2) Po3; (3) Principle of tetralog; (4) Tests for systemic cause; (5) Diet advice.
@@ -108683,7 +108694,7 @@ No single instrument or chemical test shows halitosis; machine results are **con
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the controversial diseases and terminologies in oral medicine.
 * **Short Notes (5 Marks each):** (a) Need for changing disease names; (b) Discarded developmental cysts; (c) Discarded names of tumors; (d) Cysts that are not true cysts.
 * **Brief Answers (2 Marks each):** (1) New name of primordial cyst; (2) New name of neurilemmoma; (3) New name of traumatic bone cyst; (4) New name of true cementoma; (5) New name of histiocytosis X.
@@ -108793,7 +108804,7 @@ One accurate, descriptive term should replace many names that hide the true natu
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Bowen's disease; (b) Leontiasis ossea; (c) Radiographic features of leontiasis ossea.
 * **Long Essay (15 Marks):** Describe leontiasis ossea: causes, types, clinical and radiographic features.
 * **Brief Answers (2 Marks each):** (1) Etiology of Bowen's disease; (2) Oral forms of Bowen's disease; (3) W appearance; (4) Three types of leontiasis ossea; (5) Cause of blindness.
@@ -108915,7 +108926,7 @@ Bilateral enlargement: maxilla, mandible, malar, then frontal, ethmoid, sphenoid
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the globulomaxillary cyst: theories, clinical and radiographic features, differential diagnosis and present status.
 * **Short Notes (5 Marks each):** (a) Primordial cyst; (b) Globulomaxillary cyst; (c) Controversy on fissural cysts.
 * **Brief Answers (2 Marks each):** (1) Origin of primordial cyst; (2) Aspirate of primordial cyst; (3) Premaxilla-maxillary cyst; (4) Shape of globulomaxillary cyst; (5) Why the term was discarded.
@@ -109056,7 +109067,7 @@ Bilateral enlargement: maxilla, mandible, malar, then frontal, ethmoid, sphenoid
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Median mandibular cyst; (b) Median palatine cyst; (c) Differential diagnosis of midline palatal swelling.
 * **Long Essay (15 Marks):** Describe the median cysts of the jaws and their present status.
 * **Brief Answers (2 Marks each):** (1) Theory of the median mandibular cyst; (2) Site of the median palatine cyst; (3) Aspirate; (4) Vitality of teeth; (5) Why each was discarded.
@@ -109168,7 +109179,7 @@ Old theory: remnants trapped in the median mandibular fissure when the two arche
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the adenomatoid odontogenic tumor with its differential diagnosis.
 * **Short Notes (5 Marks each):** (a) Adenomatoid odontogenic tumor; (b) Why adenomatoid odontogenic tumor is called a cyst; (c) Types of adenomatoid odontogenic tumor.
 * **Brief Answers (2 Marks each):** (1) Age, sex and site; (2) Follicular type; (3) Target appearance; (4) Difference from dentigerous cyst; (5) Other names.
@@ -109296,7 +109307,7 @@ Old theory: remnants trapped in the median mandibular fissure when the two arche
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Cementoma; (b) True cementoma; (c) Gigantiform cementoma.
 * **Long Essay (15 Marks):** Discuss the cementomas and their present names.
 * **Brief Answers (2 Marks each):** (1) Tooth most affected; (2) Radiographic layers; (3) Vitality; (4) New name of true cementoma; (5) New name of gigantiform cementoma.
@@ -109391,7 +109402,7 @@ Old theory: remnants trapped in the median mandibular fissure when the two arche
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the aneurysmal bone cyst: pathogenesis, clinical and radiographic features and differential diagnosis.
 * **Short Notes (5 Marks each):** (a) Reparative giant cell granuloma; (b) Pathogenesis of aneurysmal bone cyst; (c) Soap bubble appearance; (d) Aneurysmal bone cyst: why the name is wrong.
 * **Brief Answers (2 Marks each):** (1) Who described it; (2) Age; (3) Egg shell crackling; (4) Difference from hemangioma; (5) New name in this book.
@@ -109526,7 +109537,7 @@ Expansile radiolucency; fine random septa, **soap bubble**; margin less regular 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Granular cell myoblastoma; (b) Eagle syndrome; (c) Langerhans cell histiocytosis; (d) Traumatic bone cyst; (e) Neurilemmoma versus schwannoma.
 * **Long Essay (15 Marks):** Explain why the terms granular cell myoblastoma, histiocytosis X, traumatic bone cyst and neurilemmoma were discarded.
 * **Brief Answers (2 Marks each):** (1) Marker of granular cell tumor; (2) Three diseases of histiocytosis X; (3) DISH; (4) Lining of traumatic bone cyst; (5) Meaning of neurilemmoma.
@@ -109648,7 +109659,7 @@ Theodor Schwann, 1810 to 1882, founder of the cell theory. Greek: neuron nerve, 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define syndrome. Describe the etiology and patterns of inheritance of syndromes.
 * **Short Notes (5 Marks each):** (a) Autosomal dominant inheritance; (b) Autosomal recessive inheritance; (c) X-linked inheritance; (d) Etiology of syndromes.
 * **Brief Answers (2 Marks each):** (1) Origin of the word syndrome; (2) Eponymous syndrome; (3) Forme fruste; (4) Culture-bound syndrome; (5) Holandric inheritance.
@@ -109779,7 +109790,7 @@ Outside medicine the word means a combination of phenomena seen together.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the syndromes with craniosynostosis and their oral features.
 * **Short Notes (5 Marks each):** (a) Apert's syndrome; (b) Crouzon syndrome; (c) Cleidocranial dysplasia; (d) Marfan syndrome.
 * **Brief Answers (2 Marks each):** (1) Acrocephalosyndactyly; (2) Parrot beak; (3) Cloverleaf skull; (4) Phantom bone; (5) Scheuthauer-Marie-Sainton syndrome.
@@ -109891,7 +109902,7 @@ Outside medicine the word means a combination of phenomena seen together.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the syndromes associated with cleft lip and palate.
 * **Short Notes (5 Marks each):** (a) Treacher-Collins syndrome; (b) Pierre Robin syndrome; (c) Velocardiofacial syndrome; (d) Goldenhar syndrome; (e) Van der Woude syndrome.
 * **Brief Answers (2 Marks each):** (1) Mandibulofacial dysostosis; (2) Glossoptosis; (3) Lip pits; (4) Popliteal pterygium syndrome; (5) Frontonasal dysplasia.
@@ -110021,7 +110032,7 @@ Outside medicine the word means a combination of phenomena seen together.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Orofacial digital syndrome; (b) Beckwith Wiedemann syndrome; (c) Syndromes with aglossia and hypoglossia.
 * **Long Essay (15 Marks):** Classify the syndromes that affect the tongue and digits.
 * **Brief Answers (2 Marks each):** (1) Mohr syndrome; (2) Hanhart syndrome; (3) Hypodactyly; (4) Hypomelia; (5) Syndromes with macroglossia.
@@ -110126,7 +110137,7 @@ Outside medicine the word means a combination of phenomena seen together.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe Down's syndrome: systemic and oral features.
 * **Short Notes (5 Marks each):** (a) Oral manifestations of Down's syndrome; (b) Klinefelter syndrome; (c) Turner syndrome; (d) Trisomy 13 and 18.
 * **Brief Answers (2 Marks each):** (1) Trisomy 21; (2) Trisomy 18; (3) Trisomy 13; (4) Syndromes with taurodontism; (5) Fragile X syndrome.
@@ -110259,7 +110270,7 @@ Outside medicine the word means a combination of phenomena seen together.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the syndromes associated with gingival enlargement and early loss of teeth.
 * **Short Notes (5 Marks each):** (a) Papillon-Lefevre syndrome; (b) Ellis-Van Creveld syndrome; (c) Goltz-Gorlin syndrome; (d) Trichodentoosseous syndrome; (e) Ehlers-Danlos syndrome.
 * **Brief Answers (2 Marks each):** (1) Chondroectodermal dysplasia; (2) Progeria; (3) Syndromes with gingival fibromatosis; (4) Rubber man; (5) Book's syndrome.
@@ -110401,7 +110412,7 @@ Outside medicine the word means a combination of phenomena seen together.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the syndromes that carry a risk of malignancy and have oral signs.
 * **Short Notes (5 Marks each):** (a) Gardner's syndrome; (b) Gorlin-Goltz syndrome; (c) Peutz-Jeghers syndrome; (d) Multiple endocrine neoplasia; (e) Sturge-Weber syndrome; (f) Von Recklinghausen's neurofibromatosis.
 * **Brief Answers (2 Marks each):** (1) Bifid rib; (2) Sipple's syndrome; (3) Cowden's syndrome; (4) Maffucci syndrome; (5) Trotter's syndrome.
@@ -110569,7 +110580,7 @@ Outside medicine the word means a combination of phenomena seen together.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the syndromes associated with recurrent oral ulceration.
 * **Short Notes (5 Marks each):** (a) Behcet's syndrome; (b) Reiter's syndrome; (c) Sjogren's syndrome; (d) Melkersson Rosenthal syndrome; (e) Oral lesions of AIDS, 1993; (f) Plummer-Vinson syndrome.
 * **Brief Answers (2 Marks each):** (1) Grinspan syndrome; (2) CREST; (3) Heerfordt's syndrome; (4) Magic syndrome; (5) Lazy leukocyte syndrome.
@@ -110725,7 +110736,7 @@ Acquired immunodeficiency syndrome, caused by the human immunodeficiency virus: 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Cushing's syndrome; (b) Hurler and Hunter syndromes; (c) Bernard-Soulier syndrome; (d) Kartagener's syndrome.
 * **Long Essay (15 Marks):** Describe the mucopolysaccharidoses with oral features.
 * **Brief Answers (2 Marks each):** (1) Buffalo hump; (2) Claw hand; (3) Portsmouth syndrome; (4) Fanconi's syndrome; (5) Pulseless disease.
@@ -110852,7 +110863,7 @@ Acquired immunodeficiency syndrome, caused by the human immunodeficiency virus: 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the syndromes that present with orofacial pain.
 * **Short Notes (5 Marks each):** (a) Frey's syndrome; (b) Horner's syndrome; (c) Ramsay Hunt syndrome; (d) Eagle's syndrome; (e) Myofascial pain dysfunction syndrome; (f) Baby bottle syndrome.
 * **Brief Answers (2 Marks each):** (1) Gustatory sweating; (2) Alarm clock headache; (3) Marcus-Gunn phenomenon; (4) SUNCT; (5) Gradenigo syndrome.
@@ -110995,7 +111006,7 @@ Acquired immunodeficiency syndrome, caused by the human immunodeficiency virus: 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define geriatric dentistry. Classify the geriatric population and state the goals of the oral physician.
 * **Short Notes (5 Marks each):** (a) Classification of the elderly by age; (b) Classification by disability; (c) Sheldon Winkler's classification; (d) Role of the oral physician.
 * **Brief Answers (2 Marks each):** (1) Old-old group; (2) Frail elderly; (3) Hardy elderly; (4) Senile aged syndrome; (5) WHO oral health goal.
@@ -111259,7 +111270,7 @@ Mucosal **atrophy** comes from dietary deficiency.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the common oral diseases of geriatric patients.
 * **Short Notes (5 Marks each):** (a) Periodontal disease and cardiovascular disease; (b) Classification of oral lesions in the elderly; (c) Oral cancer in the elderly; (d) Drug-induced oral changes.
 * **Brief Answers (2 Marks each):** (1) C-reactive protein; (2) Bisphosphonate-related osteonecrosis; (3) Denture associated lesions; (4) Causes of dysphagia; (5) Tongue lesions of the elderly.
@@ -111386,7 +111397,7 @@ Mucosal **atrophy** comes from dietary deficiency.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the dental management of an elderly patient with cardiovascular disease and diabetes.
 * **Short Notes (5 Marks each):** (a) Dental care after myocardial infarction; (b) Infective endocarditis prophylaxis; (c) Patient on anticoagulants; (d) Hypoglycemia in the elderly.
 * **Brief Answers (2 Marks each):** (1) Orthostatic hypotension; (2) INR; (3) Drugs that increase warfarin effect; (4) Low-molecular-weight heparin; (5) Angina not relieved by nitroglycerin.
@@ -111510,7 +111521,7 @@ Mucosal **atrophy** comes from dietary deficiency.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the dental management of elderly patients with parkinsonism, stroke and cancer.
 * **Short Notes (5 Marks each):** (a) Dental care in arthritis; (b) Osteoporosis; (c) Parkinsonism; (d) Tardive dyskinesia; (e) Role of the dentist in cancer care.
 * **Brief Answers (2 Marks each):** (1) Four signs of parkinsonism; (2) Best appointment time in arthritis; (3) Fragility fracture; (4) Aphasia; (5) Osteoradionecrosis.
@@ -111648,7 +111659,7 @@ Mucosal **atrophy** comes from dietary deficiency.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the dental treatment considerations for the elderly patient.
 * **Short Notes (5 Marks each):** (a) Management of xerostomia in the elderly; (b) Management of oral candidiasis in the elderly; (c) Plaque control in the elderly; (d) Nutrition in the elderly; (e) Drugs for burning mouth syndrome.
 * **Brief Answers (2 Marks each):** (1) Salivary stimulants; (2) Fluoride in toothpaste; (3) Sugar in nystatin; (4) Dose of clotrimazole troche; (5) Atraumatic restorative treatment.
@@ -111787,7 +111798,7 @@ Mucosal **atrophy** comes from dietary deficiency.
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 to 15 Marks):** Write the history of the discovery of X-rays and the contribution of the pioneers of dental radiology.
 * **Short Notes (5 Marks each):** (a) Wilhelm Conrad Roentgen and the discovery of X-rays; (b) Contributions of C. Edmund Kells; (c) Contributions of William Herbert Rollins to radiation protection; (d) McCormack long distance technique.
 * **Brief Answers (2 Marks each):** (1) Who is the Father of Dental Radiology? (2) Who took the first dental radiograph? (3) Who introduced the bisecting angle technique? (4) Who is called the father of radiation protection? (5) What did Roentgen name the new rays and why?
@@ -111961,7 +111972,7 @@ Reproduced as printed *(DMR Reference, Table 1.1, p30)*:
 | 1987 | Denta scan designed | - |
 | 2000 | Introduction of 'F' speed films | - |
 
-**Dates that differ inside the source (both kept):** the text gives Raper's first textbook as **1916** (p27) and the table **1913**; the text gives the first machine-wrapped film packet (Regular film, Kodak) as **1919** (p26) and the table gives prewrapped films **1913** and machine-made packets **1920**; Kells is introduced as **(1880)** (p21) though his radiographs are dated 1896; the text dates Fitzgerald's long cone **1940** and his articles **1947 to 1950** (p28).
+**Dates to give:** Raper's textbook **1913**, machine-made film packet **1919**, Kells' radiographs **1896**, Fitzgerald's long cone **1947**. In the source: the text gives Raper's first textbook as **1916** (p27) and the table **1913**; the text gives the first machine-wrapped film packet (Regular film, Kodak) as **1919** (p26) and the table gives prewrapped films **1913** and machine-made packets **1920**; Kells is introduced as **(1880)** (p21) though his radiographs are dated 1896; the text dates Fitzgerald's long cone **1940** and his articles **1947 to 1950** (p28).
 
 
 #### 8. Comparison: Who Did What First
@@ -112067,7 +112078,7 @@ Draw a horizontal **timeline from 1895 to 1950** with labelled ticks: 1895 Roent
 
 #### 1. Likely Exam Questions & Terms
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay:** Trace the evolution of the X-ray tube from the gas tube to the Coolidge tube and the shockproof dental unit.
 * **Short Notes (5 Marks each):** (a) Interrupters in early X-ray machines; (b) Tube testing methods of early radiographers; (c) History of panoramic radiography; (d) History of computed tomography.
 * **Brief Answers (2 Marks each):** (1) Who developed the hot cathode tube? (2) What is a 'cranky' tube? (3) Who is the Father of Panoramic Radiography? (4) What is 1 H unit? (5) Who shared the Nobel Prize for CT?
@@ -112322,7 +112333,7 @@ Draw two tubes side by side: (1) a **gas tube** with a cold cathode, residual ga
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 Marks):** Describe the structure of the atom. Explain binding energy, ionization and excitation.
 * **Short Notes (5 Marks each):** (a) Ionization and the ion pair; (b) Binding energy with the example of tungsten; (c) Characteristic radiation.
 * **Brief Answers (2 Marks each):** (1) Define atomic number; (2) Maximum number of electrons in a shell; (3) K-shell binding energy of tungsten; (4) Define ion; (5) Define excitation.
@@ -112506,7 +112517,7 @@ Draw a **Bohr-type atom** with nucleus (protons, neutrons) and shells K, L, M la
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define radiation. Classify ionizing radiation. Describe the properties of electromagnetic radiation and the electromagnetic spectrum.
 * **Short Notes (5 Marks each):** (a) Wave and quantum theories of electromagnetic radiation; (b) Inverse square law; (c) Particulate radiation; (d) Ultraviolet radiation and its uses in dentistry.
 * **Brief Answers (2 Marks each):** (1) Define radioactivity; (2) Velocity of electromagnetic radiation; (3) Relation of wavelength and energy; (4) Name the types of X-rays by wavelength; (5) What are cosmic rays?
@@ -112755,7 +112766,7 @@ Draw the **electromagnetic spectrum** as a bar from long wavelength (electric, r
 
 #### 1. Likely Exam Questions & Definition
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Note (5 Marks):** Lasers in dentistry: principle, types, applications and advantages.
 * **Brief Answers (2 Marks each):** (1) Expand LASER; (2) Four characteristics of laser light; (3) Wavelength of hard tissue lasers; (4) What is LAUP?
 
@@ -112890,7 +112901,7 @@ Draw an excited atom struck by an incident photon releasing a **second identical
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define X-rays. Classify and describe the properties of X-rays.
 * **Short Notes (5 Marks each):** (a) Bremsstrahlung and characteristic radiation; (b) Factors affecting attenuation; (c) Quality of the X-ray beam; (d) Diagnostic properties of X-rays.
 * **Brief Answers (2 Marks each):** (1) Define X-rays; (2) What is Bremsstrahlung? (3) Arrange body tissues by X-ray absorption; (4) Why can X-rays not be deflected by a magnet? (5) What determines beam quality?
@@ -112937,7 +112948,7 @@ The properties of X-rays may be classified into four broad categories *(DMR Refe
 16. Can release **photoelectrons from metals** on which they fall (p48).
 17. **Heating effect:** heat arises from slowing of primary electrons and as an end product of radiation-induced chemical reactions; the change is very small and detected only by very sensitive instruments (p48).
 
-*Wavelength range differs between chapters (both kept): Chapter 3 gives **10 A to 0.01 A** (p43); Chapter 2 gives **1 to 2 A to 0.001 A** (p40).*
+**Answer: 10 A to 0.01 A.** *Chapter 3 gives **10 A to 0.01 A** (p43); Chapter 2 gives **1 to 2 A to 0.001 A** (p40).*
 
 
 #### 4. Mechanism: Property 13 - Production and the Two X-ray Spectra
@@ -113098,7 +113109,7 @@ Draw a **tungsten atom**: (A) an incoming electron bending past the nucleus and 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the interactions of X-rays with matter. Add a note on their significance in diagnostic radiography.
 * **Short Notes (5 Marks each):** (a) Photoelectric effect; (b) Compton scattering; (c) Coherent scattering; (d) Pair production.
 * **Brief Answers (2 Marks each):** (1) What percentage of dental beam photons are absorbed photoelectrically? (2) What is a recoil electron? (3) Minimum energy for pair production; (4) What is annihilation radiation?
@@ -113269,7 +113280,7 @@ Draw two atoms: (1) **photoelectric** - incident photon absorbed by a K electron
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Fluorescence and its mechanism; (b) Chemical and biological properties of X-rays; (c) Photographic effect - film density and contrast; (d) Uses of X-rays.
 * **Brief Answers (2 Marks each):** (1) Phosphorescence versus fluorescence; (2) What is an electron trap? (3) Name devices based on ionization; (4) What is the Frickle dosimeter? (5) Diagnostic properties of X-rays (Table 3.2).
 
@@ -113471,7 +113482,7 @@ The difference between densities = **film contrast**.
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the parts of a dental X-ray machine with a labelled diagram of the tube head.
 * **Short Notes (5 Marks each):** (a) Filtration; (b) Collimation; (c) Position indicating device; (d) Insulating oil and the metal bellows.
 * **Brief Answers (2 Marks each):** (1) Minimum total filtration at 70 kVp; (2) Inherent filtration of a dental machine; (3) Diameter of a circular collimated beam; (4) Lengths of PIDs; (5) Why is a conical PID no longer used?
@@ -113638,7 +113649,7 @@ Draw the **tube head** in section: metal housing, insulating oil with metal bell
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Draw a labelled diagram of the dental X-ray tube and describe its parts.
 * **Short Notes (5 Marks each):** (a) Line focus principle; (b) Heel effect; (c) Why tungsten is used as target material; (d) Rotating anode; (e) Thermionic emission.
 * **Brief Answers (2 Marks each):** (1) What is the angle of truncation? (2) Why is thorium added to the filament? (3) Effective versus actual focal spot sizes; (4) Methods of heat dissipation; (5) Function of the focusing cup.
@@ -113836,7 +113847,7 @@ Draw the **X-ray tube**: leaded glass envelope with window; cathode (tungsten fi
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the production of X-rays in a dental X-ray machine with a circuit diagram.
 * **Short Notes (5 Marks each):** (a) Transformers in X-ray production; (b) Self rectification; (c) Filament and high voltage circuits; (d) General versus characteristic radiation; (e) Tube rating and duty cycle.
 * **Brief Answers (2 Marks each):** (1) Define rectification; (2) Formula for heat units; (3) What percentage of energy becomes X-rays? (4) Function of the autotransformer; (5) Why does characteristic radiation need 70 kVp?
@@ -114038,7 +114049,7 @@ Draw the circuit of Fig. 4.13 in your own lines: mains -> autotransformer -> (a)
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define radiation biology. Describe the direct and indirect theories of radiation injury and the effects of radiation at the molecular and cellular levels.
 * **Short Notes (5 Marks each):** (a) Deterministic versus stochastic effects; (b) Radiolysis of water / indirect action; (c) Dose-response curves; (d) Effect of radiation on cell kinetics.
 * **Brief Answers (2 Marks each):** (1) Define radiation biology; (2) Define stochastic effect; (3) What is mitotic delay? (4) Give an example of a deterministic effect; (5) What toxin can free radicals form?
@@ -114238,7 +114249,7 @@ Draw a **DNA double helix** with (a) a photon or electron breaking a strand dire
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify cells according to radiosensitivity. Discuss the factors affecting the response of tissues to radiation and the critical organs in dental radiography.
 * **Short Notes (5 Marks each):** (a) Casarett's classification; (b) Somatic versus genetic effects; (c) Doubling dose; (d) Radiosensitivity, radioresponsiveness and radiocurability.
 * **Brief Answers (2 Marks each):** (1) Define doubling dose; (2) Most radiosensitive cells; (3) Bone marrow dose from FMX; (4) Effect of hypoxia on radioresistance; (5) Cataract threshold.
@@ -114340,7 +114351,7 @@ Different cells of the same individual respond differently; **Casarett** divided
 | **Gonads** | A single intraoral film gives **100 to 900 mR** to the face; **male gonads 0.3 mR**; **female gonads 0.03 to 0.001 mR** (placed internally) | Average person receives 0.3 mR from the sun and other radioactive materials - gonadal exposure minimal; mainly via **scattered** radiation |
 | **Eye** | A full mouth series gives **only a few mR** | **Cataract after 500 R** |
 
-*Cataract threshold is given as **2 Gy to more than 5 Gy** (p65) and as **500 R** (p67); both kept as printed.*
+*Cataract threshold is given as **2 Gy to more than 5 Gy** (p65) and as **500 R** (p67). **Answer: about 2 Gy** for a single dose; newer guidance lowers it to 0.5 Gy (extra).*
 
 
 #### 6. Comparison Tables
@@ -114441,7 +114452,7 @@ Draw a **ladder from most sensitive to most resistant**: vegetative intermitotic
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the effects of radiation on oral tissues in a patient receiving radiotherapy for oral cancer.
 * **Short Notes (5 Marks each):** (a) Radiation caries; (b) Osteoradionecrosis; (c) Acute radiation syndrome; (d) Effects of radiation on the embryo and fetus; (e) Effect of radiation on salivary glands.
 * **Brief Answers (2 Marks each):** (1) Three types of radiation caries; (2) Why is ORN commoner in the mandible? (3) Dose for early skin erythema; (4) Most sensitive period of gestation; (5) Taste loss pattern.
@@ -114561,7 +114572,7 @@ Different cells respond differently; **increased haemangioma** in children irrad
 * **Gastrointestinal syndrome (7 to 15 Gy):** anorexia, nausea, vomiting, severe diarrhoea, malaise; denuded intestinal mucosa -> loss of plasma and electrolytes, haemorrhage, ulceration, dehydration, weight loss, **septicaemia**.
 * **Cardiovascular and CNS syndrome (more than 50 Gy):** death within **one or two days**; intermittent stupor, incoordination, disorientation, convulsions.
 
-*Dose bands differ between Table 5.1 (Sv) and the text (Gy); both kept as printed.*
+*Dose bands differ between Table 5.1 (Sv) and the text (Gy). For x-rays 1 Gy equals 1 Sv, so the bands can be read together.*
 
 ### 13. Shortening of the Life Span *(p70)*
 After brief whole body exposure or small doses over a long period - **accelerated ageing**.
@@ -114575,7 +114586,7 @@ After brief whole body exposure or small doses over a long period - **accelerate
 * **Most sensitive period for developmental abnormalities: organogenesis, 18 to 45 days** of gestation - **deterministic** effects.
 * **Fetal period (more than 50 days)**: no gross malformations, but general growth retardation may persist; **increased risk of childhood cancer** (leukaemia and solid tumours).
 
-*Embryo dose from a full set of dental films with lead apron is given as **less than 3 mSv** on p65 and **less than 0.25 mGy** on p71; both kept.*
+*Embryo dose from a full set of dental films with lead apron is given as **less than 3 mSv** on p65 and **less than 0.25 mGy** on p71. **Answer: far below 0.25 mGy**, too small to harm the embryo.*
 
 ### Table 5.2: Comparative Risks During Pregnancy *(p70)*
 | Risk factor | Result | Rate of risk |
@@ -114703,7 +114714,7 @@ Draw a **flowchart**: radiotherapy -> salivary fibrosis -> scanty, viscous, acid
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify malignant tumours according to their response to radiotherapy. Describe the modalities of radiotherapy and the types of fractionation.
 * **Short Notes (5 Marks each):** (a) Brachytherapy; (b) Fractionation and the four R's; (c) Advantages and disadvantages of radiotherapy; (d) Preparation for external irradiation.
 * **Brief Answers (2 Marks each):** (1) Define radiotherapy; (2) Curative versus palliative therapy; (3) Tolerance dose of the mandible; (4) Dose per fraction in conventional fractionation; (5) Uses of 131I and 32P.
@@ -114926,7 +114937,7 @@ Fractionation minimizes normal tissue reaction. Its effects depend on **repair**
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the ALARA principle. Describe the units of radiation measurement and the maximum permissible dose for radiation workers and the public.
 * **Short Notes (5 Marks each):** (a) Equivalent dose and effective dose; (b) Sources of radiation exposure; (c) Maximum permissible dose and OAD; (d) Kerma and the roentgen; (e) NCRP and ICRP dose limits.
 * **Brief Answers (2 Marks each):** (1) Expand ALARA; (2) Define gray; (3) Radiation weighting factor of alpha particles; (4) Formula for OAD; (5) Define erythema dose.
@@ -115053,7 +115064,7 @@ Natural radiation contributes more than artificial; **medical X-ray diagnosis is
 * **OAD = 5(N - 18)**, N = age (printed "the age of the patient"); also called **MAD (Maximum Accumulated Dose)**.
 * Higher occupational limits do not apply under 18; **dental assistants under 18** are limited to the public level, **0.005 Sv/year**.
 
-*Public limits differ inside the chapter (both kept): ALARA gives 1 mSv annual and 5 mSv in any one year (p76); MPD gives 0.005 Sv/year (p80).*
+**Answer: 1 mSv a year for the public.** *ALARA gives 1 mSv annual and 5 mSv in any one year (p76); MPD gives 0.005 Sv/year (p80).*
 
 ### Table 6.4: Annual Limits (NCRP Report 116, 1993; ICRP Publication 60, 1990) *(p80)*
 | Recommendation | NCRP | ICRP |
@@ -115168,7 +115179,7 @@ Draw a **ladder of quantities** - exposure (R -> air kerma) -> absorbed dose (ra
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the methods of radiation protection for the patient and the operator in dental radiography.
 * **Short Notes (5 Marks each):** (a) Position and distance rule; (b) Lead apron and thyroid collar; (c) Role of collimation and filtration in patient protection; (d) Sources of radiation in a dental radiology department.
 * **Brief Answers (2 Marks each):** (1) Lead equivalent of a lead apron; (2) Why is lead used as a barrier? (3) What is a dead-man timer? (4) Recommended beam diameter at the face; (5) Define leakage radiation.
@@ -115286,7 +115297,7 @@ Removes low energy photons that add skin dose but do not form the image.
 * **Rare earth filters** (samarium, yttrium, niobium) with aluminium reduce exposure by **20 percent**.
 * Disadvantage of filters: longer exposure time and lower contrast.
 
-*Filtration values differ from Chapter 4 (1.5 mm at or below 70 kVp, 2.5 mm above 70 kVp, p54); both kept.*
+*Filtration values differ from Chapter 4 (1.5 mm at or below 70 kVp, 2.5 mm above 70 kVp, p54). **Answer: 1.5 mm up to 70 kVp, 2.5 mm** above it.*
 
 ### vi. High kVp *(p85)*
 Keeps incident skin dose acceptable; equipment should operate at **60 kVp or higher**.
@@ -115421,7 +115432,7 @@ Fewer retakes; external guide to film position; fewer **cone cuts**; some collim
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Protection of the environment in dental radiology; (b) Layout of a dental X-ray room; (c) Primary and secondary barriers; (d) Quality assurance.
 * **Brief Answers (2 Marks each):** (1) Thickness of a primary wall in brick; (2) Minimum dental X-ray room size; (3) Alternative to lead for walls; (4) Height of unshielded openings; (5) When must the control panel be in a separate room?
 
@@ -115569,7 +115580,7 @@ Fewer retakes; external guide to film position; fewer **cone cuts**; some collim
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify radiation monitoring devices. Describe the film badge and the thermoluminescent dosimeter.
 * **Short Notes (5 Marks each):** (a) TLD badge; (b) Film badge; (c) Pocket dosimeter; (d) Ionization chamber and Geiger counter; (e) Glow curve.
 * **Brief Answers (2 Marks each):** (1) Principle of TLD; (2) Filters in a film badge; (3) Where is the film badge worn with a lead apron? (4) Accuracy of the film badge; (5) Parts of the TLD reader.
@@ -115824,7 +115835,7 @@ Radiotherapy (patient doses during treatment); radiodiagnosis (minimum dose); pe
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define an ideal radiograph and describe its visual characteristics. Discuss the factors that affect density and contrast of a dental radiograph.
 * **Short Notes (5 Marks each):** (a) Factors affecting radiographic density; (b) Radiographic contrast and scale of contrast; (c) Characteristic curve; (d) Relationship between contrast and density; (e) Radiolucent and radiopaque.
 * **Brief Answers (2 Marks each):** (1) Define optical density; (2) Useful range of film density; (3) Which exposure factor controls contrast; (4) Short scale contrast is produced by which kVp; (5) What is a penetrometer.
@@ -115918,7 +115929,7 @@ Optical density = log10 (I0 / It), where **I0** = intensity of incident light (f
 * Plot of **film density against exposure**; also the **H and D curve** after **Hurter and Driffield, 1890**.
 * The curve is **typical of a screen-film combination** and reveals information about **film contrast, speed and latitude**.
 * As exposure increases, density also increases.
-* The film has **greatest diagnostic value at the relatively straight portion** of the graph, **between 0.6 and 3 optical density units** (as printed; compare the 0.3 to 2 useful range above - both kept).
+* The film has **greatest diagnostic value at the relatively straight portion** of the graph, **between 0.6 and 3 optical density units** (as printed; **0.3 to 2** above is the useful range to answer).
 * Figure 7.1 caption: characteristic curve of **direct exposure film**; the **contrast (slope of the curve) is greater in the high density region than in the low density region**.
 
 
@@ -116071,7 +116082,7 @@ Increase in time produces increased contrast, but any **excessive increase or de
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the geometric characteristics of a dental radiograph. Discuss the factors controlling sharpness, magnification and distortion.
 * **Short Notes (5 Marks each):** (a) Penumbra; (b) Geometric unsharpness and its control; (c) Motion unsharpness; (d) Magnification and its formula; (e) Dimensional distortion - foreshortening and elongation; (f) Role of grids in radiography.
 * **Brief Answers (2 Marks each):** (1) Define sharpness; (2) Meaning of penumbra; (3) Normal focal spot size; (4) Effect of long PID; (5) Why are lingual cusps sharper than buccal cusps.
@@ -116300,7 +116311,7 @@ Caused by **unequal magnification of different parts of the same object**. It ma
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the factors affecting the production of an ideal radiograph; discuss anatomical accuracy and coverage.
 * **Short Notes (5 Marks each):** (a) Anatomical accuracy of a radiograph; (b) Radiographic coverage; (c) Image quality and DQE; (d) Factors affecting the radiographic quality of a diagnostic film.
 * **Brief Answers (2 Marks each):** (1) List the criteria of anatomical accuracy; (2) What is DQE; (3) Which technique gives more accuracy in periapical radiography; (4) Factors adequate coverage depends on.
@@ -116436,7 +116447,7 @@ X = the factor affects that property.
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify the causes of faulty radiographs. Describe the projection errors in intraoral radiography with their causes and corrections.
 * **Short Notes (5 Marks each):** (a) Cone cut; (b) Foreshortening and elongation; (c) Herring bone or tyre track effect; (d) Adumbration (cervical burn out); (e) Phalangioma; (f) Double exposure; (g) Overlapping of contacts.
 * **Brief Answers (2 Marks each):** (1) Why is a black dot seen in the apical area; (2) Correct vertical angle for bite wing; (3) How to avoid writing lines; (4) Cause of herring bone pattern; (5) Define phalangioma.
@@ -116614,7 +116625,7 @@ X = the factor affects that property.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the causes and corrections of light films, dark films and fogged films.
 * **Short Notes (5 Marks each):** (a) Causes of low density radiograph; (b) Causes of high density radiograph; (c) Film fog and its prevention; (d) Faults leading to high and low contrast.
 * **Brief Answers (2 Marks each):** (1) How do you check the accuracy of the timer; (2) Safe light filter for screen films; (3) Developer temperature; (4) Causes of film deterioration.
@@ -116806,7 +116817,7 @@ Fig. 8.26 caption: fogged film may be due to out dated film, storage in a warm p
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the errors of manual processing with their causes and corrections.
 * **Short Notes (5 Marks each):** (a) Reticulation; (b) Streaks on films; (c) Static electricity marks; (d) Stains on radiographs; (e) Air bells; (f) Dark flow marks; (g) Frilling.
 * **Brief Answers (2 Marks each):** (1) Cause of blisters; (2) Cause of frilling; (3) How to remove fluoride contamination from fingers; (4) Cause of clear film; (5) Cause of black film.
@@ -116908,7 +116919,7 @@ Fig. 8.26 caption: fogged film may be due to out dated film, storage in a warm p
 | **22. Grainy appearance (Fig. 8.39)** | Developer solution too warm (optimal temperature **68 degrees F** as printed in the Fig. 8.39 caption) | (no correction printed) |
 | **23. Vertical white line on panoramic radiograph (Fig. 8.40)** | Push button of the exposure switch accidentally released then pressed down for the remainder of the excursion - a blank space as radiation to the film is cut off | Keep the exposure button pressed until the entire exposure cycle is through |
 
-*Temperature note (both kept as printed):* developer corrections in this chapter quote **70 degrees F** (p116, p118), the grainy film caption quotes **68 degrees F** (p123), and chapter 10 gives an optimum of **68 to 70 degrees F** (p153).
+*Temperature: **68 to 70 degrees F** is the answer.* Developer corrections in this chapter quote **70 degrees F** (p116, p118), the grainy film caption quotes **68 degrees F** (p123), and chapter 10 gives an optimum of **68 to 70 degrees F** (p153).
 
 
 #### 5. High-Yield Viva Pearls & Must-Draw
@@ -116994,7 +117005,7 @@ Fig. 8.26 caption: fogged film may be due to out dated film, storage in a warm p
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the errors encountered with automatic processors and their remedies.
 * **Short Notes (5 Marks each):** (a) Fogged films in automatic processing; (b) Films that are not dry after automatic processing; (c) Roller marks and scratches; (d) Film jams in the automatic processor.
 * **Brief Answers (2 Marks each):** (1) Safe light bulb for automatic processors; (2) Incoming water flow; (3) Cause of dark spots from rollers.
@@ -117136,7 +117147,7 @@ Causes: i. chemicals contaminated or diluted; ii. chemical temperature too high;
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the composition of an X-ray film. Add notes on classification and film speed.
 * **Short Notes (5 Marks each):** (a) Emulsion of X-ray film; (b) Film speed and its determinants; (c) Classification of dental X-ray films; (d) Role of silver iodide in emulsion; (e) Gelatin matrix.
 * **Brief Answers (2 Marks each):** (1) Film base material and thickness; (2) What is a safe film; (3) Which film speeds are used intraorally; (4) What is the super coat; (5) Define direct exposure film.
@@ -117286,7 +117297,7 @@ Film speed determines the amount of radiation and exposure time needed. A **fast
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the intraoral film packet and the film holders used in dental radiography.
 * **Short Notes (5 Marks each):** (a) Lead foil in the film packet; (b) Rinn XCP instruments; (c) Snap-A-Ray film holder; (d) Fitzgerald hemostat; (e) Advantages and disadvantages of film holders; (f) Sterilization of film holding devices; (g) Bite wing film.
 * **Brief Answers (2 Marks each):** (1) Sizes of periapical films; (2) Function of the raised dot; (3) Why are corners of the packet rounded; (4) What is the XCP; (5) Size of occlusal film.
@@ -117476,7 +117487,7 @@ The XCP has been modified with a **rectangular locator ring that can be rotated 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe intensifying screens - composition, types of phosphors and the effect of screens on the radiograph.
 * **Short Notes (5 Marks each):** (a) Cassette; (b) Rare earth screens; (c) Screen mottle and quantum mottle; (d) Lead intensifying screens; (e) Duplicating film; (f) Storage of X-ray films; (g) Screen films versus non-screen films.
 * **Brief Answers (2 Marks each):** (1) Why the term rare earth; (2) Purpose of the reflecting layer; (3) Optimum film storage temperature; (4) What is a 'first in, first out' rule; (5) Which side of duplicating film is emulsion.
@@ -117568,7 +117579,7 @@ Used **only with high kV radiography - 250 kV X-rays or cobalt 60 gamma rays**; 
 * **Optimum temperature 50 to 70 degrees F. Optimum relative humidity 30 to 50 percent.**
 * Store in areas adequately **shielded from radiation**, not where patients are exposed; **lead-lined or radiation-resistant dispensers and boxes** are ideal.
 * All film has a **limited shelf life** with an expiration date; **'first in, first out'** - the oldest film used before new stock.
-* *Source note:* Chapter 8 recommends storage at **70 degrees F (or refrigerator) and 50 percent relative humidity** (p118); both kept as printed.
+* *Source note:* Chapter 8 recommends storage at **70 degrees F (or refrigerator) and 50 percent relative humidity** (p118). **Answer: cool and dry, 50 to 70 degrees F and 30 to 50 percent humidity.**
 
 
 #### 6. High-Yield Viva Pearls & Must-Draw
@@ -117670,7 +117681,7 @@ Used **only with high kV radiography - 250 kV X-rays or cobalt 60 gamma rays**; 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the types, working, advantages and disadvantages of grids. Add notes on filtration and collimation.
 * **Short Notes (5 Marks each):** (a) Types of grids; (b) Grid ratio and contrast improvement factor; (c) Potter Bucky diaphragm; (d) Filtration - inherent, added, total; (e) Collimation and types of collimators; (f) Wedge filters; (g) Film illuminator.
 * **Brief Answers (2 Marks each):** (1) Define grid; (2) Grid ratio preferred; (3) Material used for filtration; (4) Total filtration at 70 kVp; (5) Which collimator is used in OPG.
@@ -117880,7 +117891,7 @@ Needed for proper viewing and interpretation: **uniform brightness and luminance
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the formation of the latent image and the chemistry of the developer and fixer solutions.
 * **Short Notes (5 Marks each):** (a) Latent image; (b) Constituents of the developing solution; (c) Constituents of the fixing solution; (d) Role of hydroquinone and metol; (e) Developer replenishment; (f) Rinsing and washing of films.
 * **Brief Answers (2 Marks each):** (1) Role of potassium bromide; (2) Role of acetic acid in the fixer; (3) Role of sodium sulphite; (4) What is selective reduction; (5) When is the fixer exhausted.
@@ -118067,7 +118078,7 @@ An overexposed or grossly overdeveloped film is too dark. A **photographic reduc
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the requirements and layout of a darkroom, the safe light, and the equipment for manual processing.
 * **Short Notes (5 Marks each):** (a) Safe light and its filters; (b) Coin or penny test; (c) Master tank and insert tanks; (d) Darkroom illumination; (e) Darkroom size and ventilation; (f) Equipment of manual processing.
 * **Brief Answers (2 Marks each):** (1) Wattage and distance of a safe light; (2) Filters used in a safe light; (3) Material preferred for the tanks; (4) Why fluorescent lights are not used in the darkroom; (5) Which films cannot use a Moralite filter.
@@ -118233,7 +118244,7 @@ The tank has **two parts (Fig. 10.5)**:
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the time temperature method of manual film processing with the steps and precautions.
 * **Short Notes (5 Marks each):** (a) Time temperature method; (b) Visual method; (c) Rapid processing; (d) When should processing solutions be changed; (e) Chemical intensification of a radiograph; (f) Mounting of radiographs.
 * **Brief Answers (2 Marks each):** (1) Developing time at 68 degrees F; (2) Time in fixer relative to developer; (3) Maximum dryer temperature; (4) How do you know the solutions need changing; (5) Rapid processing development time.
@@ -118404,7 +118415,7 @@ A film too light from **underexposure, underdevelopment or both** can be chemica
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe automatic film processing - mechanism, advantages, disadvantages and maintenance. Add notes on other methods of processing.
 * **Short Notes (5 Marks each):** (a) Automatic processor; (b) Replenishment in automatic processing; (c) Monobath method; (d) Day light method; (e) CR and DR systems; (f) Self developing films; (g) Maintenance schedule of an automatic processor.
 * **Brief Answers (2 Marks each):** (1) Types of automatic processors; (2) Time for automatic processing; (3) Drawback of the monobath; (4) Why is the daylight film yellow; (5) What is an IP cassette.
@@ -118580,7 +118591,7 @@ Figure notes (p158-159): **dry laser imaging** - interpolation to magnify or red
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the principles of shadow casting. Discuss the paralleling technique of intraoral periapical radiography with its advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Principles of projection geometry; (b) Film holders; (c) Indications of periapical radiography; (d) Five basic rules of the paralleling technique; (e) Advantages of the long cone technique.
 * **Brief Answers (2 Marks each):** (1) Expand XCP; (2) Why is the paralleling technique called the long cone technique; (3) Which principles of shadow casting does the paralleling technique satisfy; (4) Permissible margin of error from parallelism; (5) Define a film holder.
@@ -118842,7 +118853,7 @@ Draw a **maxillary incisor** with the **film parallel to its long axis** placed 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the bisecting angle technique of periapical radiography. Compare it with the paralleling technique.
 * **Short Notes (5 Marks each):** (a) Rule of isometry; (b) Vertical and horizontal angulation; (c) Finger holding method; (d) Foreshortening and elongation; (e) Perpendicular locating lines.
 * **Brief Answers (2 Marks each):** (1) State Ciesenzky's rule; (2) Expand BAI; (3) Vertical angulation for maxillary canine; (4) Vertical angulation for bite wing; (5) What is the line of concentration for maxillary teeth.
@@ -118946,7 +118957,7 @@ Draw a **maxillary incisor** with the **film parallel to its long axis** placed 
 | **Premolars** | **+30 to +40** | **+30** | **-10 to -15** | **-15** |
 | **Molars** | **+20 to +30** | **+30** | **-5 to 0** | **-10 to 0** |
 
-> **[NOTE] In-book conflict, kept as printed:** the region figures (Figs 11.37 to 11.45a) give different values from the p180 table for some regions - maxillary central incisors +45 to +50 (p184), maxillary lateral incisors **+45 to +55** (p185), maxillary canine **+40 to +45** (p186), maxillary premolars **+25 to +30** (p187), maxillary molars +30 (p188), maxillary third molar +25 to +30 (p189), mandibular molars and third molar **-5 to -10** (p193-194). Quote the table for "recommended angulations" and the figure value when describing a single projection.
+> **[NOTE] Answer: use the p180 table.** The region figures (Figs 11.37 to 11.45a) give different values from the p180 table for some regions - maxillary central incisors +45 to +50 (p184), maxillary lateral incisors **+45 to +55** (p185), maxillary canine **+40 to +45** (p186), maxillary premolars **+25 to +30** (p187), maxillary molars +30 (p188), maxillary third molar +25 to +30 (p189), mandibular molars and third molar **-5 to -10** (p193-194).
 
 ### External Guidelines for Directing the Central Ray *(p183; Figs 11.33 to 11.35)*
 * **A* - line of concentration for maxillary teeth:** approximately **1/4th inch above the ala tragus line**.
@@ -119119,7 +119130,7 @@ Draw a **maxillary incisor** with the **film parallel to its long axis** placed 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 Marks):** Describe the modifications of the periapical technique for special patients and situations.
 * **Short Notes (5 Marks each):** (a) Radiography of the impacted mandibular third molar; (b) Radiographic problems in endodontics; (c) Le Master technique; (d) Intraoral radiography in children and handicapped patients.
 * **Brief Answers (2 Marks each):** (1) Formula for actual tooth length; (2) Film placement with a mandibular torus; (3) What is the Endoray; (4) Two methods of managing gagging; (5) Permissible tilt in a shallow palate.
@@ -119303,7 +119314,7 @@ Modifications "may be used to accommodate variations in anatomic conditions and 
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 Marks):** Describe the bite wing technique with its indications, film sizes and positioning.
 * **Short Notes (5 Marks each):** (a) Indications of bite wing radiography; (b) Bite wing tab versus holder; (c) Reproducible film packet holder.
 * **Brief Answers (2 Marks each):** (1) Vertical angulation for bite wing; (2) Why +10 degrees; (3) Which film size is not recommended; (4) Another name for bite wing; (5) Why reduce exposure for calculus.
@@ -119480,7 +119491,7 @@ A recent advance: a holder with **two localization scales** recording its positi
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify occlusal radiographs. Describe the indications and techniques of maxillary and mandibular occlusal projections.
 * **Short Notes (5 Marks each):** (a) Indications of occlusal radiography; (b) Mandibular cross-sectional occlusal; (c) Vertex occlusal; (d) Occlusal view for Wharton's duct calculus.
 * **Brief Answers (2 Marks each):** (1) Vertical angulation for maxillary cross-sectional view; (2) Point of entry for mandibular topographic anterior; (3) Head position for mandibular occlusal; (4) Why double the exposure for tuberosity view; (5) Another name of occlusal radiography.
@@ -119655,7 +119666,7 @@ Taken with an intraoral **cassette containing intensifying screens**.
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 Marks):** What are localization techniques? Describe the buccal object rule and the right angle technique.
 * **Short Notes (5 Marks each):** (a) Clark's rule; (b) SLOB rule; (c) Stereoscopy; (d) Localization of impacted maxillary canine.
 * **Brief Answers (2 Marks each):** (1) Expand SLOB; (2) Which angulation is changed to locate the mandibular canal; (3) Tube shift for stereoscopy; (4) Two films in the right angle technique; (5) Synonyms of the buccal object rule.
@@ -119816,7 +119827,7 @@ The dental radiograph is a **two dimensional picture of a three dimensional obje
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the extraoral radiographic projections used in dentistry. Give the indications and drawbacks of extraoral radiography and the landmarks used for positioning.
 * **Short Notes (5 Marks each):** (a) Indications of extraoral radiography; (b) Frankfort horizontal versus orbitomeatal line; (c) Film focus distance in extraoral radiography; (d) Patient preparation for extraoral films.
 * **Brief Answers (2 Marks each):** (1) Define the orbitomeatal line; (2) Film focus distance in cephalometry; (3) Why no thyroid collar for extraoral films; (4) Devices for head immobilization; (5) Define the Frankfort horizontal line.
@@ -119984,7 +119995,7 @@ The dental radiograph is a **two dimensional picture of a three dimensional obje
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the radiographic projections used to examine the maxillary sinus. Add a note on the Water's view.
 * **Short Notes (5 Marks each):** (a) PA Water's view; (b) Occipitomental projections; (c) Caldwell projection; (d) Radiographic views for middle third fractures.
 * **Brief Answers (2 Marks each):** (1) Angle of canthomeatal line in Water's; (2) Why are sinuses radiographed erect; (3) Point of entry in the Caldwell view; (4) How to show the sphenoid sinus on a Water's; (5) What touches the cassette in the bregma menton view.
@@ -120151,7 +120162,7 @@ The dental radiograph is a **two dimensional picture of a three dimensional obje
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 Marks):** Describe the lateral oblique projections of the mandible.
 * **Short Notes (5 Marks each):** (a) PA mandible; (b) Rotated PA view; (c) Radiographic views for mandibular fractures; (d) Radiographic views for salivary glands.
 * **Brief Answers (2 Marks each):** (1) Why is the symphysis poorly seen on PA mandible; (2) Rotation in the rotated PA view; (3) Point of entry of the lateral oblique; (4) Which region is lost behind the spine if the head turns away; (5) Views for condylar neck fracture.
@@ -120292,7 +120303,7 @@ All three: ray from 2 cm below the opposite angle, -10 to -15 degrees upward *(D
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the radiographic projections for the temporomandibular joint.
 * **Short Notes (5 Marks each):** (a) Submentovertex view; (b) Jug handle view; (c) Transcranial projection; (d) Transorbital projection; (e) Reverse Towne's view.
 * **Brief Answers (2 Marks each):** (1) Another name for the transpharyngeal view; (2) Parma modification; (3) Exposure time of the jug handle view relative to SMV; (4) Point of entry in Gill's approach; (5) Which TMJ view shows the medial surface.
@@ -120452,7 +120463,7 @@ All three: ray from 2 cm below the opposite angle, -10 to -15 degrees upward *(D
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (10 Marks):** Describe the technique of the lateral cephalogram. Add a note on the PA cephalogram.
 * **Short Notes (5 Marks each):** (a) True lateral skull; (b) PA skull; (c) Towne's projection; (d) Radiographic views for skull and cervical spine fractures.
 * **Brief Answers (2 Marks each):** (1) Source to midsagittal distance in cephalometry; (2) Purpose of the soft tissue filter; (3) Point of entry in the lateral ceph; (4) Angle in Towne's view; (5) Conditions seen on PA skull.
@@ -120599,7 +120610,7 @@ All three: ray from 2 cm below the opposite angle, -10 to -15 degrees upward *(D
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the principle of panoramic radiography. Add notes on the focal trough, indications, advantages and limitations.
 * **Short Notes (5 Marks each):** (a) Focal trough; (b) Rotation centers in panoramic machines; (c) Patient positioning for OPG; (d) Advantages and disadvantages of OPG.
 * **Brief Answers (2 Marks each):** (1) Define focal trough; (2) Synonyms of panoramic radiography; (3) Exposure time of OPG - can it be changed; (4) Why is a thyroid collar not used for OPG; (5) What is ellipso-pantomography.
@@ -120672,7 +120683,7 @@ Units differ in the number of rotational centers, size and shape of the focal tr
 | Full mouth, **14 intraoral films**: 60 | 07-10 | 0.35 per film | **0.712 mR +/- 0.052** |
 
 * Effective dose equivalent of a panoramic film **approximately 0.08 mSv - about one-third** of a full mouth intraoral survey *(p264)*.
-* *Cross-chapter note:* Table 6.1 of the same book gives panoramic **26 microsievert** (Chapter 6, p78). Both kept as printed.
+* *Cross-chapter note:* Table 6.1 of the same book gives panoramic **26 microsievert** (Chapter 6, p78). The dose varies with the machine; **about 10 to 25 microsievert** is a fair answer (extra).
 
 
 #### 5. Step-by-Step Procedure
@@ -120843,7 +120854,7 @@ Units differ in the number of rotational centers, size and shape of the focal tr
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the common errors in panoramic radiography and their correction.
 * **Short Notes (5 Marks each):** (a) Ghost images; (b) Positioning errors of the Frankfort plane; (c) Errors from positioning the teeth in the focal trough; (d) Cassette positioning errors.
 * **Brief Answers (2 Marks each):** (1) Define ghost image; (2) Why do ghost images appear higher; (3) What is the reverse smile line; (4) Cause of skinny anterior teeth; (5) Cause of a pyramid shaped radiopacity.
@@ -121039,7 +121050,7 @@ Head not centred - ramus and posterior teeth **unequally magnified**: the side *
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the normal anatomical landmarks seen on a panoramic radiograph.
 * **Short Notes (5 Marks each):** (a) Air spaces on OPG; (b) Soft tissue shadows on OPG; (c) Real and ghost shadows; (d) Landmarks of the maxilla on OPG.
 * **Brief Answers (2 Marks each):** (1) Appearance of the zygomatic process of maxilla; (2) Appearance of the hyoid bone; (3) Glossopharyngeal air space; (4) Hamulus; (5) Genial tubercles.
@@ -121210,7 +121221,7 @@ Head not centred - ramus and posterior teeth **unequally magnified**: the side *
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define tomography. Describe the principle, the types of tomographic movement and the applications of conventional tomography in the maxillofacial region.
 * **Short Notes (5 Marks each):** (a) Body section radiography; (b) Fulcrum in tomography; (c) Tomography of the TMJ and sinuses.
 * **Brief Answers (2 Marks each):** (1) Meaning of the word tomography; (2) What are parasite lines; (3) Relation of tube angle to layer thickness; (4) Name the tomographic movements; (5) Disadvantage of the adjustable fulcrum system.
@@ -121344,7 +121355,7 @@ In normal radiography the pattern formed by the structures of interest is very o
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the principle, equipment, indications, advantages and limitations of computed tomography.
 * **Short Notes (5 Marks each):** (a) CT gantry; (b) Detectors in CT; (c) Indications of CT in the maxillofacial region; (d) Shortcomings of conventional radiography overcome by CT.
 * **Brief Answers (2 Marks each):** (1) What is CAT scanning; (2) Diameter of the gantry aperture; (3) Name two scintillation detectors; (4) Function of the detectors; (5) Who developed the first CT scanner.
@@ -121554,7 +121565,7 @@ In its simplest form a CT scanner is a radiographic tube emitting a **finely col
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the scanner parameters that determine CT image quality, and the factors that decide radiation dose to the patient in CT.
 * **Short Notes (5 Marks each):** (a) Pitch; (b) Collimation in CT; (c) Increment and overlapping reconstruction; (d) Preparation and positioning of the patient for head and neck CT; (e) CARE Dose.
 * **Brief Answers (2 Marks each):** (1) Define pitch; (2) What is effective mAs; (3) What is Reid's base line; (4) Advantages of a short rotation time; (5) Why must the patient fast.
@@ -121768,7 +121779,7 @@ A **subsecond rotation time** is recommended for short examinations or large reg
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What are Hounsfield units? Describe how a CT image is displayed and manipulated.
 * **Short Notes (5 Marks each):** (a) Hounsfield units; (b) Pixel and voxel; (c) Partial volume effect; (d) Windowing; (e) CT consoles; (f) Reconstruction filters.
 * **Brief Answers (2 Marks each):** (1) CT number of air, water and dense bone; (2) Define window width; (3) Define window level; (4) CT number of D2 bone; (5) What is an algorithm in CT.
@@ -121851,7 +121862,7 @@ where mu m and mu water are the linear attenuation coefficients of the tissue an
 | Trabecular bone | 300-500 | Gray matter | 40 |
 | Cortical bone | 600-3000 | | |
 
-The text gives the scale as -1000 to +1000, while the table lists cortical bone, dentine and enamel above +1000; both are kept as printed.
+The text gives the scale as -1000 to +1000, while the table lists cortical bone, dentine and enamel above +1000. **Answer:** air -1000, water 0, dense bone about +1000; enamel goes higher.
 
 ### Table 14.2: Bone Quality *(p282)*
 | Density | Hounsfield units |
@@ -121977,7 +121988,7 @@ The highest number is assigned to **white** and the lowest to **black**, with a 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe how a CT image is generated. Add a note on CT artifacts, advantages and limitations.
 * **Short Notes (5 Marks each):** (a) CT artifacts; (b) Filtered back projection; (c) Advantages of CT; (d) Limitations of CT.
 * **Brief Answers (2 Marks each):** (1) Define a CT artifact; (2) What is convolution; (3) Name three high density artifacts; (4) What is an attenuation profile; (5) Why is bolus material packed around the patient.
@@ -122116,7 +122127,7 @@ The highest number is assigned to **white** and the lowest to **black**, with a 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the generations of CT scanners with diagrams, and add a note on recent advances in CT.
 * **Short Notes (5 Marks each):** (a) Spiral CT; (b) Multislice CT; (c) Third generation CT; (d) Electron beam CT; (e) Dual source CT; (f) Adaptive array detector.
 * **Brief Answers (2 Marks each):** (1) What are ring artifacts; (2) What are slip rings; (3) Beam shape in first and second generation CT; (4) Who introduced helical CT; (5) Which generation are current scanners.
@@ -122332,7 +122343,7 @@ Several slices per rotation are possible when the fan beam is broadened along th
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe three-dimensional CT, its techniques and its applications in maxillofacial surgery.
 * **Short Notes (5 Marks each):** (a) Shaded surface display; (b) Maximum intensity projection; (c) Volume rendering technique; (d) Virtual endoscopy; (e) CT angiography.
 * **Brief Answers (2 Marks each):** (1) What is interpolation; (2) What are cuberilles; (3) Drawback of SSD; (4) What is a MinIP image; (5) Two uses of 3D CT.
@@ -122493,7 +122504,7 @@ Multiplanar CT images are two-dimensional and require **mental integration by th
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss Dentascan imaging and its role in implant planning and oral diagnosis.
 * **Short Notes (5 Marks each):** (a) Dentascan; (b) Role of Dentascan in implantology; (c) Interactive CT.
 * **Brief Answers (2 Marks each):** (1) Who developed Dentascan; (2) Slice thickness used; (3) What are paraxial images; (4) Two limitations of Dentascan; (5) What is bone quantity.
@@ -122553,7 +122564,7 @@ Multiplanar CT images are two-dimensional and require **mental integration by th
 ### Limitations *(p295)*
 1. The image may **not be of the true size** and may require compensation for magnification. (The advantages list says 1:1 ratio; both statements are kept as printed.)
 2. Limited range of diagnostic gray scale.
-3. Determination of bone quality requires other aids. (The advantages list includes bone quality; both kept.)
+3. Determination of bone quality requires other aids. (The advantages list includes bone quality; it gives a guide, not a measurement.)
 
 ### Interactive CT *(p295)*
 Bridges the gap in information transfer between radiologist and clinician, in the form of a **computer file**.
@@ -122627,7 +122638,7 @@ Bridges the gap in information transfer between radiologist and clinician, in th
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe cone beam computed tomography. Compare it with conventional CT and discuss its applications in dentistry.
 * **Short Notes (5 Marks each):** (a) CBCT; (b) CBCT versus CT; (c) Applications of CBCT in dentistry.
 * **Brief Answers (2 Marks each):** (1) Beam geometry of CBCT; (2) Radiation dose of CBCT relative to CT; (3) Number of projections; (4) Slice thickness of CBCT; (5) Patient position for CBCT.
@@ -122752,7 +122763,7 @@ CBCT images are **lower in contrast than CT**.
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) TACT; (b) SPECT/CT and PET/CT; (c) Hybrid scanners.
 * **Brief Answers (2 Marks each):** (1) Expand TACT; (2) Difference between TACT and tomosynthesis; (3) Why is CT combined with SPECT; (4) Define matrix; (5) Define resolution.
 
@@ -122870,7 +122881,7 @@ CBCT images are **lower in contrast than CT**.
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the principle of magnetic resonance imaging and its applications in the maxillofacial region.
 * **Short Notes (5 Marks each):** (a) Indications of MRI in dentistry; (b) Larmor frequency; (c) Net magnetization vector; (d) Precession; (e) Resonance.
 * **Brief Answers (2 Marks each):** (1) Why is hydrogen used in MRI; (2) What are parallel and antiparallel states; (3) State the Larmor equation; (4) Field strength used in clinical MRI; (5) Who received the Nobel Prize for MR.
@@ -123038,7 +123049,7 @@ Every physical system can be made to vibrate and has its own resonance frequency
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the equipment of an MRI scanner with special reference to the coils.
 * **Short Notes (5 Marks each):** (a) Gradient coils; (b) Radiofrequency coils; (c) Surface coils; (d) Types of magnets in MRI.
 * **Brief Answers (2 Marks each):** (1) What is a shim coil; (2) What is a transceiver coil; (3) Diameter of a head coil; (4) What is a phased array system; (5) Why are transmitter and receiver coils decoupled.
@@ -123217,7 +123228,7 @@ RF coils are components of every scanner, used for **transmitting and receiving*
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain T1 and T2 relaxation. Compare T1-weighted and T2-weighted images with the signal of common tissues.
 * **Short Notes (5 Marks each):** (a) T1 relaxation; (b) T2 relaxation; (c) TR and TE; (d) T1-weighted images; (e) T2-star.
 * **Brief Answers (2 Marks each):** (1) Why are T1 images called fat images; (2) Why are T2 images called water images; (3) What is repetition time; (4) What is echo time; (5) Appearance of CSF on T1 and T2.
@@ -123288,7 +123299,7 @@ As TE is lengthened relative to T2, there is more time for dephasing and the sig
 * Acquired with a **long repetition time and a long signal recovery time**.
 * Called **water images**, because water has the longest T2 and appears bright; **CSF is white**.
 * Used to look for **inflammatory or pathologic changes**; they **show disease well**.
-* The book also prints that a tissue with a long T2 "produces a high intensity signal and a dark image". This conflicts with its own statement that water appears bright; see the Viva PDF list of doubtful places.
+* The book also prints that a tissue with a long T2 "produces a high intensity signal and a dark image". **Answer: a long T2, as in water, is bright on a T2 image.**
 
 
 #### 4. Tables: TR, TE and Tissue Signal
@@ -123411,7 +123422,7 @@ The outflow effect belongs to flowing blood in the text *(p316)*, so the entry a
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate and explain the factors that affect the MR signal. Outline the steps in the production of an MR image.
 * **Short Notes (5 Marks each):** (a) Flip angle; (b) Magnetic susceptibility; (c) Chemical shift; (d) Proton density; (e) Free induction decay; (f) MR imaging process.
 * **Brief Answers (2 Marks each):** (1) Why does cortical bone give no signal; (2) What is a ghost artifact; (3) Name a superparamagnetic substance; (4) Use of the Fourier transform; (5) Which hemoglobin product is diamagnetic.
@@ -123573,7 +123584,7 @@ Between fat and water the effect gives:
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the basic pulse sequences used in MRI.
 * **Short Notes (5 Marks each):** (a) Spin-echo sequence; (b) Inversion-recovery sequence; (c) STIR; (d) Gradient-echo sequence; (e) Outflow effect; (f) Multislice imaging.
 * **Brief Answers (2 Marks each):** (1) What is inversion time; (2) Other names of gradient-echo; (3) Effect of gadolinium on T1; (4) Why is blood black on spin-echo; (5) Inversion time for fat suppression at 1.5 T.
@@ -123740,7 +123751,7 @@ Several echoes are generated: by additional 180 degree pulses (spin-echo) or by 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss fast imaging sequences in MRI.
 * **Short Notes (5 Marks each):** (a) Fast or turbo spin-echo; (b) HASTE; (c) Echo-planar imaging; (d) GRASE; (e) Effective echo time.
 * **Brief Answers (2 Marks each):** (1) What is echo train length; (2) Formula of acquisition time in FSE; (3) Two problems of EPI; (4) Uses of HASTE; (5) What is K-space.
@@ -123891,7 +123902,7 @@ Fill K-space in a **spiral** fashion; based on gradient-echo with **two oscillat
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss contrast media used in MRI: mechanism, chemistry, dosage and adverse effects.
 * **Short Notes (5 Marks each):** (a) Gadolinium; (b) Relaxivity; (c) Positive and negative contrast media; (d) MR arthrography.
 * **Brief Answers (2 Marks each):** (1) Dose of gadolinium; (2) Why is gadolinium chelated; (3) Define relaxivity; (4) Give an example of a negative contrast medium; (5) Side effects of gadolinium.
@@ -124079,7 +124090,7 @@ Tissue containing the medium shows a stronger signal on T1-weighting and a weake
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify MR contrast media according to their distribution in the body and describe each group.
 * **Short Notes (5 Marks each):** (a) Extracellular contrast media; (b) Blood-pool contrast media; (c) Lymph node specific contrast media; (d) Hyperpolarized gases.
 * **Brief Answers (2 Marks each):** (1) Name two extracellular agents; (2) What is USPIO; (3) Cheapest oral contrast medium for MRI; (4) Gases used for lung MRI; (5) Example of a hepatocyte-specific agent.
@@ -124238,7 +124249,7 @@ Nuclear spin of noble gases is polarized with lasers. **Helium-3 and Xenon-129**
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the advantages, limitations, hazards and contraindications of MRI.
 * **Short Notes (5 Marks each):** (a) Contraindications of MRI; (b) Missile effect; (c) Quenching; (d) Fringe field; (e) Interventional MRI.
 * **Brief Answers (2 Marks each):** (1) What is SAR; (2) MRI in pregnancy; (3) Effect of dental metal on MRI; (4) Why is an oxygen monitor kept in the scan room; (5) How is claustrophobia reduced.
@@ -124411,7 +124422,7 @@ Cardiac pacemakers, tissue expanders, cochlear implants, ocular prostheses, **de
 
 #### 1. Likely Exam Questions and How to Use This List
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) K-space; (b) Signal-to-noise ratio; (c) Superconductive magnet; (d) MR angiography; (e) MR spectroscopy.
 * **Brief Answers (2 Marks each):** (1) Define aliasing; (2) Define tesla; (3) Define crosstalk; (4) Define gating; (5) What is a Faraday shield.
 
@@ -124758,7 +124769,7 @@ All definitions below are quoted from the glossary of the chapter with the PDF p
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the specialized imaging techniques used in dentistry and describe any two.
 * **Short Notes (5 Marks each):** (a) Scanography; (b) Rotational and linear scanography; (c) Laser optical storage of radiographs.
 * **Brief Answers (2 Marks each):** (1) What is a scanogram; (2) Name a unit used for scanography; (3) Two uses of rotational scanography; (4) Advantages of laser optical storage.
@@ -124860,7 +124871,7 @@ All definitions below are quoted from the glossary of the chapter with the PDF p
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe radionuclide imaging and its applications in the maxillofacial region.
 * **Short Notes (5 Marks each):** (a) Scintigraphy; (b) Bone scan; (c) Salivary gland scan; (d) Radionuclide tracers; (e) Gamma camera.
 * **Brief Answers (2 Marks each):** (1) What are target tissues; (2) Name two radionuclides; (3) Why is a salivary scan done before sialography; (4) Give two disadvantages of radioisotope imaging.
@@ -125029,7 +125040,7 @@ Made possible by the **rectilinear scanner** and the **gamma scintillation camer
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the principle, types and clinical applications of diagnostic ultrasound in the head and neck.
 * **Short Notes (5 Marks each):** (a) Principle of ultrasonography; (b) A-scan and B-scan; (c) Applications of ultrasound in dentistry; (d) Piezoelectric transducer.
 * **Brief Answers (2 Marks each):** (1) Define ultrasound; (2) What is acoustic impedance; (3) What is real time imaging; (4) Why is ultrasound of limited use in the jaws.
@@ -125168,7 +125179,7 @@ It is now regarded as the **investigation of choice for differentiating between 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe arthrography of the temporomandibular joint: indications, technique, interpretation and limitations.
 * **Short Notes (5 Marks each):** (a) TMJ arthrography; (b) Arthroscopy of the TMJ; (c) Appearance of the disk in an arthrogram.
 * **Brief Answers (2 Marks each):** (1) Volume of contrast medium in TMJ arthrography; (2) Sign of disk perforation; (3) Two contraindications of arthrography; (4) Interventional uses of arthroscopy.
@@ -125308,7 +125319,7 @@ Direct visualization of the internal joint structure. It aids surgical and biops
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe xeroradiography: principle, procedure, applications, advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Xeroradiography; (b) Edge enhancement; (c) Positive and negative xeroradiographs; (d) Dental 110 system.
 * **Brief Answers (2 Marks each):** (1) What is a xerox plate; (2) What is toner; (3) Exposure compared with conventional radiographs; (4) Why is the image a mirror image.
@@ -125473,7 +125484,7 @@ Mammography; cephalometry; bone lesions in the mandible; sialography; study of a
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Define sialography. Describe its indications, contraindications, contrast media and technique.
 * **Short Notes (5 Marks each):** (a) Indications of sialography; (b) Contraindications of sialography; (c) Contrast media used in sialography; (d) Ideal requirements of a sialographic contrast medium.
 * **Brief Answers (2 Marks each):** (1) Name two water soluble media; (2) Name a fat soluble medium; (3) Why should thyroid tests be done first; (4) Why is sialography therapeutic.
@@ -125603,7 +125614,7 @@ Mammography; cephalometry; bone lesions in the mandible; sialography; study of a
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the step by step procedure of sialography of the parotid and submandibular glands.
 * **Short Notes (5 Marks each):** (a) Armamentarium for sialography; (b) Filling phase; (c) Evacuation phase; (d) Projections used in sialography.
 * **Brief Answers (2 Marks each):** (1) Volume of contrast medium for the parotid; (2) Name two sialagogues; (3) What is plesioradiography; (4) When is the injection stopped.
@@ -125757,7 +125768,7 @@ Patient **supine**; dentures removed. Several films are often taken during injec
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is digital radiography? Describe the methods of obtaining a digital image, the equipment, and its advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Direct digital imaging; (b) Indirect digital imaging; (c) Storage phosphor imaging; (d) Equipment for digital radiography.
 * **Brief Answers (2 Marks each):** (1) Define digital radiography; (2) Dose reduction in digital radiography; (3) Expand PSP and CCD; (4) CR and DR systems.
@@ -125880,7 +125891,7 @@ The sensor is **more sensitive to X-rays** than film. Exposure time is **50 to 8
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain how a digital radiographic image is formed. Add a note on detector characteristics.
 * **Short Notes (5 Marks each):** (a) Pixel; (b) Analog-to-digital conversion; (c) Spatial and contrast resolution; (d) Detector latitude and sensitivity.
 * **Brief Answers (2 Marks each):** (1) What is sampling; (2) What is quantization; (3) Define a line pair; (4) What is dynamic range; (5) What is signal to noise ratio.
@@ -126032,7 +126043,7 @@ The computer organizes the pixels in their proper locations and gives each the *
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify digital detectors and describe the structure and working of CCD and PSP receptors.
 * **Short Notes (5 Marks each):** (a) Charge coupled device; (b) CMOS sensor; (c) Photostimulable phosphor plates; (d) Flat panel detectors.
 * **Brief Answers (2 Marks each):** (1) What is bucket brigade reading; (2) Role of europium in PSP; (3) What are ghost images; (4) How does CID differ from CCD.
@@ -126190,7 +126201,7 @@ Relatively large matrix areas with pixel sizes **less than 100 microns**; allow 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Compare film, CCD/CMOS and PSP receptors in clinical handling and physical properties.
 * **Short Notes (5 Marks each):** (a) Clinical handling of PSP plates; (b) Limitations of rigid sensors; (c) Exposure latitude and patient dose.
 * **Brief Answers (2 Marks each):** (1) Order of spatial resolution; (2) Which receptor has the widest latitude; (3) Why is a sleeve used on a sensor; (4) Risk of wide latitude.
@@ -126321,7 +126332,7 @@ Relatively large matrix areas with pixel sizes **less than 100 microns**; allow 
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe digital image processing and its applications in dentistry.
 * **Short Notes (5 Marks each):** (a) Image enhancement; (b) Image compression; (c) Image synthesis; (d) Digital image display.
 * **Brief Answers (2 Marks each):** (1) What is segmentation; (2) Lossless versus lossy; (3) What is split screen technology; (4) What is tomosynthesis; (5) Two parts of the drum scan system.
@@ -126465,7 +126476,7 @@ Film images are converted to a digital format and enhanced. Two parts:
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss digital subtraction radiography and its role in monitoring periodontal disease.
 * **Short Notes (5 Marks each):** (a) Digital subtraction radiography; (b) Noise in radiographic interpretation.
 * **Brief Answers (2 Marks each):** (1) How does bone gain appear in a subtraction image; (2) Two uses of subtraction radiography; (3) What is a reference radiograph.
@@ -126573,7 +126584,7 @@ The features of disease are **buried in a background of normal anatomical struct
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the advantages and disadvantages of digital radiography over conventional radiography.
 * **Short Notes (5 Marks each):** (a) Advantages of digital radiography; (b) Legal issues in digital radiography; (c) Intraoral cameras; (d) Fiberoptic imaging of root canals.
 * **Brief Answers (2 Marks each):** (1) Two disadvantages of digital sensors; (2) Uses of an intraoral camera; (3) What is PPR.
@@ -126693,7 +126704,7 @@ The features of disease are **buried in a background of normal anatomical struct
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the importance of prescribing dental radiographs and compare the common dental radiographic examinations.
 * **Short Notes (5 Marks each):** (a) Responsibilities of the dental professional in radiography; (b) Professional goals in dental radiography; (c) Relative exposure of dental radiographs.
 * **Brief Answers (2 Marks each):** (1) Two reasons for taking dental radiographs; (2) Which intraoral view shows expansion of the jaw; (3) Effect of round collimation on exposure.
@@ -126825,7 +126836,7 @@ The dentist must have sufficient knowledge and technical skill to take a radiogr
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What is quality assurance in dental radiography? Describe the quality control tests.
 * **Short Notes (5 Marks each):** (a) Quality control tests for X-ray machines; (b) Fresh film test; (c) Coin test; (d) Tests for screens and cassettes.
 * **Brief Answers (2 Marks each):** (1) Define quality control tests; (2) How often is an X-ray machine tested; (3) Appearance of a fresh film; (4) What does a coin outline mean.
@@ -126973,7 +126984,7 @@ Minor malfunctions, output variations, collimation problems, tube head drift, ti
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the quality control of film processing and the quality administration procedures in a dental office.
 * **Short Notes (5 Marks each):** (a) Stepwedge radiograph; (b) Reference radiograph; (c) Quality administration procedures; (d) Radiation dosimetry report.
 * **Brief Answers (2 Marks each):** (1) How is developer strength tested; (2) What is the clearing test; (3) When are processing solutions replaced; (4) Who is responsible for the quality assurance plan.
@@ -127106,7 +127117,7 @@ The names and doses in the sample are not reproduced here.
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe infection control in dental radiography before, during and after exposure.
 * **Short Notes (5 Marks each):** (a) Routes of disease transmission in dentistry; (b) Recommended infection control practices; (c) Preparation of the treatment area for radiography; (d) Handling of film holding devices.
 * **Brief Answers (2 Marks each):** (1) Conditions needed for infection; (2) Purpose of infection control; (3) What is done after glove removal; (4) Who published the guidelines.
@@ -127243,7 +127254,7 @@ The Center for Disease Control and Prevention published **"Recommended Infection
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the infection control protocol for handling and processing dental films.
 * **Short Notes (5 Marks each):** (a) Barrier envelopes; (b) Opening a contaminated film packet; (c) Film handling in the darkroom.
 * **Brief Answers (2 Marks each):** (1) What is a barrier envelope; (2) When are the darkroom lights turned off with barrier envelopes; (3) What is done with the lead foil.
@@ -127346,7 +127357,7 @@ The Center for Disease Control and Prevention published **"Recommended Infection
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the legal aspects of dental radiography.
 * **Short Notes (5 Marks each):** (a) Informed consent in radiography; (b) Ownership of dental radiographs; (c) Patient refusal of radiographs.
 * **Brief Answers (2 Marks each):** (1) Who owns the radiograph; (2) What must be recorded after exposure; (3) Is a signed refusal valid.
@@ -127449,7 +127460,7 @@ The radiograph is legally the **property of the dentist**; the patient has **rea
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify the normal anatomical landmarks seen on intraoral periapical radiographs. Describe the radiographic anatomy of the tooth.
 * **Short Notes (5 Marks each):** (a) Radiolucent landmarks of the maxilla; (b) Radiopaque landmarks of the mandible; (c) Cervical burn out; (d) Radiographic appearance of the pulp cavity and its changes with age.
 * **Brief Answers (2 Marks each):** (1) Why is cementum not seen on a radiograph; (2) What is the dental papilla on a radiograph; (3) Two causes of a small pulp chamber.
@@ -127644,7 +127655,7 @@ Pulp, periodontal ligament space, nutrient canals.
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the normal radiographic appearance of the supporting structures of the teeth and their variations.
 * **Short Notes (5 Marks each):** (a) Lamina dura; (b) Alveolar crest; (c) Periodontal ligament space on a radiograph; (d) Trabecular pattern of the maxilla and mandible.
 * **Brief Answers (2 Marks each):** (1) Normal distance of the crest from the cementoenamel junction; (2) What is double lamina dura; (3) Where is the periodontal ligament space thinnest and why.
@@ -127790,7 +127801,7 @@ Predominantly radiolucent, with trabeculae appearing radiopaque in a **criss cro
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate the anatomical landmarks of the maxilla seen on intraoral periapical radiographs and describe those of the anterior region.
 * **Short Notes (5 Marks each):** (a) Incisive foramen; (b) Median palatine suture; (c) Lateral fossa; (d) Nasolacrimal canal; (e) Nasolabial fold.
 * **Brief Answers (2 Marks each):** (1) Radiographic appearance of the anterior nasal spine; (2) Which cyst does the lateral fossa mimic; (3) Which bones form the nasal septum.
@@ -127944,7 +127955,7 @@ Predominantly radiolucent, with trabeculae appearing radiopaque in a **criss cro
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the radiographic anatomy of the posterior maxilla as seen on intraoral radiographs.
 * **Short Notes (5 Marks each):** (a) Maxillary sinus on periapical radiographs; (b) Inverted Y; (c) Zygomatic process of the maxilla; (d) Hamular process and pterygoid plates.
 * **Brief Answers (2 Marks each):** (1) What forms the inverted Y; (2) Appearance of nutrient canals in the sinus wall; (3) Shape of the zygomatic process on the film.
@@ -128093,7 +128104,7 @@ When the rounded sinus floor dips between the buccal and palatal molar roots and
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Enumerate and describe the anatomical landmarks of the mandible seen on intraoral periapical radiographs.
 * **Short Notes (5 Marks each):** (a) Mental foramen; (b) Mandibular canal; (c) External and internal oblique ridges; (d) Mylohyoid ridge and submandibular fossa; (e) Genial tubercles and lingual foramen.
 * **Brief Answers (2 Marks each):** (1) Muscles attached to the genial tubercles; (2) When does the symphysis fuse; (3) Why is the submandibular fossa radiolucent on the film.
@@ -128235,7 +128246,7 @@ After marked resorption the mental foramen may appear on the occlusal surface of
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set alone; include it in an essay on normal radiographic appearances.
 * **Short Notes (5 Marks each):** (a) Radiographic appearance of restorative materials; (b) Radiolucent restorative materials.
 * **Brief Answers (2 Marks each):** (1) Three factors that decide the radiographic appearance of a material; (2) Two completely radiopaque materials; (3) One completely radiolucent material.
@@ -128328,7 +128339,7 @@ After marked resorption the mental foramen may appear on the occlusal surface of
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the principles of radiographic interpretation. Describe a systematic method of viewing intraoral and panoramic radiographs.
 * **Short Notes (5 Marks each):** (a) Ideal viewing conditions; (b) Systematic sequence for viewing a panoramic radiograph; (c) Sequence for intraoral images.
 * **Brief Answers (2 Marks each):** (1) Differentiate interpretation and diagnosis; (2) Which intraoral image is examined first; (3) Four features examined in the alveolar process.
@@ -128477,7 +128488,7 @@ The professional must be confident in identifying normal anatomical structures a
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the step-by-step analysis of an intraosseous lesion on a radiograph.
 * **Short Notes (5 Marks each):** (a) Epicenter of a lesion and its significance; (b) Borders of intraosseous lesions; (c) Effects of a lesion on surrounding structures; (d) Periosteal reactions; (e) Internal septa and their patterns.
 * **Brief Answers (2 Marks each):** (1) What is the Aunt Minnie method; (2) Punched out border with an example; (3) Meaning of superior displacement of the inferior alveolar canal; (4) Tennis racket appearance.
@@ -128706,7 +128717,7 @@ Radiographic analysis leads to **normal variation** or **abnormal**. Abnormal le
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Classify radiopaque lesions of the jaws. Add a note on characteristic radiographic appearances.
 * **Short Notes (5 Marks each):** (a) Multilocular radiolucencies; (b) Mixed radiolucent and radiopaque lesions; (c) Causes of external root resorption; (d) Floating teeth.
 * **Brief Answers (2 Marks each):** (1) Onion peel appearance; (2) Cotton wool appearance; (3) Hair on end appearance; (4) Codman's triangle; (5) Moth eaten versus soap bubble.
@@ -128918,7 +128929,7 @@ Deciduous dentition.
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** What does a CT image show? Explain the Hounsfield scale and windowing.
 * **Short Notes (5 Marks each):** (a) Scanned projection radiography (scout view); (b) Hounsfield units; (c) Window level and window width.
 * **Brief Answers (2 Marks each):** (1) CT number of water and air; (2) Why is windowing needed; (3) CT number range of spongy bone.
@@ -128976,7 +128987,7 @@ Deciduous dentition.
 | **Lungs** | -550 to -950 |
 | **Air** | -990 to -1000 |
 
-**Conflict within the book:** Table 14.1 in Chapter 14 gives different values for some tissues, for example lung -300. Quote the table you are asked about.
+**Use the values here;** they vary with the scanner. Table 14.1 in Chapter 14 gives different values for some tissues, for example lung -300.
 
 
 #### 5. Windowing
@@ -129080,7 +129091,7 @@ Deciduous dentition.
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss image evaluation and image processing in CT.
 * **Short Notes (5 Marks each):** (a) Multiplanar reformation; (b) Three-dimensional displays; (c) Advantages of two-dimensional displays.
 * **Brief Answers (2 Marks each):** (1) What is ROI; (2) What is STS; (3) Two structures suited to 3D display.
@@ -129199,7 +129210,7 @@ Deciduous dentition.
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain image contrast in MRI. How are T1, T2 and proton density weighted images obtained?
 * **Short Notes (5 Marks each):** (a) T1 and T2 weighting; (b) T2* decay and the spin echo; (c) Spatial encoding; (d) Contrast agents in MRI; (e) Advantages of MRI over CT.
 * **Brief Answers (2 Marks each):** (1) Appearance of water on T1 and T2; (2) TR and TE for proton density; (3) Three tasks of gradients.
@@ -129395,7 +129406,7 @@ Gradients add to or subtract from the main static field **B0**; they can also de
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the CT and MRI anatomy of the neck with special reference to cervical lymph nodes.
 * **Short Notes (5 Marks each):** (a) Surgical levels of cervical lymph nodes; (b) Differentiating vessels from nodes on CT; (c) Sternocleidomastoid as a landmark; (d) Thyroid gland on CT and MRI.
 * **Brief Answers (2 Marks each):** (1) Size limit of a normal cervical node; (2) What are Delphian nodes; (3) Importance of the anterior facial vein.
@@ -129578,7 +129589,7 @@ Normally not identified as discrete structures on CT. If seen, they usually have
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the CT anatomy of the nasopharynx and parapharyngeal space and its importance in tumor spread.
 * **Short Notes (5 Marks each):** (a) Fossa of Rosenmuller; (b) Parapharyngeal space; (c) Carotid space; (d) CT of the masseter.
 * **Brief Answers (2 Marks each):** (1) What is the torus tubarius; (2) Capping deformity; (3) Contents of the retrostyloid compartment.
@@ -129752,7 +129763,7 @@ Asymmetry of the airway, thickening of the tonsillar pillar, exophytic masses, u
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the CT and MRI anatomy of the tongue and floor of the mouth.
 * **Short Notes (5 Marks each):** (a) Lingual septum; (b) Lingual tonsil on CT; (c) Contents of the sublingual space.
 * **Brief Answers (2 Marks each):** (1) Which muscle forms the floor of the mouth; (2) Why is genioglossus less dense; (3) What is the ranine vein.
@@ -129873,7 +129884,7 @@ Extrinsic tongue muscles lie superior and medial within the muscular sling of th
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the CT anatomy of the major salivary glands.
 * **Short Notes (5 Marks each):** (a) Locating the facial nerve on CT; (b) Submandibular gland on CT; (c) Deep lobe parotid tumor versus parapharyngeal tumor.
 * **Brief Answers (2 Marks each):** (1) CT number of the parotid gland; (2) Structures within the parotid; (3) What divides the submandibular gland.
@@ -130009,7 +130020,7 @@ Extrinsic tongue muscles lie superior and medial within the muscular sling of th
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the CT anatomy of the maxillary sinus and the features to be evaluated in sinonasal disease.
 * **Short Notes (5 Marks each):** (a) Retroantral fat pad; (b) Septa of the maxillary sinus; (c) Checklist for a paranasal sinus CT.
 * **Brief Answers (2 Marks each):** (1) What is the lamina papyracea; (2) What is the ethmomaxillary plate; (3) Recesses of the maxillary sinus.
@@ -130117,7 +130128,7 @@ Extrinsic tongue muscles lie superior and medial within the muscular sling of th
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set alone; include it in an essay on implant imaging.
 * **Short Notes (5 Marks each):** (a) Methods of locating the mandibular canal on dentascan images; (b) Interpolation.
 * **Brief Answers (2 Marks each):** (1) Cortical niche sign; (2) Why is interpolation reliable; (3) When is triangulation used.
@@ -130204,7 +130215,7 @@ Extrinsic tongue muscles lie superior and medial within the muscular sling of th
 
 #### 1. Likely Exam Questions, Definitions & Terminology
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Not usually set alone; it is used for spotters and labelled diagrams.
 * **Short Notes (5 Marks each):** (a) Landmarks on an axial CT at the level of the pharynx; (b) Landmarks on a coronal CT of the sinonasal region.
 * **Brief Answers (2 Marks each):** Name four structures seen at the level of (1) the trachea; (2) the tongue base; (3) the mandible.
@@ -130329,7 +130340,7 @@ The tables below list the labels printed on the book's figures, read from the pa
 
 #### 1. Likely Exam Questions & Definitions
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the role of radiology in dental implants. Describe the objectives and phases of implant imaging and classify the imaging modalities.
 * **Short Notes (5 Marks each):** (a) Phases of implant imaging; (b) Classification of implant imaging modalities; (c) Osseointegration and the types of implants.
 * **Brief Answers (2 Marks each):** (1) What is a voxel; (2) Name the three basic types of implants; (3) What was Denta Scan; (4) When was interactive CT introduced.
@@ -130500,7 +130511,7 @@ Once the decision to image is made on clinical need, use the modality that yield
 
 #### 1. Likely Exam Questions & Verbatim Text
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the preprosthetic radiographic evaluation of a patient for dental implants and compare the techniques available.
 * **Short Notes (5 Marks each):** (a) Radiographic schedule for an implant patient; (b) Objectives of preprosthetic imaging; (c) Comparison of implant imaging techniques.
 * **Brief Answers (2 Marks each):** (1) What does the screening radiograph show; (2) When is MRI used; (3) What do S, M, E and A mean.
@@ -130579,7 +130590,7 @@ PA = periapical; pan = panoramic radiography; tomo = conventional tomography; CT
 * **Reformatted CT is not listed for a single implant** in Table 36.2 (p938).
 * **Occlusal is not listed for the edentulous (6+) case** (p938).
 * **Maintenance films about every 3 years** if there are no problems (p899).
-* **MRI is second line** in this section (p900); later the chapter says it deserves consideration as an alternative to CT (p925). Quote both.
+* **MRI is second line** in this section (p900); later the chapter says it deserves consideration as an alternative to CT (p925). **Answer: second line.**
 
 **Must-draw:** the time line of Table 36.1 with the films at each stage. View the vector diagram in the **Diagrams & Spotters** tab.
 
@@ -130656,7 +130667,7 @@ PA = periapical; pan = panoramic radiography; tomo = conventional tomography; CT
 
 #### 1. Likely Exam Questions & Verbatim Text
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss conventional and digital intraoral radiography in implant planning with their merits and limitations.
 * **Short Notes (5 Marks each):** (a) IOPA in implant site assessment; (b) Advantages of digital intraoral images in implantology.
 * **Brief Answers (2 Marks each):** (1) Why is the bisecting technique avoided; (2) Magnification with the long cone paralleling technique; (3) What is RVG.
@@ -130811,7 +130822,7 @@ Digital radiology began to take shape in the **early 1980's**, when Dr. Francis 
 
 #### 1. Likely Exam Questions & Verbatim Text
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Occlusal radiography in implantology; (b) Lateral cephalogram in implant planning.
 * **Brief Answers (2 Marks each):** (1) Why is the maxillary occlusal view of no quantitative use; (2) Magnification of a cephalogram; (3) What does the mandibular occlusal view show of the bone width.
 
@@ -130849,7 +130860,7 @@ Digital radiology began to take shape in the **early 1980's**, when Dr. Francis 
 4. Spatial relationship between critical structures and the site is lost.
 5. Degree of mineralization of trabecular bone is not determined.
 
-The book lists generalized bone density as an advantage, yet says trabecular mineralization is not determined. Quote both points as they stand.
+The book lists generalized bone density as an advantage, yet says trabecular mineralization is not determined. **Answer:** it shows bone density in general, not trabecular mineralization.
 
 
 #### 4. Cephalometric Radiography: Technique
@@ -130953,7 +130964,7 @@ The book lists generalized bone density as an advantage, yet says trabecular min
 
 #### 1. Likely Exam Questions & Verbatim Text
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss panoramic radiography in the assessment of implant sites with its technique, merits and limitations.
 * **Short Notes (5 Marks each):** (a) Ball bearing technique; (b) Limitations of the OPG in implantology.
 * **Brief Answers (2 Marks each):** (1) Magnification of a panoramic film; (2) Width of the focal trough; (3) What is zonography.
@@ -131095,7 +131106,7 @@ A technique for posterior mandibular implants identifies the **mental foramen** 
 
 #### 1. Likely Exam Questions & Verbatim Text
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Explain the principle of conventional tomography and discuss its role in implant imaging.
 * **Short Notes (5 Marks each):** (a) Linear versus complex motion tomography; (b) TACT in implantology; (c) Disadvantages of linear tomography at implant sites.
 * **Brief Answers (2 Marks each):** (1) What is the fulcrum; (2) Slice thickness of hypocycloidal tomograms; (3) Recommendation of the AAOMR.
@@ -131270,7 +131281,7 @@ Tomograms increased the efficacy of periapical and panoramic images in predictin
 
 #### 1. Likely Exam Questions & Verbatim Text
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss computed tomography in implant planning: technique of the reformatted examination, advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Direct coronal CT of the jaws; (b) Multiplanar reformatting; (c) Geometric and contrast resolution.
 * **Brief Answers (2 Marks each):** (1) Percentage of implant patients who need CT; (2) Slice thickness for the mandible; (3) Who introduced MPR.
@@ -131324,7 +131335,7 @@ CT is an **adjunct**, not necessary or even useful for every case.
 5. Often **no useful extra information**: a proper examination, diagnostic wax up and two radiographic views may be enough.
 6. **Expensive and time-consuming**.
 
-**Conflicts to know:** p909 calls CT images very high-resolution, p911 calls CT resolution lower than spiral tomograms. The dose is 100 times conventional cross section tomography on p911 and as much as 300 times a panoramic film on p924. The comparators differ, so state them.
+**Answer:** CT resolution is **lower than tomography or film**, and its dose is **far higher**. p909 calls CT images very high-resolution, p911 calls CT resolution lower than spiral tomograms. The dose is 100 times conventional cross section tomography on p911 and as much as 300 times a panoramic film on p924.
 
 ### Choice of Scanner *(p911)*
 The most important single variable is the **experience of the technologist and the supervising radiologist**. Most CT operators have never examined dental patients.
@@ -131467,7 +131478,7 @@ Do a **single slice reformatting** on the scanner's own program. Repeat the scan
 
 #### 1. Likely Exam Questions & Verbatim Text
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe Dentascan imaging: scan parameters, running of the program, interpretation and limitations.
 * **Short Notes (5 Marks each):** (a) Dentascan; (b) The dictated CT report for an implant patient; (c) Image Master 101.
 * **Brief Answers (2 Marks each):** (1) Number of points on the curve; (2) Window settings; (3) Spacing of cross sectional images.
@@ -131518,7 +131529,7 @@ Do a **single slice reformatting** on the scanner's own program. Repeat the scan
 * Laser printer, usually two original sets.
 * Window (width) **3000-4000**, level (center) **300-500**.
 
-**Conflict:** p912 gives cross sectional and panoramic images 1 mm apart; p913 gives 2 mm as the general spacing.
+**Answer: 1 to 2 mm apart.** p912 gives cross sectional and panoramic images 1 mm apart; p913 gives 2 mm as the general spacing.
 
 
 #### 4. Interpretation and the Dictated Report
@@ -131632,7 +131643,7 @@ Do a **single slice reformatting** on the scanner's own program. Repeat the scan
 
 #### 1. Likely Exam Questions & Verbatim Text
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the anatomic parameters assessed on CT of the mandible before implant placement.
 * **Short Notes (5 Marks each):** (a) Position of the inferior alveolar canal in implant planning; (b) Methods of locating the canal when it is not visible; (c) CT types of mandible.
 * **Brief Answers (2 Marks each):** (1) Cortical niche sign; (2) What is the genu; (3) Appearance of the mental foramen on CT.
@@ -131796,7 +131807,7 @@ Chapter 20 (p412) teaches the same subject with interpolation measured from the 
 
 #### 1. Likely Exam Questions & Verbatim Text
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the anatomic parameters assessed on CT of the maxilla before implant placement.
 * **Short Notes (5 Marks each):** (a) Maxillary sinus evaluation before implants; (b) Incisive canal and implants; (c) CT of the enhanced alveolar ridge.
 * **Brief Answers (2 Marks each):** (1) Retention cyst versus mucocele; (2) Site of the dense bony pyramid; (3) Effect of pneumatization.
@@ -131947,7 +131958,7 @@ Normal mucosa is **invisible** on CT because it is thinner than the resolution o
 
 #### 1. Likely Exam Questions & Verbatim Text
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss interactive CT in implant treatment planning: functions, advantages and limitations.
 * **Short Notes (5 Marks each):** (a) CBCT in implantology; (b) SIM/Plant software; (c) Electronic surgery.
 * **Brief Answers (2 Marks each):** (1) Scan time of CBCT; (2) Year of release of SIM/Plant; (3) What is the "cup" around the implant.
@@ -132111,7 +132122,7 @@ It displays an **axial image, a panoramic image and a neighborhood of cross sect
 
 #### 1. Likely Exam Questions & Verbatim Text
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the role of MRI in dental implantology, before and after implant placement.
 * **Short Notes (5 Marks each):** (a) MRI versus CT for implant planning; (b) Safety of MRI in patients with implants.
 * **Brief Answers (2 Marks each):** (1) Contraindications to MRI; (2) Artifacts caused by implants; (3) Appearance of cortical bone.
@@ -132258,7 +132269,7 @@ The page says that ferromagnetic materials cause extensive field distortion and 
 
 #### 1. Likely Exam Questions & Verbatim Text
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe imaging stents and surgical templates used in implantology.
 * **Short Notes (5 Marks each):** (a) Radiopaque markers for implant stents; (b) Metal sleeve guide; (c) CAD/CAM stereotactic templates.
 * **Brief Answers (2 Marks each):** (1) Advantage of gutta percha; (2) Which guide is for imaging only; (3) Use of set-up disks.
@@ -132409,7 +132420,7 @@ When the planned prosthetic angulation conflicts with the bone or anatomy, the m
 
 #### 1. Likely Exam Questions & Verbatim Text
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe computer assisted implant surgery: components, procedure, advantages and disadvantages.
 * **Short Notes (5 Marks each):** (a) Navigation in implant surgery; (b) Tools of CAS software.
 * **Brief Answers (2 Marks each):** (1) Error margin of CAS; (2) What is a referencing star; (3) Tracking system used.
@@ -132552,7 +132563,7 @@ One can also **scroll** through the data in all three orthogonal planes simultan
 
 #### 1. Likely Exam Questions & Verbatim Text
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the computer profile image and the radiographic analysis of implant sites with it.
 * **Short Notes (5 Marks each):** (a) Fabrication of a barium coated template; (b) Implant compatible line; (c) Prediction of the prosthesis type from the CPI.
 * **Brief Answers (2 Marks each):** (1) Minimum ridge width; (2) What is line CD; (3) Significance of 25 percent vertical loss.
@@ -132706,7 +132717,7 @@ Multiplanar reformatted CT with maxillofacial software, the patient wearing the 
 
 #### 1. Likely Exam Questions & Verbatim Text
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the radiographic assessment of bone quality and density for dental implants.
 * **Short Notes (5 Marks each):** (a) Lekholm and Zarb classification; (b) Mandibular cortical index; (c) Quantitative CT.
 * **Brief Answers (2 Marks each):** (1) Type 4 bone; (2) Gold standard for bone mineral measurement; (3) Why may dense bone cause failure.
@@ -132738,7 +132749,7 @@ Multiplanar reformatted CT with maxillofacial software, the patient wearing the 
 * Bone **width** is found by tomography; number and size of trabeculae are best seen on an **intraoral periapical** film.
 * These mainly reflect the **junction between compact and trabecular bone**. A trabecular pattern does **not guarantee** trabeculae inside the jaw, but its **absence** definitely means less dense or buccolingually thin bone.
 
-**Conflict in the book:** p932 blames dense bone and then adds that increased density "didn't seem to be a problem"; p938-939 reports higher CT numbers at failed sites but concludes "inadequate host bone". Present both.
+**Answer: poor quality or insufficient bone is the main cause;** very dense bone can overheat while drilling. p932 blames dense bone and then adds that increased density "didn't seem to be a problem"; p938-939 reports higher CT numbers at failed sites but concludes "inadequate host bone".
 
 
 #### 3. Bone Quality Index (Lekholm and Zarb)
@@ -132874,7 +132885,7 @@ Widely accepted **gold standard** of clinical bone mineral measurement. Jaw valu
 
 #### 1. Likely Exam Questions & Verbatim Text
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Discuss the radiographic evaluation of dental implants during surgery and after the prosthesis is placed.
 * **Short Notes (5 Marks each):** (a) Digital sensors during implant surgery; (b) Digital subtraction radiography; (c) Indications for CT after implant placement.
 * **Brief Answers (2 Marks each):** (1) Best view for crestal bone loss; (2) Why can films not prove osseointegration; (3) Conditions for subtraction radiography.
@@ -133059,7 +133070,7 @@ Osseointegration is defined at the light microscopic level, but histology would 
 
 #### 1. Likely Exam Questions & Verbatim Text
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Long Essay (15 Marks):** Describe the radiographic evaluation of successful and failing endosseous implants.
 * **Short Notes (5 Marks each):** (a) Radiographic signs of a failing implant; (b) Evaluation of the symptomatic implant; (c) CT and the subperiosteal implant.
 * **Brief Answers (2 Marks each):** (1) CT sign of failure; (2) Beam hardening between implants; (3) Indication for blade implants.
@@ -133207,7 +133218,7 @@ Other appearances illustrated: marginal bone loss, saucerization type moderate l
 
 #### 1. Likely Exam Questions & Verbatim Text
 
-### Likely Questions (Predicted - No Past University Papers in Workspace)
+### Likely Questions (Predicted - No Past University Papers Available)
 * **Short Notes (5 Marks each):** (a) Radiation dose in implant imaging; (b) Steps of a tomographic implant examination recommended by the AAOMR.
 * **Brief Answers (2 Marks each):** (1) Effective dose of a panoramic film; (2) How does the number of sites affect dose; (3) Goals of implant treatment.
 
@@ -133239,7 +133250,7 @@ Other appearances illustrated: marginal bone loss, saucerization type moderate l
 ### Comparison of Dose *(DMR Reference, p940-941)*
 * **Tomography:** dose increases with the number of sites.
 * **CT:** increases only if **both arches** need imaging. Choice of scanner and protocol can profoundly influence it.
-* **Conclusion in the book:** the sentence reads that multiple site tomography "will less likely subject the patient to less radiation risk than from CT". The wording is doubtful, probably a misprint. Elsewhere (p908, p911) the book states clearly that tomography gives significantly less radiation than CT. Recorded as unsure.
+* **Conclusion in the book:** the sentence reads that multiple site tomography "will less likely subject the patient to less radiation risk than from CT". **Answer: tomography gives significantly less radiation than CT**, as p908 and p911 state clearly.
 
 
 #### 4. AAOMR Steps for a Tomographic Implant Examination
@@ -134498,7 +134509,7 @@ The radiologist should be **closely involved** in office implant imaging, and th
 | **White cells; platelets** | 4,000 to 11,000; 1.5 to 4.5 lakh | Per cubic mm (TOM p95) |
 | **Indices** | MCV and MCH x 10, MCHC x 100 | Table 5.2 (TOM p96) |
 | **Bleeding time** | 1 to 6 minutes, cuff 40 mm | Platelets and capillaries (TOM p95, p97) |
-| **Clotting time** | 4 to 10 (table), 10 to 25 (text) minutes | Both kept (TOM p95, p99) |
+| **Clotting time** | **4 to 10 minutes** (Lee and White); the text prints 10 to 25 | TOM p95, p99 |
 | **Schilling** | Normal 8 to 25, pernicious under 5 percent | 24 hour urine (TOM p100) |
 | **Postprandial glucose** | Over 140 mg/dL at 2 hours abnormal | 75 g carbohydrate (TOM p101) |
 | **Renal threshold** | 160 to 180 mg/dL | Raised in kidney disease (TOM p101) |
