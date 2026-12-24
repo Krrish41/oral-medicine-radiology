@@ -280,7 +280,7 @@ CHAPTERS = [
 | **Erosive LP** | Female:male 2:1; age 50; malignancy 1-25 percent | Immediate biopsy (p212-213) |
 | **GVHD and lichenoid** | GVHD after allogenic marrow graft; lichenoid by drug | Thalidomide; stop the drug (p213-214) |
 | **OSMF** | Sushruta Vidhari; Schwartz 1952; areca nut arecoline | Grade mouth opening 44, 26-35, 15-25, 2-15 mm (p215-219) |
-| **OSMF treatment** | Stop habit; Placentrax 2 mL; lycopene 2000 mg; pentoxifylline 400 mg TDS | Surgery under 1.5 cm; tongue flap; stent (p220-221) |
+| **OSMF treatment** | Stop habit; Placentrax 2 mL; lycopene 2000 mg (as printed, probably micrograms); pentoxifylline 400 mg TDS | Surgery under 1.5 cm; tongue flap; stent (p220-221) |
 | **Dyskeratosis congenita** | Zinsser-Engman-Cole; DKC1; triad | Erosive leukoplakia and carcinoma at 20-30 years (p222) |
 | **Lupus** | DLE female 5:1; SLE 8:1; wire loop; Libman-Sacks | Platelets and prophylaxis before oral surgery (p222-224) |"""
             },
@@ -1489,7 +1489,7 @@ CHAPTERS = [
 | **Commonest** | Syncope over 60 percent, hyperventilation 7 | ABC before drugs (TOM p992) |
 | **Essential six** | Oxygen, adrenaline, nitroglycerin, salbutamol, antihistamine, aspirin | TOM p993 |
 | **Oxygen** | 10 L/min | Not in hyperventilation (TOM p993) |
-| **Adrenaline** | Adult 0.5-1 mL of 1:1000 IM | IV only 1:10 000 (TOM p993) |
+| **Adrenaline** | Adult 0.5-1 mL of 1:1000 IM; current guidelines 0.5 mL (extra) | IV only 1:10 000 (TOM p993) |
 | **Nitroglycerin** | 0.3-1 mg, relief 3 minutes | 10 minutes no relief: infarct (TOM p994) |
 | **Aspirin** | At least 162 mg | Not in severe asthma, gastric bleeding (TOM p994) |
 | **Hypoglycemia** | Below 2.5 mmol/L; glucagon 1 mg IM | No oral glucose if unconscious (TOM p995) |

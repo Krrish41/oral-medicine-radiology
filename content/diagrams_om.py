@@ -650,7 +650,7 @@ FLASHCARDS.update({
     "om_m09_oral_submucous_fibrosis_management": [
         {"q": "First step?", "a": "Stop the habit with education (p220)."},
         {"q": "Placentrax dose?", "a": "2 mL x 5 regions every 3 days for 15 days (p221)."},
-        {"q": "Pentoxifylline and lycopene?", "a": "400 mg TDS; 2000 mg x 3 months (p221)."},
+        {"q": "Pentoxifylline and lycopene?", "a": "400 mg TDS; 2000 mg x 3 months, as printed, probably micrograms (p221)."},
         {"q": "Why tongue flap?", "a": "Vascular and tongue mucosa is immune to fibrosis (p221)."},
         {"q": "Oral stent?", "a": "Acrylic with posterior vertical stops (p221)."}
     ],

@@ -212,7 +212,7 @@ Most effective method: **"short term administrations of a narrow spectrum antibi
 | Others | **Clarithromycin 500 mg** | 15 mg/kg | |
 | Others | **Azithromycin 500 mg** | 15 mg/kg | |
 
-(The clindamycin child dose is printed as 50 mg/kg; published AHA tables give 20 mg/kg. That comparison is extra, not from this book, and the current guideline should be checked before use.)"""),
+(The clindamycin child dose is printed as 50 mg/kg; published AHA tables give 20 mg/kg. That comparison is extra, not from this book, and the current guideline should be checked before use. Since 2007 the AHA limits prophylaxis to the highest-risk heart conditions, and since 2021 it no longer recommends clindamycin: also extra.)"""),
         _sec("Viva Pearls & Must-Draw", """* **Therapy** aims at 3 to 4 times the MIC, **prophylaxis** at 4 times *(TOM p940-941)*."""),
     ], [
         _cmp("Therapeutic versus Prophylactic Use (TOM p940)", "Point|Therapeutic|Prophylactic", "When|Infection present|Before contamination", "Length|Until the organism is eradicated|Not over 4 hours after contamination", "Example|Osteomyelitis|Endocarditis risk"),

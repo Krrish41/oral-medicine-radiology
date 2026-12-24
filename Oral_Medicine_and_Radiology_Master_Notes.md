@@ -19713,7 +19713,7 @@ CO2 laser under general anesthesia incises the buccal mucosa and **vaporizes sub
 * **Stop the habit first; opening improves in most** (p220).
 * **Ranodine 2 mL daily x 5, repeat after 7 days** (p220).
 * **Placentrax 2 mL x 5 regions every 3 days for 15 days** (p221).
-* **Lycopene 2000 mg for 3 months; pentoxifylline 400 mg TDS** (p221).
+* **Lycopene 2000 mg (as printed, probably micrograms) for 3 months; pentoxifylline 400 mg TDS** (p221).
 * **Surgery when opening under 1.5 cm; tongue flap; stent** (p221).
 * **Diathermy 20 watts x 2450 cycles** (p221).
 
@@ -19745,7 +19745,7 @@ CO2 laser under general anesthesia incises the buccal mucosa and **vaporizes sub
 - What is Placentrax? (Answer: Placental aqueous extract biogenic stimulator [p220-221].)
 - Placentrax dose? (Answer: 2 mL into five regions around bands every 3 days for 15 days [p221].)
 - Hyaluronidase action? (Answer: Breaks down hyaluronic acid, lowers intercellular cement viscosity [p221].)
-- Lycopene dose? (Answer: 2000 mg tablet for 3 months with 15-day review [p221].)
+- Lycopene dose? (Answer: 2000 mg tablet, as printed (probably micrograms), for 3 months with 15-day review [p221].)
 - Why vitamin E? (Answer: Antioxidant, scavenges free radicals, may improve erythrocyte survival [p221].)
 - Pentoxifylline dose? (Answer: 400 mg three times daily [p221].)
 - Indications for surgery? (Answer: Marked limited opening, neoplastic change, marked trismus and dysphagia [p221].)
@@ -77459,7 +77459,7 @@ Headache, itching, nausea, convulsions and eventually **coma**. **Urinous breath
 2. **Dialyze before surgery** if possible: hydration, electrolytes, urea nitrogen and creatinine move toward normal.
 3. **Bleeding:** desmopressin, cryoprecipitate, conjugated estrogens.
 4. **Access arm:** no cramped position, no blood pressure cuff. Avoid long sitting with the leg dependent; let the patient **walk a few minutes every hour**.
-5. **Endocarditis risk from the access site:** amoxicillin **3 g 1 hour before**, then **500 mg every 8 hours for 1 to 2 days**.
+5. **Endocarditis risk from the access site:** amoxicillin **3 g 1 hour before**, then **500 mg every 8 hours for 1 to 2 days** (as printed; the current AHA dose is a single 2 g: extra).
 6. **Candidiasis:** nystatin mouthwash, printed as 5,000,000 m/mL QID *(check the unit)*, from the day before until two days after treatment.
 
 ### Drugs to Avoid in Dialysis *(TOM p777)*
@@ -97821,7 +97821,7 @@ Penicillins; cephalosporins; erythromycins; clindamycin and lincomycin; metronid
 
 <a id='om_m37_prophylaxis'></a>
 ## Indications, Routes and Antibiotic Prophylaxis
-**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+**Category:** Oral Medicine: Drugs | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
 
 ### High-Yield Key Points
 - Take 1 hour before or 2 hours after a meal (TOM p940).
@@ -97905,7 +97905,7 @@ Most effective method: **"short term administrations of a narrow spectrum antibi
 | Others | **Clarithromycin 500 mg** | 15 mg/kg | |
 | Others | **Azithromycin 500 mg** | 15 mg/kg | |
 
-(The clindamycin child dose is printed as 50 mg/kg; published AHA tables give 20 mg/kg. That comparison is extra, not from this book, and the current guideline should be checked before use.)
+(The clindamycin child dose is printed as 50 mg/kg; published AHA tables give 20 mg/kg. That comparison is extra, not from this book, and the current guideline should be checked before use. Since 2007 the AHA limits prophylaxis to the highest-risk heart conditions, and since 2021 it no longer recommends clindamycin: also extra.)
 
 
 #### 6. Viva Pearls & Must-Draw
@@ -133607,7 +133607,7 @@ The radiologist should be **closely involved** in office implant imaging, and th
 | **Erosive LP** | Female:male 2:1; age 50; malignancy 1-25 percent | Immediate biopsy (p212-213) |
 | **GVHD and lichenoid** | GVHD after allogenic marrow graft; lichenoid by drug | Thalidomide; stop the drug (p213-214) |
 | **OSMF** | Sushruta Vidhari; Schwartz 1952; areca nut arecoline | Grade mouth opening 44, 26-35, 15-25, 2-15 mm (p215-219) |
-| **OSMF treatment** | Stop habit; Placentrax 2 mL; lycopene 2000 mg; pentoxifylline 400 mg TDS | Surgery under 1.5 cm; tongue flap; stent (p220-221) |
+| **OSMF treatment** | Stop habit; Placentrax 2 mL; lycopene 2000 mg (as printed, probably micrograms); pentoxifylline 400 mg TDS | Surgery under 1.5 cm; tongue flap; stent (p220-221) |
 | **Dyskeratosis congenita** | Zinsser-Engman-Cole; DKC1; triad | Erosive leukoplakia and carcinoma at 20-30 years (p222) |
 | **Lupus** | DLE female 5:1; SLE 8:1; wire loop; Libman-Sacks | Platelets and prophylaxis before oral surgery (p222-224) |
 
@@ -134867,7 +134867,7 @@ The radiologist should be **closely involved** in office implant imaging, and th
 | **Commonest** | Syncope over 60 percent, hyperventilation 7 | ABC before drugs (TOM p992) |
 | **Essential six** | Oxygen, adrenaline, nitroglycerin, salbutamol, antihistamine, aspirin | TOM p993 |
 | **Oxygen** | 10 L/min | Not in hyperventilation (TOM p993) |
-| **Adrenaline** | Adult 0.5-1 mL of 1:1000 IM | IV only 1:10 000 (TOM p993) |
+| **Adrenaline** | Adult 0.5-1 mL of 1:1000 IM; current guidelines 0.5 mL (extra) | IV only 1:10 000 (TOM p993) |
 | **Nitroglycerin** | 0.3-1 mg, relief 3 minutes | 10 minutes no relief: infarct (TOM p994) |
 | **Aspirin** | At least 162 mg | Not in severe asthma, gastric bleeding (TOM p994) |
 | **Hypoglycemia** | Below 2.5 mmol/L; glucagon 1 mg IM | No oral glucose if unconscious (TOM p995) |

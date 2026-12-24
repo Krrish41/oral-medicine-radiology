@@ -836,7 +836,7 @@ Headache, itching, nausea, convulsions and eventually **coma**. **Urinous breath
 2. **Dialyze before surgery** if possible: hydration, electrolytes, urea nitrogen and creatinine move toward normal.
 3. **Bleeding:** desmopressin, cryoprecipitate, conjugated estrogens.
 4. **Access arm:** no cramped position, no blood pressure cuff. Avoid long sitting with the leg dependent; let the patient **walk a few minutes every hour**.
-5. **Endocarditis risk from the access site:** amoxicillin **3 g 1 hour before**, then **500 mg every 8 hours for 1 to 2 days**.
+5. **Endocarditis risk from the access site:** amoxicillin **3 g 1 hour before**, then **500 mg every 8 hours for 1 to 2 days** (as printed; the current AHA dose is a single 2 g: extra).
 6. **Candidiasis:** nystatin mouthwash, printed as 5,000,000 m/mL QID *(check the unit)*, from the day before until two days after treatment.
 
 ### Drugs to Avoid in Dialysis *(TOM p777)*

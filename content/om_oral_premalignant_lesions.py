@@ -1425,7 +1425,7 @@ CO2 laser under general anesthesia incises the buccal mucosa and **vaporizes sub
                 "content": """* **Stop the habit first; opening improves in most** (p220).
 * **Ranodine 2 mL daily x 5, repeat after 7 days** (p220).
 * **Placentrax 2 mL x 5 regions every 3 days for 15 days** (p221).
-* **Lycopene 2000 mg for 3 months; pentoxifylline 400 mg TDS** (p221).
+* **Lycopene 2000 mg (as printed, probably micrograms) for 3 months; pentoxifylline 400 mg TDS** (p221).
 * **Surgery when opening under 1.5 cm; tongue flap; stent** (p221).
 * **Diathermy 20 watts x 2450 cycles** (p221).
 
@@ -1454,7 +1454,7 @@ CO2 laser under general anesthesia incises the buccal mucosa and **vaporizes sub
             "What is Placentrax? (Answer: Placental aqueous extract biogenic stimulator [p220-221].)",
             "Placentrax dose? (Answer: 2 mL into five regions around bands every 3 days for 15 days [p221].)",
             "Hyaluronidase action? (Answer: Breaks down hyaluronic acid, lowers intercellular cement viscosity [p221].)",
-            "Lycopene dose? (Answer: 2000 mg tablet for 3 months with 15-day review [p221].)",
+            "Lycopene dose? (Answer: 2000 mg tablet, as printed (probably micrograms), for 3 months with 15-day review [p221].)",
             "Why vitamin E? (Answer: Antioxidant, scavenges free radicals, may improve erythrocyte survival [p221].)",
             "Pentoxifylline dose? (Answer: 400 mg three times daily [p221].)",
             "Indications for surgery? (Answer: Marked limited opening, neoplastic change, marked trismus and dysphagia [p221].)",
