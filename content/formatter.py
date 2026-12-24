@@ -44,8 +44,6 @@ ICONS = {
 }
 
 # Precision Sky (#3b82f6) SVG Favicon Data URL
-FAVICON_SVG = """data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22portalBg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%231d4ed8%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23172554%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22112%22%20fill%3D%22url%28%23portalBg%29%22%20stroke%3D%22rgba%28255%2C255%2C255%2C0.22%29%22%20stroke-width%3D%2216%22%2F%3E%3Cpath%20d%3D%22M256%2096%20L392%20152%20V264%20C392%20346%20336%20404%20256%20432%20C176%20404%20120%20346%20120%20264%20V152%20Z%22%20fill%3D%22none%22%20stroke%3D%22%233b82f6%22%20stroke-width%3D%2224%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M208%20260%20H304%20M256%20212%20V308%22%20stroke%3D%22%23bfdbfe%22%20stroke-width%3D%2222%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E"""
-
 
 def clean_latex(text: str) -> str:
     """Converts any LaTeX math symbols and backslashes into clean readable Unicode."""
