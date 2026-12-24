@@ -485,7 +485,6 @@ def generate_interactive_dashboard(chapters):
         })
 
     chapters_json, topic_files_json = VAULT.split_chapters(enriched_chapters)
-    comparisons_json = json.dumps(COMPARISON_PAIRS)
     rubric_json = json.dumps(EXAM_RUBRIC_CRITERIA)
 
     html = f"""<!DOCTYPE html>
@@ -521,9 +520,6 @@ def generate_interactive_dashboard(chapters):
         }} catch(e) {{}}
     }})();
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="portal-core/core-shell.css?v={VAULT.core_version()}">
     <script src="portal-core/core-engine.js?v={VAULT.core_version()}"></script>
     <style>
@@ -2410,7 +2406,6 @@ def generate_interactive_dashboard(chapters):
 
         const CHAPTERS = {chapters_json};
         CoreEngine.setTopicStore(CHAPTERS, {topic_files_json});
-        const COMPARISONS = {comparisons_json};
         const RUBRIC = {rubric_json};
 
         let currentChapterIdx = -1;
@@ -2918,6 +2913,7 @@ def generate_interactive_dashboard(chapters):
                 <div class="dashboard-topic-cards-grid">
             `;
 
+            const cards = [];
             CHAPTERS.forEach((ch, idx) => {{
                 const isDone = !!completedTopics[ch.id];
                 const hasNote = ((localStorage.getItem('omr_notes_' + ch.id) || '').trim().length > 0);
@@ -2926,7 +2922,7 @@ def generate_interactive_dashboard(chapters):
                 if (currentDashFilter === 'pending' && isDone) return;
                 if (currentDashFilter === 'notes' && !hasNote) return;
 
-                html += `
+                cards.push(`
                     <div class="dash-topic-card ${{isDone ? 'completed' : ''}}">
                         <div>
                             <div class="dash-card-header-row">
@@ -2945,11 +2941,12 @@ def generate_interactive_dashboard(chapters):
                             </button>
                         </div>
                     </div>
-                `;
+                `);
             }});
 
             html += `</div>`;
             main.innerHTML = html;
+            CoreEngine.fillCards(main.querySelector('.dashboard-topic-cards-grid'), cards);
         }}
 
         function renderChapterView() {{
