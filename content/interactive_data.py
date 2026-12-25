@@ -41,7 +41,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "rad_r01_discovery_and_pioneers": {
-        "title": "Pioneers of Dental Radiology Explorer (DMR p18-28)",
+        "title": "Pioneers of Dental Radiology (DMR p18-28)",
         "types": [
             {"name": "W.C. Roentgen (1895)", "badge": "Discovery", "hemodynamics": "Crooke's Tube | Barium Platinocyanide", "summary": "Discovered X-rays; first radiograph of his wife's hand exposed 15 minutes; first Nobel Prize in Physics 1901."},
             {"name": "Otto Walkhoff (1896)", "badge": "First Dental Radiograph", "hemodynamics": "25 Minutes | Glass Plate in Rubber Dam", "summary": "Took the first dental radiograph within 14 days of the announcement; it was the first bite-wing image."},

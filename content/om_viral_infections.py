@@ -834,7 +834,7 @@ Heals without treatment. Hand washing limits spread. The source gives no drug fo
 | **Chickenpox** | Polymorphous rash over the entire body |
 
 **Diagnosis:** oral lesions together with the skin lesions *(TOM p748)*."""),
-        _sec("6. Management, Viva Pearls & Must-Draw", """### Care
+        _sec("6. Management, Viva Points and Drawing", """### Care
 The source gives no treatment for this disease; it lasts 3 to 7 days *(TOM p748)*.
 
 ### Pearls
@@ -1021,7 +1021,7 @@ The source gives no treatment."""),
 
 ### Differential Diagnosis *(TOM p750)*
 **Focal epithelial hyperplasia:** fine granular surface and plaque-like shape. **Condyloma:** cauliflower appearance."""),
-        _sec("6. Management, Viva Pearls & Must-Draw", """### Treatment *(TOM p750)*
+        _sec("6. Management, Viva Points and Drawing", """### Treatment *(TOM p750)*
 * **Surgical:** excision, electrosurgery, cryosurgery, CO2 laser.
 * **Chemical:** podophyllin, cantharidin, 5-fluorouracil.
 * **Immunomodulator:** interferon.

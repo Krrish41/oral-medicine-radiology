@@ -1488,7 +1488,7 @@ Cutaneous, ophthalmic, pleuropulmonary, oral and abdominal."""),
         _sec("5. Diagnosis", """### Tests *(TOM p731)*
 * **Agglutination test:** rising antibody titer.
 * **Skin test:** extract of *F. tularensis*; delayed hypersensitivity in the 1st or 2nd week."""),
-        _sec("6. Management, Viva Pearls & Must-Draw", """### Drugs *(TOM p731)*
+        _sec("6. Management, Viva Points and Drawing", """### Drugs *(TOM p731)*
 **Streptomycin and tetracycline**, alone or together.
 
 ### Pearls
@@ -1667,7 +1667,7 @@ Antibiotics to control the infection; the source names no drug or dose."""),
 | **Cicatricial** | Fibrous scar formation, may be extensive |"""),
         _sec("5. Diagnosis", """### Smear *(TOM p733)*
 **Donovan bodies:** large, oval, gram negative bacteria with intense **bipolar staining, the safety-pin appearance**. Granulation tissue with polymorphs and plasma cells."""),
-        _sec("6. Management, Viva Pearls & Must-Draw", """### Treatment *(TOM p733)*
+        _sec("6. Management, Viva Points and Drawing", """### Treatment *(TOM p733)*
 * **Azithromycin**, given intermittently until healing is complete, usually **2 to 3 weeks**.
 * **Debridement** followed by antibiotics in chronic cases.
 * **Plastic surgery** for extensive scars.

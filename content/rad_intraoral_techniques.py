@@ -1109,7 +1109,7 @@ The dental radiograph is a **two dimensional picture of a three dimensional obje
 | iii. Bicuspid and molar zone | Periapical; occlusal | iii. Third molar zone | Periapical; lateral oblique; oblique occlusal |"""
             },
             {
-                "title": "6. Comparison & High-Yield Viva Pearls",
+                "title": "6. Comparison and Viva Points",
                 "content": """| Method | Films | Information | Dose |
 | :--- | :--- | :--- | :--- |
 | Buccal object rule | Two, different angulation | Buccal or lingual by image shift | Two exposures |

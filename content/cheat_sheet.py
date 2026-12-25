@@ -8,9 +8,10 @@ Current coverage: Part B Radiology, DMR Reference Chapters 1 to 20 and 36; Part 
 CHAPTERS = [
     {
         "id": "chap_rapid_revision_cheat_sheet",
-        "title": "Rapid Revision Master Cheat Sheet: Oral Medicine and Radiology",
-        "badge": "Rapid Revision Master Cheat Sheet",
-        "category": "Rapid Revision & Cheat Sheet",
+        "title": "Cheat sheet: Oral Medicine and Radiology",
+        "address": "rapid-revision-master-cheat-sheet-oral-medicine-and-radiology",
+        "badge": "Cheat sheet",
+        "category": "Cheat sheet",
         "reading_time": "6 min read",
         "key_points": [
             "Roentgen 1895; Walkhoff first dental radiograph 1896 (first bite-wing); Kells Father of Dental Radiology; Rollins father of radiation protection (DMR p18-26).",
