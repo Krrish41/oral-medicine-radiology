@@ -136839,10 +136839,10 @@ dose against number of sites for tomography and CT, beside the six steps.
 
 ### Remember
 
-- Roentgen 1895; Walkhoff first dental radiograph 1896 (first bite-wing); Kells Father of Dental Radiology; Rollins father of radiation protection (DMR p18-26).
-- Price 1904 bisecting angle; Raper first textbook and bite-wing; McCormack 1920 paralleling; Fitzgerald 1947 long cone, 16-20 inch, 80-100 kVp (DMR p27-30).
-- Coolidge hot cathode tungsten tube 1913; Victor CDX shockproof unit 1918-1919 (DMR p24-25).
-- Numata 1933 panoramic concept; Paatero Father of Panoramic Radiography; Hounsfield and Cormack Nobel 1979 for CT (DMR p28-29).
+- Pioneers: Roentgen 1895; Walkhoff first dental radiograph 1896 (first bite-wing); Kells Father of Dental Radiology; Rollins father of radiation protection (DMR p18-26).
+- Techniques: Price 1904 bisecting angle; Raper first textbook and bite-wing; McCormack 1920 paralleling; Fitzgerald 1947 long cone, 16-20 inch, 80-100 kVp (DMR p27-30).
+- Tubes and units: Coolidge hot cathode tungsten tube 1913; Victor CDX shockproof unit 1918-1919 (DMR p24-25).
+- Panoramic films and CT: Numata 1933 panoramic concept; Paatero Father of Panoramic Radiography; Hounsfield and Cormack Nobel 1979 for CT (DMR p28-29).
 
 ### Viva questions
 
