@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Interactive classification presets, spotters, comparison pairs and exam rubric for Oral Medicine and Radiology Pro."""
+"""Interactive classification presets, spotters, comparison pairs and exam rubric for Oral Medicine and Radiology."""
 
 CLASSIFICATION_PRESETS = {
     "rad_r07_geometric_characteristics": {

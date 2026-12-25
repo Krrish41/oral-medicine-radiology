@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral Medicine and Radiology Pro - Part A: Oral Medicine
+Oral Medicine and Radiology - Part A: Oral Medicine
 TOM Reference Chapter 12: Benign Tumors of Orofacial Region (PDF pages 288-333)
 merged with the non-odontogenic part of DMR Reference Chapter 26: Benign Tumors of the Jaws
 (PDF pages 554-559 tori, exostosis, enostosis and 593-614 non-odontogenic tumors)

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral Medicine and Radiology Pro - Part B: Radiology
+Oral Medicine and Radiology - Part B: Radiology
 DMR Reference Chapter 36: Implant Radiology (PDF pages 897-944)
 
 1. Objectives and Phases of Implant Imaging, Classification of Modalities

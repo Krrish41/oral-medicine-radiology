@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral Medicine and Radiology Pro - Part B: Radiology
+Oral Medicine and Radiology - Part B: Radiology
 DMR Reference Chapter 4: Production of X-rays (PDF pages 52-61)
 
 Essay topics:

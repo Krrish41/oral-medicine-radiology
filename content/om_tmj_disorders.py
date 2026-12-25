@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral Medicine and Radiology Pro - Part A: Oral Medicine
+Oral Medicine and Radiology - Part A: Oral Medicine
 TOM Reference Chapter 22: Temporomandibular Joint Disorders (PDF pages 590-623)
 merged with DMR Reference Chapter 30: Temporomandibular Joint Disorders (PDF pages 716-766)
 

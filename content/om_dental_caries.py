@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral Medicine and Radiology Pro - Part A: Oral Medicine
+Oral Medicine and Radiology - Part A: Oral Medicine
 TOM Reference Chapter 18: Dental Caries (PDF pages 504-524)
 with DMR Reference Chapter 21: Dental Caries (PDF pages 422-434)
 

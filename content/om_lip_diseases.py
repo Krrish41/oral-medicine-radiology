@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral Medicine and Radiology Pro - Part A: Oral Medicine
+Oral Medicine and Radiology - Part A: Oral Medicine
 TOM Reference Chapter 20: Diseases of Lip (PDF pages 547-560)
 
 Essay topics:

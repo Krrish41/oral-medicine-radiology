@@ -26,6 +26,13 @@ def _t(x, y, text, col="#cbd5e1", size=10, anchor="middle", weight=None):
     return f'<text x="{x}" y="{y}" fill="{col}" font-size="{size}" text-anchor="{anchor}"{w}>{text}</text>'
 
 
+def _keep(shapes):
+    """These shapes keep their colour on white paper too: here it says something (a film, a lesion on a film, black pigment)."""
+    for tag in ("path", "ellipse", "rect", "circle"):
+        shapes = shapes.replace(f"<{tag} ", f'<{tag} data-keep="" ')
+    return shapes
+
+
 def _box(x, y, w, h, text, col="#60a5fa", size=10.5):
     parts = text.split("|")
     out = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="7" fill="#13223e" stroke="{col}" stroke-width="1.5"/>'
@@ -1102,7 +1109,7 @@ def _svg_r19_tooth():
     p += [_tag(150, 108, 1), _tag(220, 256, 2, _GREEN), _tag(189, 200, 3, "#60a5fa"), _line(106, 194, 134, 194, _RED), _tag(96, 194, 4, _RED), _tag(66, 226, 5, _V)]
     p += [_panel(366, 50, 210, 370, "DEVELOPING ROOT")]
     p += [_path("M422 96 L432 270 L446 318 L456 262 L462 130 Z", "#94a3b8", 1.5, "#94a3b8"), _path("M520 96 L510 270 L496 318 L486 262 L480 130 Z", "#94a3b8", 1.5, "#94a3b8")]
-    p += [_circ(471, 334, 27, _BONE, "#1e293b", 2.5), _tag(471, 334, 6, "#60a5fa"), _t(471, 384, "Knife-edge root walls,", _W, 11), _t(471, 400, "canal diverges", _W, 11)]
+    p += [_keep(_circ(471, 334, 27, _BONE, "#1e293b", 2.5)), _tag(471, 334, 6, "#60a5fa"), _t(471, 384, "Knife-edge root walls,", _W, 11), _t(471, 400, "canal diverges", _W, 11)]
     p += [_panel(588, 50, 288, 370, "KEY")]
     p += [_legend(612, 96, [("Enamel: most radiopaque", _Y), ("Dentin: less radiopaque", _GREEN), ("Pulp: relatively radiolucent", "#60a5fa"), ("Cervical burn out", _RED), ("Alveolar crest", _V), ("Dental papilla in bony crypt", "#60a5fa")], 30)]
     p += [_t(732, 300, "Cementum: not usually apparent", "#fde68a", 11.5), _t(732, 330, "Pulp shrinks with age", _W, 11.5), _t(732, 350, "Dentin forms from the apex coronally", _W, 11.5), _t(732, 384, "Burn out mimics cervical caries", "#fca5a5", 11.5)]
@@ -1125,7 +1132,7 @@ def _svg_r19_support():
     rnd = random.Random(19)
     for i, (n, d, k, ln, hz) in enumerate([("Anterior maxilla", "fine, granular, dense", 70, 9, 0), ("Posterior maxilla", "similar, larger spaces", 40, 12, 0), ("Anterior mandible", "coarse, horizontal", 22, 24, 1), ("Posterior mandible", "larger spaces, variable", 12, 26, 0)]):
         x, y = 494 + (i % 2) * 190, 244 + (i // 2) * 88
-        p.append(_rect(x, y, 74, 62, _G, "#1e293b"))
+        p.append(_keep(_rect(x, y, 74, 62, _G, "#1e293b")))
         for _ in range(k):
             a, b = rnd.uniform(x + 3, x + 71 - ln), rnd.uniform(y + 6, y + 56)
             dy = rnd.uniform(-3, 3) if hz else rnd.uniform(-ln, ln)
@@ -1222,7 +1229,7 @@ def _svg_r19_sequence():
 
 def _svg_r19_five():
     p = [_panel(24, 50, 330, 200, "STEP 1: EPICENTER")]
-    p += [_rect(44, 92, 290, 140, _G, "#17233f"), _line(44, 172, 334, 172, "#ffffff", False, 9), _line(44, 172, 334, 172, "#050a18", False, 6), _circ(110, 128, 17, _GREEN, "#0f3b33"), _circ(110, 208, 17, _RED, "#3f1220"), _circ(296, 172, 10, _V, "#241f45")]
+    p += [_rect(44, 92, 290, 140, _G, "#17233f"), _line(44, 172, 334, 172, "#ffffff", False, 9), _line(44, 172, 334, 172, "#050a18", False, 6), _circ(110, 128, 17, _GREEN, "none"), _circ(110, 208, 17, _RED, "none"), _circ(296, 172, 10, _V, "#241f45")]
     p += [_t(136, 132, "Above canal: odontogenic", "#6ee7b7", 11, "start"), _t(136, 212, "Below: unlikely odontogenic", "#fca5a5", 11, "start"), _t(210, 160, "In canal: neural, vascular", "#ddd6fe", 11)]
     p += [_panel(366, 50, 510, 200, "STEP 2: BORDER")]
     bs = [("Punched out", "myeloma"), ("Corticated", "cyst"), ("Sclerotic", "PCD"), ("Soft tissue rim", "odontoma"), ("Blending", "fibrous dysplasia"), ("Invasive", "malignancy")]
@@ -1875,7 +1882,7 @@ def _svg_r36_density():
     p = [_panel(24, 50, 852, 230, "BONE QUALITY INDEX, LEKHOLM AND ZARB")]
     for i, (n, cw, dots, a, b) in enumerate([("TYPE 1", 26, 0, "Homogeneous", "compact bone"), ("TYPE 2", 13, 40, "Thick cortex,", "dense core"), ("TYPE 3", 5, 40, "Thin cortex,", "dense, good strength"), ("TYPE 4", 2, 11, "Very thin cortex,", "sparse, poor strength")]):
         cx = 110 + i * 208
-        p += [_path(f"M{cx - 34} 210 Q{cx - 46} 140 {cx - 24} 100 Q{cx} 84 {cx + 24} 100 Q{cx + 46} 140 {cx + 34} 210 Q{cx} 230 {cx - 34} 210 Z", "#f8fafc", cw, "#f8fafc" if i == 0 else "#0b1329")]
+        p += [_path(f"M{cx - 34} 210 Q{cx - 46} 140 {cx - 24} 100 Q{cx} 84 {cx + 24} 100 Q{cx + 46} 140 {cx + 34} 210 Q{cx} 230 {cx - 34} 210 Z", "#f8fafc", cw, "#f8fafc" if i == 0 else "#0b1329").replace("<path ", '<path data-keep="" ')]
         cols = 5
         for k in range(dots):
             step = 1 if dots > 20 else 3.4
@@ -1914,9 +1921,9 @@ def _svg_r36_failure():
         if i == 1:
             p.append(_path(f"M{cx - 21} 128 L{cx - 21} 232 Q{cx} 262 {cx + 21} 232 L{cx + 21} 128 Z", "#0b1329", 1, "#0b1329"))
         if i == 2:
-            p.append(_path(f"M{cx - 44} 129 Q{cx - 26} 176 {cx} 178 Q{cx + 26} 176 {cx + 44} 129 Z", "#101a33", 1.5, "#101a33"))
+            p.append(_keep(_path(f"M{cx - 44} 129 Q{cx - 26} 176 {cx} 178 Q{cx + 26} 176 {cx + 44} 129 Z", "#101a33", 1.5, "#101a33")))
         if i == 3:
-            p.append(_path(f"M{cx + 8} 129 L{cx + 10} 214 Q{cx + 30} 200 {cx + 44} 129 Z", "#101a33", 1.5, "#101a33"))
+            p.append(_keep(_path(f"M{cx + 8} 129 L{cx + 10} 214 Q{cx + 30} 200 {cx + 44} 129 Z", "#101a33", 1.5, "#101a33")))
         ix = cx - 26 if i == 4 else cx
         p.append(_fixture(ix, 122, 104, 20))
         if i == 4:

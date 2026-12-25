@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral Medicine and Radiology Pro - Part A: Oral Medicine
+Oral Medicine and Radiology - Part A: Oral Medicine
 TOM Reference Chapter 10: Cysts of Orofacial Region (PDF pages 227-258)
 merged with DMR Reference Chapter 25: Cysts of the Jaws (PDF pages 511-551)
 

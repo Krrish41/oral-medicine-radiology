@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral Medicine and Radiology Pro - Part B: Radiology
+Oral Medicine and Radiology - Part B: Radiology
 DMR Reference Chapter 20: Normal Anatomical Landmarks on Head and Neck CT and MRI (PDF pages 397-421)
 
 1. CT Imaging: Scout View, Hounsfield Scale and Windowing

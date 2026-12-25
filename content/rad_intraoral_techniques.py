@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral Medicine and Radiology Pro - Part B: Radiology
+Oral Medicine and Radiology - Part B: Radiology
 DMR Reference Chapter 11: Intraoral Radiographic Techniques (PDF pages 161-223)
 
 Essay topics:

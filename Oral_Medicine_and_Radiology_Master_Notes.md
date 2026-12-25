@@ -1,4 +1,4 @@
-# Oral Medicine and Radiology Pro: Master Notes
+# Oral Medicine and Radiology: Master Notes
 
 All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds-vault/)
 
@@ -6,8 +6,8 @@ All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds
 
 **Books behind these notes**
 
-- **TOM** = Textbook of Oral Medicine, 3rd edition (Anil Govindrao Ghom, Savita Anil Ghom). Printed page = page shown minus 24 (minus 25 in chapters 1 to 5, minus 23 from chapter 37).
-- **DMR** = Textbook of Dental and Maxillofacial Radiology, 2nd edition (Freny R Karjodkar). Printed page = page shown minus 16.
+- **Textbook of Oral Medicine, 3rd edition** (TOM), Anil Govindrao Ghom, Savita Anil Ghom. Printed page = page shown minus 24 (minus 25 in chapters 1 to 5, minus 23 from chapter 37).
+- **Textbook of Dental and Maxillofacial Radiology, 2nd edition** (DMR), Freny R Karjodkar. Printed page = page shown minus 16.
 
 ## Contents
 

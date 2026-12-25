@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral Medicine and Radiology Pro - Part B: Radiology
+Oral Medicine and Radiology - Part B: Radiology
 DMR Reference Chapter 16: Specialized Imaging Techniques (PDF pages 340-351)
 
 1. Scanography and Laser Optical Storage

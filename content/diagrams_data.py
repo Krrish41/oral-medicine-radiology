@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Original inline SVG schematics, intuitive analogies, and active-recall flashcards
-for Oral Medicine and Radiology Pro. Zero textbook images, radiographs or Unicode emojis.
+for Oral Medicine and Radiology. Zero textbook images, radiographs or Unicode emojis.
 Coverage: Part B Radiology, DMR Reference Chapters 1 to 13.
 """
 
@@ -1034,8 +1034,8 @@ def _svg_r13_errors():
 def _svg_r13_landmarks():
     return (_SVG_OPEN.format(w=900, h=440) + _title(900, "NORMAL PANORAMIC LANDMARKS AND AIR SPACES (DMR p264-271)") + f'''
             <rect x="24" y="50" width="852" height="370" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
-            <path d="M120 120 Q450 60 780 120 L780 200 L120 200 Z" fill="#13223e" stroke="#94a3b8"/>
-            <path d="M120 210 L780 210 L760 330 Q450 400 140 330 Z" fill="#13223e" stroke="#94a3b8"/>
+            <path data-keep="" d="M120 120 Q450 60 780 120 L780 200 L120 200 Z" fill="#13223e" stroke="#94a3b8"/>
+            <path data-keep="" d="M120 210 L780 210 L760 330 Q450 400 140 330 Z" fill="#13223e" stroke="#94a3b8"/>
             <line x1="200" y1="168" x2="700" y2="168" stroke="#e2e8f0" stroke-width="5"/><text x="450" y="160" fill="#e2e8f0" font-size="10" text-anchor="middle">hard palate (radiopaque band)</text>
             <line x1="220" y1="186" x2="680" y2="186" stroke="#0b1329" stroke-width="6"/><text x="450" y="198" fill="#93c5fd" font-size="9.5" text-anchor="middle">palatoglossal air space (horizontal, above apices)</text>
             <ellipse cx="300" cy="140" rx="50" ry="18" fill="#0b1329" stroke="#60a5fa"/><text x="300" y="144" fill="#93c5fd" font-size="9" text-anchor="middle">maxillary sinus</text>
@@ -1085,7 +1085,7 @@ def _svg_r07_density_contrast():
             <rect x="468" y="50" width="408" height="360" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
             <text x="672" y="72" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">STEPWEDGE (PENETROMETER)</text>
             <text x="672" y="100" fill="#fbbf24" font-size="10.5" font-weight="700" text-anchor="middle">40 kVp = SHORT SCALE (high contrast)</text>
-            <g stroke="#94a3b8"><rect x="490" y="110" width="52" height="50" fill="#f8fafc"/><rect x="542" y="110" width="52" height="50" fill="#f8fafc"/><rect x="594" y="110" width="52" height="50" fill="#f8fafc"/><rect x="646" y="110" width="52" height="50" fill="#0b1329"/><rect x="698" y="110" width="52" height="50" fill="#0b1329"/><rect x="750" y="110" width="52" height="50" fill="#0b1329"/></g>
+            <g stroke="#94a3b8"><rect x="490" y="110" width="52" height="50" fill="#f8fafc"/><rect x="542" y="110" width="52" height="50" fill="#f8fafc"/><rect x="594" y="110" width="52" height="50" fill="#f8fafc"/><rect x="646" y="110" width="52" height="50" fill="#0b1329" data-keep=""/><rect x="698" y="110" width="52" height="50" fill="#0b1329" data-keep=""/><rect x="750" y="110" width="52" height="50" fill="#0b1329" data-keep=""/></g>
             <text x="672" y="178" fill="#cbd5e1" font-size="10" text-anchor="middle">black and white only</text>
             <text x="672" y="226" fill="#fbbf24" font-size="10.5" font-weight="700" text-anchor="middle">100 kVp = LONG SCALE (low contrast)</text>
             <g stroke="#94a3b8"><rect x="490" y="236" width="52" height="50" fill="#f1f5f9"/><rect x="542" y="236" width="52" height="50" fill="#cbd5e1"/><rect x="594" y="236" width="52" height="50" fill="#94a3b8"/><rect x="646" y="236" width="52" height="50" fill="#64748b"/><rect x="698" y="236" width="52" height="50" fill="#334155"/><rect x="750" y="236" width="52" height="50" fill="#1e293b"/></g>
@@ -1267,7 +1267,7 @@ def _svg_r09_packet():
             <text x="135" y="144" fill="#0b1329" font-size="9.5" text-anchor="middle">outer wrapper, tube side</text><text x="135" y="158" fill="#0b1329" font-size="9" text-anchor="middle">raised dot to incisal edge</text>
             <rect x="240" y="90" width="150" height="100" fill="#64748b" stroke="#94a3b8"/><path d="M250 100 L380 180 M250 180 L380 100" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
             <text stroke="#64748b" stroke-width="4" paint-order="stroke" x="315" y="144" fill="#f1f5f9" font-size="9.5" text-anchor="middle">lead foil (diamond pattern)</text>
-            <rect x="60" y="214" width="150" height="100" fill="#0f172a" stroke="#94a3b8"/><text x="135" y="268" fill="#e2e8f0" font-size="9.5" text-anchor="middle">black paper wrap</text>
+            <rect x="60" y="214" width="150" height="100" fill="#0f172a" stroke="#94a3b8" data-keep=""/><text x="135" y="268" fill="#e2e8f0" font-size="9.5" text-anchor="middle">black paper wrap</text>
             <rect x="240" y="214" width="150" height="100" fill="#1d4ed8" stroke="#94a3b8" rx="8"/><circle cx="258" cy="230" r="4" fill="#e2e8f0"/><text x="315" y="268" fill="#e2e8f0" font-size="9.5" text-anchor="middle">film, embossed dot</text>
             <text x="234" y="346" fill="#cbd5e1" font-size="10" text-anchor="middle">Lead foil: stops rays to the tongue, back scatter, rigidity</text>
             <text x="234" y="364" fill="#f472b6" font-size="10" text-anchor="middle">Reversed packet = tyre track or herring bone</text>

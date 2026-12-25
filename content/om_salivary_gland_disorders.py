@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral Medicine and Radiology Pro - Part A: Oral Medicine
+Oral Medicine and Radiology - Part A: Oral Medicine
 TOM Reference Chapter 23: Salivary Gland Disorders (PDF pages 624-661)
 merged with DMR Reference Chapter 35: Salivary Gland Disorders (PDF pages 866-896)
 

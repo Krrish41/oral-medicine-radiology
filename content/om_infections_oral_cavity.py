@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral Medicine and Radiology Pro - Part A: Oral Medicine
+Oral Medicine and Radiology - Part A: Oral Medicine
 TOM Reference Chapter 16: Infections of Oral Cavity (PDF pages 433-478), merged with
 DMR Reference Chapter 24: Infections and Inflammatory Lesions of the Jaws (PDF pages 483-510)
 

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral Medicine and Radiology Pro - Part B: Radiology
+Oral Medicine and Radiology - Part B: Radiology
 DMR Reference Chapter 19: Normal Anatomy on Intraoral and Extraoral Radiographs and Basics in Interpreting Radiographs (PDF pages 370-396)
 
 1. Classification of Normal Landmarks and Radiographic Anatomy of the Tooth

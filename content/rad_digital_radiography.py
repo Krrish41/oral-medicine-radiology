@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral Medicine and Radiology Pro - Part B: Radiology
+Oral Medicine and Radiology - Part B: Radiology
 DMR Reference Chapter 17: Digital Radiography (PDF pages 352-362)
 
 1. Digital Radiography: Purpose, Dose, Methods and Equipment

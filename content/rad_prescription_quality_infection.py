@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral Medicine and Radiology Pro - Part B: Radiology
+Oral Medicine and Radiology - Part B: Radiology
 DMR Reference Chapter 18: Radiographic Prescription, Quality Control and Infection Control (PDF pages 363-369)
 
 1. Prescribing a Dental Radiograph: Importance, Examinations, Responsibilities and Goals

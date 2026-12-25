@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral Medicine and Radiology Pro - Part A: Oral Medicine
+Oral Medicine and Radiology - Part A: Oral Medicine
 TOM Reference Chapter 21: Gingival and Periodontal Diseases (PDF pages 561-589)
 with DMR Reference Chapter 22: Periodontal Diseases (PDF pages 435-448)
 

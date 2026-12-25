@@ -1,6 +1,6 @@
 {
-  "name": "Oral Medicine and Radiology Pro | BDS Clinical Vault",
-  "short_name": "OMR Pro",
+  "name": "Oral Medicine and Radiology | BDS Clinical Vault",
+  "short_name": "Oral Medicine",
   "description": "Case history, ulcers and white lesions, orofacial pain, salivary gland and systemic disease, radiation physics, projections, and radiographic interpretation.",
   "start_url": "./index.html",
   "scope": "./",

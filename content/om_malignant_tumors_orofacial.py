@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral Medicine and Radiology Pro - Part A: Oral Medicine
+Oral Medicine and Radiology - Part A: Oral Medicine
 TOM Reference Chapter 13: Malignant Tumors of Orofacial Region (PDF pages 334-379)
 merged with DMR Reference Chapter 27: Malignant Diseases of the Jaws (PDF pages 615-650)
 

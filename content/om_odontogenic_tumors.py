@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral Medicine and Radiology Pro - Part A: Oral Medicine
+Oral Medicine and Radiology - Part A: Oral Medicine
 TOM Reference Chapter 11: Odontogenic Tumors (PDF pages 259-287)
 merged with the odontogenic part of DMR Reference Chapter 26: Benign Tumors of the Jaws
 (PDF pages 552-555 general features and 559-592 odontogenic tumors)
