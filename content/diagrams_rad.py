@@ -1395,7 +1395,7 @@ def _svg_r20_hu():
         x = 102 + i * 59
         top, h = y0(b), max(4, (b - a) * 0.14)
         p.append(f'<rect x="{x}" y="{top:.0f}" width="38" height="{h:.0f}" fill="{c}"/>')
-        ty = top - 20 if n != "Compact" else top + h + 16
+        ty = top - (32 if n == "Fat" else 20) if n != "Compact" else top + h + 16  # the words of Fat stand clear of the zero line
         p += [_t(x + 19, f"{ty:.0f}", n, _W, 10.5, "middle", 700), _t(x + 19, f"{ty + 13:.0f}", v, "#cbd5e1", 8.5)]
     p += [_t(304, 408, "Kidneys 20 to 40, pancreas 30 to 50 HU", _G, 10.5)]
     p += [_panel(600, 50, 276, 196, "WINDOWING"), '<defs><linearGradient id="r20w" x1="0" x2="1"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient></defs>', _rect(620, 112, 70, 34, _G, "#000"), f'<rect x="690" y="112" width="96" height="34" fill="url(#r20w)" stroke="{_G}"/>', _rect(786, 112, 70, 34, _G, "#fff")]
@@ -1444,7 +1444,7 @@ def _svg_r20_relax():
 def _svg_r20_neck():
     p = [_panel(24, 50, 440, 370, "NODE LEVELS I TO VI")]
     p += [_path("M70 210 L80 176 Q150 196 250 170 L262 104 L300 100 L306 176 Q330 250 380 290 L420 330 L420 396 L120 396 L124 330 Q138 280 118 236 Q90 232 70 210 Z", _BONE, 1.8, "#1b2540")]
-    p += [_path("M302 140 L330 160 Q270 270 176 384 L146 384 Q220 260 302 140 Z", _RED, 1.5, "#4c1d2b"), _t(188, 362, "SCM", "#fca5a5", 10.5)]
+    p += [_path("M302 140 L330 160 Q270 270 176 384 L146 384 Q220 260 302 140 Z", _RED, 1.5, "#4c1d2b"), _t(184, 362, "SCM", "#fca5a5", 10.5)]
     p += [_circ(130, 216, 24, _Y, "#3a2f10"), _t(130, 221, "I", "#fde68a", 14, "middle", 700)]
     for y, x, s in ((192, 268, "II"), (254, 234, "III"), (316, 206, "IV")):
         p += [_circ(x, y, 21, "#60a5fa", "#14284f"), _t(x, y + 5, s, "#bfdbfe", 14, "middle", 700)]
@@ -1454,7 +1454,7 @@ def _svg_r20_neck():
     p += [_ell(676, 168, 150, 74, _BONE, "#1b2540"), _circ(676, 130, 16, _W, "#050a18"), _path("M656 118 Q644 140 656 156 M696 118 Q708 140 696 156", _GREEN, 9), _path("M640 190 Q676 168 712 190 L700 214 L652 214 Z", _W, 1.5, "#cbd5e1")]
     for sx in (-1, 1):
         p += [_circ(676 + sx * 46, 154, 8, _RED, "#7f1d1d"), _circ(676 + sx * 68, 158, 13 if sx < 0 else 10, "#60a5fa", "#1e3a8a"), _ell(676 + sx * 98, 146, 14, 25, _RED, "#4c1d2b")]
-    p += [_line(684, 118, 716, 84, _G), _t(720, 86, "Trachea", _W, 10.5, "start"), _line(704, 136, 760, 100, _G), _t(764, 102, "Thyroid", _W, 10.5, "start"), _line(630, 160, 592, 224, _G), _t(586, 238, "Common carotid", "#fca5a5", 10.5), _line(608, 166, 540, 206, _G), _t(520, 220, "Jugular", "#93c5fd", 10.5), _line(788, 150, 826, 150, _G), _t(830, 154, "SCM", _W, 10.5, "start"), _t(796, 256, "Jugular lateral to carotid", "#cbd5e1", 10.5)]
+    p += [_line(684, 118, 716, 84, _G), _t(720, 86, "Trachea", _W, 10.5, "start"), _line(704, 136, 760, 100, _G), _t(764, 102, "Thyroid", _W, 10.5, "start"), _line(630, 160, 592, 224, _G), _t(586, 252, "Common carotid", "#fca5a5", 10.5), _line(608, 166, 540, 206, _G), _t(520, 220, "Jugular", "#93c5fd", 10.5), _line(788, 150, 826, 150, _G), _t(830, 154, "SCM", _W, 10.5, "start"), _t(796, 256, "Jugular lateral to carotid", "#cbd5e1", 10.5)]
     p += [_panel(476, 280, 400, 140, "NUMBERS AND CLUES")] + [_t(496, 322 + i * 22, s, _W, 11.5, "start") for i, s in enumerate(["Node over 10 mm: often abnormal", "Jugulodigastric node: normal up to 15 mm", "Vessel: constant size; node: size changes", "Delphian nodes = pretracheal (level VI)"])]
     return _svg(900, 440, "CT ANATOMY OF THE NECK (DMR p401-404)", p)
 

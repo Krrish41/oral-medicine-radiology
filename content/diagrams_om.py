@@ -374,7 +374,7 @@ def _svg_m09_precancer():
         ("PRECANCEROUS LESION", ["Altered tissue: cancer more likely", "Leukoplakia", "Erythroplakia", "Smoking mucosal change", "Carcinoma in situ; Bowen", "Actinic keratosis, cheilitis, elastosis", ("69 times risk vs tobacco users", "#fbbf24")]),
         ("PRECANCEROUS CONDITION", ["Generalized state: higher risk", "Oral submucous fibrosis", "Syphilis", "Sideropenic dysplasia", "Oral lichen planus", "Dyskeratosis congenita", "Lupus erythematosus"]),
         ("LEUKOPLAKIA TYPES", [("Homogeneous: flat, corrugated,", "#93c5fd"), ("pumice-like, wrinkled", "#93c5fd"), ("Non-homogeneous: nodular, verrucous,", "#f9a8d4"), ("ulcerated, erythroleukoplakia", "#f9a8d4"), ("High risk: floor, lateral/ventral tongue,", "#fca5a5"), ("soft palate", "#fca5a5"), ("Low risk: dorsum tongue, hard palate", "#bbf7d0")]),
-        ("ETIOLOGY (FIG 9.1)", ["Tobacco (smoke, smokeless, snuff pH 8.2-9.3)", "Alcohol; sanguinaria", "Chronic irritation; galvanism", "Candida", "Syphilis; vitamin A, B deficiency", "Xerostomia; HSV, HPV", ("Idiopathic: higher risk", "#fbbf24")])])
+        ("ETIOLOGY (FIG 9.1)", ["Tobacco (smoke, smokeless,", "snuff pH 8.2-9.3)", "Alcohol; sanguinaria", "Chronic irritation; galvanism", "Candida", "Syphilis; vitamin A, B deficiency", "Xerostomia; HSV, HPV", ("Idiopathic: higher risk", "#fbbf24")])])
 
 
 def _svg_m09_staging():
@@ -416,10 +416,10 @@ def _svg_m09_leuk_mgmt():
 
 def _svg_m09_erythro():
     p = [_SVG_OPEN.format(w=900, h=450), _title(900, "ERYTHROPLAKIA FORMS AND CARCINOMA IN SITU EPITHELIUM (TOM p202-204)")]
-    forms = [("HOMOGENEOUS", "bright red velvety, sharp margin", "#ef4444"), ("GRANULAR / SPECKLED", "elevated, tiny white plaques", "#f97316"), ("ERYTHROLEUKOPLAKIA", "red with white patches; biopsy red", "#fbbf24")]
+    forms = [("HOMOGENEOUS", "bright red velvety, sharp margin", "#ef4444"), ("GRANULAR / SPECKLED", "elevated, tiny white plaques", "#f97316"), ("ERYTHROLEUKOPLAKIA", "red with white patches, biopsy red", "#fbbf24")]
     for i, (h, s, c) in enumerate(forms):
         x = 24 + i * 150
-        p.append(_panel(x, 50, 140, 200, h.split(" ")[0]))
+        p.append(_panel(x, 50, 140, 200, "") + _t(x + 70, 72, h, _ACCENT_TEXT, 10, weight="700"))
         p.append(f'<ellipse cx="{x + 70}" cy="130" rx="46" ry="30" fill="{c}" opacity="0.8"/>')
         if i == 1:
             for dx in (-20, 0, 18, -8, 22):
@@ -1505,7 +1505,7 @@ def _svg_m10_bone_cysts():
     p.append('<ellipse cx="666" cy="186" rx="96" ry="88" fill="#0b1329" stroke="#f8fafc" stroke-width="2"/>')
     for a, b, r in [(-44, 156, 30), (12, 134, 28), (52, 176, 30), (-46, 212, 28), (4, 196, 32), (40, 232, 26)]:
         p.append(f'<circle cx="{666 + a}" cy="{b}" r="{r}" fill="#450a0a" stroke="#fca5a5" stroke-width="1.8"/>')
-    p.append(_t(666, 200, "soap bubble", "#fecaca", 10))
+    p.append(_t(666, 200, "soap bubble", "#fecaca", 10).replace("<text", '<text stroke="#450a0a" stroke-width="4" paint-order="stroke"'))
     p.append(_wrap(666, 304, ["Ballooning of both cortical plates; septa", "Under 30 years, females; fast, painful, tender", ("No pulsation, no bruit; curettage or cryosurgery", "#fbbf24")], 60))
     p.append(_box(24, 396, 420, 34, "TOM: trauma and failed clot organization. DMR: no evidence for trauma", "#3b82f6", 10))
     p.append(_box(456, 396, 420, 34, "Bruit with profuse bleeding: central hemangioma", "#ef4444"))
@@ -2848,7 +2848,7 @@ def _svg_m12_neurofibroma():
 def _svg_m12_schwannoma():
     def sch(cx, cy):
         s = _bone(cx - 92, cy - 40, 184, 90) + _path(f"M{cx - 60} {cy + 12} H{cx + 90}", "#0b1329", 9) + _oval(cx + 20, cy + 12, 40, 24, "#0b1329", "#f8fafc", 2.5) + _oval(cx - 64, cy + 10, 8, 6, "#0b1329", "#fbbf24", 2)
-        return s + _tooth(cx - 64, cy - 40, 34) + _tooth(cx - 30, cy - 40, 34) + _t(cx - 60, cy + 34, "mental foramen", _YEL, 9)
+        return s + _tooth(cx - 64, cy - 40, 34) + _tooth(cx - 30, cy - 40, 34) + _t(cx - 55, cy + 34, "mental foramen", _YEL, 9)
 
     def neu(cx, cy):
         s = _path(f"M{cx - 86} {cy} H{cx - 26}", "#fde68a", 8) + _path(f"M{cx + 44} {cy} H{cx + 86}", "#a16207", 8, dash="6,4") + f'<rect x="{cx + 24}" y="{cy - 26}" width="16" height="52" rx="5" fill="#94a3b8"/>'
@@ -4379,7 +4379,7 @@ def _svg_m16_spread():
     p.append(_path("M432 150 H506 Q520 230 500 300 Q470 322 440 300 Q420 230 432 150 Z", "#94a3b8", 1.5, "#475569") + _tooth(469, 150, 78, s=1.7) + _oval(469, 240, 13, 11, _PUS, "#fde68a"))
     p.append(_path("M428 232 Q380 250 330 244", "#ef4444", 8) + _path("M560 120 Q572 210 558 282 M512 232 L560 226", "#ef4444", 8) + _t(352, 268, "mylohyoid", _RED, 10) + _t(598, 334, "buccinator", _RED, 10))
     p.append(_arr(456, 234, 372, 200, _GRN) + _arr(456, 248, 376, 304, _YEL) + _arr(482, 234, 538, 186, _GRN) + _arr(482, 248, 580, 282, _YEL))
-    p.append(_t(362, 188, "1 sublingual", _GRN, 10.5) + _t(366, 322, "2 submandibular", _YEL, 10.5) + _t(596, 176, "3 vestibule", _GRN, 10.5) + _t(598, 306, "4 buccal space", _YEL, 10.5, weight="700") + _t(469, 366, "lingual side on the left, cheek on the right", "#94a3b8", 9.5))
+    p.append(_t(362, 188, "1 sublingual", _GRN, 10.5) + _t(366, 322, "2 submandibular", _YEL, 10.5) + _t(596, 176, "3 vestibule", _GRN, 10.5) + _t(588, 306, "4 buccal space", _YEL, 10.5, weight="700") + _t(469, 366, "lingual side on the left, cheek on the right", "#94a3b8", 9.5))
     p.append(_panel(644, 50, 232, 330, "OTHER TEETH"))
     p.append(_wrap(760, 98, [("Upper incisors: base of nose", _WHT), ("Upper canine, above levator anguli oris: canine space", _YEL), ("Upper premolars: vestibule; long root, canine space", _WHT), ("Lower incisors, below mentalis: submental", _YEL), ("Lower canine, premolars, first molar: vestibule", _WHT), ("Vertical lower third molar: submandibular", _YEL), ("Horizontal third molar: pterygomandibular", _YEL)], 34, 10.5, 15, 9))
     _strip(p, 396, [("1 Inoculation: soft, doughy", "#10b981"), ("2 Cellulitis: toxins", "#f59e0b"), ("3 Abscess: PMN, necrosis", "#ef4444"), ("4 Resolution: round cells", "#38bdf8")])
@@ -5963,7 +5963,7 @@ def _svg_m21_abscess():
         return _perio21(cx, cy, br=34, gr=-24, gum="#fb7185", over=_path(f"M{cx + 21} {cy - 18} L{cx + 12} {cy + 30}", "#7f1d1d", 4) + _dots([(cx + 23, cy - 24)], 5, "#a16207")) + _t(cx + 62, cy - 34, "plugged", _YEL, 10)
 
     def a2(cx, cy):
-        return _perio21(cx, cy, br=44, gr=-24, gum="#e11d48", over=_path(f"M{cx + 20} {cy - 14} Q{cx + 66} {cy} {cx + 44} {cy + 40} Q{cx + 24} {cy + 52} {cx + 11} {cy + 42} Z", "#b45309", 1.5, _PUS)) + _t(cx + 36, cy + 20, "pus", "#451a03", 11)
+        return _perio21(cx, cy, br=44, gr=-24, gum="#e11d48", over=_path(f"M{cx + 20} {cy - 14} Q{cx + 66} {cy} {cx + 44} {cy + 40} Q{cx + 24} {cy + 52} {cx + 11} {cy + 42} Z", "#b45309", 1.5, _PUS)) + _t(cx + 36, cy + 20, "pus", "#451a03", 11).replace(f'x="{cx + 36}"', f'x="{cx + 28}"')
 
     def a3(cx, cy):
         return a2(cx, cy) + _path(f"M{cx + 46} {cy + 44} L{cx + 34} {cy - 32}", "#ffffff", 3, dash="6,4") + _arr(cx + 38, cy - 10, cx + 33, cy - 40, "#ffffff")
@@ -6236,7 +6236,7 @@ def _svg_m19_muscles():
     p.append(_t(408, 160, "Styloglossus", "#a7f3d0", 11) + _t(408, 175, "up and back", "#a7f3d0", 9.5) + _t(262, 90, "Palatoglossus", "#f9a8d4", 11))
     p.append(_wrap(244, 412, [("Intrinsic: superior longitudinal (concave), inferior longitudinal (convex), transverse (narrow, long), vertical (broad, flat)", "#e2e8f0")], 74, 10.5, 16))
     p.append(_panel(474, 50, 402, 400, "NERVES AND NODES"))
-    p.append(_tng(675, 210, 1.9))
+    p.append(_tng(675, 210, 1.9, mid=False) + _path("M675 161 V212 M675 251 V297", "#9f1239", 1.2))
     p.append(_path("M590 176 L675 130 L760 176", "#fde047", 2.5, dash="6,4"))
     p.append(_t(675, 122, "IX: sensation and taste", "#0b1329", 10, weight="700") + _t(675, 226, "Lingual (V3): sensation", "#0b1329", 10, weight="700") + _t(675, 244, "Chorda tympani (VII): taste", "#0b1329", 10, weight="700"))
     p.append(_arr(676, 326, 676, 346) + _t(676, 362, "Tip: submental, both sides", _YEL, 10.5) + _arr(764, 236, 790, 236) + _t(832, 232, "Submandibular", _YEL, 10) + _t(832, 246, "same side", _YEL, 10))
@@ -6702,7 +6702,7 @@ def _svg_m20_cleft_dev():
 
     def pal(cx, cy):
         o = _path(f"M{cx} {cy - 34} L{cx - 22} {cy - 58} M{cx} {cy - 34} L{cx + 22} {cy - 58}", "#fbbf24", 3, "none", "5,3") + _path(f"M{cx} {cy - 30} V{cy + 58}", "#38bdf8", 3, "none", "5,3")
-        return _pal20(cx, cy, over=o) + _t(cx - 26, cy - 20, "shelf", _INK, 9) + _t(cx + 26, cy - 20, "shelf", _INK, 9)
+        return _pal20(cx, cy, over=o) + _t(cx - 24, cy - 20, "shelf", _INK, 8.6) + _t(cx + 24, cy - 20, "shelf", _INK, 8.6)
 
     def why(cx, cy):
         it = [("Heredity, polygenic", "#f472b6"), ("Riboflavin deficiency", "#fbbf24"), ("Large tongue in the way", "#fb923c"), ("Ischemia, infection", "#ef4444"), ("Steroid, alcohol, toxins", "#a78bfa")]
@@ -7027,7 +7027,7 @@ def _svg_m22_anatomy():
     p.append(_path(_pt22(q("M 14 -30 Q 38 -34 46 2 Q 40 16 28 10 Q 28 -14 14 -24 Z"), 300, 220), "#be185d", 1, "#f9a8d4"))
     p.append(_path(_pt22(q("M 20 62 L 4 24 Q -10 8 -8 -8 Q -2 -22 10 -22 Q 26 -20 27 -4 Q 26 10 30 22 L 44 62 Z"), 300, 220), "#e2e8f0", 2, "#94a3b8") + _path(_pt22(q(_DISC22), 300, 220), "#0c4a6e", 1.5, "#38bdf8"))
     p.append(_path("M242 240 L120 262 M246 252 L128 286 M286 264 L140 318", "#f87171", 6))
-    lab = [("glenoid fossa roof: thin", 322, 122, 322, 92), ("articular eminence", 186, 236, 120, 214), ("condyle", 330, 230, 330, 260), ("bilaminar zone", 392, 200, 520, 262), ("post-glenoid process", 416, 238, 510, 300), ("meatus", 476, 188, 540, 192)]
+    lab = [("glenoid fossa roof: thin", 322, 122, 322, 92), ("articular eminence", 186, 236, 160, 214), ("condyle", 330, 230, 330, 260), ("bilaminar zone", 392, 200, 541, 264), ("post-glenoid process", 416, 238, 510, 300), ("meatus", 476, 188, 540, 192)]
     for s, x1, y1, x2, y2 in lab:
         p.append(("" if s == "condyle" else _line(x1, y1, 514 if s == "meatus" else x2, 188 if s == "meatus" else y2 + (6 if y2 < y1 else -12), "#fde047")) + _t(x2, y2, s, "#0b1329" if s == "condyle" else _WHT, 10.5, weight="700"))
     p.append(_t(96, 336, "lateral pterygoid", _RED, 10.5) + _line(238, 236, 226, 346, "#38bdf8") + _t(226, 362, "disc: thin intermediate zone", "#38bdf8", 10.5))
@@ -7076,8 +7076,8 @@ def _svg_m22_criteria():
     return _m12("PATH OF THE LOWER INCISORS ON OPENING (DMR p730-731)",
                 [("NORMAL", lambda x, y: ax(x, y) + _arr(x, y - 52, x, y + 54, _GRN, 3), ["Straight, full opening"]),
                  ("WITH REDUCTION", lambda x, y: ax(x, y) + _path(f"M{x} {y - 52} Q{x - 46} {y - 14} {x - 4} {y + 14}", _YEL, 3) + _arr(x - 4, y + 14, x, y + 54, _YEL, 3) + _t(x - 44, y - 30, "click", _YEL, 10.5), [("Noise at variable positions", _YEL), "No restriction"]),
-                 ("WITHOUT REDUCTION", lambda x, y: ax(x, y) + _arr(x, y - 52, x - 38, y + 4, _RED, 3) + _line(x - 62, y + 10, x + 30, y + 10, "#ef4444") + _t(x - 10, y + 26, "stops: closed lock", _RED, 10.5), [("Straight line to the affected side", _RED), "Opening markedly limited"]),
-                 ("MUSCLE", lambda x, y: ax(x, y) + _arr(x, y - 52, x, y - 10, "#a78bfa", 3) + _t(x, y + 16, "pain stops it", "#c4b5fd", 10.5), [("Splinting: pain on use, not at rest", "#c4b5fd"), "Contracture: firm, unyielding"])],
+                 ("WITHOUT REDUCTION", lambda x, y: ax(x, y) + _arr(x, y - 52, x - 38, y + 4, _RED, 3) + _line(x - 62, y + 10, x + 30, y + 10, "#ef4444") + _t(x + 52, y + 27, "stops: closed lock", _RED, 10.5), [("Straight line to the affected side", _RED), "Opening markedly limited"]),
+                 ("MUSCLE", lambda x, y: ax(x, y) + _arr(x, y - 52, x, y - 10, "#a78bfa", 3) + _t(x + 42, y + 2, "pain stops it", "#c4b5fd", 10.5), [("Splinting: pain on use, not at rest", "#c4b5fd"), "Contracture: firm, unyielding"])],
                 [("Osteoarthrosis: no inflammation", "#f59e0b"), ("Osteoarthritis: plus synovitis", "#ef4444"), ("Synovitis: pain at rest, T2 fluid", "#38bdf8")],
                 [("Deviation in form: noise at the same position on opening and closing", _WHT), ("Myofascial pain: trigger points; eased by local anesthetic or spray and stretch", _YEL)])
 
@@ -7145,7 +7145,7 @@ def _svg_m22_oa():
     p.append(_path(_pt22(q("M -88 -52 L 88 -52 L 88 14 Q 70 26 48 10 Q 42 -40 9 -40 Q -18 -40 -30 -14 L -52 -6 Q -68 -4 -88 -8 Z"), 300, 218), "#cbd5e1", 2, "#475569"))
     p.append(_path(_pt22(q("M 20 66 L 4 24 Q -10 16 -18 6 L -38 0 L -20 -14 L 24 -24 Q 32 -10 28 4 L 30 22 L 44 66 Z"), 300, 218), "#e2e8f0", 2, "#94a3b8") + _path(_pt22(q("M -16 -13 L 23 -22"), 300, 218), "#f8fafc", 10))
     p.append(_oval(318, 200, 13, 10, "#0b1329", "#f8fafc", 2.5) + _oval(346, 214, 8, 7, "#0b1329", "#f8fafc", 2) + _oval(226, 246, 7, 5, "#fde047", "#713f12", 1) + _oval(206, 262, 5, 4, "#fde047", "#713f12", 1))
-    for s, x1, y1, x2, y2, c in [("eburnation", 330, 172, 470, 116, "#f8fafc"), ("Ely's cyst", 330, 202, 500, 250, _YEL), ("beak (osteophyte)", 222, 214, 98, 210, _YEL), ("joint mice", 214, 256, 104, 300, "#fde047"), ("narrow space", 286, 152, 200, 84, _RED), ("flat eminence", 200, 202, 90, 160, _WHT)]:
+    for s, x1, y1, x2, y2, c in [("eburnation", 330, 172, 458, 116, "#f8fafc"), ("Ely's cyst", 330, 202, 528, 250, _YEL), ("beak (osteophyte)", 222, 214, 98, 210, _YEL), ("joint mice", 214, 256, 104, 300, "#fde047"), ("narrow space", 286, 152, 200, 84, _RED), ("flat eminence", 200, 202, 153, 160, _WHT)]:
         p.append(_line(x1, y1, 156 if s.startswith("beak") else x2, y1 if s.startswith("beak") else y2 + (13 if y2 < y1 else -4), "#fde047") + _t(x2, y2 + 8, s, c, 11, weight="700"))
     p.append(_panel(594, 50, 282, 340, "THE STORY"))
     p.append(_wrap(735, 88, [("Overload, or an old dry joint", _YEL), "Females 6 to 1; pain worse in the evening; crepitus", ("First erosion about 6 months after pain starts", _RED), "Severe for nine months, burns out in 1 to 3 years", ("Remove the cause, splint, NSAID, heat, exercise", _GRN), "Lavage; low dose doxycycline; glucosamine", ("DMR: more erosion if acute, more new bone if chronic", "#38bdf8")], 40, 11, 17, 10))
@@ -8278,7 +8278,7 @@ def _svg_m24_blowout():
     p.append(_panel(24, 50, 410, 310, "BLOW-OUT: HANGING DROP"))
     p.append(_path("M70 86 H400 Q420 220 350 330 H70 Z", "#94a3b8", 1.2, "#475569") + _oval(236, 144, 108, 52, "#7c5a45", "#cbd5e1", 1.5) + _oval(236, 132, 38, 36, "#f8fafc", "#64748b", 1.5) + _oval(236, 126, 13, 13, "#1e3a8a", "none", 0) + _path("M120 206 H200 M276 206 H372 Q384 250 330 296 H150 Q118 280 120 206", "#f8fafc", 3, _AIR24))
     p.append(_path("M202 188 Q210 212 222 246 Q238 276 254 246 Q266 212 274 188 Z", "#fbbf24", 1.5, "#fbbf24") + _path("M214 178 Q240 214 264 178", "#ef4444", 6) + _path("M200 206 L212 222 M276 206 L264 222", "#f8fafc", 3) + _arr(256, 82, 242, 104, "#ef4444", 4))
-    p.append(_t(268, 104, "blow", "#fca5a5", 11.5, "start", "700") + _t(318, 238, "tear drop:", _YEL, 11, weight="700") + _t(318, 253, "fat and muscle", _WHT, 10.5) + _t(134, 198, "inferior rectus", _RED, 10.5) + _t(160, 320, "maxillary sinus", "#7dd3fc", 11))
+    p.append(_t(276, 84, "blow", "#fca5a5", 11.5, "start", "700") + _t(318, 238, "tear drop:", _YEL, 11, weight="700") + _t(318, 253, "fat and muscle", _WHT, 10.5) + _t(134, 198, "inferior rectus", _RED, 10.5) + _t(160, 320, "maxillary sinus", "#7dd3fc", 11))
     p.append(_panel(446, 50, 430, 310, "TELL THEM APART"))
     p.append(_t(661, 94, "BLOW-OUT FRACTURE", _YEL, 12.5, weight="700") + _wrap(661, 116, ["Orbital floor breaks when orbital pressure rises", "Double vision on looking UP: inferior rectus is caught", "Enophthalmos after the edema goes and fat atrophies", "Opaque sinus with or without a fluid level"], 58, 11.5, 17, 4))
     p.append(_t(661, 224, "SINUS CONTUSION", "#38bdf8", 12.5, weight="700") + _wrap(661, 246, ["Lining is torn or bruised; bone is not broken, or greenstick", "Bloody discharge, extreme tenderness", "Hazy sinus, fluid level, or a mass like a retention cyst", ("Clears rapidly, unlike sinusitis", _GRN)], 62, 11.5, 17, 4))
@@ -10716,7 +10716,7 @@ def _svg_m30_hep():
         r = ""
         for i, (n, a, b, c) in enumerate((("A", "orofecal", "gamma globulin", "#34d399"), ("B", "blood, contact", "vaccine", "#fbbf24"), ("C", "blood", "no vaccine", "#ef4444"), ("D", "needs HBsAg", "B vaccine protects", "#c084fc"))):
             xx, yy = x - 140 + 142 * (i % 2), y - 72 + 76 * (i // 2)
-            r += f'<rect x="{xx}" y="{yy}" width="136" height="70" rx="8" fill="#0b1329" stroke="{c}" stroke-width="2"/>' + _t(xx + 22, yy + 43, n, c, 26, weight="700") + _t(xx + 42, yy + 30, a, _WHT, 11, "start") + _t(xx + 42, yy + 50, b, c, 11, "start")
+            r += f'<rect x="{xx}" y="{yy}" width="136" height="70" rx="8" fill="#0b1329" stroke="{c}" stroke-width="2"/>' + _t(xx + 22, yy + 43, n, c, 26, weight="700") + _t(xx + 42, yy + 30, a, _WHT, 11, "start") + _t(xx + 40, yy + 50, b, c, 10, "start")
         return r
     pal = lambda x, y: _pal20(x - 80, y - 6, over=_glow(x - 80, y - 10, 38, 34, "#facc15", 0.6)) + _oval(x + 80, y, 50, 46, "#4c0519", "#fda4af", 3) + _path(f"M{x + 44} {y - 14} Q{x + 80} {y - 50} {x + 116} {y - 14} Q{x + 80} {y + 6} {x + 44} {y - 14} Z", "#881337", 1.5, _TNG) + _glow(x + 80, y + 18, 34, 16, "#facc15", 0.8) + _t(x - 80, y + 74, "palate", _YEL, 12) + _t(x + 80, y + 66, "under the tongue", _YEL, 12)
     return _m12("VIRAL HEPATITIS (TOM p779-780)", [("FOUR VIRUSES", cards, []), ("LOOK FOR ICTERUS", pal, [])],
@@ -10771,7 +10771,7 @@ def _svg_m30_ulcer():
 def _svg_m30_frey():
     def f(x, y):
         r = _prof(x, y, 1.25) + _glow(x - 6, y + 4, 26, 32, "#1e3a8a", 0.65) + "".join(_path(f"M{x - 18 + 14 * i} {y - 18 + 5 * (i % 2)} q-5 8 0 11 q5 -3 0 -11 Z", "#bae6fd", 1, "#7dd3fc") for i in range(3)) + _path(f"M{x + 24} {y + 40} Q{x + 34} {y - 10} {x + 22} {y - 50}", "#fbbf24", 3)
-        return r + _lb30(x, y, [(4, 6, "blue-black patch", "#93c5fd", -1), (26, -48, "auriculotemporal nerve", _YEL, 1)], 88)
+        return r + _lb30(x, y, [(4, 6, "blue-black patch", "#93c5fd", -1), (26, -48, "auriculotemporal nerve", _YEL, 1)], 82)
     def w(x, y):
         r = _path(f"M{x - 130} {y} H{x - 20}", "#fbbf24", 4) + _path(f"M{x - 20} {y} Q{x + 20} {y} {x + 52} {y + 36}", "#94a3b8", 3, "none", "5,5") + _path(f"M{x - 20} {y} Q{x + 20} {y} {x + 52} {y - 36}", "#ef4444", 4) + _path(f"M{x - 8} {y - 12} L{x + 2} {y + 12}", "#f8fafc", 3)
         r += _blob(x + 84, y + 40, 22, "#78350f", "#fbbf24", 1.5) + _path(f"M{x + 60} {y - 36} q14 -18 24 0 t22 0", "#7dd3fc", 7)
@@ -11615,7 +11615,7 @@ def _svg_m33_preg():
         return r + _t(x + 4, y + 72, "vena cava pressed: pressure falls", _RED, 11.5)
     def le(x, y):
         r = _oval(x, y, 62, 46, "#3b82f6", "#93c5fd", 2) + _oval(x - 34, y + 16, 36, 30, "#f9a8d4", "#be185d", 2) + _oval(x + 22, y - 2, 9, 9, "#60a5fa", "#e0f2fe", 3) + _path(f"M{x + 64} {y - 46} Q{x} {y - 86} {x - 64} {y - 38} M{x - 60} {y - 54} l-4 17 l17 -1", "#34d399", 3)
-        return r + _line(x + 32, y - 2, x + 68, y + 12, _WHT) + _t(x + 70, y + 26, "vein open", _WHT, 11)
+        return r + _line(x + 32, y - 2, x + 68, y + 12, _WHT) + _t(x + 70 + 16, y + 26 + 2, "vein open", _WHT, 11)
     tr = lambda x, y: "".join(f'<rect x="{x - 120}" y="{y - 62 + 42 * i}" width="240" height="34" rx="6" fill="{c}" opacity="0.35"/>' + _t(x - 110, y - 40 + 42 * i, a, c, 12.5, "start", "700") + _t(x + 112, y - 40 + 42 * i, b, _WHT, 11, "end") for i, (a, b, c) in enumerate((("First", "avoid surgery and X-rays", "#ef4444"), ("Second", "safest", "#34d399"), ("Third", "postpone", "#fbbf24"))))
     return _m12("PREGNANCY (TOM p874-875; DMR p697)", [("SUPINE", su, []), ("LEFT SIDE", le, [("Turn her on the left side", _GRN)]), ("TRIMESTERS", tr, [])],
         [("Gingivitis from the second month", _RED), ("Estrogen, progesterone", _WHT), ("Lead apron if X-ray is needed", _WHT)],
@@ -11897,7 +11897,7 @@ def _svg_m34_aplas():
 
 
 def _svg_m34_fanc():
-    p = lambda x, y: _person(x, y + 4, 1.05) + _dots([(x - 6, y - 2), (x + 8, y + 10), (x - 4, y + 34)], 5, "#7c4a21") + _lb30(x, y, [(4, -40, "small head", _YEL, 1), (8, 10, "brown patches", "#fdba74", 1), (-8, 44, "short stature", _WHT, -1)], 58)
+    p = lambda x, y: _person(x, y + 4, 1.05) + _dots([(x - 6, y - 2), (x + 8, y + 10), (x - 4, y + 34)], 5, "#7c4a21") + _lb30(x, y, [(4, -40, "small head", _YEL, 1), (8, 10, "brown patches", "#fdba74", 1), (-8, 44, "short stature", _WHT, -1)], 52)
     h = lambda x, y: _oval(x + 6, y + 16, 34, 32, _SKN, "#7c2d12", 1.5) + "".join(f'<rect x="{x - 24 + 16 * i}" y="{y - 46 + c}" width="13" height="58" rx="6.5" fill="{_SKN}" stroke="#7c2d12"/>' for i, c in enumerate((6, 0, 2, 12))) + f'<rect x="{x - 42}" y="{y + 10}" width="16" height="8" rx="4" fill="{_SKN}" stroke="#7c2d12"/>' + _lb30(x, y, [(-40, 14, "tiny thumb", _YEL, -1)], 62)
     b = lambda x, y: _gum(x, y - 6, "#ef4444", n=4, tw=34) + _dots([(x - 34, y + 22), (x + 2, y + 28), (x + 32, y + 22)], 5, "#dc2626")
     return _m12("FANCONI'S ANEMIA (TOM p892)", [("CHILD", p, []), ("HAND", h, []), ("GINGIVA", b, [("Bleeds without cause", _RED)])],
@@ -13102,7 +13102,7 @@ def _svg_m04_saliv():
     def sw(x, y):
         r = _path(f"M{x - 86} {y - 30} Q{x} {y - 90} {x + 86} {y - 30} L{x + 74} {y + 46} Q{x} {y + 74} {x - 74} {y + 46} Z", "#be185d", 1.5, "#9f1239") + _line(x, y - 56, x, y + 40, "#fbcfe8")
         r += f'<rect x="{x - 48}" y="{y - 12}" width="26" height="26" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><rect x="{x + 22}" y="{y - 12}" width="26" height="26" rx="4" fill="#fde68a" stroke="#38bdf8" stroke-width="3"/>' + _drop03(x + 35, y + 28) + _drop03(x + 50, y + 22, 0.8)
-        return r + _t(x - 40, y + 38, "dry: stone", _YEL, 12.5, weight="700") + _t(x + 40, y + 54, "wet: open", "#bae6fd", 12.5)
+        return r + _t(x - 40, y + 38, "dry: stone", _YEL, 12.5, weight="700") + _t(x + 40, y + 54 + 15, "wet: open", "#bae6fd", 12.5)
     def pa(x, y):
         return _prof(x - 6, y - 4, 1.1) + _path(f"M{x + 2} {y + 2} Q{x - 18} {y + 16} {x - 2} {y + 38} Q{x + 18} {y + 52} {x + 30} {y + 30} Q{x + 34} {y + 12} {x + 22} {y + 12} Q{x + 12} {y + 20} {x + 2} {y + 2} Z", "#92400e", 1.5, "#fbbf24") + _path(f"M{x - 8} {y + 14} H{x - 34}", "#fbbf24", 3)
     return _m12("EXAMINING THE SALIVARY GLANDS (TOM p67-68)", [("PAROTID", pa, [("Hollow below the lobule is lost", _YEL)]), ("BIMANUAL: SUBMANDIBULAR", bi, [("Separates gland from nodes", _WHT)]), ("SWEET ON EACH DUCT", sw, [("Lemon juice, wait 2 minutes", _WHT)])],
@@ -13325,7 +13325,7 @@ def _svg_m05_biopsy():
     sp = lambda x, y: _oval(x, y, 64, 34, "#fbcfe8", "#be185d", 2) + _oval(x - 16, y, 32, 24, "#9f1239", "#4c0519", 1.5) + _t(x - 16, y + 4, "lesion", _WHT, 11) + _t(x + 40, y + 4, "normal", "#7f1d4e", 11)
     th = lambda x, y: _tooth(x, y - 6, 44, s=2.2) + _path(f"M{x - 18} {y + 36} H{x + 18}", _RED, 3, dash="5,4") + _path(f"M{x + 48} {y + 24} L{x + 14} {y + 38} M{x + 48} {y + 50} L{x + 14} {y + 36}", "#94a3b8", 4)
     def wr(x, y):
-        return _node27(x + 44, y - 26, 17, "#ef4444") + _t(x + 44, y + 6, "fixed node", _RED, 11) + _molar21(x - 40, y - 14) + _path(f"M{x - 62} {y + 18} H{x - 18} V{y + 42} H{x - 62} Z", "#13223e", 1, "#111c33") + _path(f"M{x - 60} {y + 18} q8 8 14 -2 q8 8 14 0 q6 8 14 -2", _RED, 2.5) + _t(x - 40, y + 38, "root resorbed", _YEL, 11)
+        return _node27(x + 44, y - 26, 17, "#ef4444") + _t(x + 44, y + 6, "fixed node", _RED, 11) + _molar21(x - 40, y - 14) + _path(f"M{x - 62} {y + 18} H{x - 18} V{y + 42} H{x - 62} Z", "#13223e", 1, "#111c33") + _path(f"M{x - 60} {y + 18} q8 8 14 -2 q8 8 14 0 q6 8 14 -2", _RED, 2.5) + _t(x - 40, y + 56, "root resorbed", _YEL, 11)
     return _m12("BIOPSY: BEFORE AND AFTER THE KNIFE (TOM p88)", [("DO NOT DELAY", wr, [("Rapid growth, no local cause", _RED)]), ("INCLUDE NORMAL TISSUE", sp, [("Pieces not over 0.5 cm", _YEL)]), ("LABEL AND FIX", bot, [("10 percent formalin at once", _WHT)]), ("TOOTH", th, [("Clip the apex for fixative", _WHT)])],
         [("No iodine antiseptic", _RED), ("Do not crush", _YEL), ("Karnovsky's: 4 and 5 percent", _WHT), ("Past cancer: do not wait", _WHT)],
         [("Uses: diagnosis, grading, metastasis, recurrence, management", _GRN)], cap=36, art=155)
@@ -13783,7 +13783,7 @@ def _svg_m06_di():
 
 
 def _svg_m06_oi():
-    sk = lambda x, y: _face(x, y - 4, 1.1) + "".join(_oval(x + a, y + b, 6, 4, "#f8fafc", "#334155", 1.2) for a, b in ((-20, -58), (-8, -63), (5, -62), (18, -57))) + _oval(x - 15, y - 14, 9, 6, "#60a5fa", "#dbeafe", 1.5) + _oval(x + 15, y - 14, 9, 6, "#60a5fa", "#dbeafe", 1.5) + _lb30(x, y, [(22, -58, "wormian bones", _WHT, 1), (22, -14, "blue sclera", "#93c5fd", 1), (6, 48, "pointed chin", _WHT, 1)], 56)
+    sk = lambda x, y: _face(x, y - 4, 1.1) + "".join(_oval(x + a, y + b, 6, 4, "#f8fafc", "#334155", 1.2) for a, b in ((-20, -58), (-8, -63), (5, -62), (18, -57))) + _oval(x - 15, y - 14, 9, 6, "#60a5fa", "#dbeafe", 1.5) + _oval(x + 15, y - 14, 9, 6, "#60a5fa", "#dbeafe", 1.5) + _lb30(x, y, [(22, -58, "wormian bones", _WHT, 1), (6, 48, "pointed chin", _WHT, 1)], 50) + _lb30(x, y, [(22, -14, "blue sclera", "#93c5fd", 1)], 58)
     bone = lambda x, y: _path(f"M{x - 80} {y - 10} L{x - 4} {y - 16} L{x + 4} {y + 8} L{x - 78} {y + 16} Z", "#94a3b8", 2, "#e2e8f0") + _path(f"M{x + 10} {y - 24} L{x + 82} {y + 2} L{x + 74} {y + 26} L{x + 6} {y + 2} Z", "#94a3b8", 2, "#e2e8f0") + _path(f"M{x - 2} {y - 34} L{x + 8} {y - 12} L{x} {y - 4} L{x + 10} {y + 18}", "#ef4444", 3)
     tooth = lambda x, y: _crn06(x - 46, y, 15, 21, 56, root=44) + _t(x - 46, y + 48, "normal", _WHT, 11) + _oval(x + 46, y + 8, 14, 15, "#e8b4a6", "#7c2d12", 1.5) + _path(f"M{x + 39} {y - 4} L{x + 43} {y - 20} H{x + 49} L{x + 53} {y - 4} Z", "#7c2d12", 1.2, _RDN) + _t(x + 46, y + 48, "waxy, dirty pink", _RED, 11)
     return _m12("OSTEOGENESIS IMPERFECTA (DMR p468-469)", [("HEAD", sk, []), ("BRITTLE BONE", bone, [("Type I collagen fault", _YEL)]), ("DECIDUOUS TOOTH", tooth, [("Half size, globular crown, short root", _WHT)])],
@@ -16091,7 +16091,7 @@ def _svg_m50_other_terms():
         r = _path(f"M{x} {y - 40} L{x + 10} {y - 14} L{x + 38} {y - 22} L{x + 20} {y} L{x + 38} {y + 22} L{x + 10} {y + 14} L{x} {y + 40} L{x - 10} {y + 14} L{x - 38} {y + 22} L{x - 20} {y} L{x - 38} {y - 22} L{x - 10} {y - 14} Z", "#0f766e", 1.5, "#5eead4") + _oval(x, y, 9, 7, "#134e4a", "none", 0)
         return r + _t(x, y - 54, "Letterer-Siwe", _WHT, 11.5) + _t(x, y + 56, "Hand-Schuller-Christian", _WHT, 11.5) + _t(x, y + 72, "Eosinophilic granuloma", _WHT, 11.5)
     def sc(x, y):
-        return _oval(x, y, 58, 50, "none", "#94a3b8", 3) + _oval(x, y, 48, 40, "#fbbf24", "#a16207", 2) + _oval(x, y, 22, 18, "#1e293b", "#cbd5e1", 2) + _t(x, y + 4, "axon", _WHT, 10) + _t(x, y - 26, "Schwann cell", "#1c1917", 10.5, weight="700") + _t(x, y + 66, "outer ring: basal lamina", "#cbd5e1", 11)
+        return _oval(x, y, 58, 50, "none", "#94a3b8", 3) + _oval(x, y, 48, 40, "#fbbf24", "#a16207", 2) + _oval(x, y, 22, 18, "#1e293b", "#cbd5e1", 2) + _t(x, y + 4, "axon", _WHT, 10) + _t(x, y - 58, "Schwann cell", _YEL, 11, weight="700") + _t(x, y + 66, "outer ring: basal lamina", "#cbd5e1", 11)
     return _m12("FIVE MORE NAMES (TOM p1038)", [("GRANULAR CELL TUMOR", gr, [("Nerve, not muscle", _YEL)]), ("EAGLE SYNDROME", ea, [("Stylohyoid ligament ossified", _YEL)]), ("LANGERHANS CELL", la, [("One cell, three diseases", _YEL)]), ("SCHWANNOMA", sc, [("Only Schwann cells grow", _YEL)])],
         [("Granules are lysosomes", _WHT), ("Neck pain, 1937", _WHT), ("Once histiocytosis X", _WHT), ("Once neurilemmoma", _WHT)], [("Traumatic bone cyst: empty, no epithelium, often no trauma. Now idiopathic bone cavity", _GRN)], cap=30, art=184)
 

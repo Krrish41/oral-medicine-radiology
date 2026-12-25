@@ -43,11 +43,12 @@ def _svg_r01_timeline():
     for i, (yr, who, what, col) in enumerate(events):
         x = x0 + (yr - 1895) * (x1 - x0) / 55 + (8 if i == 2 else 0)
         up = i % 2 == 0
-        ty = y - 60 - (i % 4) * 22 if up else y + 60 + (i % 4) * 22
+        ty = y - 60 - ((i + 2 if i < 5 else i) % 4) * 22 if up else y + 60 + (i % 4) * 22
         parts.append(f'<line x1="{x:.0f}" y1="{y}" x2="{x:.0f}" y2="{ty + (8 if up else -18):.0f}" stroke="{col}" stroke-dasharray="3,3"/>')
         parts.append(f'<circle cx="{x:.0f}" cy="{y}" r="6" fill="{col}"/>')
-        parts.append(f'<text x="{x:.0f}" y="{ty - 6:.0f}" fill="#e2e8f0" font-size="11" font-weight="700" text-anchor="middle">{yr} {who}</text>')
-        parts.append(f'<text x="{x:.0f}" y="{ty + 8:.0f}" fill="#cbd5e1" font-size="9.5" text-anchor="middle">{what}</text>')
+        side = "start" if i == 2 else "middle"  # Kells stands right beside Roentgen
+        parts.append(f'<text x="{x:.0f}" y="{ty - 6:.0f}" fill="#e2e8f0" font-size="11" font-weight="700" text-anchor="{side}">{yr} {who}</text>')
+        parts.append(f'<text x="{x:.0f}" y="{ty + 8:.0f}" fill="#cbd5e1" font-size="9.5" text-anchor="{side}">{what}</text>')
     parts.append('<text x="460" y="452" fill="#94a3b8" font-size="10.5" text-anchor="middle">Colour key: amber = discovery and panoramic; green = first dental radiographs; red = hazard; blue = techniques and teaching; violet = tube</text>')
     parts.append('</svg>')
     return "".join(parts)
@@ -61,9 +62,9 @@ def _svg_r01_tubes():
             <circle cx="330" cy="120" r="26" fill="#13223e" stroke="#f59e0b" stroke-width="1.6"/>
             <text x="330" y="124" fill="#fbbf24" font-size="9" text-anchor="middle">regulator</text>
             <path d="M74 170 Q90 190 74 210" fill="none" stroke="#94a3b8" stroke-width="4"/>
-            <text x="74" y="236" fill="#94a3b8" font-size="10" text-anchor="middle">cold cathode</text>
+            <text x="74" y="259" fill="#94a3b8" font-size="10" text-anchor="middle">cold cathode</text>
             <rect x="300" y="174" width="44" height="32" fill="#475569" transform="rotate(-45 322 190)"/>
-            <text x="320" y="240" fill="#94a3b8" font-size="10" text-anchor="middle">anode / target</text>
+            <text x="320" y="263" fill="#94a3b8" font-size="10" text-anchor="middle">anode / target</text>
             <g fill="#a78bfa"><circle cx="150" cy="180" r="3"/><circle cx="180" cy="205" r="3"/><circle cx="215" cy="172" r="3"/><circle cx="240" cy="210" r="3"/><circle cx="130" cy="210" r="3"/></g>
             <text x="190" y="150" fill="#c4b5fd" font-size="10" text-anchor="middle">residual gas = electron source</text>
             <text x="226" y="290" fill="#cbd5e1" font-size="10.5" text-anchor="middle">Vacuum rises with use: tube turns 'cranky'</text>
@@ -75,13 +76,13 @@ def _svg_r01_tubes():
             <ellipse cx="654" cy="190" rx="160" ry="66" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>
             <path d="M520 172 L540 172 L540 208 L520 208" fill="none" stroke="#94a3b8" stroke-width="3"/>
             <path d="M524 182 q4 -6 8 0 q4 6 8 0" fill="none" stroke="#f59e0b" stroke-width="2"/>
-            <text x="530" y="236" fill="#fbbf24" font-size="10" text-anchor="middle">tungsten filament</text>
-            <text x="530" y="250" fill="#94a3b8" font-size="9.5" text-anchor="middle">in focusing cup</text>
+            <text x="526" y="258" fill="#fbbf24" font-size="10" text-anchor="middle">tungsten filament</text>
+            <text x="526" y="271" fill="#94a3b8" font-size="9.5" text-anchor="middle">in focusing cup</text>
             <line x1="545" y1="190" x2="740" y2="190" stroke="#60a5fa" stroke-width="2" stroke-dasharray="6,4"/>
             <text x="640" y="182" fill="#93c5fd" font-size="10" text-anchor="middle">electrons in high vacuum</text>
             <rect x="742" y="170" width="18" height="40" fill="#cbd5e1"/>
             <rect x="760" y="166" width="54" height="48" fill="#b45309"/>
-            <text x="787" y="236" fill="#fbbf24" font-size="9.5" text-anchor="middle">copper backing</text>
+            <text x="795" y="253" fill="#fbbf24" font-size="9.5" text-anchor="middle">copper backing</text>
             <text x="751" y="160" fill="#e2e8f0" font-size="9.5" text-anchor="middle">tungsten target</text>
             <line x1="751" y1="210" x2="700" y2="268" stroke="#f472b6" stroke-width="2"/>
             <text x="690" y="282" fill="#f9a8d4" font-size="10" text-anchor="middle">X-ray beam</text>
@@ -106,12 +107,12 @@ def _svg_r02_atom():
         parts.append(f'<text x="{cx + r - 4}" y="{cy - 6}" fill="{_ACCENT_TEXT}" font-size="11" font-weight="700">{name}</text>')
         parts.append(f'<text x="{cx}" y="{cy - r - 6}" fill="#94a3b8" font-size="9.5" text-anchor="middle">n={n}, 2n&#178;={cap}</text>')
     parts.append(f'<circle cx="{cx}" cy="{cy}" r="22" fill="#7c2d12" stroke="#f59e0b" stroke-width="1.5"/><text x="{cx}" y="{cy + 4}" fill="#fde68a" font-size="9.5" text-anchor="middle">p+ n</text>')
-    parts.append(f'<circle cx="{cx - 60}" cy="{cy}" r="6" fill="#ef4444"/><text x="{cx - 60}" y="{cy + 22}" fill="#f87171" font-size="9" text-anchor="middle">vacancy</text>')
+    parts.append(f'<circle cx="{cx - 60}" cy="{cy}" r="6" fill="#ef4444"/><text x="{cx - 49}" y="{cy + 25}" fill="#f87171" font-size="9">vacancy</text>')
     parts.append(f'<circle cx="{cx + 42}" cy="{cy + 42}" r="6" fill="#60a5fa"/><circle cx="{cx - 70}" cy="{cy - 70}" r="6" fill="#60a5fa"/><circle cx="{cx + 99}" cy="{cy + 14}" r="6" fill="#60a5fa"/>')
     parts.append(f'<path d="M60 120 L{cx - 66} {cy - 6}" stroke="#f472b6" stroke-width="2.5" marker-end="url(#ar)"/><text x="64" y="112" fill="#f9a8d4" font-size="10">incoming energy</text>')
     parts.append(f'<path d="M{cx - 64} {cy + 6} L70 380" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5,3"/><text x="70" y="396" fill="#93c5fd" font-size="10">ejected e- (negative ion)</text>')
     parts.append(f'<path d="M{cx - 99} {cy + 14} Q{cx - 90} {cy + 10} {cx - 66} {cy + 2}" stroke="#34d399" stroke-width="2" fill="none"/>')
-    parts.append(f'<path d="M{cx - 100} {cy + 40} l-40 40" stroke="#fbbf24" stroke-width="2.5"/><text x="{cx - 150}" y="{cy + 98}" fill="#fde68a" font-size="10" text-anchor="middle">characteristic photon</text>')
+    parts.append(f'<path d="M{cx - 100} {cy + 40} l-40 40" stroke="#fbbf24" stroke-width="2.5"/><text stroke="#101a33" stroke-width="4" paint-order="stroke" x="{cx - 150}" y="{cy + 98}" fill="#fde68a" font-size="10" text-anchor="middle">characteristic photon</text>')
     parts.append('<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#f472b6"/></marker></defs>')
     parts.append(f'''<rect x="462" y="50" width="394" height="170" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
             <text x="659" y="74" fill="{_ACCENT_TEXT}" font-size="12.5" font-weight="700" text-anchor="middle">TUNGSTEN BINDING ENERGIES</text>
@@ -227,7 +228,7 @@ def _svg_r03_spectra():
     parts.append('<line x1="640" y1="360" x2="860" y2="360" stroke="#94a3b8"/><line x1="640" y1="360" x2="640" y2="110" stroke="#94a3b8"/>')
     parts.append('<path d="M645 358 Q690 170 740 230 Q800 300 850 358" fill="#1d4ed8" fill-opacity="0.35" stroke="#60a5fa" stroke-width="2"/>')
     parts.append('<line x1="772" y1="358" x2="772" y2="140" stroke="#fbbf24" stroke-width="3"/><line x1="790" y1="358" x2="790" y2="170" stroke="#fbbf24" stroke-width="3"/>')
-    parts.append('<text x="700" y="250" fill="#93c5fd" font-size="10" text-anchor="middle">Bremsstrahlung</text><text x="800" y="130" fill="#fde68a" font-size="10" text-anchor="middle">characteristic</text>')
+    parts.append('<text x="718" y="286" fill="#93c5fd" font-size="10" text-anchor="middle">Bremsstrahlung</text><text x="800" y="130" fill="#fde68a" font-size="10" text-anchor="middle">characteristic</text>')
     parts.append('<text x="750" y="380" fill="#94a3b8" font-size="10" text-anchor="middle">photon energy (keV)</text><text x="742" y="404" fill="#cbd5e1" font-size="10" text-anchor="middle">vast preponderance of Bremsstrahlung</text>')
     parts.append('</svg>')
     return "".join(parts)
@@ -248,9 +249,9 @@ def _svg_r03_interactions():
         parts.append(f'<text x="{x + 141}" y="356" fill="#cbd5e1" font-size="10" text-anchor="middle">{l1}</text><text x="{x + 141}" y="374" fill="#cbd5e1" font-size="10" text-anchor="middle">{l2}</text>')
     wave = "q6 -8 12 0 q6 8 12 0 q6 -8 12 0 q6 8 12 0"
     parts.append(f'<path d="M40 150 {wave}" fill="none" stroke="#f472b6" stroke-width="2"/><path d="M190 180 l80 -70" stroke="#f472b6" stroke-width="2" marker-end="url(#a4)"/><text x="250" y="104" fill="#f9a8d4" font-size="9.5" text-anchor="middle">same energy</text>')
-    parts.append(f'<path d="M334 150 {wave}" fill="none" stroke="#f472b6" stroke-width="2"/><path d="M390 158 L462 206" stroke="#f472b6" stroke-width="2" marker-end="url(#a4)"/>')
-    parts.append('<circle cx="478" cy="210" r="5" fill="#ef4444"/><path d="M482 214 L560 300" stroke="#ef4444" stroke-width="1.8" marker-end="url(#a4)"/><text x="540" y="318" fill="#f87171" font-size="9.5" text-anchor="middle">photoelectron</text>')
-    parts.append('<path d="M470 196 l-50 -70" stroke="#fbbf24" stroke-width="2"/><text x="410" y="118" fill="#fde68a" font-size="9.5" text-anchor="middle">characteristic</text>')
+    parts.append(f'<path d="M334 150 {wave}" fill="none" stroke="#f472b6" stroke-width="2"/><path d="M390 158 L432 186" stroke="#f472b6" stroke-width="2" marker-end="url(#a4)"/>')
+    parts.append('<circle cx="441" cy="192" r="5" fill="#ef4444"/><path d="M439 199 L414 298" stroke="#ef4444" stroke-width="1.8" marker-end="url(#a4)"/><text x="412" y="318" fill="#f87171" font-size="9.5" text-anchor="middle">photoelectron</text>')
+    parts.append('<path d="M458 176 l-36 -50" stroke="#fbbf24" stroke-width="2"/><text x="410" y="118" fill="#fde68a" font-size="9.5" text-anchor="middle">characteristic</text>')
     parts.append(f'<path d="M628 150 {wave}" fill="none" stroke="#f472b6" stroke-width="2"/><path d="M684 158 L750 144" stroke="#f472b6" stroke-width="2"/>')
     parts.append('<circle cx="760" cy="142" r="5" fill="#60a5fa"/><path d="M764 146 L840 300" stroke="#60a5fa" stroke-width="1.8" marker-end="url(#a4)"/><text x="830" y="318" fill="#93c5fd" font-size="9.5" text-anchor="middle">recoil electron</text>')
     parts.append('<path d="M760 136 q10 -10 20 0 q10 10 20 0 q10 -10 20 0 q10 10 20 0" fill="none" stroke="#fb923c" stroke-width="2"/><text x="820" y="114" fill="#fdba74" font-size="9.5" text-anchor="middle">scattered photon</text>')
@@ -264,7 +265,7 @@ def _svg_r03_bands():
             <defs><marker id="a5" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#fbbf24"/></marker></defs>
             <rect x="24" y="50" width="520" height="350" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
             <rect x="80" y="80" width="300" height="50" fill="#1e3a8a" stroke="#60a5fa"/><text x="230" y="110" fill="#e2e8f0" font-size="11" text-anchor="middle">CONDUCTION BAND (O to E1) - empty</text>
-            <rect x="80" y="130" width="300" height="110" fill="#0b1329" stroke="#475569" stroke-dasharray="4,3"/><text x="230" y="190" fill="#94a3b8" font-size="11" text-anchor="middle">FORBIDDEN ZONE (E1 to E2)</text>
+            <rect x="80" y="130" width="300" height="110" fill="#0b1329" stroke="#475569" stroke-dasharray="4,3"/><text x="301" y="190" fill="#94a3b8" font-size="11" text-anchor="middle">FORBIDDEN ZONE (E1 to E2)</text>
             <line x1="150" y1="160" x2="200" y2="160" stroke="#f59e0b" stroke-width="3"/><circle cx="175" cy="160" r="4" fill="#60a5fa"/><text x="175" y="152" fill="#fbbf24" font-size="9.5" text-anchor="middle">electron trap</text>
             <rect x="80" y="240" width="300" height="60" fill="#14532d" stroke="#34d399"/><text x="230" y="276" fill="#e2e8f0" font-size="11" text-anchor="middle">FILLED BAND (E2 to E3)</text>
             <circle cx="300" cy="256" r="5" fill="none" stroke="#fff" stroke-width="1.5"/><text x="330" y="260" fill="#e2e8f0" font-size="9.5">hole</text>
@@ -305,13 +306,13 @@ def _svg_r04_tubehead():
             <path d="M190 156 L206 156 L206 184 L190 184" fill="none" stroke="#94a3b8" stroke-width="3"/><path d="M193 165 q3 -5 6 0 q3 5 6 0" fill="none" stroke="#f59e0b" stroke-width="2"/>
             <text x="198" y="206" fill="#fbbf24" font-size="9" text-anchor="middle">cathode</text>
             <line x1="210" y1="170" x2="400" y2="170" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5,4"/>
-            <rect x="404" y="154" width="12" height="32" fill="#cbd5e1"/><rect x="416" y="150" width="50" height="40" fill="#b45309"/><text x="440" y="144" fill="#fbbf24" font-size="9" text-anchor="middle">anode (W in Cu)</text>
+            <rect x="404" y="154" width="12" height="32" fill="#cbd5e1"/><rect x="416" y="150" width="50" height="40" fill="#b45309"/><text x="482" y="206" fill="#fbbf24" font-size="9" text-anchor="middle">anode (W in Cu)</text>
             <rect x="380" y="212" width="40" height="8" fill="#38bdf8"/><text x="358" y="236" fill="#7dd3fc" font-size="9" text-anchor="end">unleaded window</text>
             <path d="M410 186 L370 360 M410 186 L450 360" stroke="#f472b6" stroke-width="1.5" fill="none" opacity="0.8"/>
-            <rect x="360" y="340" width="100" height="10" fill="#94a3b8"/><text x="474" y="348" fill="#cbd5e1" font-size="9">tube head seal</text>
-            <rect x="370" y="352" width="80" height="6" fill="#e5e7eb"/><text x="474" y="362" fill="#cbd5e1" font-size="9">aluminium disk 0.5 mm</text>
-            <rect x="350" y="360" width="38" height="8" fill="#475569"/><rect x="432" y="360" width="38" height="8" fill="#475569"/><text x="474" y="376" fill="#cbd5e1" font-size="9">lead collimator</text>
-            <rect x="380" y="368" width="60" height="64" fill="none" stroke="#3b82f6" stroke-width="3"/><text x="474" y="410" fill="#93c5fd" font-size="9">lead lined PID</text>
+            <rect x="360" y="340" width="100" height="10" fill="#94a3b8"/><path d="M460 345 L484 370 M450 355 L484 384 M470 364 L484 398 M441 412 L484 414" fill="none" stroke="#94a3b8" stroke-width="0.9"/><text x="488" y="373" fill="#cbd5e1" font-size="9">tube head seal</text>
+            <rect x="370" y="352" width="80" height="6" fill="#e5e7eb"/><text x="488" y="387" fill="#cbd5e1" font-size="9">aluminium disk 0.5 mm</text>
+            <rect x="350" y="360" width="38" height="8" fill="#475569"/><rect x="432" y="360" width="38" height="8" fill="#475569"/><text x="488" y="401" fill="#cbd5e1" font-size="9">lead collimator</text>
+            <rect x="380" y="368" width="60" height="64" fill="none" stroke="#3b82f6" stroke-width="3"/><text x="488" y="417" fill="#93c5fd" font-size="9">lead lined PID</text>
             <rect x="620" y="60" width="256" height="360" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
             <text x="748" y="84" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">KEY NUMBERS</text>
             <text x="636" y="112" fill="#e2e8f0" font-size="10.5">Inherent filtration: 0.5-1 mm Al</text>
@@ -337,11 +338,11 @@ def _svg_r04_line_focus():
             <ellipse cx="244" cy="190" rx="190" ry="70" fill="#13223e" stroke="#e2e8f0" stroke-width="1.6"/>
             <path d="M80 165 L104 165 L104 215 L80 215" fill="none" stroke="#94a3b8" stroke-width="4"/>
             <path d="M84 182 q4 -6 8 0 q4 6 8 0 q4 -6 8 0" fill="none" stroke="#f59e0b" stroke-width="2"/>
-            <text x="92" y="240" fill="#fbbf24" font-size="9.5" text-anchor="middle">W filament</text><text x="92" y="254" fill="#94a3b8" font-size="9" text-anchor="middle">Mo/Ni focusing cup</text>
+            <text x="86" y="254" fill="#fbbf24" font-size="9.5" text-anchor="middle">W filament</text><text x="86" y="268" fill="#94a3b8" font-size="9" text-anchor="middle">Mo/Ni focusing cup</text>
             <line x1="108" y1="190" x2="330" y2="190" stroke="#60a5fa" stroke-width="2" stroke-dasharray="6,4"/>
             <text x="220" y="182" fill="#93c5fd" font-size="9.5" text-anchor="middle">electron stream (thermionic emission)</text>
             <polygon points="334,170 352,212 352,170" fill="#cbd5e1"/><rect x="352" y="166" width="60" height="48" fill="#b45309"/>
-            <text x="382" y="236" fill="#fbbf24" font-size="9.5" text-anchor="middle">W target, Cu stem</text>
+            <text x="396" y="254" fill="#fbbf24" font-size="9.5" text-anchor="middle">W target, Cu stem</text>
             <rect x="238" y="254" width="60" height="8" fill="#38bdf8"/><text x="268" y="278" fill="#7dd3fc" font-size="9.5" text-anchor="middle">window</text>
             <path d="M344 196 L268 258" stroke="#f472b6" stroke-width="2"/>
             <text x="244" y="310" fill="#cbd5e1" font-size="10" text-anchor="middle">Leaded glass stops leakage; red dot marks anode</text>
@@ -352,7 +353,7 @@ def _svg_r04_line_focus():
             <line x1="520" y1="140" x2="660" y2="140" stroke="#60a5fa" stroke-width="2"/><text x="560" y="130" fill="#93c5fd" font-size="9.5">electrons</text>
             <line x1="640" y1="100" x2="700" y2="180" stroke="#f59e0b" stroke-width="6"/>
             <text x="730" y="110" fill="#fbbf24" font-size="10">actual focal spot</text><text x="730" y="124" fill="#fbbf24" font-size="10">1 mm x 3 mm</text>
-            <path d="M660 140 m-26 0 a26 26 0 0 1 16 -20" fill="none" stroke="#e2e8f0"/><text x="612" y="116" fill="#e2e8f0" font-size="10">20 deg</text>
+            <path d="M660 140 m-26 0 a26 26 0 0 1 16 -20" fill="none" stroke="#e2e8f0"/><text x="600" y="116" fill="#e2e8f0" font-size="10">20 deg</text>
             <line x1="640" y1="100" x2="640" y2="300" stroke="#475569" stroke-dasharray="3,3"/><line x1="700" y1="180" x2="700" y2="300" stroke="#475569" stroke-dasharray="3,3"/>
             <line x1="660" y1="300" x2="680" y2="300" stroke="#34d399" stroke-width="6"/>
             <text x="670" y="322" fill="#34d399" font-size="10.5" text-anchor="middle">effective focal spot 1 mm x 1 mm</text>
@@ -415,8 +416,8 @@ def _svg_r05_direct_indirect():
     parts.append(f'<rect x="560" y="50" width="316" height="370" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/><text x="718" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">DOSE-RESPONSE CURVES</text>')
     parts.append('<line x1="600" y1="360" x2="860" y2="360" stroke="#94a3b8"/><line x1="600" y1="360" x2="600" y2="100" stroke="#94a3b8"/><text x="730" y="384" fill="#94a3b8" font-size="10" text-anchor="middle">dose</text><text x="590" y="230" fill="#94a3b8" font-size="10" text-anchor="end" transform="rotate(-90 590 230)">response</text>')
     parts.append('<path d="M600 360 L700 360 L850 150" fill="none" stroke="#f59e0b" stroke-width="2.5"/><text x="760" y="290" fill="#fbbf24" font-size="10">A threshold</text>')
-    parts.append('<path d="M640 360 L850 120" fill="none" stroke="#60a5fa" stroke-width="2.5"/><text x="790" y="166" fill="#93c5fd" font-size="10">B linear</text>')
-    parts.append('<path d="M600 340 L850 110" fill="none" stroke="#f472b6" stroke-width="2.5" stroke-dasharray="6,4"/><text x="660" y="270" fill="#f9a8d4" font-size="10">C linear non-threshold</text>')
+    parts.append('<path d="M640 360 L850 120" fill="none" stroke="#60a5fa" stroke-width="2.5"/><text x="704" y="301" fill="#93c5fd" font-size="10">B linear</text>')
+    parts.append('<path d="M600 340 L850 110" fill="none" stroke="#f472b6" stroke-width="2.5" stroke-dasharray="6,4"/><text x="742" y="190" fill="#f9a8d4" font-size="10" text-anchor="end">C linear non-threshold</text>')
     parts.append('<text x="718" y="408" fill="#cbd5e1" font-size="10" text-anchor="middle">Deterministic: threshold; stochastic: none</text>')
     parts.append('</svg>')
     return "".join(parts)
@@ -580,9 +581,9 @@ def _svg_r06_room():
             <rect x="60" y="70" width="480" height="320" fill="#0b1329" stroke="#94a3b8" stroke-width="14"/>
             <rect x="60" y="70" width="14" height="320" fill="#b45309"/><text x="48" y="230" fill="#fbbf24" font-size="10" text-anchor="middle" transform="rotate(-90 48 230)">PRIMARY WALL 35 cm brick</text>
             <text x="300" y="62" fill="#94a3b8" font-size="10" text-anchor="middle">secondary wall 23 cm brick (half primary)</text>
-            <rect x="200" y="200" width="70" height="44" fill="#13223e" stroke="#e2e8f0"/><text x="235" y="226" fill="#e2e8f0" font-size="9.5" text-anchor="middle">chair</text>
+            <rect x="200" y="200" width="70" height="44" fill="#13223e" stroke="#e2e8f0"/><text x="235" y="239" fill="#e2e8f0" font-size="9.5" text-anchor="middle">chair</text>
             <rect x="290" y="206" width="30" height="30" fill="#334155" stroke="#94a3b8"/><text x="305" y="256" fill="#cbd5e1" font-size="9" text-anchor="middle">tube</text>
-            <line x1="290" y1="221" x2="82" y2="221" stroke="#f472b6" stroke-width="3"/><text x="140" y="214" fill="#f9a8d4" font-size="9.5">beam aimed at wall</text>
+            <line x1="290" y1="221" x2="82" y2="221" stroke="#f472b6" stroke-width="3"/><text x="92" y="214" fill="#f9a8d4" font-size="9.5">beam aimed at wall</text>
             <rect x="420" y="383" width="80" height="14" fill="#38bdf8"/><text x="460" y="414" fill="#7dd3fc" font-size="9.5" text-anchor="middle">lead glass window</text>
             <rect x="533" y="150" width="14" height="70" fill="#a78bfa"/><text x="600" y="176" fill="#c4b5fd" font-size="9.5">interlocked door</text><text x="600" y="190" fill="#c4b5fd" font-size="9.5">(1 mm Pb)</text>
             <circle cx="600" cy="110" r="10" fill="#ef4444"/><text x="618" y="114" fill="#f87171" font-size="9.5">red warning light</text>
@@ -613,11 +614,11 @@ def _svg_r06_tld_film_badge():
             <text x="628" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">TLD PRINCIPLE (CaSO4 Teflon disks)</text>
             <defs><marker id="a7" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#fbbf24"/></marker></defs>
             <rect x="410" y="96" width="250" height="40" fill="#1e3a8a" stroke="#60a5fa"/><text x="535" y="121" fill="#e2e8f0" font-size="10.5" text-anchor="middle">conduction band</text>
-            <line x1="450" y1="190" x2="520" y2="190" stroke="#f59e0b" stroke-width="3"/><text x="485" y="182" fill="#fbbf24" font-size="9.5" text-anchor="middle">trap (metastable)</text>
+            <line x1="450" y1="190" x2="520" y2="190" stroke="#f59e0b" stroke-width="3"/><text x="485" y="206" fill="#fbbf24" font-size="9.5" text-anchor="middle">trap (metastable)</text>
             <rect x="410" y="240" width="250" height="40" fill="#14532d" stroke="#34d399"/><text x="535" y="265" fill="#e2e8f0" font-size="10.5" text-anchor="middle">filled zone (holes)</text>
             <path d="M430 240 L430 140" stroke="#60a5fa" stroke-width="2" marker-end="url(#a7)"/><text x="424" y="226" fill="#93c5fd" font-size="9" text-anchor="end">1 X-ray</text>
-            <path d="M440 140 L470 186" stroke="#60a5fa" stroke-width="2" marker-end="url(#a7)"/><text x="436" y="170" fill="#93c5fd" font-size="9" text-anchor="end">2 trapped</text>
-            <path d="M510 186 L560 140" stroke="#ef4444" stroke-width="2" marker-end="url(#a7)"/><text x="580" y="166" fill="#f87171" font-size="9">3 heat 200-300 C</text>
+            <path d="M440 140 L470 186" stroke="#60a5fa" stroke-width="2" marker-end="url(#a7)"/><text x="427" y="170" fill="#93c5fd" font-size="9" text-anchor="end">2 trapped</text>
+            <path d="M510 186 L560 140" stroke="#ef4444" stroke-width="2" marker-end="url(#a7)"/><text x="616" y="162" fill="#f87171" font-size="9">3 heat</text><text x="616" y="174" fill="#f87171" font-size="9">200-300 C</text>
             <path d="M600 140 L620 238" stroke="#fbbf24" stroke-width="2" marker-end="url(#a7)"/><text x="640" y="200" fill="#fde68a" font-size="9">4 light</text>
             <text x="410" y="310" fill="#cbd5e1" font-size="10.5">Filters: open, copper, aluminium</text>
             <text x="410" y="330" fill="#cbd5e1" font-size="10.5">Reader: heater + photomultiplier + electronics</text>
@@ -767,11 +768,11 @@ def _svg_r11_occlusal():
     return (_SVG_OPEN.format(w=900, h=440) + _title(900, "OCCLUSAL PROJECTIONS: CENTRAL RAY ANGLES (DMR p209-218)") + _arrow_def("a11o", "#f472b6") + f'''
             <rect x="24" y="50" width="500" height="370" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
             <path d="M150 120 Q230 90 320 140 L330 200 L150 200 Z" fill="#13223e" stroke="#94a3b8"/><text x="230" y="170" fill="#cbd5e1" font-size="10" text-anchor="middle">maxilla</text>
-            <path d="M150 214 L330 214 L320 290 Q240 330 160 300 Z" fill="#13223e" stroke="#94a3b8"/><text x="240" y="264" fill="#cbd5e1" font-size="10" text-anchor="middle">mandible</text>
+            <path d="M150 214 L330 214 L320 290 Q240 330 160 300 Z" fill="#13223e" stroke="#94a3b8"/><text x="284" y="264" fill="#cbd5e1" font-size="10" text-anchor="middle">mandible</text>
             <rect x="140" y="203" width="200" height="8" fill="#38bdf8"/><text x="360" y="211" fill="#7dd3fc" font-size="10">occlusal film</text>
             <line x1="340" y1="70" x2="255" y2="198" stroke="#f472b6" stroke-width="2.5" marker-end="url(#a11o)"/><text x="350" y="78" fill="#f9a8d4" font-size="10">+65 bridge of nose</text>
             <line x1="420" y1="110" x2="300" y2="198" stroke="#fbbf24" stroke-width="2.5" marker-end="url(#a11o)"/><text x="400" y="104" fill="#fde68a" font-size="10">+45 tip of nose</text>
-            <line x1="240" y1="400" x2="240" y2="218" stroke="#34d399" stroke-width="2.5" marker-end="url(#a11o)"/><text x="250" y="392" fill="#34d399" font-size="10">90 to film, 3 cm below chin</text>
+            <line x1="240" y1="368" x2="240" y2="218" stroke="#34d399" stroke-width="2.5" marker-end="url(#a11o)"/><text x="250" y="366" fill="#34d399" font-size="10">90 to film, 3 cm below chin</text>
             <line x1="430" y1="330" x2="320" y2="222" stroke="#a78bfa" stroke-width="2.5" marker-end="url(#a11o)"/><text x="400" y="350" fill="#c4b5fd" font-size="10">-55 tip of chin</text>
             <text x="44" y="380" fill="#cbd5e1" font-size="10">Maxillary: upper arch parallel to floor</text>
             <text x="44" y="398" fill="#cbd5e1" font-size="10">Mandibular: occlusal plane perpendicular</text>
@@ -865,17 +866,17 @@ def _svg_r12_sinus():
             <rect x="360" y="90" width="10" height="260" fill="#38bdf8"/><text x="365" y="370" fill="#7dd3fc" font-size="10" text-anchor="middle">cassette</text>
             <ellipse cx="250" cy="220" rx="100" ry="80" fill="#13223e" stroke="#94a3b8" transform="rotate(-45 250 220)"/>
             <text x="250" y="266" fill="#cbd5e1" font-size="10" text-anchor="middle">head tipped back</text>
-            <line x1="180" y1="290" x2="340" y2="130" stroke="#fbbf24" stroke-dasharray="6,4"/><text x="150" y="306" fill="#fde68a" font-size="9.5">baseline 45 deg to film</text>
-            <line x1="60" y1="200" x2="350" y2="200" stroke="#f472b6" stroke-width="2.5" marker-end="url(#a12s)"/><text x="60" y="190" fill="#f9a8d4" font-size="10">0 deg: horizontal through occiput</text>
+            <line x1="180" y1="290" x2="340" y2="130" stroke="#fbbf24" stroke-dasharray="6,4"/><text x="150" y="326" fill="#fde68a" font-size="9.5">baseline 45 deg to film</text>
+            <line x1="60" y1="200" x2="350" y2="200" stroke="#f472b6" stroke-width="2.5" marker-end="url(#a12s)"/><text stroke="#101a33" stroke-width="4" paint-order="stroke" x="60" y="190" fill="#f9a8d4" font-size="10">0 deg: horizontal through occiput</text>
             <line x1="60" y1="110" x2="350" y2="250" stroke="#a78bfa" stroke-width="2" marker-end="url(#a12s)"/><text x="60" y="100" fill="#c4b5fd" font-size="10">30 deg OM: down through lower orbit</text>
             <text x="44" y="384" fill="#cbd5e1" font-size="10">Nose and chin touch; middle third fractures</text>
             <rect x="460" y="50" width="416" height="350" fill="{_PANEL}" stroke="#10b981" stroke-width="1.5" rx="8"/>
             <text x="668" y="74" fill="#34d399" font-size="12" font-weight="700" text-anchor="middle">PA WATER'S</text>
             <rect x="800" y="90" width="10" height="260" fill="#38bdf8"/>
             <ellipse cx="700" cy="220" rx="96" ry="80" fill="#13223e" stroke="#94a3b8" transform="rotate(-37 700 220)"/>
-            <text x="700" y="224" fill="#cbd5e1" font-size="10" text-anchor="middle">only chin touches</text>
+            <text x="654" y="226" fill="#cbd5e1" font-size="10" text-anchor="middle">only chin touches</text>
             <line x1="620" y1="300" x2="790" y2="172" stroke="#fbbf24" stroke-dasharray="6,4"/><text x="560" y="318" fill="#fde68a" font-size="9.5">canthomeatal 37 deg to film</text>
-            <line x1="500" y1="200" x2="790" y2="200" stroke="#f472b6" stroke-width="2.5" marker-end="url(#a12s)"/><text x="500" y="190" fill="#f9a8d4" font-size="10">vertex to acanthion, 90 to film</text>
+            <line x1="500" y1="200" x2="790" y2="200" stroke="#f472b6" stroke-width="2.5" marker-end="url(#a12s)"/><text stroke="#101a33" stroke-width="4" paint-order="stroke" x="500" y="190" fill="#f9a8d4" font-size="10">vertex to acanthion, 90 to film</text>
             <text x="476" y="350" fill="#cbd5e1" font-size="10">Mouth open: sphenoid sinus on palate</text>
             <text x="476" y="368" fill="#cbd5e1" font-size="10">Under extended: petrous over lower antrum</text>
             <text x="476" y="386" fill="#fbbf24" font-size="10">70-80 kVp, 60-50 mA, 1.6 s, Bucky grid</text>
@@ -889,7 +890,7 @@ def _svg_r12_lateral_oblique():
             <path d="M160 300 Q150 150 260 120 Q370 150 360 300" fill="none" stroke="#e2e8f0" stroke-width="6"/>
             <text x="260" y="150" fill="#cbd5e1" font-size="10" text-anchor="middle">mandible (protruded)</text>
             <rect x="236" y="300" width="48" height="40" fill="#334155" stroke="#94a3b8" rx="4"/><text x="260" y="356" fill="#cbd5e1" font-size="9.5" text-anchor="middle">cervical spine</text>
-            <rect x="372" y="150" width="10" height="170" fill="#38bdf8"/><text x="408" y="140" fill="#7dd3fc" font-size="10">cassette on cheek</text>
+            <rect x="372" y="150" width="10" height="170" fill="#38bdf8"/><text x="394" y="140" fill="#7dd3fc" font-size="10">cassette on cheek</text>
             <rect x="80" y="320" width="56" height="34" fill="#334155" stroke="#94a3b8"/><text x="108" y="372" fill="#e2e8f0" font-size="9.5" text-anchor="middle">tube</text>
             <line x1="136" y1="330" x2="370" y2="236" stroke="#f472b6" stroke-width="2.5" marker-end="url(#a12l)"/>
             <text x="44" y="150" fill="#f9a8d4" font-size="9.5">Via the key hole</text>
@@ -947,7 +948,7 @@ def _svg_r12_ceph():
             <text x="250" y="204" fill="#f9a8d4" font-size="10" text-anchor="middle">central ray through the porion</text>
             <line x1="110" y1="300" x2="390" y2="300" stroke="#34d399"/><text x="250" y="318" fill="#34d399" font-size="10" text-anchor="middle">60 inches to the midsagittal plane</text>
             <circle cx="390" cy="212" r="58" fill="#13223e" stroke="#e2e8f0" stroke-width="1.5"/>
-            <text x="390" y="180" fill="#cbd5e1" font-size="9.5" text-anchor="middle">head (teeth in occlusion)</text>
+            <text stroke="#13223e" stroke-width="4" paint-order="stroke" x="390" y="180" fill="#cbd5e1" font-size="9.5" text-anchor="middle">head (teeth in occlusion)</text>
             <line x1="330" y1="212" x2="350" y2="212" stroke="#a78bfa" stroke-width="5"/><line x1="430" y1="212" x2="450" y2="212" stroke="#a78bfa" stroke-width="5"/>
             <text x="390" y="290" fill="#c4b5fd" font-size="9.5" text-anchor="middle">ear rods in both meati</text>
             <line x1="390" y1="140" x2="390" y2="154" stroke="#a78bfa" stroke-width="4"/><text x="390" y="134" fill="#c4b5fd" font-size="9.5" text-anchor="middle">nasion positioner</text>
@@ -984,7 +985,7 @@ def _svg_r13_principle():
             <text x="40" y="372" fill="{_ACCENT_TEXT}" font-size="10">wide posteriorly</text>
             <text x="470" y="200" fill="#e2e8f0" font-size="9.5">arch</text>
             <circle cx="232" cy="292" r="6" fill="#fbbf24"/><circle cx="336" cy="292" r="6" fill="#fbbf24"/><circle cx="284" cy="206" r="6" fill="#fbbf24"/>
-            <text x="284" y="262" fill="#fde68a" font-size="9.5" text-anchor="middle">3 rotation centers</text>
+            <text x="336" y="262" fill="#fde68a" font-size="9.5" text-anchor="middle">3 rotation centers</text>
             <rect x="254" y="386" width="60" height="26" fill="#334155" stroke="#94a3b8"/><text x="284" y="403" fill="#e2e8f0" font-size="9" text-anchor="middle">tube (behind)</text>
             <rect x="214" y="58" width="140" height="10" fill="#38bdf8"/><text x="364" y="68" fill="#7dd3fc" font-size="9.5">film (in front),</text><text x="364" y="82" fill="#7dd3fc" font-size="9.5">moves opposite</text>
             <line x1="284" y1="386" x2="284" y2="74" stroke="#f472b6" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#a13p)"/>
@@ -1042,7 +1043,7 @@ def _svg_r13_landmarks():
             <path d="M232 150 Q240 176 252 150" fill="none" stroke="#fbbf24" stroke-width="3"/><text x="214" y="112" fill="#fde68a" font-size="9">zygomatic process "J/U"</text>
             <circle cx="140" cy="214" r="12" fill="#e2e8f0"/><text x="78" y="214" fill="#e2e8f0" font-size="9.5">condyle</text>
             <path d="M190 210 L200 240 L212 210" fill="none" stroke="#e2e8f0" stroke-width="2"/><text x="200" y="256" fill="#cbd5e1" font-size="9" text-anchor="middle">coronoid</text>
-            <line x1="170" y1="230" x2="170" y2="330" stroke="#0b1329" stroke-width="14" stroke-opacity="0.9"/><text x="96" y="300" fill="#93c5fd" font-size="9">glossopharyngeal</text><text x="100" y="312" fill="#93c5fd" font-size="9">(vertical)</text>
+            <line x1="170" y1="230" x2="170" y2="330" stroke="#0b1329" stroke-width="14" stroke-opacity="0.9"/><text x="184" y="274" fill="#93c5fd" font-size="9">glossopharyngeal (vertical)</text>
             <path d="M200 290 Q450 320 700 290" fill="none" stroke="#0b1329" stroke-width="8"/><path d="M200 290 Q450 320 700 290" fill="none" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
             <text x="450" y="290" fill="#cbd5e1" font-size="9.5" text-anchor="middle">mandibular canal</text>
             <circle cx="330" cy="306" r="6" fill="#0b1329" stroke="#e2e8f0"/><text x="330" y="326" fill="#cbd5e1" font-size="9" text-anchor="middle">mental foramen</text>
@@ -1078,8 +1079,8 @@ def _svg_r07_density_contrast():
             <text x="282" y="262" fill="#fde68a" font-size="10">relatively straight portion</text>
             <text x="282" y="276" fill="#fde68a" font-size="10">greatest diagnostic value</text>
             <text x="282" y="290" fill="#fde68a" font-size="10">0.6 to 3 optical density units</text>
-            <line x1="80" y1="338" x2="420" y2="338" stroke="#60a5fa" stroke-dasharray="4,4"/><text x="425" y="342" fill="#93c5fd" font-size="9" text-anchor="end">0.3 light limit</text>
-            <line x1="80" y1="118" x2="420" y2="118" stroke="#f472b6" stroke-dasharray="4,4"/><text x="425" y="112" fill="#f9a8d4" font-size="9" text-anchor="end">2 dark limit</text>
+            <line x1="80" y1="338" x2="420" y2="338" stroke="#60a5fa" stroke-dasharray="4,4"/><text x="425" y="332" fill="#93c5fd" font-size="9" text-anchor="end">0.3 light limit</text>
+            <line x1="80" y1="118" x2="420" y2="118" stroke="#f472b6" stroke-dasharray="4,4"/><text x="88" y="112" fill="#f9a8d4" font-size="9">2 dark limit</text>
             <text x="90" y="85" fill="#cbd5e1" font-size="9.5">Hurter and Driffield, 1890; D = log10(I0 / It)</text>
             <rect x="468" y="50" width="408" height="360" fill="{_PANEL}" stroke="{_ACCENT}" stroke-width="1.5" rx="8"/>
             <text x="672" y="72" fill="{_ACCENT_TEXT}" font-size="12" font-weight="700" text-anchor="middle">STEPWEDGE (PENETROMETER)</text>
@@ -1265,7 +1266,7 @@ def _svg_r09_packet():
             <rect x="60" y="90" width="150" height="100" fill="#f8fafc" stroke="#94a3b8" rx="8"/><circle cx="80" cy="106" r="4" fill="#64748b"/>
             <text x="135" y="144" fill="#0b1329" font-size="9.5" text-anchor="middle">outer wrapper, tube side</text><text x="135" y="158" fill="#0b1329" font-size="9" text-anchor="middle">raised dot to incisal edge</text>
             <rect x="240" y="90" width="150" height="100" fill="#64748b" stroke="#94a3b8"/><path d="M250 100 L380 180 M250 180 L380 100" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
-            <text x="315" y="144" fill="#f1f5f9" font-size="9.5" text-anchor="middle">lead foil (diamond pattern)</text>
+            <text stroke="#64748b" stroke-width="4" paint-order="stroke" x="315" y="144" fill="#f1f5f9" font-size="9.5" text-anchor="middle">lead foil (diamond pattern)</text>
             <rect x="60" y="214" width="150" height="100" fill="#0f172a" stroke="#94a3b8"/><text x="135" y="268" fill="#e2e8f0" font-size="9.5" text-anchor="middle">black paper wrap</text>
             <rect x="240" y="214" width="150" height="100" fill="#1d4ed8" stroke="#94a3b8" rx="8"/><circle cx="258" cy="230" r="4" fill="#e2e8f0"/><text x="315" y="268" fill="#e2e8f0" font-size="9.5" text-anchor="middle">film, embossed dot</text>
             <text x="234" y="346" fill="#cbd5e1" font-size="10" text-anchor="middle">Lead foil: stops rays to the tongue, back scatter, rigidity</text>
@@ -1353,7 +1354,7 @@ def _svg_r10_latent():
                 f'<text x="{x + 100}" y="282" fill="#cbd5e1" font-size="9.5" text-anchor="middle">{note[2]}</text>')
     return (_SVG_OPEN.format(w=900, h=420) + _title(900, "LATENT IMAGE, DEVELOPMENT AND FIXATION OF A SILVER HALIDE GRAIN (DMR p145-146)")
             + grain(24, "1. EXPOSED GRAIN", "#334155", ("X-ray photon frees an electron;", "image site traps it (negative);", "interstitial Ag+ neutralizes: Ag atom"),
-                    '<circle cx="124" cy="196" r="6" fill="#fbbf24"/><text x="150" y="200" fill="#fde68a" font-size="9">image site</text>')
+                    '<circle cx="124" cy="196" r="6" fill="#fbbf24"/><text x="177" y="200" fill="#fde68a" font-size="9">image site</text>')
             + grain(246, "2. DEVELOPER", "#0b1329", ("Reduces exposed halide to", "black metallic silver; unexposed", "unaffected (fog if too long)"),
                     '<circle cx="124" cy="170" r="4" fill="#e2e8f0"/><circle cx="144" cy="190" r="4" fill="#e2e8f0"/><circle cx="110" cy="195" r="4" fill="#e2e8f0"/>')
             + grain(468, "3. FIXER", "#0b1329", ("Removes unexposed silver halide", "(clear areas); black silver stays;", "hardens and shrinks the emulsion"),
