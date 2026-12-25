@@ -14919,7 +14919,7 @@ def _svg_m41_congeners():
     for i, (n, sp) in enumerate((("tingle", ()), ("vesicles", ((-28, 10, 6, "#fde68a"), (-16, 18, 6, "#fde68a"), (-22, 26, 5, "#fde68a"))), ("ulcer", ((-22, 18, 14, "#7f1d1d"),)), ("crust", ((-22, 18, 15, "#a16207"),)))):
         x = 140 + 206 * i
         p.append(_lips17(x, 200, sp, 0.9) + _dots([(x, 270)], 6, "#fbbf24") + _t(x, 292, n, _WHT, 12))
-    p.append(_path("M106 196 l8 -6 l-4 10 l8 -4", "#fbbf24", 2) + f'<rect x="70" y="304" width="250" height="28" rx="6" fill="#065f46"/>' + _t(195, 323, "TREAT HERE", "#ffffff", 12, weight="700") + f'<rect x="330" y="304" width="500" height="28" rx="6" fill="#7f1d1d"/>' + _t(580, 323, "erythema multiforme may no longer be aborted", "#ffffff", 12))
+    p.append(_path("M106 196 l8 -6 l-4 10 l8 -4", "#fbbf24", 2) + f'<rect x="70" y="304" width="250" height="28" rx="6" data-keep="" fill="#065f46"/>' + _t(195, 323, "TREAT HERE", "#ffffff", 12, weight="700") + f'<rect x="330" y="304" width="500" height="28" rx="6" fill="#7f1d1d"/>' + _t(580, 323, "erythema multiforme may no longer be aborted", "#ffffff", 12))
     p.append(_t(450, 362, "Zoster, 7 days: valacyclovir 1 g x 3, or famciclovir 500 mg x 3", _YEL, 12) + _t(450, 388, "Penciclovir: 1 percent cream every 2 hours for 4 days", _WHT, 12) + _t(450, 414, "Valacyclovir in an immunocompromised patient: hemolytic uremic syndrome", _RED, 12) + '</svg>')
     return "".join(p)
 
